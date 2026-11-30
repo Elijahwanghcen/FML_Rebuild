@@ -14,3 +14,14 @@ data/*/unresolved_candidates.json
 data/*/coverage_eval.json
 data/*/reddit_mentions.json
 data/*.log
+
+# updater run data and live reads (copied from FML_Data 2026-11-30); never commit
+tools/rmr-discrepancy-updater/runs/
+tools/rmr-discrepancy-updater/live/
+tools/rmr-discrepancy-updater/live_*/
+tools/rmr-discrepancy-updater/approvals/
+tools/rmr-discrepancy-updater/*.log
+**/.claude.json
+**/*admin*key*
+**/*mcp*key*
+tools/rmr-building-publisher/runs/

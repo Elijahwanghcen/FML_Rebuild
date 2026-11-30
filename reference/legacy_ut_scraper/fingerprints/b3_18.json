@@ -1,0 +1,199 @@
+{
+  "src_id": "b3_18",
+  "url": "https://torreatx.com/floor-plans/",
+  "final_url": "https://torreatx.com/floor-plans/",
+  "platforms": {
+    "entrata": 1,
+    "funnel": 2,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://torreatx.com/wp-json/gmh-student/floorplans/categories",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 172656,
+      "interesting": true,
+      "preview": "{\"Studio\":{\"short_name\":\"\",\"description\":\"\",\"floorplans\":[{\"id\":1155,\"name\":\"S1\",\"slug\":\"s1\",\"thumbnail\":{\"id\":1085,\"ID\":1085,\"object_type\":\"post\",\"post_author\":\"1\",\"post_content\":\"\",\"post_date\":\"2025-09-22 15:40:34\",\"post_excerpt\":\"\",\"post_parent\":1155,\"post_status\":\"inherit\",\"post_title\":\"Floorplan_0002_Torre_S1.png\",\"post_type\":\"attachment\",\"slug\":\"floorplan_0002_torre_s1-png\",\"abs_url\":null,\"post_date_gmt\":\"2025-09-22 15:40:34\",\"comment_status\":\"open\",\"ping_status\":\"closed\",\"post_password\":\"\",\"post_name\":\"floorplan_0002_torre_s1-png\",\"to_ping\":\"\",\"pinged\":\"\",\"post_modified\":\"2025-09-26 18:58:09\",\"post_modified_gmt\":\"2025-09-26 18:58:09\",\"post_content_filtered\":\"\",\"guid\":\"https:\\/\\/torreatx.jumpem.host\\/wp-content\\/uploads\\/2025\\/09\\/Floorplan_0002_Torre_S1.png.png\",\"menu_order\":0,\"post_mime_type\":\"image\\/png\",\"filter\":\"raw\",\"status\":\"inherit\",\"url\":\"https:\\/\\/torreatx.com\\/wp-content\\/uploads\\/2025\\/09\\/Floorplan_0002_Torre_S1.png.png\",\"placeholder\":\"https:\\/\\/torreatx.com\\/wp-content\\/uploads\\/2025\\/09\\/Floorplan_0002_Torre_S1.png.png\"},\"tags\":[{\"term_id\":16,\"name\":\"Shower\",\"slug\":\"shower\",\"term_group\":0,\"term_taxonomy_id\":16,\"taxonomy\":\"floor-plan-tags\",\"description\":\"\",\"parent\":0,\"count\":13,\"filter\":\"raw\",\"term_order\":\"0\"},{\"term_id\":26,\"name\":\"Smart Housing\",\"slug\":\"smart-housing\",\"term_group\":0,\"term_taxonomy_id\":26,\"taxonomy\":\"floor-plan-tags\",\"description\":\"\",\"parent\":0,\"count\":2,\"filter\":\"raw\",\"term_order\":\"0\"}],\"entrata_api_id\":\"0\",\"community\":false,\"image\":{\"ID\"",
+      "postData": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-W4BR9RFG0P&gtm=45je6761v9122633987z8856249830za20gzb856249830zd856249830&_p=1783482345467&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=508661167.1783482346&frm=0&pscdl=noapi&rcb=14&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783482345&sct=1&seg=0&dl=https%3A%2F%2Ftorreatx.com%2Ffloor-plans%2F&dt=Floor%20Plans%20%7C%20Torre%20Student%20Living&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=771",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-XBEJ5TQS3N&gtm=45je6761v9123357278z89122739804za20gzb9122739804zd9122739804&_p=1783482345467&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EA&are=1&cid=508661167.1783482346&frm=0&ir=1&pscdl=noapi&rcb=6&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938466~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&sid=1783482345&sct=1&seg=0&dl=https%3A%2F%2Ftorreatx.com%2Ffloor-plans%2F&dt=Floor%20Plans%20%7C%20Torre%20Student%20Living&en=page_view&_fv=1&_ss=1&tfd=831",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-302T0S02WW&gtm=45je6761v899647582z8856249830za20gzb856249830zd856249830&_p=1783482345467&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AgAAAGAC&are=1&cid=508661167.1783482346&frm=0&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938468~118395334~119027224~119576881~119576885~119576891~119576895&sid=1783482345&sct=1&seg=0&dl=https%3A%2F%2Ftorreatx.com%2Ffloor-plans%2F&dt=Floor%20Plans%20%7C%20Torre%20Student%20Living&en=page_view&_fv=1&_ss=1&tfd=799",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-302T0S02WW&gtm=45je6761v899647582za20gzb856249830zd856249830&_p=1783482345467&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAgAAGQC&_prs=ok&are=1&cid=508661167.1783482346&frm=0&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115938466~115938468~118395334~119027224~119576881~119576885~119576891~119576895&sid=1783482345&sct=1&seg=0&dl=https%3A%2F%2Ftorreatx.com%2Ffloor-plans%2F&dt=Floor%20Plans%20%7C%20Torre%20Student%20Living&cu=USD&en=floor_plans_page_view2&_c=1&epn.value=0&_et=2&tfd=805",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-302T0S02WW&gtm=45je6761v899647582za20gzb856249830zd856249830&_p=1783482345467&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAgAAGQC&_prs=ok&are=1&cid=508661167.1783482346&frm=0&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=3&tag_exp=115938466~115938468~118395334~119027224~119576881~119576885~119576891~119576895&sid=1783482345&sct=1&seg=0&dl=https%3A%2F%2Ftorreatx.com%2Ffloor-plans%2F&dt=Floor%20Plans%20%7C%20Torre%20Student%20Living&en=floor_plans_page_view&_c=1&tfd=807",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/measurement/conversion?random=1783482345898&cv=11&tid=G-302T0S02WW&fst=1783482345898&fmt=8&en=floor_plans_page_view2&gtm=45je6761v899647582za20gzb856249830zd856249830xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~118395334~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&hl=en&gl=us&url=https%3A%2F%2Ftorreatx.com%2Ffloor-plans%2F&gacid=508661167.1783482346&frm=0&tiba=Floor%20Plans%20%7C%20Torre%20Student%20Living&value=0&currency_code=USD&npa=0&pscdl=noapi&auid=755577112.1783482346&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&rcb=9",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/measurement/conversion?random=1783482345903&cv=11&tid=G-302T0S02WW&fst=1783482345903&fmt=8&en=floor_plans_page_view&gtm=45je6761v899647582za20gzb856249830zd856249830xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~118395334~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&hl=en&gl=us&url=https%3A%2F%2Ftorreatx.com%2Ffloor-plans%2F&gacid=508661167.1783482346&frm=0&tiba=Floor%20Plans%20%7C%20Torre%20Student%20Living&npa=0&pscdl=noapi&auid=755577112.1783482346&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&rcb=9",
+      "method": "POST",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/measurement/1p-conversion/?random=248466579&cv=11&tid=G-302T0S02WW&fst=1783482345903&fmt=8&en=floor_plans_page_view&gtm=45je6761v899647582za20gzb856249830zd856249830xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~118395334~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&hl=en&gl=us&url=https%3A%2F%2Ftorreatx.com%2Ffloor-plans%2F&gacid=508661167.1783482346&frm=0&tiba=Floor%20Plans%20%7C%20Torre%20Student%20Living&npa=0&pscdl=noapi&auid=755577112.1783482346&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&rcb=9&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIIyOWxAgi0xrECCJPasQII29yxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQII9NqxAgjJ47ECCJfUsQIIyduxAgjN5rECCLHhsQIIs-GxAgim3bECCLDesQIIgNuxAg&cerd=Cgjs370t3qu-LQ&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQnR3D2SthGcOi-o7LZt8QogtHbf4_wegyGGJY6yQ0PXf0q3S8h7EYRoCSH0&pscrd=IhMI0e_KvZXClQMVAa6mBB15NCqfOiFodHRwczovL3RvcnJlYXR4LmNvbS9mbG9vci1wbGFucy9CV0NoQUk4TWV5MGdZUWpzal83TldLOXFrUkVpMEF1ZlgydFpPNjA5aEZfVlk5eEp4eFNYRGVRaE1Rc1M4VTV0a3N6OFFFOHVjOXdzZFEyWjMtZzJoUHpEQXoMCAliCAgAEAAYACAA",
+      "method": "GET",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://nestiolistings.com/api/v2/communities/8619/source-contact-info/?key=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 68,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://torreatx.com/contact/",
+      "text": "Join our waitlist to be first in line for any availability!!"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/",
+      "text": "Sign to fill a unit and get $200! Contact  the office for de"
+    },
+    {
+      "href": "https://torreatx.com/price-calculator/",
+      "text": "Price Calculator"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/s1/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/s2/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/a1/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/a2/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b1/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b2/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b3/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b4/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b5-shared/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b5-2-deluxe/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b6-deluxe/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b7-semi-shared/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b8-deluxe/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/b9-shared/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/c1/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/c2-semi-shared/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/c3/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/th-c1/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/th-c2/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/th-c3/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/th-c3-1/",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://torreatx.com/floor-plans/th-c4/",
+      "text": "Learn More"
+    }
+  ],
+  "title": "Floor Plans | Torre Student Living",
+  "error": null,
+  "html_len": 170264
+}

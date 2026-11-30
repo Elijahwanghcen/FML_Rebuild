@@ -1,0 +1,164 @@
+{
+  "src_id": "b3_16",
+  "url": "https://www.signature1909.com/floor-plans/",
+  "final_url": "https://www.signature1909.com/floor-plans/",
+  "platforms": {
+    "entrata": 2,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-P63FENG053&gtm=45je6761v9217540150z89217536338za20gzb9217536338zd9217536338&_p=1783482325203&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGAC&are=1&cid=1719263532.1783482326&frm=0&ir=1&pscdl=noapi&rcb=10&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895&sid=1783482325&sct=1&seg=0&dl=https%3A%2F%2Fwww.signature1909.com%2Ffloor-plans%2F&dt=1-5%20Bedroom%20Apartments%20Near%20UT%20%7C%20Floor%20Plans%20at%20Signature%201909&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=3101",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/006431b1-592b-475f-91d9-7679141cf43a/visitor",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 113,
+      "interesting": false
+    },
+    {
+      "url": "https://fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws/events?cee=no",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/006431b1-592b-475f-91d9-7679141cf43a/visitor-action",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 49,
+      "interesting": false
+    },
+    {
+      "url": "https://www.signature1909.com/wp-admin/admin-ajax.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 600,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.signature1909.com/floor-plans/#",
+      "text": "LEARN MORE"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/terms-and-conditions",
+      "text": "Terms of Use"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/privacy-policy",
+      "text": "Privacy Policy"
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plans/#main",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plans/#leaseleads-tour-open",
+      "text": "Schedule A Tour"
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plans/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/steamboat-b/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/steamboat-c/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/keystone/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/frisco-a/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/frisco-b/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/frisco-c/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/frisco-d/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "tel:(737) 266-2636",
+      "text": "Call for Pricing"
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/telluride/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/boulder-a/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/boulder-b/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/boulder-c/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/boulder-d/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/boulder-e/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/boulder-f/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/boulder-g-smart/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/durango-b/",
+      "text": ""
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/steamboat-a/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.signature1909.com/floor-plan/durango-a/",
+      "text": "Sold Out"
+    }
+  ],
+  "title": "1-5 Bedroom Apartments Near UT | Floor Plans at Signature 1909",
+  "error": null,
+  "html_len": 253469
+}

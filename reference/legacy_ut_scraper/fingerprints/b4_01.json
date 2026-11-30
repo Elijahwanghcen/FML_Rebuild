@@ -1,0 +1,119 @@
+{
+  "src_id": "b4_01",
+  "url": "https://www.texanproperties.net/texan-pearl",
+  "final_url": "https://www.texanproperties.net/texan-pearl",
+  "platforms": {
+    "appfolio": 1
+  },
+  "network": [
+    {
+      "url": "https://www.texanproperties.net/new-special?dm_ajaxCall=true&t=1212",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html;charset=utf-8",
+      "len": 39676,
+      "interesting": true,
+      "preview": "{\"css\":\"*#dm *.dmBody a.span.textonly\\n{\\n\\tcolor:rgb(255,255,255) !important;\\n}\\n*#dm *.dmBody div.u_1694205906\\n{\\n\\tbackground-color:rgba(0,0,0,0) !important;\\n}\\n*#dm *.dmBody div.dmPopupInner\\n{\\n\\tbackground-color:rgb(255,255,255) !important;\\n\\tborder-style:solid !important;\\n\\tborder-width:0 !important;\\n\\t-webkit-box-shadow:0 0 10px rgba(0,0,0,0.30) !important;\\n\\tbox-shadow:0 0 10px rgba(0,0,0,0.30) !important;\\n\\t-moz-box-shadow:0 0 10px rgba(0,0,0,0.30) !important;\\n\\tborder-radius:10px !important;\\n\\t-moz-border-radius:10px !important;\\n\\t-webkit-border-radius:10px !important;\\n\\tbackground-image:none !important;\\n\\tbackground-repeat:no-repeat !important;\\n\\tbackground-size:cover !important;\\n\\tbackground-position:top right !important;\\n}\\n*#dm *.dmBody div.u_dm_content\\n{\\n\\tbackground-image:none !important;\\n}\\n*#dm *.dmBody nav.u_1144820115\\n{\\n\\tcolor:black !important;\\n}\\n*#dm *.dmBody *.allWrapper .dmPopupInner\\n{\\n\\tborder-radius:10px 10px 10px 10px !important;\\n\\tbox-shadow:none !important;\\n\\t-moz-box-shadow:none !important;\\n\\t-webkit-box-shadow:none !important;\\n\\tbackground-color:rgba(255, 255, 255, 1) !important;\\n}\\n\",\"additionalWidgetCss\":\"/**/@media(max-width:767px){body.dmRoot div[dmtemplateid]:not([dmtemplateid=SlideRightTopFloatM]) .dmHeader .multilingualWidget{position:absolute;top:14px;left:13px;margin-top:0}body.dmRoot div[dmtemplateid][dmtemplateid=SlideRightTopFloatM] .dmHeader .multilingualWidget{position:absolute;top:5px;right:17px}\\n}@",
+      "postData": null
+    },
+    {
+      "url": "https://www.texanproperties.net/rts/collections/public/d8a43377/runtime/collection/appfolio-listings/query-data?pageSize=100&pageNumber=0&query=%28%29&language=ENGLISH",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 83322,
+      "interesting": true,
+      "preview": "{\"name\":\"appfolio-listings\",\"values\":[{\"data\":{\"google_map_url\":\"http://maps.google.com/maps?f=q&amp;source=s_q&amp;hl=en&amp;q=2515+Pearl+St.+Unit+Austin%2C+TX+78705&amp;ie=UTF8&amp;z=14&amp;output=embed&amp;iwloc=A&amp;ll=30.3004944,-97.7461248\",\"address_latitude\":30.2904944,\"database_url\":\"https://texanproperties.appfolio.com/\",\"allow_guest_cards\":true,\"logo_url\":null,\"rental_application_url\":\"https://texanproperties.appfolio.com/listings/rental_applications/new?listable_uid=acac0728-f056-49c5-a1e7-d63d32b1d65b&source=Website\",\"available\":true,\"advertised_lease_term\":null,\"portfolio_postal_code\":\"78703\",\"full_address\":\"2515 Pearl St., Unit #106, Austin, TX 78705\",\"utilities\":\"None\",\"photos\":[{\"url\":\"https://images.cdn.appfolio.com/texanproperties/images/16d9a360-e811-4bc8-ad05-10cbb8d6f7c5/large.jpg\"},{\"url\":\"https://images.cdn.appfolio.com/texanproperties/images/0b10bab3-ec67-43e6-bc2c-82c2aa41a6c5/large.png\"},{\"url\":\"https://images.cdn.appfolio.com/texanproperties/images/f8af7019-b08e-49e7-ae1a-58692ba2299d/large.jpg\"},{\"url\":\"https://images.cdn.appfolio.com/texanproperties/images/6f0a7a91-efe8-4c3a-9b9b-197a8dd83b95/large.jpg\"},{\"url\":\"https://images.cdn.appfolio.com/texanproperties/images/125ac021-3371-4d68-b716-14c79aa0ffc5/large.jpg\"},{\"url\":\"https://images.cdn.appfolio.com/texanproperties/images/08f3006b-371c-4772-bfa3-378663142996/large.jpg\"},{\"url\":\"https://images.cdn.appfolio.com/texanproperties/images/fc6328ad-9a05-4835-b71c-f07b266833e7/large.jpg\"},{\"url\":\"http",
+      "postData": null
+    },
+    {
+      "url": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/speculationrules+json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/performance/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-KY1DS9TLJ3&gtm=45je6761v9119179798za200zd9119179798&_p=1783484972254&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=138369449.1783484973&frm=0&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895~119787195&sid=1783484972&sct=1&seg=0&dl=https%3A%2F%2Fwww.texanproperties.net%2Ftexan-pearl&dt=Availability%20-%20View%20our%20current%20availability%20here!&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1285",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://www.texanproperties.net/rts/collections/public/client/resources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 95,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/performance/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.audioeye.com/v2/report",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/feature/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/feature/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.audioeye.com/v2/report",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.texanproperties.net/availability",
+      "text": "AVAILABILITY"
+    }
+  ],
+  "title": "Availability - View our current availability here!",
+  "error": null,
+  "html_len": 284449
+}

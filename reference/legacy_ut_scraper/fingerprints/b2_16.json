@@ -1,0 +1,456 @@
+{
+  "src_id": "b2_16",
+  "url": "https://www.preserveatwellsbranch.com/floorplans",
+  "final_url": "https://www.preserveatwellsbranch.com/floorplans",
+  "platforms": {
+    "knock": 1,
+    "entrata_embed": 1
+  },
+  "network": [
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/community/f6811ea9b7bbaa89",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 19124,
+      "interesting": true,
+      "preview": "{\"property\": {\"assigned_manager_id\": null, \"created_time\": \"2020-05-26T15:50:22.689257+00:00\", \"data\": {\"affordableHousing\": {\"programs\": [{\"available\": false, \"name\": \"Affordable house 1\"}, {\"available\": false, \"name\": \"Affordable house 2\"}]}, \"amenities\": {\"additional\": [{\"available\": false, \"name\": \"Hardwood floor\"}, {\"available\": false, \"name\": \"Tile floor\"}, {\"available\": true, \"name\": \"Granite countertop\"}, {\"available\": true, \"name\": \"Fireplace\"}, {\"available\": true, \"name\": \"Vaulted ceiling\"}, {\"available\": false, \"name\": \"Jacuzzi\"}, {\"available\": false, \"name\": \"Sauna\"}, {\"available\": false, \"name\": \"Hot tub / Spa\"}, {\"available\": false, \"name\": \"Skylights\"}, {\"available\": false, \"name\": \"Non-Smoking Property\"}], \"exterior\": [{\"available\": false, \"name\": \"Private pool\"}, {\"available\": true, \"name\": \"Balcony/patio\"}, {\"available\": false, \"name\": \"Deck\"}, {\"available\": false, \"name\": \"Yard\"}, {\"available\": false, \"name\": \"Yard-Fenced\"}, {\"available\": false, \"name\": \"Pond\"}, {\"available\": false, \"name\": \"Lake\"}, {\"available\": false, \"name\": \"Porch\"}, {\"available\": false, \"name\": \"Garden\"}, {\"available\": false, \"name\": \"Sprinkler system\"}, {\"available\": false, \"name\": \"Greenhouse\"}], \"heatingAndCooling\": [{\"available\": false, \"name\": \"Heat: forced air\"}, {\"available\": false, \"name\": \"Central AC\"}, {\"available\": true, \"name\": \"Air conditioning\"}, {\"available\": true, \"name\": \"Ceiling fans\"}, {\"available\": false, \"name\": \"Double pane / Storm windows\"}], \"recreation\": [{\"ava",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/9ogcomooar.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 10599,
+      "interesting": true,
+      "preview": "{\"media\":{\"accountId\":330114,\"accountHashedId\":\"z9sr86lait\",\"accountKey\":\"wistia-production_330114\",\"analyticsHost\":\"https://distillery.wistia.net\",\"formsHost\":\"https://app.wistia.com\",\"formEventsApi\":\"/form-stream/1.0.0\",\"aspectRatio\":1.7777777777777777,\"assets\":[{\"is_enhanced\":false,\"type\":\"original\",\"slug\":\"original\",\"display_name\":\"Original File\",\"details\":{},\"width\":1920,\"height\":1080,\"size\":723130911,\"bitrate\":37198,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"av_stream_metadata\":\"{\\\"Video\\\":{\\\"codec\\\":\\\"h264\\\",\\\"colorPrimaries\\\":\\\"bt709\\\",\\\"colorSpace\\\":\\\"bt709\\\",\\\"colorTransfer\\\":\\\"bt709\\\",\\\"pixelFormat\\\":\\\"yuv420p\\\",\\\"rFrameRate\\\":\\\"60000/1001\\\",\\\"avgFrameRate\\\":\\\"60000/1001\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/22e04eff13b619b05273e73a70e54c33.bin\",\"created_at\":1691782726},{\"is_enhanced\":false,\"type\":\"iphone_video\",\"slug\":\"mp4_h264_489k\",\"display_name\":\"360p\",\"details\":{},\"container\":\"mp4\",\"codec\":\"h264\",\"width\":640,\"height\":360,\"ext\":\"mp4\",\"size\":9522498,\"bitrate\":489,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"max_bitrate\":678768,\"average_bitrate\":501675,\"early_max_bitrate\":678768,\"av_stream_metadata\":\"{\\\"Audio\\\":{\\\"Codec ID\\\":\\\"mp4a-40-2\\\",\\\"frameRate\\\":43.066,\\\"sampleRate\\\":44100},\\\"Video\\\":{\\\"Codec ID\\\":\\\"avc1\\\",\\\"frameRate\\\":59.94,\\\"frameRateMode\\\":\\\"CFR\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/41deb840c4086943e5ba65b42e24b8280adcaa26.bin\",\"created_at\":1691782726,\"segment_duration\":3,\"opt_vbitrate\":1200},{\"is_enhance",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/nqshqwz035.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 8065,
+      "interesting": true,
+      "preview": "{\"media\":{\"accountId\":330114,\"accountHashedId\":\"z9sr86lait\",\"accountKey\":\"wistia-production_330114\",\"analyticsHost\":\"https://distillery.wistia.net\",\"formsHost\":\"https://app.wistia.com\",\"formEventsApi\":\"/form-stream/1.0.0\",\"aspectRatio\":1.7777777777777777,\"assets\":[{\"is_enhanced\":false,\"type\":\"original\",\"slug\":\"original\",\"display_name\":\"Original File\",\"details\":{},\"width\":1920,\"height\":1080,\"size\":186698661,\"bitrate\":10646,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"served_by_media_api\":1},\"url\":\"https://embed-ssl.wistia.com/deliveries/f7cddba4f9cd9af117fd5251efeeabe6.bin\",\"created_at\":1641490914},{\"is_enhanced\":false,\"type\":\"still_image\",\"slug\":\"still_image_1920x1080\",\"display_name\":\"Thumbnail Image\",\"details\":{},\"width\":1920,\"height\":1080,\"ext\":\"jpg\",\"size\":364825,\"bitrate\":0,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"served_by_media_api\":1},\"url\":\"https://embed-ssl.wistia.com/deliveries/ac7475d877b2d95d92baddc0c13e39168d748ca7.bin\",\"created_at\":1641490914},{\"is_enhanced\":false,\"type\":\"storyboard\",\"slug\":\"storyboard_2000x2260\",\"display_name\":\"Storyboard\",\"details\":{},\"width\":2000,\"height\":2260,\"ext\":\"jpg\",\"size\":1507001,\"bitrate\":0,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"frame_width\":200,\"frame_height\":113,\"frame_count\":200,\"av_stream_metadata\":\"null\",\"aspect_ratio\":1.7777777777777777},\"url\":\"https://embed-ssl.wistia.com/deliveries/5fb6da6f66168140e219ad1efa74134516398805.bin\",\"created_at\":1641490914},{\"is_enhanced\":false,\"type\":\"mp4_alternate",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/25x9fi7qbx.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 8089,
+      "interesting": true,
+      "preview": "{\"media\":{\"accountId\":330114,\"accountHashedId\":\"z9sr86lait\",\"accountKey\":\"wistia-production_330114\",\"analyticsHost\":\"https://distillery.wistia.net\",\"formsHost\":\"https://app.wistia.com\",\"formEventsApi\":\"/form-stream/1.0.0\",\"aspectRatio\":1.7777777777777777,\"assets\":[{\"is_enhanced\":false,\"type\":\"original\",\"slug\":\"original\",\"display_name\":\"Original File\",\"details\":{},\"width\":1920,\"height\":1080,\"size\":231068127,\"bitrate\":10631,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"served_by_media_api\":1},\"url\":\"https://embed-ssl.wistia.com/deliveries/b1111367eed7f1a02b9b2f81eb840b06.bin\",\"created_at\":1641490860},{\"is_enhanced\":false,\"type\":\"still_image\",\"slug\":\"still_image_1920x1080\",\"display_name\":\"Thumbnail Image\",\"details\":{},\"width\":1920,\"height\":1080,\"ext\":\"jpg\",\"size\":168448,\"bitrate\":0,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"served_by_media_api\":1},\"url\":\"https://embed-ssl.wistia.com/deliveries/f0b2cf871900c71926b7e7246760b785adaa30aa.bin\",\"created_at\":1641490860},{\"is_enhanced\":false,\"type\":\"storyboard\",\"slug\":\"storyboard_2000x2260\",\"display_name\":\"Storyboard\",\"details\":{},\"width\":2000,\"height\":2260,\"ext\":\"jpg\",\"size\":1013859,\"bitrate\":0,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"frame_width\":200,\"frame_height\":113,\"frame_count\":200,\"av_stream_metadata\":\"null\",\"aspect_ratio\":1.7777777777777777},\"url\":\"https://embed-ssl.wistia.com/deliveries/f8e016afff667ee781a00e4c35ee6ddecf8cec9d.bin\",\"created_at\":1641490860},{\"is_enhanced\":false,\"type\":\"mp4_alternate",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/lln1t2bql7.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 10821,
+      "interesting": true,
+      "preview": "{\"media\":{\"accountId\":330114,\"accountHashedId\":\"z9sr86lait\",\"accountKey\":\"wistia-production_330114\",\"analyticsHost\":\"https://distillery.wistia.net\",\"formsHost\":\"https://app.wistia.com\",\"formEventsApi\":\"/form-stream/1.0.0\",\"aspectRatio\":1.7777777777777777,\"assets\":[{\"is_enhanced\":false,\"type\":\"original\",\"slug\":\"original\",\"display_name\":\"Original File\",\"details\":{},\"width\":1920,\"height\":1080,\"size\":865169026,\"bitrate\":37226,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"av_stream_metadata\":\"{\\\"Video\\\":{\\\"codec\\\":\\\"h264\\\",\\\"colorPrimaries\\\":\\\"bt709\\\",\\\"colorSpace\\\":\\\"bt709\\\",\\\"colorTransfer\\\":\\\"bt709\\\",\\\"pixelFormat\\\":\\\"yuv420p\\\",\\\"rFrameRate\\\":\\\"60000/1001\\\",\\\"avgFrameRate\\\":\\\"60000/1001\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/25b7f87e89cf4bb8ffaaab3095f95a1f.bin\",\"created_at\":1691783180},{\"is_enhanced\":false,\"type\":\"iphone_video\",\"slug\":\"mp4_h264_513k\",\"display_name\":\"360p\",\"details\":{},\"container\":\"mp4\",\"codec\":\"h264\",\"width\":640,\"height\":360,\"ext\":\"mp4\",\"size\":11928994,\"bitrate\":513,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"max_bitrate\":798824,\"average_bitrate\":525659,\"early_max_bitrate\":522720,\"av_stream_metadata\":\"{\\\"Audio\\\":{\\\"Codec ID\\\":\\\"mp4a-40-2\\\",\\\"frameRate\\\":43.066,\\\"sampleRate\\\":44100},\\\"Video\\\":{\\\"Codec ID\\\":\\\"avc1\\\",\\\"frameRate\\\":59.94,\\\"frameRateMode\\\":\\\"CFR\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/26e553eaa4d0849a060a533bcd664a588e4c159f.bin\",\"created_at\":1691783180,\"segment_duration\":3,\"opt_vbitrate\":1200},{\"is_enhanc",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/n1sap35nez.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 11205,
+      "interesting": true,
+      "preview": "{\"media\":{\"accountId\":330114,\"accountHashedId\":\"z9sr86lait\",\"accountKey\":\"wistia-production_330114\",\"analyticsHost\":\"https://distillery.wistia.net\",\"formsHost\":\"https://app.wistia.com\",\"formEventsApi\":\"/form-stream/1.0.0\",\"aspectRatio\":1.7777777777777777,\"assets\":[{\"is_enhanced\":false,\"type\":\"original\",\"slug\":\"original\",\"display_name\":\"Original File\",\"details\":{},\"width\":1920,\"height\":1080,\"size\":1121686217,\"bitrate\":37248,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"av_stream_metadata\":\"{\\\"Video\\\":{\\\"codec\\\":\\\"h264\\\",\\\"colorPrimaries\\\":\\\"bt709\\\",\\\"colorSpace\\\":\\\"bt709\\\",\\\"colorTransfer\\\":\\\"bt709\\\",\\\"pixelFormat\\\":\\\"yuv420p\\\",\\\"rFrameRate\\\":\\\"60000/1001\\\",\\\"avgFrameRate\\\":\\\"60000/1001\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/2b82629f31ccb18006d51412035e2258.bin\",\"created_at\":1691783718},{\"is_enhanced\":false,\"type\":\"iphone_video\",\"slug\":\"mp4_h264_509k\",\"display_name\":\"360p\",\"details\":{},\"container\":\"mp4\",\"codec\":\"h264\",\"width\":640,\"height\":360,\"ext\":\"mp4\",\"size\":15345314,\"bitrate\":509,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"max_bitrate\":752208,\"average_bitrate\":521854,\"early_max_bitrate\":585840,\"av_stream_metadata\":\"{\\\"Audio\\\":{\\\"Codec ID\\\":\\\"mp4a-40-2\\\",\\\"frameRate\\\":43.066,\\\"sampleRate\\\":44100},\\\"Video\\\":{\\\"Codec ID\\\":\\\"avc1\\\",\\\"frameRate\\\":59.94,\\\"frameRateMode\\\":\\\"CFR\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/487c86f87422b603edee75044760a57285dbbd0d.bin\",\"created_at\":1691783718,\"segment_duration\":3,\"opt_vbitrate\":1200},{\"is_enhan",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/rcsz9yp4bb.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 11014,
+      "interesting": true,
+      "preview": "{\"media\":{\"accountId\":330114,\"accountHashedId\":\"z9sr86lait\",\"accountKey\":\"wistia-production_330114\",\"analyticsHost\":\"https://distillery.wistia.net\",\"formsHost\":\"https://app.wistia.com\",\"formEventsApi\":\"/form-stream/1.0.0\",\"aspectRatio\":1.7777777777777777,\"assets\":[{\"is_enhanced\":false,\"type\":\"original\",\"slug\":\"original\",\"display_name\":\"Original File\",\"details\":{},\"width\":1920,\"height\":1080,\"size\":1034557815,\"bitrate\":37245,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"av_stream_metadata\":\"{\\\"Video\\\":{\\\"codec\\\":\\\"h264\\\",\\\"colorPrimaries\\\":\\\"bt709\\\",\\\"colorSpace\\\":\\\"bt709\\\",\\\"colorTransfer\\\":\\\"bt709\\\",\\\"pixelFormat\\\":\\\"yuv420p\\\",\\\"rFrameRate\\\":\\\"60000/1001\\\",\\\"avgFrameRate\\\":\\\"60000/1001\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/e6171b6972730c4947254fa9e8d46ccd.bin\",\"created_at\":1691784569},{\"is_enhanced\":false,\"type\":\"iphone_video\",\"slug\":\"mp4_h264_526k\",\"display_name\":\"360p\",\"details\":{},\"container\":\"mp4\",\"codec\":\"h264\",\"width\":640,\"height\":360,\"ext\":\"mp4\",\"size\":14631401,\"bitrate\":526,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"max_bitrate\":799480,\"average_bitrate\":539451,\"early_max_bitrate\":753552,\"av_stream_metadata\":\"{\\\"Audio\\\":{\\\"Codec ID\\\":\\\"mp4a-40-2\\\",\\\"frameRate\\\":43.066,\\\"sampleRate\\\":44100},\\\"Video\\\":{\\\"Codec ID\\\":\\\"avc1\\\",\\\"frameRate\\\":59.94,\\\"frameRateMode\\\":\\\"CFR\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/134c51f2fcef400e5d4b6f146ad41b0d4b866441.bin\",\"created_at\":1691784569,\"segment_duration\":3,\"opt_vbitrate\":1200},{\"is_enhan",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/dcqzd8x1kt.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 8070,
+      "interesting": true,
+      "preview": "{\"media\":{\"accountId\":330114,\"accountHashedId\":\"z9sr86lait\",\"accountKey\":\"wistia-production_330114\",\"analyticsHost\":\"https://distillery.wistia.net\",\"formsHost\":\"https://app.wistia.com\",\"formEventsApi\":\"/form-stream/1.0.0\",\"aspectRatio\":1.7777777777777777,\"assets\":[{\"is_enhanced\":false,\"type\":\"original\",\"slug\":\"original\",\"display_name\":\"Original File\",\"details\":{},\"width\":1920,\"height\":1080,\"size\":207562119,\"bitrate\":10579,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"served_by_media_api\":1},\"url\":\"https://embed-ssl.wistia.com/deliveries/95703c2105c819b6373cba3e6395ef53.bin\",\"created_at\":1641490973},{\"is_enhanced\":false,\"type\":\"still_image\",\"slug\":\"still_image_1920x1080\",\"display_name\":\"Thumbnail Image\",\"details\":{},\"width\":1920,\"height\":1080,\"ext\":\"jpg\",\"size\":170507,\"bitrate\":0,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"served_by_media_api\":1},\"url\":\"https://embed-ssl.wistia.com/deliveries/0d227e0426857ef72edbee12dd1bfce3cb587425.bin\",\"created_at\":1641490973},{\"is_enhanced\":false,\"type\":\"storyboard\",\"slug\":\"storyboard_2000x2260\",\"display_name\":\"Storyboard\",\"details\":{},\"width\":2000,\"height\":2260,\"ext\":\"jpg\",\"size\":1019158,\"bitrate\":0,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"frame_width\":200,\"frame_height\":113,\"frame_count\":200,\"av_stream_metadata\":\"null\",\"aspect_ratio\":1.7777777777777777},\"url\":\"https://embed-ssl.wistia.com/deliveries/beed3a4bf0e92249ab4f0d1e5b18a6e5c1a2a6e1.bin\",\"created_at\":1641490973},{\"is_enhanced\":false,\"type\":\"mp4_alternate",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/captions/n1sap35nez.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 3825,
+      "interesting": true,
+      "preview": "{\"captions\":[{\"id\":\"cvt24ghfet5sqkvs\",\"bcp47LanguageTag\":\"en\",\"familyName\":\"English\",\"familyNativeName\":\"English\",\"hasCaptions\":true,\"hasVideoStream\":true,\"key\":\"wistia-production_cvt24ghfet5sqkvs\",\"mediaHashedId\":\"n1sap35nez\",\"name\":\"English\",\"nativeName\":\"English\",\"wistiaLanguageCode\":\"eng\",\"hash\":{\"lines\":[{\"start\":0.0,\"end\":47.128,\"text\":[\"To the left of the triple-lock front door in this one-bedroom, one-bath apartment is a coat closet. The front door opens to the living area, which features neutral carpeting and walls. A combination fan and light fixture hangs from the ceiling. In the left-side right corner is a sliding-glass door with vertical blinds that opens to a patio or balcony. To its left is a vertically aligned paneled window with blinds. In the back of the living area is a fireplace encased in floor-to-ceiling brick. To its left is a built-in bookcase with four shelves. To the right of the front door is the dining area. A round light fixture is embedded in the ceiling. On the right side is a recessed built-in desk with two shelves. Embedded in the lowered ceiling section above the desk area is a round light fixture.\"]},{\"start\":49.5,\"end\":103.83,\"text\":[\"To the right, across the hallway from the fireplace is the kitchen, which features stainless steel appliances, white cabinetry, gray countertops, and wood-inspired flooring. A row of three round light fixtures is embedded in the ceiling. On the right side, a coil-top stove is inset between counter segments. Ab",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/captions/lln1t2bql7.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 3400,
+      "interesting": true,
+      "preview": "{\"captions\":[{\"id\":\"v3znliog3t71eeda\",\"bcp47LanguageTag\":\"en\",\"familyName\":\"English\",\"familyNativeName\":\"English\",\"hasCaptions\":true,\"hasVideoStream\":true,\"key\":\"wistia-production_v3znliog3t71eeda\",\"mediaHashedId\":\"lln1t2bql7\",\"name\":\"English\",\"nativeName\":\"English\",\"wistiaLanguageCode\":\"eng\",\"hash\":{\"lines\":[{\"start\":0.0,\"end\":22.806,\"text\":[\"To the left of the triple-lock front door in this one-bedroom, one-bath apartment is a coat closet. Prevalent throughout the premises is neutral carpeting and light walls. Stepping into the premises, to the left is the dining area. In the right corner is a sliding-glass door with vertical blinds that opens to a patio or balcony. To its left is a vertically aligned window with blinds.\"]},{\"start\":25.63,\"end\":43.042,\"text\":[\"Stepping right from the front door leads into the dining area. A round light fixture is affixed to the ceiling. On the right side, affixed to the wall is a recessed built-in desk with a stone-inspired counter and two shelves. Embedded in the lower ceiling section above the desk area is a round light fixture.\"]},{\"start\":45.471,\"end\":96.181,\"text\":[\"Between the living and dining areas is a hallway. Embedded in the ceiling therein is a four-panel vent. A thermostat is attached to the right-side wall. In the back is situated a pantry closet. Stepping to the right leads into the kitchen, which features dark wood cabinetry, black appliances, stone-inspired countertops, and wood-inspired flooring that extends from the front",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/captions/rcsz9yp4bb.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 3675,
+      "interesting": true,
+      "preview": "{\"captions\":[{\"id\":\"zmdpjorj702f8ecb\",\"bcp47LanguageTag\":\"en\",\"familyName\":\"English\",\"familyNativeName\":\"English\",\"hasCaptions\":true,\"hasVideoStream\":true,\"key\":\"wistia-production_zmdpjorj702f8ecb\",\"mediaHashedId\":\"rcsz9yp4bb\",\"name\":\"English\",\"nativeName\":\"English\",\"wistiaLanguageCode\":\"eng\",\"hash\":{\"lines\":[{\"start\":0.0,\"end\":38.148,\"text\":[\"The triple-lock front door in this one-bedroom, one-bath apartment opens to the living area. On the left-side recessed wall is a horizontally aligned sliding-glass window with blinds. Adjacent thereto is a fireplace encased in floor-to-ceiling brick. Embedded in the wall above is a round light fixture. The living area features neutral carpeting and walls. Just past the fireplace is a 30-panel window with blinds. In the back, a sliding-glass door with vertical blinds opens to a patio or balcony. A double-vent is embedded in a lowered ceiling section. Hanging from the ceiling is a combination fan and light fixture.\"]},{\"start\":39.0,\"end\":49.321,\"text\":[\"The living area flows seamlessly into the dining area, which features a round ceiling light fixture. On the left-side partial wall is inset a vertically aligned window with blinds.\"]},{\"start\":56.372,\"end\":98.655,\"text\":[\"The dining area is adjacent to the kitchen, which features black appliances, white cabinetry, and black countertops. On the right side, a coil-top stove is inset between counter segments. Above the stove is a microwave oven tucked between the cabinets that line the walls.",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/captions/9ogcomooar.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 3101,
+      "interesting": true,
+      "preview": "{\"captions\":[{\"id\":\"uwcmnoneb8qq9x97\",\"bcp47LanguageTag\":\"en\",\"familyName\":\"English\",\"familyNativeName\":\"English\",\"hasCaptions\":true,\"hasVideoStream\":true,\"key\":\"wistia-production_uwcmnoneb8qq9x97\",\"mediaHashedId\":\"9ogcomooar\",\"name\":\"English\",\"nativeName\":\"English\",\"wistiaLanguageCode\":\"eng\",\"hash\":{\"lines\":[{\"start\":0.0,\"end\":35.302,\"text\":[\"The triple-lock front door in this one-bedroom, one-bath apartment opens to the living area, which features neutral carpeting and walls. A combination fan and light fixture hangs from the ceiling. In the left-side right corner is a sliding-glass door with vertical blinds that opens to a patio or balcony. To its left is a vertically aligned paneled window with blinds. To the left of the front door is the dining area. A round light fixture is embedded in the ceiling. On the right side is a recessed built-in desk and shelving. Embedded in the lowered ceiling section above the desk area is a round light fixture.\"]},{\"start\":39.098,\"end\":88.358,\"text\":[\"Between the living and dining areas is a hallway. Embedded in the ceiling therein is a three-panel vent. Attached to the right-side wall is a thermostat. In the back is situated a linen closet. Stepping through a cased opening on the right leads into the kitchen, which features wood cabinetry,  stainless steel appliances, white countertops, and wood-inspired flooring that extends from the front door. On the left side of the kitchen is a coil-top stove. Above the stove is a microwave oven tuck",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/n1sap35nez.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-mpegURL",
+      "len": 1757,
+      "interesting": true,
+      "preview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID=\"subtitles\",NAME=\"English\",AUTOSELECT=NO,DEFAULT=NO,FORCED=NO,LANGUAGE=\"eng\",CHARACTERISTICS=\"public.accessibility.transcribes-spoken-dialog,public.accessibility.describes-music-and-sound\",URI=\"https://fast.wistia.net/embed/captions/n1sap35nez.m3u8?language=eng\"\n\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"Original\",AUTOSELECT=YES, DEFAULT=YES\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"English\",AUTOSELECT=NO, DEFAULT=NO, CHARACTERISTICS=\"public.accessibility.describes-video\", URI=\"https://embed-cloudfront.wistia.com/deliveries/662325fec97b7d3a7bfea5e5bf6f0dc19a8d45f1.m3u8\"\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1500484,BANDWIDTH=2168712,RESOLUTION=1280x720,NAME=\"720p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/4f4845932079fe669ff096b9e5988eb89a3c6b6d.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=268854,BANDWIDTH=342816,RESOLUTION=400x224,NAME=\"224p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/a9400bf93da7a71664b10e5b2a711e4701f4a349.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=521854,BANDWIDTH=752208,RESOLUTION=640x360,NAME=\"360p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/487c86f87422b603edee75044760a57285dbbd0d.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=946861,BANDWIDTH=1395992,RESOLUTION=960x540,NAME=\"540p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/0cc927faea97b",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/lln1t2bql7.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-mpegURL",
+      "len": 1757,
+      "interesting": true,
+      "preview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID=\"subtitles\",NAME=\"English\",AUTOSELECT=NO,DEFAULT=NO,FORCED=NO,LANGUAGE=\"eng\",CHARACTERISTICS=\"public.accessibility.transcribes-spoken-dialog,public.accessibility.describes-music-and-sound\",URI=\"https://fast.wistia.net/embed/captions/lln1t2bql7.m3u8?language=eng\"\n\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"Original\",AUTOSELECT=YES, DEFAULT=YES\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"English\",AUTOSELECT=NO, DEFAULT=NO, CHARACTERISTICS=\"public.accessibility.describes-video\", URI=\"https://embed-cloudfront.wistia.com/deliveries/7899fe5e2d5e394248096dfd3bb3e91f193a4413.m3u8\"\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=947265,BANDWIDTH=1541640,RESOLUTION=960x540,NAME=\"540p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/e71d41c1671fb158299830347a1707f7afbc1a17.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=269220,BANDWIDTH=362320,RESOLUTION=400x224,NAME=\"224p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/fa4174b53b13a0986a308901ce8b764f22d17689.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=525659,BANDWIDTH=798824,RESOLUTION=640x360,NAME=\"360p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/26e553eaa4d0849a060a533bcd664a588e4c159f.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1496639,BANDWIDTH=2534040,RESOLUTION=1280x720,NAME=\"720p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/1ce21111c179f",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/dcqzd8x1kt.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-mpegURL",
+      "len": 1761,
+      "interesting": true,
+      "preview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID=\"subtitles\",NAME=\"Nederlands\",AUTOSELECT=NO,DEFAULT=NO,FORCED=NO,LANGUAGE=\"dut\",CHARACTERISTICS=\"public.accessibility.transcribes-spoken-dialog,public.accessibility.describes-music-and-sound\",URI=\"https://fast.wistia.net/embed/captions/dcqzd8x1kt.m3u8?language=dut\"\n\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"Original\",AUTOSELECT=YES, DEFAULT=YES\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"English\",AUTOSELECT=NO, DEFAULT=NO, CHARACTERISTICS=\"public.accessibility.describes-video\", URI=\"https://embed-cloudfront.wistia.com/deliveries/d50ba1604f60e2ba04785bd1ddda296e3d98e758.m3u8\"\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1768083,BANDWIDTH=2424456,RESOLUTION=1280x720,NAME=\"720p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/63170cab79364195fa8ef2893f65c4c24ddabe04.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=289587,BANDWIDTH=353704,RESOLUTION=400x224,NAME=\"224p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/314dfd551a10d2caa943bfdec0a54a6321cfc794.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=590011,BANDWIDTH=773008,RESOLUTION=640x360,NAME=\"360p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/a9ee958de5a1a61bb84fb2543f17db09aecf49d6.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1107983,BANDWIDTH=1488984,RESOLUTION=960x540,NAME=\"540p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/19a0d28b1",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/rcsz9yp4bb.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-mpegURL",
+      "len": 1757,
+      "interesting": true,
+      "preview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID=\"subtitles\",NAME=\"English\",AUTOSELECT=NO,DEFAULT=NO,FORCED=NO,LANGUAGE=\"eng\",CHARACTERISTICS=\"public.accessibility.transcribes-spoken-dialog,public.accessibility.describes-music-and-sound\",URI=\"https://fast.wistia.net/embed/captions/rcsz9yp4bb.m3u8?language=eng\"\n\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"Original\",AUTOSELECT=YES, DEFAULT=YES\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"English\",AUTOSELECT=NO, DEFAULT=NO, CHARACTERISTICS=\"public.accessibility.describes-video\", URI=\"https://embed-cloudfront.wistia.com/deliveries/5fb9b6b74b0b99fcf479659808ee4131bc843d63.m3u8\"\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1558584,BANDWIDTH=2360256,RESOLUTION=1280x720,NAME=\"720p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/b2aedf5677a32b822bcaef5602a1e5d5753dfe7f.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=273642,BANDWIDTH=350272,RESOLUTION=400x224,NAME=\"224p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/55637e52838cc909c6fbd247ed7388cf63d8f725.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=539451,BANDWIDTH=799480,RESOLUTION=640x360,NAME=\"360p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/134c51f2fcef400e5d4b6f146ad41b0d4b866441.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=983453,BANDWIDTH=1521768,RESOLUTION=960x540,NAME=\"540p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/4d5d8d5aa5f36",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/9ogcomooar.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-mpegURL",
+      "len": 1757,
+      "interesting": true,
+      "preview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID=\"subtitles\",NAME=\"English\",AUTOSELECT=NO,DEFAULT=NO,FORCED=NO,LANGUAGE=\"eng\",CHARACTERISTICS=\"public.accessibility.transcribes-spoken-dialog,public.accessibility.describes-music-and-sound\",URI=\"https://fast.wistia.net/embed/captions/9ogcomooar.m3u8?language=eng\"\n\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"Original\",AUTOSELECT=YES, DEFAULT=YES\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"English\",AUTOSELECT=NO, DEFAULT=NO, CHARACTERISTICS=\"public.accessibility.describes-video\", URI=\"https://embed-cloudfront.wistia.com/deliveries/dcfade866465987b608c65d0e9a808610951a8a8.m3u8\"\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1439888,BANDWIDTH=2132800,RESOLUTION=1280x720,NAME=\"720p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/b49d98bd945c0679b4cf42e5345ad349c1d60641.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=262016,BANDWIDTH=316840,RESOLUTION=400x224,NAME=\"224p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/c8a683b09ceb6b19ec180bdf547a3f524faef874.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=501675,BANDWIDTH=678768,RESOLUTION=640x360,NAME=\"360p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/41deb840c4086943e5ba65b42e24b8280adcaa26.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=906537,BANDWIDTH=1313944,RESOLUTION=960x540,NAME=\"540p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/f87409418f827",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/nqshqwz035.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-mpegURL",
+      "len": 1762,
+      "interesting": true,
+      "preview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID=\"subtitles\",NAME=\"Nederlands\",AUTOSELECT=NO,DEFAULT=NO,FORCED=NO,LANGUAGE=\"dut\",CHARACTERISTICS=\"public.accessibility.transcribes-spoken-dialog,public.accessibility.describes-music-and-sound\",URI=\"https://fast.wistia.net/embed/captions/nqshqwz035.m3u8?language=dut\"\n\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"Original\",AUTOSELECT=YES, DEFAULT=YES\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"English\",AUTOSELECT=NO, DEFAULT=NO, CHARACTERISTICS=\"public.accessibility.describes-video\", URI=\"https://embed-cloudfront.wistia.com/deliveries/941851a75fb3c5fa1270b19e529a623ac08ab2e5.m3u8\"\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1414205,BANDWIDTH=2021416,RESOLUTION=960x540,NAME=\"540p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/b031bf1743a74149e9e514867f8d60229472d80b.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=368863,BANDWIDTH=459032,RESOLUTION=400x224,NAME=\"224p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/f473811103c3fc4fc55ba80bebaf2f43f973eee8.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=771911,BANDWIDTH=1069080,RESOLUTION=640x360,NAME=\"360p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/541ead55b1bdf7e6ce353550cef72dcbe50ed440.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=2193656,BANDWIDTH=3161768,RESOLUTION=1280x720,NAME=\"720p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/b5cdea8a",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/25x9fi7qbx.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-mpegURL",
+      "len": 1761,
+      "interesting": true,
+      "preview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID=\"subtitles\",NAME=\"українська\",AUTOSELECT=NO,DEFAULT=NO,FORCED=NO,LANGUAGE=\"ukr\",CHARACTERISTICS=\"public.accessibility.transcribes-spoken-dialog,public.accessibility.describes-music-and-sound\",URI=\"https://fast.wistia.net/embed/captions/25x9fi7qbx.m3u8?language=ukr\"\n\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"Original\",AUTOSELECT=YES, DEFAULT=YES\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"English\",AUTOSELECT=NO, DEFAULT=NO, CHARACTERISTICS=\"public.accessibility.describes-video\", URI=\"https://embed-cloudfront.wistia.com/deliveries/11d5d9efa481d5004eed3d92d81c0e1bd3e9ed1a.m3u8\"\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1182364,BANDWIDTH=1935224,RESOLUTION=960x540,NAME=\"540p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/7c91c26073a52ba346db258128bb917ef964eff3.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=294191,BANDWIDTH=374496,RESOLUTION=400x224,NAME=\"224p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/a1be8871f3c1be73be9b61b720e358e7454f83ed.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=620569,BANDWIDTH=953616,RESOLUTION=640x360,NAME=\"360p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/73048f85b7af341a4b5a8abe05fcdcd364708bb3.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1865693,BANDWIDTH=3090752,RESOLUTION=1280x720,NAME=\"720p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/1ddc3b765",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/community/f6811ea9b7bbaa89",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 19124,
+      "interesting": true,
+      "preview": "{\"property\": {\"assigned_manager_id\": null, \"created_time\": \"2020-05-26T15:50:22.689257+00:00\", \"data\": {\"affordableHousing\": {\"programs\": [{\"available\": false, \"name\": \"Affordable house 1\"}, {\"available\": false, \"name\": \"Affordable house 2\"}]}, \"amenities\": {\"additional\": [{\"available\": false, \"name\": \"Hardwood floor\"}, {\"available\": false, \"name\": \"Tile floor\"}, {\"available\": true, \"name\": \"Granite countertop\"}, {\"available\": true, \"name\": \"Fireplace\"}, {\"available\": true, \"name\": \"Vaulted ceiling\"}, {\"available\": false, \"name\": \"Jacuzzi\"}, {\"available\": false, \"name\": \"Sauna\"}, {\"available\": false, \"name\": \"Hot tub / Spa\"}, {\"available\": false, \"name\": \"Skylights\"}, {\"available\": false, \"name\": \"Non-Smoking Property\"}], \"exterior\": [{\"available\": false, \"name\": \"Private pool\"}, {\"available\": true, \"name\": \"Balcony/patio\"}, {\"available\": false, \"name\": \"Deck\"}, {\"available\": false, \"name\": \"Yard\"}, {\"available\": false, \"name\": \"Yard-Fenced\"}, {\"available\": false, \"name\": \"Pond\"}, {\"available\": false, \"name\": \"Lake\"}, {\"available\": false, \"name\": \"Porch\"}, {\"available\": false, \"name\": \"Garden\"}, {\"available\": false, \"name\": \"Sprinkler system\"}, {\"available\": false, \"name\": \"Greenhouse\"}], \"heatingAndCooling\": [{\"available\": false, \"name\": \"Heat: forced air\"}, {\"available\": false, \"name\": \"Central AC\"}, {\"available\": true, \"name\": \"Air conditioning\"}, {\"available\": true, \"name\": \"Ceiling fans\"}, {\"available\": false, \"name\": \"Double pane / Storm windows\"}], \"recreation\": [{\"ava",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/profile?code=w&domain=&refresh=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 461,
+      "interesting": true,
+      "preview": "{\"profile\": {\"id\": 1197640372, \"token\": \"8e5338d0-d4e8-45c9-8a2b-0665ba61d555\", \"property\": \"2008743\", \"application\": \"46c3e56a\", \"type\": \"prospect\", \"type_id\": null, \"renter_id\": null, \"stream_id\": null, \"knock_access_token\": null, \"knock_prospect_id\": null, \"entered_name\": null, \"first_name\": null, \"last_name\": null, \"email\": null, \"phone\": null, \"target_move_date\": null, \"is_texted\": false, \"is_takeover\": false, \"takeover_time\": null, \"meta_data\": null}}",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/2008743/phone-relays",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 28725,
+      "interesting": true,
+      "preview": "{\"phone_relays\": [{\"id\": 89066, \"number\": \"+15125758885\", \"source\": {\"code\": \"vprog\", \"created_time\": \"2018-02-16T23:59:43.838040+00:00\", \"default_attribute\": \"Other\", \"default_parent_source_id\": null, \"domain\": null, \"id\": 311, \"is_default\": false, \"is_deleted\": false, \"modified_time\": \"2019-04-03T02:34:21.237514+00:00\", \"name\": \"Voucher Program\", \"source_lookup\": \"voucher_program\"}, \"templates\": {\"greeting_url\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-prerecorded-voice-templates/default-greeting.wav\", \"greeting_url_applicant\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-prerecorded-voice-templates/applicant-greeting.wav\", \"greeting_url_resident\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-prerecorded-voice-templates/resident-greeting.wav\", \"greeting_url_sms_opted_in\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-prerecorded-voice-templates/default-greeting-sms-opted-in.wav\"}, \"templates_id\": null}, {\"id\": 480227, \"number\": \"+17372149192\", \"source\": {\"code\": \"psocl\", \"created_time\": \"2022-02-05T01:24:02.667324+00:00\", \"default_attribute\": \"Other\", \"default_parent_source_id\": null, \"domain\": null, \"id\": 1798, \"is_default\": false, \"is_deleted\": false, \"modified_time\": null, \"name\": \"Paid Social\", \"source_lookup\": \"paid_social\"}, \"templates\": {\"greeting_url\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-prerecorded-voice-templates/default-greeting.wav\", \"greeting_url_applicant\": \"h",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/event",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 392,
+      "interesting": true,
+      "preview": "{\"event\": {\"url\": \"https://www.preserveatwellsbranch.com/floorplans\", \"profile_id\": 1197640372, \"id\": -331402246, \"description\": \"User viewed website\", \"utm_source\": null, \"name\": \"Page Viewed\", \"referrer\": \"\", \"metadata\": {\"browser\": {\"name\": \"Chrome\", \"version\": \"126.0.0.0\"}, \"os\": {\"name\": \"Mac OS\", \"version\": \"10.15.7\"}, \"device\": {\"type\": null, \"vendor\": null, \"model\": \"Macintosh\"}}}}",
+      "postData": "{\"marketing_source\":\"w\",\"referrer\":\"\",\"url\":\"https://www.preserveatwellsbranch.com/floorplans\",\"event_name\":\"Page Viewed\",\"event_description\":\"User viewed website\",\"metadata\":{\"browser\":{\"name\":\"Chrome\",\"version\":\"126.0.0.0\"},\"os\":{\"name\":\"Mac OS\",\"version\":\"10.15.7\"},\"device\":{\"type\":null,\"vendor\":null,\"model\":\"Macintosh\"}}}"
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/2008743",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 18943,
+      "interesting": true,
+      "preview": "{\"property\": {\"assigned_manager_id\": null, \"created_time\": \"2020-05-26T15:50:22.689257+00:00\", \"data\": {\"affordableHousing\": {\"programs\": [{\"available\": false, \"name\": \"Affordable house 1\"}, {\"available\": false, \"name\": \"Affordable house 2\"}]}, \"amenities\": {\"additional\": [{\"available\": false, \"name\": \"Hardwood floor\"}, {\"available\": false, \"name\": \"Tile floor\"}, {\"available\": true, \"name\": \"Granite countertop\"}, {\"available\": true, \"name\": \"Fireplace\"}, {\"available\": true, \"name\": \"Vaulted ceiling\"}, {\"available\": false, \"name\": \"Jacuzzi\"}, {\"available\": false, \"name\": \"Sauna\"}, {\"available\": false, \"name\": \"Hot tub / Spa\"}, {\"available\": false, \"name\": \"Skylights\"}, {\"available\": false, \"name\": \"Non-Smoking Property\"}], \"exterior\": [{\"available\": false, \"name\": \"Private pool\"}, {\"available\": true, \"name\": \"Balcony/patio\"}, {\"available\": false, \"name\": \"Deck\"}, {\"available\": false, \"name\": \"Yard\"}, {\"available\": false, \"name\": \"Yard-Fenced\"}, {\"available\": false, \"name\": \"Pond\"}, {\"available\": false, \"name\": \"Lake\"}, {\"available\": false, \"name\": \"Porch\"}, {\"available\": false, \"name\": \"Garden\"}, {\"available\": false, \"name\": \"Sprinkler system\"}, {\"available\": false, \"name\": \"Greenhouse\"}], \"heatingAndCooling\": [{\"available\": false, \"name\": \"Heat: forced air\"}, {\"available\": false, \"name\": \"Central AC\"}, {\"available\": true, \"name\": \"Air conditioning\"}, {\"available\": true, \"name\": \"Ceiling fans\"}, {\"available\": false, \"name\": \"Double pane / Storm windows\"}], \"recreation\": [{\"ava",
+      "postData": null
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/6529b3ffc8369f12849cb883/contexts/eyJrZXkiOiJsZWFzaW5nLXRlYW0tNzYxOSIsInByb3BlcnR5IjoyMDA4NzQzLCJraW5kIjoidXNlciJ9",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 34677,
+      "interesting": true,
+      "preview": "{\"Admin_AI_agents\":{\"flagVersion\":5,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1153},\"Renter_AI_Test_Temp\":{\"flagVersion\":7,\"trackEvents\":false,\"value\":{\"properties\":[\"ALL PROPERTIES\"]},\"variation\":0,\"version\":1153},\"accordion-guestcard\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1153},\"active-building-resident-receive-messages\":{\"flagVersion\":7,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1153},\"activity-report-ana\":{\"flagVersion\":5,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1153},\"admin-a2p-campaign-registration-removal\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1153},\"admin-access-page-enhancement\":{\"flagVersion\":8,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1153},\"admin-affordable-leasing\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1153},\"admin-ai-email-trigger\":{\"flagVersion\":5,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1153},\"admin-ai-templates\":{\"flagVersion\":2,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1153},\"admin-assigned-manager\":{\"flagVersion\":3,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1153},\"admin-batch-source-cost\":{\"flagVersion\":2,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1153},\"admin-books-mapping\":{\"flagVersion\":3,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1153},\"admin-brand-content-enhancements\":{\"flagVersion\":5,\"trackEvents\":false,\"value",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/2008743/units",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 45689,
+      "interesting": true,
+      "preview": "{\"units_data\": {\"buildings\": [{\"createdAt\": \"2024-06-26T17:11:44.300\", \"deletedAt\": null, \"id\": \"1581c988-bee8-4131-9918-5c630f47137b\", \"integrationId\": \"ddf486ec-55e3-4f4b-bd18-67e3475d2b64\", \"modifiedAt\": \"2024-06-26T17:11:44.300\", \"name\": \"4\"}, {\"createdAt\": \"2024-06-26T17:11:44.113\", \"deletedAt\": null, \"id\": \"385d696f-81b7-4975-a971-3daa3f59690a\", \"integrationId\": \"ddf486ec-55e3-4f4b-bd18-67e3475d2b64\", \"modifiedAt\": \"2024-06-26T17:11:44.112\", \"name\": \"1\"}, {\"createdAt\": \"2024-06-26T17:11:44.715\", \"deletedAt\": null, \"id\": \"224cc59b-c877-44ef-adc5-d73d8aaa21e2\", \"integrationId\": \"ddf486ec-55e3-4f4b-bd18-67e3475d2b64\", \"modifiedAt\": \"2024-06-26T17:11:44.715\", \"name\": \"12\"}, {\"createdAt\": \"2024-06-26T17:11:44.290\", \"deletedAt\": null, \"id\": \"cf13c847-7f9a-447a-82fc-b20712b57744\", \"integrationId\": \"ddf486ec-55e3-4f4b-bd18-67e3475d2b64\", \"modifiedAt\": \"2024-06-26T17:11:44.290\", \"name\": \"5\"}, {\"createdAt\": \"2024-06-26T17:11:44.493\", \"deletedAt\": null, \"id\": \"8dd84672-441f-46e6-99a6-4c2374852c5f\", \"integrationId\": \"ddf486ec-55e3-4f4b-bd18-67e3475d2b64\", \"modifiedAt\": \"2024-06-26T17:11:44.492\", \"name\": \"8\"}, {\"createdAt\": \"2024-06-26T17:11:44.158\", \"deletedAt\": null, \"id\": \"8807b0b5-75f9-48ce-897c-3c6cbc88821d\", \"integrationId\": \"ddf486ec-55e3-4f4b-bd18-67e3475d2b64\", \"modifiedAt\": \"2024-06-26T17:11:44.157\", \"name\": \"2\"}, {\"createdAt\": \"2024-06-26T17:11:44.208\", \"deletedAt\": null, \"id\": \"353143f2-c9eb-4e0d-8f26-33c9087a3960\", \"integrationId\": \"ddf486ec-55e3-4f4b-bd18-67e3475d2b64\"",
+      "postData": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YP8W5HK6L6&gtm=45je6761v9224430763z89224423699za20gzb9224423699zd9224423699&_p=1783463844820&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AgAAAAAC&are=1&cid=532514582.1783463845&frm=0&pscdl=noapi&rcb=18&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~118012007~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783463845&sct=1&seg=0&dl=https%3A%2F%2Fwww.preserveatwellsbranch.com%2Ffloorplans&dt=Floor%20Plans%20%7C%20Preserve%20at%20Wells%20Branch%20Apartments&en=page_view&_fv=1&_ss=1&tfd=1970",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-6N89JKNN1Q&gtm=45je6761v9102030356za200zb9224423699zd9224423699&_p=1783463844820&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAAC&_prs=gs&are=1&cid=532514582.1783463845&frm=0&pscdl=noapi&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~118012009~118395333~119027224~119576881~119576885~119576891~119576895&sid=1783463845&sct=1&seg=0&dl=https%3A%2F%2Fwww.preserveatwellsbranch.com%2Ffloorplans&dt=Floor%20Plans%20%7C%20Preserve%20at%20Wells%20Branch%20Apartments&en=page_view&_fv=1&_nsi=1&_ss=1&_c=1&_ee=1&tfd=1804",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YP8W5HK6L6&gtm=45je6761v9224430763za20gzb9224423699zd9224423699&_p=1783463844820&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAgAAAQC&_prs=gs&are=1&cid=532514582.1783463845&frm=0&pscdl=noapi&rcb=18&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=2&tag_exp=115616986~115938465~115938469~118012007~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783463845&sct=1&seg=0&dl=https%3A%2F%2Fwww.preserveatwellsbranch.com%2Ffloorplans&dt=Floor%20Plans%20%7C%20Preserve%20at%20Wells%20Branch%20Apartments&en=im_3_minutes_session&_c=1&_et=1&tfd=1972",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YP8W5HK6L6&gtm=45je6761v9224430763za20gzb9224423699zd9224423699&_p=1783463844820&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAgAAAQC&_prs=gs&are=1&cid=532514582.1783463845&frm=0&pscdl=noapi&rcb=18&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=3&tag_exp=115616986~115938465~115938469~118012007~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783463845&sct=1&seg=0&dl=https%3A%2F%2Fwww.preserveatwellsbranch.com%2Ffloorplans&dt=Floor%20Plans%20%7C%20Preserve%20at%20Wells%20Branch%20Apartments&en=im_3_pages_session&_c=1&tfd=1973",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/applications?public_key=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 335,
+      "interesting": false
+    },
+    {
+      "url": "https://distillery.wistia.com/x",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://distillery.wistia.com/x",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://distillery.wistia.com/x",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://distillery.wistia.com/x",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://distillery.wistia.com/x",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://distillery.wistia.com/x",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://distillery.wistia.com/x",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/6529b3ffc8369f12849cb883",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://events.launchdarkly.com/events/diagnostic/6529b3ffc8369f12849cb883",
+      "method": "POST",
+      "status": 202,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://events.launchdarkly.com/events/bulk/6529b3ffc8369f12849cb883",
+      "method": "POST",
+      "status": 202,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans#",
+      "text": "Floorplans"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans",
+      "text": "All Floorplans"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans/one-bedroom",
+      "text": "1 Bedroom\n                                            \n\tNext"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans/one-bedroom/one-bed-one-bath-a",
+      "text": "One Bed, One Bath A"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans/one-bedroom/one-bed-one-bath-b",
+      "text": "One Bed, One Bath B"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans/one-bedroom/one-bed-one-bath-c",
+      "text": "One Bed, One Bath C"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans/one-bedroom/one-bed-one-bath-d",
+      "text": "One Bed, One Bath D"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans/one-bedroom/one-bed-one-bath-e",
+      "text": "One Bed, One Bath E"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans/two-bedroom",
+      "text": "2 Bedroom\n                                            \n\tNext"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans/two-bedroom/two-bed-one-bath-f",
+      "text": "Two Bed, One Bath F"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans/two-bedroom/two-bed-two-bath-g",
+      "text": "Two Bed, Two Bath G"
+    },
+    {
+      "href": "https://amp.myresman.com/Portal/Applicants/Availability?a=1956&p=ae31a6e2-ea18-47d2-b82b-6abc92b9e3ed",
+      "text": "Apply Here"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans#floorplanListContainer",
+      "text": "View All Floorplans"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans#email-popup",
+      "text": "Email Community"
+    },
+    {
+      "href": "https://www.preserveatwellsbranch.com/floorplans?v_m=true",
+      "text": "Mobile Version"
+    }
+  ],
+  "title": "Floor Plans | Preserve at Wells Branch Apartments",
+  "error": null,
+  "html_len": 1136390
+}

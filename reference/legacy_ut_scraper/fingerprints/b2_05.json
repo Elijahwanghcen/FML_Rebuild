@@ -1,0 +1,237 @@
+{
+  "src_id": "b2_05",
+  "url": "https://housing.offcampus.utexas.edu/city/austin-tx/listing/west-campus-elloras-114561",
+  "final_url": "https://housing.offcampus.utexas.edu/city/austin-tx/listing/west-campus-elloras-114561",
+  "platforms": {
+    "entrata": 1,
+    "rentcafe": 1,
+    "appfolio": 1
+  },
+  "network": [
+    {
+      "url": "https://housing.offcampus.utexas.edu/assets/js/components/campus/GuidePopup.vue?v=2220",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/octet-stream",
+      "len": 10448,
+      "interesting": true,
+      "preview": "<template>\n    <div class=\"guidePopupView\">\n        <b-modal v-if=\"schoolGuide && schoolGuide.school_guide_title != '' && schoolGuide.school_guide_title != null\" id=\"guidePopup\" ref=\"guideView\" hide-footer size=\"xl\" \n        :title=\"schoolGuide.school_guide_title\">\n            <div class=\"campusGuideBanner\" v-if=\"schoolGuide.school_header_image != '' && schoolGuide.school_header_image != null\">\n                <img :src=\"$parent.s3_url+'guide-images/'+schoolGuide.school_header_image\" \n                :alt=\"schoolGuide.school_header_image_alt ?? schoolGuide.school_guide_title\">\n                <div class=\"bannerGuideCaption\">\n                    <h2>{{schoolGuide.school_guide_title}}</h2>\n                    <p>{{schoolGuide.school_guide_description}} </p>\n                </div>\n            </div>\n            <b-container>\n                <b-row>\n                    <b-tabs content-class=\"mt-3\">\n                        <b-tab :title=\"$parent.school_Id == '3' ? 'Renting on the Eastside' : 'Renting at '+campus?.title\" active>\n                            <b-col>\n                                <div v-if=\"schoolGuide.school_apartment_houses_for_rent\" v-html=\"schoolGuide.school_apartment_houses_for_rent\"></div>\n                                <div v-else v-html=\"campusGuide?.rent\"></div>\n                            </b-col>\n                            <hr>\n                            <b-col>\n                                <div class=\"my-5\" v-if=\"neighborhoods.length\">\n            ",
+      "postData": null
+    },
+    {
+      "url": "https://housing.offcampus.utexas.edu/assets/js/components/campus/DetailPage.vue?v=53182",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/octet-stream",
+      "len": 209616,
+      "interesting": true,
+      "preview": "<template>\n    <div :class=\"{ 'detail-page--lead-conversion-mobile-cta': isF2LeadCtasFormEnabled }\">\n        <div :class=\"[ this.$parent.inactive ? 'unavailbaleSec detail-slider' : 'detail-slider' ]\">\n            <detail-top-overlay\n                v-if=\"isTmlpWorkEnabled\"\n                preset=\"campus\"\n                mode=\"desktop\"></detail-top-overlay>\n            <div v-else class=\"campusDetailPanelSec d-none d-md-block\">\n                <div class=\"container\">\n                    <div class=\"row\">\n                        <div class=\"col-md-12 col-lg-4 headingCampus-detailSec\">\n                            <h1 v-html=\"this.$parent.listingData.title == '' ? this.$parent.listingData.street_address_short : this.$parent.listingData.title\"></h1>\n                            <span class=\"sub-heading\" v-html=\"this.$parent.listingData.address\"></span>\n                        </div>\n                        <div class=\"col-md-12 col-lg-8 priceDetailSec d-sm-none d-lg-block\">\n                            <h2>\n                                <span>Price:</span>\n                                {{ getDisplayedPriceText() }}\n                            </h2>\n                            <ul class=\"nav nav-tabs justify-content-end\">\n                                <li class=\"nav-item\" v-if=\"$parent.listingData.show_mojo_popup_id != '' && $parent.listingData.show_mojo_popup_id == '99e1078031'\">\n                                    <a class=\"btn btn-outline-white br-0 btn-icon\"\n               ",
+      "postData": null
+    },
+    {
+      "url": "https://housing.offcampus.utexas.edu/assets/js/components/campus/Header.vue?qry=248034",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/octet-stream",
+      "len": 75190,
+      "interesting": true,
+      "preview": "<template>\n    <header :class=\"{ 'campus-mobile-listing-sticky-header': isCampusMobileListingStickyHeader }\">\n        <strong class=\"header-off-campus d-block d-lg-none\">{{ this.$parent.off_campus_marketplace }}</strong>\n        <div class=\"header_main_listing\">\n            <b-navbar toggleable=\"lg\" type=\"light\">\n                <div class=\"brand-side\" :class=\"customClasses\">\n                    <!-- <a href=\"#Skip\" class=\"screen-reader-text\" >skip to main content</a> -->\n                    <div class=\"left\">\n                        <div class=\"unit-sig-48 reverse\" v-if=\"$parent.school_Id == '35'\">\n                            <p class=\"logo\"><a href=\"http://missouri.edu\" aria-label=\"University of Missouri (opens in a new tab)\" target=\"_blank\">University of Missouri</a>\n                            </p>\n                            <div class=\"unit\"><a href=\"/\">Off-Campus Student Services</a></div>\n                            <div class=\"wordmark\">\n                                <a href=\"http://missouri.edu\" aria-label=\"University of Missouri (opens in a new tab)\" target=\"_blank\">University of Missouri</a></div>\n                        </div>\n                        <b-navbar-brand href=\"https://contemporary.gmu.edu/\" aria-label=\"contemporary (opens in a new tab)\" target=\"_blank\" v-else-if=\"$parent.school_Id == '193'\">\n                            <img :src=\"this.$parent.logo\" width=\"180\" height=\"53\" class=\"main-logo\" :alt=\"this.$parent.school_title\">\n                        </",
+      "postData": null
+    },
+    {
+      "url": "https://orion.bendingspoons.com/v3/identity/settings",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 969,
+      "interesting": true,
+      "preview": "{\"settings\":{\"is_spooner_device\":false,\"embed_player_segmentation_config\":{\"videoDuration\":\"all\",\"viewportSizePercent\":\"all\",\"ownerAccountIds\":\"all\",\"ownerAccountTypes\":\"all\",\"viewerAccountTypes\":\"all\",\"backgroundMode\":\"disabled\",\"isLive\":\"all\",\"autoPlay\":\"all\",\"controls\":\"all\",\"deviceType\":\"all\"},\"embed_player_fake_door_speed\":false,\"embed_player_fake_door_cc\":false,\"embed_player_fake_door_transcript\":false,\"embed_player_fake_door_resolution\":false,\"embed_player_fake_door_ai_translation\":false,\"embed_player_fake_door_checkout_trial_enabled\":true,\"embed_player_playback_paywall\":\"none\",\"embed_share_modal_gate\":false,\"embed_share_modal_toast\":false,\"embed_player_fake_door_ai_credits\":\"none\",\"embed_share_modal_segmented\":false,\"player_heartbeat_cadence_policy\":{\"rapidSeekThresholdMs\":0,\"cadenceLadder\":[{\"maxDurationSec\":null,\"ramp\":[10]}]}},\"settings_hash\":\"598ff615998dff65a59a6ded6a3cf446\",\"default_settings_url\":null,\"overrides_url\":null,\"segmentations\":{}}",
+      "postData": "{\"is_logged_in\":false,\"local_storage_id\":\"b2739bbb-35b8-4be2-826a-bbec1c94d923\",\"device_type\":\"desktop\",\"vimeo_user_id\":null,\"vuid\":null,\"client_environment\":\"production\",\"team_owner_id\":null,\"actor_id\":null,\"tier\":\"none\",\"bsp_id\":\"vimeo_player\"}"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&ae=g&auid=161089540.1783463722&dt=West%20Campus%20Elloras%20%7C%20Austin%20TX%20Apartments%20For%20Rent&en=page_view&dl=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&scrsrc=www.googletagmanager.com&rnd=2067007285.1783463722&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v833381872za200zd833381872xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938468~118131809~118826209~119027224~119793973&apve=1&apvf=f&apvc=1&tft=1783463722136&tfd=1990&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=161089540.1783463722&gtm=45He6761v833381872za200zd833381872xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-5N9L4L7BQH&gtm=45je6761v9105583930z8833381872za20gzb833381872zd833381872&_p=1783463721433&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&are=1&cid=1840486517.1783463722&frm=0&pscdl=noapi&rcb=12&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118395333~118897920~118897930~119027224~119576881~119576885~119576891~119576895&sid=1783463722&sct=1&seg=0&dl=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&dt=West%20Campus%20Elloras%20%7C%20Austin%20TX%20Apartments%20For%20Rent&_tu=CA&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2126",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=176416653&t=pageview&_s=1&dl=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&ul=en-us&dt=West%20Campus%20Elloras%20%7C%20Austin%20TX%20Apartments%20For%20Rent&sr=1440x900&vp=1440x900&_u=YADAAEABAAAAACAAI~&jid=920385598&gjid=403556648&cid=1840486517.1783463722&tid=UA-41361452-47&_gid=2106014786.1783463722&_r=1&_slc=1&gtm=45He6761n81WB7HTV3v833381872za200zd833381872&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938468~118131809~118826209~119027224~119793973&z=1291181227",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/980165551/?random=1783463722300&cv=11&fst=1783463722300&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761v9173545124z89237612469za20gzb9237612469zd9237612469xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~118131809~118826209~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&rcb=6&frm=0&tiba=West%20Campus%20Elloras%20%7C%20Austin%20TX%20Apartments%20For%20Rent&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=161089540.1783463722&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/980165551/?random=1783463722310&cv=11&fst=1783463722310&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761v9173545124z8833381872za20gzb9237612469zd9237612469xea&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~118131809~118826209~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&rcb=6&frm=0&tiba=West%20Campus%20Elloras%20%7C%20Austin%20TX%20Apartments%20For%20Rent&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=161089540.1783463722&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&auid=161089540.1783463722&dt=West%20Campus%20Elloras%20%7C%20Austin%20TX%20Apartments%20For%20Rent&en=page_view&dl=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&scrsrc=www.googletagmanager.com&rnd=2067007285.1783463722&navt=n&npa=0&_tu=CA&gtm=45be6761v9173545124z89237612469za20gzb9237612469zd9237612469xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~118131809~118826209~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-980165551&tid=AW-980165551&tft=1783463722312&tfd=2165&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&ae=g&auid=161089540.1783463722&dt=West%20Campus%20Elloras%20%7C%20Austin%20TX%20Apartments%20For%20Rent&dl=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&scrsrc=www.googletagmanager.com&rnd=2067007285.1783463722&navt=n&npa=0&_tu=CA&gtm=45be6761v9173545124z8833381872za20gzb9237612469zd9237612469xea&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~118131809~118826209~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-980165551&tid=AW-980165551&tft=1783463722313&tfd=2166&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-05378T06PK&gtm=45je6761v9252600783z89237612469za20gzb9237612469zd9237612469&_p=1783463721433&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&are=1&cid=1840486517.1783463722&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118395335~118826210~119027224~119576881~119576885~119576891~119576895&sid=1783463722&sct=1&seg=0&dl=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&dt=West%20Campus%20Elloras%20%7C%20Austin%20TX%20Apartments%20For%20Rent&_tu=CA&en=page_view&_fv=1&_ss=1&ep.gtm_id=GTM-TJJNNGZR&ep.gtm_version=15&ep.allowLinker=true&tfd=2201",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-4CXF5WMT35&gtm=45je6761v9252600783z89237612469za20gzb9237612469zd9237612469&_p=1783463721433&_gaz=1&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&ecid=764762147&_eu=AAAAAGAC&are=1&cid=1840486517.1783463722&frm=0&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938468~118395335~118826210~119027224~119576881~119576885~119576891~119576895&sid=1783463722&sct=1&seg=0&dl=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&dt=West%20Campus%20Elloras%20%7C%20Austin%20TX%20Apartments%20For%20Rent&_tu=CA&en=page_view&_fv=1&_ss=1&ep.gtm_id=GTM-TJJNNGZR&ep.gtm_version=15&ep.allowLinker=true&tfd=2197",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-5N9L4L7BQH&gtm=45je6761v9252600783z89237612469za20gzb9237612469zd9237612469&_p=1783463721433&_gaz=1&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&ecid=764762147&_eu=AAAAAGAC&are=1&cid=1840486517.1783463722&frm=0&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot%29A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466%7E115938468%7E118395335%7E118826210%7E119027224%7E119576881%7E119576885%7E119576891%7E119576895&sid=1783463722&sct=1&seg=0&dl=https%3A%2F%2Fhousing.offcampus.utexas.edu%2Fcity%2Faustin-tx%2Flisting%2Fwest-campus-elloras-114561&dt=West+Campus+Elloras+%7C+Austin+TX+Apartments+For+Rent&_tu=CA&en=page_view&_fv=1&_ss=1&ep.gtm_id=GTM-TJJNNGZR&ep.gtm_version=15&ep.allowLinker=true&tfd=2197",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://hello.showmojo.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.7705251338004057:1783461921:kVR86tFZydmx9SFP0QQaiZDMujE90V-SxWy-fw1_IeA/a17a526959a9f08c",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1783467323~acl=%2F87f0626f-2337-440d-b47e-027a782ac9d0%2Fpsid%3D4baa595d01fc0569826d6330b41e21117a39c93a1783463723%2F%2A~hmac=64be6a4694d875ceb2995311411836da61d27561d9a250e6e02f3e453dc1a5d9/87f0626f-2337-440d-b47e-027a782ac9d0/psid=4baa595d01fc0569826d6330b41e21117a39c93a1783463723/v2/playlist/av/primary/prot/cXNyPTE/playlist.json?omit=av1-hevc&pathsig=8c953e4f~U2RppxsRRvD4_5U3UfzMua3jMhaI2f8AVkS5o85mYV8&qsr=1&r=dXM%3D&rh=2LpsCD",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1783467323~acl=%2F87f0626f-2337-440d-b47e-027a782ac9d0%2Fpsid%3D4baa595d01fc0569826d6330b41e21117a39c93a1783463723%2F%2A~hmac=64be6a4694d875ceb2995311411836da61d27561d9a250e6e02f3e453dc1a5d9/87f0626f-2337-440d-b47e-027a782ac9d0/psid=4baa595d01fc0569826d6330b41e21117a39c93a1783463723/v2/range/prot/cmFuZ2U9ODQyLTY2MTIw/avf/8bf90468-f02e-49d4-8a43-17115b7b73f8.mp4?pathsig=8c953e4f~WGMoU8HUWvSrAMISTym6ofI9KF2PUz6ONuxcPFby3Lw&r=dXM%3D&range=842-66120",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/mp4",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1783467323~acl=%2F87f0626f-2337-440d-b47e-027a782ac9d0%2Fpsid%3D4baa595d01fc0569826d6330b41e21117a39c93a1783463723%2F%2A~hmac=64be6a4694d875ceb2995311411836da61d27561d9a250e6e02f3e453dc1a5d9/87f0626f-2337-440d-b47e-027a782ac9d0/psid=4baa595d01fc0569826d6330b41e21117a39c93a1783463723/v2/range/prot/cmFuZ2U9OTU3LTE4NzM3Njc/avf/4c1d149a-3722-42bc-aef4-79d26ebaa995.mp4?pathsig=8c953e4f~5gfW__2hFtI9uQJ0sijhGyPecimrYMIv61Zbilht-bQ&r=dXMtZWFzdDE%3D&range=957-1873767",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/mp4",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1783467323~acl=%2F87f0626f-2337-440d-b47e-027a782ac9d0%2Fpsid%3D4baa595d01fc0569826d6330b41e21117a39c93a1783463723%2F%2A~hmac=64be6a4694d875ceb2995311411836da61d27561d9a250e6e02f3e453dc1a5d9/87f0626f-2337-440d-b47e-027a782ac9d0/psid=4baa595d01fc0569826d6330b41e21117a39c93a1783463723/v2/range/prot/cmFuZ2U9NjYxMjEtMTQyMDE3/avf/8bf90468-f02e-49d4-8a43-17115b7b73f8.mp4?pathsig=8c953e4f~XiYOBcx7Z43DxUu0IVhwvf4rXXEWoTIDSqjSEh9jzbE&r=dXM%3D&range=66121-142017",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/mp4",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1783467323~acl=%2F87f0626f-2337-440d-b47e-027a782ac9d0%2Fpsid%3D4baa595d01fc0569826d6330b41e21117a39c93a1783463723%2F%2A~hmac=64be6a4694d875ceb2995311411836da61d27561d9a250e6e02f3e453dc1a5d9/87f0626f-2337-440d-b47e-027a782ac9d0/psid=4baa595d01fc0569826d6330b41e21117a39c93a1783463723/v2/range/prot/cmFuZ2U9MTE1NTEyLTE5NzQ1Nw/avf/55c079ea-fdca-4b23-8f3c-94908146995a.mp4?pathsig=8c953e4f~SsVDZ0OT2eHRy7rr8-S6mUuEFc1UxFE8e3JGiyXmRjM&r=dXMtY2VudHJhbDE%3D&range=115512-197457",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/mp4",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1783467323~acl=%2F87f0626f-2337-440d-b47e-027a782ac9d0%2Fpsid%3D4baa595d01fc0569826d6330b41e21117a39c93a1783463723%2F%2A~hmac=64be6a4694d875ceb2995311411836da61d27561d9a250e6e02f3e453dc1a5d9/87f0626f-2337-440d-b47e-027a782ac9d0/psid=4baa595d01fc0569826d6330b41e21117a39c93a1783463723/v2/range/prot/cmFuZ2U9MTQyMDE4LTIxODI4Mw/avf/8bf90468-f02e-49d4-8a43-17115b7b73f8.mp4?pathsig=8c953e4f~Qz4jnJzqx9uOLNvgAZKuN05OSesPe7rUiHVHhv9bfgw&r=dXM%3D&range=142018-218283",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/mp4",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1783467323~acl=%2F87f0626f-2337-440d-b47e-027a782ac9d0%2Fpsid%3D4baa595d01fc0569826d6330b41e21117a39c93a1783463723%2F%2A~hmac=64be6a4694d875ceb2995311411836da61d27561d9a250e6e02f3e453dc1a5d9/87f0626f-2337-440d-b47e-027a782ac9d0/psid=4baa595d01fc0569826d6330b41e21117a39c93a1783463723/v2/range/prot/cmFuZ2U9MTk3NDU4LTI4NDg1MA/avf/55c079ea-fdca-4b23-8f3c-94908146995a.mp4?pathsig=8c953e4f~dQSt0znUn7YPV8HoXJEfsvb1FvSV2-1evD-LIXBGoHg&r=dXMtY2VudHJhbDE%3D&range=197458-284850",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/mp4",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1783467323~acl=%2F87f0626f-2337-440d-b47e-027a782ac9d0%2Fpsid%3D4baa595d01fc0569826d6330b41e21117a39c93a1783463723%2F%2A~hmac=64be6a4694d875ceb2995311411836da61d27561d9a250e6e02f3e453dc1a5d9/87f0626f-2337-440d-b47e-027a782ac9d0/psid=4baa595d01fc0569826d6330b41e21117a39c93a1783463723/v2/range/prot/cmFuZ2U9MjE4Mjg0LTI5NDA5Mw/avf/8bf90468-f02e-49d4-8a43-17115b7b73f8.mp4?pathsig=8c953e4f~13mswk-ZC1mV3EEyBHAIzNLMQuhhITjiX0Fbl0aZbmQ&r=dXM%3D&range=218284-294093",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/mp4",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1783467323~acl=%2F87f0626f-2337-440d-b47e-027a782ac9d0%2Fpsid%3D4baa595d01fc0569826d6330b41e21117a39c93a1783463723%2F%2A~hmac=64be6a4694d875ceb2995311411836da61d27561d9a250e6e02f3e453dc1a5d9/87f0626f-2337-440d-b47e-027a782ac9d0/psid=4baa595d01fc0569826d6330b41e21117a39c93a1783463723/v2/range/prot/cmFuZ2U9Mjg0ODUxLTM2ODExMQ/avf/55c079ea-fdca-4b23-8f3c-94908146995a.mp4?pathsig=8c953e4f~TsJwDrMfufZDJ1JuzRKXSDar4-ffbYfRjTWR6-39K-g&r=dXMtY2VudHJhbDE%3D&range=284851-368111",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/mp4",
+      "len": 600,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://housing.offcampus.utexas.edu/subleases",
+      "text": "Subleases"
+    }
+  ],
+  "title": "West Campus Elloras | Austin TX Apartments For Rent",
+  "error": null,
+  "html_len": 1305076
+}

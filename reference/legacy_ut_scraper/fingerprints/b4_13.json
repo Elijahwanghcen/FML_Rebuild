@@ -1,0 +1,150 @@
+{
+  "src_id": "b4_13",
+  "url": "https://www.hilltopatx.com/floor-plans/",
+  "final_url": "https://www.hilltopatx.com/floor-plans/",
+  "platforms": {
+    "entrata": 1,
+    "sightmap": 1,
+    "wordpress": 1,
+    "entrata_embed": 1
+  },
+  "network": [
+    {
+      "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=3c7fe7e",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 13510,
+      "interesting": true,
+      "preview": "{\n  \"advanced-gcm-defaults-disclosure.disclosure\": \"Default Google Consent Mode settings currently granted: {consentList}. Updating your preferences below will override these default settings.\",\n  \"back-button.back\": \"Back\",\n  \"blocked-content.enable\": \"Enable\",\n  \"blocked-content.notice\": \"This content is served by a third party, <b>{ site }</b>. If enabled, <b>{ site }</b> may collect information about your activity.\",\n  \"blocked-content.prefs\": \"Preferences\",\n  \"blocked-content.title\": \"Enable this content?\",\n  \"blocked-content.to-allow-content\": \"Manage preferences to always allow this content.\",\n  \"categories-tab-content.subtitle\": \"Choose which categories of cookies you consent to for non-TCF vendors and purposes\",\n  \"consent-prompt-content.accept\": \"Accept\",\n  \"consent-prompt-content.decline\": \"Decline\",\n  \"consent-prompt-content.powered-by\": \"<link>Cookie Consent Manager</link> by {logo}\",\n  \"consent-settings-table.advertising-description\": \"These cookies are used to make advertising messages more relevant to you. They prevent the same ad from continuously reappearing, ensure that ads are properly displayed for advertisers, and in some cases select advertisements that are based on your interests.\",\n  \"consent-settings-table.advertising-title\": \"Advertising Cookies\",\n  \"consent-settings-table.analytics-description\": \"These cookies collect information that can help us understand how our websites are being used. This information can also be used to measure effectiveness ",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/801dcf07-7dc2-4f38-a2a7-e82242375c41/building/d887bc84-b85e-11f0-be67-4f21fba930c7/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2936,
+      "interesting": true,
+      "preview": "{\"id\":531733,\"orgId\":328,\"name\":\"HillTop ATX\",\"userId\":26622348,\"active\":1,\"userFirstName\":\"Cora\",\"userLastName\":\"\",\"primaryColor\":\"#5070d9\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Cora! If you have any questions about HillTop ATX or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/p9jKiydhNAgvobgk8\",\"chatWidgets\":null,\"streetAddress\":\"2400 San Gabriel Street\",\"postalCode\":\"78705\",\"state\":\"TX\",\"phoneNumber\":\"+15127175396\",\"textWithUsPhoneNumber\":\"+18555004544\",\"layoutOptions\":[{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":null,\"escortedToursLink\":null,\"virtualToursLink\":null,\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"usesDynamicScheduling\":false,\"numAvailableUnits\":20,\"shouldBuildingS",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d887bc84-b85e-11f0-be67-4f21fba930c7/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 820,
+      "interesting": true,
+      "preview": "[\"Apartment Locator\",\"Google PPC Video\",\"Paid Tiktok\",\"Outreach Marketing\",\"Internet Listing\",\"Paid Reddit\",\"Banners/Signage\",\"Friend/Family/Referral\",\"College Pads\",\"Migrated Lead\",\"Rentgrata\",\"Google Search\",\"Google My Business\",\"Facebook\",\"CollegeStudentApartments.com\",\"Greek Organization\",\"Instagram\",\"Digital Ad\",\"Apartmentlist\",\"ForRent.com\",\"Drive By\",\"TikTok\",\"Housing Fair\",\"Off Campus Housing Website\",\"ApartmentGuide.com\",\"ApartmentsForBulls.com\",\"Email\",\"Uhomes\",\"Geo-Fencing\",\"Google PPC Search\",\"Apartments.com\",\"Google PPC Display\",\"Google Campaigns [CPC]\",\"Bonfire\",\"CTV\",\"Student Organization\",\"Generic Web Traffic\",\"407apartments.com\",\"Event\",\"Tech Giveaway\",\"Phone Call\",\"Rent College Pads\",\"Ambassadors\",\"Cross Channel Display Ads\",\"Unknown\",\"Social Media\",\"Meta Paid Social\",\"Relet/Lease Takeover\"]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/531733/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 11287,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":30,\"availableTourStartTimes\":[\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:30:00-05:00\",\"2026-07-08T11:00:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:00:00-05:00\",\"2026-07-08T12:30:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:30:00-05:00\",\"2026-07-08T14:00:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T15:00:00-05:00\",\"2026-07-08T15:30:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:30:00-05:00\",\"2026-07-08T17:00:00-05:00\",\"2026-07-08T17:30:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:30:00-05:00\",\"2026-07-09T11:00:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:00:00-05:00\",\"2026-07-09T12:30:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:30:00-05:00\",\"2026-07-09T14:00:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T15:00:00-05:00\",\"2026-07-09T15:30:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:30:00-05:00\",\"2026-07-09T17:00:00-05:00\",\"2026-07-09T17:30:00-05:00\",\"2026-07-10T10:00:00-05:00\",\"2026-07-10T10:30:00-05:00\",\"2026-07-10T11:00:00-05:00\",\"2026-07-10T11:30:00-05:00\",\"2026-07-10T12:00:00-05:00\",\"2026-07-10T12:30:00-05:00\",\"2026-07-10T13:00:00-05:00\",\"2026-07-10T13:30:00-05:00\",\"2026-07-10T14:00:00-05:00\",\"2026-07-10T14:30:00-05:00\",\"2026-07-10T15:00:00-05:00\",\"2026-07-10T15:30:00-05:00\",\"2026-07-10T16:00:00-05:00\",\"2026-07-10T16:30:00-05:00\",\"2026-07-10T17:00:00-05:00\",\"2026-07-10T17:30:00-05:00\",\"2026-07-11T11:00:00-05:00\",\"2026-07-11T11:30:00-05:00\",\"2026-07-11T12:",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/98edd6a7-6510-4cfa-9054-53f5044be467/cookies?lang=en",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/98edd6a7-6510-4cfa-9054-53f5044be467/statistics",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&ae=g&en=page_view&dl=https%3A%2F%2Fwww.hilltopatx.com%2Ffloor-plans%2F&scrsrc=www.googletagmanager.com&rnd=99017119.1783485045&navt=n&npa=1&ep.ads_data_redaction=0&gtm=45He6761v9229759243za200zd9229759243xea&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=0~115938466~115938468~118826210~119027224~119787195&apve=1&apvf=f&apvc=1&tft=1783485045286&tfd=1659&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/microsite_slug?uri=https%3A%2F%2Fwww.hilltopatx.com%2Ffloor-plans%2F",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 38,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d887bc84-b85e-11f0-be67-4f21fba930c7/chat-ui-feature-flag?building_slug=d887bc84-b85e-11f0-be67-4f21fba930c7&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d887bc84-b85e-11f0-be67-4f21fba930c7/chat-ui-feature-flag?building_slug=d887bc84-b85e-11f0-be67-4f21fba930c7&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d887bc84-b85e-11f0-be67-4f21fba930c7/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d887bc84-b85e-11f0-be67-4f21fba930c7/chat-ui-feature-flag?building_slug=d887bc84-b85e-11f0-be67-4f21fba930c7&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.hilltopatx.com/floor-plans/",
+      "text": "Floor Plans(current)"
+    },
+    {
+      "href": "https://www.hilltopatx.com/contact/",
+      "text": "Call for availability"
+    },
+    {
+      "href": "https://www.hilltopatx.com/floor-plans/#",
+      "text": "Consent Preferences"
+    }
+  ],
+  "title": "Floor Plans | HillTop",
+  "error": null,
+  "html_len": 474101
+}

@@ -1,0 +1,233 @@
+{
+  "src_id": "b4_06",
+  "url": "https://www.texan26.com/floor-plans",
+  "final_url": "https://www.texan26.com/floor-plans",
+  "platforms": {
+    "entrata": 2
+  },
+  "network": [
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 42741,
+      "interesting": true,
+      "preview": "{\"data\":{\"getTranslations\":[{\"english\":\"Hey, I'm Hayley. How can I help you?\",\"spanish\":\"Hola, soy Hayley. Cómo puedo ayudarte?\",\"key\":\"welcomeMessage\"},{\"english\":\"Give feedback\",\"spanish\":\"Dar opinion\",\"key\":\"giveFeedback\"},{\"english\":\"Minimize\",\"spanish\":\"Minimizar\",\"key\":\"minimise\"},{\"english\":\"Back\",\"spanish\":\"Atrás\",\"key\":\"back\"},{\"english\":\"Restart chat\",\"spanish\":\"Reiniciar chat\",\"key\":\"restartChat\"},{\"english\":\"Find an Apartment\",\"spanish\":\"Encontrar un apartamento\",\"key\":\"findApartment\"},{\"english\":\"Schedule a Tour\",\"spanish\":\"Programe un recorrido\",\"key\":\"scheduleTour\"},{\"english\":\"Photos\",\"spanish\":\"Fotos\",\"key\":\"photos\"},{\"english\":\"Videos\",\"spanish\":\"Vídeos\",\"key\":\"videos\"},{\"english\":\"Community Info\",\"spanish\":\"Información de la comunidad\",\"key\":\"communityInfo\"},{\"english\":\"Contact Us\",\"spanish\":\"Contacta con nosotros\",\"key\":\"contactUs\"},{\"english\":\"Resident Portal\",\"spanish\":\"Portal para residentes\",\"key\":\"residentalPortal\"},{\"english\":\"FAQs\",\"spanish\":\"Preguntas frecuentes\",\"key\":\"faqs\"},{\"english\":\"Continue conversation\",\"spanish\":\"continuar la conversación\",\"key\":\"continueConversation\"},{\"english\":\"Did any aspect of your experience with the Hayley chatbot fall short of your expectations?\",\"spanish\":\"¿Algún aspecto de su experiencia con el chatbot de Hayley no cumplió con sus expectativas?\",\"key\":\"chatbotExpQuestion\"},{\"english\":\"Excellent\",\"spanish\":\"Excelente\",\"key\":\"excellent\"},{\"english\":\"Needs Improvement\",\"spanish\":\"Necesita mejorar\",\"key\":\"needImprove",
+      "postData": "{\"query\":\"query translationsQuery {\\n      getTranslations(category: \\\"hayley\\\") {\\n        english\\n        spanish\\n        key\\n      }\\n    }\"}"
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_management?property_id=1846141775369321960&api_key=REDACTED&from=property_website",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1558,
+      "interesting": true,
+      "preview": "{\"live_video_tour\":true,\"in_person_tour\":true,\"self_guided_tour\":false,\"schedule_a_tour\":true,\"phone\":\"(737) 241-1549\",\"icon_url\":null,\"icon_file_type\":null,\"position\":\"bottom-right\",\"widget_title\":null,\"chatbot_title\":null,\"image_data\":null,\"icon_thumbnail_url\":null,\"org_id\":\"1694396454687265466\",\"find_a_home\":true,\"visit_resident_portal\":true,\"photos\":true,\"sms_optins_hytours\":false,\"sms_optins_hytours_transactional_message_enabled\":false,\"sms_optins_hytours_promotional_message_enabled\":false,\"sms_optins_hytours_transactional_message\":null,\"sms_optins_hytours_promotional_message\":null,\"sms_optins_hytours_pre_select_sms_enabled\":false,\"sms_optins_hyforms\":false,\"sms_optins_hyforms_transactional_message_enabled\":false,\"sms_optins_hyforms_transactional_message\":null,\"sms_optins_hyforms_promotional_message_enabled\":false,\"sms_optins_hyforms_promotional_message\":null,\"sms_optins_hyforms_pre_select_sms_enabled\":false,\"apartment_info\":true,\"amenities_info\":true,\"pet_info\":true,\"parking_info\":true,\"neighborhood_info\":true,\"office_hour_info\":true,\"community_info\":true,\"site_id\":\"1846226148856211789\",\"videos\":true,\"self_tour_link_in_hytours\":false,\"self_tour_show_in_popup\":false,\"support_multi_language\":false,\"support_spanish_language\":false,\"hide_price_range_filter\":false,\"show_all_units\":false,\"make_phone_number_required\":false,\"show_feedback_filter\":true,\"custom_button_enabled\":false,\"qualification_button_enabled\":false,\"tour_schedule_enabled\":true,\"custom_buttons\":\"\",\"qualificati",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_management?property_id=1846141775369321960&api_key=REDACTED&from=property_website",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1558,
+      "interesting": true,
+      "preview": "{\"live_video_tour\":true,\"in_person_tour\":true,\"self_guided_tour\":false,\"schedule_a_tour\":true,\"phone\":\"(737) 241-1549\",\"icon_url\":null,\"icon_file_type\":null,\"position\":\"bottom-right\",\"widget_title\":null,\"chatbot_title\":null,\"image_data\":null,\"icon_thumbnail_url\":null,\"org_id\":\"1694396454687265466\",\"find_a_home\":true,\"visit_resident_portal\":true,\"photos\":true,\"sms_optins_hytours\":false,\"sms_optins_hytours_transactional_message_enabled\":false,\"sms_optins_hytours_promotional_message_enabled\":false,\"sms_optins_hytours_transactional_message\":null,\"sms_optins_hytours_promotional_message\":null,\"sms_optins_hytours_pre_select_sms_enabled\":false,\"sms_optins_hyforms\":false,\"sms_optins_hyforms_transactional_message_enabled\":false,\"sms_optins_hyforms_transactional_message\":null,\"sms_optins_hyforms_promotional_message_enabled\":false,\"sms_optins_hyforms_promotional_message\":null,\"sms_optins_hyforms_pre_select_sms_enabled\":false,\"apartment_info\":true,\"amenities_info\":true,\"pet_info\":true,\"parking_info\":true,\"neighborhood_info\":true,\"office_hour_info\":true,\"community_info\":true,\"site_id\":\"1846226148856211789\",\"videos\":true,\"self_tour_link_in_hytours\":false,\"self_tour_show_in_popup\":false,\"support_multi_language\":false,\"support_spanish_language\":false,\"hide_price_range_filter\":false,\"show_all_units\":false,\"make_phone_number_required\":false,\"show_feedback_filter\":true,\"custom_button_enabled\":false,\"qualification_button_enabled\":false,\"tour_schedule_enabled\":true,\"custom_buttons\":\"\",\"qualificati",
+      "postData": null
+    },
+    {
+      "url": "https://api.userway.org/api/v1/tunings/hI0A2Z40tM",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 269,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-L04FCW7HPY&gtm=45je6761v9116267738z89175596707za20gzb9175596707zd9175596707&_p=1783484993536&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&are=1&cid=1291218807.1783484994&frm=0&pscdl=noapi&rcb=12&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938468~118395334~119027224~119576881~119576885~119576891~119576895&sid=1783484993&sct=1&seg=0&dl=https%3A%2F%2Fwww.texan26.com%2Ffloor-plans&dt=Student%20Apartment%20Floor%20Plans%20Austin%20%7C%202-7%20Bedrooms%20%7C%20Texan%2026&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1268",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.userway.org/widgetapp/2026-07-07-10-43-48/locales/en-US.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VYCJMRY0NS&gtm=45je6761v9175595819z89175596707za20gzb9175596707zd9175596707&_p=1783484993536&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1291218807.1783484994&frm=0&pscdl=noapi&rcb=5&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783484994&sct=1&seg=0&dl=https%3A%2F%2Fwww.texan26.com%2Ffloor-plans&dt=Student%20Apartment%20Floor%20Plans%20Austin%20%7C%202-7%20Bedrooms%20%7C%20Texan%2026&en=page_view&_fv=1&_ss=1&tfd=1296",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/api_token?property_id=1846141775369321960",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 571,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_tour_url?api_key=REDACTED&property_id=1846141775369321960",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/promotion_info?api_key=REDACTED&property_id=1846141775369321960",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 152,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/promotion_info?api_key=REDACTED&property_id=1846141775369321960",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 152,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_tour_url?api_key=REDACTED&property_id=1846141775369321960",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://entrata.texan26.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.7170113750191829:1783483520:rcAxr1M6XS4IHWXoFZbE06WTZiFlL8jGgOK4TLIqwWI/a17c59b9d8fe753d",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-VTBS87KBF4&gtm=45je6761v875311841za200zb9175596707zd9175596707&_p=1783484994880&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=2073537541&_eu=AAAAAGAC&are=1&cid=1291218807.1783484994&ec_mode=a&frm=2&pscdl=noapi&rcb=5&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938469~118395334~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783484995&sct=1&seg=0&dl=https%3A%2F%2Fentrata.texan26.com%2Faustin%2Ftexan-26%2F%3F%26is_responsive_snippet%3D1%26snippet_type%3Dwebsite%26occupancy_type%3D10%26locale_code%3Den_US%26is_collapsed%3D1%26include_paragraph_content%3D1%26is_show_map%3D1%26host_domain%3Dwww.texan26.com&dr=https%3A%2F%2Fwww.texan26.com%2F&dt=Texan%2026%20Apartment%20Rentals&en=page_view&_fv=1&_ss=1&_ee=1&ep.is_property_page=Texan_26&ep.module_name=student_property_info&ep.snippet_type=website&ep.client_name=Asset_Campus_Sako_and_Partners&ep.is_seo_service_enabled=N&ep.is_ppc_service_enabled=N&ep.city_name=Austin-Texas&ep.state_name=Texas&ep.website_id=25723&ep.property_id=1317633&ep.cid=3395&ep.cid_and_website_id=3395_25723&ep.property_type=Student&ep.template_type=Public&ep.template_name=Majestic_Legacy&ep.company_status_type=Client&ep.locale_info=en_US&ep.cluster_name=standard&ep.macro_url=%2Ffloorplans&ep.is_force_macro_url=false&ep.is_highrise=N&ep.is_multi_occupancy_website=N&ep.apartment_search_page_structure=&ep.floorplan_layout_type=grid&ep.conventional_floorplan_layout_type=grid&ep.student_floorplan_layout_type=grid&ep.amenities_layout_type=&ep.is_contact_method_enabled=N&ep.is_modern_template=N&ep.website_type=Single%20Property&ep.conversion_origin=Self&tfd=1690",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=entrata.texan26.com/floorplans&rst=2079&ck=0&s=0428995e0bb6b3c1&ref=https://entrata.texan26.com/austin/texan-26/&ptid=cdd8db60bd338aaa&af=err,spa,xhr,stn,ins&ap=307&be=1322&fe=661&dc=204&at=QkATRAkZHBoUBBtYQ0Qf&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1783484993539,%22n%22:0,%22f%22:1,%22dn%22:1,%22dne%22:1,%22c%22:1,%22s%22:1,%22ce%22:1,%22rq%22:3,%22rp%22:1322,%22rpe%22:1325,%22di%22:1523,%22ds%22:1523,%22de%22:1526,%22dc%22:1980,%22l%22:1980,%22le%22:1983%7D,%22navigation%22:%7B%7D%7D",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 199,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/events/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=entrata.texan26.com/floorplans&rst=2219&ck=0&s=0428995e0bb6b3c1&ref=https://entrata.texan26.com/austin/texan-26/&ptid=cdd8db60bd338aaa",
+      "method": "POST",
+      "status": 200,
+      "ct": "image/gif",
+      "len": 24,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/jserrors/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=entrata.texan26.com/floorplans&rst=2220&ck=0&s=0428995e0bb6b3c1&ref=https://entrata.texan26.com/austin/texan-26/&ptid=cdd8db60bd338aaa&ri=%7B%22resource_version%22:%223182800%22%7D&pve=1",
+      "method": "POST",
+      "status": 200,
+      "ct": "image/gif",
+      "len": 24,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/events/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=entrata.texan26.com/floorplans&rst=2220&ck=0&s=0428995e0bb6b3c1&ref=https://entrata.texan26.com/austin/texan-26/&ptid=cdd8db60bd338aaa",
+      "method": "POST",
+      "status": 200,
+      "ct": "image/gif",
+      "len": 24,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 52,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VYCJMRY0NS&gtm=45je6761v9175595819z89175596707za20gzb9175596707zd9175596707&_p=1783484993536&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1291218807.1783484994&frm=0&pscdl=noapi&rcb=5&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938469~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783484994&sct=1&seg=0&dl=https%3A%2F%2Fwww.texan26.com%2Ffloor-plans&dt=Student%20Apartment%20Floor%20Plans%20Austin%20%7C%202-7%20Bedrooms%20%7C%20Texan%2026&en=gtm.js&_et=2&tfd=6300",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.texan26.com/floor-plans#",
+      "text": "Book a Tour"
+    },
+    {
+      "href": "https://www.texan26.com/floor-plans",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://texan26.prospectportal.com/Apartments/module/application_authentication/",
+      "text": "Lease Now"
+    }
+  ],
+  "title": "Student Apartment Floor Plans Austin | 2-7 Bedrooms | Texan 26",
+  "error": null,
+  "html_len": 44703
+}

@@ -1,0 +1,209 @@
+{
+  "src_id": "b2_09",
+  "url": "https://troubadourliving.com/floorplans/",
+  "final_url": "https://troubadourliving.com/floorplans/",
+  "platforms": {},
+  "network": [
+    {
+      "url": "https://troubadourliving.com/form-validate/dist/scripts.min.js?_=1783463767768",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/javascript",
+      "len": 12307,
+      "interesting": true,
+      "preview": "var JonahFormValidateRecaptcha={eventEndpoint:\"/form-validate/event.php\",blocked:!1,recheckRecaptcha:!0,siteKeyValidated:!1,siteKeyValid:!0,bypassToken:{_token:null,_request:null,_callback:[],_retrieve:function(e){var a=this;console.log(this.eventEndpoint),this._token||this._request||(this._request=$.post(JonahFormValidateRecaptcha.eventEndpoint,{action:e,page:window.location.href},(function(e){e&&(e=JSON.parse(e),a._token=REDACTED,a._fireCallbacks(a._token))})))},_fireCallbacks:function(e){if(this._callback)for(i=0;i<this._callback.length;i++){(0,this._callback[i])(e)}},get:function(e,a,t){this._callback.push(a),this._token?a(this._token):this._retrieve(e,t)}},showLogs:function(){return\"undefined\"!=typeof console&&window.location.search.match(/show-rc-logs=1/gi)},log:function(e,a){if(this.showLogs())switch(a){case\"error\":console.error(e);break;case\"warn\":console.warn(e);break;default:console.log(e)}},recaptchaNeeded:function(){return $(\"[data-recaptcha],[data-ts-recaptcha]\").length},recaptchaNeedsRecheck:function(){return this.recheckRecaptcha},evalAsyncLoad:function(e){this.recaptchaNeeded()&&\"undefined\"!=typeof JonahFormValidateRecaptchaAsyncLoad?$(window).data(\"recaptcha-requested\")?e&&e():$.getScript(JonahFormValidateRecaptchaAsyncLoad,(function(){$(window).data(\"recaptcha-requested\",1),e&&e()})):\"undefined\"!=typeof JonahFormValidateRecaptchaAsyncLoad&&JonahFormValidateRecaptchaAsyncLoad||$(window).data(\"recaptcha-requested\",1)},watchDom:function(){var e,a=this;new",
+      "postData": null
+    },
+    {
+      "url": "https://troubadourliving.com/popdown/js/popdown.min.js?_=1783463767767",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/javascript",
+      "len": 146574,
+      "interesting": true,
+      "preview": "!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=t():\"function\"==typeof define&&define.amd?define(t):(e=e||self).Swiper=t()}(this,function(){\"use strict\";function l(e){for(var t=0;t<e.length;t+=1)this[t]=e[t];return this.length=e.length,this}var p=\"undefined\"==typeof document?{body:{},addEventListener:function(){},removeEventListener:function(){},activeElement:{blur:function(){},nodeName:\"\"},querySelector:function(){return null},querySelectorAll:function(){return[]},getElementById:function(){return null},createEvent:function(){return{initEvent:function(){}}},createElement:function(){return{children:[],childNodes:[],style:{},setAttribute:function(){},getElementsByTagName:function(){return[]}}},location:{hash:\"\"}}:document,_=\"undefined\"==typeof window?{document:p,navigator:{userAgent:\"\"},location:{},history:{},CustomEvent:function(){return this},addEventListener:function(){},removeEventListener:function(){},getComputedStyle:function(){return{getPropertyValue:function(){return\"\"}}},Image:function(){},Date:function(){},screen:{},setTimeout:function(){},clearTimeout:function(){}}:window;function T(e,t){var i=[],s=0;if(e&&!t&&e instanceof l)return e;if(e)if(\"string\"==typeof e){var a,n,r=e.trim();if(0<=r.indexOf(\"<\")&&0<=r.indexOf(\">\")){var o=\"div\";for(0===r.indexOf(\"<li\")&&(o=\"ul\"),0===r.indexOf(\"<tr\")&&(o=\"tbody\"),0!==r.indexOf(\"<td\")&&0!==r.indexOf(\"<th\")||(o=\"tr\"),0===r.indexOf(\"<tbody\")&&(o=\"table\"),0===r.indexOf(\"<option\")&&(o=\"select\"),(n=p.c",
+      "postData": null
+    },
+    {
+      "url": "https://troubadourliving.com/jonahlytics/dist/jonahlytics.min.js?_=1783463767766",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/javascript",
+      "len": 7558,
+      "interesting": true,
+      "preview": "(()=>{\"use strict\";function e(t){return e=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&\"function\"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?\"symbol\":typeof e},e(t)}function t(t,n){for(var r=0;r<n.length;r++){var i=n[r];i.enumerable=i.enumerable||!1,i.configurable=!0,\"value\"in i&&(i.writable=!0),Object.defineProperty(t,(o=i.key,a=void 0,a=function(t,n){if(\"object\"!==e(t)||null===t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var i=r.call(t,n||\"default\");if(\"object\"!==e(i))return i;throw new TypeError(\"@@toPrimitive must return a primitive value.\")}return(\"string\"===n?String:Number)(t)}(o,\"string\"),\"symbol\"===e(a)?a:String(a)),i)}var o,a}const n=new(function(){function n(){!function(e,t){if(!(e instanceof t))throw new TypeError(\"Cannot call a class as a function\")}(this,n),this.endpoint=\"/jonahlytics-event/\"}var r,i,o;return r=n,i=[{key:\"dispatch\",value:function(e){var t=this;return new Promise((function(n,r){var i=new FormData;for(var o in e){var a=e[o];i.set(o,a)}null!==window.Jonahlytics.property&&i.set(\"property\",window.Jonahlytics.property),fetch(t.endpoint,{method:\"POST\",headers:new Headers({\"X-Requested-With\":\"XMLHttpRequest\"}),body:i}).then((function(t){n({data:e,response:t,ok:t.ok})})).catch((function(t){r({data:e,response,ok:response.ok})}))}))}},{key:\"send\",value:function(t){var n=arguments.length>1&&void 0!==arguments[1]?arguments[1]:\"\",r=arguments.length>2&&void 0!==argument",
+      "postData": null
+    },
+    {
+      "url": "https://troubadourliving.com/floorplans/_fp-renderable/params%3Ainstance%3D20f4d721f54a51b85d9fed8b7f6d8490%26action%3Drender%26type%3Dlisting-chunks/?forcecache=1",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 46212,
+      "interesting": true,
+      "preview": "<chunks>\n<!-- File Created: Tue, 07 Jul 2026 08:35:16 -0500 -->\n                                                <template data-chunk-key=\"floorplan-list-html\" data-chunk-type=\"template\"><div class=\"jd-fp-cards-container jd-fp-cards-container--type-grid jd-fp-cards-container--style-default jd-fp-cards-container--direction-default jd-fp-cards-container--gap-default\">\n                        <a title=\"Floorplan E1\"\n\t\taria-labelledby=\"jd-fp-floorplan-info-1\"\n        href=\"/floorplans/e1/\"\n        data-jd-fp-selector=\"floorplan-item\"\n\t\t\t\t\taria-haspopup=\"dialog\"\n\t\t        data-floorplan=\"1\"\n        class=\"jd-fp-floorplan-card jd-fp-floorplan-card--type-grid jd-fp-floorplan-card--style-default jd-fp-floorplan-card--direction-default jd-fp-floorplan-card--gap-default\"\n    >\n        <div data-jd-fp-selector=\"floorplan-item-loading\" class=\"jd-fp-floorplan-card__loading\">\n            <div class=\"jd-fp-floorplan-card__loading-container\"></div>\n        </div>\n\n                    <div class=\"jd-fp-floorplan-card__row jd-fp-floorplan-card__row--image\">\n                \n                <div class=\"jd-fp-floorplan-card__image\">\n                    <img src=\"https://troubadourliving.com/assets/images/cache/e1_single1-d802f5d8c9d1fae1570adb4de8c678ae.jpg\" title=\"E1 - Studio floorplan layout with 1 bathroom and 437 square feet\" alt=\"E1 - Studio floorplan layout with 1 bathroom and 437 square feet\"/>\n                </div>\n\n                            </div>\n        \n        <div id=\"jd-fp-floor",
+      "postData": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-2ZBBHH5XEZ&gtm=45je6761h1v9206710962za200zd9206710962&_p=1783463766936&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAAC&are=1&cid=372020173.1783463767&frm=0&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895&sid=1783463767&sct=1&seg=0&dl=https%3A%2F%2Ftroubadourliving.com%2Ffloorplans%2F&dt=View%20All%20Floor%20Plans%20%7C%20Troubadour%20Apartments&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=926",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&ae=g&auid=480787367.1783463767&dt=View%20All%20Floor%20Plans%20%7C%20Troubadour%20Apartments&en=page_view&dl=https%3A%2F%2Ftroubadourliving.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=524460104.1783463767&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761h1v9113022041za200zd9113022041xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~118897921~118897931~119027224&apve=1&apvf=f&apvc=1&tft=1783463767384&tfd=995&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=480787367.1783463767&gtm=45He6761h1v9113022041za200zd9113022041xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-T2EJVCBKHK&gtm=45je6761h1v9129851301z89113022041za20gzb9113022041zd9113022041&_p=1783463766936&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGAC&are=1&cid=372020173.1783463767&frm=0&ir=1&pscdl=noapi&rcb=8&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783463767&sct=1&seg=0&dl=https%3A%2F%2Ftroubadourliving.com%2Ffloorplans%2F&dt=View%20All%20Floor%20Plans%20%7C%20Troubadour%20Apartments&en=page_view&_fv=1&_ss=1&ep.listing_id=100093592&tfd=1237",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11161537539/?random=1783463767800&cv=11&fst=1783463767800&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761h1z89113022041za20gzb9113022041zd9113022041xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938468~118826210~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Ftroubadourliving.com%2Ffloorplans%2F&rcb=8&frm=0&tiba=View%20All%20Floor%20Plans%20%7C%20Troubadour%20Apartments&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=480787367.1783463767&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&ae=g&auid=480787367.1783463767&dt=View%20All%20Floor%20Plans%20%7C%20Troubadour%20Apartments&dl=https%3A%2F%2Ftroubadourliving.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=524460104.1783463767&navt=n&npa=0&_tu=CA&gtm=45be6761h1z89113022041za20gzb9113022041zd9113022041xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938468~118826210~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-11161537539&tid=AW-11161537539&tft=1783463767806&tfd=1417&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://troubadourliving.com/floorplans/?action=check-pricing-cache&property_id=",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 23,
+      "interesting": false
+    },
+    {
+      "url": "https://troubadourliving.com/popdown/get.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 122,
+      "interesting": false
+    },
+    {
+      "url": "https://troubadourliving.com/jonahlytics-event/",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 58,
+      "interesting": false
+    },
+    {
+      "url": "https://troubadourliving.com/get-lease-link-lead-source/",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://troubadourliving.com/jdl-events/",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 16,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://troubadourliving.com/floorplans/#content",
+      "text": "Skip to main content"
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/",
+      "text": "Floorplans"
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/#",
+      "text": ""
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/e1/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/a1/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/a2/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/a3/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/a4/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/a5/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/a6/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/a7/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/b0/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/b1/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/b2/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/b3/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/c1/",
+      "text": "View Floorplan\n            \n                \n               "
+    },
+    {
+      "href": "https://troubadourliving.com/floorplans/c2/",
+      "text": "View Floorplan\n            \n                \n               "
+    }
+  ],
+  "title": "View All Floor Plans | Troubadour Apartments",
+  "error": null,
+  "html_len": 144629
+}

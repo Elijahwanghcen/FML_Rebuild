@@ -1,0 +1,143 @@
+{
+  "src_id": "src_16",
+  "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
+  "final_url": "https://thestandardaustin.landmark-properties.com/floorplans/",
+  "platforms": {
+    "entrata": 2,
+    "landmark": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/98e6a0f3-a326-46c6-a060-7d71d0e00a59/cookies?lang=en",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 5904,
+      "interesting": true,
+      "preview": "{\"cookies\":{\"unclassified\":[{\"category\":\"unclassified\",\"domain\":\"b55685555563zb52g3n3n3o091566838.us-1.evergage.com\",\"expire\":\"7 days\",\"purpose\":\"\",\"name\":\"AWSALBTG\",\"service_policy_link\":null,\"tracker_type\":\"server_cookie\"},{\"category\":\"unclassified\",\"domain\":\"thestandardaustin.landmark-properties.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-tunings-checksum\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"thestandardaustin.landmark-properties.com\",\"expire\":\"1 year 1 month 4 days\",\"purpose\":\"\",\"name\":\"_evga_adb2\",\"service_policy_link\":null,\"tracker_type\":\"http_cookie\"},{\"category\":\"unclassified\",\"domain\":\"player.vimeo.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"LOCAL_STORAGE_ID_VIMEO_PLAYER\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"thestandardaustin.landmark-properties.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-icon-locales\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"b55685555563zb52g3n3n3o091566838.us-1.evergage.com\",\"expire\":\"7 days\",\"purpose\":\"\",\"name\":\"AWSALBTGCORS\",\"service_policy_link\":null,\"tracker_type\":\"server_cookie\"},{\"category\":\"unclassified\",\"domain\":\"thestandardaustin.landmark-properties.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-tunings\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"player.vimeo.com\",\"expire\":\"Pe",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=6a2ed82",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 13510,
+      "interesting": true,
+      "preview": "{\n  \"advanced-gcm-defaults-disclosure.disclosure\": \"Default Google Consent Mode settings currently granted: {consentList}. Updating your preferences below will override these default settings.\",\n  \"back-button.back\": \"Back\",\n  \"blocked-content.enable\": \"Enable\",\n  \"blocked-content.notice\": \"This content is served by a third party, <b>{ site }</b>. If enabled, <b>{ site }</b> may collect information about your activity.\",\n  \"blocked-content.prefs\": \"Preferences\",\n  \"blocked-content.title\": \"Enable this content?\",\n  \"blocked-content.to-allow-content\": \"Manage preferences to always allow this content.\",\n  \"categories-tab-content.subtitle\": \"Choose which categories of cookies you consent to for non-TCF vendors and purposes\",\n  \"consent-prompt-content.accept\": \"Accept\",\n  \"consent-prompt-content.decline\": \"Decline\",\n  \"consent-prompt-content.powered-by\": \"<link>Cookie Consent Manager</link> by {logo}\",\n  \"consent-settings-table.advertising-description\": \"These cookies are used to make advertising messages more relevant to you. They prevent the same ad from continuously reappearing, ensure that ads are properly displayed for advertisers, and in some cases select advertisements that are based on your interests.\",\n  \"consent-settings-table.advertising-title\": \"Advertising Cookies\",\n  \"consent-settings-table.analytics-description\": \"These cookies collect information that can help us understand how our websites are being used. This information can also be used to measure effectiveness ",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/d073d964-1b0c-45d7-a6f1-ad1a8317048e/building/fff8efda-c126-11ee-aa65-2f5402a5b6f3/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2990,
+      "interesting": true,
+      "preview": "{\"id\":24584,\"orgId\":294,\"name\":\"The Standard at Austin\",\"userId\":24030437,\"active\":1,\"userFirstName\":\"Athena\",\"userLastName\":\"C\",\"primaryColor\":\"#802b2b\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Athena! If you have any questions about The Standard at Austin or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/bWPqk75UkMAHEep67\",\"chatWidgets\":null,\"streetAddress\":\"Leasing Office, 715 W 23rd St.\",\"postalCode\":\"78705\",\"state\":\"TX\",\"phoneNumber\":\"+18447485864\",\"textWithUsPhoneNumber\":\"+18176722542\",\"layoutOptions\":[{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":0,\"label\":\"Studio\"},{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"},{\"value\":10,\"label\":\"One bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"},{\"value\":\"SELF_GUIDED\",\"label\":\"Self guided\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":\"\",\"escortedToursLink\":\"\",\"virtualToursLink\":\"\",\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":null,\"selfGuidedToursTypeOffe",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/fff8efda-c126-11ee-aa65-2f5402a5b6f3/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 808,
+      "interesting": true,
+      "preview": "[\"Drive By\",\"Duck Duck Go\",\"Reddit Ad\",\"Social Media\",\"Reddit\",\"Resident Referral\",\"Property Referral - Nine Rio\",\"Yahoo\",\"Orientation Event\",\"Housing Fair\",\"Tour24\",\"Utexas.rent\",\"Property Referral - Moontower\",\"Google Ads\",\"VIP List\",\"Friends/Resident Referral\",\"Property Referral - Nine West Campus\",\"Housing Scout\",\"UHomes\",\"Unknown\",\"23 Round-Up Contest\",\"Instagram Ad\",\"Rent College Pads\",\"Lease with Ease Agent\",\"Campus Event\",\"Google My Business\",\"Google Search\",\"Other\",\"Website\",\"Facebook\",\"Print Marketing\",\"Early Access\",\"Off Campus Event\",\"TikTok Ad\",\"Bing\",\"Black Sheep\",\"Google\",\"Veryapt.com\",\"Corporate/University Master Agreement\",\"Billboard/Sign\",\"ChatGPT\",\"Facebook Ads\",\"ABODO\",\"Athletic Event\",\"TikTok\",\"Word of Mouth\",\"Amber Student\",\"Brochure/Flyer\",\"Launch Kickoff Event\",\"Instagram\"]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/24584/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 18597,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":45,\"availableTourStartTimes\":[\"2026-07-07T14:30:00-05:00\",\"2026-07-07T15:15:00-05:00\",\"2026-07-07T16:00:00-05:00\",\"2026-07-07T16:45:00-05:00\",\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:45:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:15:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:45:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T15:15:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:45:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:45:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:15:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:45:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T15:15:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:45:00-05:00\",\"2026-07-13T10:00:00-05:00\",\"2026-07-13T10:45:00-05:00\",\"2026-07-13T11:30:00-05:00\",\"2026-07-13T12:15:00-05:00\",\"2026-07-13T13:00:00-05:00\",\"2026-07-13T13:45:00-05:00\",\"2026-07-13T14:30:00-05:00\",\"2026-07-13T15:15:00-05:00\",\"2026-07-13T16:00:00-05:00\",\"2026-07-13T16:45:00-05:00\",\"2026-07-14T10:00:00-05:00\",\"2026-07-14T10:45:00-05:00\",\"2026-07-14T11:30:00-05:00\",\"2026-07-14T12:15:00-05:00\",\"2026-07-14T13:00:00-05:00\",\"2026-07-14T13:45:00-05:00\",\"2026-07-14T14:30:00-05:00\",\"2026-07-14T15:15:00-05:00\",\"2026-07-14T16:00:00-05:00\",\"2026-07-14T16:45:00-05:00\",\"2026-07-15T10:00:00-05:00\",\"2026-07-15T10:45:00-05:00\",\"2026-07-15T11:30:00-05:00\",\"2026-07-15T12:15:00-05:00\",\"2026-07-15T13:00:00-05:00\",\"2026-07-15T13:45:00-05:00\",\"2026-07-15T14:",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/98e6a0f3-a326-46c6-a060-7d71d0e00a59/statistics",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/fff8efda-c126-11ee-aa65-2f5402a5b6f3/chat-ui-feature-flag?building_slug=fff8efda-c126-11ee-aa65-2f5402a5b6f3&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/fff8efda-c126-11ee-aa65-2f5402a5b6f3/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 36,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/fff8efda-c126-11ee-aa65-2f5402a5b6f3/chat-ui-feature-flag?building_slug=fff8efda-c126-11ee-aa65-2f5402a5b6f3&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/fff8efda-c126-11ee-aa65-2f5402a5b6f3/chat-ui-feature-flag?building_slug=fff8efda-c126-11ee-aa65-2f5402a5b6f3&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/fff8efda-c126-11ee-aa65-2f5402a5b6f3/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://thestandardaustin.landmark-properties.com/floorplans/",
+      "text": "$500 Gift Cards for the Greenwich 6x4 Shared Bathroom"
+    },
+    {
+      "href": "https://thestandardaustin.landmark-properties.com/price-calculator/",
+      "text": "Price Calculator"
+    },
+    {
+      "href": "https://thestandardaustin.landmark-properties.com/floorplans/#",
+      "text": "Consent Preferences"
+    }
+  ],
+  "title": "Apartment Floor Plans At The Standard at Austin",
+  "error": null,
+  "html_len": 452718
+}

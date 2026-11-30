@@ -1,0 +1,136 @@
+{
+  "src_id": "b3_04",
+  "url": "https://www.24longview.com/floor-plans/",
+  "final_url": "https://www.24longview.com/floor-plans/",
+  "platforms": {
+    "entrata": 2,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-5JWK1L57B9&gtm=45je6761v9208964984z89208511558za20gzb9208511558zd9208511558&_p=1783482212573&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=302482797&_eu=AAAAAGAC&are=1&cid=872021752.1783482213&ec_mode=a&frm=0&pscdl=noapi&rcb=12&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938466~115938468~118826210~119027224~119576881~119576885~119576891~119576895&sid=1783482212&sct=1&seg=0&dl=https%3A%2F%2Fwww.24longview.com%2Ffloor-plans%2F&dt=Floor%20Plans%20%7C%2024%20Longview&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2570",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/9ecad88e-47ca-489c-8fd1-35e7cbceaa28/visitor",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 113,
+      "interesting": false
+    },
+    {
+      "url": "https://calls.mymarketingreports.com/dni?id=10317758&h=www.24longview.com&p=/floor-plans/",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/9ecad88e-47ca-489c-8fd1-35e7cbceaa28/visitor-action",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 49,
+      "interesting": false
+    },
+    {
+      "url": "https://calls.mymarketingreports.com/dni?id=10317758&h=www.24longview.com&p=/floor-plans/",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://www.24longview.com/wp-admin/admin-ajax.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 29,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-5JWK1L57B9&gtm=45je6761v9208964984z89208511558za20gzb9208511558zd9208511558&_p=1783482212573&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=302482797&_eu=AAAAAGQC&are=1&cid=872021752.1783482213&frm=0&pscdl=noapi&rcb=12&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115616986~115938466~115938468~118826210~119027224~119576881~119576885~119576891~119576895&sid=1783482212&sct=1&seg=0&dl=https%3A%2F%2Fwww.24longview.com%2Ffloor-plans%2F&dt=Floor%20Plans%20%7C%2024%20Longview&en=a53_gtm_main&_et=1&tfd=7575",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.24longview.com/floor-plans/#",
+      "text": "Contact Us"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/terms-and-conditions",
+      "text": "Terms of Use"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/privacy-policy",
+      "text": "Privacy Policy"
+    },
+    {
+      "href": "https://www.24longview.com/floor-plans/#main",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://www.24longview.com/floor-plans/#leaseleads-tour-open",
+      "text": "Schedule A Tour"
+    },
+    {
+      "href": "https://www.24longview.com/floor-plans/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.24longview.com/floor-plan/4x2/",
+      "text": ""
+    },
+    {
+      "href": "https://www.24longview.com/floor-plan/1x1-smart/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "tel:(512) 612-4249",
+      "text": "Call for Pricing"
+    },
+    {
+      "href": "https://www.24longview.com/floor-plan/2x1/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.24longview.com/floor-plan/3x2/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://leaseleads.co/",
+      "text": ""
+    },
+    {
+      "href": "https://www.leaseleads.co/?utm_source=tour_scheduler",
+      "text": ""
+    },
+    {
+      "href": "https://www.leaseleads.co/privacy-policy/",
+      "text": "privacy policy"
+    }
+  ],
+  "title": "Floor Plans | 24 Longview",
+  "error": null,
+  "html_len": 163504
+}

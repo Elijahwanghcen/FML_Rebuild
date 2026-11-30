@@ -1,0 +1,333 @@
+{
+  "src_id": "b2_10",
+  "url": "https://www.presidiumtechridge.com/floor-plans/",
+  "final_url": "https://www.presidiumtechridge.com/floor-plans/",
+  "platforms": {
+    "rentcafe": 3,
+    "sightmap": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/60176fdc-a98d-4f97-b26b-80c8699a041f/building/d7d9f72a-2a2d-11f1-a124-831280aaeec1/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2913,
+      "interesting": true,
+      "preview": "{\"id\":921395,\"orgId\":848,\"name\":\"Presidium Tech Ridge\",\"userId\":26455792,\"active\":1,\"userFirstName\":\"Piper\",\"userLastName\":\"\",\"primaryColor\":\"#4c6159\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Piper! If you have any questions about Presidium Tech Ridge or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/Nj4QDSHfMXUe5ixg6\",\"chatWidgets\":null,\"streetAddress\":\"12210 Tech Ridge Blvd.\",\"postalCode\":\"78753\",\"state\":\"TX\",\"phoneNumber\":\"+15122917238\",\"textWithUsPhoneNumber\":\"+17375102182\",\"layoutOptions\":[{\"value\":0,\"label\":\"Studio\"},{\"value\":10,\"label\":\"One bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":null,\"escortedToursLink\":null,\"virtualToursLink\":null,\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"usesDynamicScheduling\":false,\"numAvailableUnits\":46,\"shoul",
+      "postData": null
+    },
+    {
+      "url": "https://www.presidiumtechridge.com/wp-json/presidium-yardi/available-units",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 10707,
+      "interesting": true,
+      "preview": "{\"floorplans\":[{\"beds\":0,\"baths\":1,\"tour360EmbedCode\":\"\",\"fpVideoEmbedCode\":\"\",\"propertyVideoEmbedCode\":\"\",\"floorplanVirtualTourUrl\":\"\",\"propertyId\":1700153,\"floorplanId\":4936369,\"floorplanName\":\"S1\",\"minimumSQFT\":576,\"maximumSQFT\":576,\"minimumSQM\":0,\"maximumSQM\":0,\"minimumRent\":1224,\"maximumRent\":1319,\"minimumDeposit\":0,\"maximumDeposit\":0,\"availableUnitsCount\":9,\"availabilityURL\":\"https:\\/\\/presidiumtechridge.securecafe.com\\/onlineleasing\\/presidium-tech-ridge\\/availableunits.aspx?myOlePropertyId=1700153&floorPlans=4936369\",\"floorplanImageURL\":\"https:\\/\\/cdngeneralcf.rentcafe.com\\/dmslivecafe\\/2\\/48266\\/PresidiumTechRidge_12210TechRidgeBlvd_II-9329883_3DF_1x1-A301-Unit-S1.jpg\",\"floorplanImageURLArray\":[\"https:\\/\\/cdngeneralcf.rentcafe.com\\/dmslivecafe\\/2\\/48266\\/PresidiumTechRidge_12210TechRidgeBlvd_II-9329883_3DF_1x1-A301-Unit-S1.jpg\"],\"floorplanImageName\":\"PresidiumTechRidge_12210TechRidgeBlvd_II-9329883_3DF_1x1-A301-Unit-S1.jpg\",\"floorplanImageAltText\":\"a floor plan of a one bedroom apartment\",\"propertyShowsSpecials\":0,\"floorplanHasSpecials\":0,\"unitTypeMapping\":\"318S1\"},{\"beds\":1,\"baths\":1,\"tour360EmbedCode\":\"\",\"fpVideoEmbedCode\":\"\",\"propertyVideoEmbedCode\":\"\",\"floorplanVirtualTourUrl\":\"\",\"propertyId\":1700153,\"floorplanId\":4936384,\"floorplanName\":\"A1\",\"minimumSQFT\":654,\"maximumSQFT\":654,\"minimumSQM\":0,\"maximumSQM\":0,\"minimumRent\":1349,\"maximumRent\":1409,\"minimumDeposit\":0,\"maximumDeposit\":0,\"availableUnitsCount\":6,\"availabilityURL\":\"https:\\/\\/presidiumtechridge.securecafe",
+      "postData": null
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/1894125166:1783461918:KiET9pNn7Bd82U8fDa1loOG-Z_ylvH20aL73d1wUEIk/a17a53c90c1bcbf9/2uLzqOTtF7YrMqtYKqM70Kdp7jxgS8P2tvtgYYLEyu4-1783463778-1.2.1.1-HxY_47V5_iYVDIHtzeB.aJvBxaVwebgwNRY5GN6gqFnrtut8h.9nXn9poG46z1Bw",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 467352,
+      "interesting": true,
+      "preview": "v8PAoJ66q6OnqaOlpceEktK1zY/IppbcybnUlZrNrtm15b7ft6Gc2OLL2ePg5emuxeS15cjl+9i40rjnu7PN777mxfbY9fTU183MzQny0e7kAhAL0sv52eUWDw3t6/EZ5PscH+ImHxn5Hv0p7OMoIO/19Cn3ECgYMj0pL/0ZRCQABvhHIgE5HwwrLg8uKQ8SIQ4oKRlIFicmTSs4KSJdMy8uOlteNUVLPDtlKUdxbzBGVil1T0hIdno9UkmAVlpShVp0WnJzYHRJToBuZlt8TnF2VlCWjpFWcml5i49wn2Oib4ZjkaNkq3yEjqpscpOBdKKorYF6rKWzjY2YkbS0lp6hopyatJS0zsaPyryoj7zJlqOXorLZp53au7mrqtDVl73kssHpv6ng6N7q6ajnrsDQtbXwstTY+7fI07fZAv230P3H3esLAPbc5O4B8eAL9tHs+Pcb5PrmDxTaDRj31tv8+PUaBf0I+Pkg4hEo5QkgDi/1GRwL+xcbPwwXMyEeIBMyOiAWSBsjQSdQPQkrDlZREUZaJS8lRh5cXks0M01EXmlCQTNIQTYlWWQ+S2JEMS1pN3l4ZUhcbG2CQUJ9WnyBdnaIWIVhh0iPSFCGjH5NcpZmZWNzVlp4bHFrVXtgWGZ5dHaspIuufbBuoWqnc7KqpneJhLinto+WlbLBxYCnr7ehpp7An46v0KzFyrLTz9fMpJOwypenz5m+0p6hutK206ayzLfjq72+8cHbzbPj7LHJ6frJ2MjH7va69L7S5L/E9PLZ9wYLwd4J0N/9CeEM1RTtCxf03vYT7h0g3iH8FB0JHOn1CCwiEv7v7CMEFvX4NvEw7hE2OgktOTb7NT8mJjgpBCotOEAQMwxHRlVCNBIqFU1XPBlPYU5bHhcyV1RHVSQ7Kl1qZylnLXBvLFBEbG1KWWwwcmlpb2REQ39eP2M8Sn5seohLbotOkl6IUpKZiW2IfIxYYICBYZ13pGOgcmCJa4ebiKiLsZ1sooeuubi1m4yysaC5l7qTr3+8gnqDx4PDxcmhiaekj9HDqreqq8iZrK2vranY1pW5tb+7xKak6eXWvu3D4rvyr8TTsdLZ5MnW2drPyfK08uIH/dbixPfZDtX75hAAAOAU1P7r4u4QEAf88wraGvYT3hL55Qoo4R8sKTAiESf8M/M3BzkzJvgOHRk5MT8YHTY9MxghOzUfI048GAhMCVEkVSZLJyNERSxNK0hWHVVVRDMzZ0VcP2VUJWxob3FCckVvbXRqUTVSRVRoR1ZhaliAbnNhgolBdoaNS3heh2RykHB2UW9lWmtoeH5faXhYXlZ9kZJehn6BmGOleWhnpWyfb7aOqI6IdLmdn3eut599sJWihYOJvMmZpq6sn5/NosrOpMvYzYy0p8udq6Dfqp/T26Cx5NPqpO3BzcPxsPKt8b3zwvTay7XozPm97dDf1s2+1wcIuwAL2uYFBuPr5gvnBdYVygjmHfLoGd33FATi/hcV5v34Kd0H",
+      "postData": "XluavqvQ4zN+6xU-ExDUwm7ILMTC7DlRMAMnFcPONSi9P9$0905GfuLEIjrMjo7xr2sPUSLT72Nsay1QUwv8Hz3WBaHjmGF+gUg-VD+xw8rpacfGti1HDJWJR0Fdn+KoYljLHd-YwLRbR9Qrp3f3ayOiadFAstxG9ibrHHa7$hrYf8$4G7GYsnIu$Vs5j6Uf5VJxlg6fT2ifbcfLM3MzzfMOjr6fCvGAWdrFDjXbsQ1+2L2DoUGDI8EPoIIdmXmN+MdQuVG$gRxCldX146rMuib4dMsHnmrJXIVzxU1dLvrr7Th1VzxFXRkd5jlOLUz5B97UzGms1mMpXfp1gINvdK6OyFJhCxF8N9NyUfG6C1fntCjY+OIYuNQs6wwEML2O3SoIh4FNKrIJO2E3oQfPvWsFsBeXbc910VlEm1cOOohjLMUEXBcQvV-cJsuXWOM7XzfyrhDiRJ3mKTgkcj2$Mwoka4oLu2HhkClm1F564un1iMixX5v6"
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7d9f72a-2a2d-11f1-a124-831280aaeec1/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 654,
+      "interesting": true,
+      "preview": "[\"Corporate Website\",\"Zillow Network\",\"Transfer Unit\",\"Yelp\",\"Employer / Preferred Employer Referral\",\"Organic Search Engine\",\"Apartment List\",\"Apartment Ratings\",\"Paid Search & Display Ads\",\"Former Resident Referral\",\"Chat IQ\",\"Property Signage\",\"Social Media\",\"RENTCafe.com ILS\",\"Apple Maps\",\"Textbot\",\"Other Referral / Agency\",\"Employee\",\"Collateral & Outreach\",\"Craigslist\",\"Apartments.com Network\",\"Property Website\",\"Reply\",\"General Contact\",\"Corporate Housing\",\"Mobile Geofencing\",\"Smart City Locators\",\"Realtor / Locator Referral\",\"Paid Social Ads\",\"Presidium Sister Property Referral\",\"Resident Referral\",\"Presidium Employee Referral\",\"Walk-in\"]",
+      "postData": null
+    },
+    {
+      "url": "https://sightmap.com/app/api/v1/yjp2z55zpxl/sightmaps/62249",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 100820,
+      "interesting": true,
+      "preview": "{\"data\":{\"id\":\"62249\",\"pricing_tier\":\"paid_tier\",\"asset\":{\"id\":\"22828\",\"name\":\"Presidium Tech Ridge\"},\"asset_outbound_links\":[],\"amenities\":[{\"id\":\"110323\",\"title\":\"Clubhouse\",\"description\":\"Expansive Club Room.\\nExpansive Clubroom with Caf\\u00e9 bar.\",\"iframe_src\":null,\"media\":[{\"id\":\"140630\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/y8\\/px\\/y8px0nn5p19\\/ba\\/a3\\/baa3f63c661be32b52b96fd94cc745a9.jpg\"},{\"id\":\"140631\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/y8\\/px\\/y8px0nn5p19\\/73\\/0a\\/730a9291f505370760274dba129849ff.jpg\"},{\"id\":\"140632\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/y8\\/px\\/y8px0nn5p19\\/32\\/3f\\/323f5896c24479fc69c32e19130d8193.jpg\"},{\"id\":\"140633\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/y8\\/px\\/y8px0nn5p19\\/5d\\/2f\\/5d2f9fca960af06be4907a185e53a80a.jpg\"},{\"id\":\"140634\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/y8\\/px\\/y8px0nn5p19\\/8e\\/3a\\/8e3afb8b87adc5af1c527cb422cbed3f.jpg\"}],\"gallery_name\":\"Photo: Clubhouse\",\"outbound_link_url\":\"https:\\/\\/zapviz.viewin360.co\\/share\\/collection\\/7JVDd?logo=-1&info=1&fs=1&vr=1&initload=0&thumbs=1&margin=13\",\"outbound_link_icon_url\":\"https:\\/\\/cdn.sightmap.com\\/app\\/icons\\/360-tour.svg\",\"outbound_link_icon_type\":\"360_tour\",\"open_new_window\":true},{\"id\":\"110327\",\"title\":\"Pool\",\"description\":\"Resort Style Pool With Lux Zero-Edge.\",\"iframe_src\":null,\"media\":[{\"id\":\"140638\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/y8\\/px\\/y8px0nn5p19\\/f",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.sightmap.com/assets/y8/px/y8px0nn5p19/e7/cc/e7cc3f3fbb8e216ea5597e47f6da0e5d.umap",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1105955,
+      "interesting": true,
+      "preview": "{\"version\":\"1.2\",\"type\":\"application/vnd.umap+json\",\"width\":2000,\"height\":1452,\"elements\":[{\"type\":\"Georeference\",\"uid\":\"u1\",\"latitude\":30.400188714313956,\"longitude\":-97.67051328913789,\"zoom\":18.457442830756023,\"bearing\":3.1702784546200746,\"pitch\":0},{\"type\":\"Level\",\"uid\":\"u2\",\"id\":\"background\",\"elements\":[{\"type\":\"Layer\",\"elements\":[{\"type\":\"Layer\",\"elements\":[{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[]}]},{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[{\"type\":\"Layer\",\"elements\":[{\"fill\":\"#FFFFFF\",\"d\":\"M1086.1,1350.66h-1.99v-15.36h-5.43v-1.77h12.84v1.77h-5.43V1350.66z\",\"type\":\"Path\"},{\"fill\":\"#FFFFFF\",\"d\":\"M1103.65,1350.66h-9.55v-17.13h9.55v1.77h-7.56v5.52h7.1v1.76h-7.1v6.3h7.56V1350.66z\",\"type\":\"Path\"},{\"fill\":\"#FFFFFF\",\"d\":\"M1114.79,1335.07c-1.88,0-3.37,0.63-4.46,1.88s-1.63,2.97-1.63,5.15c0,2.24,0.53,3.97,1.58,5.2s2.55,1.83,4.49,1.83c1.2,0,2.56-0.21,4.09-0.64v1.75c-1.19,0.45-2.65,0.67-4.39,0.67c-2.52,0-4.47-0.77-5.84-2.3s-2.06-3.71-2.06-6.53c0-1.77,0.33-3.31,0.99-4.64s1.61-2.35,2.86-3.07s2.71-1.08,4.4-1.08c1.8,0,3.37,0.33,4.71,0.98l-0.84,1.71C1117.38,1335.37,1116.08,1335.07,1114.79,1335.07z\",\"type\":\"Path\"},{\"fill\":\"#FFFFFF\",\"d\":\"M1135.6,1350.66h-1.99v-8.06h-9.02v8.06h-1.99v-17.13h1.99v7.29h9.02v-7.29h1.99V1350.66z\",\"type\":\"Path\"},{\"fill\":\"#FFFFFF\",\"d\":\"M1148.53,1343.54v7.12h-1.99v-17.13h4.7c2.1,0,3.65,0.4,4.66,1.21s1.51,2.02,1.51,3.63c0,2.27-1.15,3.8-3.45,4.59l4.65,7.7h-2.36l-4.15-7.12H1148.53z M1148.53,1341.83h2.73c1.41,0,2.44-0.28,3.09-0.84s",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/921395/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 22263,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":60,\"availableTourStartTimes\":[\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:15:00-05:00\",\"2026-07-08T10:30:00-05:00\",\"2026-07-08T10:45:00-05:00\",\"2026-07-08T11:00:00-05:00\",\"2026-07-08T11:15:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T11:45:00-05:00\",\"2026-07-08T12:00:00-05:00\",\"2026-07-08T12:15:00-05:00\",\"2026-07-08T12:30:00-05:00\",\"2026-07-08T12:45:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:15:00-05:00\",\"2026-07-08T13:30:00-05:00\",\"2026-07-08T13:45:00-05:00\",\"2026-07-08T14:00:00-05:00\",\"2026-07-08T14:15:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T14:45:00-05:00\",\"2026-07-08T15:00:00-05:00\",\"2026-07-08T15:15:00-05:00\",\"2026-07-08T15:30:00-05:00\",\"2026-07-08T15:45:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:15:00-05:00\",\"2026-07-08T16:30:00-05:00\",\"2026-07-08T16:45:00-05:00\",\"2026-07-08T17:00:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:15:00-05:00\",\"2026-07-09T10:30:00-05:00\",\"2026-07-09T10:45:00-05:00\",\"2026-07-09T11:00:00-05:00\",\"2026-07-09T11:15:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T11:45:00-05:00\",\"2026-07-09T12:00:00-05:00\",\"2026-07-09T12:15:00-05:00\",\"2026-07-09T12:30:00-05:00\",\"2026-07-09T12:45:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:15:00-05:00\",\"2026-07-09T13:30:00-05:00\",\"2026-07-09T13:45:00-05:00\",\"2026-07-09T14:00:00-05:00\",\"2026-07-09T14:15:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T14:45:00-05:00\",\"2026-07-09T15:00:00-05:00\",\"2026-07-09T15:",
+      "postData": null
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/1894125166:1783461918:KiET9pNn7Bd82U8fDa1loOG-Z_ylvH20aL73d1wUEIk/a17a53c90c1bcbf9/2uLzqOTtF7YrMqtYKqM70Kdp7jxgS8P2tvtgYYLEyu4-1783463778-1.2.1.1-HxY_47V5_iYVDIHtzeB.aJvBxaVwebgwNRY5GN6gqFnrtut8h.9nXn9poG46z1Bw",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 108824,
+      "interesting": true,
+      "preview": "v8PAoJ66q6OnqaOlpceEktK1jtPEzrfXyNKencnWn7LS5pzSo8Ol07vs3ObG4K3OwcDk6Ne1rOrk8/Xw6N/L7uH0xfXY9fcExb/Z98ji0QPkAhjy0hUUDtby+Qvb3eH+9BIgBeUB6AfmFicd/fsCKu0h9BP3C/kaDSo4/fYvGgIDAzs1FkoaQgwOQEEJJSAjLx5UVzZHWjgTU1k7PVRYHTBUOzY1QzM3JmxZQDluUV5KR2FiV2tbOks8cXJgPFl3ZWSDPoeEWliLTXhgkEtMlXOShHRxhpV6XVZtd3aLX5x6p39foKB0paqBraxjhqKcq3+PqGu3mne1uIiKvpydrpqvkYWywH3GyJiLi82inoudxcbF2Zissq2r39mTy825uOPf3ca3xafNuuyvp7y+r7/L4ebszMy5yfS8ANi75PXYAwfSxfL+/MTND8voDtHKB+Xi1Q7pFeTy6vIbDB0fHNvY/h0eIuTiJvoCHyrtLzLzAAUhEAYmBSkPEjsWNUE0M/gfOj5CBhdGGgI/RklTUhQuMVUwJkolSS8yQRwiYGVBVzFTZmFXPlotZ1FIcnJeU19oRGtLd0owTV53XlBOhXaEZl18R3RqiGFPiIBThXVnX3iUjXuYc49+j1uOkXJ9Y32Ye6SaZZ+aaWxxooOejpK1pomPkJx9vZy7raGhs7quwMW4wrfLm4qnjM3LnY++oY2zlaPEr9icutXY1Z6W48LgpLfDzMm1t+Kip9vuxfLmtOHBydvHz+/X2NjU3MMC4tr81uHq+r/HxfD9zODQDxTW8+r79NT9DBju2hgCEhLjKej1BQoJGQ3+7Q8uK/Qr8DQz7xQP+j4YK/0/MiJCNw8WIhIkSgYaQA1BSiNDRhAOFjNXMFM1NythSzMfHmNhIjBcXUQ5NTtfK11wZSZiXz9rNlIxSkdudVNLTE1dc25ZhXeDXkyASk9LhWuPj2Bjk4KKbpprbpmOaW1afJWPp4Fzk4mDd5dkhGeCgo1va3+UlXKrs7O9nbZ8u4KalZ2Aw4igo8usn53AoMGowo7SzaCm17HJ26+41p/UsLyb45y9sLjIpce137/g0dzE8/Pmx9X16+/a1uzf39Lg370FAObSB9nb/dkDEAXD694D1OLXF+HWCxPW2hvg8yT2/d4o+iAkExokGuoFIhzxD+skEA0q8Afx8i/6Cfj7AyBDAgX5Ox0q/SwvCT0hBCMLPj4XR044JUs8SRpPPF9UHUAuRDVYRlVUJFpfallbRV0xQk1Dd1U1REhyTXFrVD+FWG9bh3OLYo1gek5aUGhPhoqBUoRTlVqHeZhugJZxcmGScoh2mZimfK2gq39qaHB8kIpyjrq0bZWyvZGWjMB6sZCCmKCUq5OjraOvj8+btIzWy6PWk6u1mbXNz8muotDT19TV6abU6KSf3+WnsbDPpuHB5LLO1fj18N/tvbv12OLFCPLU9fvW19XI/sLdE+EI8xgE49QU7xgH7fPXGw/cIhAR9d8nFQsb",
+      "postData": "XluavqvQ4zN+6xU-ExDUwm7ILMTC7DlRMAMnFcPONSi9P9$0905GfuLEIjrMjo7xr2sPUSLT72Nsay1QUwv8Hz3WBaHjmGF+gUg-VD+xw8rpacfGti1HDJWJR0Fdn+KoYljLHd-YwLRbR9Qrp3f3ayOiadFAstxG9ibrHHa7$hrQMtlpffFcW0eBUAPanLJB5OsN7lfLsdi1pCYn92EAArnCfUQXOvqqFo40dEGmRcBdKosEhWXCMuPw4OoDSSvrSnq9F02Uc6+dRNvE-JIzRByN9OEspBkMIQP8AOyH8jW-2Kacm$zEDNF0yiNB3AKpcMpKfPKY1KU$2tPUIXe4wgM9u-QcfT7EXE7zHrCdYG+z3180-KDxAe1HOLHLPCwGDM0uDs6Ff+p4leET6X$0N2+cSVVf3FjMzu4vHks2nzJiRLE1WmaBnEieYzKcuedWFMMHMHy0CHNNJCXEiPAnbBsicAct63l0wCnl$woIU-$9z-87e7Tt"
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&ae=g&auid=346941608.1783463779&dt=Contemporary%20Apartment%20Floor%20Plans%20in%20Austin%2C%20TX%20-%20Presidium%20Tech%20Ridge&en=page_view&dl=https%3A%2F%2Fwww.presidiumtechridge.com%2Ffloor-plans%2F&scrsrc=www.googletagmanager.com&rnd=1972847606.1783463779&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v9137163428za200zd9137163428xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938469~118012009~119027224&apve=1&apvf=f&apvc=1&tft=1783463778564&tfd=1461&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=346941608.1783463779&gtm=45He6761v9137163428za200zd9137163428xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11279859250/?random=1783463778703&cv=11&fst=1783463778703&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761z89137163428za20gzb9137163428zd9137163428xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.presidiumtechridge.com%2Ffloor-plans%2F&rcb=7&frm=0&tiba=Contemporary%20Apartment%20Floor%20Plans%20in%20Austin%2C%20TX%20-%20Presidium%20Tech%20Ridge&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=346941608.1783463779&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&ae=g&auid=346941608.1783463779&dt=Contemporary%20Apartment%20Floor%20Plans%20in%20Austin%2C%20TX%20-%20Presidium%20Tech%20Ridge&dl=https%3A%2F%2Fwww.presidiumtechridge.com%2Ffloor-plans%2F&scrsrc=www.googletagmanager.com&rnd=1972847606.1783463779&navt=n&npa=0&_tu=CA&gtm=45be6761z89137163428za20gzb9137163428zd9137163428xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-11279859250&tid=AW-11279859250&tft=1783463778708&tfd=1605&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7d9f72a-2a2d-11f1-a124-831280aaeec1/chat-ui-feature-flag?building_slug=d7d9f72a-2a2d-11f1-a124-831280aaeec1&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-JL5PSTYWGE&gtm=45je6761v9137163685z89137163428za20gzb9137163428zd9137163428&_p=1783463778290&em=tv.1~em.h9qWop0OUxsMO_SeJhXffy1e1zdrcLcDmcAA9pZ7ekQ&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=631104598&_eu=AAAAAAAC&_prs=gs&are=1&cid=300019952.1783463779&ec_mode=a&frm=0&pscdl=noapi&rcb=5&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118395334~119027224~119576881~119576885~119576891~119576895&sid=1783463778&sct=1&seg=0&dl=https%3A%2F%2Fwww.presidiumtechridge.com%2Ffloor-plans%2F&dt=Contemporary%20Apartment%20Floor%20Plans%20in%20Austin%2C%20TX%20-%20Presidium%20Tech%20Ridge&_tu=CA&en=page_view&_fv=2&_nsi=1&_ss=2&_c=1&tfd=1634",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=614273232&t=pageview&_s=1&dl=https%3A%2F%2Fsightmap.com%2Fembed%2Fzlpoo9m8pg4&dr=https%3A%2F%2Fwww.presidiumtechridge.com%2F&dp=zlpoo9m8pg4&ul=en-us&dt=Presidium%20Tech%20Ridge%20-%20SightMap&sr=1440x900&vp=1350x720&_u=IEBAAAABAAAAACAAIC~&jid=1295995849&gjid=1891485776&cid=983898495.1783463780&tid=UA-88717821-1&_gid=1051713974.1783463780&_r=1&_slc=1&z=122264405",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7d9f72a-2a2d-11f1-a124-831280aaeec1/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 37,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7d9f72a-2a2d-11f1-a124-831280aaeec1/chat-ui-feature-flag?building_slug=d7d9f72a-2a2d-11f1-a124-831280aaeec1&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7d9f72a-2a2d-11f1-a124-831280aaeec1/chat-ui-feature-flag?building_slug=d7d9f72a-2a2d-11f1-a124-831280aaeec1&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/pat/a17a53c90c1bcbf9/1783463779582/d4440e76178bbc0f9a8147e1d8c4e835ae2e6c794928832e807d4eab27c4ad25/WY1fdDX8cxYtvzr",
+      "method": "GET",
+      "status": 401,
+      "ct": "text/plain; charset=utf-8",
+      "len": 1,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7d9f72a-2a2d-11f1-a124-831280aaeec1/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    },
+    {
+      "url": "https://us.i.posthog.com/flags/?v=2&config=true&ip=0&_=1783463779903&ver=1.268.4&compression=base64",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/logging",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/logging",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#primary",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#studio",
+      "text": "Studio"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#one-bedroom",
+      "text": "One Bedroom"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#two-bedroom",
+      "text": "Two Bedroom"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#fp-gallery-4936369",
+      "text": "View Photos"
+    },
+    {
+      "href": "https://presidiumtechridge.securecafe.com/onlineleasing/presidium-tech-ridge/availableunits.aspx?myOlePropertyId=1700153&floorPlans=4936369",
+      "text": "View Availability"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#fp-gallery-4936384",
+      "text": "View Photos"
+    },
+    {
+      "href": "https://presidiumtechridge.securecafe.com/onlineleasing/presidium-tech-ridge/availableunits.aspx?myOlePropertyId=1700153&floorPlans=4936384",
+      "text": "View Availability"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#fp-gallery-4936386",
+      "text": "View Photos"
+    },
+    {
+      "href": "https://presidiumtechridge.securecafe.com/onlineleasing/presidium-tech-ridge/availableunits.aspx?myOlePropertyId=1700153&floorPlans=4936386",
+      "text": "View Availability"
+    },
+    {
+      "href": "https://presidiumtechridge.securecafe.com/onlineleasing/presidium-tech-ridge/availableunits.aspx?myOlePropertyId=1700153&floorPlans=4936387",
+      "text": "View Availability"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#fp-gallery-4936390",
+      "text": "View Photos"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#fp-gallery-4936391",
+      "text": "View Photos"
+    },
+    {
+      "href": "https://presidiumtechridge.securecafe.com/onlineleasing/presidium-tech-ridge/availableunits.aspx?myOlePropertyId=1700153&floorPlans=4936391",
+      "text": "View Availability"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#fp-gallery-4936397",
+      "text": "View Photos"
+    },
+    {
+      "href": "https://presidiumtechridge.securecafe.com/onlineleasing/presidium-tech-ridge/availableunits.aspx?myOlePropertyId=1700153&floorPlans=4936397",
+      "text": "View Availability"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#fp-gallery-4936392",
+      "text": "View Photos"
+    },
+    {
+      "href": "https://presidiumtechridge.securecafe.com/onlineleasing/presidium-tech-ridge/availableunits.aspx?myOlePropertyId=1700153&floorPlans=4936392",
+      "text": "View Availability"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#fp-gallery-4936395",
+      "text": "View Photos"
+    },
+    {
+      "href": "https://presidiumtechridge.securecafe.com/onlineleasing/presidium-tech-ridge/availableunits.aspx?myOlePropertyId=1700153&floorPlans=4936395",
+      "text": "View Availability"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#about",
+      "text": "About"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#amenities",
+      "text": "Amenities"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#floor-plans",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.presidiumtechridge.com/floor-plans/#location",
+      "text": "Location"
+    }
+  ],
+  "title": "Contemporary Apartment Floor Plans in Austin, TX - Presidium Tech Ridge",
+  "error": null,
+  "html_len": 143296
+}

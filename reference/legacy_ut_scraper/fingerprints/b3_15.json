@@ -1,0 +1,155 @@
+{
+  "src_id": "b3_15",
+  "url": "https://www.the9rio.com/floorplans/",
+  "final_url": "https://www.the9rio.com/floorplans/",
+  "platforms": {
+    "entrata": 1,
+    "landmark": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/3b5e5068-f3a2-4263-9fe2-9abf08552d73/cookies?lang=en",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 8505,
+      "interesting": true,
+      "preview": "{\"cookies\":{\"unclassified\":[{\"category\":\"unclassified\",\"domain\":\"www.the9rio.com\",\"expire\":\"1 year 1 month 4 days\",\"purpose\":\"\",\"name\":\"_evga_5a00\",\"service_policy_link\":null,\"tracker_type\":\"http_cookie\"},{\"category\":\"unclassified\",\"domain\":\"b55685555563zb52g3n3n3o091566838.us-1.evergage.com\",\"expire\":\"7 days\",\"purpose\":\"\",\"name\":\"AWSALBTG\",\"service_policy_link\":null,\"tracker_type\":\"server_cookie\"},{\"category\":\"unclassified\",\"domain\":\".youtube.com\",\"expire\":\"5 months 27 days\",\"purpose\":\"\",\"name\":\"__Secure-YNID\",\"service_policy_link\":null,\"tracker_type\":\"http_cookie\"},{\"category\":\"unclassified\",\"domain\":\"player.vimeo.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"LOCAL_STORAGE_ID_VIMEO_PLAYER\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"www.the9rio.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-tunings\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"b55685555563zb52g3n3n3o091566838.us-1.evergage.com\",\"expire\":\"7 days\",\"purpose\":\"\",\"name\":\"AWSALBTGCORS\",\"service_policy_link\":null,\"tracker_type\":\"server_cookie\"},{\"category\":\"unclassified\",\"domain\":\"www.the9rio.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-uid\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"www.the9rio.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-tunings-checksum\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"catego",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=3c7fe7e",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 13510,
+      "interesting": true,
+      "preview": "{\n  \"advanced-gcm-defaults-disclosure.disclosure\": \"Default Google Consent Mode settings currently granted: {consentList}. Updating your preferences below will override these default settings.\",\n  \"back-button.back\": \"Back\",\n  \"blocked-content.enable\": \"Enable\",\n  \"blocked-content.notice\": \"This content is served by a third party, <b>{ site }</b>. If enabled, <b>{ site }</b> may collect information about your activity.\",\n  \"blocked-content.prefs\": \"Preferences\",\n  \"blocked-content.title\": \"Enable this content?\",\n  \"blocked-content.to-allow-content\": \"Manage preferences to always allow this content.\",\n  \"categories-tab-content.subtitle\": \"Choose which categories of cookies you consent to for non-TCF vendors and purposes\",\n  \"consent-prompt-content.accept\": \"Accept\",\n  \"consent-prompt-content.decline\": \"Decline\",\n  \"consent-prompt-content.powered-by\": \"<link>Cookie Consent Manager</link> by {logo}\",\n  \"consent-settings-table.advertising-description\": \"These cookies are used to make advertising messages more relevant to you. They prevent the same ad from continuously reappearing, ensure that ads are properly displayed for advertisers, and in some cases select advertisements that are based on your interests.\",\n  \"consent-settings-table.advertising-title\": \"Advertising Cookies\",\n  \"consent-settings-table.analytics-description\": \"These cookies collect information that can help us understand how our websites are being used. This information can also be used to measure effectiveness ",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/d073d964-1b0c-45d7-a6f1-ad1a8317048e/building/6f98b668-ef6d-11ed-92a4-53d600c2aff1/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2887,
+      "interesting": true,
+      "preview": "{\"id\":11674,\"orgId\":294,\"name\":\"The Nine at Rio\",\"userId\":24030437,\"active\":1,\"userFirstName\":\"Athena\",\"userLastName\":\"C\",\"primaryColor\":\"#ad654c\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Athena! If you have any questions about The Nine at Rio or would like to schedule a tour, I'm happy to help.\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://goo.gl/maps/EbfipzH2EHRDkUA79\",\"chatWidgets\":null,\"streetAddress\":\"2100 Rio Grande St\",\"postalCode\":\"78705\",\"state\":\"TX\",\"phoneNumber\":\"+18443843953\",\"textWithUsPhoneNumber\":\"+14322742758\",\"layoutOptions\":[{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":10,\"label\":\"One bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"},{\"value\":\"SELF_GUIDED\",\"label\":\"Self guided\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":\"\",\"escortedToursLink\":null,\"virtualToursLink\":\"\",\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":null,\"selfGuidedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"usesDynamicScheduling\":true,\"numAvailableUnits\":35,\"shoul",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b668-ef6d-11ed-92a4-53d600c2aff1/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 883,
+      "interesting": true,
+      "preview": "[\"Rentgrata\",\"Email Marketing\",\"Unknown\",\"Snapchat\",\"Friends/Resident Referral\",\"Word of Mouth\",\"Property Referral - Standard Austin\",\"Direct Mailer\",\"Other\",\"WeChat\",\"Property Website\",\"Newspaper\",\"Google My Business\",\"Reddit Ad\",\"Early Access\",\"Duck Duck Go\",\"Billboard/Sign\",\"Drive By\",\"Orientation Event\",\"Utexas.rent\",\"Tour24\",\"Housing Scout\",\"TikTok Ad\",\"Google Ads\",\"VIP List\",\"Website\",\"Bing\",\"ChatGPT\",\"Google\",\"Facebook\",\"UHomes\",\"Off-Site Event\",\"Reddit\",\"TikTok\",\"Rent.com\",\"Brochure/Flyer\",\"University Website\",\"Facebook Ads\",\"Black Sheep\",\"Resident Referral\",\"Apartment Website Listing\",\"Print Marketing\",\"Yahoo\",\"Instagram\",\"Veryapt.com\",\"Property Referral - Moontower\",\"Instagram Ad\",\"Campus Event\",\"Corporate/University Master Agreement\",\"Housing Fair\",\"Launch Kickoff Event\",\"Property Referral - Nine West Campus\",\"Rent College Pads\",\"Social Media\",\"Amber Student\"]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/11674/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 23189,
+      "interesting": true,
+      "preview": "{\"availability\":{\"SELF_GUIDED\":{\"tourDurationInMinutes\":30,\"availableTourStartTimes\":[\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:30:00-05:00\",\"2026-07-08T11:00:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:00:00-05:00\",\"2026-07-08T12:30:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:30:00-05:00\",\"2026-07-08T14:00:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T15:00:00-05:00\",\"2026-07-08T15:30:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:30:00-05:00\",\"2026-07-08T17:00:00-05:00\",\"2026-07-08T17:30:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:30:00-05:00\",\"2026-07-09T11:00:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:00:00-05:00\",\"2026-07-09T12:30:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:30:00-05:00\",\"2026-07-09T14:00:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T15:00:00-05:00\",\"2026-07-09T15:30:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:30:00-05:00\",\"2026-07-09T17:00:00-05:00\",\"2026-07-09T17:30:00-05:00\",\"2026-07-10T10:00:00-05:00\",\"2026-07-10T10:30:00-05:00\",\"2026-07-10T11:00:00-05:00\",\"2026-07-10T11:30:00-05:00\",\"2026-07-10T12:00:00-05:00\",\"2026-07-10T12:30:00-05:00\",\"2026-07-10T13:00:00-05:00\",\"2026-07-10T13:30:00-05:00\",\"2026-07-10T14:00:00-05:00\",\"2026-07-10T14:30:00-05:00\",\"2026-07-10T15:00:00-05:00\",\"2026-07-10T15:30:00-05:00\",\"2026-07-10T16:00:00-05:00\",\"2026-07-10T16:30:00-05:00\",\"2026-07-10T17:00:00-05:00\",\"2026-07-10T17:30:00-05:00\",\"2026-07-11T10:00:00-05:00\",\"2026-07-11T10:30:00-05:00\",\"2026-07-11T11",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/3b5e5068-f3a2-4263-9fe2-9abf08552d73/statistics",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/microsite_slug?uri=https%3A%2F%2Fwww.the9rio.com%2Ffloorplans%2F",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 38,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b668-ef6d-11ed-92a4-53d600c2aff1/chat-ui-feature-flag?building_slug=6f98b668-ef6d-11ed-92a4-53d600c2aff1&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b668-ef6d-11ed-92a4-53d600c2aff1/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 36,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b668-ef6d-11ed-92a4-53d600c2aff1/chat-ui-feature-flag?building_slug=6f98b668-ef6d-11ed-92a4-53d600c2aff1&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b668-ef6d-11ed-92a4-53d600c2aff1/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b668-ef6d-11ed-92a4-53d600c2aff1/chat-ui-feature-flag?building_slug=6f98b668-ef6d-11ed-92a4-53d600c2aff1&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.the9rio.com/floorplans/",
+      "text": "New Low Pricing - Just Dropped!"
+    },
+    {
+      "href": "https://www.the9rio.com/contact/",
+      "text": "Limited Quantity: Sign a Lease and Get a $500 Gift Card!"
+    },
+    {
+      "href": "https://www.the9rio.com/price-calculator/",
+      "text": "Price Calculator"
+    },
+    {
+      "href": "https://www.the9rio.com/floorplans/#",
+      "text": "Consent Preferences"
+    }
+  ],
+  "title": "Student Apartment Floor Plans | The Nine at Rio",
+  "error": null,
+  "html_len": 448805
+}

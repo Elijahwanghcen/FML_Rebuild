@@ -1,0 +1,182 @@
+{
+  "src_id": "b3_06",
+  "url": "https://www.axiswestcampus.com/floor-plans/",
+  "final_url": "https://www.axiswestcampus.com/floor-plans/",
+  "platforms": {
+    "entrata": 2,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://tour.tourbuilder.com/api/stats/total/6516fbfa2e6f9331ad508c1c",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 212,
+      "interesting": true,
+      "preview": "{\"stats\":{\"total\":{\"crm\":{\"emails\":{\"unsubscribed\":0,\"clicked\":0,\"opened\":0,\"sent\":0}},\"likes\":0,\"meetings\":0,\"live\":0,\"conversions\":45,\"clicks\":416,\"views\":75947,\"visits\":3447},\"_id\":\"6516fbfa2e6f9331ad508c1c\"}}",
+      "postData": null
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-4PZ8HD258D&gtm=45je6761v9217540543z89217536406za20gzb9217536406zd9217536406&_p=1783482235920&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGAC&are=1&cid=346107197.1783482236&frm=0&ir=1&pscdl=noapi&rcb=2&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938469~118826210~119027224~119381663~119576881~119576885~119576891~119576895&sid=1783482236&sct=1&seg=0&dl=https%3A%2F%2Fwww.axiswestcampus.com%2Ffloor-plans%2F&dt=Austin%20Student%20Apartment%20Floor%20Plans%20Near%20UT%20%7C%20Axis%20West%20Campus&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2558",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/24b3b7a2-ec1b-47eb-be58-c284e659813c/visitor",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 113,
+      "interesting": false
+    },
+    {
+      "url": "https://fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws/events?cee=no",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/24b3b7a2-ec1b-47eb-be58-c284e659813c/visitor-action",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 49,
+      "interesting": false
+    },
+    {
+      "url": "https://www.axiswestcampus.com/wp-admin/admin-ajax.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://o4507855727558656.ingest.us.sentry.io/api/4507886041563136/envelope/?sentry_key=REDACTED&sentry_version=7&sentry_client=sentry.javascript.react%2F8.36.0",
+      "method": "POST",
+      "status": 429,
+      "ct": "application/json",
+      "len": 198,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.axiswestcampus.com/floor-plans/#",
+      "text": "Contact Us"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/terms-and-conditions",
+      "text": "Terms of Use"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/privacy-policy",
+      "text": "Privacy Policy"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plans/#main",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plans/#leaseleads-tour-open",
+      "text": "Schedule A Tour"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plans/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/progressive/",
+      "text": ""
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/pure/",
+      "text": ""
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/artisan/",
+      "text": ""
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/sophisticate-smart-a180/",
+      "text": ""
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/independent-smart-e180/",
+      "text": ""
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/versatile/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "tel:(737) 843-0001",
+      "text": "Call for Pricing"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/ardent/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/sophisticate-smart-a150/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/independent-smart-e150/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/intellect-smart-e250/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/intellect-smart-e280/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/inspire-smart/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/sophisticate/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/diligent/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.axiswestcampus.com/floor-plan/visionary/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://leaseleads.co/",
+      "text": ""
+    },
+    {
+      "href": "https://www.leaseleads.co/?utm_source=tour_scheduler",
+      "text": ""
+    },
+    {
+      "href": "https://www.leaseleads.co/privacy-policy/",
+      "text": "privacy policy"
+    }
+  ],
+  "title": "Austin Student Apartment Floor Plans Near UT | Axis West Campus",
+  "error": null,
+  "html_len": 229168
+}

@@ -1,0 +1,480 @@
+{
+  "src_id": "b3_09",
+  "url": "https://haus5350.com/floorplans/",
+  "final_url": "https://haus5350.com/floorplans/",
+  "platforms": {
+    "entrata": 1,
+    "realpage": 1,
+    "rentcafe": 2,
+    "funnel": 2,
+    "greystar": 1,
+    "sightmap": 1
+  },
+  "network": [
+    {
+      "url": "https://haus5350.com/jonahlytics/dist/jonahlytics.min.js?_=1783482259324",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/javascript",
+      "len": 7558,
+      "interesting": true,
+      "preview": "(()=>{\"use strict\";function e(t){return e=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&\"function\"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?\"symbol\":typeof e},e(t)}function t(t,n){for(var r=0;r<n.length;r++){var i=n[r];i.enumerable=i.enumerable||!1,i.configurable=!0,\"value\"in i&&(i.writable=!0),Object.defineProperty(t,(o=i.key,a=void 0,a=function(t,n){if(\"object\"!==e(t)||null===t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var i=r.call(t,n||\"default\");if(\"object\"!==e(i))return i;throw new TypeError(\"@@toPrimitive must return a primitive value.\")}return(\"string\"===n?String:Number)(t)}(o,\"string\"),\"symbol\"===e(a)?a:String(a)),i)}var o,a}const n=new(function(){function n(){!function(e,t){if(!(e instanceof t))throw new TypeError(\"Cannot call a class as a function\")}(this,n),this.endpoint=\"/jonahlytics-event/\"}var r,i,o;return r=n,i=[{key:\"dispatch\",value:function(e){var t=this;return new Promise((function(n,r){var i=new FormData;for(var o in e){var a=e[o];i.set(o,a)}null!==window.Jonahlytics.property&&i.set(\"property\",window.Jonahlytics.property),fetch(t.endpoint,{method:\"POST\",headers:new Headers({\"X-Requested-With\":\"XMLHttpRequest\"}),body:i}).then((function(t){n({data:e,response:t,ok:t.ok})})).catch((function(t){r({data:e,response,ok:response.ok})}))}))}},{key:\"send\",value:function(t){var n=arguments.length>1&&void 0!==arguments[1]?arguments[1]:\"\",r=arguments.length>2&&void 0!==argument",
+      "postData": null
+    },
+    {
+      "url": "https://haus5350.com/popdown/js/popdown.min.js?_=1783482259325",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/javascript",
+      "len": 146574,
+      "interesting": true,
+      "preview": "!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=t():\"function\"==typeof define&&define.amd?define(t):(e=e||self).Swiper=t()}(this,function(){\"use strict\";function l(e){for(var t=0;t<e.length;t+=1)this[t]=e[t];return this.length=e.length,this}var p=\"undefined\"==typeof document?{body:{},addEventListener:function(){},removeEventListener:function(){},activeElement:{blur:function(){},nodeName:\"\"},querySelector:function(){return null},querySelectorAll:function(){return[]},getElementById:function(){return null},createEvent:function(){return{initEvent:function(){}}},createElement:function(){return{children:[],childNodes:[],style:{},setAttribute:function(){},getElementsByTagName:function(){return[]}}},location:{hash:\"\"}}:document,_=\"undefined\"==typeof window?{document:p,navigator:{userAgent:\"\"},location:{},history:{},CustomEvent:function(){return this},addEventListener:function(){},removeEventListener:function(){},getComputedStyle:function(){return{getPropertyValue:function(){return\"\"}}},Image:function(){},Date:function(){},screen:{},setTimeout:function(){},clearTimeout:function(){}}:window;function T(e,t){var i=[],s=0;if(e&&!t&&e instanceof l)return e;if(e)if(\"string\"==typeof e){var a,n,r=e.trim();if(0<=r.indexOf(\"<\")&&0<=r.indexOf(\">\")){var o=\"div\";for(0===r.indexOf(\"<li\")&&(o=\"ul\"),0===r.indexOf(\"<tr\")&&(o=\"tbody\"),0!==r.indexOf(\"<td\")&&0!==r.indexOf(\"<th\")||(o=\"tr\"),0===r.indexOf(\"<tbody\")&&(o=\"table\"),0===r.indexOf(\"<option\")&&(o=\"select\"),(n=p.c",
+      "postData": null
+    },
+    {
+      "url": "https://haus5350.com/form-validate/dist/scripts.min.js?_=1783482259326",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/javascript",
+      "len": 12307,
+      "interesting": true,
+      "preview": "var JonahFormValidateRecaptcha={eventEndpoint:\"/form-validate/event.php\",blocked:!1,recheckRecaptcha:!0,siteKeyValidated:!1,siteKeyValid:!0,bypassToken:{_token:null,_request:null,_callback:[],_retrieve:function(e){var a=this;console.log(this.eventEndpoint),this._token||this._request||(this._request=$.post(JonahFormValidateRecaptcha.eventEndpoint,{action:e,page:window.location.href},(function(e){e&&(e=JSON.parse(e),a._token=REDACTED,a._fireCallbacks(a._token))})))},_fireCallbacks:function(e){if(this._callback)for(i=0;i<this._callback.length;i++){(0,this._callback[i])(e)}},get:function(e,a,t){this._callback.push(a),this._token?a(this._token):this._retrieve(e,t)}},showLogs:function(){return\"undefined\"!=typeof console&&window.location.search.match(/show-rc-logs=1/gi)},log:function(e,a){if(this.showLogs())switch(a){case\"error\":console.error(e);break;case\"warn\":console.warn(e);break;default:console.log(e)}},recaptchaNeeded:function(){return $(\"[data-recaptcha],[data-ts-recaptcha]\").length},recaptchaNeedsRecheck:function(){return this.recheckRecaptcha},evalAsyncLoad:function(e){this.recaptchaNeeded()&&\"undefined\"!=typeof JonahFormValidateRecaptchaAsyncLoad?$(window).data(\"recaptcha-requested\")?e&&e():$.getScript(JonahFormValidateRecaptchaAsyncLoad,(function(){$(window).data(\"recaptcha-requested\",1),e&&e()})):\"undefined\"!=typeof JonahFormValidateRecaptchaAsyncLoad&&JonahFormValidateRecaptchaAsyncLoad||$(window).data(\"recaptcha-requested\",1)},watchDom:function(){var e,a=this;new",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/consent/97081734-79e9-457b-9aed-3078426950c8/ce2d62df-112c-4d6e-a9d8-ae5c1c03ae6e/en.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 51401,
+      "interesting": true,
+      "preview": "{\"DomainData\":{\"pclifeSpanYr\":\"Year\",\"pclifeSpanYrs\":\"Years\",\"pclifeSpanSecs\":\"A few seconds\",\"pclifeSpanWk\":\"Week\",\"pclifeSpanWks\":\"Weeks\",\"pccontinueWithoutAcceptText\":\"Continue without Accepting\",\"pccloseButtonType\":\"Icon\",\"MainText\":\"Cookie Management Center\",\"MainInfoText\":\"When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect. The information does not usually directly identify you, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies.\\n<br><br/>\\nClick on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.  \\n\",\"AboutText\":\"More information about your privacy\",\"AboutCookiesText\":\"Your Privacy\",\"ConfirmText\":\"Allow All\",\"AllowAllText\":\"Save Settings\",\"CookiesUsedText\":\"Cookies used\",\"CookiesDescText\":\"Description\",\"AboutLink\":\"https://www.greystar.com/privacy\",\"ActiveText\":\"Active\",\"AlwaysActiveText\":\"Always Active\",\"AlwaysInactiveText\":\"Always Inactive\",\"PCShowAlwaysActiveToggle\":true,\"AlertNoticeText\":\"By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our ",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202405.1.0/assets/otCommonStyles.css",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 24822,
+      "interesting": true,
+      "preview": "#onetrust-banner-sdk{-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}#onetrust-banner-sdk .onetrust-vendors-list-handler{cursor:pointer;color:#1f96db;font-size:inherit;font-weight:bold;text-decoration:none;margin-left:5px}#onetrust-banner-sdk .onetrust-vendors-list-handler:hover{color:#1f96db}#onetrust-banner-sdk:focus{outline:2px solid #000;outline-offset:-2px}#onetrust-banner-sdk a:focus{outline:2px solid #000}#onetrust-banner-sdk #onetrust-accept-btn-handler,#onetrust-banner-sdk #onetrust-reject-all-handler,#onetrust-banner-sdk #onetrust-pc-btn-handler{outline-offset:1px}#onetrust-banner-sdk.ot-bnr-w-logo .ot-bnr-logo{height:64px;width:64px}#onetrust-banner-sdk .ot-tcf2-vendor-count.ot-text-bold{font-weight:bold}#onetrust-banner-sdk .ot-close-icon,#onetrust-pc-sdk .ot-close-icon,#ot-sync-ntfy .ot-close-icon{background-size:contain;background-repeat:no-repeat;background-position:center;height:12px;width:12px}#onetrust-banner-sdk .powered-by-logo,#onetrust-banner-sdk .ot-pc-footer-logo a,#onetrust-pc-sdk .powered-by-logo,#onetrust-pc-sdk .ot-pc-footer-logo a,#ot-sync-ntfy .powered-by-logo,#ot-sync-ntfy .ot-pc-footer-logo a{background-size:contain;background-repeat:no-repeat;background-position:center;height:25px;width:152px;display:block;text-decoration:none;font-size:.75em}#onetrust-banner-sdk .powered-by-logo:hover,#onetrust-banner-sdk .ot-pc-footer-logo a:hover,#onetrust-pc-sdk .powered-by-logo:hover,#onetrust-pc-sdk .ot-pc-footer-logo a:hover,#ot-sync-ntfy .power",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202405.1.0/assets/otFlat.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 13614,
+      "interesting": true,
+      "preview": "\n            {\n                \"name\": \"otFlat\",\n                \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtYmFubmVyLXNkayIgY2xhc3M9Im90RmxhdCI+PGRpdiByb2xlPSJhbGVydGRpYWxvZyIgYXJpYS1kZXNjcmliZWRieT0ib25ldHJ1c3QtcG9saWN5LXRleHQiPjxkaXYgY2xhc3M9Im90LXNkay1jb250YWluZXIiPjxkaXYgY2xhc3M9Im90LXNkay1yb3ciPjxkaXYgaWQ9Im9uZXRydXN0LWdyb3VwLWNvbnRhaW5lciIgY2xhc3M9Im90LXNkay1laWdodCBvdC1zZGstY29sdW1ucyI+PGRpdiBjbGFzcz0iYmFubmVyX2xvZ28iPjwvZGl2PjxkaXYgaWQ9Im9uZXRydXN0LXBvbGljeSI+PGgyIGlkPSJvbmV0cnVzdC1wb2xpY3ktdGl0bGUiPlRpdGxlPC9oMj48ZGl2IGlkPSJvbmV0cnVzdC1wb2xpY3ktdGV4dCI+dGl0bGU8YSBocmVmPSIjIj5wb2xpY3k8L2E+PC9kaXY+PGRpdiBjbGFzcz0ib3QtZHBkLWNvbnRhaW5lciI+PGgzIGNsYXNzPSJvdC1kcGQtdGl0bGUiPldlIGNvbGxlY3QgZGF0YSBpbiBvcmRlciB0byBwcm92aWRlOjwvaDM+PGRpdiBjbGFzcz0ib3QtZHBkLWNvbnRlbnQiPjxwIGNsYXNzPSJvdC1kcGQtZGVzYyI+ZGVzY3JpcHRpb248L3A+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PGRpdiBpZD0ib25ldHJ1c3QtYnV0dG9uLWdyb3VwLXBhcmVudCIgY2xhc3M9Im90LXNkay10aHJlZSBvdC1zZGstY29sdW1ucyI+PGRpdiBpZD0ib25ldHJ1c3QtYnV0dG9uLWdyb3VwIj48YnV0dG9uIGlkPSJvbmV0cnVzdC1wYy1idG4taGFuZGxlciI+Y2hvaWNlPC9idXR0b24+IDxidXR0b24gaWQ9Im9uZXRydXN0LXJlamVjdC1hbGwtaGFuZGxlciI+UmVqZWN0PC9idXR0b24+IDxidXR0b24gaWQ9Im9uZXRydXN0LWFjY2VwdC1idG4taGFuZGxlciI+QWNjZXB0PC9idXR0b24+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0ib3Qtc2RrLWNvbnRhaW5lciIgaWQ9ImJhbm5lci1vcHRpb25zIj48ZGl2IGNsYXNzPSJvdC1zZGstZm91ciBvdC1zZGstY29sdW1ucyBiYW5uZXItb3B0aW9uIj48YnV0dG9uIGFyaWEtZXhwYW5kZWQ9ImZhbHNlIiBjbGFzcz0iYmFubmVyLW9wdGlvbi1pbnB1dCI+PHNwYW4gY2xhc3M9ImJhbm5lci1vcHRpb24taG",
+      "postData": null
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/691468892/?random=1783482260173&cv=11&fst=1783482260173&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761h1v9187458241za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~118395334~118897921~118897931~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=1&label=SYOmCN2AzN4bENz028kC&capi=1&gtm_ee=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=1~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3200,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/691468892/?random=512919617&cv=11&fst=1783482260173&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761h1v9187458241za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~118395334~118897921~118897931~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=1&label=SYOmCN2AzN4bENz028kC&capi=1&gtm_ee=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=1~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQIIzeGxAkordHJpZ2dlcjtldmVudC1zb3VyY2UsIG5vdC1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=Cgimp74t_6--LQ&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQnENeECwD3PYE-6wwNanT-ZBosew9ZyGqb9dlJ-YrE2DhCq-TLYIvhoC9IE&pscrd=IhMIgbjVlJXClQMVqOr1Ah2TLjrcOiBodHRwczovL2hhdXM1MzUwLmNvbS9mbG9vcnBsYW5zL0JWQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWl3QXVmWDJ",
+      "postData": null
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/962828589/?random=1783482260203&cv=11&fst=1783482260203&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761h1v9173710278za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~118395334~118897920~118897930~119027224~119348849~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=1&label=H-Z8CLmTwN4bEK2yjssD&capi=1&gtm_ee=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=2~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3166,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/962828589/?random=272599777&cv=11&fst=1783482260203&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761h1v9173710278za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~118395334~118897920~118897930~119027224~119348849~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=1&label=H-Z8CLmTwN4bEK2yjssD&capi=1&gtm_ee=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=2~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKGXRyaWdnZXI9bmF2aWdhdGlvbi1zb3VyY2VaAwoBAWIDCgED&cerd=CgTZib4t&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQoF-4BQNFeleXGgOZWAtV_C0x3u9RXWmS6oaTTAOXUg-41CJErW9ERoCj3o&pscrd=IhMIkInXlJXClQMVT58AAB1PWTymOiBodHRwczovL2hhdXM1MzUwLmNvbS9mbG9vcnBsYW5zL0JWQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWl3QXVmWDJ0VlZ4U3czNEROV1h5",
+      "postData": null
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/10927410796/?random=1783482260230&cv=11&fst=1783482260230&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761h1za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=6&label=dTRMCIKa0tMbEOyczNoo&capi=1&gtm_ee=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=3~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3110,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10927410796/?random=226705812&cv=11&fst=1783482260230&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761h1za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=6&label=dTRMCIKa0tMbEOyczNoo&capi=1&gtm_ee=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=3~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQIIzeGxAkorbm90LWV2ZW50LXNvdXJjZSwgdHJpZ2dlcj1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=CgT_r74t&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQsOgTCzXkH4lY0q7LOa-Rz1IUsQWunh4hsjpJFXvLh1r9IqVbpCxIBoCjdo&pscrd=IhMIxNvYlJXClQMVDZkAAB01OQd8OiBodHRwczovL2hhdXM1MzUwLmNvbS9mbG9vcnBsYW5zL0JWQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWl3QXVmWDJ0Y2V0VEl4Rl9KZTBsRHBKMG8yWlFBelpMdVZTWGhDU0Iy",
+      "postData": null
+    },
+    {
+      "url": "https://nestiolistings.com/api/v2/communities/10190/sierra-chatbot-config/?key=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 688,
+      "interesting": true,
+      "preview": "{\"sierra_agent_id\": \"ysm9OboBlHxTWXMBlPaXipWlrPz6oqwwXWZpPaNb3Uc\", \"sierra_data\": {\"colors\": {\"titleBar\": \"#000000\", \"userBubble\": \"#000000\"}, \"logoSVG\": \"\", \"launcher\": {\"textColor\": \"#feffff\", \"backgroundColor\": \"#000000\", \"proactiveBanner\": {\"text\": \"Hi there! How can I help you today?\"}}, \"variables\": {\"ENABLE_GA_EVENTS\": true, \"COMPANY_ID\": 19142, \"COMMUNITY_ID\": 10190}, \"persistence\": \"tab\", \"chatInterfaceStrings\": {\"name\": \"Haus 5350\"}, \"customGreeting\": \"Hello! I am your virtual assistant and I can help you find your next home by answering any questions you have, searching for apartments that meet your needs, and arranging tours. What's your name so we can get started?\"}}",
+      "postData": null
+    },
+    {
+      "url": "https://haus5350.com/floorplans/_fp-renderable/params%3Ainstance%3D20f4d721f54a51b85d9fed8b7f6d8490%26action%3Drender%26type%3Dlisting-chunks/?forcecache=1",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 227274,
+      "interesting": true,
+      "preview": "<chunks>\n<!-- File Created: Tue, 07 Jul 2026 20:23:58 -0500 -->\n                                                <template data-chunk-key=\"floorplan-list-html\" data-chunk-type=\"template\"><div class=\"jd-fp-cards-container jd-fp-cards-container--type-grid jd-fp-cards-container--style-default jd-fp-cards-container--direction-default jd-fp-cards-container--gap-default\">\n                        <a title=\"Floorplan Allandale\"\n\t\taria-labelledby=\"jd-fp-floorplan-info-5\"\n        href=\"/floorplans/allandale/\"\n        data-jd-fp-selector=\"floorplan-item\"\n\t\t\t\t\taria-haspopup=\"dialog\"\n\t\t        data-floorplan=\"5\"\n        class=\"jd-fp-floorplan-card jd-fp-floorplan-card--type-grid jd-fp-floorplan-card--style-default jd-fp-floorplan-card--direction-default jd-fp-floorplan-card--gap-default\"\n    >\n        <div data-jd-fp-selector=\"floorplan-item-loading\" class=\"jd-fp-floorplan-card__loading\">\n            <div class=\"jd-fp-floorplan-card__loading-container\"></div>\n        </div>\n\n                    <div class=\"jd-fp-floorplan-card__row jd-fp-floorplan-card__row--image\">\n                \n                <div class=\"jd-fp-floorplan-card__image\">\n                    <img src=\"https://haus5350.com/assets/images/allandale_single1.svg\" title=\"Allandale - Studio floorplan layout with 1 bathroom and 572 square feet\" alt=\"Allandale - Studio floorplan layout with 1 bathroom and 572 square feet\"/>\n                </div>\n\n                            </div>\n        \n        <div id=\"jd-fp-floorplan-info-5\"",
+      "postData": null
+    },
+    {
+      "url": "https://haus5350.com/popdown/get.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 7280,
+      "interesting": true,
+      "preview": "{\"show\":true,\"async\":1,\"fullscreen\":0,\"count\":1,\"autoRotate\":0,\"html\":\"\\n\\n      <div class=\\\"swiper\\\" id=\\\"popdown-inner-stage\\\" style=\\\"\\\">\\n              <div class=\\\"swiper-wrapper\\\">\\n                      \\n<div class=\\\"swiper-slide popdown-item popdown-item--2\\\" data-palette=\\\"dark\\\" data-background-color=\\\"A75C43\\\">\\n    \\n    <style>.popdown--skin-8{background-color:#A75C43 !important;color:#ede6df !important}.popdown--skin-8.popdown--4 a.popdown__description *{color:#ede6df !important}.popdown--skin-8.popdown--4 .popdown__description-arrow svg *{fill:#ede6df !important}.popdown--skin-8 .popdown__background{background-color:#A75C43 !important}.popdown--skin-8 .popdown__description{border-color:#ede6df !important}.popdown--skin-8 .popdown__description *{color:#ede6df !important}.popdown--skin-8 .popdown__title-text{color:#ede6df !important}.popdown--skin-8 .popdown__disclaimer,.popdown--skin-8 .popdown__close{color:#ede6df !important}.popdown--skin-8 .popdown__button-item{border-color:#dcad81 !important}.popdown--skin-8 .popdown__button-item:first-child{background-color:#dcad81 !important;color:#333333 !important}.popdown--skin-8 .popdown__button-item:not(:only-child):last-child{color:#dcad81 !important}<\\/style>\\n    \\n        <div id=\\\"popdown\\\"  data-jdl-action=\\\"popdown\\\" data-jdl-data=\\\"{&quot;campaign_id&quot;:&quot;&quot;,&quot;title&quot;:&quot;Enjoy Newly Reduced Rates!* &quot;,&quot;count&quot;:1,&quot;index&quot;:0,&quot;layout&quot;:&quot;Banner&quot;,&quo",
+      "postData": "page=%2Ffloorplans%2F&ua=Mozilla%2F5.0+(Macintosh%3B+Intel+Mac+OS+X+10_15_7)+AppleWebKit%2F537.36+(KHTML%2C+like+Gecko)+Chrome%2F126.0.0.0+Safari%2F537.36+apartment-research%2F1.0&asyncData%5Baccent_color%5D=A75C43&asyncData%5Bdark_palette_color%5D=111111&asyncData%5Blight_palette_color%5D=EDE6DF&query="
+    },
+    {
+      "url": "https://sightmap.com/app/api/v1/n9w6nlzzp71/sightmaps/45493",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 185325,
+      "interesting": true,
+      "preview": "{\"data\":{\"id\":\"45493\",\"pricing_tier\":\"paid_tier\",\"asset\":{\"id\":\"10703\",\"name\":\"Haus 5350\"},\"asset_outbound_links\":[],\"amenities\":[{\"id\":\"56172\",\"title\":\"Pool\",\"description\":null,\"iframe_src\":null,\"media\":[{\"id\":\"108912\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/nr\\/kw\\/nrkwn6devd2\\/08\\/b7\\/08b7e40c5efcb424ed445784c1590506.jpg\"},{\"id\":\"108913\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/nr\\/kw\\/nrkwn6devd2\\/10\\/b3\\/10b34e9bf7cc183abd68d9e61ceaf010.jpg\"}],\"gallery_name\":\"Pool\",\"outbound_link_url\":null,\"outbound_link_icon_url\":null,\"outbound_link_icon_type\":null,\"open_new_window\":true},{\"id\":\"56173\",\"title\":\"Fitness\",\"description\":null,\"iframe_src\":null,\"media\":[{\"id\":\"108910\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/nr\\/kw\\/nrkwn6devd2\\/24\\/a9\\/24a9291f25792a02a69ddd106186f68f.jpg\"}],\"gallery_name\":\"Fitness\",\"outbound_link_url\":null,\"outbound_link_icon_url\":null,\"outbound_link_icon_type\":null,\"open_new_window\":true},{\"id\":\"56174\",\"title\":\"Clubroom\",\"description\":null,\"iframe_src\":null,\"media\":[{\"id\":\"108907\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/nr\\/kw\\/nrkwn6devd2\\/0c\\/5d\\/0c5d3d487e84ff85d80ee8d16e426853.jpg\"},{\"id\":\"108908\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/nr\\/kw\\/nrkwn6devd2\\/f1\\/50\\/f1501af07ab31ab207d45327d5b5d906.jpg\"},{\"id\":\"108909\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/nr\\/kw\\/nrkwn6devd2\\/f3\\/88\\/f3889e288e4af87dd4d04763fd915ecb.jpg\"}],\"gallery_name\":\"Clubro",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.sightmap.com/assets/nr/kw/nrkwn6devd2/1a/f5/1af5fe91e6bc234b1583571d641a6493.umap",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2434,
+      "interesting": true,
+      "preview": "{\"version\":\"1.2\",\"type\":\"application/vnd.umap+json\",\"width\":300,\"height\":750,\"elements\":[{\"type\":\"Level\",\"uid\":\"u1\",\"elements\":[{\"type\":\"HitAreaLayer\",\"elements\":[{\"shape\":{\"fill\":\"#FFFFFF\",\"points\":\"162.25,358.01 183.55,353.49 238.21,375 238.21,386.85 274.2,400.7 293.05,399.48 300,401.33 300,229.85 288.45,222.45 245.33,230.93 232.05,224.29 232.05,187 180.74,155.11 132.8,166.95 17.78,100.79 0,106.27 0,308.72 17.77,300.78\",\"type\":\"Polygon\"},\"type\":\"HitArea\",\"uid\":\"u3\",\"id\":\"hit48340\",\"target\":{\"id\":\"48340\",\"type\":\"Unit\"}},{\"shape\":{\"fill\":\"#FFFFFF\",\"points\":\"164,466.8 184.26,464.13 239.78,480.16 239.78,482.84 275.22,491.76 294.74,490.2 300,491.29 300,401.33 293.05,399.48 274.2,400.7 238.21,386.85 238.21,375 183.55,353.49 162.25,358.01 17.77,300.78 0,308.72 0,435.53 17.84,428.48\",\"type\":\"Polygon\"},\"type\":\"HitArea\",\"uid\":\"u4\",\"id\":\"hit48339\",\"target\":{\"id\":\"48339\",\"type\":\"Unit\"}},{\"shape\":{\"fill\":\"#FFFFFF\",\"points\":\"300,595.71 300,491.29 294.74,490.2 275.22,491.76 239.78,482.84 239.78,480.16 184.26,464.13 164,466.8 17.84,428.48 0,435.53 0,565.83 17.46,561.82\",\"type\":\"Polygon\"},\"type\":\"HitArea\",\"uid\":\"u5\",\"id\":\"hit48338\",\"target\":{\"id\":\"48338\",\"type\":\"Unit\"}},{\"shape\":{\"fill\":\"#FFFFFF\",\"points\":\"17.46,561.82 0,565.83 0,737.94 300,709.31 300,595.71\",\"type\":\"Polygon\"},\"type\":\"HitArea\",\"uid\":\"u6\",\"id\":\"hit48337\",\"target\":{\"id\":\"48337\",\"type\":\"Unit\"}}]},{\"type\":\"UnitLayer\",\"elements\":[{\"shape\":{\"fill\":\"#FFFFFF\",\"points\":\"162.25,358.01 183.55,353.49 238.21,375 238.21,386.85 274.2,400.",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.sightmap.com/assets/nr/kw/nrkwn6devd2/12/2a/122a1b88724132df5ef0e5ba115a5fb4.umap",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 459216,
+      "interesting": true,
+      "preview": "{\"version\":\"1.2\",\"type\":\"application/vnd.umap+json\",\"width\":2000,\"height\":1505,\"elements\":[{\"type\":\"Georeference\",\"uid\":\"u1\",\"latitude\":30.327621127245166,\"longitude\":-97.74041252937894,\"zoom\":19.891654691572903,\"bearing\":-0.5,\"pitch\":0},{\"type\":\"Level\",\"uid\":\"u2\",\"id\":\"background\",\"elements\":[{\"type\":\"Layer\",\"elements\":[{\"x\":315.38,\"y\":1370.61,\"fill\":\"#877D6C\",\"width\":206.34,\"height\":22.08,\"type\":\"Rect\"},{\"x\":561.67,\"y\":1328.03,\"fill\":\"#877D6C\",\"width\":19.45,\"height\":64.39,\"type\":\"Rect\"},{\"x\":1582.12,\"y\":775.1,\"fill\":\"#EAE8CA\",\"width\":9.46,\"height\":75.95,\"type\":\"Rect\"},{\"x\":1525.89,\"y\":188,\"fill\":\"#EAE8CA\",\"width\":65.7,\"height\":156.89,\"type\":\"Rect\"},{\"x\":870.46,\"y\":182.49,\"fill\":\"#877D6C\",\"width\":15.24,\"height\":37.32,\"type\":\"Rect\"},{\"x\":601.09,\"y\":190.63,\"fill\":\"#877D6C\",\"width\":15.51,\"height\":16.82,\"type\":\"Rect\"},{\"x\":712.25,\"y\":199.57,\"fill\":\"#877D6C\",\"width\":10.51,\"height\":7.36,\"type\":\"Rect\"},{\"x\":764.55,\"y\":181.43,\"fill\":\"#877D6C\",\"width\":6.57,\"height\":28.91,\"type\":\"Rect\"},{\"x\":454.45,\"y\":187.74,\"fill\":\"#877D6C\",\"width\":12.09,\"height\":21.55,\"type\":\"Rect\"},{\"x\":345.65,\"y\":187.22,\"fill\":\"#877D6C\",\"width\":15.51,\"height\":18.92,\"type\":\"Rect\"},{\"x\":300.45,\"y\":487.86,\"fill\":\"#877D6C\",\"width\":16.82,\"height\":24.7,\"type\":\"Rect\"},{\"x\":307.8,\"y\":623.2,\"fill\":\"#877D6C\",\"width\":8.94,\"height\":28.38,\"type\":\"Rect\"},{\"x\":432.11,\"y\":964.07,\"fill\":\"#877D6C\",\"width\":17.61,\"height\":15.23,\"type\":\"Rect\"},{\"x\":414.5,\"y\":968.52,\"fill\":\"#EAE8CA\",\"width\":17.08,\"height\":9.46,\"type\":\"Rect\"},{\"x\":272.",
+      "postData": null
+    },
+    {
+      "url": "https://sierra.chat/-/api/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2564,
+      "interesting": true,
+      "preview": "{\"data\":{\"embedBotByToken\":{\"__typename\":\"EmbedBot\",\"__isEmbedBotResult\":\"EmbedBot\",\"token\":\"ysm9OboBlHxTWXMBlPaXipWlrPz6oqwwXWZpPaNb3Uc\",\"brand\":{\"botName\":\"Virtual Assistant\",\"chatStyle\":\"{\\\"colors\\\":{\\\"titleBar\\\":\\\"#000000\\\"}}\",\"logoSVG\":\"\",\"sendButtonSVG\":\"\",\"sendButtonDisabledSVG\":\"\",\"greetingMessage\":\"Hi! I’m a Virtual Assistant. I can assist you with things like finding the right apartment for you and helping you schedule a tour. What's your name so we can get started?\",\"agentTransferWaitingMessage\":\"\",\"agentTransferQueueSizeMessage\":\"\",\"agentTransferQueueNextMessage\":\"\",\"agentTransferEstimatedWaitMessage\":\"\",\"agentTransferAverageWaitMessage\":\"\",\"agentTransferQueueNameMessage\":\"\",\"agentJoinedMessage\":\"\",\"agentLeftMessage\":\"\",\"errorMessage\":\"My apologies— I've encountered an error. Please refresh this experience. \",\"canRenderMessageImages\":false,\"inactivityMessage\":\"\",\"disclosure\":\"This conversation may involve an AI assistant. By replying you consent to this [Privacy Policy](https://fnl.lease/pn) and [AI Acceptable Use Policy](https://fnl.lease/aiup). Replies are recorded and stored by a third party.\",\"inputPlaceholder\":\"\",\"conversationEndedMessage\":\"\",\"logoIncludesAgentName\":false,\"dimensions\":null,\"voiceDisclosure\":\"\",\"textStreamStyle\":null,\"showTimestamps\":false,\"showBotName\":false,\"showAvatars\":false,\"agentAvatarURL\":\"\",\"messageLabelPlacement\":\"below\",\"textDirection\":\"LTR\",\"uiStrings\":\"EN_US\",\"agentDisabledMessage\":\"\",\"surveyPrompt\":\"\",\"surveyNegativeFeedback\":\"\",\"",
+      "postData": "{\"query\":\"query embedChatQuery(\\n  $token: String!\\n  $release: String\\n  $enableContactCenter: Boolean\\n  $userIdentityToken: String\\n  $loadDemoConfig: Boolean = false\\n  $windowId: String\\n) {\\n  embedBotByToken(token: $token, release: $release, fullscreen: false, enableContactCenter: $enableContactCenter, userIdentityToken: $userIdentityToken, windowId: $windowId) {\\n    __typename\\n    ...embedChatFragment\\n    ... on Node {\\n      __isNode: __typename\\n      id\\n    }\\n  }\\n}\\n\\nfragment e"
+    },
+    {
+      "url": "https://o13855.ingest.sentry.io/api/4504171651399680/envelope/?sentry_version=7&sentry_key=REDACTED&sentry_client=sentry.javascript.browser%2F10.34.0",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://www.canva.com/_ajax/ae/v2/createBatch",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json;charset=utf-8",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://www.canva.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.5214824911255455:1783479919:gCU4VSu-576EGhF56-6SjIhmEQ8baQkOEdAUxdEO0SY/a17c16efaad1fbc2",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.canva.com/cdn-cgi/rum?",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/consent/97081734-79e9-457b-9aed-3078426950c8/97081734-79e9-457b-9aed-3078426950c8.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 66,
+      "interesting": false
+    },
+    {
+      "url": "https://nestiolistings.com/api/v2/communities/10190/source-contact-info/?key=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 69,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202405.1.0/assets/v2/otPcCenter.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "len": 497,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=949831934.1783482260&gtm=45He6761h1v9138830545za200zd9138830545xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&ae=g&auid=949831934.1783482260&dt=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&en=page_view&dl=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=1704027970.1783482260&navt=n&npa=0&ep.ads_data_redaction=0&gdid=dYWJhMj&gtm=45He6761h1v9138830545za200zd9138830545xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~119027224~119348850~119787195&apve=1&apvf=f&apvc=1&tft=1783482259762&tfd=2856&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-C4FTWDHHQB&gtm=45je6761h1v9221732436z89138830545za20gzb9138830545zd9138830545&_p=1783482257379&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&ecid=1449503252&_eu=EAAAAGA&are=1&cid=999129819.1783482260&ec_mode=a&frm=0&ir=1&pscdl=noapi&rcb=17&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895~119787195&sid=1783482259&sct=1&seg=0&dl=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&dt=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&en=page_view&_fv=1&_nsi=1&_ss=1&ep.user_timezone_timestamp=2026-07-07T22%3A44%3A19.757-05%3A00&ep.property_id=10515&ep.property_name=Haus%205350&ep.web_vendor=Jonah&ep.gtm_container_used=Mixed%20Best%20Practice%20Container&ep.greystar_unique_event_id=ad192dab-4fae-45b9-9317-d0b474713bd1&ep.realpage_guest_card_id=&ep.gtm_tag_name=GA4%20-%20Page%20View&upn.user_timezone_offset=-5&tfd=3034",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://haus5350.com/floorplans/?action=check-pricing-cache&property_id=",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 23,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/691b7ca08d844509cc629e9f/contexts/eyJraW5kIjoidXNlciIsImFub255bW91cyI6dHJ1ZSwia2V5IjoiNGQzYWYyMjEtN2E3Zi0xMWYxLTliNjktZTVkMmQzNzU1ODhmIn0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/691b7ca08d844509cc629e9f",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-YBP5CMFR78&gtm=45je6761h1v9138837079z89138830545za20gzb9138830545zd9138830545&_p=1783482257379&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&ecid=51105236&_eu=EAAAAGA&are=1&cid=999129819.1783482260&ec_mode=a&frm=0&ir=1&pscdl=noapi&rcb=3&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616985~115938465~115938468~119027224~119576881~119576885~119576891~119576895~119787195&dl=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&dr=&sid=1783482260&sct=1&seg=0&dt=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&_tu=QA&en=page_view&_fv=1&_ss=1&ep.gtm_container_id=GTM-KH667DR4&ep.gtm_container_version=29&ep.user_agent_string=Mozilla%2F5.0%20(Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0.0.0%20Safari%2F537.36%20apartment-research%2F1.0&ep.previous_url=&ep.client_id_2=s999129819.1783482260&ep.user_timezone_timestamp=2026-07-07T22%3A44%3A20.98-05%3A00&ep.property_id=10515&ep.property_name=Haus%205350&ep.web_vendor=Jonah&ep.gtm_container_used=Mixed%20Best%20Practice%20Container&ep.greystar_user_id_event=644c5491-7bad-4cdf-a2f8-708a49b28d79&ep.greystar_unique_event_id=c71b1629-0e91-42eb-8562-46c72d17170a&ep.realpage_guest_card_id=&ep.gtm_tag_name=GA4%20-%20Page%20View&upn.user_timezone_offset=-5&up.client_id_2=s999129819.1783482260&up.greystar_user_id_user=644c5491-7bad-4cdf-a2f8-708a49b28d79&tfd=3198",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/691b7ca08d844509cc629e9f/contexts/eyJraW5kIjoidXNlciIsImFub255bW91cyI6dHJ1ZSwia2V5IjoiNGQzYWYyMjEtN2E3Zi0xMWYxLTliNjktZTVkMmQzNzU1ODhmIn0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/691b7ca08d844509cc629e9f",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/691b7ca08d844509cc629e9f/contexts/eyJraW5kIjoidXNlciIsImFub255bW91cyI6dHJ1ZSwia2V5IjoiNGQzYWYyMjEtN2E3Zi0xMWYxLTliNjktZTVkMmQzNzU1ODhmIn0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/691468892/?random=1783482260165&cv=11&fst=1783482260165&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761h1v9187458241za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~118395334~118897921~118897931~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/691b7ca08d844509cc629e9f",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&auid=949831934.1783482260&dt=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&en=page_view&dl=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=1704027970.1783482260&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&gtm=45be6761h1v9187458241za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~118395334~118897921~118897931~119027224~119576881~119576885~119576891~119576895~119787195&apve=1&apvf=f&apvc=0&tids=AW-691468892&tid=AW-691468892&tft=1783482260176&tfd=3269&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/962828589/?random=1783482260195&cv=11&fst=1783482260195&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761h1v9173710278za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~118395334~118897920~118897930~119027224~119348849~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&auid=949831934.1783482260&dt=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&en=page_view&dl=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=1704027970.1783482260&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&gtm=45be6761h1v9173710278za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~118395334~118897920~118897930~119027224~119348849~119576881~119576885~119576891~119576895~119787195&apve=1&apvf=f&apvc=0&tids=AW-962828589&tid=AW-962828589&tft=1783482260205&tfd=3298&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/10927410796/?random=1783482260223&cv=11&fst=1783482260223&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761h1za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=6&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&auid=949831934.1783482260&dt=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&en=page_view&dl=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=1704027970.1783482260&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&gtm=45be6761h1za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895~119787195&apve=1&apvf=f&apvc=0&tids=AW-10927410796&tid=AW-10927410796&tft=1783482260232&tfd=3326&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/691b7ca08d844509cc629e9f",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/691b7ca08d844509cc629e9f/contexts/eyJraW5kIjoiZGV2aWNlIiwia2V5IjoiYW5vbi1sM3RubnUxcG04YyJ9",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/691468892/?random=512919617&cv=11&fst=1783482260173&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761h1v9187458241za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~118395334~118897921~118897931~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=1&label=SYOmCN2AzN4bENz028kC&capi=1&gtm_ee=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=1~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQIIzeGxAkordHJpZ2dlcjtldmVudC1zb3VyY2UsIG5vdC1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=Cgimp74t_6--LQ&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQnENeECwD3PYE-6wwNanT-ZBosew9ZyGqb9dlJ-YrE2DhCq-TLYIvhoC9IE&pscrd=IhMIgbjVlJXClQMVqOr1Ah2TLjrcOiBodHRwczovL2hhdXM1MzUwLmNvbS9mbG9vcnBsYW5zL0JWQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWl3QXVmWDJ0ZFNnSklGM2FRdF8wS2htOEpCcXc3cFZFa0p4ZE4wWkZnOGVRdXVWcFY4UERKZnNBUUZJVWd6DAgJYggIABAAGAAgAA",
+      "method": "POST",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/1p-conversion/691468892/?random=512919617&cv=11&fst=1783482260173&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761h1v9187458241za200zb9138830545zd9138830545xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~118395334~118897921~118897931~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fhaus5350.com%2Ffloorplans%2F&rcb=1&label=SYOmCN2AzN4bENz028kC&capi=1&gtm_ee=1&frm=0&tiba=Available%20Studio%2C%201%2C%20or%202%20bedroom%20apartments%20in%20Austin%2C%20TX%20%7C%20Haus%205350&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=949831934.1783482260&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=1~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQIIzeGxAkordHJpZ2dlcjtldmVudC1zb3VyY2UsIG5vdC1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=Cgimp74t_6--LQ&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQnENeECwD3PYE-6wwNanT-ZBosew9ZyGqb9dlJ-YrE2DhCq-TLYIvhoC9IE&pscrd=IhMIgbjVlJXClQMVqOr1Ah2TLjrcOiBodHRwczovL2hhdXM1MzUwLmNvbS9mbG9vcnBsYW5zL0JWQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWl3QXVmWDJ0ZFNnSklGM2FRdF8wS2htOEpCcXc3cFZFa0p4ZE4wWkZnOGVRdXVWcFY4UERKZnNBUUZJVWd6DAgJYggIABAAGAAgAA&is_vtc=1&cid=CAQS0wEAEQoqgZoMUffymb_d0mtMFNnxZa5-MVJmmbWUr3jGR-4Y7A89QFk-IeTswZRGHZ1AASuLfv2wlEdHCLL4D2PPGu9cSB-u483sAnfoemNAj0Y7YTHnM2x2cDw-Lz9FGb0eOS6FdFX2tmowPs-Gp0lHLyY4XsP8uM-p7lIqEXPq5aI7sgsJCWFiXXk9UkI2amDaWrTgix5nzPv0YkCpvg5o6eaMmsvAWUu-y4thL7wsEGyx9sscPlXEV17D6odR-_KALW4X5nSrzgZRBas8A1uesNUT&random=134752293",
+      "method": "GET",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://haus5350.com/floorplans/#",
+      "text": "___"
+    },
+    {
+      "href": "https://haus5350.com/floorplans/#content",
+      "text": "Skip to main content"
+    },
+    {
+      "href": "https://haus5350.com/floorplans/",
+      "text": "×"
+    },
+    {
+      "href": "https://haus5350.com/floorplans",
+      "text": "View Floorplans"
+    },
+    {
+      "href": "https://haus5350.com/floorplans/unit-e1e0c68582902ea1c75d238c5459f66f/",
+      "text": "Rosedale\n\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\tView unit\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t"
+    },
+    {
+      "href": "https://haus5350.com/floorplans/enfield-2/",
+      "text": ""
+    },
+    {
+      "href": "https://haus5350.com/floorplans/shoal-creek/",
+      "text": ""
+    },
+    {
+      "href": "https://haus5350.com/floorplans/clarksville/",
+      "text": ""
+    },
+    {
+      "href": "https://haus5350.com/floorplans/hyde-park/",
+      "text": ""
+    },
+    {
+      "href": "https://haus5350.com/floorplans/allandale/",
+      "text": ""
+    },
+    {
+      "href": "https://haus5350.com/floorplans/brentwood/",
+      "text": ""
+    },
+    {
+      "href": "https://haus5350.com/floorplans/hancock/",
+      "text": ""
+    },
+    {
+      "href": "https://haus5350.com/floorplans/rosedale/",
+      "text": ""
+    },
+    {
+      "href": "https://haus5350.com/floorplans/allandale-smart-unit/",
+      "text": ""
+    },
+    {
+      "href": "https://haus5350.com/floorplans/brentwood-smart-unit/",
+      "text": ""
+    }
+  ],
+  "title": "Available Studio, 1, or 2 bedroom apartments in Austin, TX | Haus 5350",
+  "error": null,
+  "html_len": 413232
+}

@@ -1,0 +1,1113 @@
+[
+ {
+  "name": "search_listings",
+  "title": "Search listings",
+  "annotations": {
+   "readOnlyHint": true,
+   "openWorldHint": false
+  },
+  "description": "Find buildings in the UT Austin listings by name, other name, address or id. Each has its id (for the other listing tools), neighborhood, lowest listed rent for a room of your own (`from`, null when only on request), plan count, whether the site lists it (it needs a neighborhood), and whether the team has edited it.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string",
+     "description": "Text to look for. Leave out to list every building."
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 200,
+     "description": "At most this many (25 by default)."
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "get_listing",
+  "title": "Get a listing",
+  "annotations": {
+   "readOnlyHint": true,
+   "openWorldHint": false
+  },
+  "description": "A building's records: its building record, its floor plans (objectID, unit_label, beds, baths, sqft, base_rent, availability, layout_image_url; up to 100) and its amenity scores, its photo gallery, plus the team's standing edits on them, their recent history, and its page on the site. Long fields (reviews, features, amenities_summary, notable_features) are left out unless full is true.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "The building id, from search_listings."
+    },
+    "plans": {
+     "type": "string",
+     "description": "Only floor plans whose name or id contains this, e.g. \"2 bed\"."
+    },
+    "full": {
+     "type": "boolean",
+     "description": "Every field of every record."
+    }
+   },
+   "required": [
+    "id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "update_listing",
+  "title": "Update listings",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": true
+  },
+  "description": "Change fields of catalog records and publish them together (the site shows them within about a minute). Put related changes in one call: each call republishes the catalog. Each edit's `changes` is a merge patch: the fields to set, with null to remove a field; objects merge, and lists and other values replace. Only the fields below can be edited, and only the ones you change are checked.\nbuildings: area (neighborhood key like west_campus; null takes the building off the site), address, property_type, _geoloc {lat,lng}, buildingImage (the cover photo), gallery (the photos after the cover on its page, in order: [{src, title}], up to 40; it replaces the site's built-in gallery for that building, so start from get_listing's gallery to add, remove or reorder), aliases (other names it is found by), provider, sourceUrl, verifiedAt, priceBasis, catalog_order, google_rating, google_rating_count, features {apartment,community,premium: lists}, amenities_summary, reviews. canonical_name only for buildings the team added: student reports and photos are filed under an imported building's name, so add aliases instead.\nfloor_plans (id <building>__<plan>): base_rent, beds, baths, sqft, unit_label (a [Per Installment/Person] tag prices it per person; \"Shared Bedroom\" marks a shared room), availability, layout_image_url (https), source_url.\namenities (the building's id): tiers {overall,...: text}, student_essentials {fitness_center, parking, study_rooms, printing, pool, laundry: yes|no|unknown}, estimated_amenity_rent_premium, notable_features [{name,...}].\nImages (buildingImage, layout_image_url, gallery) are public https:// addresses; new ones are copied to the site's own storage right after saving (images_copying counts them), and the site serves the copies. For a file on your computer, get an address with upload_listing_image first.\nEdits outlive catalog re-imports until revert_listing_edit undoes them. Building coordinates may be overridden by the site's own fixes.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "edits": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 50,
+     "description": "The changes, one per record.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "catalog": {
+        "type": "string",
+        "description": "Which catalog: buildings, floor_plans (a building's plans and prices) or amenities (its amenity scores).",
+        "enum": [
+         "buildings",
+         "floor_plans",
+         "amenities"
+        ]
+       },
+       "id": {
+        "type": "string",
+        "description": "The record id: the building id, or a floor plan's id from get_listing."
+       },
+       "changes": {
+        "type": "object",
+        "description": "The fields to change (null removes one).",
+        "additionalProperties": true
+       }
+      },
+      "required": [
+       "catalog",
+       "id",
+       "changes"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "reason": {
+     "type": "string",
+     "description": "Why: kept with the change, with who made it."
+    }
+   },
+   "required": [
+    "edits",
+    "reason"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "add_listing_record",
+  "title": "Add a listing record",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  },
+  "description": "Add a record the site doesn't show, published as update_listing publishes. A floor plan: { objectID: \"<building id>__<plan slug>\", property_objectID: \"<building id>\", unit_label, base_rent, beds, baths, sqft, availability }. A building: { objectID: \"<slug>\", canonical_name, area, address, _geoloc: {lat,lng}, property_type, buildingImage } (the site lists it once it has an area). Amenity scores take their building's id. The record stays the team's, even if a later import has the same id. To bring back a removed record, use revert_listing_edit.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "catalog": {
+     "type": "string",
+     "description": "Which catalog: buildings, floor_plans (a building's plans and prices) or amenities (its amenity scores).",
+     "enum": [
+      "buildings",
+      "floor_plans",
+      "amenities"
+     ]
+    },
+    "record": {
+     "type": "object",
+     "description": "The whole record, with its objectID.",
+     "additionalProperties": true
+    },
+    "reason": {
+     "type": "string",
+     "description": "Why: kept with the change, with who made it."
+    }
+   },
+   "required": [
+    "catalog",
+    "record",
+    "reason"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "remove_listing_record",
+  "title": "Remove a listing record",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "Take a building, floor plan or amenity record off the site. A record the team added is deleted; an imported one stays off through re-imports until revert_listing_edit brings it back, with the team's earlier changes to it. To take a building off the site but keep its plans, update its area to null instead.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "catalog": {
+     "type": "string",
+     "description": "Which catalog: buildings, floor_plans (a building's plans and prices) or amenities (its amenity scores).",
+     "enum": [
+      "buildings",
+      "floor_plans",
+      "amenities"
+     ]
+    },
+    "id": {
+     "type": "string",
+     "description": "The record id."
+    },
+    "reason": {
+     "type": "string",
+     "description": "Why: kept with the change, with who made it."
+    }
+   },
+   "required": [
+    "catalog",
+    "id",
+    "reason"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "revert_listing_edit",
+  "title": "Revert a listing edit",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "Undo the team's standing edit on one record. Reverting a removal brings the record back with the changes it had before (revert again to drop those); reverting changes shows the record as the catalog import has it; reverting an added record deletes it.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "catalog": {
+     "type": "string",
+     "description": "Which catalog: buildings, floor_plans (a building's plans and prices) or amenities (its amenity scores).",
+     "enum": [
+      "buildings",
+      "floor_plans",
+      "amenities"
+     ]
+    },
+    "id": {
+     "type": "string",
+     "description": "The record id."
+    },
+    "reason": {
+     "type": "string",
+     "description": "Why: kept with the change, with who made it."
+    }
+   },
+   "required": [
+    "catalog",
+    "id",
+    "reason"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "upload_listing_image",
+  "title": "Upload a listing image",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  },
+  "description": "Get an image onto Rate My Rent's own storage, for a cover (buildingImage), a floor plan's image (layout_image_url) or a gallery photo set with update_listing. For a file on this computer: pass its file path, then run the returned curl command (a one-time link, 15 minutes); it answers with the image's url. For an image on the web: pass its url to copy it now and confirm it can be (update_listing also copies new addresses by itself). JPEG, PNG, WebP, GIF, AVIF or SVG, up to 15 MB; the site serves files as they are, so use web-sized images (about 1600 px wide, under 1 MB).",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "file": {
+     "type": "string",
+     "description": "The path of an image file to upload, e.g. ~/Downloads/lobby.jpg."
+    },
+    "url": {
+     "type": "string",
+     "description": "Instead: a public https:// image address to copy."
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "list_listing_edits",
+  "title": "List listing edits",
+  "annotations": {
+   "readOnlyHint": true,
+   "openWorldHint": false
+  },
+  "description": "Every standing team edit to the listings, newest first: the record, the edit (patch: the fields changed from the import; set: the team's whole record; remove), why, who and when.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "catalog": {
+     "type": "string",
+     "description": "Which catalog: buildings, floor_plans (a building's plans and prices) or amenities (its amenity scores).",
+     "enum": [
+      "buildings",
+      "floor_plans",
+      "amenities"
+     ]
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "list_guides",
+  "title": "List guides",
+  "annotations": {
+   "readOnlyHint": true,
+   "openWorldHint": false
+  },
+  "description": "A campus's guides (articles at /<campus>/guides/<slug>), drafts and published, with their Markdown bodies and ids.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "campus": {
+     "type": "string",
+     "description": "Campus id: ut-austin, umich or texas-am.",
+     "enum": [
+      "ut-austin",
+      "umich",
+      "texas-am"
+     ]
+    }
+   },
+   "required": [
+    "campus"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "save_guide",
+  "title": "Save a guide",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "Create a guide (campus and title, without id), or change one (id plus only the fields to change; the others keep their values, and the old version is kept as a revision). A published guide shows changes at once; changing its slug moves its address. The body is Markdown. A line like :::top-buildings layout=4x4 area=\"West Campus\" sort=cheapest min=3 limit=10 shows a live ranking from student rent reports (sort: cheapest, priciest or most-reported; layout 4x4, 4x2, 2x2, 1x1_studio or other, and area, optional; min reports 1-50, default 3; limit 1-25, default 10). A line like :::embed url=https://thedailytexan.com/... title=\"Its title\" shows that page in a frame with a link to it (only thedailytexan.com pages). :::facts Median rent=$1,425 | Walk to UT=5 min shows a row of stats, and :::bars Elevators=271 | Fees=90 a bar chart (values numbers; up to 6 facts or 20 bars). Link buildings as [Name](/ut-austin/apartments/<slug>).",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "integer",
+     "description": "The guide to change; leave out to create one."
+    },
+    "campus": {
+     "type": "string",
+     "description": "Campus id: ut-austin, umich or texas-am.",
+     "enum": [
+      "ut-austin",
+      "umich",
+      "texas-am"
+     ]
+    },
+    "title": {
+     "type": "string",
+     "description": "Up to 120 characters."
+    },
+    "slug": {
+     "type": "string",
+     "description": "Its address after /guides/; made from the title when a new guide leaves it out."
+    },
+    "description": {
+     "type": "string",
+     "description": "Up to 300 characters: search engines show it, and publishing needs it."
+    },
+    "body": {
+     "type": "string",
+     "description": "Markdown, up to 100,000 characters."
+    },
+    "coverImage": {
+     "type": "string",
+     "description": "An https:// address or a path on the site; empty removes it."
+    },
+    "authorName": {
+     "type": "string",
+     "description": "The byline, up to 80 characters; empty credits Rate My Rent."
+    },
+    "authorImage": {
+     "type": "string",
+     "description": "The author's photo (shown as a circle): an https:// address or a path on the site; empty removes it."
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "publish_guide",
+  "title": "Publish or unpublish a guide",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "Publish a guide on the site, or take it back to a draft.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "integer"
+    },
+    "published": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "id",
+    "published"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "delete_guide",
+  "title": "Delete a guide",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "Delete a guide and its revisions permanently.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "import_videos",
+  "title": "Import videos",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": true
+  },
+  "description": "Add Rate My Rent's videos from a list: one entry per video, with every link it was posted at (TikTok, Instagram post or reel, YouTube; share links are followed) and/or its own file (from upload_video_file), so the same video on two platforms is one video with two posts. A video with a file plays it on its page, unless update_video chooses a post. An entry with a link or file already imported changes that video instead: its new links are added, and only the fields given replace the saved ones (buildings replaces its buildings). New videos take their title, description and cover image from YouTube's details where they have a YouTube link, and their date from a TikTok link. TikTok and Instagram share no caption or cover, so a video without a YouTube link needs a title, and can be given a thumbnail (a cover image's address). buildings are the buildings the video covers, in order, by name, other name or search_buildings id; they get the video on their pages. The first call previews and keeps what it read for an hour: check each video's problems and what will be saved, then apply with preview:false and the returned previewToken (the list needn't be sent again). Nothing is saved if any video has a problem. publish:true publishes the new videos at /<campus>/videos/<slug>, otherwise they are drafts; it never changes whether an existing video is published (update_video does).",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "campus": {
+     "type": "string",
+     "description": "Campus id: ut-austin, umich or texas-am.",
+     "enum": [
+      "ut-austin",
+      "umich",
+      "texas-am"
+     ]
+    },
+    "videos": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 50,
+     "description": "The videos, up to 50 per call.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "urls": {
+        "type": "array",
+        "maxItems": 5,
+        "items": {
+         "type": "string",
+         "description": "A post's link."
+        },
+        "description": "Every link this video was posted at, one per platform; may be empty with a file."
+       },
+       "file": {
+        "type": "string",
+        "description": "The video's own file, which the site plays itself: the key upload_video_file returned (v-\u2026.mp4)."
+       },
+       "title": {
+        "type": "string",
+        "description": "Up to 120 characters; new videos default to their caption's first line."
+       },
+       "description": {
+        "type": "string",
+        "description": "Up to 1,000 characters; new videos default to their caption."
+       },
+       "buildings": {
+        "type": "array",
+        "maxItems": 20,
+        "items": {
+         "type": [
+          "string",
+          "integer"
+         ]
+        },
+        "description": "The buildings it covers: names or search_buildings ids."
+       },
+       "postedAt": {
+        "type": "string",
+        "description": "The day it was first posted, as 2026-09-03; read from TikTok links when left out."
+       },
+       "duration": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Its length in seconds."
+       },
+       "thumbnail": {
+        "type": "string",
+        "description": "A cover image's https:// address, copied to the site's storage."
+       }
+      },
+      "required": [],
+      "additionalProperties": false
+     }
+    },
+    "publish": {
+     "type": "boolean",
+     "description": "Publish the new videos (true) or keep them as drafts (false, the default)."
+    },
+    "preview": {
+     "type": "boolean",
+     "default": true
+    },
+    "previewToken": {
+     "type": "string",
+     "description": "Token from the preview; required to apply."
+    }
+   },
+   "required": [
+    "campus"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "upload_video_file",
+  "title": "Upload a video file",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  },
+  "description": "Host a video on Rate My Rent itself, for one that isn't on TikTok, Instagram or YouTube or should play without their players. Returns a one-time link and the curl command that uploads one MP4 (H.264, at most 95 MB). Export anything else first, e.g. `ffmpeg -i in.mov -c:v libx264 -crf 23 -vf \"scale='min(iw,1080)':-2\" -c:a aac -movflags +faststart out.mp4`. Run the command with the file's path; it answers with the file's key, which import_videos takes as an entry's `file`, with a title and a thumbnail (a cover image's address: upload_listing_image gives a file on this computer one). A refused or interrupted upload can be sent again with the same link.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "file": {
+     "type": "string",
+     "description": "The path of the MP4 on this computer, e.g. ~/Movies/rise-tour.mp4."
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "list_videos",
+  "title": "List videos",
+  "annotations": {
+   "readOnlyHint": true,
+   "openWorldHint": false
+  },
+  "description": "A campus's videos, drafts and published, newest first: ids, addresses, posts with their links and players, buildings, cover and dates. query matches titles, addresses, building names and links.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "campus": {
+     "type": "string",
+     "description": "Campus id: ut-austin, umich or texas-am.",
+     "enum": [
+      "ut-austin",
+      "umich",
+      "texas-am"
+     ]
+    },
+    "query": {
+     "type": "string",
+     "description": "Text to look for."
+    },
+    "status": {
+     "type": "string",
+     "description": "Only drafts or only published.",
+     "enum": [
+      "draft",
+      "published"
+     ]
+    }
+   },
+   "required": [
+    "campus"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "update_video",
+  "title": "Update a video",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": true
+  },
+  "description": "Change a video's fields (only those given), publish or unpublish it, or take posts off it. Add posts with import_videos (an entry with one of its links and the new ones). Changing the slug moves its page.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "integer"
+    },
+    "title": {
+     "type": "string",
+     "description": "Up to 120 characters."
+    },
+    "slug": {
+     "type": "string",
+     "description": "Its address after /videos/."
+    },
+    "description": {
+     "type": "string",
+     "description": "Up to 1,000 characters."
+    },
+    "buildings": {
+     "type": "array",
+     "maxItems": 20,
+     "items": {
+      "type": [
+       "string",
+       "integer"
+      ]
+     },
+     "description": "Replaces its buildings: names or search_buildings ids, in order; [] removes them."
+    },
+    "thumbnail": {
+     "type": "string",
+     "description": "A cover image's https:// address; empty removes it."
+    },
+    "postedAt": {
+     "type": "string",
+     "description": "Like 2026-09-03; empty clears it."
+    },
+    "duration": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "minimum": 1,
+     "description": "Seconds; null clears it."
+    },
+    "player": {
+     "type": "string",
+     "description": "Which of its posts the page plays: tiktok, instagram or youtube; empty for the default: its own file if it has one, else TikTok, then YouTube, then Instagram."
+    },
+    "published": {
+     "type": "boolean"
+    },
+    "removeUrls": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "description": "A post link to take off this video."
+     }
+    }
+   },
+   "required": [
+    "id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "delete_video",
+  "title": "Delete a video",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "Delete a video, its posts, its building links and its hosted file permanently. To hide it, unpublish it with update_video instead (its page and file stop being served).",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "search_buildings",
+  "title": "Search community buildings",
+  "annotations": {
+   "readOnlyHint": true,
+   "openWorldHint": false
+  },
+  "description": "Find active community profiles on a campus by canonical name, alias or numeric id. IDs are database IDs, not listing catalog IDs. Returns profile links, aliases, property types and locations.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "campus": {
+     "type": "string",
+     "description": "Campus id: ut-austin, umich or texas-am.",
+     "enum": [
+      "ut-austin",
+      "umich",
+      "texas-am"
+     ]
+    },
+    "query": {
+     "type": "string",
+     "description": "Name, alias or numeric database id."
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 200
+    }
+   },
+   "required": [
+    "campus"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "create_building",
+  "title": "Create a community building profile",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  },
+  "description": "Register a missing building under its correct name, immediately available to community feedback and building selection. Existing names return the matching building without creating a duplicate. Does not create rental prices or floor plans. Coordinates are optional; profiles without them have no map pin.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "campus": {
+     "type": "string",
+     "description": "Campus id: ut-austin, umich or texas-am.",
+     "enum": [
+      "ut-austin",
+      "umich",
+      "texas-am"
+     ]
+    },
+    "name": {
+     "type": "string",
+     "description": "Correct building name, at most 200 characters."
+    },
+    "propertyType": {
+     "type": "string",
+     "description": "Building type.",
+     "enum": [
+      "apartment",
+      "condo",
+      "co_op",
+      "greek",
+      "student_housing",
+      "house",
+      "mixed_use",
+      "other"
+     ]
+    },
+    "area": {
+     "type": "string",
+     "description": "Existing neighborhood name or slug; optional."
+    },
+    "lat": {
+     "type": "number",
+     "minimum": -90,
+     "maximum": 90
+    },
+    "lng": {
+     "type": "number",
+     "minimum": -180,
+     "maximum": 180
+    },
+    "reason": {
+     "type": "string",
+     "description": "Why: kept with the change, with who made it."
+    }
+   },
+   "required": [
+    "campus",
+    "name",
+    "propertyType",
+    "reason"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "get_contribution",
+  "title": "Read complete feedback",
+  "annotations": {
+   "readOnlyHint": true,
+   "openWorldHint": false
+  },
+  "description": "Read all submitted answers, original building name, current assignment, private manual-import source and operator history. No student account identity is returned.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "Contribution id, such as surveys:42."
+    }
+   },
+   "required": [
+    "id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "route_contributions",
+  "title": "Route feedback to the correct building",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "Correct the building for selected feedback without changing original text or authorship. First call previews affected records; apply with preview:false and the returned previewToken. An optional alias remembers a selected submitted name for other and future feedback on the same campus; existing explicit assignments win. Conflicting aliases are rejected. Moving rent feedback withdraws any published property response for review.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "ids": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 50,
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "description": "Contribution id."
+     }
+    },
+    "buildingId": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "alias": {
+     "type": "string",
+     "description": "Optional submitted name to remember; omit to move only selected records."
+    },
+    "preview": {
+     "type": "boolean",
+     "default": true
+    },
+    "previewToken": {
+     "type": "string",
+     "description": "Token from the exact preview; required to apply."
+    },
+    "reason": {
+     "type": "string",
+     "description": "Why: kept with the change, with who made it."
+    }
+   },
+   "required": [
+    "ids",
+    "buildingId",
+    "reason"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "add_contribution",
+  "title": "Add externally received feedback",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  },
+  "description": "Record real feedback received elsewhere as an anonymous manual import, with private source and operator history. Published immediately. retryKey must be reused when retrying the same save. Never invent feedback or claim it came from a verified student account.\nanswers by kind:\nsubmissions: layout (text), rent (whole USD, required); optional note, utils (boolean), utilityCost, parking (boolean), parkingCost, isOwnPlace, signingMonth, signingYear, doubleOccupancy, smartHousing, renewal, previousRent, rentChange, renewalNote.\nratings: rating (integer 1\u20135).\nsurveys: optional elevatorCount, elevatorUptime (0\u2013100), maintenanceRating (1\u201310), maintenanceNote, quality, complaints (list of labels), complaintOther, extraNotes.\nreviews (UT Austin only): rating (integer 1\u20135), review (text), optional date.\nDo not include building/name, identity, id or timestamp fields in answers.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "buildingId": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "kind": {
+     "type": "string",
+     "description": "Feedback type.",
+     "enum": [
+      "submissions",
+      "ratings",
+      "surveys",
+      "reviews"
+     ]
+    },
+    "answers": {
+     "type": "object",
+     "description": "Feedback fields as described above.",
+     "additionalProperties": true
+    },
+    "sourceReference": {
+     "type": "string",
+     "description": "Private source reference, e.g. survey response identifier; at most 2000 characters."
+    },
+    "retryKey": {
+     "type": "string",
+     "description": "Unique stable key for this entry, at most 200 characters."
+    },
+    "reason": {
+     "type": "string",
+     "description": "Why: kept with the change, with who made it."
+    }
+   },
+   "required": [
+    "buildingId",
+    "kind",
+    "answers",
+    "sourceReference",
+    "retryKey",
+    "reason"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "list_contributions",
+  "title": "List student contributions",
+  "annotations": {
+   "readOnlyHint": true,
+   "openWorldHint": false
+  },
+  "description": "Students' contributions to one product, oldest first, a page at a time: rent reports, ratings and surveys (ut-rent, umich-rent, tamu-rent) or listings, reviews and sublease posts (ut-leases). Each has its id (kind:number) and whether it is hidden. Filter unmatched:true to find locations needing assignment; get_contribution reads full answers and history.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "app": {
+     "type": "string",
+     "description": "The product.",
+     "enum": [
+      "ut-rent",
+      "umich-rent",
+      "tamu-rent",
+      "ut-leases"
+     ]
+    },
+    "cursor": {
+     "type": "string",
+     "description": "continueCursor from the previous page; keep the same filters."
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 50
+    },
+    "kind": {
+     "type": "string",
+     "description": "Contribution type."
+    },
+    "buildingId": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "submittedName": {
+     "type": "string",
+     "description": "Partial original building name."
+    },
+    "unmatched": {
+     "type": "boolean"
+    },
+    "status": {
+     "type": "string",
+     "description": "Visibility.",
+     "enum": [
+      "published",
+      "hidden",
+      "withdrawn"
+     ]
+    }
+   },
+   "required": [
+    "app"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "moderate_contribution",
+  "title": "Hide or restore a contribution",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "Remove a contribution from public view, or restore it. Removal is recoverable; the record and reason are retained.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "Its id, like submissions:42."
+    },
+    "hidden": {
+     "type": "boolean"
+    },
+    "reason": {
+     "type": "string",
+     "description": "Why: kept with the change, with who made it."
+    }
+   },
+   "required": [
+    "id",
+    "hidden",
+    "reason"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "list_reports",
+  "title": "List reported content",
+  "annotations": {
+   "readOnlyHint": true,
+   "openWorldHint": false
+  },
+  "description": "Content students reported from the app or site as spam, offensive, harassment, personal information or false, newest first (open ones by default). Each has the reported text, how many times that item was reported, and, for rent reports, surveys and lease reviews, its contribution id for moderate_contribution. Google reviews come from the listing catalog and can't be hidden here. Apple expects reports to be acted on within 24 hours.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "status": {
+     "type": "string",
+     "description": "Which reports.",
+     "enum": [
+      "open",
+      "actioned",
+      "dismissed"
+     ]
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "resolve_report",
+  "title": "Close a content report",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "Close an open report, and every other open report about the same item, as actioned (you hid or changed the content) or dismissed (it was fine), with a note saying what you did. Hide content with moderate_contribution first.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "The report id from list_reports."
+    },
+    "status": {
+     "type": "string",
+     "description": "Outcome.",
+     "enum": [
+      "actioned",
+      "dismissed"
+     ]
+    },
+    "note": {
+     "type": "string",
+     "description": "What you did, at most 1000 characters."
+    }
+   },
+   "required": [
+    "id",
+    "status",
+    "note"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "admin",
+  "title": "Other admin operations",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  },
+  "description": "The rest of /admin, by method, with its args. Saves replace every field: read the current values first and send them all.\n- status {}: catalog sources and recent imports.\n- showcase.get {campus}; showcase.building.save {campus, id (catalog building id), name, value (the whole settings object, as showcase.get shows it)}; showcase.publish|showcase.building.remove {campus, id}; showcase.pause {campus, id, paused}; showcase.preview.create {campus, id, note, days}, whose token opens /preview?token=<token>&returnTo=/ut-austin; showcase.preview.list {}; showcase.preview.revoke {id}; showcase.leads.list {}; showcase.leads.update {id, status: new|contacted|closed}.\n- advertisers.list {}; advertisers.save {buildingId, catalogId, tier: profile|showcase, status: draft|active|paused|ended, starts, ends, paymentReference, recipient, recipientVerified} (every field; left-out ones are cleared); advertisers.pauseCampus {enabled}: enabled true turns UT Austin's paid placements on, false pauses them; advertisers.media.decide {id, status: approved|rejected}; advertisers.notifications.retry {id}; advertisers.report {buildingId}.\n- responses.reps {}; responses.link {campus, building, who (their handle), evidence, buildingId?}; responses.unlink {campus, building, account}, with account and building exactly as responses.reps lists them (it reports ok even when nothing matched, so check responses.reps after); responses.queue {status: pending|approved|rejected}; responses.decide {id, approve, reason}.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "method": {
+     "type": "string",
+     "description": "The operation.",
+     "enum": [
+      "status",
+      "showcase.get",
+      "showcase.building.save",
+      "showcase.publish",
+      "showcase.building.remove",
+      "showcase.pause",
+      "showcase.preview.create",
+      "showcase.preview.list",
+      "showcase.preview.revoke",
+      "showcase.leads.list",
+      "showcase.leads.update",
+      "advertisers.list",
+      "advertisers.save",
+      "advertisers.pauseCampus",
+      "advertisers.media.decide",
+      "advertisers.notifications.retry",
+      "advertisers.report",
+      "responses.reps",
+      "responses.link",
+      "responses.unlink",
+      "responses.queue",
+      "responses.decide"
+     ]
+    },
+    "args": {
+     "type": "object",
+     "description": "The operation's args.",
+     "additionalProperties": true
+    }
+   },
+   "required": [
+    "method"
+   ],
+   "additionalProperties": false
+  }
+ }
+]

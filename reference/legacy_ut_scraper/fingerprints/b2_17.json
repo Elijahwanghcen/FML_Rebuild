@@ -1,0 +1,427 @@
+{
+  "src_id": "b2_17",
+  "url": "https://www.theoaksonchisholmtrail.com/Floor-plans.aspx",
+  "final_url": "https://www.theoaksonchisholmtrail.com/Floor-plans.aspx",
+  "platforms": {
+    "entrata": 1,
+    "realpage": 2,
+    "rentcafe": 1,
+    "funnel": 2,
+    "greystar": 1,
+    "sightmap": 1,
+    "engrain": 1
+  },
+  "network": [
+    {
+      "url": "https://cdn.cookielaw.org/consent/e5056b0b-d917-4b0d-a861-1a5904b441f8/c842e15a-ffc4-468b-b91d-37bc57fb54b7/en.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 53793,
+      "interesting": true,
+      "preview": "{\"DomainData\":{\"pccloseButtonType\":\"Icon\",\"pclifeSpanYr\":\"Year\",\"pclifeSpanYrs\":\"Years\",\"pclifeSpanSecs\":\"A few seconds\",\"pclifeSpanWk\":\"Week\",\"pclifeSpanWks\":\"Weeks\",\"pccontinueWithoutAcceptText\":\"Continue without Accepting\",\"MainText\":\"Privacy Preference Center\",\"MainInfoText\":\"When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\",\"AboutText\":\"More information\",\"AboutCookiesText\":\"Your Privacy\",\"ConfirmText\":\"Allow All\",\"AllowAllText\":\"Save Settings\",\"CookiesUsedText\":\"Cookies used\",\"CookiesDescText\":\"Description\",\"AboutLink\":\"https://cookiepedia.co.uk/giving-consent-to-cookies\",\"ActiveText\":\"Active\",\"AlwaysActiveText\":\"Always Active\",\"AlwaysInactiveText\":\"Always Inactive\",\"PCShowAlwaysActiveToggle\":true,\"AlertNoticeText\":\"By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202408.1.0/assets/otFloatingRoundedIcon.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 16326,
+      "interesting": true,
+      "preview": "\n            {\n                \"name\": \"otFloatingRoundedIcon\",\n                \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtYmFubmVyLXNkayIgY2xhc3M9Im90RmxvYXRpbmdSb3VuZGVkSWNvbiB2ZXJ0aWNhbC1hbGlnbi1jb250ZW50Ij48ZGl2IHJvbGU9ImRpYWxvZyI+PCEtLSBDb29raWUgQnV0dG9uIC0tPjxkaXYgaWQ9Im9uZXRydXN0LWNvb2tpZS1idG4tY29udGFpbmVyIj48YnV0dG9uIGNsYXNzPSJvdC1saW5rLWJ0biIgaWQ9Im9uZXRydXN0LWNvb2tpZS1idG4iIHJvbGU9ImJ1dHRvbiIgYXJpYS1sYWJlbD0iQ29va2llcyI+PHN2ZyB3aWR0aD0iNjUiIGhlaWdodD0iNjUiIHZpZXdCb3g9Ii0yIC0yIDM1IDM1IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5Db29raWVzIEJ1dHRvbjwvdGl0bGU+PGcgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48Y2lyY2xlIGN4PSIxNSIgY3k9IjE1IiByPSIxNi41IiBmaWxsPSIjMmUzNjQzIi8+PGNpcmNsZSBjeD0iMTUiIGN5PSIxNSIgcj0iMTQuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE1IiBjeT0iMTUiIHI9IjE0IiBmaWxsPSIjMmUzNjQzIi8+PHBhdGggZD0iTTI1IDE0Ljk1VjE1YzAgNS41MjMtNC40NzcgMTAtMTAgMTBTNSAyMC41MjMgNSAxNWMwLTQuODQyIDMuNDQyLTguODgxIDguMDEzLTkuODAzQTMuNSAzLjUgMCAwIDAgMTYuMTMgOC45OGE0IDQgMCAwIDAgNi4wMjUgNC4zOUEyLjUwMSAyLjUwMSAwIDAgMCAyNSAxNC45NXoiIHN0cm9rZT0iIzMyM0Y0RSIgc3Ryb2tlLXdpZHRoPSIuNSIgZmlsbD0iI0ZGRiIvPjxjaXJjbGUgZmlsbD0iI0JEQkRCRCIgY3g9IjEwIiBjeT0iMTIiIHI9IjIiLz48Y2lyY2xlIGZpbGw9IiNCREJEQkQiIGN4PSIxMi41IiBjeT0iMTkuNSIgcj0iMS41Ii8+PGNpcmNsZSBmaWxsPSIjQkRCREJEIiBjeD0iMjAiIGN5PSIxOCIgcj0iMiIvPjxjaXJjbGUgZmlsbD0iIzZDQzA0QSIgY3g9IjE0IiBjeT0iMTQiIHI9IjEiLz48Y2lyY2xlIGZpbGw9IiM2Q0MwNEEiIGN4PSIxNyIgY3k9IjIyIiByPSIxIi8+PGNpcmNsZSBmaWxsPSIjNkNDMDRBIiBjeD0iOSIgY3k9IjE4IiByPSIxIi8+PC9nPjwvc3ZnPjwvYnV0dG9uPjw",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202408.1.0/assets/otCommonStyles.css",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 24745,
+      "interesting": true,
+      "preview": "#onetrust-banner-sdk .onetrust-vendors-list-handler{cursor:pointer;color:#1f96db;font-size:inherit;font-weight:bold;text-decoration:none;margin-left:5px}#onetrust-banner-sdk .onetrust-vendors-list-handler:hover{color:#1f96db}#onetrust-banner-sdk:focus{outline:2px solid #000;outline-offset:-2px}#onetrust-banner-sdk a:focus{outline:2px solid #000}#onetrust-banner-sdk #onetrust-accept-btn-handler,#onetrust-banner-sdk #onetrust-reject-all-handler,#onetrust-banner-sdk #onetrust-pc-btn-handler{outline-offset:1px}#onetrust-banner-sdk.ot-bnr-w-logo .ot-bnr-logo{height:64px;width:64px}#onetrust-banner-sdk .ot-tcf2-vendor-count.ot-text-bold{font-weight:bold}#onetrust-banner-sdk .ot-close-icon,#onetrust-pc-sdk .ot-close-icon,#ot-sync-ntfy .ot-close-icon{background-size:contain;background-repeat:no-repeat;background-position:center;height:12px;width:12px}#onetrust-banner-sdk .powered-by-logo,#onetrust-banner-sdk .ot-pc-footer-logo a,#onetrust-pc-sdk .powered-by-logo,#onetrust-pc-sdk .ot-pc-footer-logo a,#ot-sync-ntfy .powered-by-logo,#ot-sync-ntfy .ot-pc-footer-logo a{background-size:contain;background-repeat:no-repeat;background-position:center;height:25px;width:152px;display:block;text-decoration:none;font-size:.75em}#onetrust-banner-sdk .powered-by-logo:hover,#onetrust-banner-sdk .ot-pc-footer-logo a:hover,#onetrust-pc-sdk .powered-by-logo:hover,#onetrust-pc-sdk .ot-pc-footer-logo a:hover,#ot-sync-ntfy .powered-by-logo:hover,#ot-sync-ntfy .ot-pc-footer-logo a:hover{color:#565656}#onet",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8989456/floorplans",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 32897,
+      "interesting": true,
+      "preview": "{\"status\":200,\"message\":\"\",\"response\":{\"propertyKey\":\"508398924566\",\"modifiedTimestamp\":\"Tue Jul 07 17:16:23 CDT 2026\",\"companyId\":\"322\",\"floorplans\":[{\"id\":\"10987100\",\"name\":\"Crenshaw\",\"totalRoomCount\":0,\"floorCount\":0,\"bedRooms\":\"3\",\"bathRooms\":\"2.5\",\"depositTypeString\":\"Specify\",\"depositAmount\":750.0,\"depositDescription\":\"Deposit\",\"fireplaceType\":null,\"floorType\":null,\"heatType\":null,\"rangeType\":null,\"airConditionType\":null,\"floorPlanImages\":[{\"src\":\"https://capi.myleasestar.com/v2/dimg/166970432/%s/166970432.jpg\",\"httpSrc\":null,\"caption\":\"Crenshaw floor plan The Oaks on Chisholm Trail\",\"subtext\":\"Crenshaw floor plan The Oaks on Chisholm Trail\",\"maxWidth\":\"2000\",\"maxHeight\":\"879\",\"tag\":\"3D Furnished\",\"displaySequence\":20,\"mediaId\":166970432,\"alt\":\"Resized\",\"mediaType\":\"essential\"}],\"floorPlanVideos\":[],\"floorPlanMedia\":[],\"floorPlanAmenities\":null,\"floorPlanCustomAmenities\":null,\"rentRange\":\"From $2,589\",\"rentType\":\"Rent Range\",\"specials\":null,\"comment\":\"Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8989456/PropertyDetails",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 8462,
+      "interesting": true,
+      "preview": "{\"status\":200,\"message\":\"\",\"response\":{\"active\":true,\"name\":\"The Oaks on Chisholm Trail\",\"id\":\"8989456\",\"address\":{\"address2\":\"\",\"postalCode\":\"78681\",\"countyName\":\"Williamson\",\"countryName\":\"United States\",\"address1\":\"3000 Chisholm Trail Road\",\"stateName\":\"Texas\",\"cityName\":\"Round Rock\",\"countryCode\":\"USA\",\"stateCode\":\"TX\"},\"latitude\":30.5453908,\"longitude\":-97.6950731,\"leadChannelAttributes\":[{\"webAnalyticsKey\":null,\"leadChannelId\":9,\"phoneNumber\":\"5129676217\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"Rent.\"},{\"webAnalyticsKey\":null,\"leadChannelId\":295,\"phoneNumber\":\"5129676217\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"Appointment Widget\"},{\"webAnalyticsKey\":null,\"leadChannelId\":237,\"phoneNumber\":\"5126415420\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"Greystar\"},{\"webAnalyticsKey\":null,\"leadChannelId\":145,\"phoneNumber\":\"5127686230\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"Zillow Rental Network\"},{\"webAnalyticsKey\":null,\"leadChannelId\":203,\"phoneNumber\":\"5126410193\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"ApartmentList.com\"},{\"webAnalyticsKey\":null,\"leadChannelId\":11,\"phoneNumber\":\"5127680658\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"Apartments.com Network\"},{\"webAnalyticsKey\":null,\"leadChannelId\":181,\"phoneNumber\":\"9999999999\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"Leasing Tablet\"},{\"webAnalyticsKey\":\"UA-34758307-2\",\"leadChannelId\":4,\"phoneNumber\":\"5127293808\",\"clientAnalyticsKey\":\"null\",\"leadChannelName\":\"Website\"},{\"webAnalyticsKey\":null,\"leadCh",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8989456/amenities?",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 3112,
+      "interesting": true,
+      "preview": "{\"status\":200,\"message\":\"\",\"response\":{\"id\":8989456,\"name\":\"The Oaks on Chisholm Trail\",\"amenities\":null,\"customAmenities\":[\"Sparkling Swimming Pool\",\"Bark Park\",\"Gated Community\",\"Private Yards\",\"2 Car Attached Garage\",\"Spruce Concierge Services\"],\"parkingType\":\"Multiple\",\"parkingAssignmentAvailable\":false,\"parkingComment\":\"Please call our leasing office for complete parking policy.\",\"petPolicyRestrictions\":\"We welcome 2 pets per home. There is a $300 Pet Deposit and $300 Pet Fee per pet. Pet Rent is $25 per pet per month. Breed restrictions do apply. Contact us for more details.\",\"oneTimePetFee\":300.0,\"monthlyPetRentMax\":null,\"monthlyPetRentMin\":null,\"numberOfPetsAllowed\":2,\"petsAllowed\":true,\"petPolicyType\":\"OTHER\",\"petPolicyOther\":\"\",\"propertyKey\":\"508398924566\",\"companyId\":322,\"modifiedTimestamp\":\"Tue Jul 07 11:31:13 CDT 2026\",\"propStandardAmenities\":null,\"propCustomAmenities\":[{\"displaySequence\":10,\"amenityPartnerId\":null,\"name\":\"Sparkling Swimming Pool\",\"id\":\"10957966\",\"imageUrl\":null,\"httpsImageUrl\":null,\"unifiedImageUrls\":null,\"unifiedHttpImageUrls\":null,\"mitsAmenityName\":null,\"display\":true,\"leased\":true,\"description\":\"Sparkling Swimming Pool\",\"amenityType\":\"PROP_CUSTOM_AMENITY\",\"actualName\":\"Sparkling Swimming Pool\",\"partnerPropertyIds\":[\"5138542\"]},{\"displaySequence\":20,\"amenityPartnerId\":null,\"name\":\"Bark Park\",\"id\":\"10950671\",\"imageUrl\":null,\"httpsImageUrl\":null,\"unifiedImageUrls\":null,\"unifiedHttpImageUrls\":null,\"mitsAmenityName\":null,\"display\":true,\"leased\":tr",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8989456/detail",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 2685,
+      "interesting": true,
+      "preview": "{\"propertyId\":8989456,\"section8\":{\"rentalAssistanceProgram\":false,\"sectionEightNotes\":null},\"termsAndQualification\":{\"furnishedHome\":false,\"furnishedHomeInfo\":null,\"availableLeaseOptions\":\"12,13,14,15,16,17,18,19,20,21,22,23,24\",\"corporateLeases\":false,\"corporateLeaseInfo\":null,\"residentsPerRoom\":null,\"childrenRecognizedAge\":null,\"preferredEmployerDetails\":null,\"numberToQualify\":null,\"rentType\":null,\"riskAssessment\":false,\"creditCheck\":false,\"criminalCheck\":false,\"employmentCheck\":false,\"rentalHistoryCheck\":false,\"rentalAssistanceProgramNotes\":null,\"cosignersAllowed\":false,\"cosignersTerms\":null,\"guarantorsAllowed\":false,\"guarantorsTerms\":null,\"otherNotes\":null},\"contactInformation\":{\"faxNumber\":null,\"websiteNumber\":\"5127293808\",\"phoneNumber\":\"5129676217\",\"backline\":\"\",\"emailAddress\":\"redacted@example.com\"},\"customAmenitiesMap\":{\"smartCard\":\"No\",\"keyPad\":\"No\",\"remoteControl\":\"No\",\"modelHometoView\":\"No\",\"townHousePropertyOnly\":\"No\",\"feesorDeposit\":null,\"sizeofModelHome\":null,\"SmokingUnitsAvailable\":\"No\"},\"keySellingPoints\":[{\"type\":\"neighborhood\",\"text\":\"Minutes to many restaurants and premier shopping!\"},{\"type\":\"neighborhood\",\"text\":\"Great Schools!\"},{\"type\":\"neighborhood\",\"text\":\"Catch a baseball game at the Dell Diamond\"},{\"type\":\"home\",\"text\":\"Private Yards\"},{\"type\":\"home\",\"text\":\"Soaring Ceilings\"},{\"type\":\"home\",\"text\":\"2-car attached garages\"},{\"type\":\"home\",\"text\":\"Gourmet Kitchens\"}],\"timeZoneAndDST\":{\"timeZone\":\"CST\",\"isDST\":false},\"primaryAdvantage\":\"As a",
+      "postData": null
+    },
+    {
+      "url": "https://sightmap.com/app/api/v1/yjp2z72zpxl/sightmaps/39921",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 369355,
+      "interesting": true,
+      "preview": "{\"data\":{\"id\":\"39921\",\"pricing_tier\":\"paid_tier\",\"asset\":{\"id\":\"19460\",\"name\":\"The Oaks on Chisholm Trail\"},\"asset_outbound_links\":[],\"amenities\":[{\"id\":\"99397\",\"title\":\"Pool\",\"description\":null,\"iframe_src\":null,\"media\":null,\"gallery_name\":null,\"outbound_link_url\":null,\"outbound_link_icon_url\":null,\"outbound_link_icon_type\":null,\"open_new_window\":true},{\"id\":\"99396\",\"title\":\"Bark Park\",\"description\":null,\"iframe_src\":null,\"media\":[{\"id\":\"122290\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/10\\/pd\\/10pdk5jmw2z\\/08\\/a1\\/08a196056cf0dbd82a6f3a7d49012577.jpg\"},{\"id\":\"122291\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/10\\/pd\\/10pdk5jmw2z\\/15\\/47\\/1547f04382a6fadad0fd10f705f95d8a.jpg\"}],\"gallery_name\":\"Photos: Bark Park\",\"outbound_link_url\":null,\"outbound_link_icon_url\":null,\"outbound_link_icon_type\":null,\"open_new_window\":true}],\"amenity_markers\":[{\"id\":\"105012\",\"amenity_id\":\"99397\",\"icon_id\":\"YW1lbml0eV9tYXJrZXJfaWNvbnMyNA\",\"background_color\":\"#ffffff\",\"background_border_color\":\"#000000\",\"symbol_color\":\"#000000\",\"translate\":[1640,169],\"translate_portrait\":[null,null],\"size\":[20,20],\"floors\":[\"82409\"]},{\"id\":\"105013\",\"amenity_id\":\"99396\",\"icon_id\":\"YW1lbml0eV9tYXJrZXJfaWNvbnMyNA\",\"background_color\":\"#ffffff\",\"background_border_color\":\"#000000\",\"symbol_color\":\"#000000\",\"translate\":[186,922],\"translate_portrait\":[null,null],\"size\":[20,20],\"floors\":[\"82409\"]}],\"amenity_marker_icons\":[{\"id\":\"YW1lbml0eV9tYXJrZXJfaWNvbnMyNA\",\"url\":\"sightmap:\\/\\/icons\\/amenit",
+      "postData": null
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/10927410796/?random=1783463856945&cv=11&fst=1783463856945&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761za200zb9116433331zd9116433331xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=3&label=dTRMCIKa0tMbEOyczNoo&capi=1&gtm_ee=1&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=2~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3078,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10927410796/?random=1179453109&cv=11&fst=1783463856945&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761za200zb9116433331zd9116433331xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=3&label=dTRMCIKa0tMbEOyczNoo&capi=1&gtm_ee=1&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=2~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQII_eOxAgjJ47ECCJfUsQIIyduxAgjN5rECCLHhsQIIs-GxAgim3bECCLDesQIIgNuxAkoZdHJpZ2dlcj1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=CgEA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQgw3eg0S8XuCrRiNQpa7j-40_I3aE6zIz2OCxyzFj2fq_hOCCTw7SRoC8rM&pscrd=IhMI5pTWzdDBlQMVTNf1Ah3ryC1sOidodHRwczovL3d3dy50aGVvYWtzb25jaGlzaG9sbXRyYWlsLmNvbS9CVkNoQUk4TWV5MGdZUWpzal83TldLOXFrUkVpd0F1ZlgydFJYeUNKaFdIOVU2YlR5OGJJbWEwWFpENUNpSDdyUWFUNzNNb2Z2ZVNfNUwxe",
+      "postData": null
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/691468892/?random=1783463856963&cv=11&fst=1783463856963&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761v9187458241za200zb9116433331zd9116433331xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~118012009~119027224~119381663~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=9&label=SYOmCN2AzN4bENz028kC&capi=1&gtm_ee=1&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=3~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3102,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/691468892/?random=343267567&cv=11&fst=1783463856963&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761v9187458241za200zb9116433331zd9116433331xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~118012009~119027224~119381663~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=9&label=SYOmCN2AzN4bENz028kC&capi=1&gtm_ee=1&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=3~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQII_eOxAgjJ47ECCJfUsQIIyduxAgjN5rECCLHhsQIIs-GxAgim3bECCLDesQIIgNuxAkoZdHJpZ2dlcjtuYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=CgSmp74t&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQn4r-ZSj-NeW6LKLNDxkVAtP-aO9YJpG62eq8AJf_D280YSg93lAJRoCwQ0&pscrd=IhMIrtzWzdDBlQMVtrEdCR2YZyglOidodHRwczovL3d3dy50aGVvYWtzb25jaGlzaG9sbXRyYWlsLmNvbS9CVkNoQUk4TWV5MGdZUWpzal83TldLOXFrUkVpd0F1ZlgydGNKS0poYWRjeW9VVE1FMV9fT1Rhd1lJbUZicHRORGtFekg0M",
+      "postData": null
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/962828589/?random=1783463856922&cv=11&fst=1783463856922&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761v9173710278za200zb9116433331zd9116433331xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~119027224~119381664~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=1&label=H-Z8CLmTwN4bEK2yjssD&capi=1&gtm_ee=1&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=1~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3130,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/962828589/?random=257215877&cv=11&fst=1783463856922&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761v9173710278za200zb9116433331zd9116433331xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~119027224~119381664~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=1&label=H-Z8CLmTwN4bEK2yjssD&capi=1&gtm_ee=1&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&gcl_ctr=1~0~0~0&data=event%3Dconversion&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQIIzeGxAkorbm90LWV2ZW50LXNvdXJjZTtuYXZpZ2F0aW9uLXNvdXJjZSwgdHJpZ2dlcloDCgEBYgMKAQM&cerd=CgT_r74t&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQkbIG_oAG3XLFKbgqnonkRTob_oQZLscYALJI8lFxmV0Rpeg-fAK2hoCYcA&pscrd=IhMI-I7VzdDBlQMV5J4AAB2POALsOidodHRwczovL3d3dy50aGVvYWtzb25jaGlzaG9sbXRyYWlsLmNvbS9CVkNoQUk4TWV5MGdZUWpzal83TldLOXFrUkVpd0F1ZlgydGJ3RXhVWlRDc2pqb1g4Skl5TFdvcDBlam9",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.sightmap.com/assets/10/pd/10pdk5jmw2z/c6/61/c661a11c351ed5832ef2cd0cedfed237.umap",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 222353,
+      "interesting": true,
+      "preview": "{\"version\":\"1.2\",\"type\":\"application/vnd.umap+json\",\"width\":2000,\"height\":1532,\"elements\":[{\"type\":\"Georeference\",\"uid\":\"u1\",\"latitude\":30.544678458152134,\"longitude\":-97.6964190421499,\"zoom\":18.602428560118483,\"bearing\":1.7000000000007278,\"pitch\":0},{\"type\":\"Level\",\"uid\":\"u2\",\"id\":\"background\",\"elements\":[{\"type\":\"Layer\",\"elements\":[{\"type\":\"Layer\",\"elements\":[{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[]}]},{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[{\"type\":\"Layer\",\"elements\":[{\"fill\":\"#FFFFFF\",\"d\":\"M1895.71,511.91c0.02-1.41-0.44-2.53-1.37-3.36c-0.93-0.83-2.21-1.25-3.85-1.28c-1.68-0.02-2.99,0.35-3.91,1.13c-0.93,0.78-1.4,1.89-1.42,3.35c-0.01,0.9,0.14,1.92,0.44,3.07l-1.31-0.02c-0.32-0.89-0.48-1.99-0.46-3.3c0.02-1.89,0.62-3.35,1.78-4.36c1.16-1.01,2.8-1.51,4.92-1.48c1.32,0.02,2.48,0.28,3.47,0.79c0.99,0.51,1.75,1.23,2.28,2.17c0.53,0.94,0.78,2.04,0.77,3.31c-0.02,1.35-0.28,2.52-0.78,3.52l-1.28-0.65C1895.45,513.86,1895.69,512.89,1895.71,511.91z\",\"type\":\"Path\"},{\"fill\":\"#FFFFFF\",\"d\":\"M1883.81,527.37l0.02-1.49l6.05,0.08l0.09-6.77l-6.05-0.08l0.02-1.49l12.85,0.17l-0.02,1.49l-5.47-0.07l-0.09,6.77l5.47,0.07l-0.02,1.49L1883.81,527.37z\",\"type\":\"Path\"},{\"fill\":\"#FFFFFF\",\"d\":\"M1883.76,530.9l12.85,0.17l-0.02,1.49l-12.85-0.17L1883.76,530.9z\",\"type\":\"Path\"},{\"fill\":\"#FFFFFF\",\"d\":\"M1887.02,543.21c-1.13-0.01-2.01-0.44-2.63-1.26c-0.62-0.83-0.92-1.95-0.91-3.35c0.02-1.52,0.23-2",
+      "postData": null
+    },
+    {
+      "url": "https://nestiolistings.com/api/v2/communities/7420/sierra-chatbot-config/?key=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 704,
+      "interesting": true,
+      "preview": "{\"sierra_agent_id\": \"ysm9OboBlHxTWXMBlPaXipWlrPz6oqwwXWZpPaNb3Uc\", \"sierra_data\": {\"colors\": {\"titleBar\": \"#000000\", \"userBubble\": \"#000000\"}, \"logoSVG\": \"\", \"launcher\": {\"textColor\": \"#feffff\", \"backgroundColor\": \"#000000\", \"proactiveBanner\": {\"text\": \"Hi there! How can I help you today?\"}}, \"variables\": {\"ENABLE_GA_EVENTS\": true, \"COMPANY_ID\": 19142, \"COMMUNITY_ID\": 7420}, \"persistence\": \"tab\", \"chatInterfaceStrings\": {\"name\": \"The Oaks on Chisholm Trail\"}, \"customGreeting\": \"Hello! I am your virtual assistant and I can help you find your next home by answering any questions you have, searching for apartments that meet your needs, and arranging tours. What's your name so we can get started?\"}}",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8989456/units?available=true&honordisplayorder=true&siteid=8989456&bestprice=true&leaseterm=11,12,13,14,15,16,17,18,19,20,21,22,23,24&dateneeded=2026-07-07",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 17190,
+      "interesting": true,
+      "preview": "{\"status\":200,\"message\":\"\",\"response\":{\"units\":[{\"id\":16047231,\"name\":\"3\",\"propertyId\":8989456,\"floorplanId\":10987112,\"leaseStatus\":\"AVAILABLE_READY\",\"unitNumber\":\"3\",\"internalAvailableDate\":\"2023-03-28 00:00 -0500\",\"vacantDate\":\"2026-04-17 00:00 -0000\",\"displayed\":true,\"numberOfBeds\":3,\"numberOfBaths\":2.5,\"floorNumber\":1,\"squareFeet\":2172,\"rent\":2665,\"minLeaseTermInMonth\":24,\"maxLeaseTermInMonth\":24,\"depositInMonths\":750.0,\"displayOrder\":20,\"active\":true,\"rentModifiedType\":\"SOURCE\",\"rentModifiedId\":219,\"rentModifiedTimestamp\":\"2026-07-03 14:16 -0500\",\"buildingId\":1,\"buildingName\":\"N/A\",\"unitPartnerId\":\"63\",\"floorplanPartnerId\":\"13\",\"militarySubdivisionName\":null,\"newAudit\":{\"modifiedId\":219,\"modifiedUserType\":\"SOURCE\",\"createdUserType\":\"SOURCE\",\"createdId\":219,\"createdTimeStamp\":\"2023-04-06 18:02 -0500\",\"modifiedTimeStamp\":\"2026-07-07 17:37 -0500\"},\"floorPlanImages\":[{\"src\":\"https://capi.myleasestar.com/v2/dimg/166969960/%s/166969960.jpg\",\"httpsSrc\":\"https://capi.myleasestar.com/v2/dimg/166969960/%s/166969960.jpg\",\"subtext\":\"\",\"maxWidth\":\"2000\",\"maxHeight\":\"1595\",\"tag\":\"3D Furnished\",\"displaySequence\":20,\"mediaId\":166969960,\"alt\":\"Resized\"}],\"amenityList\":null,\"hasRentMatrix\":true,\"rentMatrix\":null,\"unitLeasedStatus\":\"Available\",\"unitOccupancyStatus\":\"Vacant\",\"partnerName\":\"OneSite\",\"partnerPropertyId\":\"5138542\",\"entityName\":\"3\",\"entityId\":16047231,\"unitOnHold\":false,\"viewDescription\":null,\"mandatoryFeesDeposits\":\"151.00\",\"totalRent\":\"2816.00\"},{\"id\":16047227,\"name\":\"63\",\"pr",
+      "postData": null
+    },
+    {
+      "url": "https://sierra.chat/-/api/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2564,
+      "interesting": true,
+      "preview": "{\"data\":{\"embedBotByToken\":{\"__typename\":\"EmbedBot\",\"__isEmbedBotResult\":\"EmbedBot\",\"token\":\"ysm9OboBlHxTWXMBlPaXipWlrPz6oqwwXWZpPaNb3Uc\",\"brand\":{\"botName\":\"Virtual Assistant\",\"chatStyle\":\"{\\\"colors\\\":{\\\"titleBar\\\":\\\"#000000\\\"}}\",\"logoSVG\":\"\",\"sendButtonSVG\":\"\",\"sendButtonDisabledSVG\":\"\",\"greetingMessage\":\"Hi! I’m a Virtual Assistant. I can assist you with things like finding the right apartment for you and helping you schedule a tour. What's your name so we can get started?\",\"agentTransferWaitingMessage\":\"\",\"agentTransferQueueSizeMessage\":\"\",\"agentTransferQueueNextMessage\":\"\",\"agentTransferEstimatedWaitMessage\":\"\",\"agentTransferAverageWaitMessage\":\"\",\"agentTransferQueueNameMessage\":\"\",\"agentJoinedMessage\":\"\",\"agentLeftMessage\":\"\",\"errorMessage\":\"My apologies— I've encountered an error. Please refresh this experience. \",\"canRenderMessageImages\":false,\"inactivityMessage\":\"\",\"disclosure\":\"This conversation may involve an AI assistant. By replying you consent to this [Privacy Policy](https://fnl.lease/pn) and [AI Acceptable Use Policy](https://fnl.lease/aiup). Replies are recorded and stored by a third party.\",\"inputPlaceholder\":\"\",\"conversationEndedMessage\":\"\",\"logoIncludesAgentName\":false,\"dimensions\":null,\"voiceDisclosure\":\"\",\"textStreamStyle\":null,\"showTimestamps\":false,\"showBotName\":false,\"showAvatars\":false,\"agentAvatarURL\":\"\",\"messageLabelPlacement\":\"below\",\"textDirection\":\"LTR\",\"uiStrings\":\"EN_US\",\"agentDisabledMessage\":\"\",\"surveyPrompt\":\"\",\"surveyNegativeFeedback\":\"\",\"",
+      "postData": "{\"query\":\"query embedChatQuery(\\n  $token: String!\\n  $release: String\\n  $enableContactCenter: Boolean\\n  $userIdentityToken: String\\n  $loadDemoConfig: Boolean = false\\n  $windowId: String\\n) {\\n  embedBotByToken(token: $token, release: $release, fullscreen: false, enableContactCenter: $enableContactCenter, userIdentityToken: $userIdentityToken, windowId: $windowId) {\\n    __typename\\n    ...embedChatFragment\\n    ... on Node {\\n      __isNode: __typename\\n      id\\n    }\\n  }\\n}\\n\\nfragment e"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/consent/e5056b0b-d917-4b0d-a861-1a5904b441f8/e5056b0b-d917-4b0d-a861-1a5904b441f8.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 66,
+      "interesting": false
+    },
+    {
+      "url": "https://nestiolistings.com/api/v2/communities/7420/source-contact-info/?key=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 68,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202408.1.0/assets/v2/otPcCenter.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202408.1.0/assets/otCookieSettingsButton.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=2010085721&t=pageview&_s=1&dl=https%3A%2F%2Fsightmap.com%2Fembed%2Fjlw0344nw2y&dr=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2F&dp=jlw0344nw2y&ul=en-us&dt=The%20Oaks%20on%20Chisholm%20Trail%20-%20SightMap&sr=1440x900&vp=1008x700&_u=IEBAAAABAAAAACAAIC~&jid=1582590013&gjid=936080226&cid=1579188825.1783463856&tid=UA-88717821-1&_gid=1962909120.1783463856&_r=1&_slc=1&z=1857829486",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "len": 497,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1021194294.1783463856&gtm=45He6761v9116433331za200zd9116433331xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&ae=g&auid=1021194294.1783463856&dt=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&en=page_view&dl=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&scrsrc=www.googletagmanager.com&rnd=578086683.1783463856&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v9116433331za200zd9116433331xea&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=0~115616986~115938465~115938468~119027224&apve=1&apvf=f&apvc=1&tft=1783463856304&tfd=1889&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://c.go-mpulse.net/api/config.json?key=REDACTED&d=www.theoaksonchisholmtrail.com&t=5944880&v=1.720.0&sl=0&si=89dee425-72ad-413d-b7d4-b23ff37a423e-thttim&plugins=AK,ConfigOverride,Continuity,PageParams,IFrameDelay,AutoXHR,SPA,History,Angular,Backbone,Ember,RT,CrossDomain,BW,PaintTiming,NavigationTiming,ResourceTiming,Memory,CACHE_RELOAD,Errors,TPAnalytics,UserTiming,Akamai,Early,EventTiming,LOGN&acao=&ak.ai=1022256",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 52,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/691b7ca08d844509cc629e9f",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/691b7ca08d844509cc629e9f/contexts/eyJraW5kIjoidXNlciIsImFub255bW91cyI6dHJ1ZSwia2V5IjoiNzNkOTJjMTAtN2E1NC0xMWYxLWIzN2YtOWQzOTYzNTVlY2ViIn0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/691b7ca08d844509cc629e9f",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/691b7ca08d844509cc629e9f/contexts/eyJraW5kIjoidXNlciIsImFub255bW91cyI6dHJ1ZSwia2V5IjoiNzNkOTJjMTAtN2E1NC0xMWYxLWIzN2YtOWQzOTYzNTVlY2ViIn0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/691b7ca08d844509cc629e9f",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/691b7ca08d844509cc629e9f/contexts/eyJraW5kIjoidXNlciIsImFub255bW91cyI6dHJ1ZSwia2V5IjoiNzNkOTJjMTAtN2E1NC0xMWYxLWIzN2YtOWQzOTYzNTVlY2ViIn0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/691b7ca08d844509cc629e9f",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json+protobuf; charset=UTF-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/691b7ca08d844509cc629e9f/contexts/eyJraW5kIjoiZGV2aWNlIiwia2V5IjoiYW5vbi1jaGs1MXY5NHlsIn0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://us.i.posthog.com/flags/?v=2&config=true&ip=0&_=1783463856669&ver=1.268.4&compression=base64",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://events.launchdarkly.com/events/bulk/691b7ca08d844509cc629e9f",
+      "method": "POST",
+      "status": 202,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://o13855.ingest.sentry.io/api/4504171651399680/envelope/?sentry_version=7&sentry_key=REDACTED&sentry_client=sentry.javascript.browser%2F10.34.0",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/16968026006/?random=1783463856530&cv=11&fst=1783463856530&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761z89116433331za20gzb9116433331zd9116433331xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938465~115938468~118897921~118897931~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=18&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/962828589/?random=1783463856921&cv=11&fst=1783463856921&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761v9173710278za200zb9116433331zd9116433331xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~119027224~119381664~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=1&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/10927410796/?random=1783463856945&cv=11&fst=1783463856945&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761za200zb9116433331zd9116433331xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=3&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11141131484/?random=1783463856982&cv=11&fst=1783463856982&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761za200xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&rcb=6&frm=0&tiba=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1021194294.1783463856&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&auid=1021194294.1783463856&dt=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&en=page_view&dl=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&scrsrc=www.googletagmanager.com&rnd=578086683.1783463856&navt=n&npa=0&gtm=45be6761v9173710278za200zb9116433331zd9116433331xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~119027224~119381664~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-962828589&tid=AW-962828589&tft=1783463857684&tfd=3270&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&auid=1021194294.1783463856&dt=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&en=page_view&dl=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&scrsrc=www.googletagmanager.com&rnd=578086683.1783463856&navt=n&npa=0&gtm=45be6761z89116433331za20gzb9116433331zd9116433331xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938465~115938468~118897921~118897931~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-16968026006&tid=AW-16968026006&tft=1783463857684&tfd=3269&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&auid=1021194294.1783463856&dt=3%20%26%204%20Bedroom%20Houses%20For%20Rent%20in%20Round%20Rock%2C%20TX%20%7C%20Floorplans&en=page_view&dl=https%3A%2F%2Fwww.theoaksonchisholmtrail.com%2FFloor-plans.aspx&scrsrc=www.googletagmanager.com&rnd=578086683.1783463856&navt=n&npa=0&gtm=45be6761za200zb9116433331zd9116433331xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-10927410796&tid=AW-10927410796&tft=1783463857685&tfd=3270&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.theoaksonchisholmtrail.com/Floor-plans.aspx#",
+      "text": "___"
+    },
+    {
+      "href": "https://www.theoaksonchisholmtrail.com/Floor-plans.aspx#main-content",
+      "text": "Skip to main content"
+    },
+    {
+      "href": "https://www.theoaksonchisholmtrail.com/Floor-plans.aspx",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.theoaksonchisholmtrail.com/floor-plans.aspx",
+      "text": "Lease Today"
+    }
+  ],
+  "title": "3 & 4 Bedroom Houses For Rent in Round Rock, TX | Floorplans",
+  "error": null,
+  "html_len": 520185
+}

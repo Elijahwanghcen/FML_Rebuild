@@ -1,0 +1,259 @@
+{
+  "src_id": "b4_19",
+  "url": "https://www.marquptown.com/floor-plans",
+  "final_url": "https://www.marquptown.com/floor-plans",
+  "platforms": {
+    "entrata": 1,
+    "realpage": 1,
+    "rentcafe": 1
+  },
+  "network": [
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/11125529332/?random=1783485066980&cv=11&fst=1783485066980&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761z89104834084za20gzb9104834084zd9104834084xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&rcb=13&label=jVs4CNG9zZQYEPS1iLkp&capi=1&frm=0&tiba=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2049453976.1783485067&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3034,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11125529332/?random=175492989&cv=11&fst=1783485066980&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761z89104834084za20gzb9104834084zd9104834084xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&rcb=13&label=jVs4CNG9zZQYEPS1iLkp&capi=1&frm=0&tiba=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2049453976.1783485067&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKGXRyaWdnZXI9bmF2aWdhdGlvbi1zb3VyY2VaAwoBAWIDCgED&cerd=CgEA&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHPwF4AuP2ZxPBzNoxnPUflsDHfY33IgaHA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQn3IBgcf7AaiNyqFmOxaIjqEU_gpjyc1FfeL4JJWPN-5EGxDS_7IWhoC-6U&pscrd=IhMIiJ6Mz5_ClQMVnpCmBB2A_wLgOhtodHRwczovL3d3dy5tYXJxdXB0b3duLmNvbS9CVkNoQUk4TWV5MGdZUWpzal83TldLOXFrUkVpd0F1ZlgydFRpNExqYVZUZzNwd3NxUGMwWmN2NnVKV0VpR2V0dHZpLXlLVG5OcTRZTzVDS0h5UmxKZlpRegwICWIICAA",
+      "postData": null
+    },
+    {
+      "url": "https://webchat.omni.cafe/assets/i18n/en.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 13928,
+      "interesting": true,
+      "preview": "{\n  \"FORM\": {\n    \"academicTerm\": \"{{value}}\",\n    \"academicTermError\": \"{{label}} {{error}}\",\n    \"academicYear\": \"{{value}}\",\n    \"academicYearError\": \"{{label}} {{error}}\",\n    \"firstName\": \"{{value}}\",\n    \"firstNameError\": \"{{label}} {{error}}\",\n    \"lastName\": \"{{value}}\",\n    \"lastNameError\": \"{{label}} {{error}}\",\n    \"phoneNumber\": \"{{value}}\",\n    \"phoneNumberError\": \"{{label}} {{error}}\",\n    \"emailAddress\": \"{{value}}\",\n    \"emailAddressError\": \"Must be a valid email address.\",\n    \"preferredRent\": \"{{value}}\",\n    \"preferredRentError\": \"{{label}} {{error}}\",\n    \"preferredLanguage\": \"{{value}}\",\n    \"preferredLanguageError\": \"{{label}} {{error}}\",\n    \"moveinDate\": \"{{value}}\",\n    \"moveinDateError\": \"{{label}} {{error}}\",\n    \"bedrooms\": \"{{value}}\",\n    \"bedroomsError\": \"{{label}} {{error}}\",\n    \"message\": \"{{value}}\",\n    \"messageError\": \"{{label}} {{error}}\",\n    \"smsTelError\": \"Error: {{error}}\",\n    \"optIn\": \"Terms of Use\",\n    \"optInError\": \"{{error}}\",\n    \"requiredError\": \"This is a required field.\",\n    \"PN_ERROR\": \"Must be a valid phone number.\",\n    \"PN_INVALID_REGION\": \"Unserviced country code.\",\n    \"WEBCHAT_SUBMIT\": \"{{value}}\",\n    \"TERMS\": {\n      \"I_ACCEPT\": \"Yes, I'd be happy to receive text messages!\",\n      \"TERMS_OF_USE\": \"Show Details\",\n      \"PRIVACY_POLICY\": \"Privacy Policy\",\n      \"TEXT\": {\n        \"US\": \"By checking the box, you agree to receive marketing text messages via automated technology from {{companyName}}, and its affiliates, ",
+      "postData": null
+    },
+    {
+      "url": "https://webchat.omni.cafe/api/channel/1c9fa5d0-5dc5-11ec-9afd-42010aa8d42b/settings/form",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 59777,
+      "interesting": true,
+      "preview": "{\"enableTermsCheckbox\":false,\"showAdditionalFields\":false,\"bedrooms\":{\"label\":\"Bedrooms\",\"required\":false,\"hide\":false},\"preferredRent\":{\"label\":\"Preferred Rent\",\"required\":false,\"hide\":false},\"preferredLanguage\":{\"label\":\"\",\"required\":false,\"hide\":true},\"moveinDate\":{\"label\":\"Move-In Date\",\"required\":false,\"hide\":false},\"privacyStatement\":\"<h1 class=\\\"entry-title uk-margin-top\\\">PRIVACY POLICY</h1>\\n<div class=\\\"entry-content\\\">\\n<p>This privacy policy (the &ldquo;Privacy Policy&rdquo; or &ldquo;Policy&rdquo;) of CWS Apartment Homes LLC (&ldquo;Company,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) describes our privacy practices regarding personal information we collect, including from persons (&ldquo;you&rdquo; or &ldquo;your&rdquo;) who access our property&rsquo;s RENTCafé Resident Portal website or our related mobile applications that may be available for download (collectively, the &ldquo;Site&rdquo;). To access the Privacy Policy of RENTCafé, please visit: <a href=\\\"https://www.rentcafe.com/apartments/privacypolicy.aspx\\\">https://www.rentcafe.com/apartments/privacypolicy.aspx</a>.</p>\\n\\n<p><strong>PURPOSE.</strong>&nbsp;The purpose of this Privacy Policy is to inform you about the types of personal information we gather about you, including personal information gathered when you visit the Site, and personal information we may receive from third parties or affiliates in addition to that online information, how we may use that information, whether we ",
+      "postData": null
+    },
+    {
+      "url": "https://app.repli360.com/admin/template-render",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 581281,
+      "interesting": true,
+      "preview": "<style type=\"text/css\" class=\"main-css\" media=\"all\">*{margin:0;padding:0;box-sizing:border-box;}\r\n.rrac_loader_container{width:100%;height:100%;position:fixed;z-index:1;background:#fff;opacity:.9;display:none}\r\n.rrac_loader_container .img_section{width:100px;margin:20% auto}\r\n.rrac_loader_container .img_section img{width:100px}\r\n#rrac_apartment_details .modal-dialog{width:90%;transform:translateY(0%)!important}\r\n.rrac_tabSection{background:#fff;padding:30px 0;overflow:initial;width:100%}\r\n.rrac_tabSection .nav.nav-tabs{text-align:center}\r\n.rrac_tabSection .nav.nav-tabs li{float:none;display:inline-block;margin-right:0;outline:none;overflow:hidden}\r\n.rrac_tabSection .nav.nav-tabs li a{color:#fff;border-color:#444!important;margin:0!important;border:none!important;outline:none;font-size:16px;list-style:none;text-decoration:none!important;border-radius:0;padding:12px 26px}\r\n.rrac_tabSection .nav.nav-tabs li.active a{color:#fff;background:#da6761}\r\n.rrac_tabSection .tab-content{float:left;width:100%;border:1px solid #c4c4c4;text-align:left;margin-top:50px}\r\n.rrac_tabSection.rracHighland .tab-content{margin-top:0}\r\n.rrac_tabSection .tab-content .rrac_appt_det{font-size:16px;line-height:21px;color:#555}\r\n.rrac_tabSection .tab-content .rrac_appt_det span{color:#154780}\r\n.rrac_tabSection .tab-content .tab-pane.fade.active.in .col-md-12{width:100%;float:left;display:block;background:#fff;margin:0 0 5px;padding:20px;border-bottom:1px solid #efefef}\r\n.rrac_tabSection .tab-content .appna",
+      "postData": "site_id=1595&action=&ready_script=dom_load&template_type=&source=&property_id=&zpopUp="
+    },
+    {
+      "url": "https://listings-api.peek.us/rest/v2/listings/units",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 4519,
+      "interesting": true,
+      "preview": "{\"status\":\"SUCCESS\",\"message\":\"Listings fetched successfully\",\"data\":{\"result\":[{\"_id\":\"65c24ffd87d9b24db35d8699\",\"layout_type\":\"0A-AMFI 135\",\"is_model_unit\":false,\"unit\":\"486\",\"agent_id\":\"65a805bae2fa86ad7adc225b\",\"building\":\"65c24f7d4cef246bded68c1e\",\"building_name\":\"\"},{\"_id\":\"65c2500538c3fd56d125e02c\",\"layout_type\":\"0A-AMFI 80\",\"is_model_unit\":false,\"unit\":\"586\",\"agent_id\":\"65a805bae2fa86ad7adc225b\",\"building\":\"65c24f7d4cef246bded68c1e\",\"building_name\":\"\"},{\"_id\":\"684a385fa1368828ccaa71ca\",\"layout_type\":\"0B\",\"is_model_unit\":false,\"unit\":\"343\",\"agent_id\":\"65a805bae2fa86ad7adc225b\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"684a385fa1368828ccaa71a2\",\"layout_type\":\"0B-AMFI 130\",\"is_model_unit\":false,\"unit\":\"242\",\"agent_id\":\"65a805bae2fa86ad7adc225b\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"684a385fa1368828ccaa718e\",\"layout_type\":\"0B-AMFI 150\",\"is_model_unit\":false,\"unit\":\"228\",\"agent_id\":\"65a805bae2fa86ad7adc225b\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"65c295b021bbfe14ad17c6ea\",\"layout_type\":\"0B-AMFI 80\",\"is_model_unit\":false,\"unit\":\"243\",\"agent_id\":\"65a805bae2fa86ad7adc225b\",\"building\":\"65c24f7d4cef246bded68c1e\",\"building_name\":\"\"},{\"_id\":\"65c250069c08e33c38e03c94\",\"layout_type\":\"0C\",\"is_model_unit\":false,\"unit\":\"590\",\"agent_id\":\"65a805bae2fa86ad7adc225b\",\"building\":\"65c24f7d4cef246bded68c1e\",\"building_name\":\"\"},{\"_id\":\"65c24ff60425455c41625de2\",\"layout_type\":\"0C-AMFI 130\",\"is_model_unit\":false,\"unit\":\"406\",\"agent_id\":\"65a805bae2fa86ad7adc225b\",\"building\":\"65c24f7d4cef24",
+      "postData": "{\"units\":[],\"building_ids\":[],\"layout_types\":[\"0B-AMFI 80\",\"1A\",\"1B\",\"1C\",\"1E\",\"1G\",\"1H\",\"1J\",\"2B\",\"0C\",\"0A-AMFI 135\",\"0A-AMFI 80\",\"0B-AMFI 80\",\"0B\",\"0B-AMFI 130\",\"0B-AMFI 150\",\"0C-AMFI 130\",\"0C-AMFI 150\",\"0C-AMFI 80\",\"1A\",\"1A - AMFI 135\",\"1B\",\"0D-AMFI 130\",\"0D-AMFI 80\",\"1C\",\"1D\",\"1E\",\"1F\",\"1G\",\"1H\",\"1I\",\"1J\",\"2A\",\"1K\",\"2B\",\"2B - AMFI 130\",\"2B -AMFI 150\",\"2C\",\"2D\",\"0C\",\"0A-AMFI 135\",\"0A-AMFI 80\",\"0B-AMFI 80\",\"0B\",\"0B-AMFI 130\",\"0B-AMFI 150\",\"0C-AMFI 130\",\"0C-AMFI 150\",\"0C-AMFI 80\",\"0D-AMFI 130\","
+    },
+    {
+      "url": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/speculationrules+json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-FX1PRRV5S9&gtm=45je6761v9122786538z89176064716za20gzb9176064716zd9176064716&_p=1783485066248&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&are=1&cid=1035557321.1783485067&frm=0&pscdl=noapi&rcb=10&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938466~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783485066&sct=1&seg=0&dl=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&dt=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=835",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&ae=g&auid=2049453976.1783485067&dt=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&en=page_view&dl=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=1731999292.1783485067&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v9104834084za200zd9104834084xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616985~115938466~115938468~119027224&apve=1&apvf=f&apvc=1&tft=1783485066689&tfd=874&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=2049453976.1783485067&gtm=45He6761v9104834084za200zd9104834084xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-5WFZ32DYHG&gtm=45je6761v9176526776z89104834084za20gzb9104834084zd9104834084&_p=1783485066248&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=915830585&are=1&cid=1035557321.1783485067&frm=0&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~118012009~119027224~119576881~119576885~119576891~119576895&sid=1783485066&sct=1&seg=0&dl=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&dt=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&en=page_view&_fv=1&_ss=1&tfd=1039",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-WFM7T5LM8L&gtm=45je6761v9176526776z89104834084za20gzb9104834084zd9104834084&_p=1783485066248&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1035557321.1783485067&frm=0&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~118012009~119027224~119576881~119576885~119576891~119576895&sid=1783485066&sct=1&seg=0&dl=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&dt=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&en=page_view&_fv=1&_ss=1&tfd=1041",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://leads.multihub.io/beacon",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/html",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11125529332/?random=1783485066986&cv=11&fst=1783485066986&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761z89104834084za20gzb9104834084zd9104834084xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&rcb=13&frm=0&tiba=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2049453976.1783485067&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&ae=g&auid=2049453976.1783485067&dt=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&dl=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=1731999292.1783485067&navt=n&npa=0&_tu=CA&gtm=45be6761z89104834084za20gzb9104834084zd9104834084xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-11125529332&tid=AW-11125529332&tft=1783485066988&tfd=1173&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/performance/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11125529332/?random=175492989&cv=11&fst=1783485066980&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761z89104834084za20gzb9104834084zd9104834084xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&rcb=13&label=jVs4CNG9zZQYEPS1iLkp&capi=1&frm=0&tiba=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2049453976.1783485067&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKGXRyaWdnZXI9bmF2aWdhdGlvbi1zb3VyY2VaAwoBAWIDCgED&cerd=CgEA&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHPwF4AuP2ZxPBzNoxnPUflsDHfY33IgaHA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQn3IBgcf7AaiNyqFmOxaIjqEU_gpjyc1FfeL4JJWPN-5EGxDS_7IWhoC-6U&pscrd=IhMIiJ6Mz5_ClQMVnpCmBB2A_wLgOhtodHRwczovL3d3dy5tYXJxdXB0b3duLmNvbS9CVkNoQUk4TWV5MGdZUWpzal83TldLOXFrUkVpd0F1ZlgydFRpNExqYVZUZzNwd3NxUGMwWmN2NnVKV0VpR2V0dHZpLXlLVG5OcTRZTzVDS0h5UmxKZlpRegwICWIICAAQABgAIAA",
+      "method": "POST",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/1p-conversion/11125529332/?random=175492989&cv=11&fst=1783485066980&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761z89104834084za20gzb9104834084zd9104834084xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&rcb=13&label=jVs4CNG9zZQYEPS1iLkp&capi=1&frm=0&tiba=Studio%2C%201%20%26%202%20Bedroom%20Apts%20in%20Central%20Austin%2C%20TX%20near%20UTAUS&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2049453976.1783485067&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKGXRyaWdnZXI9bmF2aWdhdGlvbi1zb3VyY2VaAwoBAWIDCgED&cerd=CgEA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQn3IBgcf7AaiNyqFmOxaIjqEU_gpjyc1FfeL4JJWPN-5EGxDS_7IWhoC-6U&pscrd=IhMIiJ6Mz5_ClQMVnpCmBB2A_wLgOhtodHRwczovL3d3dy5tYXJxdXB0b3duLmNvbS9CVkNoQUk4TWV5MGdZUWpzal83TldLOXFrUkVpd0F1ZlgydFRpNExqYVZUZzNwd3NxUGMwWmN2NnVKV0VpR2V0dHZpLXlLVG5OcTRZTzVDS0h5UmxKZlpRegwICWIICAAQABgAIAA&is_vtc=1&cid=CAQS0wEAEQoqgRgWPefcM299YNGWU5mfHZLCFXTwp_bsdUw7XnMTO69uZjOuldEME2gDU7VzX3-XBh5dB8eY1zJNRT2UEwqZtovSqgXqWlnE3I-Lzlhgaw8gtd7AWKrhYAmkFH-rAnB80pT4F7t3X2RV1Wc_LqPF0e65XLhwNehTmhEE7Zslvqffw4sqhIrk7WF0yVfPX7kQUkYh9vNwJhVWUgGSFFdgKMqts0vBJyAR1y-vcYd09KdNVICtn1iUtAAscoISVCypIfkYC1Ua1FyH92-W6ZYP&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHI8S6csiSCucvvY2BDnbM7f_Go9CQIBMLQ&random=2494718979",
+      "method": "GET",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/performance/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://webchat.omni.cafe/api/conversation/context",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/tags/translate?in_page_url=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&hybeacon_cookie_value=Property%20Website&ssid=bb13b9261ab7536501379bb9f73a9c91&container_id=GTM-PL4R3JP%2C%20GTM-5TS8GBJJ",
+      "method": "POST",
+      "status": 404,
+      "ct": "application/json",
+      "len": 30,
+      "interesting": false
+    },
+    {
+      "url": "https://webchat.omni.cafe/api/channel/1c9fa5d0-5dc5-11ec-9afd-42010aa8d42b/settings/tour",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 130,
+      "interesting": false
+    },
+    {
+      "url": "https://www.woorank.com/en/onpage-assistant/check?url=https%3A%2F%2Fwww.marquptown.com%2Ffloor-plans&projectUrl=www.marquptown.com&pubkey=REDACTED&siteName=a1116464",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 119,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.audioeye.com/v2/report",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.peek.us/web-event",
+      "method": "PUT",
+      "status": 200,
+      "ct": "application/json",
+      "len": 110,
+      "interesting": false
+    },
+    {
+      "url": "https://listings-api.peek.us/rest/v2/listings/units",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 83,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/feature/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/feature/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "javascript:;",
+      "text": "Lease Now"
+    },
+    {
+      "href": "https://www.marquptown.com/floor-plans#dm_content",
+      "text": "Skip To Main Content"
+    },
+    {
+      "href": "https://www.marquptown.com/floor-plans",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.marquptown.com/floor-plans#",
+      "text": "Price"
+    }
+  ],
+  "title": "Studio, 1 & 2 Bedroom Apts in Central Austin, TX near UTAUS",
+  "error": null,
+  "html_len": 835272
+}

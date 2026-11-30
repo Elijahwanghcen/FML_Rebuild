@@ -1,0 +1,237 @@
+{
+  "src_id": "b2_11",
+  "url": "https://www.highpointpreserve.com/floorplans",
+  "final_url": "https://www.highpointpreserve.com/floorplans",
+  "platforms": {
+    "rentcafe": 3
+  },
+  "network": [
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/36e13745-f274-48f3-93d2-51f329b453e0/building/6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2940,
+      "interesting": true,
+      "preview": "{\"id\":169372,\"orgId\":1046,\"name\":\"High Point Preserve\",\"userId\":21103385,\"active\":1,\"userFirstName\":\"Eve\",\"userLastName\":\"\",\"primaryColor\":\"#02c1d4\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Eve! If you have any questions about High Point Preserve or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/zm77wP64R55wsYkj6\",\"chatWidgets\":null,\"streetAddress\":\"9301 E US Hwy 290\",\"postalCode\":\"78724\",\"state\":\"TX\",\"phoneNumber\":\"+17372850835\",\"textWithUsPhoneNumber\":\"+13613167628\",\"layoutOptions\":[{\"value\":0,\"label\":\"Studio\"},{\"value\":10,\"label\":\"One bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":\"\",\"escortedToursLink\":null,\"virtualToursLink\":\"\",\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"usesDynamicScheduling\":false,\"numAv",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 618,
+      "interesting": true,
+      "preview": "[\"Geofencing\",\"Instagram\",\"Postcard\",\"Resident Referral\",\"AffordableHousingATX.com\",\"Apartment Guide\",\"Apartment Home Living\",\"Craigslist\",\"Preferred Employer\",\"Trulia\",\"Yelp\",\"ForRent.com\",\"Drive By\",\"RENTCafe.com ILS\",\"Realtor.com\",\"Apartment Finder\",\"Apartments.com\",\"Zillow\",\"Locator\",\"Property Website\",\"Sister Property\",\"Other\",\"AffordableHousing.com\",\"Print Marketing Material\",\"Employee Referral\",\"Apartment List\",\"Applicant Grouping\",\"HotPads\",\"Google-Paid\",\"RENTCafe\",\"RENTCafe Reach SEO\",\"Facebook\",\"Journeyman Group\",\"Rentals.com\",\"City of Austin Affordable Housing Website\",\"Outside Marketing\",\"Rent.com\"]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/169372/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 24447,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":30,\"availableTourStartTimes\":[\"2026-07-08T09:30:00-05:00\",\"2026-07-08T09:45:00-05:00\",\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:15:00-05:00\",\"2026-07-08T10:30:00-05:00\",\"2026-07-08T10:45:00-05:00\",\"2026-07-08T11:00:00-05:00\",\"2026-07-08T11:15:00-05:00\",\"2026-07-08T12:15:00-05:00\",\"2026-07-08T12:30:00-05:00\",\"2026-07-08T12:45:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:15:00-05:00\",\"2026-07-08T13:30:00-05:00\",\"2026-07-08T13:45:00-05:00\",\"2026-07-08T14:00:00-05:00\",\"2026-07-08T14:15:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T14:45:00-05:00\",\"2026-07-08T15:00:00-05:00\",\"2026-07-08T15:15:00-05:00\",\"2026-07-08T15:30:00-05:00\",\"2026-07-08T15:45:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:15:00-05:00\",\"2026-07-08T16:30:00-05:00\",\"2026-07-08T17:30:00-05:00\",\"2026-07-09T09:00:00-05:00\",\"2026-07-09T09:15:00-05:00\",\"2026-07-09T09:30:00-05:00\",\"2026-07-09T09:45:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T11:00:00-05:00\",\"2026-07-09T11:15:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T11:45:00-05:00\",\"2026-07-09T12:00:00-05:00\",\"2026-07-09T12:15:00-05:00\",\"2026-07-09T12:30:00-05:00\",\"2026-07-09T12:45:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:15:00-05:00\",\"2026-07-09T13:30:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T14:45:00-05:00\",\"2026-07-09T15:00:00-05:00\",\"2026-07-09T15:15:00-05:00\",\"2026-07-09T15:30:00-05:00\",\"2026-07-09T15:45:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:",
+      "postData": null
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-VVWKY2LW58&gtm=45je6770h2v873204402za200zd873204402&_p=1783463790139&_gaz=1&gcs=G1--&gcd=13l3l3R3l5l1&npa=0&dma=0&ecid=18449683&_eu=AAAAAGAC&are=1&cid=633287219.1783463790&frm=0&pscdl=noapi&rcb=12&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938468~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783463790&sct=1&seg=0&dl=https%3A%2F%2Fwww.highpointpreserve.com%2Ffloorplans&dt=Studio%2C%201%2C%202%20%26%203-Bedroom%20Apartments%20in%20Northeast%20Austin&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2368",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-FLK5J6Y89X&gtm=45je6770h2v896563955za200zb873204402zd873204402&_p=1783463790139&_gaz=1&gcs=G1--&gcd=13l3l3R3l5l1&npa=0&dma=0&_eu=AAAAAGAC&are=1&cid=633287219.1783463790&frm=0&pscdl=noapi&rcb=13&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938469~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783463790&sct=1&seg=0&dl=https%3A%2F%2Fwww.highpointpreserve.com%2Ffloorplans&dt=Studio%2C%201%2C%202%20%26%203-Bedroom%20Apartments%20in%20Northeast%20Austin&en=page_view&_fv=1&_ss=1&_ee=1&tfd=2495",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://t.rentcafe.com/rct?screen=1440x900&title=Studio%2C%201%2C%202%20%26%203-Bedroom%20Apartments%20in%20Northeast%20Austin&url=https%3A%2F%2Fwww.highpointpreserve.com%2Ffloorplans&referrer=&clientTime=1783463790807&language=en-US&UTMSC=&idle=0&yTrackUser=229PKETB2AE07SGAIZJR9S3463790807&yTrackVisit=OJTXIXUD7569VV3P81SW1K3463790807&yTrackPage=04MPQZC6HY5GMOLH0RRDB03463790807&SiteSection=PropertyPortal&_PageDisplayName=Rmxvb3IgUGxhbnMjU3lzdGVtLlJhbmRvbQ%253d%253d-WFFrxUS42po%253d&_yTrackUser=null&_yTrackVisit=null&_yTrackPage=undefined&_CCDisplayName=&CCQS=&_ULI=&_Property=MTQ0Njc3NiNTeXN0ZW0uUmFuZG9t-yOoOTr4vD3Q%253d&isPreview=&",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html",
+      "len": 220,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/microsite_slug?uri=https%3A%2F%2Fwww.highpointpreserve.com%2Ffloorplans",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 38,
+      "interesting": false
+    },
+    {
+      "url": "https://www.highpointpreserve.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.7705251338004057:1783461921:kVR86tFZydmx9SFP0QQaiZDMujE90V-SxWy-fw1_IeA/a17a54042967dd01",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.highpointpreserve.com/ajaxhandler?handler=LeadAttributionAndDNI",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=utf-8",
+      "len": 134,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5/chat-ui-feature-flag?building_slug=6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 37,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5/chat-ui-feature-flag?building_slug=6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5/chat-ui-feature-flag?building_slug=6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6d7b5f0c-0695-11f0-a7b1-0b0ea93483c5/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    },
+    {
+      "url": "https://api.rentcafe.com/rentcafeapi.aspx?requestType=NudgeStatsTracker&propertyId=MTQ0Njc3Ng%3d%3d-id2Hu9KEb0I%3d&pageId=MA%3d%3d-MHTrHsWXyiE%3d&campaignid=MjM5NjMz-S6tkA1MS8Ew%3d&pagename=floorplans&sessionId=NDMxMzkxNzIwMiMyMTE2MjE4Njkz-5GprMeJCCeY%253d",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "len": 10,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#main-content",
+      "text": "Skip to main content"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#",
+      "text": "Login"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/featuredfloorplans/featured-floor-plan",
+      "text": "Featured Floor Plan"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans/e1-mockingbird-60%25",
+      "text": "Only 2 Left!  for E1-Mockingbird 60%"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans/a1-chickadee-80%25",
+      "text": "Availability  for A1-Chickadee 80%"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans/a1-chickadee-100%25",
+      "text": "Availability  for A1-Chickadee 100%"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans/a2-blue-jay-100%25",
+      "text": "Availability  for A2-Blue Jay 100%"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans/b1-robin-80%25",
+      "text": "Availability  for B1-Robin 80%"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans/b1-robin-100%25",
+      "text": "Availability  for B1-Robin 100%"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans/b2-sparrow-100%25",
+      "text": "Availability  for B2-Sparrow 100%"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans/c1-warbler",
+      "text": "Only 1 Left!  for C1-Warbler"
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#FPImagecarousel-4128208-0",
+      "text": ""
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#FPImagecarousel-4134078-1",
+      "text": ""
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#FPImagecarousel-4265773-2",
+      "text": ""
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#FPImagecarousel-4128216-3",
+      "text": ""
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#FPImagecarousel-4265774-4",
+      "text": ""
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#FPImagecarousel-4128217-5",
+      "text": ""
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#FPImagecarousel-4265779-6",
+      "text": ""
+    },
+    {
+      "href": "https://www.highpointpreserve.com/floorplans#FPImagecarousel-4128220-7",
+      "text": ""
+    }
+  ],
+  "title": "Studio, 1, 2 & 3-Bedroom Apartments in Northeast Austin",
+  "error": null,
+  "html_len": 740734
+}

@@ -1,0 +1,316 @@
+{
+  "src_id": "b4_09",
+  "url": "https://www.liveatcaminoflats.com/Floor-plans.aspx",
+  "final_url": "https://www.liveatcaminoflats.com/Floor-plans.aspx",
+  "platforms": {
+    "realpage": 1,
+    "greystar": 1,
+    "sightmap": 1,
+    "engrain": 1
+  },
+  "network": [
+    {
+      "url": "https://www.liveatcaminoflats.com/CmsSiteManager/callback.aspx?act=Proxy/GetFloorPlans&callback=jQuery22407129292796863006_1783485013613&_=1783485013614",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-javascript; charset=utf-8",
+      "len": 7721,
+      "interesting": true,
+      "preview": "jQuery22407129292796863006_1783485013613({\"id\":8385278,\"name\":\"Camino Flats\",\"floorplans\":[{\"id\":11091502,\"name\":\"A1\",\"totalRoomCount\":0,\"floorCount\":0,\"bedRooms\":\"1\",\"bathRooms\":\"1\",\"livingRooms\":null,\"propertyType\":null,\"depositTypeString\":null,\"depositAmount\":0.0,\"depositDescription\":null,\"fireplaceType\":null,\"floorType\":null,\"heatType\":null,\"rangeType\":null,\"airConditionType\":null,\"floorPlanImages\":[{\"src\":\"https://cdn-dam.realpage.com/api/v1/dimg/%s/e712d50bc9d9802382c0f7cbc569fb65dcdc5ed7.38fafa7c7b/A1.PNG\",\"httpsSrc\":\"https://cdn-dam.realpage.com/api/v1/dimg/%s/e712d50bc9d9802382c0f7cbc569fb65dcdc5ed7.38fafa7c7b/A1.PNG\",\"caption\":\"\",\"subtext\":\"\",\"maxWidth\":\"483\",\"maxHeight\":\"529\",\"tag\":\"2D Diagram\",\"displaySequence\":10,\"mediaId\":153619727,\"alt\":\"A1: Beds - 1: Baths - 1: SqFt Range - 600 to 650\",\"mediaType\":\"essential\",\"leadChannelIds\":null}],\"floorPlanVideos\":[],\"floorPlanMedia\":[],\"floorPlanAmenities\":null,\"floorPlanCustomAmenities\":null,\"rentRange\":\"From $1,325\",\"rentType\":\"Rent Range\",\"specials\":null,\"comment\":null,\"minimumSquareFeet\":600,\"maximumSquareFeet\":600,\"minimumMarketRent\":1325.0,\"maximumMarketRent\":0.0,\"applicationFee\":0.0,\"note\":\"\",\"diagramUrl\":\"https://capi.myleasestar.com/v2/dimg/153619727/%s/153619727.jpg\",\"printBrochureUrl\":null,\"numberOfUnitsDisplay\":3,\"floorplanPartnerId\":\"1\",\"fpStandardAmenities\":null,\"fpCustomAmenities\":null,\"unitAmenities\":null,\"groupingAndMappingPartnerIds\":[\"1\"],\"phasedPropertyGroupingAndMappingPartnerIds\":null,\"availabilityUrl",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/consent/4f7902f8-dca6-44ad-98a6-e29ab20851e0/c842e15a-ffc4-468b-b91d-37bc57fb54b7/en.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 45070,
+      "interesting": true,
+      "preview": "{\"DomainData\":{\"pccloseButtonType\":\"Icon\",\"pclifeSpanYr\":\"Year\",\"pclifeSpanYrs\":\"Years\",\"pclifeSpanSecs\":\"A few seconds\",\"pclifeSpanWk\":\"Week\",\"pclifeSpanWks\":\"Weeks\",\"pccontinueWithoutAcceptText\":\"Continue without Accepting\",\"MainText\":\"Privacy Preference Center\",\"MainInfoText\":\"When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\",\"AboutText\":\"More information\",\"AboutCookiesText\":\"Your Privacy\",\"ConfirmText\":\"Allow All\",\"AllowAllText\":\"Save Settings\",\"CookiesUsedText\":\"Cookies used\",\"CookiesDescText\":\"Description\",\"AboutLink\":\"https://cookiepedia.co.uk/giving-consent-to-cookies\",\"ActiveText\":\"Active\",\"AlwaysActiveText\":\"Always Active\",\"AlwaysInactiveText\":\"Always Inactive\",\"PCShowAlwaysActiveToggle\":true,\"AlertNoticeText\":\"By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202403.2.0/assets/otFloatingRoundedIcon.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 16386,
+      "interesting": true,
+      "preview": "\n            {\n                \"name\": \"otFloatingRoundedIcon\",\n                \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtYmFubmVyLXNkayIgY2xhc3M9Im90RmxvYXRpbmdSb3VuZGVkSWNvbiB2ZXJ0aWNhbC1hbGlnbi1jb250ZW50Ij48ZGl2IHJvbGU9ImFsZXJ0ZGlhbG9nIiBhcmlhLWRlc2NyaWJlZGJ5PSJvbmV0cnVzdC1wb2xpY3ktdGV4dCI+PCEtLSBDb29raWUgQnV0dG9uIC0tPjxkaXYgaWQ9Im9uZXRydXN0LWNvb2tpZS1idG4tY29udGFpbmVyIj48YnV0dG9uIGNsYXNzPSJvdC1saW5rLWJ0biIgaWQ9Im9uZXRydXN0LWNvb2tpZS1idG4iIHJvbGU9ImJ1dHRvbiIgYXJpYS1sYWJlbD0iQ29va2llcyI+PHN2ZyB3aWR0aD0iNjUiIGhlaWdodD0iNjUiIHZpZXdCb3g9Ii0yIC0yIDM1IDM1IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5Db29raWVzIEJ1dHRvbjwvdGl0bGU+PGcgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48Y2lyY2xlIGN4PSIxNSIgY3k9IjE1IiByPSIxNi41IiBmaWxsPSIjMmUzNjQzIi8+PGNpcmNsZSBjeD0iMTUiIGN5PSIxNSIgcj0iMTQuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE1IiBjeT0iMTUiIHI9IjE0IiBmaWxsPSIjMmUzNjQzIi8+PHBhdGggZD0iTTI1IDE0Ljk1VjE1YzAgNS41MjMtNC40NzcgMTAtMTAgMTBTNSAyMC41MjMgNSAxNWMwLTQuODQyIDMuNDQyLTguODgxIDguMDEzLTkuODAzQTMuNSAzLjUgMCAwIDAgMTYuMTMgOC45OGE0IDQgMCAwIDAgNi4wMjUgNC4zOUEyLjUwMSAyLjUwMSAwIDAgMCAyNSAxNC45NXoiIHN0cm9rZT0iIzMyM0Y0RSIgc3Ryb2tlLXdpZHRoPSIuNSIgZmlsbD0iI0ZGRiIvPjxjaXJjbGUgZmlsbD0iI0JEQkRCRCIgY3g9IjEwIiBjeT0iMTIiIHI9IjIiLz48Y2lyY2xlIGZpbGw9IiNCREJEQkQiIGN4PSIxMi41IiBjeT0iMTkuNSIgcj0iMS41Ii8+PGNpcmNsZSBmaWxsPSIjQkRCREJEIiBjeD0iMjAiIGN5PSIxOCIgcj0iMiIvPjxjaXJjbGUgZmlsbD0iIzZDQzA0QSIgY3g9IjE0IiBjeT0iMTQiIHI9IjEiLz48Y2lyY2xlIGZpbGw9IiM2Q0MwNEEiIGN4PSIxNyIgY3k9IjIyIiByPSIxIi8+PGNpcmNsZSBmaWxsPSIjNkNDMDR",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202403.2.0/assets/otCommonStyles.css",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 24823,
+      "interesting": true,
+      "preview": "#onetrust-banner-sdk{-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}#onetrust-banner-sdk .onetrust-vendors-list-handler{cursor:pointer;color:#1f96db;font-size:inherit;font-weight:bold;text-decoration:none;margin-left:5px}#onetrust-banner-sdk .onetrust-vendors-list-handler:hover{color:#1f96db}#onetrust-banner-sdk:focus{outline:2px solid #000;outline-offset:-2px}#onetrust-banner-sdk a:focus{outline:2px solid #000}#onetrust-banner-sdk #onetrust-accept-btn-handler,#onetrust-banner-sdk #onetrust-reject-all-handler,#onetrust-banner-sdk #onetrust-pc-btn-handler{outline-offset:1px}#onetrust-banner-sdk.ot-bnr-w-logo .ot-bnr-logo{height:64px;width:64px}#onetrust-banner-sdk .ot-tcf2-vendor-count.ot-text-bold{font-weight:bold}#onetrust-banner-sdk .ot-close-icon,#onetrust-pc-sdk .ot-close-icon,#ot-sync-ntfy .ot-close-icon{background-size:contain;background-repeat:no-repeat;background-position:center;height:12px;width:12px}#onetrust-banner-sdk .powered-by-logo,#onetrust-banner-sdk .ot-pc-footer-logo a,#onetrust-pc-sdk .powered-by-logo,#onetrust-pc-sdk .ot-pc-footer-logo a,#ot-sync-ntfy .powered-by-logo,#ot-sync-ntfy .ot-pc-footer-logo a{background-size:contain;background-repeat:no-repeat;background-position:center;height:25px;width:152px;display:block;text-decoration:none;font-size:.75em}#onetrust-banner-sdk .powered-by-logo:hover,#onetrust-banner-sdk .ot-pc-footer-logo a:hover,#onetrust-pc-sdk .powered-by-logo:hover,#onetrust-pc-sdk .ot-pc-footer-logo a:hover,#ot-sync-ntfy .power",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8385278/detail",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1863,
+      "interesting": true,
+      "preview": "{\"propertyId\":8385278,\"section8\":{\"rentalAssistanceProgram\":false,\"sectionEightNotes\":null},\"termsAndQualification\":{\"furnishedHome\":false,\"furnishedHomeInfo\":null,\"availableLeaseOptions\":\"4, 5, 6, 8, 11, 12,\",\"corporateLeases\":false,\"corporateLeaseInfo\":null,\"residentsPerRoom\":null,\"childrenRecognizedAge\":null,\"preferredEmployerDetails\":null,\"numberToQualify\":null,\"rentType\":null,\"riskAssessment\":false,\"creditCheck\":false,\"criminalCheck\":false,\"employmentCheck\":false,\"rentalHistoryCheck\":false,\"rentalAssistanceProgramNotes\":null,\"cosignersAllowed\":false,\"cosignersTerms\":null,\"guarantorsAllowed\":false,\"guarantorsTerms\":null,\"otherNotes\":null},\"contactInformation\":{\"faxNumber\":null,\"websiteNumber\":\"5128838623\",\"phoneNumber\":\"5124723816\",\"backline\":\"\",\"emailAddress\":\"redacted@example.com\"},\"customAmenitiesMap\":{\"smartCard\":\"No\",\"keyPad\":\"No\",\"remoteControl\":\"No\",\"modelHometoView\":\"No\",\"townHousePropertyOnly\":\"No\",\"feesorDeposit\":null,\"sizeofModelHome\":null,\"SmokingUnitsAvailable\":\"No\"},\"keySellingPoints\":null,\"timeZoneAndDST\":{\"timeZone\":\"CST\",\"isDST\":false},\"primaryAdvantage\":\"\",\"yearRemodeled\":null,\"additionalWeightLimitNotes\":null,\"washerAndDryer\":{\"fullSizeWasherAndDryer\":\"None\",\"fullSizeWasherAndDryerFee\":null,\"fullSizeConnections\":\"None\",\"fullSizeConnectionsFee\":null,\"stackableWasherAndDryer\":\"None\",\"stackableWasherAndDryerFee\":null,\"stackableConnections\":\"None\",\"stackableConnectionsFee\":null,\"ownWasherAndDryer\":\"No\",\"clothesCareCenter\":\"No\",\"numberOfClothesCareCenter",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8385278/amenities?",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 5441,
+      "interesting": true,
+      "preview": "{\"status\":200,\"message\":\"\",\"response\":{\"id\":8385278,\"name\":\"Camino Flats\",\"amenities\":null,\"customAmenities\":[\"24 Hour, On-Call Emergency Maintenance\",\"Gated Community\",\"Reserved Covered & Uncovered Parking Available\",\"Free Parking\",\"On-Site Recycling\",\"Pet Friendly\",\"Two Entertainment Courtyards\",\"Gas BBQ Grills\",\"Outdoor Gas Fire Pits\",\"Ping Pong Tables\",\"Outdoor TV's\",\"Star Gazing Sitting Area\"],\"parkingType\":\"Other\",\"parkingAssignmentAvailable\":false,\"parkingComment\":\"LIVE HERE ~ PARK HERE Free, Reserved or Garage Parking available\",\"petPolicyRestrictions\":\"Restricted Breeds include but may not be limited to protective breeds such as Pit Bull, Boxer, German Shepherd, Great Dane, Husky, Rottweiler, Doberman, Mastiff, Dalmatians, Chow Chow Wolf or a dog that is a mix of any of these breeds.\",\"oneTimePetFee\":250.0,\"monthlyPetRentMax\":null,\"monthlyPetRentMin\":null,\"numberOfPetsAllowed\":2,\"petsAllowed\":true,\"petPolicyType\":\"OTHER\",\"petPolicyOther\":\"Non Aggressive breeds, $250 deposit, $250 non-refundable fee on all instances, $25-$40 monthly pet rent, 65 lb weight limit, 2 pets maximum.\",\"propertyKey\":\"108038512778\",\"companyId\":89231,\"modifiedTimestamp\":\"Tue Jul 07 18:55:14 CDT 2026\",\"propStandardAmenities\":null,\"propCustomAmenities\":[{\"displaySequence\":10,\"amenityPartnerId\":\"\",\"name\":\"24 Hour, On-Call Emergency Maintenance\",\"id\":\"978413880\",\"imageUrl\":null,\"httpsImageUrl\":null,\"unifiedImageUrls\":null,\"unifiedHttpImageUrls\":null,\"mitsAmenityName\":null,\"display\":true,\"leased\":t",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8385278/floorplans",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 6514,
+      "interesting": true,
+      "preview": "{\"status\":200,\"message\":\"\",\"response\":{\"propertyKey\":\"108038512778\",\"modifiedTimestamp\":\"Tue Jul 07 20:57:20 CDT 2026\",\"companyId\":\"89231\",\"floorplans\":[{\"id\":\"11091502\",\"name\":\"A1\",\"totalRoomCount\":0,\"floorCount\":0,\"bedRooms\":\"1\",\"bathRooms\":\"1\",\"depositTypeString\":null,\"depositAmount\":0.0,\"depositDescription\":null,\"fireplaceType\":null,\"floorType\":null,\"heatType\":null,\"rangeType\":null,\"airConditionType\":null,\"floorPlanImages\":[{\"src\":\"https://cdn-dam.realpage.com/api/v1/dimg/%s/e712d50bc9d9802382c0f7cbc569fb65dcdc5ed7.38fafa7c7b/A1.PNG\",\"httpSrc\":null,\"caption\":\"\",\"subtext\":\"\",\"maxWidth\":\"483\",\"maxHeight\":\"529\",\"tag\":\"2D Diagram\",\"displaySequence\":10,\"mediaId\":153619727,\"alt\":\"A1: Beds - 1: Baths - 1: SqFt Range - 600 to 650\",\"mediaType\":\"essential\"}],\"floorPlanVideos\":[],\"floorPlanMedia\":[],\"floorPlanAmenities\":null,\"floorPlanCustomAmenities\":null,\"rentRange\":\"From $1,325\",\"rentType\":\"Rent Range\",\"specials\":null,\"comment\":null,\"minimumSquareFeet\":\"600\",\"maximumSquareFeet\":\"600\",\"minimumMarketRent\":1325.0,\"maximumMarketRent\":0.0,\"applicationFee\":0.0,\"note\":\"\",\"diagramUrl\":\"https://capi.myleasestar.com/v2/dimg/153619727/%s/153619727.jpg\",\"printBrochureUrl\":null,\"numberOfUnitsDisplay\":3,\"floorplanPartnerId\":\"1\",\"fpStandardAmenities\":null,\"fpCustomAmenities\":null,\"unitAmenities\":null,\"availabilityUrl\":null,\"militaryLowRankBand\":null,\"militaryHighRankBand\":null,\"incomeRestricted\":\"false\"},{\"id\":\"11091503\",\"name\":\"A2\",\"totalRoomCount\":0,\"floorCount\":0,\"bedRooms\":\"1\",\"bathRooms\":\"",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8385278/PropertyDetails",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 7116,
+      "interesting": true,
+      "preview": "{\"status\":200,\"message\":\"\",\"response\":{\"active\":true,\"name\":\"Camino Flats\",\"id\":\"8385278\",\"address\":{\"address2\":\"\",\"postalCode\":\"78705\",\"countyName\":\"Travis\",\"countryName\":\"United States\",\"address1\":\"2810 Salado Street\",\"stateName\":\"Texas\",\"cityName\":\"Austin\",\"countryCode\":\"USA\",\"stateCode\":\"TX\"},\"latitude\":30.2943222,\"longitude\":-97.7454383,\"leadChannelAttributes\":[{\"webAnalyticsKey\":null,\"leadChannelId\":145,\"phoneNumber\":\"5128127693\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"Zillow Rental Network\"},{\"webAnalyticsKey\":null,\"leadChannelId\":203,\"phoneNumber\":\"5128838680\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"ApartmentList.com\"},{\"webAnalyticsKey\":null,\"leadChannelId\":2,\"phoneNumber\":\"5124723816\",\"clientAnalyticsKey\":null,\"leadChannelName\":\"Syndication\"},{\"webAnalyticsKey\":\"null\",\"leadChannelId\":4,\"phoneNumber\":\"5128838623\",\"clientAnalyticsKey\":\"null\",\"leadChannelName\":\"Website\"}],\"phoneNumber\":\"(512) 472-3816\",\"shortDescription\":\"Welcome Home.\",\"fullDescription\":\"Welcome to Camino Flats, a residential community featuring studio, one, two and four bedroom apartments in Austin, TX. Spacious layouts and amenities welcome you home, along with exceptional service and an ideal location within walking distance to shopping, dining and entertainment options. Are you looking for an apartment for rent in Austin, TX? Contact our friendly, professional office staff to schedule a tour today.\",\"propertyKey\":\"108038512778\",\"walkScore\":90,\"yearBuilt\":0,\"buildingType\":\"apartment\",\"che",
+      "postData": null
+    },
+    {
+      "url": "https://api.ws.realpage.com/v2/property/8385278/units?available=true&honordisplayorder=true&siteid=8385278&leaseterm=12&baseRent=true&dateneeded=2026-07-07",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 14593,
+      "interesting": true,
+      "preview": "{\"status\":200,\"message\":\"\",\"response\":{\"units\":[{\"id\":19102048,\"name\":\"129B\",\"propertyId\":8385278,\"floorplanId\":11091504,\"leaseStatus\":\"AVAILABLE_READY\",\"unitNumber\":\"129B\",\"internalAvailableDate\":\"2021-01-01 00:00 -0600\",\"vacantDate\":\"2021-01-12 00:00 -0000\",\"displayed\":true,\"numberOfBeds\":2,\"numberOfBaths\":2.0,\"floorNumber\":1,\"squareFeet\":800,\"rent\":1849,\"minLeaseTermInMonth\":12,\"maxLeaseTermInMonth\":12,\"depositInMonths\":0.0,\"displayOrder\":20,\"active\":true,\"rentModifiedType\":\"SOURCE\",\"rentModifiedId\":219,\"rentModifiedTimestamp\":\"2026-07-06 05:30 -0500\",\"buildingId\":0,\"buildingName\":\"N/A\",\"unitPartnerId\":\"77\",\"floorplanPartnerId\":\"4\",\"militarySubdivisionName\":null,\"newAudit\":{\"modifiedId\":219,\"modifiedUserType\":\"SOURCE\",\"createdUserType\":\"SOURCE\",\"createdId\":219,\"createdTimeStamp\":\"2026-07-06 10:30 -0500\",\"modifiedTimeStamp\":\"2026-07-07 23:30 -0500\"},\"floorPlanImages\":[{\"src\":\"https://capi.myleasestar.com/v2/dimg/153620269/%s/153620269.jpg\",\"httpsSrc\":\"https://capi.myleasestar.com/v2/dimg/153620269/%s/153620269.jpg\",\"subtext\":\"\",\"maxWidth\":\"496\",\"maxHeight\":\"365\",\"tag\":\"2D Diagram\",\"displaySequence\":10,\"mediaId\":153620269,\"alt\":\"A1: Beds - 1: Baths - 1: SqFt Range - 600 to 650\"}],\"amenityList\":null,\"hasRentMatrix\":false,\"rentMatrix\":null,\"unitLeasedStatus\":\"Available\",\"unitOccupancyStatus\":\"Vacant\",\"partnerName\":\"OneSite\",\"partnerPropertyId\":\"3062872\",\"entityName\":\"129B\",\"entityId\":19102048,\"unitOnHold\":false,\"viewDescription\":null,\"mandatoryFeesDeposits\":\"0\",\"totalRent\":\"18",
+      "postData": null
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/consent/4f7902f8-dca6-44ad-98a6-e29ab20851e0/4f7902f8-dca6-44ad-98a6-e29ab20851e0.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 66,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.acsbapp.com/config/liveatcaminoflats.com/config.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 275,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202403.2.0/assets/v2/otPcCenter.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202403.2.0/assets/otCookieSettingsButton.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "len": 497,
+      "interesting": false
+    },
+    {
+      "url": "https://c.go-mpulse.net/api/config.json?key=REDACTED&d=www.liveatcaminoflats.com&t=5944950&v=1.720.0&sl=0&si=7251ad19-c193-4b0b-98fa-e4ef45e414db-thu9ud&plugins=AK,ConfigOverride,Continuity,PageParams,IFrameDelay,AutoXHR,SPA,History,Angular,Backbone,Ember,RT,CrossDomain,BW,PaintTiming,NavigationTiming,ResourceTiming,Memory,CACHE_RELOAD,Errors,TPAnalytics,UserTiming,Akamai,Early,EventTiming,LOGN&acao=&ak.ai=1022256",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=2112066544&t=pageview&_s=1&dl=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&ul=en-us&dt=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&sr=1440x900&vp=1440x900&_u=aGDAAEABAAAAACAAI~&jid=1036280106&gjid=1233582598&cid=1664575646.1783485014&tid=UA-97132452-2&_gid=1710491688.1783485014&_r=1&_slc=1&gtm=45He6761n81WNX542Lza200&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938466~115938468~118826210~118897921~118897931~119027224~119724320&z=1024860966",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 15,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DLQBM166D8&gtm=45je6761v892599061z86102928za20gzb6102928zd6102928&_p=1783485013858&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&_eu=AAAAAAAC&are=1&cid=1664575646.1783485014&frm=0&pscdl=noapi&rcb=8&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118012009~118395335~118897921~118897931~119027224~119576881~119576885~119576891~119576895~119724320&sid=1783485014&sct=1&seg=0&dl=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&dt=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&en=page_view&_fv=1&_ss=1&ep.page=%2FFloor-plans.aspx&ep.G5_CID=false&ep.Current_Time=1783485013979&ep.G5_Platform_ID=Cloud&tfd=1645",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/1070529757/?random=1783485014404&cv=11&fst=1783485014404&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761v9132292677z86102928za20gzb6102928zd6102928xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895~119724320&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&rcb=8&frm=0&tiba=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1659179404.1783485014&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/1070529757/?random=1783485014418&cv=11&fst=1783485014418&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761v9132292677z86102928za20gzb6102928zd6102928xea&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895~119724320&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&rcb=8&frm=0&tiba=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1659179404.1783485014&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&ae=g&auid=1659179404.1783485014&dt=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&en=page_view&dl=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&scrsrc=www.googletagmanager.com&rnd=636710824.1783485014&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v6102928za200zd6102928xea&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=0~115616986~115938466~115938469~119027224~119724320&apve=1&apvf=f&apvc=1&tft=1783485014385&tfd=1580&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&auid=1659179404.1783485014&dt=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&en=page_view&dl=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&scrsrc=www.googletagmanager.com&rnd=636710824.1783485014&navt=n&npa=0&gtm=45be6761v9132292677z86102928za20gzb6102928zd6102928xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895~119724320&apve=1&apvf=f&apvc=0&tids=AW-1070529757&tid=AW-1070529757&tft=1783485014420&tfd=1616&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&ae=g&auid=1659179404.1783485014&dt=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&dl=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&scrsrc=www.googletagmanager.com&rnd=636710824.1783485014&navt=n&npa=0&_tu=CA&gtm=45be6761v9132292677z86102928za20gzb6102928zd6102928xea&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895~119724320&apve=1&apvf=f&apvc=0&tids=AW-1070529757&tid=AW-1070529757&tft=1783485014420&tfd=1616&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1659179404.1783485014&gtm=45He6761v6102928za200zd6102928xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://trial-eum-clientnsv4-s.akamaihd.net/eum/getdns.txt?c=pb7um49jv",
+      "method": "GET",
+      "status": 302,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://trial-eum-clienttons-s.akamaihd.net/eum/getdns.txt?c=pb7um49jv",
+      "method": "GET",
+      "status": 302,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-5TXQDQ692V&gtm=45je6770h2v9105036905z89105136631za20gzb9105136631zd9105136631&_p=1783485013620&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&_eu=Ag&are=1&cid=1664575646.1783485014&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118826210~119027224~119576881~119576885~119576891~119576895~119724320&sid=1783485014&sct=1&seg=0&dl=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&dt=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&en=page_view&_fv=1&_ss=1&up.property_id=8385278&up.cms_site_id=50381&up.company_id=89231&up.ID=&up.Is_Preview=0&up.template_name=s0093-the-library&tfd=2299",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-JYZX1VL5XC&gtm=45je6761v9125521653za20g&_p=1783485013620&gcs=G111&gcd=13t3t3t3t6l1&npa=0&dma=0&_eu=EBAI&are=1&cid=1664575646.1783485014&frm=0&ir=1&ngs=1&pscdl=noapi&rcb=13&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~118826210~119027224~119576881~119576885~119576891~119576895~119724320&dl=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&dt=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&sid=1783485014&sct=1&seg=0&_tu=wAQ&en=page_view&_fv=1&_ss=1&_ee=1&gap.uat=115616986~115938466~115938468~118826210~118897921~118897931~119027224~119724320&tfd=2311",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-5TXQDQ692V&gtm=45je6770h2v9105036905z89105136631za20gzb9105136631zd9105136631&_p=1783485013620&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1664575646.1783485014&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938468~118826210~119027224~119576881~119576885~119576891~119576895~119724320&sid=1783485014&sct=1&seg=0&dl=https%3A%2F%2Fwww.liveatcaminoflats.com%2FFloor-plans.aspx&dt=Austin%2C%20TX%20Apartments%20%7C%20Camino%20Flats%20%7C%20Floor%20Plans&en=init&_et=16&tfd=2330",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://jgegxnyxydpsw2sn2jlq-pb7um4-21b038bff-clientnsv4-s.akamaihd.net/eum/results.txt",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 8,
+      "interesting": false
+    },
+    {
+      "url": "https://73-136-107-183_s-23-221-24-235_ts-1783485015-clienttons-s.akamaihd.net/eum/results.txt",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 8,
+      "interesting": false
+    },
+    {
+      "url": "https://uc-widget.realpageuc.com/assets/intl-tel-input/build/js/utils.js",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.liveatcaminoflats.com/Floor-plans.aspx#main-content",
+      "text": "Skip to main content"
+    },
+    {
+      "href": "https://www.liveatcaminoflats.com/Floor-plans.aspx",
+      "text": "Floor plans"
+    },
+    {
+      "href": "https://www.liveatcaminoflats.com/floor-plans.aspx",
+      "text": "Lease Now"
+    },
+    {
+      "href": "https://www.liveatcaminoflats.com/Floor-plans.aspx#acsbContent",
+      "text": "Skip to Content↵ENTER"
+    }
+  ],
+  "title": "Austin, TX Apartments | Camino Flats | Floor Plans",
+  "error": null,
+  "html_len": 400131
+}

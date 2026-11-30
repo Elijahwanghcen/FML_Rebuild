@@ -1,0 +1,178 @@
+{
+  "src_id": "b3_05",
+  "url": "https://www.21pearlst.com/floor-plans/",
+  "final_url": "https://www.21pearlst.com/floor-plans/",
+  "platforms": {
+    "entrata": 2,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://tour.tourbuilder.com/api/stats/total/69418d538de52a36632d9d3a",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 208,
+      "interesting": true,
+      "preview": "{\"stats\":{\"total\":{\"crm\":{\"emails\":{\"sent\":0,\"opened\":0,\"clicked\":0,\"unsubscribed\":0}},\"visits\":331,\"views\":3895,\"clicks\":14,\"conversions\":3,\"live\":0,\"meetings\":0,\"likes\":0},\"_id\":\"69418d538de52a36632d9d3a\"}}",
+      "postData": null
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-C8KBZ2GV9D&gtm=45je6770h2v9217540316z89217536482za20gzb9217536482zd9217536482&_p=1783482224046&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGAC&are=1&cid=1012327878.1783482224&frm=0&ir=1&pscdl=noapi&rcb=10&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616985~115938466~115938469~118826209~119027224~119348851~119576881~119576885~119576891~119576895~119787196&sid=1783482224&sct=1&seg=0&dl=https%3A%2F%2Fwww.21pearlst.com%2Ffloor-plans%2F&dt=Floor%20Plans%20at%2021%20Pearl%20%7C%20UT%20Student%20Apartments&en=page_view&_fv=1&_nsi=1&_ss=1&gap.plf=5&tfd=2342",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/a2a697d7-d820-46b6-8b75-3b166129c7d4/visitor",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 113,
+      "interesting": false
+    },
+    {
+      "url": "https://fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws/events?cee=no",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/a2a697d7-d820-46b6-8b75-3b166129c7d4/visitor-action",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 49,
+      "interesting": false
+    },
+    {
+      "url": "https://www.21pearlst.com/wp-admin/admin-ajax.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://o4507855727558656.ingest.us.sentry.io/api/4507886041563136/envelope/?sentry_key=REDACTED&sentry_version=7&sentry_client=sentry.javascript.react%2F8.36.0",
+      "method": "POST",
+      "status": 429,
+      "ct": "application/json",
+      "len": 198,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.21pearlst.com/floor-plans/#",
+      "text": "Learn More"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/terms-and-conditions",
+      "text": "Terms of Use"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/privacy-policy",
+      "text": "Privacy Policy"
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plans/#main",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plans/#leaseleads-tour-open",
+      "text": "Schedule A Tour"
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plans/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/studio-smart/",
+      "text": ""
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/2-bed-x-1-bath/",
+      "text": ""
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/2-bed-x-2-bath/",
+      "text": ""
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/2-bed-x-2-bath-premium/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "tel:(737) 738-7474",
+      "text": "Call for Pricing"
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/2-bed-x-3-bath-loft/",
+      "text": ""
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/3-bed-x-2-bath/",
+      "text": ""
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/3-bed-x-3-bath-loft/",
+      "text": ""
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/4-bed-x-2-bath/",
+      "text": ""
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/4-bed-x-3-bath-loft/",
+      "text": ""
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/studio/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/studio-loft/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/1-bed-x-1-bath/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/1-bed-x-1-bath-loft/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.21pearlst.com/floor-plan/1-bed-x-2-bath-loft/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://leaseleads.co/",
+      "text": ""
+    },
+    {
+      "href": "https://www.leaseleads.co/?utm_source=tour_scheduler",
+      "text": ""
+    },
+    {
+      "href": "https://www.leaseleads.co/privacy-policy/",
+      "text": "privacy policy"
+    }
+  ],
+  "title": "Floor Plans at 21 Pearl | UT Student Apartments",
+  "error": null,
+  "html_len": 220415
+}

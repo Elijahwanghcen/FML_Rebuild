@@ -1,0 +1,44 @@
+{
+  "src_id": "b4_08",
+  "url": "https://www.westsidegroup.com/envoy-apartments/",
+  "final_url": "https://www.westsidegroup.com/envoy-apartments/",
+  "platforms": {
+    "appfolio": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json+protobuf; charset=UTF-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i14!2i3742!3i6744!1m4!1m3!1i14!2i3743!3i6744!2m3!1e0!2sm!3i785551108!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e3!12m2!5b1!6b1!27m15!299174093m14!14m13!1m8!1m2!1y9675057396065655823!2y10081051411216910764!2s%2Fg%2F11b6bmkv7l!4m2!1x302851599!2x3317483901!15sgcid%3Astudent_housing_center!2b0!3b0!6b0!8b0&key=REDACTED&token=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.westsidegroup.com/wp-content/uploads/envoy-1br-floor-dimension.png",
+      "text": "1-Bedroom"
+    }
+  ],
+  "title": "Austin College Apartments Near Campus | Envoy Apartments",
+  "error": null,
+  "html_len": 651757
+}

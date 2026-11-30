@@ -1,0 +1,451 @@
+{
+  "src_id": "b3_01",
+  "url": "https://estatesateastriverside.com/floorplans/",
+  "final_url": "https://estatesateastriverside.com/floorplans/",
+  "platforms": {
+    "realpage": 1,
+    "knock": 1,
+    "sightmap": 1
+  },
+  "network": [
+    {
+      "url": "https://estatesateastriverside.com/jonahlytics/dist/jonahlytics.min.js?_=1783482179028",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/javascript",
+      "len": 7558,
+      "interesting": true,
+      "preview": "(()=>{\"use strict\";function e(t){return e=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&\"function\"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?\"symbol\":typeof e},e(t)}function t(t,n){for(var r=0;r<n.length;r++){var i=n[r];i.enumerable=i.enumerable||!1,i.configurable=!0,\"value\"in i&&(i.writable=!0),Object.defineProperty(t,(o=i.key,a=void 0,a=function(t,n){if(\"object\"!==e(t)||null===t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var i=r.call(t,n||\"default\");if(\"object\"!==e(i))return i;throw new TypeError(\"@@toPrimitive must return a primitive value.\")}return(\"string\"===n?String:Number)(t)}(o,\"string\"),\"symbol\"===e(a)?a:String(a)),i)}var o,a}const n=new(function(){function n(){!function(e,t){if(!(e instanceof t))throw new TypeError(\"Cannot call a class as a function\")}(this,n),this.endpoint=\"/jonahlytics-event/\"}var r,i,o;return r=n,i=[{key:\"dispatch\",value:function(e){var t=this;return new Promise((function(n,r){var i=new FormData;for(var o in e){var a=e[o];i.set(o,a)}null!==window.Jonahlytics.property&&i.set(\"property\",window.Jonahlytics.property),fetch(t.endpoint,{method:\"POST\",headers:new Headers({\"X-Requested-With\":\"XMLHttpRequest\"}),body:i}).then((function(t){n({data:e,response:t,ok:t.ok})})).catch((function(t){r({data:e,response,ok:response.ok})}))}))}},{key:\"send\",value:function(t){var n=arguments.length>1&&void 0!==arguments[1]?arguments[1]:\"\",r=arguments.length>2&&void 0!==argument",
+      "postData": null
+    },
+    {
+      "url": "https://estatesateastriverside.com/form-validate/dist/scripts.min.js?_=1783482179030",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/javascript",
+      "len": 12307,
+      "interesting": true,
+      "preview": "var JonahFormValidateRecaptcha={eventEndpoint:\"/form-validate/event.php\",blocked:!1,recheckRecaptcha:!0,siteKeyValidated:!1,siteKeyValid:!0,bypassToken:{_token:null,_request:null,_callback:[],_retrieve:function(e){var a=this;console.log(this.eventEndpoint),this._token||this._request||(this._request=$.post(JonahFormValidateRecaptcha.eventEndpoint,{action:e,page:window.location.href},(function(e){e&&(e=JSON.parse(e),a._token=REDACTED,a._fireCallbacks(a._token))})))},_fireCallbacks:function(e){if(this._callback)for(i=0;i<this._callback.length;i++){(0,this._callback[i])(e)}},get:function(e,a,t){this._callback.push(a),this._token?a(this._token):this._retrieve(e,t)}},showLogs:function(){return\"undefined\"!=typeof console&&window.location.search.match(/show-rc-logs=1/gi)},log:function(e,a){if(this.showLogs())switch(a){case\"error\":console.error(e);break;case\"warn\":console.warn(e);break;default:console.log(e)}},recaptchaNeeded:function(){return $(\"[data-recaptcha],[data-ts-recaptcha]\").length},recaptchaNeedsRecheck:function(){return this.recheckRecaptcha},evalAsyncLoad:function(e){this.recaptchaNeeded()&&\"undefined\"!=typeof JonahFormValidateRecaptchaAsyncLoad?$(window).data(\"recaptcha-requested\")?e&&e():$.getScript(JonahFormValidateRecaptchaAsyncLoad,(function(){$(window).data(\"recaptcha-requested\",1),e&&e()})):\"undefined\"!=typeof JonahFormValidateRecaptchaAsyncLoad&&JonahFormValidateRecaptchaAsyncLoad||$(window).data(\"recaptcha-requested\",1)},watchDom:function(){var e,a=this;new",
+      "postData": null
+    },
+    {
+      "url": "https://estatesateastriverside.com/popdown/js/popdown.min.js?_=1783482179029",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/javascript",
+      "len": 146574,
+      "interesting": true,
+      "preview": "!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=t():\"function\"==typeof define&&define.amd?define(t):(e=e||self).Swiper=t()}(this,function(){\"use strict\";function l(e){for(var t=0;t<e.length;t+=1)this[t]=e[t];return this.length=e.length,this}var p=\"undefined\"==typeof document?{body:{},addEventListener:function(){},removeEventListener:function(){},activeElement:{blur:function(){},nodeName:\"\"},querySelector:function(){return null},querySelectorAll:function(){return[]},getElementById:function(){return null},createEvent:function(){return{initEvent:function(){}}},createElement:function(){return{children:[],childNodes:[],style:{},setAttribute:function(){},getElementsByTagName:function(){return[]}}},location:{hash:\"\"}}:document,_=\"undefined\"==typeof window?{document:p,navigator:{userAgent:\"\"},location:{},history:{},CustomEvent:function(){return this},addEventListener:function(){},removeEventListener:function(){},getComputedStyle:function(){return{getPropertyValue:function(){return\"\"}}},Image:function(){},Date:function(){},screen:{},setTimeout:function(){},clearTimeout:function(){}}:window;function T(e,t){var i=[],s=0;if(e&&!t&&e instanceof l)return e;if(e)if(\"string\"==typeof e){var a,n,r=e.trim();if(0<=r.indexOf(\"<\")&&0<=r.indexOf(\">\")){var o=\"div\";for(0===r.indexOf(\"<li\")&&(o=\"ul\"),0===r.indexOf(\"<tr\")&&(o=\"tbody\"),0!==r.indexOf(\"<td\")&&0!==r.indexOf(\"<th\")||(o=\"tr\"),0===r.indexOf(\"<tbody\")&&(o=\"table\"),0===r.indexOf(\"<option\")&&(o=\"select\"),(n=p.c",
+      "postData": null
+    },
+    {
+      "url": "https://estatesateastriverside.com/popdown/get.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 17039,
+      "interesting": true,
+      "preview": "{\"show\":true,\"async\":1,\"fullscreen\":0,\"count\":3,\"autoRotate\":4000,\"html\":\"\\n\\n      <div class=\\\"swiper\\\" id=\\\"popdown-inner-stage\\\" style=\\\"\\\">\\n              <div class=\\\"swiper-wrapper\\\">\\n                      \\n<div class=\\\"swiper-slide popdown-item popdown-item--2\\\" data-palette=\\\"light\\\" data-background-color=\\\"ffffff\\\">\\n    \\n    <style>.popdown--skin-16{background-color:#ffffff !important;color:#333333 !important}.popdown--skin-16.popdown--4 a.popdown__description *{color:#222a35 !important}.popdown--skin-16.popdown--4 .popdown__description-arrow svg *{fill:#222a35 !important}.popdown--skin-16 .popdown__background{background-color:#ffffff !important}.popdown--skin-16 .popdown__description{border-color:#222a35 !important}.popdown--skin-16 .popdown__description *{color:#333333 !important}.popdown--skin-16 .popdown__title-text{color:#222a35 !important}.popdown--skin-16 .popdown__disclaimer,.popdown--skin-16 .popdown__close{color:#333333 !important}.popdown--skin-16 .popdown__button-item{border-color:#222a35 !important}.popdown--skin-16 .popdown__button-item:first-child{background-color:#222a35 !important;color:#FFFFFF !important}.popdown--skin-16 .popdown__button-item:not(:only-child):last-child{color:#222a35 !important}<\\/style>\\n    \\n        <div id=\\\"popdown\\\"  data-jdl-action=\\\"popdown\\\" data-jdl-data=\\\"{&quot;campaign_id&quot;:&quot;&quot;,&quot;title&quot;:&quot;Sizzling Summer Savings!&quot;,&quot;count&quot;:3,&quot;index&quot;:0,&quot;layout&quot;:&quot;Banne",
+      "postData": "page=%2Ffloorplans%2F&ua=Mozilla%2F5.0+(Macintosh%3B+Intel+Mac+OS+X+10_15_7)+AppleWebKit%2F537.36+(KHTML%2C+like+Gecko)+Chrome%2F126.0.0.0+Safari%2F537.36+apartment-research%2F1.0&asyncData%5Baccent_color%5D=222a35&asyncData%5Bdark_palette_color%5D=2a8288&asyncData%5Blight_palette_color%5D=ffffff&query="
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/community/35811ec0dd7dde63",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 25967,
+      "interesting": true,
+      "preview": "{\"property\": {\"assigned_manager_id\": null, \"created_time\": \"2021-10-22T16:49:42.865962+00:00\", \"data\": {\"affordableHousing\": {\"programs\": [{\"available\": false, \"name\": \"Affordable house 1\"}, {\"available\": false, \"name\": \"Affordable house 2\"}]}, \"amenities\": {\"additional\": [{\"available\": false, \"name\": \"Hardwood floor\"}, {\"available\": false, \"name\": \"Tile floor\"}, {\"available\": false, \"name\": \"Granite countertop\"}, {\"available\": false, \"name\": \"Fireplace\"}, {\"available\": false, \"name\": \"Vaulted ceiling\"}, {\"available\": false, \"name\": \"Jacuzzi\"}, {\"available\": false, \"name\": \"Sauna\"}, {\"available\": false, \"name\": \"Hot tub / Spa\"}, {\"available\": false, \"name\": \"Skylights\"}, {\"available\": false, \"name\": \"Non-Smoking Property\"}], \"exterior\": [{\"available\": false, \"name\": \"Private pool\"}, {\"available\": true, \"name\": \"Balcony/patio\"}, {\"available\": false, \"name\": \"Deck\"}, {\"available\": false, \"name\": \"Yard\"}, {\"available\": false, \"name\": \"Yard-Fenced\"}, {\"available\": false, \"name\": \"Pond\"}, {\"available\": false, \"name\": \"Lake\"}, {\"available\": false, \"name\": \"Porch\"}, {\"available\": false, \"name\": \"Garden\"}, {\"available\": false, \"name\": \"Sprinkler system\"}, {\"available\": false, \"name\": \"Greenhouse\"}], \"heatingAndCooling\": [{\"available\": false, \"name\": \"Heat: forced air\"}, {\"available\": false, \"name\": \"Central AC\"}, {\"available\": false, \"name\": \"Air conditioning\"}, {\"available\": false, \"name\": \"Ceiling fans\"}, {\"available\": false, \"name\": \"Double pane / Storm windows\"}], \"recreation\": [",
+      "postData": null
+    },
+    {
+      "url": "https://estatesateastriverside.com/floorplans/_fp-renderable/params%3Ainstance%3D20f4d721f54a51b85d9fed8b7f6d8490%26action%3Drender%26type%3Dlisting-chunks/?forcecache=1",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 1571333,
+      "interesting": true,
+      "preview": "<chunks>\n<!-- File Created: Tue, 07 Jul 2026 21:15:52 -0500 -->\n                                                <template data-chunk-key=\"floorplan-list-html\" data-chunk-type=\"template\"><div class=\"jd-fp-cards-container jd-fp-cards-container--type-grid jd-fp-cards-container--style-default jd-fp-cards-container--direction-default jd-fp-cards-container--gap-default\">\n                        <a title=\"Floorplan 2X2\"\n\t\taria-labelledby=\"jd-fp-floorplan-info-1\"\n        href=\"/floorplans/2x2/\"\n        data-jd-fp-selector=\"floorplan-item\"\n\t\t\t\t\taria-haspopup=\"dialog\"\n\t\t        data-floorplan=\"1\"\n        class=\"jd-fp-floorplan-card jd-fp-floorplan-card--type-grid jd-fp-floorplan-card--style-default jd-fp-floorplan-card--direction-default jd-fp-floorplan-card--gap-default\"\n    >\n        <div data-jd-fp-selector=\"floorplan-item-loading\" class=\"jd-fp-floorplan-card__loading\">\n            <div class=\"jd-fp-floorplan-card__loading-container\"></div>\n        </div>\n\n                    <div class=\"jd-fp-floorplan-card__row jd-fp-floorplan-card__row--image\">\n                                    <span class=\"jd-fp-tour-icon jd-fp-tour-icon--large jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-",
+      "postData": null
+    },
+    {
+      "url": "https://sightmap.com/app/api/v1/8epm6nj0v6d/sightmaps/98174",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 164062,
+      "interesting": true,
+      "preview": "{\"data\":{\"id\":\"98174\",\"pricing_tier\":\"paid_tier\",\"asset\":{\"id\":\"30069\",\"name\":\"Estates at East Riverside\"},\"asset_outbound_links\":[],\"amenities\":[{\"id\":\"174224\",\"title\":\"Resort Style Pool\",\"description\":null,\"iframe_src\":null,\"media\":[{\"id\":\"256346\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/8x\\/vr\\/8xvrokk6vjk\\/11\\/22\\/1122b8e6cc11363e198712804415acaf.jpg\"},{\"id\":\"256347\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/8x\\/vr\\/8xvrokk6vjk\\/d3\\/3b\\/d33bb923e1339909cc42fdeca6697821.jpg\"},{\"id\":\"256348\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/8x\\/vr\\/8xvrokk6vjk\\/bd\\/86\\/bd86d9dc3ceb0156d237cc9c5983cb2a.jpg\"},{\"id\":\"256349\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/8x\\/vr\\/8xvrokk6vjk\\/da\\/69\\/da69efa9492730294c074a9aa0ee0cd9.jpg\"},{\"id\":\"256350\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/8x\\/vr\\/8xvrokk6vjk\\/cf\\/fe\\/cffe5ceaac9c49077150b214fe2a6cc8.jpg\"},{\"id\":\"256351\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/8x\\/vr\\/8xvrokk6vjk\\/94\\/93\\/9493e83fd2df00c3bcfca4261bbd1118.jpg\"},{\"id\":\"256352\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/8x\\/vr\\/8xvrokk6vjk\\/bd\\/03\\/bd035db2527b33caf4f66bd0d6f3fd1e.jpg\"},{\"id\":\"256353\",\"type\":\"image\",\"url\":\"https:\\/\\/cdn.sightmap.com\\/assets\\/8x\\/vr\\/8xvrokk6vjk\\/88\\/f3\\/88f33877b851969af8a32dbcf7cf8c86.jpg\"}],\"gallery_name\":\"Resort Style Pool\",\"outbound_link_url\":null,\"outbound_link_icon_url\":null,\"outbound_link_icon_type\":null,\"open_new_windo",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/2dae8bf1-74ca-4c3f-9ba0-f8f2704d5a65/building/57a9c1b6-d773-11ee-89c5-efb30be3538d/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2825,
+      "interesting": true,
+      "preview": "{\"id\":26584,\"orgId\":583,\"name\":\"Estates at East Riverside\",\"userId\":29782109,\"active\":1,\"userFirstName\":\"Hillie\",\"userLastName\":\"B\",\"primaryColor\":\"#222A35\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Hillie! If you have any questions about Estates at East Riverside or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/oshBHggmmpoToH986\",\"chatWidgets\":null,\"streetAddress\":\"1300 Crossing Pl\",\"postalCode\":\"78741-1863\",\"state\":\"TX\",\"phoneNumber\":\"(512) 265-7898\",\"textWithUsPhoneNumber\":\"+18449822103\",\"layoutOptions\":[{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"},{\"value\":40,\"label\":\"Four bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":\"\",\"escortedToursLink\":\"\",\"virtualToursLink\":\"\",\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":null,\"selfGuidedToursTypeOffered\":null,\"usesDynamicScheduling\":false,\"numAvailableUnits\":68,\"shouldBuildingScheduleTours\":true,\"orgLegalName",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.sightmap.com/assets/8x/vr/8xvrokk6vjk/5a/29/5a29dfff8abb0a9b3ff14415be6198aa.umap",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1327625,
+      "interesting": true,
+      "preview": "{\"version\":\"1.2\",\"type\":\"application/vnd.umap+json\",\"width\":1418,\"height\":2000,\"elements\":[{\"type\":\"Georeference\",\"uid\":\"u1\",\"latitude\":30.239270781088976,\"longitude\":-97.71301234156806,\"zoom\":17.53265718238375,\"bearing\":15.200000000000728,\"pitch\":0.5},{\"type\":\"Level\",\"uid\":\"u2\",\"id\":\"background\",\"elements\":[{\"type\":\"Layer\",\"elements\":[{\"x\":50.52,\"y\":1872.46,\"fill\":\"#FFFFFF\",\"width\":291.97,\"height\":88.94,\"type\":\"Rect\"}]},{\"type\":\"Layer\",\"elements\":[{\"type\":\"Layer\",\"elements\":[{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[]}]},{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[]}]},{\"type\":\"Layer\",\"elements\":[]},{\"type\":\"Layer\",\"elements\":[{\"x\":537.57,\"y\":1630.97,\"transform\":\"matrix(-1 -1.224647e-16 1.224647e-16 -1 1126.9307 3415.0913)\",\"fill\":\"#F4F4F4\",\"stroke\":\"#000000\",\"stroke-miterlimit\":\"10\",\"width\":51.79,\"height\":153.15,\"type\":\"Rect\"},{\"x\":420.25,\"y\":1815.57,\"transform\":\"matrix(-1 -1.224647e-16 1.224647e-16 -1 994.9306 3684.4526)\",\"fill\":\"#F4F4F4\",\"stroke\":\"#000000\",\"stroke-miterlimit\":\"10\",\"width\":154.43,\"height\":53.32,\"type\":\"Rect\"},{\"x\":443.72,\"y\":1518.68,\"transform\":\"matrix(-0.6692 -0.7431 0.7431 -0.6692 -281.3914 2964.5815)\",\"fill\":\"#F4F4F4\",\"stroke\":\"#000000\",\"stroke-miterlimit\":\"10\",\"width\":150.88,\"height\":52.49,\"type\":\"Rect\"},{\"x\":282.27,\"y\":1388.1,\"transform\":\"matrix(-0.0869 -0.9962 0.9962 -0.0869 -1018.9257 1894.7598)\",\"fill\":\"#F4F4F4\",\"stroke\":\"#000000\",\"stroke-miterlimit\":\"10\",",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": true,
+      "preview": "{\"session_token\":\"276uWlwSO72eirm3TpzBM9pscvNLeQjOyt8zfV7gzdc\",\"lead_id\":\"lead_d6bedfa6-ebac-4606-b088-d8a128562cc6\",\"channel\":\"webchat_lead_d6bedfa6-ebac-4606-b088-d8a128562cc6\",\"expires_in_seconds\":86400}",
+      "postData": "{\"building_slug\":\"57a9c1b6-d773-11ee-89c5-efb30be3538d\",\"org_slug\":\"2dae8bf1-74ca-4c3f-9ba0-f8f2704d5a65\"}"
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/community/35811ec0dd7dde63",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 25967,
+      "interesting": true,
+      "preview": "{\"property\": {\"assigned_manager_id\": null, \"created_time\": \"2021-10-22T16:49:42.865962+00:00\", \"data\": {\"affordableHousing\": {\"programs\": [{\"available\": false, \"name\": \"Affordable house 1\"}, {\"available\": false, \"name\": \"Affordable house 2\"}]}, \"amenities\": {\"additional\": [{\"available\": false, \"name\": \"Hardwood floor\"}, {\"available\": false, \"name\": \"Tile floor\"}, {\"available\": false, \"name\": \"Granite countertop\"}, {\"available\": false, \"name\": \"Fireplace\"}, {\"available\": false, \"name\": \"Vaulted ceiling\"}, {\"available\": false, \"name\": \"Jacuzzi\"}, {\"available\": false, \"name\": \"Sauna\"}, {\"available\": false, \"name\": \"Hot tub / Spa\"}, {\"available\": false, \"name\": \"Skylights\"}, {\"available\": false, \"name\": \"Non-Smoking Property\"}], \"exterior\": [{\"available\": false, \"name\": \"Private pool\"}, {\"available\": true, \"name\": \"Balcony/patio\"}, {\"available\": false, \"name\": \"Deck\"}, {\"available\": false, \"name\": \"Yard\"}, {\"available\": false, \"name\": \"Yard-Fenced\"}, {\"available\": false, \"name\": \"Pond\"}, {\"available\": false, \"name\": \"Lake\"}, {\"available\": false, \"name\": \"Porch\"}, {\"available\": false, \"name\": \"Garden\"}, {\"available\": false, \"name\": \"Sprinkler system\"}, {\"available\": false, \"name\": \"Greenhouse\"}], \"heatingAndCooling\": [{\"available\": false, \"name\": \"Heat: forced air\"}, {\"available\": false, \"name\": \"Central AC\"}, {\"available\": false, \"name\": \"Air conditioning\"}, {\"available\": false, \"name\": \"Ceiling fans\"}, {\"available\": false, \"name\": \"Double pane / Storm windows\"}], \"recreation\": [",
+      "postData": null
+    },
+    {
+      "url": "https://www.canva.com/_ajax/ae/v2/createBatch",
+      "method": "POST",
+      "status": 403,
+      "ct": "text/html; charset=UTF-8",
+      "len": 1425753,
+      "interesting": true,
+      "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <title>Canva</title>\n    <link rel=\"shortcut icon\" href=\"favicon.ico\" />\n    <meta charset=\"utf-8\" />\n    <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"static-assets-base\" content=\"\" />\n    <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"\" />\n    <script>window.__STATUS_PAGE_CONFIG__ = {\"STATUS_REDIRECT_URL\":\"https://www.canvastatus.com/\"};</script>\n    <style>\n      :root{--grid-cols: 1;--grid-rows: 1}.desktop-home-view{width:100%;height:100vh;position:relative}.desktop-home-view #canvas-container{position:fixed;top:0;left:0;width:100%;height:100vh;z-index:0;background:#fff}.desktop-home-view .text{position:absolute;top:12vh;left:50%;transform:translate(-50%);z-index:1;text-align:center;font-size:24px;font-weight:700;color:#000;width:80%;font-family:canva-sans}.desktop-home-view .text .logo-light{display:block;margin:0 auto}.desktop-home-view .text .logo-dark{display:none;margin:0 auto}@media(prefers-color-scheme:dark){.desktop-home-view .text{color:#fff}.desktop-home-view .text .logo-light{display:none}.desktop-home-view .text .logo-dark{display:block}}.desktop-home-view .text h1{font-family:canva;font-size:28px;font-weight:400;margin:60px 0 40px}.desktop-home-view .text p{font-size:14px;font-weight:400}.desktop-home-view .text p a{color:#a370fc}.desktop-home-view .text p a:hover{color:#8b3dff}.desktop-h",
+      "postData": "{\"A\":[{\"A?\":\"D\",\"A\":{\"A\":\"61450b83-bd43-44fb-a020-ed011f40e8ea\",\"E\":\"2026-07-08T03:43:01.287Z\",\"F\":\"2026-07-08T03:43:02.331Z\",\"H\":\"en\",\"I\":{\"A\":\"US\"},\"J\":\"EMBED\",\"K\":{\"AFLVC\":\"B\",\"BRR\":\"A\",\"BBGTO\":\"A\",\"XCTGO\":\"A\",\"ROAPS\":\"B\",\"ANGCR\":\"B\",\"RATLA\":\"C\",\"AHTCC\":\"B\",\"AAEFO\":\"A\",\"LOA\":\"A\",\"AHRFO\":\"A\",\"AHHSD\":\"B\",\"DLOJI\":\"A\",\"AHTSC\":\"B\",\"UVCRO\":\"B\",\"EOEBF\":\"B\",\"TELEZ\":\"B\",\"ACTA2\":\"A\",\"ACTA1\":\"A\",\"ENAN\":\"B\",\"SPILO\":\"T\",\"POUTT\":\"A\",\"RRSNL\":\"B\",\"PQTLO\":\"B\",\"DIOPB\":\"B\",\"PILLO\":\"B\",\"ETLPC\":\"C\",\"CBHLO\":\"B\",\"X"
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/57a9c1b6-d773-11ee-89c5-efb30be3538d/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 517,
+      "interesting": true,
+      "preview": "[\"Bing\",\"Locator\",\"Special Event\",\"Banners\",\"Signage\",\"Apartment Finder\",\"Brochure/Flyer\",\"Facebook\",\"Apartment List\",\"Engrain\",\"Craigslist\",\"Instagram Ad\",\"Paid Social Ads\",\"Apartment Guide\",\"Print Marketing\",\"Referral - Current Resident\",\"Referral - Sister Property\",\"Apartments.com\",\"G5 Campaign\",\"Google Paid Search\",\"Apple Maps\",\"Apartment Ratings\",\"Zumper\",\"Referral - Former Resident\",\"Yelp\",\"Google\",\"Zillow\",\"Digital Brochure\",\"Property Website\",\"Corporate Site\",\"Drive-by\",\"Facebook - Paid Ads\",\"Instagram\"]",
+      "postData": null
+    },
+    {
+      "url": "https://www.canva.com/_ajax/ae/v2/createBatch",
+      "method": "POST",
+      "status": 403,
+      "ct": "text/html; charset=UTF-8",
+      "len": 1425753,
+      "interesting": true,
+      "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <title>Canva</title>\n    <link rel=\"shortcut icon\" href=\"favicon.ico\" />\n    <meta charset=\"utf-8\" />\n    <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"static-assets-base\" content=\"\" />\n    <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"\" />\n    <script>window.__STATUS_PAGE_CONFIG__ = {\"STATUS_REDIRECT_URL\":\"https://www.canvastatus.com/\"};</script>\n    <style>\n      :root{--grid-cols: 1;--grid-rows: 1}.desktop-home-view{width:100%;height:100vh;position:relative}.desktop-home-view #canvas-container{position:fixed;top:0;left:0;width:100%;height:100vh;z-index:0;background:#fff}.desktop-home-view .text{position:absolute;top:12vh;left:50%;transform:translate(-50%);z-index:1;text-align:center;font-size:24px;font-weight:700;color:#000;width:80%;font-family:canva-sans}.desktop-home-view .text .logo-light{display:block;margin:0 auto}.desktop-home-view .text .logo-dark{display:none;margin:0 auto}@media(prefers-color-scheme:dark){.desktop-home-view .text{color:#fff}.desktop-home-view .text .logo-light{display:none}.desktop-home-view .text .logo-dark{display:block}}.desktop-home-view .text h1{font-family:canva;font-size:28px;font-weight:400;margin:60px 0 40px}.desktop-home-view .text p{font-size:14px;font-weight:400}.desktop-home-view .text p a{color:#a370fc}.desktop-home-view .text p a:hover{color:#8b3dff}.desktop-h",
+      "postData": "{\"A\":[{\"A?\":\"D\",\"A\":{\"A\":\"61450b83-bd43-44fb-a020-ed011f40e8ea\",\"E\":\"2026-07-08T03:43:01.287Z\",\"F\":\"2026-07-08T03:43:02.331Z\",\"H\":\"en\",\"I\":{\"A\":\"US\"},\"J\":\"EMBED\",\"K\":{\"AFLVC\":\"B\",\"BRR\":\"A\",\"BBGTO\":\"A\",\"XCTGO\":\"A\",\"ROAPS\":\"B\",\"ANGCR\":\"B\",\"RATLA\":\"C\",\"AHTCC\":\"B\",\"AAEFO\":\"A\",\"LOA\":\"A\",\"AHRFO\":\"A\",\"AHHSD\":\"B\",\"DLOJI\":\"A\",\"AHTSC\":\"B\",\"UVCRO\":\"B\",\"EOEBF\":\"B\",\"TELEZ\":\"B\",\"ACTA2\":\"A\",\"ACTA1\":\"A\",\"ENAN\":\"B\",\"SPILO\":\"T\",\"POUTT\":\"A\",\"RRSNL\":\"B\",\"PQTLO\":\"B\",\"DIOPB\":\"B\",\"PILLO\":\"B\",\"ETLPC\":\"C\",\"CBHLO\":\"B\",\"X"
+    },
+    {
+      "url": "https://www.canva.com/_ajax/ae/v2/createBatch",
+      "method": "POST",
+      "status": 403,
+      "ct": "text/html; charset=UTF-8",
+      "len": 1425753,
+      "interesting": true,
+      "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <title>Canva</title>\n    <link rel=\"shortcut icon\" href=\"favicon.ico\" />\n    <meta charset=\"utf-8\" />\n    <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"static-assets-base\" content=\"\" />\n    <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"\" />\n    <script>window.__STATUS_PAGE_CONFIG__ = {\"STATUS_REDIRECT_URL\":\"https://www.canvastatus.com/\"};</script>\n    <style>\n      :root{--grid-cols: 1;--grid-rows: 1}.desktop-home-view{width:100%;height:100vh;position:relative}.desktop-home-view #canvas-container{position:fixed;top:0;left:0;width:100%;height:100vh;z-index:0;background:#fff}.desktop-home-view .text{position:absolute;top:12vh;left:50%;transform:translate(-50%);z-index:1;text-align:center;font-size:24px;font-weight:700;color:#000;width:80%;font-family:canva-sans}.desktop-home-view .text .logo-light{display:block;margin:0 auto}.desktop-home-view .text .logo-dark{display:none;margin:0 auto}@media(prefers-color-scheme:dark){.desktop-home-view .text{color:#fff}.desktop-home-view .text .logo-light{display:none}.desktop-home-view .text .logo-dark{display:block}}.desktop-home-view .text h1{font-family:canva;font-size:28px;font-weight:400;margin:60px 0 40px}.desktop-home-view .text p{font-size:14px;font-weight:400}.desktop-home-view .text p a{color:#a370fc}.desktop-home-view .text p a:hover{color:#8b3dff}.desktop-h",
+      "postData": "{\"A\":[{\"A?\":\"D\",\"A\":{\"A\":\"61450b83-bd43-44fb-a020-ed011f40e8ea\",\"E\":\"2026-07-08T03:43:01.287Z\",\"F\":\"2026-07-08T03:43:02.331Z\",\"H\":\"en\",\"I\":{\"A\":\"US\"},\"J\":\"EMBED\",\"K\":{\"AFLVC\":\"B\",\"BRR\":\"A\",\"BBGTO\":\"A\",\"XCTGO\":\"A\",\"ROAPS\":\"B\",\"ANGCR\":\"B\",\"RATLA\":\"C\",\"AHTCC\":\"B\",\"AAEFO\":\"A\",\"LOA\":\"A\",\"AHRFO\":\"A\",\"AHHSD\":\"B\",\"DLOJI\":\"A\",\"AHTSC\":\"B\",\"UVCRO\":\"B\",\"EOEBF\":\"B\",\"TELEZ\":\"B\",\"ACTA2\":\"A\",\"ACTA1\":\"A\",\"ENAN\":\"B\",\"SPILO\":\"T\",\"POUTT\":\"A\",\"RRSNL\":\"B\",\"PQTLO\":\"B\",\"DIOPB\":\"B\",\"PILLO\":\"B\",\"ETLPC\":\"C\",\"CBHLO\":\"B\",\"X"
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/profile?code=w&domain=&refresh=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 461,
+      "interesting": true,
+      "preview": "{\"profile\": {\"id\": 1197829844, \"token\": \"7a61a187-8144-4d28-ae3b-57129efa9a22\", \"property\": \"2012872\", \"application\": \"f8b725bd\", \"type\": \"prospect\", \"type_id\": null, \"renter_id\": null, \"stream_id\": null, \"knock_access_token\": null, \"knock_prospect_id\": null, \"entered_name\": null, \"first_name\": null, \"last_name\": null, \"email\": null, \"phone\": null, \"target_move_date\": null, \"is_texted\": false, \"is_takeover\": false, \"takeover_time\": null, \"meta_data\": null}}",
+      "postData": null
+    },
+    {
+      "url": "https://www.canva.com/_ajax/ae/v2/createBatch",
+      "method": "POST",
+      "status": 403,
+      "ct": "text/html; charset=UTF-8",
+      "len": 1425753,
+      "interesting": true,
+      "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <title>Canva</title>\n    <link rel=\"shortcut icon\" href=\"favicon.ico\" />\n    <meta charset=\"utf-8\" />\n    <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"static-assets-base\" content=\"\" />\n    <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"\" />\n    <script>window.__STATUS_PAGE_CONFIG__ = {\"STATUS_REDIRECT_URL\":\"https://www.canvastatus.com/\"};</script>\n    <style>\n      :root{--grid-cols: 1;--grid-rows: 1}.desktop-home-view{width:100%;height:100vh;position:relative}.desktop-home-view #canvas-container{position:fixed;top:0;left:0;width:100%;height:100vh;z-index:0;background:#fff}.desktop-home-view .text{position:absolute;top:12vh;left:50%;transform:translate(-50%);z-index:1;text-align:center;font-size:24px;font-weight:700;color:#000;width:80%;font-family:canva-sans}.desktop-home-view .text .logo-light{display:block;margin:0 auto}.desktop-home-view .text .logo-dark{display:none;margin:0 auto}@media(prefers-color-scheme:dark){.desktop-home-view .text{color:#fff}.desktop-home-view .text .logo-light{display:none}.desktop-home-view .text .logo-dark{display:block}}.desktop-home-view .text h1{font-family:canva;font-size:28px;font-weight:400;margin:60px 0 40px}.desktop-home-view .text p{font-size:14px;font-weight:400}.desktop-home-view .text p a{color:#a370fc}.desktop-home-view .text p a:hover{color:#8b3dff}.desktop-h",
+      "postData": "{\"A\":[{\"A?\":\"D\",\"A\":{\"A\":\"61450b83-bd43-44fb-a020-ed011f40e8ea\",\"E\":\"2026-07-08T03:43:01.287Z\",\"F\":\"2026-07-08T03:43:02.331Z\",\"H\":\"en\",\"I\":{\"A\":\"US\"},\"J\":\"EMBED\",\"K\":{\"AFLVC\":\"B\",\"BRR\":\"A\",\"BBGTO\":\"A\",\"XCTGO\":\"A\",\"ROAPS\":\"B\",\"ANGCR\":\"B\",\"RATLA\":\"C\",\"AHTCC\":\"B\",\"AAEFO\":\"A\",\"LOA\":\"A\",\"AHRFO\":\"A\",\"AHHSD\":\"B\",\"DLOJI\":\"A\",\"AHTSC\":\"B\",\"UVCRO\":\"B\",\"EOEBF\":\"B\",\"TELEZ\":\"B\",\"ACTA2\":\"A\",\"ACTA1\":\"A\",\"ENAN\":\"B\",\"SPILO\":\"T\",\"POUTT\":\"A\",\"RRSNL\":\"B\",\"PQTLO\":\"B\",\"DIOPB\":\"B\",\"PILLO\":\"B\",\"ETLPC\":\"C\",\"CBHLO\":\"B\",\"X"
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/26584/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4707,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":45,\"availableTourStartTimes\":[\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:45:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:15:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:45:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:45:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:15:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:45:00-05:00\",\"2026-07-10T10:00:00-05:00\",\"2026-07-10T10:45:00-05:00\",\"2026-07-10T11:30:00-05:00\",\"2026-07-10T12:15:00-05:00\",\"2026-07-10T13:00:00-05:00\",\"2026-07-10T13:45:00-05:00\",\"2026-07-10T14:30:00-05:00\",\"2026-07-10T15:15:00-05:00\",\"2026-07-11T10:00:00-05:00\",\"2026-07-11T10:45:00-05:00\",\"2026-07-11T11:30:00-05:00\",\"2026-07-11T12:15:00-05:00\",\"2026-07-11T13:00:00-05:00\",\"2026-07-11T13:45:00-05:00\",\"2026-07-11T14:30:00-05:00\",\"2026-07-11T15:15:00-05:00\",\"2026-07-12T13:00:00-05:00\",\"2026-07-12T13:45:00-05:00\",\"2026-07-12T14:30:00-05:00\",\"2026-07-12T15:15:00-05:00\",\"2026-07-13T10:00:00-05:00\",\"2026-07-13T10:45:00-05:00\",\"2026-07-13T11:30:00-05:00\",\"2026-07-13T14:30:00-05:00\",\"2026-07-13T15:15:00-05:00\",\"2026-07-14T10:00:00-05:00\",\"2026-07-14T10:45:00-05:00\",\"2026-07-14T11:30:00-05:00\",\"2026-07-14T12:15:00-05:00\",\"2026-07-14T13:00:00-05:00\",\"2026-07-14T13:45:00-05:00\",\"2026-07-14T14:30:00-05:00\",\"2026-07-14T15:15:00-05:00\",\"2026-07-15T10:00:00-05:00\",\"2026-07-15T10:45:00-05:00\",\"2026-07-15T11:30:00-05:00\",\"2026-07-15T12:15:00-05:00\",\"2026-07-15T13:00:00-05:00\",\"2026-07-15T13:",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/event",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 390,
+      "interesting": true,
+      "preview": "{\"event\": {\"url\": \"https://estatesateastriverside.com/floorplans/\", \"description\": \"User viewed website\", \"referrer\": \"\", \"id\": -331822770, \"profile_id\": 1197829844, \"name\": \"Page Viewed\", \"utm_source\": null, \"metadata\": {\"browser\": {\"name\": \"Chrome\", \"version\": \"126.0.0.0\"}, \"os\": {\"name\": \"Mac OS\", \"version\": \"10.15.7\"}, \"device\": {\"type\": null, \"vendor\": null, \"model\": \"Macintosh\"}}}}",
+      "postData": "{\"marketing_source\":\"w\",\"referrer\":\"\",\"url\":\"https://estatesateastriverside.com/floorplans/\",\"event_name\":\"Page Viewed\",\"event_description\":\"User viewed website\",\"metadata\":{\"browser\":{\"name\":\"Chrome\",\"version\":\"126.0.0.0\"},\"os\":{\"name\":\"Mac OS\",\"version\":\"10.15.7\"},\"device\":{\"type\":null,\"vendor\":null,\"model\":\"Macintosh\"}}}"
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/2012872/phone-relays",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 24897,
+      "interesting": true,
+      "preview": "{\"phone_relays\": [{\"id\": 191513, \"number\": \"+15128869531\", \"source\": {\"code\": \"ig\", \"created_time\": \"2017-03-10T21:09:31.239074+00:00\", \"default_attribute\": \"Organic Social\", \"default_parent_source_id\": null, \"domain\": \"instagram.com\", \"id\": 118, \"is_default\": true, \"is_deleted\": null, \"modified_time\": \"2025-09-15T19:05:21.512536+00:00\", \"name\": \"Instagram\", \"source_lookup\": \"instagram\"}, \"templates\": {\"greeting_url\": \"https://prod-relay-template-recordings.s3.amazonaws.com/7011eff036741435.mp3\", \"greeting_url_applicant\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-prerecorded-voice-templates/applicant-greeting.wav\", \"greeting_url_resident\": \"https://prod-relay-template-recordings.s3.amazonaws.com/705690357011eff8.mp3\", \"greeting_url_sms_opted_in\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-prerecorded-voice-templates/default-greeting-sms-opted-in.wav\"}, \"templates_id\": null}, {\"id\": 334507, \"number\": \"+14696588729\", \"source\": {\"code\": \"pmk\", \"created_time\": \"2018-01-30T00:29:58.345721+00:00\", \"default_attribute\": \"Print\", \"default_parent_source_id\": null, \"domain\": null, \"id\": 302, \"is_default\": false, \"is_deleted\": false, \"modified_time\": \"2020-10-27T17:04:59.969346+00:00\", \"name\": \"Print Marketing\", \"source_lookup\": \"print_marketing\"}, \"templates\": {\"greeting_url\": \"https://prod-relay-template-recordings.s3.amazonaws.com/7011eff036741435.mp3\", \"greeting_url_applicant\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-pre",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/2012872",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 25812,
+      "interesting": true,
+      "preview": "{\"property\": {\"assigned_manager_id\": null, \"created_time\": \"2021-10-22T16:49:42.865962+00:00\", \"data\": {\"affordableHousing\": {\"programs\": [{\"available\": false, \"name\": \"Affordable house 1\"}, {\"available\": false, \"name\": \"Affordable house 2\"}]}, \"amenities\": {\"additional\": [{\"available\": false, \"name\": \"Hardwood floor\"}, {\"available\": false, \"name\": \"Tile floor\"}, {\"available\": false, \"name\": \"Granite countertop\"}, {\"available\": false, \"name\": \"Fireplace\"}, {\"available\": false, \"name\": \"Vaulted ceiling\"}, {\"available\": false, \"name\": \"Jacuzzi\"}, {\"available\": false, \"name\": \"Sauna\"}, {\"available\": false, \"name\": \"Hot tub / Spa\"}, {\"available\": false, \"name\": \"Skylights\"}, {\"available\": false, \"name\": \"Non-Smoking Property\"}], \"exterior\": [{\"available\": false, \"name\": \"Private pool\"}, {\"available\": true, \"name\": \"Balcony/patio\"}, {\"available\": false, \"name\": \"Deck\"}, {\"available\": false, \"name\": \"Yard\"}, {\"available\": false, \"name\": \"Yard-Fenced\"}, {\"available\": false, \"name\": \"Pond\"}, {\"available\": false, \"name\": \"Lake\"}, {\"available\": false, \"name\": \"Porch\"}, {\"available\": false, \"name\": \"Garden\"}, {\"available\": false, \"name\": \"Sprinkler system\"}, {\"available\": false, \"name\": \"Greenhouse\"}], \"heatingAndCooling\": [{\"available\": false, \"name\": \"Heat: forced air\"}, {\"available\": false, \"name\": \"Central AC\"}, {\"available\": false, \"name\": \"Air conditioning\"}, {\"available\": false, \"name\": \"Ceiling fans\"}, {\"available\": false, \"name\": \"Double pane / Storm windows\"}], \"recreation\": [",
+      "postData": null
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/6529b3ffc8369f12849cb883/contexts/eyJrZXkiOiJsZWFzaW5nLXRlYW0tMTE1NjUiLCJwcm9wZXJ0eSI6MjAxMjg3Miwia2luZCI6InVzZXIifQ",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 34676,
+      "interesting": true,
+      "preview": "{\"Admin_AI_agents\":{\"flagVersion\":5,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"Renter_AI_Test_Temp\":{\"flagVersion\":7,\"trackEvents\":false,\"value\":{\"properties\":[\"ALL PROPERTIES\"]},\"variation\":0,\"version\":1155},\"accordion-guestcard\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"active-building-resident-receive-messages\":{\"flagVersion\":7,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"activity-report-ana\":{\"flagVersion\":5,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-a2p-campaign-registration-removal\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-access-page-enhancement\":{\"flagVersion\":8,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-affordable-leasing\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-ai-email-trigger\":{\"flagVersion\":5,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1155},\"admin-ai-templates\":{\"flagVersion\":2,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1155},\"admin-assigned-manager\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1155},\"admin-batch-source-cost\":{\"flagVersion\":2,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1155},\"admin-books-mapping\":{\"flagVersion\":3,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-brand-content-enhancements\":{\"flagVersion\":5,\"trackEvents\":false,\"value",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/2012872/units",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 57881,
+      "interesting": true,
+      "preview": "{\"units_data\": {\"buildings\": [{\"createdAt\": \"2022-06-14T01:36:04.289\", \"deletedAt\": null, \"id\": \"98921999-fd20-409d-a189-466bbe9936ab\", \"integrationId\": \"e58386ad-a35b-44be-ada6-46779ede4247\", \"modifiedAt\": \"2022-06-14T01:36:04.289\", \"name\": \"N/A\"}], \"layouts\": [{\"area\": 1143, \"bathrooms\": 3, \"bedrooms\": 3, \"createdAt\": \"2022-06-14T01:36:06.233\", \"deletedAt\": null, \"deletedByVendor\": null, \"description\": null, \"id\": \"9aed7298-6482-46cd-b4ed-91f091d8a15a\", \"images\": [], \"integrationId\": \"e58386ad-a35b-44be-ada6-46779ede4247\", \"modifiedAt\": \"2022-06-14T01:36:06.233\", \"name\": \"C1\"}, {\"area\": 787, \"bathrooms\": 2, \"bedrooms\": 2, \"createdAt\": \"2022-06-14T01:36:06.469\", \"deletedAt\": null, \"deletedByVendor\": null, \"description\": null, \"id\": \"f9523886-42d0-45f0-a724-52bb2b7a2283\", \"images\": [], \"integrationId\": \"e58386ad-a35b-44be-ada6-46779ede4247\", \"modifiedAt\": \"2022-06-14T01:36:06.469\", \"name\": \"B1\"}, {\"area\": 394, \"bathrooms\": 2, \"bedrooms\": 2, \"createdAt\": \"2022-10-19T19:39:22.369\", \"deletedAt\": null, \"deletedByVendor\": true, \"description\": null, \"id\": \"653d20d2-b673-491e-b872-59f220a07216\", \"images\": [], \"integrationId\": \"e58386ad-a35b-44be-ada6-46779ede4247\", \"modifiedAt\": \"2022-10-19T21:39:35.535\", \"name\": \"2x2 Premium\"}, {\"area\": 1320, \"bathrooms\": 4, \"bedrooms\": 4, \"createdAt\": \"2022-06-14T01:36:06.377\", \"deletedAt\": null, \"deletedByVendor\": null, \"description\": null, \"id\": \"3802735b-dcd8-4f99-8ce3-c92faf28ac51\", \"images\": [], \"integrationId\": \"e58386ad-a35b-44be-ada6-46779",
+      "postData": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QWYG6GQDVT&gtm=45je6761v9108483944z89106742826za20gzb9106742826zd9106742826&_p=1783482178775&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1482403029.1783482179&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118826210~119027224~119576881~119576885~119576891~119576895&sid=1783482179&sct=1&seg=0&dl=https%3A%2F%2Festatesateastriverside.com%2Ffloorplans%2F&dt=2%2C%203%2C%20or%204%20bedroom%20apartments%20in%20Austin%20%7C%20Estates%20at%20East%20Riverside&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1019",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://estatesateastriverside.com/floorplans/?action=check-pricing-cache&property_id=",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 23,
+      "interesting": false
+    },
+    {
+      "url": "https://estatesateastriverside.com/jonahlytics-event/",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 58,
+      "interesting": false
+    },
+    {
+      "url": "https://o13855.ingest.sentry.io/api/6081839/envelope/?sentry_version=7&sentry_key=REDACTED&sentry_client=sentry.javascript.browser%2F10.34.0",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://estatesateastriverside.com/get-lease-link-lead-source/",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.canva.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.5214824911255455:1783479919:gCU4VSu-576EGhF56-6SjIhmEQ8baQkOEdAUxdEO0SY/a17c1504e88d99ef",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.canva.com/cdn-cgi/rum?",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=97457918&t=pageview&_s=1&dl=https%3A%2F%2Fsightmap.com%2Fembed%2Fgow3241zp2m%3Fenable_api%3D1%26origin%3Dhttps%3A%2F%2Festatesateastriverside.com&dr=https%3A%2F%2Festatesateastriverside.com%2Ffloorplans%2F&dp=gow3241zp2m&ul=en-us&dt=Estates%20at%20East%20Riverside%20-%20SightMap&sr=1440x900&vp=883x763&_u=IEBAAAABAAAAACAAIC~&jid=1169990883&gjid=1934117799&cid=1526135822.1783482181&tid=UA-88717821-1&_gid=1537277662.1783482181&_r=1&_slc=1&z=80219734",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/applications?public_key=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 320,
+      "interesting": false
+    },
+    {
+      "url": "https://us.i.posthog.com/flags/?v=2&config=true&ip=0&_=1783482181690&ver=1.268.4&compression=base64",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/57a9c1b6-d773-11ee-89c5-efb30be3538d/chat-ui-feature-flag?building_slug=57a9c1b6-d773-11ee-89c5-efb30be3538d&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://telemetry.canva.com/v1/traces",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 21,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/57a9c1b6-d773-11ee-89c5-efb30be3538d/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 36,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/57a9c1b6-d773-11ee-89c5-efb30be3538d/chat-ui-feature-flag?building_slug=57a9c1b6-d773-11ee-89c5-efb30be3538d&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/57a9c1b6-d773-11ee-89c5-efb30be3538d/chat-ui-feature-flag?building_slug=57a9c1b6-d773-11ee-89c5-efb30be3538d&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/57a9c1b6-d773-11ee-89c5-efb30be3538d/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/goals/6529b3ffc8369f12849cb883",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://estatesateastriverside.com/jdl-events/",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 16,
+      "interesting": false
+    },
+    {
+      "url": "https://events.launchdarkly.com/events/diagnostic/6529b3ffc8369f12849cb883",
+      "method": "POST",
+      "status": 202,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://estatesateastriverside.com/floorplans/#content",
+      "text": "Skip to main content"
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/",
+      "text": "×"
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/#",
+      "text": ""
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/unit-72f03db50b28a773f8a5039bb8467bc5/",
+      "text": "3X3\n\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\tView unit\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/unit-1935058365e80e04e65c399bee84245d/",
+      "text": "2X2\n\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\tView unit\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/unit-b36f4d780f3a3c2d865aeaa685f4b6cb/",
+      "text": "2X2\n\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\tView unit\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/unit-077f9eb9ba8b3258f3bc47d609c249b7/",
+      "text": "3X3\n\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\tView unit\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/unit-281268976fec1f34f88c78940dc7aeee/",
+      "text": "2X2\n\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\tView unit\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/2x2/",
+      "text": ""
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/3x3/",
+      "text": ""
+    },
+    {
+      "href": "https://estatesateastriverside.com/floorplans/4x4/",
+      "text": ""
+    }
+  ],
+  "title": "2, 3, or 4 bedroom apartments in Austin | Estates at East Riverside",
+  "error": null,
+  "html_len": 195803
+}

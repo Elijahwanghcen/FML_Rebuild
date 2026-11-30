@@ -1,0 +1,182 @@
+{
+  "src_id": "src_11",
+  "url": "https://www.villasonguadalupe.com/floor-plans/",
+  "final_url": "https://www.villasonguadalupe.com/floor-plans/",
+  "platforms": {
+    "entrata": 2,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://tour.tourbuilder.com/api/stats/total/632dd6bc29aa4624a2f50a07",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 212,
+      "interesting": true,
+      "preview": "{\"stats\":{\"total\":{\"crm\":{\"emails\":{\"sent\":0,\"opened\":0,\"clicked\":0,\"unsubscribed\":0}},\"likes\":0,\"meetings\":0,\"live\":0,\"conversions\":46,\"clicks\":506,\"views\":38645,\"visits\":5600},\"_id\":\"632dd6bc29aa4624a2f50a07\"}}",
+      "postData": null
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-2VS44HEBCQ&gtm=45je6760v9217536973z89217536890za20gzb9217536890zd9217536890&_p=1783451629306&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGAC&are=1&cid=1244208571.1783451630&frm=0&ir=1&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783451629&sct=1&seg=0&dl=https%3A%2F%2Fwww.villasonguadalupe.com%2Ffloor-plans%2F&dt=UT%20Austin%20Student%20Apartment%20Floor%20Plans%20%7C%20Villas%20on%20Guadalupe&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2818",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/c3363570-d277-4b62-ac15-d524b1d08f17/visitor",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 113,
+      "interesting": false
+    },
+    {
+      "url": "https://fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws/events?cee=no",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leaseleads.co/api/v2/property/c3363570-d277-4b62-ac15-d524b1d08f17/visitor-action",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 49,
+      "interesting": false
+    },
+    {
+      "url": "https://www.villasonguadalupe.com/wp-admin/admin-ajax.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://o4507855727558656.ingest.us.sentry.io/api/4507886041563136/envelope/?sentry_key=REDACTED&sentry_version=7&sentry_client=sentry.javascript.react%2F8.36.0",
+      "method": "POST",
+      "status": 429,
+      "ct": "application/json",
+      "len": 198,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plans/#",
+      "text": "Contact Us"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/terms-and-conditions",
+      "text": "Terms of Use"
+    },
+    {
+      "href": "https://www.leaseleads.co/term/privacy-policy",
+      "text": "Privacy Policy"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plans/#main",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plans/#leaseleads-tour-open",
+      "text": "Schedule A Tour"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plans/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/a2-loft/",
+      "text": ""
+    },
+    {
+      "href": "https://villasonguadalupe.prospectportal.com/Apartments/module/application_authentication/property%5Bid%5D/1317211/property_floorplan%5Bid%5D/4494",
+      "text": "Apply Now"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/a2/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "tel:(737) 843-0011",
+      "text": "Call for Pricing"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b1/",
+      "text": ""
+    },
+    {
+      "href": "https://villasonguadalupe.prospectportal.com/Apartments/module/application_authentication/property%5Bid%5D/1317211/property_floorplan%5Bid%5D/4475",
+      "text": "Apply Now"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b1-loft/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b6-loft/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b6/",
+      "text": ""
+    },
+    {
+      "href": "https://villasonguadalupe.prospectportal.com/Apartments/module/application_authentication/property%5Bid%5D/1317211/property_floorplan%5Bid%5D/4457",
+      "text": "Apply Now"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b9/",
+      "text": ""
+    },
+    {
+      "href": "https://villasonguadalupe.prospectportal.com/Apartments/module/application_authentication/property%5Bid%5D/1317211/property_floorplan%5Bid%5D/4459",
+      "text": "Apply Now"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b9-loft/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b11-loft/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b11/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b12-loft/",
+      "text": ""
+    },
+    {
+      "href": "https://villasonguadalupe.prospectportal.com/Apartments/module/application_authentication/property%5Bid%5D/1317211/property_floorplan%5Bid%5D/4481",
+      "text": "Apply Now"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/b12/",
+      "text": "Sold Out"
+    },
+    {
+      "href": "https://www.villasonguadalupe.com/floor-plan/c1-loft/",
+      "text": ""
+    }
+  ],
+  "title": "UT Austin Student Apartment Floor Plans | Villas on Guadalupe",
+  "error": null,
+  "html_len": 382304
+}

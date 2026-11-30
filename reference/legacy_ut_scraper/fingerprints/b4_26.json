@@ -1,0 +1,91 @@
+{
+  "src_id": "b4_26",
+  "url": "https://collegehouses.org/nueces/",
+  "final_url": "https://collegehouses.org/nueces/",
+  "platforms": {
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-31RPKTZW8Q&gtm=45je6761h1v9101705357za200&_p=1783485117428&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dZTNiMT&_eu=AAAAAAAC&are=1&cid=632254809.1783485118&frm=0&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118395335~119027224~119576881~119576885~119576891~119576895~119773331&sid=1783485117&sct=1&seg=0&dl=https%3A%2F%2Fcollegehouses.org%2Fnueces%2F&dt=Nueces%20%E2%80%93%20College%20Houses&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1237",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/776922853/?random=1783485118043&cv=11&fst=1783485118043&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761za200xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938469~118395333~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fcollegehouses.org%2Fnueces%2F&rcb=15&frm=0&tiba=Nueces%20%E2%80%93%20College%20Houses&did=dZTNiMT&gdid=dZTNiMT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1732083576.1783485118&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&gap.plf=4.5.3&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&auid=1732083576.1783485118&dt=Nueces%20%E2%80%93%20College%20Houses&en=page_view&dl=https%3A%2F%2Fcollegehouses.org%2Fnueces%2F&scrsrc=www.googletagmanager.com&rnd=2030174985.1783485118&navt=n&npa=0&did=dZTNiMT&gdid=dZTNiMT&gtm=45be6761za200xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938469~118395333~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&gap.plf=4.5.3&apvc=1&tids=AW-776922853&tid=AW-776922853&tft=1783485118051&tfd=1320&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8LZDCB0WD5&gtm=45je6761v887305264z8832342839za20g&_p=1783485117428&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAIAAAC&are=1&cid=632254809.1783485118&frm=0&ir=1&pscdl=noapi&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895&sid=1783485118&sct=1&seg=0&dl=https%3A%2F%2Fcollegehouses.org%2Fnueces%2F&dt=Nueces%20%E2%80%93%20College%20Houses&en=page_view&_fv=1&_ss=1&tfd=1362",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1732083576.1783485118&gtm=45be6761za200xec",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://collegehouses.org/cdn-cgi/rum?",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://collegehouses.org/rates/",
+      "text": "Rates"
+    },
+    {
+      "href": "https://collegehouses.org/availability/",
+      "text": "Availability"
+    },
+    {
+      "href": "https://collegehouses.org/?page_id=1255",
+      "text": "Community Meal-Plan"
+    },
+    {
+      "href": "https://www.collegehouses.org/rates",
+      "text": "Rates"
+    },
+    {
+      "href": "https://www.collegehouses.org/availability",
+      "text": "Availability"
+    }
+  ],
+  "title": "Nueces – College Houses",
+  "error": null,
+  "html_len": 138697
+}

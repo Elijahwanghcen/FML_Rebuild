@@ -1,0 +1,151 @@
+{
+  "src_id": "src_27",
+  "url": "https://theninewestcampus.com/floorplans/",
+  "final_url": "https://theninewestcampus.com/floorplans/",
+  "platforms": {
+    "entrata": 1,
+    "landmark": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=6a2ed82",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 13510,
+      "interesting": true,
+      "preview": "{\n  \"advanced-gcm-defaults-disclosure.disclosure\": \"Default Google Consent Mode settings currently granted: {consentList}. Updating your preferences below will override these default settings.\",\n  \"back-button.back\": \"Back\",\n  \"blocked-content.enable\": \"Enable\",\n  \"blocked-content.notice\": \"This content is served by a third party, <b>{ site }</b>. If enabled, <b>{ site }</b> may collect information about your activity.\",\n  \"blocked-content.prefs\": \"Preferences\",\n  \"blocked-content.title\": \"Enable this content?\",\n  \"blocked-content.to-allow-content\": \"Manage preferences to always allow this content.\",\n  \"categories-tab-content.subtitle\": \"Choose which categories of cookies you consent to for non-TCF vendors and purposes\",\n  \"consent-prompt-content.accept\": \"Accept\",\n  \"consent-prompt-content.decline\": \"Decline\",\n  \"consent-prompt-content.powered-by\": \"<link>Cookie Consent Manager</link> by {logo}\",\n  \"consent-settings-table.advertising-description\": \"These cookies are used to make advertising messages more relevant to you. They prevent the same ad from continuously reappearing, ensure that ads are properly displayed for advertisers, and in some cases select advertisements that are based on your interests.\",\n  \"consent-settings-table.advertising-title\": \"Advertising Cookies\",\n  \"consent-settings-table.analytics-description\": \"These cookies collect information that can help us understand how our websites are being used. This information can also be used to measure effectiveness ",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/ff73bddb-b20c-4a81-ba75-6ca59fed2967/cookies?lang=en",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 6096,
+      "interesting": true,
+      "preview": "{\"cookies\":{\"unclassified\":[{\"category\":\"unclassified\",\"domain\":\"theninewestcampus.com\",\"expire\":\"1 year 1 month 4 days\",\"purpose\":\"\",\"name\":\"_evga_5a13\",\"service_policy_link\":null,\"tracker_type\":\"http_cookie\"},{\"category\":\"unclassified\",\"domain\":\"theninewestcampus.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-tunings\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"b55685555563zb52g3n3n3o091566838.us-1.evergage.com\",\"expire\":\"7 days\",\"purpose\":\"\",\"name\":\"AWSALBTG\",\"service_policy_link\":null,\"tracker_type\":\"server_cookie\"},{\"category\":\"unclassified\",\"domain\":\"theninewestcampus.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-icon-locales\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"theninewestcampus.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-uid\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"player.vimeo.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"LOCAL_STORAGE_ID_VIMEO_PLAYER\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"b55685555563zb52g3n3n3o091566838.us-1.evergage.com\",\"expire\":\"7 days\",\"purpose\":\"\",\"name\":\"AWSALBTGCORS\",\"service_policy_link\":null,\"tracker_type\":\"server_cookie\"},{\"category\":\"unclassified\",\"domain\":\"theninewestcampus.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-tunings-checksum\",\"service_policy_link\":null,\"tracker_",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/d073d964-1b0c-45d7-a6f1-ad1a8317048e/building/6f98b906-ef6d-11ed-92a5-1fd44a70f874/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2957,
+      "interesting": true,
+      "preview": "{\"id\":11675,\"orgId\":294,\"name\":\"The Nine at West Campus\",\"userId\":24030437,\"active\":1,\"userFirstName\":\"Athena\",\"userLastName\":\"C\",\"primaryColor\":\"#087a99\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Athena! If you have any questions about Nine at West Campus or would like to schedule a tour, I'm happy to help.\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://goo.gl/maps/rpfdhVbNRsEtx5FS9\",\"chatWidgets\":null,\"streetAddress\":\"2518 Leon St\",\"postalCode\":\"78705\",\"state\":\"TX\",\"phoneNumber\":\"+18665355601\",\"textWithUsPhoneNumber\":\"+19034377985\",\"layoutOptions\":[{\"value\":0,\"label\":\"Studio\"},{\"value\":10,\"label\":\"One bedroom\"},{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"},{\"value\":\"SELF_GUIDED\",\"label\":\"Self guided\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":\"\",\"escortedToursLink\":null,\"virtualToursLink\":\"\",\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b906-ef6d-11ed-92a5-1fd44a70f874/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 832,
+      "interesting": true,
+      "preview": "[\"Newspaper\",\"WeChat\",\"Instagram\",\"Reddit Ad\",\"Rent.com\",\"Billboard/Sign\",\"Facebook\",\"UHomes\",\"Unknown\",\"Facebook Ads\",\"Property Website\",\"Reddit\",\"Corporate/University Master Agreement\",\"Campus Event\",\"VIP List\",\"Orientation Event\",\"Resident Referral\",\"Rent College Pads\",\"Direct Mailer\",\"Google Ads\",\"Duck Duck Go\",\"Print Marketing\",\"Property Referral - Nine Rio\",\"Yahoo\",\"Drive By\",\"Google My Business\",\"Google Search\",\"Rentgrata\",\"Black Sheep\",\"Early Access\",\"EliseCollect\",\"TikTok Ad\",\"Property Referral - Standard Austin\",\"Snapchat\",\"Housing Fair\",\"Bing\",\"Word of Mouth\",\"Instagram Ad\",\"ChatGPT\",\"Website\",\"Apartment Website Listing\",\"Tour24\",\"TikTok\",\"Property Referral - Moontower\",\"Launch Kickoff Event\",\"Google\",\"Email Marketing\",\"Other\",\"University Website\",\"Housing Scout\",\"Veryapt.com\",\"Amber Student\",\"Brochure/Flyer\"]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/11675/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 18513,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":30,\"availableTourStartTimes\":[\"2026-07-07T15:00:00-05:00\",\"2026-07-07T15:30:00-05:00\",\"2026-07-07T16:00:00-05:00\",\"2026-07-07T16:30:00-05:00\",\"2026-07-07T17:00:00-05:00\",\"2026-07-07T17:30:00-05:00\",\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:30:00-05:00\",\"2026-07-08T11:00:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:00:00-05:00\",\"2026-07-08T12:30:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:30:00-05:00\",\"2026-07-08T14:00:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T15:00:00-05:00\",\"2026-07-08T15:30:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:30:00-05:00\",\"2026-07-08T17:00:00-05:00\",\"2026-07-08T17:30:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:30:00-05:00\",\"2026-07-09T11:00:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:00:00-05:00\",\"2026-07-09T12:30:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:30:00-05:00\",\"2026-07-09T14:00:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T15:00:00-05:00\",\"2026-07-09T15:30:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:30:00-05:00\",\"2026-07-09T17:00:00-05:00\",\"2026-07-09T17:30:00-05:00\",\"2026-07-13T10:00:00-05:00\",\"2026-07-13T10:30:00-05:00\",\"2026-07-13T11:00:00-05:00\",\"2026-07-13T11:30:00-05:00\",\"2026-07-13T12:00:00-05:00\",\"2026-07-13T12:30:00-05:00\",\"2026-07-13T13:00:00-05:00\",\"2026-07-13T13:30:00-05:00\",\"2026-07-13T14:00:00-05:00\",\"2026-07-13T14:30:00-05:00\",\"2026-07-13T15:00:00-05:00\",\"2026-07-13T15:30:00-05:00\",\"2026-07-13T16:",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/ff73bddb-b20c-4a81-ba75-6ca59fed2967/statistics",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/microsite_slug?uri=https%3A%2F%2Ftheninewestcampus.com%2Ffloorplans%2F",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 38,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b906-ef6d-11ed-92a5-1fd44a70f874/chat-ui-feature-flag?building_slug=6f98b906-ef6d-11ed-92a5-1fd44a70f874&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b906-ef6d-11ed-92a5-1fd44a70f874/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 36,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b906-ef6d-11ed-92a5-1fd44a70f874/chat-ui-feature-flag?building_slug=6f98b906-ef6d-11ed-92a5-1fd44a70f874&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b906-ef6d-11ed-92a5-1fd44a70f874/chat-ui-feature-flag?building_slug=6f98b906-ef6d-11ed-92a5-1fd44a70f874&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/6f98b906-ef6d-11ed-92a5-1fd44a70f874/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://theninewestcampus.com/floorplans/",
+      "text": "Sign for the D1, D2, or D3 floor plan and score a $250 Gift "
+    },
+    {
+      "href": "https://theninewestcampus.com/price-calculator/",
+      "text": "Price Calculator"
+    },
+    {
+      "href": "https://theninewestcampus.com/floorplans/#",
+      "text": "Consent Preferences"
+    }
+  ],
+  "title": "Floor Plans At UT Austin Apartments",
+  "error": null,
+  "html_len": 298539
+}

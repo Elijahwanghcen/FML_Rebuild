@@ -1,0 +1,334 @@
+{
+  "src_id": "b4_21",
+  "url": "https://www.theballparkaustin.com/floor-plans/",
+  "final_url": "https://www.theballparkaustin.com/floor-plans/",
+  "platforms": {
+    "entrata": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://api.rentgrata.com/api/widget/fa845ce9-ed04-40bb-811d-8a4e589bb411?dedicated=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 7342,
+      "interesting": true,
+      "preview": "{\"id\":4360,\"property_manager_id\":93,\"name\":\"Ballpark North\",\"description\":\"With six spacious floor plans, The Ballpark North is an economical, eclectic option for any student looking for an effortless transition. We offer private or shared bathrooms and each bedroom provides a full-sized bed (mattress and bed frame are provided), dresser, desk and desk chair. The living room boasts a couch, loveseat, end table, coffee table and entertainment stand. Dining rooms are equipped with a dining table and chairs. Cable, internet, and trash pickup are also included in each student’s rent.\\r\\n\\r\\nIt is important to us to help our student residents by not only keeping them healthy with a fully-loaded 24/7 fitness center, but also to create a relaxing space equipped with billiards, lounge areas, and a resort style pool. Our community assistant staff coordinates monthly events to enrich each student’s life as well as develop lasting meaningful relationships with other like-minded individuals. Casino Nights, Pool Parties and Basketball Tournaments have all been popular favorites.\",\"theme\":\"light\",\"reward_amount\":50,\"resident_reward\":true,\"phone_number\":null,\"can_schedule_tour\":false,\"position\":\"left\",\"ignore_url_paths\":null,\"reduce_mobile_widget\":0,\"side_padding\":0,\"side_padding_mobile\":0,\"bottom_padding_mobile\":0,\"bottom_padding\":0,\"show_contact_property_button\":true,\"tracker_cookie_name\":null,\"google_tag_manager_container_id\":null,\"partner_name\":null,\"has_chat_with_resident\":true,\"has_sc",
+      "postData": null
+    },
+    {
+      "url": "https://api.rentgrata.com/api/widget/listings/fa845ce9-ed04-40bb-811d-8a4e589bb411/resident_candidate",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1776,
+      "interesting": true,
+      "preview": "{\"id\":451812,\"first_name\":\"Destinii\",\"image_url\":\"https://production-rentgrata-images-2026041316363822820000000b.s3.amazonaws.com/user_images/636daff0-ae72-4c68-a347-2bce49974afc.JPG?X-Amz-Expires=604799\\u0026X-Amz-Date=20260708T043127Z\\u0026X-Amz-Security-Token=REDACTED\\u0026X-Amz-Algorithm=AWS4-HMAC-SHA256\\u0026X-Amz-Credential=ASIAWBBTWFLHSOQFWEUA%2F20260708%2Fus-east-1%2Fs3%2Faws4_requ",
+      "postData": null
+    },
+    {
+      "url": "https://api.rentgrata.com/api/widget/listings/fa845ce9-ed04-40bb-811d-8a4e589bb411/residents",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 57200,
+      "interesting": true,
+      "preview": "{\"residents\":[{\"id\":665120,\"first_name\":\"Gloria\",\"image_url\":\"https://production-rentgrata-images-2026041316363822820000000b.s3.amazonaws.com/user_images/fd70d28a-cb6e-4e80-a7c2-1da34c1ece87.jpeg?X-Amz-Expires=604799\\u0026X-Amz-Date=20260708T043127Z\\u0026X-Amz-Security-Token=REDACTED\\u0026X-Amz-Algorithm=AWS4-HMAC-SHA256\\u0026X-Amz-Credential=ASIAWBBTWFLH34SYYISY%2F20260708%2Fu",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/tags/translate?in_page_url=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&hybeacon_cookie_value=Property%20Website&ssid=c2003a9041108a79c5d2e135b238698f&container_id=GTM-WMZBVCK",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 1246,
+      "interesting": true,
+      "preview": "{\"ssid\":\"c2003a9041108a79c5d2e135b238698f\",\"pid\":\"1788707117093999782\",\"hybeacon_source_name\":\"Property Website\",\"hybeacon_source_tag\":\"pws\",\"hybeacon_source_tag_alt\":null,\"hybeacon_medium_name\":\"Direct\",\"hybeacon_medium_tag\":\"direct\",\"hybeacon_method_name\":\"Web\",\"hybeacon_method_tag\":\"w\",\"hybeacon_campaign_name\":null,\"hybeacon_campaign_tag\":null,\"hybeacon_content_tag\":null,\"hybeacon_content_name\":null,\"hybeacon_term\":null,\"hybeacon_assist_tag\":null,\"hybeacon_assist_name\":null,\"hybeacon_channel_name\":\"Prospect\",\"hybeacon_channel_tag\":\"pr\",\"hybeacon_contact\":null,\"hs_identity\":null,\"dt_listener\":null,\"linked_sites\":[\"schedule.tours\",\"force.com/s/\",\"theballparkaustin.com\",\"ballparknorth.prospectportal.com\",\"ballparknorth.residentportal.com\"],\"exclude_medium_source\":false,\"phone_number\":null,\"replace_option\":\"none\",\"replace_number\":null,\"replace_switch_id\":null,\"dni_selectors\":\"\",\"shadow_selectors\":\"\",\"shadow_form_submit_selectors\":\"\",\"listener\":true,\"field_selector\":{\"view_contact\":\"\",\"bedroom2\":\"\",\"view_scheduler\":\"\",\"tour_type\":\"\",\"tour_date\":\"\",\"tour_time\":\"\",\"bedroom\":\"\"},\"ga_sidsct\":\"_ga_PZ84KYCJN9\",\"push_events\":null,\"floor_type_classes\":[],\"floor_group_classes\":[],\"unit_number_classes\":[],\"errors\":[],\"flows\":[\"CK0: pws\"]}",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 42741,
+      "interesting": true,
+      "preview": "{\"data\":{\"getTranslations\":[{\"english\":\"Hey, I'm Hayley. How can I help you?\",\"spanish\":\"Hola, soy Hayley. Cómo puedo ayudarte?\",\"key\":\"welcomeMessage\"},{\"english\":\"Give feedback\",\"spanish\":\"Dar opinion\",\"key\":\"giveFeedback\"},{\"english\":\"Minimize\",\"spanish\":\"Minimizar\",\"key\":\"minimise\"},{\"english\":\"Back\",\"spanish\":\"Atrás\",\"key\":\"back\"},{\"english\":\"Restart chat\",\"spanish\":\"Reiniciar chat\",\"key\":\"restartChat\"},{\"english\":\"Find an Apartment\",\"spanish\":\"Encontrar un apartamento\",\"key\":\"findApartment\"},{\"english\":\"Schedule a Tour\",\"spanish\":\"Programe un recorrido\",\"key\":\"scheduleTour\"},{\"english\":\"Photos\",\"spanish\":\"Fotos\",\"key\":\"photos\"},{\"english\":\"Videos\",\"spanish\":\"Vídeos\",\"key\":\"videos\"},{\"english\":\"Community Info\",\"spanish\":\"Información de la comunidad\",\"key\":\"communityInfo\"},{\"english\":\"Contact Us\",\"spanish\":\"Contacta con nosotros\",\"key\":\"contactUs\"},{\"english\":\"Resident Portal\",\"spanish\":\"Portal para residentes\",\"key\":\"residentalPortal\"},{\"english\":\"FAQs\",\"spanish\":\"Preguntas frecuentes\",\"key\":\"faqs\"},{\"english\":\"Continue conversation\",\"spanish\":\"continuar la conversación\",\"key\":\"continueConversation\"},{\"english\":\"Did any aspect of your experience with the Hayley chatbot fall short of your expectations?\",\"spanish\":\"¿Algún aspecto de su experiencia con el chatbot de Hayley no cumplió con sus expectativas?\",\"key\":\"chatbotExpQuestion\"},{\"english\":\"Excellent\",\"spanish\":\"Excelente\",\"key\":\"excellent\"},{\"english\":\"Needs Improvement\",\"spanish\":\"Necesita mejorar\",\"key\":\"needImprove",
+      "postData": "{\"query\":\"query translationsQuery {\\n      getTranslations(category: \\\"hayley\\\") {\\n        english\\n        spanish\\n        key\\n      }\\n    }\"}"
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/promotion_info?api_key=REDACTED&property_id=1788707117093999782",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 254,
+      "interesting": true,
+      "preview": "{\"description\":\"Up To $1,600 In Savings \\u0026 Gift Cards ✓ $750 Off Your Lease ✓ Waived App \\u0026 Admin Fees ✓ $250 Gift Card — Sign Within 48 Hours ✓ $300 Gift Card — 3 \\u0026 4-Bedroom Units Limited Time Only. Ask Us How.\",\"dynamic_end_date_text\":\"\"}",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_management?property_id=1788707117093999782&api_key=REDACTED&from=property_website",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1559,
+      "interesting": true,
+      "preview": "{\"live_video_tour\":true,\"in_person_tour\":true,\"self_guided_tour\":false,\"schedule_a_tour\":true,\"phone\":\"(512) 445-9601\",\"icon_url\":null,\"icon_file_type\":null,\"position\":\"bottom-right\",\"widget_title\":null,\"chatbot_title\":null,\"image_data\":null,\"icon_thumbnail_url\":null,\"org_id\":\"1694396454687265466\",\"find_a_home\":true,\"visit_resident_portal\":true,\"photos\":true,\"sms_optins_hytours\":false,\"sms_optins_hytours_transactional_message_enabled\":false,\"sms_optins_hytours_promotional_message_enabled\":false,\"sms_optins_hytours_transactional_message\":null,\"sms_optins_hytours_promotional_message\":null,\"sms_optins_hytours_pre_select_sms_enabled\":false,\"sms_optins_hyforms\":false,\"sms_optins_hyforms_transactional_message_enabled\":false,\"sms_optins_hyforms_transactional_message\":null,\"sms_optins_hyforms_promotional_message_enabled\":false,\"sms_optins_hyforms_promotional_message\":null,\"sms_optins_hyforms_pre_select_sms_enabled\":false,\"apartment_info\":true,\"amenities_info\":true,\"pet_info\":true,\"parking_info\":false,\"neighborhood_info\":true,\"office_hour_info\":true,\"community_info\":true,\"site_id\":\"1788710408196070872\",\"videos\":true,\"self_tour_link_in_hytours\":false,\"self_tour_show_in_popup\":false,\"support_multi_language\":false,\"support_spanish_language\":false,\"hide_price_range_filter\":false,\"show_all_units\":false,\"make_phone_number_required\":false,\"show_feedback_filter\":true,\"custom_button_enabled\":false,\"qualification_button_enabled\":false,\"tour_schedule_enabled\":true,\"custom_buttons\":\"\",\"qualificat",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/promotion_info?api_key=REDACTED&property_id=1788707117093999782",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 254,
+      "interesting": true,
+      "preview": "{\"description\":\"Up To $1,600 In Savings \\u0026 Gift Cards ✓ $750 Off Your Lease ✓ Waived App \\u0026 Admin Fees ✓ $250 Gift Card — Sign Within 48 Hours ✓ $300 Gift Card — 3 \\u0026 4-Bedroom Units Limited Time Only. Ask Us How.\",\"dynamic_end_date_text\":\"\"}",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_management?property_id=1788707117093999782&api_key=REDACTED&from=property_website",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1559,
+      "interesting": true,
+      "preview": "{\"live_video_tour\":true,\"in_person_tour\":true,\"self_guided_tour\":false,\"schedule_a_tour\":true,\"phone\":\"(512) 445-9601\",\"icon_url\":null,\"icon_file_type\":null,\"position\":\"bottom-right\",\"widget_title\":null,\"chatbot_title\":null,\"image_data\":null,\"icon_thumbnail_url\":null,\"org_id\":\"1694396454687265466\",\"find_a_home\":true,\"visit_resident_portal\":true,\"photos\":true,\"sms_optins_hytours\":false,\"sms_optins_hytours_transactional_message_enabled\":false,\"sms_optins_hytours_promotional_message_enabled\":false,\"sms_optins_hytours_transactional_message\":null,\"sms_optins_hytours_promotional_message\":null,\"sms_optins_hytours_pre_select_sms_enabled\":false,\"sms_optins_hyforms\":false,\"sms_optins_hyforms_transactional_message_enabled\":false,\"sms_optins_hyforms_transactional_message\":null,\"sms_optins_hyforms_promotional_message_enabled\":false,\"sms_optins_hyforms_promotional_message\":null,\"sms_optins_hyforms_pre_select_sms_enabled\":false,\"apartment_info\":true,\"amenities_info\":true,\"pet_info\":true,\"parking_info\":false,\"neighborhood_info\":true,\"office_hour_info\":true,\"community_info\":true,\"site_id\":\"1788710408196070872\",\"videos\":true,\"self_tour_link_in_hytours\":false,\"self_tour_show_in_popup\":false,\"support_multi_language\":false,\"support_spanish_language\":false,\"hide_price_range_filter\":false,\"show_all_units\":false,\"make_phone_number_required\":false,\"show_feedback_filter\":true,\"custom_button_enabled\":false,\"qualification_button_enabled\":false,\"tour_schedule_enabled\":true,\"custom_buttons\":\"\",\"qualificat",
+      "postData": null
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&ae=g&auid=884981557.1783485087&dt=Individual%20Leasing%20Floor%20Plans%20-%20The%20Ballpark%20North&en=page_view&dl=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&scrsrc=www.googletagmanager.com&rnd=434431336.1783485087&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v76484841za200zd76484841xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938468~119027224&apve=1&apvf=f&apvc=1&tft=1783485087139&tfd=1062&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=884981557.1783485087&gtm=45He6761v76484841za200zd76484841xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11295055517/?random=1783485087235&cv=11&fst=1783485087235&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761v9211743832z876484841za20gzb76484841zd76484841xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395334~119027224~119348851~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&rcb=12&frm=0&tiba=Individual%20Leasing%20Floor%20Plans%20-%20The%20Ballpark%20North&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=884981557.1783485087&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11295055517/?random=1783485087244&cv=11&fst=1783485087244&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761v9211743832z876484841za20gzb76484841zd76484841xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395334~119027224~119348851~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&rcb=12&frm=0&tiba=Individual%20Leasing%20Floor%20Plans%20-%20The%20Ballpark%20North&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=884981557.1783485087&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&auid=884981557.1783485087&dt=Individual%20Leasing%20Floor%20Plans%20-%20The%20Ballpark%20North&en=page_view&dl=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&scrsrc=www.googletagmanager.com&rnd=434431336.1783485087&navt=n&npa=0&gtm=45be6761v9211743832z876484841za20gzb76484841zd76484841xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395334~119027224~119348851~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-11295055517&tid=AW-11295055517&tft=1783485087246&tfd=1169&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-CPLSX8XMEW&gtm=45je6761v9103120108za200zb76484841zd76484841&_p=1783485086837&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1689915221.1783485087&frm=0&pscdl=noapi&rcb=14&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783485087&sct=1&seg=0&dl=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&dt=Individual%20Leasing%20Floor%20Plans%20-%20The%20Ballpark%20North&_tu=CA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1102",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&ae=g&auid=884981557.1783485087&dt=Individual%20Leasing%20Floor%20Plans%20-%20The%20Ballpark%20North&dl=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&scrsrc=www.googletagmanager.com&rnd=434431336.1783485087&navt=n&npa=0&_tu=CA&gtm=45be6761v9211743832z876484841za20gzb76484841zd76484841xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395334~119027224~119348851~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-11295055517&tid=AW-11295055517&tft=1783485087246&tfd=1169&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-PJDPPRL6P1&gtm=45je6761v9102570245z876484841za20gzb76484841zd76484841&_p=1783485086837&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAAAC&are=1&cid=1689915221.1783485087&frm=0&ir=1&pscdl=noapi&rcb=5&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783485087&sct=1&seg=0&dl=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&dt=Individual%20Leasing%20Floor%20Plans%20-%20The%20Ballpark%20North&en=page_view&_fv=1&_ss=1&tfd=1239",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-PZ84KYCJN9&gtm=45je6761v9129083848z876484841za20gzb76484841zd76484841&_p=1783485086837&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAACAC&are=1&cid=1689915221.1783485087&frm=0&ibt=1&ir=1&ngs=1&pscdl=noapi&rcb=6&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~118826210~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783485087&sct=1&seg=0&dl=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&dt=Individual%20Leasing%20Floor%20Plans%20-%20The%20Ballpark%20North&en=page_view&_fv=1&_ss=1&gap.plf=5&tfd=1198",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/11295055517/wcm?cc=ZZ&dn=5124459601&cl=MrnxCOKFzaAZEJ2984kq&dma=0&npa=0&ct_eid=2",
+      "method": "GET",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/attribution/wcm?cc=ZZ&dn=5124459601&cl=MrnxCOKFzaAZEJ2984kq&dma=0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 80,
+      "interesting": false
+    },
+    {
+      "url": "https://featureassets.org/v1/initialize?k=client-RNbXED0xGHqzY6CvG8D0ymG9e6kAf5tQuK7S9Uj3zOp&st=javascript-client&sv=3.31.2&t=1783485087322&sid=c73f4008-50f4-435a-b8d4-2842c659992b&se=1",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/api_token?property_id=1788707117093999782",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 568,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_tour_url?api_key=REDACTED&property_id=1788707117093999782",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_tour_url?api_key=REDACTED&property_id=1788707117093999782",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 52,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-CPKBLLLHKM&gtm=45je6770h2v881129312za200zb76484841zd76484841&_p=1783485086837&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1689915221.1783485087&frm=0&pscdl=noapi&rcb=6&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118395334~119027224~119576881~119576885~119576891~119576895&sid=1783485088&sct=1&seg=0&dl=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&dt=Individual%20Leasing%20Floor%20Plans%20-%20The%20Ballpark%20North&en=loads_compact_view&_fv=1&_ss=1&_ee=1&ep.event_category=compact&ep.value=4360&up.listing_id=4360&up.property_manager_id=93&up.knock_doorways=false&up.render_as=fixed&up.domain=https%3A%2F%2Fwww.theballparkaustin.com%2Ffloor-plans%2F&up.active_integration=&upn.prospect_reward=50&up.widget_source=property&tfd=2334",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/visits",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.theballparkaustin.com/floor-plans/#content",
+      "text": "Skip to content"
+    },
+    {
+      "href": "https://www.theballparkaustin.com/floor-plans/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.theballparkaustin.com/floor-plans/#",
+      "text": ""
+    },
+    {
+      "href": "https://www.theballparkaustin.com/floor-plans/small-efficiency/",
+      "text": ""
+    },
+    {
+      "href": "https://www.theballparkaustin.com/floor-plans/deluxe-efficiency/",
+      "text": ""
+    },
+    {
+      "href": "https://www.theballparkaustin.com/floor-plans/two-bed-two-bath/",
+      "text": ""
+    },
+    {
+      "href": "https://www.theballparkaustin.com/floor-plans/three-bed-three-bath/",
+      "text": ""
+    },
+    {
+      "href": "https://www.theballparkaustin.com/floor-plans/four-bed-two-bath/",
+      "text": ""
+    },
+    {
+      "href": "https://www.theballparkaustin.com/floor-plans/four-bed-four-bath/",
+      "text": ""
+    }
+  ],
+  "title": "Individual Leasing Floor Plans - The Ballpark North",
+  "error": null,
+  "html_len": 360562
+}

@@ -1,6 +1,8 @@
 # Grok Bot handbook — campus listing maintenance
 
-**Audience:** a Grok Bot that maintains an already-built campus: re-scrape listings, add a building that uses an existing extractor or fingerprint, archive the run, and propose Rate My Rent updates. New-campus onboarding is a different process and is not covered here.
+**Audience:** a Grok Bot that maintains an already-built campus: re-scrape listings, add a building that uses an existing extractor or fingerprint, archive the run, and propose Rate My Rent updates. Bringing a new university on, start to finish: [NEW_CAMPUS_RUNBOOK.md](NEW_CAMPUS_RUNBOOK.md).
+
+**FML_rebuild stands alone (2026-11-30).** Every extractor, fingerprint, test and updater FML_Data had is in this repo; no FML_Data checkout is needed to scrape or to update the site. A same-day UT run matched FML_Data's `run.py` on all 145 shared buildings (rows, prices, plan images) and adds 40 more: [lessons/2026-11-30-ut-standalone-parity.md](lessons/2026-11-30-ut-standalone-parity.md).
 
 **Owner:** Elijah WangChen. Speak as him on his accounts. Report times in America/Chicago.
 
@@ -10,7 +12,10 @@ This is the operator runbook. It does not replace the playbooks.
 |---|---|
 | [docs/PLAYBOOK_2_ENRICHMENT.md](PLAYBOOK_2_ENRICHMENT.md) | Official websites, platform fingerprints, listings adapters, Cloudflare ladder, plan images |
 | [tools/scrape_archive/README.md](../tools/scrape_archive/README.md) | Snapshot, change log, master list, Drive upload plan |
-| [FML_Data tools/rmr-discrepancy-updater/README.md](https://github.com/Elijahwanghcen/FML_Data/blob/main/tools/rmr-discrepancy-updater/README.md) | Rate My Rent dry-run and guarded apply (v4, `discrepancy_updater.py`) |
+| [docs/NEW_CAMPUS_RUNBOOK.md](NEW_CAMPUS_RUNBOOK.md) | A new university from nothing to fully on Rate My Rent |
+| [tools/rmr-discrepancy-updater/README.md](../tools/rmr-discrepancy-updater/README.md) | UT (Find My Lease listing catalog): dry-run and guarded apply (v4, `discrepancy_updater.py`), copied from FML_Data 2026-11-30 |
+| `tools/rmr-building-publisher/publish_buildings.py` | Every other campus (A&M, Michigan, new ones): floor plans and empty-gallery photos on building profiles, same dry-run / approve / apply policy |
+| `reference/legacy_ut_scraper/` | FML_Data's scraper: extractors, `run.py`, `properties_config.json`, fingerprints (widget keys redacted), CLAUDE_WEEKLY, scripts, tests |
 
 Live listing updates go only through the Rate My Rent MCP. Algolia is no longer pushed.
 
@@ -61,8 +66,8 @@ A refresh is deterministic: read `data/<campus>/listing_config.json`, do not wri
 ### 2.1 Before you start
 
 1. Check weekly usage. If it is nearly gone, do not start a full scrape.
-2. `git pull` on FML_Rebuild `main` (and FML_Data if you will run the updater).
-3. If FML_Data extractors changed: `python3 scripts/sync_fml_extractors.py --check "$FML_DATA_ROOT"` from the Rebuild root, then sync and merge to main if they drifted.
+2. `git pull` on FML_Rebuild `main`. FML_Data is not needed.
+3. Only if someone changed FML_Data's extractors since `reference/legacy_ut_scraper/SYNCED_FROM.json`: `python3 scripts/sync_fml_extractors.py --check "$FML_DATA_ROOT"`, then sync. Rebuild-owned DOM code goes in `aggregator/dom_*.js`, never into the synced `dom_extract.js`.
 4. Confirm Playwright is resolvable before any DOM backend run. A missing install looks like every DOM building failing at once.
 
 ### 2.2 Scrape
@@ -72,9 +77,16 @@ cd aggregator
 export FML_SOLVE_WAIT_S=25
 python3 -u refresh_listings.py ut_austin
 # or: python3 -u refresh_listings.py texas_am
-# one building, merge into the latest dated units file:
+# one building, merge into the day's files (units, 20-column sheet, run log):
 python3 -u refresh_listings.py ut_austin --only <objectID_or_source_id> --patch
+# after a network blip or a DNS outage: re-run only the buildings that failed, merged in
+python3 -u refresh_listings.py ut_austin --retry-failed
 ```
+
+A full UT refresh is about 40 minutes on the Mac (185 buildings; Elle West alone is 8). If many buildings fail at once
+with `nodename nor servname`, `ERR_INTERNET_DISCONNECTED` or `Remote end closed connection`, the network dropped: run
+`--retry-failed`, do not debug the sites. A patch or retry rewrites `refresh_<date>.md` for the re-run buildings only;
+`units_<date>.json`, the 20-column files and `run_log_<date>.txt` keep everything.
 
 Shared `source_id`s are fetched once. Same-host requests wait 4 seconds. A failure becomes an explicit `(extraction failed)` stub, never a silent omission.
 
@@ -83,8 +95,9 @@ Shared `source_id`s are fetched once. Same-host requests wait 4 seconds. A failu
 - `data/<campus>/out/units_YYYY-MM-DD.json`
 - `data/<campus>/out/refresh_YYYY-MM-DD.md` — failures and big moves (>15% median rent, or a large row-count swing)
 - For `"locked": true` properties: `advertised_prices_YYYY-MM-DD.json`, `csv outputs/advertised_prices_YYYY-MM-DD.csv`, and `advertised_prices_YYYY-MM-DD.unit_ids.json`
+- `run_log_YYYY-MM-DD.txt` — FML_Data `run_log.txt` format (`scraping X [`, `FAILED: X:`, `wrote N rows for X`); pass it to the UT updater as `--run-log`
 
-**Exit code 2** means one or more configs hit `saved_html_banned` (`backend` is `text_plan_list`, or `params.html_files` is set). Outputs are written *before* the exit. Do not chain the command with `&&`. Capture `; RC=$?` and confirm the files exist. Then fix the banned configs (see the troubleshooting table). A campus with zero locked properties will not emit the 20-column files.
+**`WARNING N buildings skipped`** means one or more configs hit `saved_html_banned` (`backend` is `text_plan_list`, or `params.html_files` is set). Outputs are written and the exit code is 0 (`--strict` makes it 2). Fix the banned configs (see the troubleshooting table). Since 2026-11-30 neither UT nor A&M has any. A campus with zero locked properties will not emit the 20-column files.
 
 Read `refresh_YYYY-MM-DD.md`. Verify big swings by hand. Do not "fix" a real price move in the refresh itself.
 
@@ -182,7 +195,12 @@ python3 -m tools.scrape_archive rebuild-history --campus ut-austin --fml-data /p
 
 ## 6. Rate My Rent (MCP only)
 
-Canonical detail: the FML_Data updater README linked above. Current matcher is `discrepancy_updater.py` (v4). MCP read tools: `get_listing`, `search_listings`. Write tools: `update_listing`, `add_listing_record`.
+Two write paths, one policy:
+
+| Campus | Where its plans live | Tool (in this repo) | MCP tools |
+|---|---|---|---|
+| UT Austin | Find My Lease listing catalog | `tools/rmr-discrepancy-updater/discrepancy_updater.py` (v4) | `search_listings`, `get_listing` / `update_listing`, `add_listing_record` |
+| Every other campus | building profile `floorPlans` | `tools/rmr-building-publisher/publish_buildings.py` | `search_buildings`, `get_building` / `update_building` |
 
 **Policy:**
 
@@ -204,14 +222,20 @@ Canonical detail: the FML_Data updater README linked above. Current matcher is `
 - Held batches refuse `--apply` unless the approval file has `override_held: true`.
 - MCP writes are refused unless the guarded apply path sets `allow_write=True`.
 
-**Dry-run** (from FML_Data `tools/rmr-discrepancy-updater/`). The updater wants a **flat** unit JSON (`objectID`, `property_objectID`, `unit_label`, `base_rent`, `beds`, `baths`, `sqft`, `availability`, `layout_image_url`, …). Rebuild's `advertised_prices_YYYY-MM-DD.unit_ids.json` is too thin (no beds, availability, or images). To build the file from a Rebuild locked emit, copy `data/<campus>/out/advertised_prices_YYYY-MM-DD.json` to FML_Data `austin_leases_units/scraper/output/` and run `python3 austin_leases_algolia_push.py` with **no flags**. That script is a format conversion only; **do not pass `--push`, `--backup`, or `--settings`**. A name that does not resolve against `properties.csv` / `price_name_aliases.json` aborts the conversion — fix the alias, including for a newly added building.
+**UT dry run.** Convert the day's 20-column emit into the updater's flat per-unit file (port of FML_Data's
+`austin_leases_algolia_push.py` transform; same ids, same drops; checked identical on 2,623 units 2026-11-30), then plan:
 
 ```bash
+cd aggregator && python3 emit_flat_units.py ut_austin          # -> data/ut_austin/out/flat_units_YYYY-MM-DD.json
+cd ../tools/rmr-discrepancy-updater
 python3 discrepancy_updater.py --refresh-live \
-  --scrape /path/to/master/algolia_units_<run>.json --scrape-date YYYY-MM-DD
+  --scrape ../../data/ut_austin/out/flat_units_YYYY-MM-DD.json --scrape-date YYYY-MM-DD \
+  --run-log ../../data/ut_austin/out/run_log_YYYY-MM-DD.txt
 ```
 
-`--run-log` is optional and expects FML_Data `run_log.txt` (`FAILED: <name>: ...`). Rebuild's `refresh_YYYY-MM-DD.md` is not that format — do not pass it here. Failed Rebuild buildings already land as `(extraction failed)` stubs, which the updater leaves as-is. Send Elijah `runs/<date>/review.md`. Stop. Do not apply.
+Names resolve through `data/ut_austin/publish/properties.csv` and `price_name_aliases.json` (copied from FML_Data):
+a name that does not resolve stops the conversion, so add the building or an alias there first. Send Elijah
+`runs/<date>/review.md`. Stop. Do not apply.
 
 **Apply one building** (only after he approved that building):
 
@@ -222,6 +246,23 @@ RMR_APPLY_CONFIRM=I_REVIEWED_THE_PLAN python3 discrepancy_updater.py --apply \
   --plan runs/<date>/plan.json --only <building> \
   --approval runs/<date>/approvals/<building>.json --out runs/<date>
 ```
+
+**Every other campus** (A&M, Michigan, new ones). `map` once per campus (fills `data/<campus>/publish/rmr_ids.json`;
+UNCLEAR names are filled by hand, `null` skips), then each week:
+
+```bash
+cd tools/rmr-building-publisher
+python3 publish_buildings.py plan texas_am       # dry run: runs/texas_am/<date>/review.md, plan.json, approvals/*.TEMPLATE.json
+# only after Elijah approved that building:
+RMR_APPLY_CONFIRM=I_REVIEWED_THE_PLAN python3 publish_buildings.py apply texas_am \
+  --plan runs/texas_am/<date>/plan.json --only <objectID> --approval runs/texas_am/<date>/approvals/<objectID>.json
+```
+
+Same guards as the UT updater (8 / 40% flip hold, 45% price hold, $300 floor, failed or price-less scrapes left as is,
+re-read before write, one building per call, no retries). Photos from `data/<campus>/out/photos.json` only fill an
+empty gallery or cover, and each one must be looked at before approval (PLAYBOOK_2 §5d). First A&M dry run
+(2026-11-30, from the 11-25 units): 110 mapped, 78 buildings with changes (4 of them empty galleries), 25 held for a person (duplicate plans on
+the site, renamed plans, unit-level AppFolio rows, failed scrapes).
 
 ---
 
@@ -247,6 +288,10 @@ RMR_APPLY_CONFIRM=I_REVIEWED_THE_PLAN python3 discrepancy_updater.py --apply \
 | `ModuleNotFoundError: rapidfuzz` | A refresh does not need it. Install `rapidfuzz` only before name-matching / discovery scripts. |
 | Box cannot `git push` / `gh` not logged in | Commit from the Mac clone (`git pull --rebase`, commit, `git push origin main`) or hand files to a cloud agent. Stage transfers under `~/fml-migration/`, not `/tmp`. Include `HEAD` when making a git bundle. |
 | Villas on 26th HTTP 403; Texan 26 placeholder; 1883 Montgomery `no_rows`; A&M Sierra Condos / Canyon Village HTTP 500 | Known live failures. Leave last-good archive rows; do not invent rents; do not "fix" them inside a refresh. Montgomery stays its own listing, distinct from Cameron House. |
+| Many buildings fail at once with `nodename nor servname`, `ERR_INTERNET_DISCONNECTED` or `Remote end closed connection` | The network dropped mid-run (2026-11-30: 34 UT buildings). `refresh_listings.py <campus> --retry-failed`. Do not touch the configs. |
+| A host drops Python but curl gets a 200 | User-Agent. Use a full 4-part Chrome version (`Chrome/126.0.0.0`): `Chrome/130.0` is refused by some WordPress hosts (403) and Chrome 130 is dropped by the Ion / Lark Austin hosts. `plan_images.image_gate` also retries once with curl. |
+| `emit_flat_units.py` stops with unresolved names | Add the building to `data/<campus>/publish/properties.csv` or an alias to `price_name_aliases.json`. Never publish an unresolved name. |
+| `publish_buildings.py` holds a building for flips | Usually duplicate plans already on the site (the same plans pushed twice), renamed plans, or unit-level rows. Read the notes in review.md; fix the site by hand or approve with care. |
 | Live images or prices would go blank, or a >45% jump / sub-$300 rent appears | Never blank a price or an image. The updater holds those rents. Re-read the building before any write. |
 | Apply would write two buildings, or retry a failed write | One building at a time. Approval file + `RMR_APPLY_CONFIRM=I_REVIEWED_THE_PLAN`. No retries. Held buildings need `override_held: true`. |
 

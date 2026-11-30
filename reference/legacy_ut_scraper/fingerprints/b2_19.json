@@ -1,0 +1,196 @@
+{
+  "src_id": "b2_19",
+  "url": "https://www.veeraustin.com/floorplans",
+  "final_url": "https://www.veeraustin.com/floorplans",
+  "platforms": {
+    "appfolio": 1,
+    "entrata_embed": 1
+  },
+  "network": [
+    {
+      "url": "https://fast.wistia.com/embed/medias/w53td7fpc1.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 10116,
+      "interesting": true,
+      "preview": "{\"media\":{\"accountId\":330114,\"accountHashedId\":\"z9sr86lait\",\"accountKey\":\"wistia-production_330114\",\"analyticsHost\":\"https://distillery.wistia.net\",\"formsHost\":\"https://app.wistia.com\",\"formEventsApi\":\"/form-stream/1.0.0\",\"aspectRatio\":1.7777777777777777,\"assets\":[{\"is_enhanced\":false,\"type\":\"original\",\"slug\":\"original\",\"display_name\":\"Original File\",\"details\":{},\"width\":1920,\"height\":1080,\"size\":412495937,\"bitrate\":37075,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"av_stream_metadata\":\"{\\\"Video\\\":{\\\"codec\\\":\\\"h264\\\",\\\"colorPrimaries\\\":\\\"bt709\\\",\\\"colorSpace\\\":\\\"bt709\\\",\\\"colorTransfer\\\":\\\"bt709\\\",\\\"pixelFormat\\\":\\\"yuv420p\\\",\\\"rFrameRate\\\":\\\"60000/1001\\\",\\\"avgFrameRate\\\":\\\"60000/1001\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/e64d76042585e1c72a3355f4542990a1.bin\",\"created_at\":1720533343},{\"is_enhanced\":false,\"type\":\"iphone_video\",\"slug\":\"mp4_h264_639k\",\"display_name\":\"360p\",\"details\":{},\"container\":\"mp4\",\"codec\":\"h264\",\"width\":640,\"height\":360,\"ext\":\"mp4\",\"size\":7111801,\"bitrate\":639,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"max_bitrate\":791160,\"average_bitrate\":654585,\"early_max_bitrate\":613864,\"av_stream_metadata\":\"{\\\"Audio\\\":{\\\"Codec ID\\\":\\\"mp4a-40-2\\\",\\\"duration\\\":86.913,\\\"frameRate\\\":43.066,\\\"sampleRate\\\":44100},\\\"Video\\\":{\\\"averageFrameRate\\\":\\\"60/1\\\",\\\"Codec ID\\\":\\\"avc1\\\",\\\"codec\\\":\\\"h264\\\",\\\"colorPrimaries\\\":\\\"bt709\\\",\\\"colorSpace\\\":\\\"bt709\\\",\\\"colorTransfer\\\":\\\"bt709\\\",\\\"duration\\\":86.917,\\\"frameRate\\\":60,\\\"frameRateMode\\\":\\\"CFR\\\",\\\"pixel",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/d2vvcadz3x.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 9765,
+      "interesting": true,
+      "preview": "{\"media\":{\"accountId\":330114,\"accountHashedId\":\"z9sr86lait\",\"accountKey\":\"wistia-production_330114\",\"analyticsHost\":\"https://distillery.wistia.net\",\"formsHost\":\"https://app.wistia.com\",\"formEventsApi\":\"/form-stream/1.0.0\",\"aspectRatio\":1.7777777777777777,\"assets\":[{\"is_enhanced\":false,\"type\":\"original\",\"slug\":\"original\",\"display_name\":\"Original File\",\"details\":{},\"width\":1920,\"height\":1080,\"size\":349033076,\"bitrate\":37020,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"av_stream_metadata\":\"{\\\"Video\\\":{\\\"codec\\\":\\\"h264\\\",\\\"colorPrimaries\\\":\\\"bt709\\\",\\\"colorSpace\\\":\\\"bt709\\\",\\\"colorTransfer\\\":\\\"bt709\\\",\\\"pixelFormat\\\":\\\"yuv420p\\\",\\\"rFrameRate\\\":\\\"60000/1001\\\",\\\"avgFrameRate\\\":\\\"60000/1001\\\"}}\"},\"url\":\"https://embed-ssl.wistia.com/deliveries/da5a9f3456939abf56d0076a3e427bd0.bin\",\"created_at\":1720533110},{\"is_enhanced\":false,\"type\":\"iphone_video\",\"slug\":\"mp4_h264_489k\",\"display_name\":\"360p\",\"details\":{},\"container\":\"mp4\",\"codec\":\"h264\",\"width\":640,\"height\":360,\"ext\":\"mp4\",\"size\":4614960,\"bitrate\":489,\"public\":true,\"status\":2,\"progress\":1.0,\"metadata\":{\"max_bitrate\":683368,\"average_bitrate\":501259,\"early_max_bitrate\":480424,\"av_stream_metadata\":\"{\\\"Audio\\\":{\\\"Codec ID\\\":\\\"mp4a-40-2\\\",\\\"duration\\\":73.654,\\\"frameRate\\\":43.066,\\\"sampleRate\\\":44100},\\\"Video\\\":{\\\"averageFrameRate\\\":\\\"60/1\\\",\\\"Codec ID\\\":\\\"avc1\\\",\\\"codec\\\":\\\"h264\\\",\\\"colorPrimaries\\\":\\\"bt709\\\",\\\"colorSpace\\\":\\\"bt709\\\",\\\"colorTransfer\\\":\\\"bt709\\\",\\\"duration\\\":73.65,\\\"frameRate\\\":60,\\\"frameRateMode\\\":\\\"CFR\\\",\\\"pixelF",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/captions/d2vvcadz3x.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1873,
+      "interesting": true,
+      "preview": "{\"captions\":[{\"id\":\"2m5iupmzvr25qql5\",\"bcp47LanguageTag\":\"en\",\"familyName\":\"English\",\"familyNativeName\":\"English\",\"hasCaptions\":true,\"hasVideoStream\":true,\"key\":\"wistia-production_2m5iupmzvr25qql5\",\"mediaHashedId\":\"d2vvcadz3x\",\"name\":\"English\",\"nativeName\":\"English\",\"wistiaLanguageCode\":\"eng\",\"hash\":{\"lines\":[{\"start\":0.0,\"end\":20.309,\"text\":[\"The apartment has neutral walls with light trim and light, wood inspired floors. The front door opens directly into the living area. There's a double window covered in light Venetian blinds to the left, and a mini split heater. Across from the window on an adjacent wall is a double wide closet with built in wire shelf and hanger rod.\"]},{\"start\":21.005,\"end\":41.27,\"text\":[\"To the right of the door, past the living area, is a kitchen. It sits against one wall and has dark cabinets and neutral stone inspired counters with chrome appliances. The appliances include a smooth top stove with built in microwave above it, dishwasher, and refrigerator. There's also a chrome sink with contemporary faucet.\"]},{\"start\":41.709,\"end\":59.812,\"text\":[\"Across from the kitchen is the bathroom. It has a square sink that sits up from the counter, and the counter is the same neutral, granite inspired stone as the kitchen. Underneath the counter is a small shelf. Above the sink is a wide mirror with lights above it. There's a shower stall with granite inspired panels.\"]},{\"start\":61.562,\"end\":68.809,\"text\":[\"The camera leaves the bathroom, moves through the k",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/captions/w53td7fpc1.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 2248,
+      "interesting": true,
+      "preview": "{\"captions\":[{\"id\":\"en7c09j1otgtjeeq\",\"bcp47LanguageTag\":\"en\",\"familyName\":\"English\",\"familyNativeName\":\"English\",\"hasCaptions\":true,\"hasVideoStream\":true,\"key\":\"wistia-production_en7c09j1otgtjeeq\",\"mediaHashedId\":\"w53td7fpc1\",\"name\":\"English\",\"nativeName\":\"English\",\"wistiaLanguageCode\":\"eng\",\"hash\":{\"lines\":[{\"start\":0.2,\"end\":25.179,\"text\":[\"The apartment has neutral walls with light trim. Immediately to the left of the front door is the bathroom. It has a dark vanity with a cabinet and three shelves. The counter is a neutral granite inspired stone, and the sink is square and stands up from the counter. There's a mirror and two lights. There is a full tub and shower unit with marble inspired panels. The door to the bathroom has a barn style slider door.\"]},{\"start\":25.5,\"end\":35.622,\"text\":[\"To the left of the door, across from the bathroom, is a closet with built in wire shelf. Next to the closet are three built in shelves in a nook, then the refrigerator.\"]},{\"start\":36.1,\"end\":56.982,\"text\":[\"This apartment model is furnished. In the main room of the studio, there's a two seater couch and coffee table, and across from that is a small table with two chairs. Beyond the couch is a desk and chair, with a lamp in the corner. The double bed is across from the desk. At the end of the room is a tall double window covered in light Venetian blinds.\"]},{\"start\":57.6,\"end\":80.87,\"text\":[\"The kitchen is against one wall, just to the right of the main door into the living area. It has",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/d2vvcadz3x.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-mpegURL",
+      "len": 1757,
+      "interesting": true,
+      "preview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID=\"subtitles\",NAME=\"English\",AUTOSELECT=NO,DEFAULT=NO,FORCED=NO,LANGUAGE=\"eng\",CHARACTERISTICS=\"public.accessibility.transcribes-spoken-dialog,public.accessibility.describes-music-and-sound\",URI=\"https://fast.wistia.net/embed/captions/d2vvcadz3x.m3u8?language=eng\"\n\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"Original\",AUTOSELECT=YES, DEFAULT=YES\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"English\",AUTOSELECT=NO, DEFAULT=NO, CHARACTERISTICS=\"public.accessibility.describes-video\", URI=\"https://embed-cloudfront.wistia.com/deliveries/84fcb4b32a2eeafdfd602c4d05ce16075952201c.m3u8\"\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1380297,BANDWIDTH=1947520,RESOLUTION=1280x720,NAME=\"720p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/f1afd7769d1161fc8ae6b161375378517196eb3c.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=268663,BANDWIDTH=330200,RESOLUTION=400x224,NAME=\"224p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/d912c8c3ed34f97cf7d834c428f55bb9e0d23c0d.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=501259,BANDWIDTH=683368,RESOLUTION=640x360,NAME=\"360p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/c009a450b95f8f4e9a31673bcf9e61e55436db14.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=888477,BANDWIDTH=1248456,RESOLUTION=960x540,NAME=\"540p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/d2d4be7b8781a",
+      "postData": null
+    },
+    {
+      "url": "https://fast.wistia.com/embed/medias/w53td7fpc1.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-mpegURL",
+      "len": 1758,
+      "interesting": true,
+      "preview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID=\"subtitles\",NAME=\"English\",AUTOSELECT=NO,DEFAULT=NO,FORCED=NO,LANGUAGE=\"eng\",CHARACTERISTICS=\"public.accessibility.transcribes-spoken-dialog,public.accessibility.describes-music-and-sound\",URI=\"https://fast.wistia.net/embed/captions/w53td7fpc1.m3u8?language=eng\"\n\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"Original\",AUTOSELECT=YES, DEFAULT=YES\n#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio\",NAME=\"English\",AUTOSELECT=NO, DEFAULT=NO, CHARACTERISTICS=\"public.accessibility.describes-video\", URI=\"https://embed-cloudfront.wistia.com/deliveries/a870500fdb620b0eca7355be05435a181f117aa1.m3u8\"\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1886326,BANDWIDTH=2347088,RESOLUTION=1280x720,NAME=\"720p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/9d3d6493afe5d1b9a7bb0cf4b36513dd8a83cecf.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=327595,BANDWIDTH=371856,RESOLUTION=400x224,NAME=\"224p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/97832be23f76ba915175065ade52cdc4fcdc69eb.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=654585,BANDWIDTH=791160,RESOLUTION=640x360,NAME=\"360p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/10c2ac663e266ba9e9fc37395a18131e02f1621b.m3u8\n#EXT-X-STREAM-INF:AUDIO=\"audio\",AVERAGE_BANDWIDTH=1211311,BANDWIDTH=1489432,RESOLUTION=960x540,NAME=\"540p\",SUBTITLES=\"subtitles\"\nhttps://embed-cloudfront.wistia.com/deliveries/0944986ef1a5",
+      "postData": null
+    },
+    {
+      "url": "https://embed-cloudfront.wistia.com/deliveries/670f8421cb6997e854fa6e8da6bfd78ac3d3917e.m3u8/seg-1-v1-a1.ts",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/MP2T",
+      "len": 2104322,
+      "interesting": true,
+      "preview": "G@\u0000\u0010\u0000\u0000�\r\u0000\u0001�\u0000\u0000\u0000\u0001��6��=�����������������������������������������������������������������������������������������������������������������������������������������������������������������������GO�\u0010\u0000\u0002�<\u0000\u0001�\u0000\u0000�\u0000�\u0011%\u000f��ID3 �ID3 \u0000\u001f\u0000\u0001\u001b�\u0000�\u0000\u000f�\u0001�\u0000\u0015�\u0002�\u000f&\r��ID3 �ID3 \u0000\u000f\"�[\u001a������������������������������������������������������������������������������������������������������������������������GA\u00000\u0007\u0010\u0000\u0000\b�~\u0000\u0000\u0000\u0001�\u0000\u0000��\n1\u0000\u0001^{\u0011\u0000\u0001G\u0005\u0000\u0000\u0000\u0001\t�\u0000\u0000\u0000\u0001gd\u0000*��@x\u0002'嚀���\u0000\u0000\u0006@\u0000\u0002�A�\u00062�\u0000\u0000\u0000\u0001h�8�Ȱ\u0000\u0000\u0000\u0001\u0006\u0005����E���H��,� �#��x264 - core 164 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.G\u0001\u0000\u0011org/x264.html - options: cabac=1 ref=4 deblock=1:0:0 analyse=0x3:0x113 me=umh subme=8 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11G\u0001\u0000\u0012 fast_pskip=1 chroma_qp_offset=-2 threads=4 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=2 b_biasG\u0001\u0000\u0013=0 direct=3 weightb=1 open_gop=0 weightp=2 keyint=179 keyint_min=90 scenecut=0 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=10 qpmax=51 qpstep=4 vbv_maxratG\u0001\u0000\u0014e=5625 vbv_bufsize=5625 crf_max=0.0 nal_hrd=none filler=0 ip_ratio=1.41 aq=1:1.00\u0000�\u0000\u0000\u0001e��\u0000G�Bg�0�\u000eL��<�\rG\u0016u��YVX\u0018�0L8�n\u0013��t�t6�\u001f)R.\u000e����`7�\u000f����g��n���\u0010\u0006���@� ~K_�\\�b\u0016���e\u0018X��ع�a7\u001b�gG\u0001\u0000\u0015\u001b\f��y���&dD\u001cR}s7\f�kY�q\u0005���w���b���L\u0000�\bTp�\u001a\u0006C�!��\u001b�@�P�~��-\u000e�\u0018S��\u0001K��АR~�m��\u0007\u0013������]\u0017�����}\u0010�J\u0017@�}��\u0013��:�\r�=�ֽ-j��\u0016\u001a�ԭg\u0018�%�$����ȫ}�&��U\f>�\u001cI�*:�S7�ɹ@\u0002�d\u0001�f��mZV�\u0000\u0000��\u001f�h\u000b������8G\u0001\u0000\u0016\u0017��P�",
+      "postData": null
+    },
+    {
+      "url": "https://embed-cloudfront.wistia.com/deliveries/6f7cfc05eec40630df4d04dd75b5f8cd4dbf4697.m3u8/seg-1-v1-a1.ts",
+      "method": "GET",
+      "status": 200,
+      "ct": "video/MP2T",
+      "len": 2463031,
+      "interesting": true,
+      "preview": "G@\u0000\u0010\u0000\u0000�\r\u0000\u0001�\u0000\u0000\u0000\u0001��6��=�����������������������������������������������������������������������������������������������������������������������������������������������������������������������GO�\u0010\u0000\u0002�<\u0000\u0001�\u0000\u0000�\u0000�\u0011%\u000f��ID3 �ID3 \u0000\u001f\u0000\u0001\u001b�\u0000�\u0000\u000f�\u0001�\u0000\u0015�\u0002�\u000f&\r��ID3 �ID3 \u0000\u000f\"�[\u001a������������������������������������������������������������������������������������������������������������������������GA\u00000\u0007\u0010\u0000\u0000\b�~\u0000\u0000\u0000\u0001�\u0000\u0000��\n1\u0000\u0001^{\u0011\u0000\u0001G\u0005\u0000\u0000\u0000\u0001\t�\u0000\u0000\u0000\u0001gd\u0000*��@x\u0002'嚀���\u0000\u0000\u0006@\u0000\u0002�A�\u00062�\u0000\u0000\u0000\u0001h�8�Ȱ\u0000\u0000\u0000\u0001\u0006\u0005����E���H��,� �#��x264 - core 164 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.G\u0001\u0000\u0011org/x264.html - options: cabac=1 ref=4 deblock=1:0:0 analyse=0x3:0x113 me=umh subme=8 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11G\u0001\u0000\u0012 fast_pskip=1 chroma_qp_offset=-2 threads=4 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=2 b_biasG\u0001\u0000\u0013=0 direct=3 weightb=1 open_gop=0 weightp=2 keyint=179 keyint_min=90 scenecut=0 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=10 qpmax=51 qpstep=4 vbv_maxratG\u0001\u0000\u0014e=5625 vbv_bufsize=5625 crf_max=0.0 nal_hrd=none filler=0 ip_ratio=1.41 aq=1:1.00\u0000�\u0000\u0000\u0001e��\u0001�\b'�I��ȋ\u0007\\�Tl�b\u001f���\u0016�����Ʊ���\u0015��w\u0006)�0��n%��r}!\u0016\\���?+���\u0017�f\u0014���-Wz�yi\u0018D��}2�x9�R��A��>�\\��G\u0001\u0000\u0015:�>���`�'w��\u001a�o��t\\�O�\u0004;\u0019A�/��F�dF�*6hVQ��4T���[?���u�>t\u001da\u0007EK\u0019�\u0010�\u001a��6�6\u0006\u0005a͟����\u0012�7\f�\u001b.XU($��jC>�,\u001c��̚�������hj��T�1}x�ϛ'�\r74c��\u000e�Sl��C��|9����\u0004,8�q\u0007��\u001a3@r��\u0014��z��BE؋����+І9\u0003�2���G\u0001\u0000\u0016('�2J",
+      "postData": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-JQLVV2DJXR&gtm=45je6761v9114027860za200zd9114027860&_p=1783463876639&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=382488298&_eu=AAAAAAAC&_prs=gs&are=1&cid=341792850.1783463877&ec_mode=a&frm=0&pscdl=noapi&rcb=18&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~118395333~119027224~119576881~119576885~119576891~119576895&sid=1783463876&sct=1&seg=0&dl=https%3A%2F%2Fwww.veeraustin.com%2Ffloorplans&dt=Floorplans%20%7C%20VEER%20Apartments%20in%20Austin%2C%20Texas&en=page_view&_fv=2&_nsi=1&_ss=2&_c=1&_ee=1&tfd=678",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/465796614/wcm?cc=ZZ&dn=7377582622&cl=p1gYCO6blOwBEIb8jd4B&ct_eid=2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 81,
+      "interesting": false
+    },
+    {
+      "url": "https://embed-cloudfront.wistia.com/deliveries/670f8421cb6997e854fa6e8da6bfd78ac3d3917e.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/vnd.apple.mpegurl",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://embed-cloudfront.wistia.com/deliveries/6f7cfc05eec40630df4d04dd75b5f8cd4dbf4697.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/vnd.apple.mpegurl",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://distillery.wistia.com/x",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://distillery.wistia.com/x",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://embed-cloudfront.wistia.com/deliveries/c009a450b95f8f4e9a31673bcf9e61e55436db14.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/vnd.apple.mpegurl",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://embed-cloudfront.wistia.com/deliveries/10c2ac663e266ba9e9fc37395a18131e02f1621b.m3u8",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/vnd.apple.mpegurl",
+      "len": 600,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.veeraustin.com/floorplans#",
+      "text": "Para Espanol​▼"
+    },
+    {
+      "href": "https://www.veeraustin.com/floorplans",
+      "text": "All Floorplans"
+    },
+    {
+      "href": "https://www.veeraustin.com/floorplans/studio",
+      "text": "Studio\n                                            \n\tNext"
+    },
+    {
+      "href": "https://www.veeraustin.com/floorplans/studio/curve",
+      "text": "Curve"
+    },
+    {
+      "href": "https://www.veeraustin.com/floorplans/studio/swerve",
+      "text": "Swerve"
+    },
+    {
+      "href": "https://www.veeraustin.com/content/availability",
+      "text": "Availability"
+    },
+    {
+      "href": "https://www.veeraustin.com/floorplans#floorplanListContainer",
+      "text": "View All Floorplans"
+    },
+    {
+      "href": "https://www.veeraustin.com/floorplans#email-popup",
+      "text": "Email Community"
+    },
+    {
+      "href": "https://www.veeraustin.com/floorplans?v_m=true",
+      "text": "Mobile Version"
+    }
+  ],
+  "title": "Floorplans | VEER Apartments in Austin, Texas",
+  "error": null,
+  "html_len": 338567
+}

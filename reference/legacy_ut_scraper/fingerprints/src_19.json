@@ -1,0 +1,259 @@
+{
+  "src_id": "src_19",
+  "url": "https://thesinclairut.com/floor-plans/",
+  "final_url": "https://thesinclairut.com/floor-plans/",
+  "platforms": {
+    "entrata": 2,
+    "peak": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/7ecf39d6-14ae-4e58-8fdd-125c5e64b36c/building/aea56716-6bf3-11f0-b581-330cbdc2e475/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2915,
+      "interesting": true,
+      "preview": "{\"id\":449839,\"orgId\":345,\"name\":\"The Sinclair\",\"userId\":19957881,\"active\":1,\"userFirstName\":\"Sam\",\"userLastName\":\"D\",\"primaryColor\":\"#F48A60\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Sam! If you have any questions about The Sinclair or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/tzkX3pV32cRjsW5s8\",\"chatWidgets\":null,\"streetAddress\":\"2710 Nueces Street\",\"postalCode\":\"78705\",\"state\":\"TX\",\"phoneNumber\":\"+15129885824\",\"textWithUsPhoneNumber\":\"+18662406592\",\"layoutOptions\":[{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":10,\"label\":\"One bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"},{\"value\":\"VIRTUAL_SHOWING\",\"label\":\"Virtual\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":\"\",\"escortedToursLink\":null,\"virtualToursLink\":\"\",\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"usesDynamicScheduling\":false,\"nu",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/tags/translate?in_page_url=https%3A%2F%2Fthesinclairut.com%2Ffloor-plans%2F&hybeacon_cookie_value=Property%20Website&ssid=f1649916c73fc8cc0cdf743857c9b622&container_id=GTM-TFWGVJNT",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 1472,
+      "interesting": true,
+      "preview": "{\"ssid\":\"f1649916c73fc8cc0cdf743857c9b622\",\"pid\":\"1826565039204139996\",\"hybeacon_source_name\":\"Website\",\"hybeacon_source_tag\":\"property website\",\"hybeacon_source_tag_alt\":null,\"hybeacon_medium_name\":\"Organic\",\"hybeacon_medium_tag\":\"organic\",\"hybeacon_method_name\":\"Web\",\"hybeacon_method_tag\":\"w\",\"hybeacon_campaign_name\":null,\"hybeacon_campaign_tag\":null,\"hybeacon_content_tag\":null,\"hybeacon_content_name\":null,\"hybeacon_term\":null,\"hybeacon_assist_tag\":null,\"hybeacon_assist_name\":null,\"hybeacon_channel_name\":\"Prospect\",\"hybeacon_channel_tag\":\"pr\",\"hybeacon_contact\":null,\"hs_identity\":null,\"dt_listener\":{\"key\":\"eventModel.event_label, [2]event_label, event\",\"value\":\"Form Submit, Tour Submit, Something Else Form, Text Us Form, Contact Form, Scheduling, emailUsSubmitted, scheduleTourSubmitted, textUsSubmitted\"},\"linked_sites\":[\"schedule.tours\",\"force.com/s/\",\"thesinclairut.com\",\"thesinclair.residentportal.com\",\"thesinclair.prospectportal.com\"],\"exclude_medium_source\":false,\"phone_number\":\"512-988-5835\",\"replace_option\":\"none\",\"replace_number\":null,\"replace_switch_id\":null,\"dni_selectors\":\"\",\"shadow_selectors\":\"\",\"shadow_form_submit_selectors\":\"\",\"listener\":true,\"field_selector\":{\"view_contact\":\"\",\"bedroom2\":\"\",\"view_scheduler\":\"\",\"tour_type\":\"\",\"tour_date\":\"\",\"tour_time\":\"\",\"bedroom\":\"\"},\"ga_sidsct\":\"_ga_JHEXQPWKMK\",\"push_events\":null,\"floor_type_classes\":[],\"floor_group_classes\":[],\"unit_number_classes\":[],\"errors\":[],\"flows\":[\"CK0: property website\"]}",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/aea56716-6bf3-11f0-b581-330cbdc2e475/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1861,
+      "interesting": true,
+      "preview": "[\"Roomster\",\"Swamp Rentals\",\"Property Website\",\"Reddit\",\"University Event\",\"Student.com\",\"LBKapts.com\",\"UHomes\",\"Reddit Ads\",\"Geofencing Ad\",\"Banner/Signage\",\"Off Campus Housing Website\",\"Baidu\",\"Google My Business\",\"Website\",\"Campaign 2\",\"Perplexity\",\"OTT Ad\",\"Direct Mail\",\"VIP Waitlist\",\"Audio Ad (Streaming)\",\"Rentgrata\",\"ApartmentsFor\",\"CollegeRentals.com\",\"Claude\",\"Display GeoTargeting Ad\",\"RentCollegePads.com\",\"Twitter\",\"Performance Max\",\"PeakCampus.com\",\"Bonfire\",\"Bing\",\"Display Retargeting Ad\",\"Snapchat\",\"Event\",\"Apartment List\",\"Black Sheep\",\"Yext\",\"Amber\",\"Third Party Outreach Marketing\",\"Bing Search Ad\",\"Video Ad\",\"YouTube\",\"Zumper.com\",\"RentUp\",\"SpareRoom.com\",\"ChatGPT\",\"CasaPerks Ambassador - Ava Lamoreaux\",\"Hooli Homes\",\"Apartments.com Manual\",\"Bing Places\",\"ApartmentRatings.com\",\"Zillow.com\",\"Locator Services\",\"Unilodgers\",\"Instagram\",\"Instagram Ad\",\"Zillow (Manual)\",\"Pynwheel\",\"Tik Tok Ad\",\"Tik Tok\",\"Newspaper/Magazine Ad\",\"Snapchat Ad\",\"Campus Advertising/Sponsorship\",\"VeryApt\",\"Facebook Marketplace\",\"Gmail Ads\",\"Rent.com\",\"Bus/Shuttle\",\"LeaseMagnets\",\"Apartments For Bulls\",\"Rentable\",\"Brochure/Flyer\",\"Gemini\",\"Yahoo\",\"Google\",\"Facebook Ads\",\"Referrer\",\"Apple Maps\",\"International Broker\",\"Google Search Ad\",\"Off Campus Partners\",\"Duckduckgo\",\"ApartmentGuide.com\",\"EliseAI Widget\",\"ApartmentGeofencing.com\",\"Campaign 1\",\"CasaPerks Ambassador - Stella Parish\",\"CoStar\",\"Roomrs.com\",\"Outreach Marketing\",\"Facebook\",\"Unknown\",\"Student Orientation\",\"Craigslist\",\"Flyer/C",
+      "postData": null
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-JHEXQPWKMK&gtm=45je6760v9209245943za20gzb9209216941zd9209216941&_p=1783451717028&em=tv.1~em.hhft4o5ScvdUuXEbH3__ES4COYhz7hZ7B-ZjkzBhHec&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=2078516973&_eu=AAgAAGQC&_prs=ok&are=1&cid=1655167765.1783451717&ec_mode=a&frm=0&pscdl=noapi&rcb=7&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783451717&sct=1&seg=0&dl=https%3A%2F%2Fthesinclairut.com%2Ffloor-plans%2F&dt=Floor%20Plans%20at%20The%20Sinclair&en=floor_plans_page_view&_c=1&_et=2&tfd=714",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-JHEXQPWKMK&gtm=45je6760v9209245943z89209216941za20gzb9209216941zd9209216941&_p=1783451717028&em=tv.1~em.hhft4o5ScvdUuXEbH3__ES4COYhz7hZ7B-ZjkzBhHec&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=2078516973&_eu=AgAAAGAC&are=1&cid=1655167765.1783451717&ec_mode=a&frm=0&pscdl=noapi&rcb=7&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783451717&sct=1&seg=0&dl=https%3A%2F%2Fthesinclairut.com%2Ffloor-plans%2F&dt=Floor%20Plans%20at%20The%20Sinclair&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=713",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-7FQ73VBYXH&gtm=45je6760v9221095290z89209216941za20gzb9209216941zd9209216941&_p=1783451717028&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGAC&are=1&cid=1655167765.1783451717&frm=0&ir=1&pscdl=noapi&rcb=17&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938468~118395334~119027224~119381662~119576881~119576885~119576891~119576895&sid=1783451717&sct=1&seg=0&dl=https%3A%2F%2Fthesinclairut.com%2Ffloor-plans%2F&dt=Floor%20Plans%20at%20The%20Sinclair&en=page_view&_fv=1&_ss=1&tfd=844",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/measurement/conversion?random=1783451717379&cv=11&tid=G-JHEXQPWKMK&fst=1783451717379&fmt=8&en=floor_plans_page_view&gtm=45je6760v9209245943za20gzb9209216941zd9209216941xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&hl=en&gl=us&url=https%3A%2F%2Fthesinclairut.com%2Ffloor-plans%2F&gacid=1655167765.1783451717&frm=0&tiba=Floor%20Plans%20at%20The%20Sinclair&npa=0&pscdl=noapi&auid=1325184420.1783451717&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&rcb=7",
+      "method": "POST",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-ZEXX7NDQ3S&gtm=45je6760v889044104z89209216941za20gzb9209216941zd9209216941&_p=1783451717028&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1655167765.1783451717&frm=0&pscdl=noapi&rcb=8&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118395333~119027224~119576881~119576885~119576891~119576895&sid=1783451717&sct=1&seg=0&dl=https%3A%2F%2Fthesinclairut.com%2Ffloor-plans%2F&dt=Floor%20Plans%20at%20The%20Sinclair&en=page_view&_fv=1&_ss=1&tfd=814",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/measurement/1p-conversion/?random=1720652612&cv=11&tid=G-JHEXQPWKMK&fst=1783451717379&fmt=8&en=floor_plans_page_view&gtm=45je6760v9209245943za20gzb9209216941zd9209216941xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&hl=en&gl=us&url=https%3A%2F%2Fthesinclairut.com%2Ffloor-plans%2F&gacid=1655167765.1783451717&frm=0&tiba=Floor%20Plans%20at%20The%20Sinclair&npa=0&pscdl=noapi&auid=1325184420.1783451717&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&rcb=7&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQI&cerd=CgEA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQtSVRxyk0mMPsHGx_AtAupz_c7P94kdppGvM64GcFOFbU6vWComw6BoCObY&pscrd=IhMIyOjisKPBlQMVWBE-Ax3JFCT8OhpodHRwczovL3RoZXNpbmNsYWlydXQuY29tL0JXQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWkwQXVmWDJ0WXRoU1ZFbjktakhMZUU2QkNwVWxDVnFPQXlrZWc3ZURSTmI3WjNjTk5NN1NCYUhBRFpXZTZ3egwICWIICAAQABgAIAA",
+      "method": "GET",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://thesinclairut.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.6889719664798178:1783447531:uY26yFuX-erRmB_niA8qPyJ5iy_9gjNsa31OkUpHwTE/a1792d4ded1afefa",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.userway.org/api/v1/tunings/KszKYy7xsx",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.userway.org/widgetapp/2026-07-07-10-43-48/locales/en-US.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/aea56716-6bf3-11f0-b581-330cbdc2e475/chat-ui-feature-flag?building_slug=aea56716-6bf3-11f0-b581-330cbdc2e475&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/visits",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/aea56716-6bf3-11f0-b581-330cbdc2e475/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 37,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/aea56716-6bf3-11f0-b581-330cbdc2e475/chat-ui-feature-flag?building_slug=aea56716-6bf3-11f0-b581-330cbdc2e475&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://thesinclairut.com/floor-plans/",
+      "text": "CURRENT AVAILABILITY"
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#",
+      "text": "Lease"
+    },
+    {
+      "href": "https://thesinclairut.com/availability/",
+      "text": "Availability"
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810858",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810865",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810872",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810871",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810870",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810863",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810859",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810861",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810869",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810867",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810875",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810866",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810857",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810864",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810860",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810874",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810868",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810873",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclairut.com/floor-plans/#unit_810862",
+      "text": ""
+    },
+    {
+      "href": "https://thesinclair.prospectportal.com/Apartments/module/application_authentication/?ssid=f1649916c73fc8cc0cdf743857c9b622",
+      "text": "LEASE NOW"
+    }
+  ],
+  "title": "Floor Plans at The Sinclair",
+  "error": null,
+  "html_len": 398236
+}

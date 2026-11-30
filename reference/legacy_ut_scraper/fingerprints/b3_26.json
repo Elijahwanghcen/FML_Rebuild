@@ -1,0 +1,141 @@
+{
+  "src_id": "b3_26",
+  "url": "https://villasonnueces.com/floorplans/",
+  "final_url": "https://villasonnueces.com/floorplans/studio/s1",
+  "platforms": {
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://villasonnueces.com/wp-admin/admin-ajax.php?action=mmc_get_MMCFlooplansData&d%5Bfpcat%5D=studio&d%5Bfpsub%5D=s1&mmc_ajax_post_id=35",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 2640,
+      "interesting": true,
+      "preview": "<figure class=\"singlefp this--onlysingle\">\n\n  <div class=\"singlefp__switcher\">\n          <button class=\"singlefp__switcherbutt vnuebutton--transparent\" data-switcher=\"single\">Single Occupancy</button>\n  </div>\n\n  \n      <a class=\"singlefp__thumbnail internalswitcher--single this--hidden imagezoom\" href=\"https://villasonnueces.com/wp-content/uploads/2018/08/Villas-on-Nueces_S1a-_1_-min.png\">\n      <img src=\"https://villasonnueces.com/wp-content/uploads/2018/08/Villas-on-Nueces_S1a-_1_-min.png\" alt=\"\">\n    </a>\n  \n  <figcaption class=\"singlefp__cap\">\n\n    <span class=\"singlefp__virtualtour internalswitcher--double\"><a href=\"#\" target=\"_blank\"></a></span><br><br>\n    <span class=\"singlefp__price internalswitcher--double\"></span>\n    <h3 class=\"singlefp__title internalswitcher--double\">\n      S1      <span class=\"singlefp__titlesmall\">Double Occupancy</span>\n       <span class=\"sr-only\">Units Available</span>    </h3>\n\n          <span class=\"singlefp__virtualtour internalswitcher--single this--hidden\"><a href=\"https://my.matterport.com/show/?m=HqeEeqzA1Ag\" target=\"_blank\">VIEW VIRTUAL TOUR</a></span><br><br>\n      <span class=\"singlefp__price internalswitcher--single this--hidden\">$1795</span>\n      <h3 class=\"singlefp__title internalswitcher--single this--hidden\">\n        S1        <span class=\"singlefp__titlesmall\">Single Occupancy</span>\n         <span class=\"sr-only\">Units Available</span>      </h3>\n    \n    <div class=\"singlefp__details\">\n\t\t<div class=\"singlefp__bedsnbath\">",
+      "postData": null
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/reload?k=6LdgjsEqAAAAAOAYxus-Ma9j4yZLC6jQgx3Xv3EC",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/clr?k=6LdgjsEqAAAAAOAYxus-Ma9j4yZLC6jQgx3Xv3EC",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/binary",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://villasonnueces.com/floorplans/studio/s1#",
+      "text": ""
+    },
+    {
+      "href": "https://villasonnueces.com/contact/",
+      "text": "lease now- we still have a few bedrooms remaining for Fall 2"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "http://#",
+      "text": "Don’t get left out – Lease Now!"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/studio/s1#special",
+      "text": "Our Current Special"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/studio",
+      "text": "Studio"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/studio/s1",
+      "text": "S1"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/1_bedroom",
+      "text": "1 Bedroom"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/1_bedroom/a",
+      "text": "A"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/1_bedroom/a1",
+      "text": "A1"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/1_bedroom/a2",
+      "text": "A2"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/1_bedroom/a3",
+      "text": "A3"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/1_bedroom/a5",
+      "text": "A5"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/1_bedroom/a6",
+      "text": "A6"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/2_bedroom",
+      "text": "2 Bedroom"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/2_bedroom/b",
+      "text": "B"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/2_bedroom/b2",
+      "text": "B2"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/3_bedroom",
+      "text": "3 Bedroom"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/3_bedroom/ca",
+      "text": "CA"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/3_bedroom/chc",
+      "text": "CHC"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/3_bedroom/c2",
+      "text": "C2"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/3_bedroom/c3",
+      "text": "C3"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/3_bedroom/c4",
+      "text": "C4"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/3_bedroom/c5",
+      "text": "C5"
+    },
+    {
+      "href": "https://villasonnueces.com/floorplans/4_bedroom",
+      "text": "4 Bedroom"
+    }
+  ],
+  "title": "UT Austin Off Campus Housing | Floor Plans | Villas on Nueces",
+  "error": null,
+  "html_len": 220835
+}

@@ -1,0 +1,56 @@
+{
+  "src_id": "b2_01",
+  "url": "https://www.spearheadproperties.com/property/oak-i/",
+  "final_url": "https://www.spearheadproperties.com/property/oak-i/",
+  "platforms": {
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://www.spearheadproperties.com/wp-admin/admin-ajax.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 1791,
+      "interesting": true,
+      "preview": "{\"getprops\":true,\"props\":[{\"id\":1867,\"title\":\"Oak Grove\",\"lat\":\"30.2292712\",\"lng\":\"-97.76554569999996\",\"bedrooms\":\"\",\"bathrooms\":\"\",\"address\":\"3625 S 1st Street, 78704\",\"thumbnail\":\"<img width=\\\"385\\\" height=\\\"258\\\" src=\\\"https:\\/\\/www.spearheadproperties.com\\/wp-content\\/uploads\\/2018\\/03\\/spearhead-4893-385x258.jpg\\\" class=\\\"attachment-houzez-property-thumb-image size-houzez-property-thumb-image wp-post-image\\\" alt=\\\"\\\" decoding=\\\"async\\\" loading=\\\"lazy\\\" srcset=\\\"https:\\/\\/www.spearheadproperties.com\\/wp-content\\/uploads\\/2018\\/03\\/spearhead-4893-385x258.jpg 385w, https:\\/\\/www.spearheadproperties.com\\/wp-content\\/uploads\\/2018\\/03\\/spearhead-4893-300x200.jpg 300w, https:\\/\\/www.spearheadproperties.com\\/wp-content\\/uploads\\/2018\\/03\\/spearhead-4893-1024x683.jpg 1024w, https:\\/\\/www.spearheadproperties.com\\/wp-content\\/uploads\\/2018\\/03\\/spearhead-4893-768x512.jpg 768w, https:\\/\\/www.spearheadproperties.com\\/wp-content\\/uploads\\/2018\\/03\\/spearhead-4893-1536x1024.jpg 1536w, https:\\/\\/www.spearheadproperties.com\\/wp-content\\/uploads\\/2018\\/03\\/spearhead-4893-scaled.jpg 2048w, https:\\/\\/www.spearheadproperties.com\\/wp-content\\/uploads\\/2018\\/03\\/spearhead-4893-150x100.jpg 150w, https:\\/\\/www.spearheadproperties.com\\/wp-content\\/uploads\\/2018\\/03\\/spearhead-4893-720x480.jpg 720w\\\" sizes=\\\"auto, (max-width: 385px) 100vw, 385px\\\" \\/>\",\"url\":\"https:\\/\\/www.spearheadproperties.com\\/property\\/oak-i\\/\",\"prop_meta\":null,\"type\":\"Apartment\",\"images_count\":49,\"price\":\"<span class=\\\"pric",
+      "postData": "action=houzez_get_single_property&prop_id=1867&security=dd800f21bd"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://www.spearheadproperties.com/cdn-cgi/rum?",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-FW4430LHT4&gtm=45je6761v9110974807za20g&_p=1783463680229&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAI&are=1&cid=1810140164.1783463681&frm=0&ir=1&pscdl=noapi&rcb=12&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~118395334~119027224~119576881~119576885~119576891~119576895&sid=1783463681&sct=1&seg=0&dl=https%3A%2F%2Fwww.spearheadproperties.com%2Fproperty%2Foak-i%2F&dt=Oak%20Grove%20-%20Spearhead%20Properties&en=page_view&_fv=1&_ss=1&gap.plf=5&tfd=2156",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.spearheadproperties.com/wp-admin/admin-ajax.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 37,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [],
+  "title": "Oak Grove - Spearhead Properties",
+  "error": null,
+  "html_len": 184367
+}

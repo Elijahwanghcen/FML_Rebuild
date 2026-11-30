@@ -17,7 +17,7 @@ import re
 import subprocess
 import sys
 
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 TYPE_WORDS = r"apartment homes|apartments?|apts?|condominiums?|condos?|townhomes?|townhouses?|lofts?|villas?|student living|student housing|residences?"
 PARKED = re.compile(r"domain (is )?for sale|buy this domain|parked (free|domain)|sedoparking|hugedomains|dan\.com|afternic|"
                     r"this domain (name )?(has expired|may be for sale)|godaddy\.com/domainsearch", re.I)

@@ -1,0 +1,327 @@
+{
+  "src_id": "b4_17",
+  "url": "https://www.townlakeataustin.com/floor-plans",
+  "final_url": "https://www.townlakeataustin.com/floor-plans",
+  "platforms": {
+    "entrata": 1
+  },
+  "network": [
+    {
+      "url": "https://my.hy.ly/api/v1/properties/promotion_info?api_key=REDACTED&property_id=1788702686412638227",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 412,
+      "interesting": true,
+      "preview": "{\"description\":\"LIMITED TIME: Sign Fast. Save Big. Get up to $1,600 in savings \\u0026 gift cards when you sign at Town Lake!. 🚨💸 Only 8 spots left for this deal at Town Lake! 🏠✨  Be one of the few to lock in $50 OFF your rent every month 😌🔥 Available for both renewals and new leases — but spots are going fast! 👀💫  Don’t miss your chance — reach out and secure yours today 🧡\",\"dynamic_end_date_text\":\"\"}",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 42741,
+      "interesting": true,
+      "preview": "{\"data\":{\"getTranslations\":[{\"english\":\"Hey, I'm Hayley. How can I help you?\",\"spanish\":\"Hola, soy Hayley. Cómo puedo ayudarte?\",\"key\":\"welcomeMessage\"},{\"english\":\"Give feedback\",\"spanish\":\"Dar opinion\",\"key\":\"giveFeedback\"},{\"english\":\"Minimize\",\"spanish\":\"Minimizar\",\"key\":\"minimise\"},{\"english\":\"Back\",\"spanish\":\"Atrás\",\"key\":\"back\"},{\"english\":\"Restart chat\",\"spanish\":\"Reiniciar chat\",\"key\":\"restartChat\"},{\"english\":\"Find an Apartment\",\"spanish\":\"Encontrar un apartamento\",\"key\":\"findApartment\"},{\"english\":\"Schedule a Tour\",\"spanish\":\"Programe un recorrido\",\"key\":\"scheduleTour\"},{\"english\":\"Photos\",\"spanish\":\"Fotos\",\"key\":\"photos\"},{\"english\":\"Videos\",\"spanish\":\"Vídeos\",\"key\":\"videos\"},{\"english\":\"Community Info\",\"spanish\":\"Información de la comunidad\",\"key\":\"communityInfo\"},{\"english\":\"Contact Us\",\"spanish\":\"Contacta con nosotros\",\"key\":\"contactUs\"},{\"english\":\"Resident Portal\",\"spanish\":\"Portal para residentes\",\"key\":\"residentalPortal\"},{\"english\":\"FAQs\",\"spanish\":\"Preguntas frecuentes\",\"key\":\"faqs\"},{\"english\":\"Continue conversation\",\"spanish\":\"continuar la conversación\",\"key\":\"continueConversation\"},{\"english\":\"Did any aspect of your experience with the Hayley chatbot fall short of your expectations?\",\"spanish\":\"¿Algún aspecto de su experiencia con el chatbot de Hayley no cumplió con sus expectativas?\",\"key\":\"chatbotExpQuestion\"},{\"english\":\"Excellent\",\"spanish\":\"Excelente\",\"key\":\"excellent\"},{\"english\":\"Needs Improvement\",\"spanish\":\"Necesita mejorar\",\"key\":\"needImprove",
+      "postData": "{\"query\":\"query translationsQuery {\\n      getTranslations(category: \\\"hayley\\\") {\\n        english\\n        spanish\\n        key\\n      }\\n    }\"}"
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_management?property_id=1788702686412638227&api_key=REDACTED&from=property_website",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1562,
+      "interesting": true,
+      "preview": "{\"live_video_tour\":false,\"in_person_tour\":true,\"self_guided_tour\":false,\"schedule_a_tour\":true,\"phone\":\"(512) 326-1040\",\"icon_url\":null,\"icon_file_type\":null,\"position\":\"bottom-right\",\"widget_title\":null,\"chatbot_title\":null,\"image_data\":null,\"icon_thumbnail_url\":null,\"org_id\":\"1694396454687265466\",\"find_a_home\":true,\"visit_resident_portal\":true,\"photos\":true,\"sms_optins_hytours\":false,\"sms_optins_hytours_transactional_message_enabled\":false,\"sms_optins_hytours_promotional_message_enabled\":false,\"sms_optins_hytours_transactional_message\":null,\"sms_optins_hytours_promotional_message\":null,\"sms_optins_hytours_pre_select_sms_enabled\":false,\"sms_optins_hyforms\":false,\"sms_optins_hyforms_transactional_message_enabled\":false,\"sms_optins_hyforms_transactional_message\":null,\"sms_optins_hyforms_promotional_message_enabled\":false,\"sms_optins_hyforms_promotional_message\":null,\"sms_optins_hyforms_pre_select_sms_enabled\":false,\"apartment_info\":true,\"amenities_info\":true,\"pet_info\":false,\"parking_info\":false,\"neighborhood_info\":true,\"office_hour_info\":true,\"community_info\":true,\"site_id\":\"1788706321048670517\",\"videos\":false,\"self_tour_link_in_hytours\":false,\"self_tour_show_in_popup\":false,\"support_multi_language\":false,\"support_spanish_language\":false,\"hide_price_range_filter\":false,\"show_all_units\":false,\"make_phone_number_required\":false,\"show_feedback_filter\":true,\"custom_button_enabled\":false,\"qualification_button_enabled\":false,\"tour_schedule_enabled\":true,\"custom_buttons\":\"\",\"qualifi",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/tags/translate?in_page_url=https%3A%2F%2Fwww.townlakeataustin.com%2Ffloor-plans&hybeacon_cookie_value=Property%20Website&ssid=3fbfa6ddb9ffd8b5b7b85bf1c58f5e84&container_id=GTM-WDZJ6SQ",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json",
+      "len": 1236,
+      "interesting": true,
+      "preview": "{\"ssid\":\"3fbfa6ddb9ffd8b5b7b85bf1c58f5e84\",\"pid\":\"1788702686412638227\",\"hybeacon_source_name\":\"Property Website\",\"hybeacon_source_tag\":\"pws\",\"hybeacon_source_tag_alt\":null,\"hybeacon_medium_name\":\"Direct\",\"hybeacon_medium_tag\":\"direct\",\"hybeacon_method_name\":\"Web\",\"hybeacon_method_tag\":\"w\",\"hybeacon_campaign_name\":null,\"hybeacon_campaign_tag\":null,\"hybeacon_content_tag\":null,\"hybeacon_content_name\":null,\"hybeacon_term\":null,\"hybeacon_assist_tag\":null,\"hybeacon_assist_name\":null,\"hybeacon_channel_name\":\"Prospect\",\"hybeacon_channel_tag\":\"pr\",\"hybeacon_contact\":null,\"hs_identity\":null,\"dt_listener\":null,\"linked_sites\":[\"schedule.tours\",\"force.com/s/\",\"townlakeataustin.com\",\"townlake.residentportal.com\",\"entrata.townlakeataustin.com\"],\"exclude_medium_source\":false,\"phone_number\":null,\"replace_option\":\"none\",\"replace_number\":null,\"replace_switch_id\":null,\"dni_selectors\":\"\",\"shadow_selectors\":\"\",\"shadow_form_submit_selectors\":\"\",\"listener\":true,\"field_selector\":{\"view_contact\":\"\",\"bedroom2\":\"\",\"view_scheduler\":\"\",\"tour_type\":\"\",\"tour_date\":\"\",\"tour_time\":\"\",\"bedroom\":\"\"},\"ga_sidsct\":\"_ga_BH6DMLJ51C\",\"push_events\":null,\"floor_type_classes\":[],\"floor_group_classes\":[],\"unit_number_classes\":[],\"errors\":[],\"flows\":[\"CK0: pws\"]}",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/promotion_info?api_key=REDACTED&property_id=1788702686412638227",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 412,
+      "interesting": true,
+      "preview": "{\"description\":\"LIMITED TIME: Sign Fast. Save Big. Get up to $1,600 in savings \\u0026 gift cards when you sign at Town Lake!. 🚨💸 Only 8 spots left for this deal at Town Lake! 🏠✨  Be one of the few to lock in $50 OFF your rent every month 😌🔥 Available for both renewals and new leases — but spots are going fast! 👀💫  Don’t miss your chance — reach out and secure yours today 🧡\",\"dynamic_end_date_text\":\"\"}",
+      "postData": null
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_management?property_id=1788702686412638227&api_key=REDACTED&from=property_website",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1562,
+      "interesting": true,
+      "preview": "{\"live_video_tour\":false,\"in_person_tour\":true,\"self_guided_tour\":false,\"schedule_a_tour\":true,\"phone\":\"(512) 326-1040\",\"icon_url\":null,\"icon_file_type\":null,\"position\":\"bottom-right\",\"widget_title\":null,\"chatbot_title\":null,\"image_data\":null,\"icon_thumbnail_url\":null,\"org_id\":\"1694396454687265466\",\"find_a_home\":true,\"visit_resident_portal\":true,\"photos\":true,\"sms_optins_hytours\":false,\"sms_optins_hytours_transactional_message_enabled\":false,\"sms_optins_hytours_promotional_message_enabled\":false,\"sms_optins_hytours_transactional_message\":null,\"sms_optins_hytours_promotional_message\":null,\"sms_optins_hytours_pre_select_sms_enabled\":false,\"sms_optins_hyforms\":false,\"sms_optins_hyforms_transactional_message_enabled\":false,\"sms_optins_hyforms_transactional_message\":null,\"sms_optins_hyforms_promotional_message_enabled\":false,\"sms_optins_hyforms_promotional_message\":null,\"sms_optins_hyforms_pre_select_sms_enabled\":false,\"apartment_info\":true,\"amenities_info\":true,\"pet_info\":false,\"parking_info\":false,\"neighborhood_info\":true,\"office_hour_info\":true,\"community_info\":true,\"site_id\":\"1788706321048670517\",\"videos\":false,\"self_tour_link_in_hytours\":false,\"self_tour_show_in_popup\":false,\"support_multi_language\":false,\"support_spanish_language\":false,\"hide_price_range_filter\":false,\"show_all_units\":false,\"make_phone_number_required\":false,\"show_feedback_filter\":true,\"custom_button_enabled\":false,\"qualification_button_enabled\":false,\"tour_schedule_enabled\":true,\"custom_buttons\":\"\",\"qualifi",
+      "postData": null
+    },
+    {
+      "url": "https://notify.bugsnag.com/",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=utf-8",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1185499292.1783485057&gtm=45He6761v76310821za200zd76310821xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&ae=g&auid=1185499292.1783485057&dt=Floor%20Plans%20%7C%20Town%20Lake&en=page_view&dl=https%3A%2F%2Fwww.townlakeataustin.com%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=1722559540.1783485057&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v76310821za200zd76310821xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616986~115938465~115938469~118826210~119027224&apve=1&apvf=f&apvc=1&tft=1783485056687&tfd=1426&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/440666965/?random=1783485056814&cv=11&fst=1783485056814&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761v9211447437z876310821za20gzb76310821zd76310821xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938469~118395333~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.townlakeataustin.com%2Ffloor-plans&rcb=15&frm=0&tiba=Floor%20Plans%20%7C%20Town%20Lake&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1185499292.1783485057&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&auid=1185499292.1783485057&dt=Floor%20Plans%20%7C%20Town%20Lake&en=page_view&dl=https%3A%2F%2Fwww.townlakeataustin.com%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=1722559540.1783485057&navt=n&npa=0&gtm=45be6761v9211447437z876310821za20gzb76310821zd76310821xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938469~118395333~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-440666965&tid=AW-440666965&tft=1783485056825&tfd=1565&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VX2HF4W2QQ&gtm=45je6761v9102696672z876310821za20gzb76310821zd76310821&_p=1783485056388&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAAAC&are=1&cid=1678988376.1783485057&frm=0&ir=1&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~118897921~118897931~119027224~119527019~119576881~119576885~119576891~119576895&sid=1783485056&sct=1&seg=0&dl=https%3A%2F%2Fwww.townlakeataustin.com%2Ffloor-plans&dt=Floor%20Plans%20%7C%20Town%20Lake&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1595",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-BH6DMLJ51C&gtm=45je6761v9135810582z876310821za20gzb76310821zd76310821&_p=1783485056388&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGAC&_ng=1&are=1&cid=1678988376.1783485057&frm=0&ir=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938465~115938469~119027224~119576881~119576885~119576891~119576895&sid=1783485056&sct=1&seg=0&dl=https%3A%2F%2Fwww.townlakeataustin.com%2Ffloor-plans&dt=Floor%20Plans%20%7C%20Town%20Lake&en=page_view&_fv=1&_ss=1&tfd=1670",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/api_token?property_id=1788702686412638227",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 557,
+      "interesting": false
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/440666965/wcm?cc=ZZ&dn=5121044487&cl=ZXCMCNmm0KAZENWWkNIB&dma=0&npa=0&ct_eid=2",
+      "method": "GET",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/attribution/wcm?cc=ZZ&dn=5121044487&cl=ZXCMCNmm0KAZENWWkNIB&dma=0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 80,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_tour_url?api_key=REDACTED&property_id=1788702686412638227",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/properties/get_tour_url?api_key=REDACTED&property_id=1788702686412638227",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/graphql",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 52,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1185499292.1783485057&gtm=45He6761v76310821za200zd76310821xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=2&frm=2&ae=g&auid=1185499292.1783485057&dt=Town%20Lake%20Apartment%20Rentals&en=page_view&dl=https%3A%2F%2Fentrata.townlakeataustin.com%2Faustin%2Ftown-lake%2F&dr=www.townlakeataustin.com&top=https%3A%2F%2Fwww.townlakeataustin.com%2F&scrsrc=www.googletagmanager.com&rnd=2002682351.1783485058&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v76310821za200zd76310821xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616985~115938466~115938468~119027224&apve=1&apvf=f&apvc=1&tft=1783485058291&tfd=1871&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/440666965/?random=1783485058300&cv=11&fst=1783485058300&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761v9211447437z876310821za20gzb76310821zd76310821xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~118395335~118826210~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fentrata.townlakeataustin.com%2Faustin%2Ftown-lake%2F%3F%26is_responsive_snippet%3D1%26snippet_type%3Dwebsite%26occupancy_type%3D10%26locale_code%3Den_US%26is_collapsed%3D0%26include_paragraph_content%3D1%26is_show_map%3D1%26host_domain%3Dwww.townlakeataustin.com&ref=https%3A%2F%2Fwww.townlakeataustin.com%2F&top=https%3A%2F%2Fwww.townlakeataustin.com%2F&rcb=9&frm=2&tiba=Town%20Lake%20Apartment%20Rentals&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1185499292.1783485057&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=9&frm=2&auid=1185499292.1783485057&dt=Town%20Lake%20Apartment%20Rentals&en=page_view&dl=https%3A%2F%2Fentrata.townlakeataustin.com%2Faustin%2Ftown-lake%2F&dr=www.townlakeataustin.com&top=https%3A%2F%2Fwww.townlakeataustin.com%2F&scrsrc=www.googletagmanager.com&rnd=2002682351.1783485058&navt=n&npa=0&gtm=45be6761v9211447437z876310821za20gzb76310821zd76310821xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~118395335~118826210~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-440666965&tid=AW-440666965&tft=1783485058308&tfd=1888&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/440666965/wcm?cc=ZZ&dn=undefined&cl=ZXCMCNmm0KAZENWWkNIB&ref=https%3A%2F%2Fwww.townlakeataustin.com%2F&dma=0&npa=0&ct_eid=2",
+      "method": "GET",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://entrata.townlakeataustin.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.7170113750191829:1783483520:rcAxr1M6XS4IHWXoFZbE06WTZiFlL8jGgOK4TLIqwWI/a17c5b42d87bfc64",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/attribution/wcm?cc=ZZ&dn=undefined&cl=ZXCMCNmm0KAZENWWkNIB&dma=0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 80,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-VTBS87KBF4&gtm=45je6761v875311841za200zb76310821zd76310821&_p=1783485058244&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=99696795&_eu=AAAAAGAC&are=1&cid=1678988376.1783485057&ec_mode=a&frm=2&pscdl=noapi&rcb=6&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938468~118826209~119027224~119576881~119576885~119576891~119576895&sid=1783485059&sct=1&seg=0&dl=https%3A%2F%2Fentrata.townlakeataustin.com%2Faustin%2Ftown-lake%2F%3F%26is_responsive_snippet%3D1%26snippet_type%3Dwebsite%26occupancy_type%3D10%26locale_code%3Den_US%26is_collapsed%3D0%26include_paragraph_content%3D1%26is_show_map%3D1%26host_domain%3Dwww.townlakeataustin.com&dr=https%3A%2F%2Fwww.townlakeataustin.com%2F&dt=Town%20Lake%20Apartment%20Rentals&en=page_view&_fv=1&_ss=1&_ee=1&ep.is_property_page=Town_Lake&ep.module_name=student_property_info&ep.snippet_type=website&ep.client_name=Asset_Campus_Sako_and_Partners&ep.is_seo_service_enabled=N&ep.is_ppc_service_enabled=N&ep.city_name=Austin-Texas&ep.state_name=Texas&ep.website_id=25008&ep.property_id=1086621&ep.cid=3395&ep.cid_and_website_id=3395_25008&ep.property_type=Student&ep.template_type=Public&ep.template_name=Majestic_Legacy&ep.company_status_type=Client&ep.locale_info=en_US&ep.cluster_name=standard&ep.macro_url=%2Ffloorplans&ep.is_force_macro_url=false&ep.is_highrise=N&ep.is_multi_occupancy_website=N&ep.apartment_search_page_structure=&ep.floorplan_layout_type=standard&ep.conventional_floorplan_layout_type=standard&ep.student_floorplan_layout_type=standard&ep.amenities_layout_type=&ep.is_contact_method_enabled=N&ep.is_modern_template=N&ep.website_type=Single%20Property&ep.conversion_origin=Self&tfd=2715",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VX2HF4W2QQ&gtm=45je6761v9102696672z876310821za20gzb76310821zd76310821&_p=1783485058244&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAAQC&are=1&cid=1678988376.1783485057&frm=2&ir=1&pscdl=noapi&rcb=7&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~118395333~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783485056&sct=1&seg=1&dl=https%3A%2F%2Fentrata.townlakeataustin.com%2Faustin%2Ftown-lake%2F%3F%26is_responsive_snippet%3D1%26snippet_type%3Dwebsite%26occupancy_type%3D10%26locale_code%3Den_US%26is_collapsed%3D0%26include_paragraph_content%3D1%26is_show_map%3D1%26host_domain%3Dwww.townlakeataustin.com&dr=https%3A%2F%2Fwww.townlakeataustin.com%2F&dt=Town%20Lake%20Apartment%20Rentals&en=page_view&tfd=2719",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=entrata.townlakeataustin.com/floorplans&rst=2812&ck=0&s=9197e426a7365567&ref=https://entrata.townlakeataustin.com/austin/town-lake/&ptid=5f8d69704626a2fa&af=err,spa,xhr,stn,ins&ap=254&be=1812&fe=911&dc=210&at=QkATRAkZHBoUBBtYQ0Qf&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1783485056421,%22n%22:0,%22f%22:1,%22dn%22:1,%22dne%22:1,%22c%22:1,%22s%22:1,%22ce%22:1,%22rq%22:2,%22rp%22:1813,%22rpe%22:1819,%22di%22:2019,%22ds%22:2019,%22de%22:2022,%22dc%22:2723,%22l%22:2723,%22le%22:2723%7D,%22navigation%22:%7B%7D%7D&fp=1996&fcp=1996",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 199,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/events/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=entrata.townlakeataustin.com/floorplans&rst=2954&ck=0&s=9197e426a7365567&ref=https://entrata.townlakeataustin.com/austin/town-lake/&ptid=5f8d69704626a2fa",
+      "method": "POST",
+      "status": 200,
+      "ct": "image/gif",
+      "len": 24,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/events/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=entrata.townlakeataustin.com/floorplans&rst=2956&ck=0&s=9197e426a7365567&ref=https://entrata.townlakeataustin.com/austin/town-lake/&ptid=5f8d69704626a2fa",
+      "method": "POST",
+      "status": 200,
+      "ct": "image/gif",
+      "len": 24,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.townlakeataustin.com/floor-plans",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.townlakeataustin.com/floor-plans#resident-features",
+      "text": "View All Apartment Features"
+    },
+    {
+      "href": "https://www.townlakeataustin.com/floor-plans#",
+      "text": ""
+    }
+  ],
+  "title": "Floor Plans | Town Lake",
+  "error": null,
+  "html_len": 53875
+}

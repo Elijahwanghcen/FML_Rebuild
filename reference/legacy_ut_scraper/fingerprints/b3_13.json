@@ -1,0 +1,214 @@
+{
+  "src_id": "b3_13",
+  "url": "https://www.regentswest24.com/floor-plans",
+  "final_url": "https://www.regentswest24.com/floor-plans",
+  "platforms": {
+    "entrata": 1,
+    "realpage": 1,
+    "rentcafe": 1,
+    "anyonehome": 1
+  },
+  "network": [
+    {
+      "url": "https://webchat.omni.cafe/assets/i18n/en.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 13928,
+      "interesting": true,
+      "preview": "{\n  \"FORM\": {\n    \"academicTerm\": \"{{value}}\",\n    \"academicTermError\": \"{{label}} {{error}}\",\n    \"academicYear\": \"{{value}}\",\n    \"academicYearError\": \"{{label}} {{error}}\",\n    \"firstName\": \"{{value}}\",\n    \"firstNameError\": \"{{label}} {{error}}\",\n    \"lastName\": \"{{value}}\",\n    \"lastNameError\": \"{{label}} {{error}}\",\n    \"phoneNumber\": \"{{value}}\",\n    \"phoneNumberError\": \"{{label}} {{error}}\",\n    \"emailAddress\": \"{{value}}\",\n    \"emailAddressError\": \"Must be a valid email address.\",\n    \"preferredRent\": \"{{value}}\",\n    \"preferredRentError\": \"{{label}} {{error}}\",\n    \"preferredLanguage\": \"{{value}}\",\n    \"preferredLanguageError\": \"{{label}} {{error}}\",\n    \"moveinDate\": \"{{value}}\",\n    \"moveinDateError\": \"{{label}} {{error}}\",\n    \"bedrooms\": \"{{value}}\",\n    \"bedroomsError\": \"{{label}} {{error}}\",\n    \"message\": \"{{value}}\",\n    \"messageError\": \"{{label}} {{error}}\",\n    \"smsTelError\": \"Error: {{error}}\",\n    \"optIn\": \"Terms of Use\",\n    \"optInError\": \"{{error}}\",\n    \"requiredError\": \"This is a required field.\",\n    \"PN_ERROR\": \"Must be a valid phone number.\",\n    \"PN_INVALID_REGION\": \"Unserviced country code.\",\n    \"WEBCHAT_SUBMIT\": \"{{value}}\",\n    \"TERMS\": {\n      \"I_ACCEPT\": \"Yes, I'd be happy to receive text messages!\",\n      \"TERMS_OF_USE\": \"Show Details\",\n      \"PRIVACY_POLICY\": \"Privacy Policy\",\n      \"TEXT\": {\n        \"US\": \"By checking the box, you agree to receive marketing text messages via automated technology from {{companyName}}, and its affiliates, ",
+      "postData": null
+    },
+    {
+      "url": "https://webchat.omni.cafe/api/channel/fdd65597-3b23-11f0-8a1c-42010aa8d42b/settings/form",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 59777,
+      "interesting": true,
+      "preview": "{\"enableTermsCheckbox\":false,\"showAdditionalFields\":false,\"bedrooms\":{\"label\":\"Bedrooms\",\"required\":false,\"hide\":false},\"preferredRent\":{\"label\":\"Preferred Rent\",\"required\":false,\"hide\":false},\"preferredLanguage\":{\"label\":\"\",\"required\":false,\"hide\":true},\"moveinDate\":{\"label\":\"Move-In Date\",\"required\":false,\"hide\":false},\"privacyStatement\":\"<h1 class=\\\"entry-title uk-margin-top\\\">PRIVACY POLICY</h1>\\n<div class=\\\"entry-content\\\">\\n<p>This privacy policy (the &ldquo;Privacy Policy&rdquo; or &ldquo;Policy&rdquo;) of CWS Apartment Homes LLC (&ldquo;Company,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) describes our privacy practices regarding personal information we collect, including from persons (&ldquo;you&rdquo; or &ldquo;your&rdquo;) who access our property&rsquo;s RENTCafé Resident Portal website or our related mobile applications that may be available for download (collectively, the &ldquo;Site&rdquo;). To access the Privacy Policy of RENTCafé, please visit: <a href=\\\"https://www.rentcafe.com/apartments/privacypolicy.aspx\\\">https://www.rentcafe.com/apartments/privacypolicy.aspx</a>.</p>\\n\\n<p><strong>PURPOSE.</strong>&nbsp;The purpose of this Privacy Policy is to inform you about the types of personal information we gather about you, including personal information gathered when you visit the Site, and personal information we may receive from third parties or affiliates in addition to that online information, how we may use that information, whether we ",
+      "postData": null
+    },
+    {
+      "url": "https://app.repli360.com/public/admin/template-render",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 576601,
+      "interesting": true,
+      "preview": "<style type=\"text/css\" class=\"main-css\" media=\"all\">*{margin:0;padding:0;box-sizing:border-box;}\r\n.rrac_loader_container{width:100%;height:100%;position:fixed;z-index:1;background:#fff;opacity:.9;display:none}\r\n.rrac_loader_container .img_section{width:100px;margin:20% auto}\r\n.rrac_loader_container .img_section img{width:100px}\r\n#rrac_apartment_details .modal-dialog{width:90%;transform:translateY(0%)!important}\r\n.rrac_tabSection{background:#fff;padding:30px 0;overflow:initial;width:100%}\r\n.rrac_tabSection .nav.nav-tabs{text-align:center}\r\n.rrac_tabSection .nav.nav-tabs li{float:none;display:inline-block;margin-right:0;outline:none;overflow:hidden}\r\n.rrac_tabSection .nav.nav-tabs li a{color:#fff;border-color:#444!important;margin:0!important;border:none!important;outline:none;font-size:16px;list-style:none;text-decoration:none!important;border-radius:0;padding:12px 26px}\r\n.rrac_tabSection .nav.nav-tabs li.active a{color:#fff;background:#da6761}\r\n.rrac_tabSection .tab-content{float:left;width:100%;border:1px solid #c4c4c4;text-align:left;margin-top:50px}\r\n.rrac_tabSection.rracHighland .tab-content{margin-top:0}\r\n.rrac_tabSection .tab-content .rrac_appt_det{font-size:16px;line-height:21px;color:#555}\r\n.rrac_tabSection .tab-content .rrac_appt_det span{color:#154780}\r\n.rrac_tabSection .tab-content .tab-pane.fade.active.in .col-md-12{width:100%;float:left;display:block;background:#fff;margin:0 0 5px;padding:20px;border-bottom:1px solid #efefef}\r\n.rrac_tabSection .tab-content .appna",
+      "postData": "site_id=1669&action=&ready_script=dom_load&template_type=&source=&property_id=&zpopUp="
+    },
+    {
+      "url": "https://app.repli360.com/admin/template-render",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 576552,
+      "interesting": true,
+      "preview": "<style type=\"text/css\" class=\"main-css\" media=\"all\">*{margin:0;padding:0;box-sizing:border-box;}\r\n.rrac_loader_container{width:100%;height:100%;position:fixed;z-index:1;background:#fff;opacity:.9;display:none}\r\n.rrac_loader_container .img_section{width:100px;margin:20% auto}\r\n.rrac_loader_container .img_section img{width:100px}\r\n#rrac_apartment_details .modal-dialog{width:90%;transform:translateY(0%)!important}\r\n.rrac_tabSection{background:#fff;padding:30px 0;overflow:initial;width:100%}\r\n.rrac_tabSection .nav.nav-tabs{text-align:center}\r\n.rrac_tabSection .nav.nav-tabs li{float:none;display:inline-block;margin-right:0;outline:none;overflow:hidden}\r\n.rrac_tabSection .nav.nav-tabs li a{color:#fff;border-color:#444!important;margin:0!important;border:none!important;outline:none;font-size:16px;list-style:none;text-decoration:none!important;border-radius:0;padding:12px 26px}\r\n.rrac_tabSection .nav.nav-tabs li.active a{color:#fff;background:#da6761}\r\n.rrac_tabSection .tab-content{float:left;width:100%;border:1px solid #c4c4c4;text-align:left;margin-top:50px}\r\n.rrac_tabSection.rracHighland .tab-content{margin-top:0}\r\n.rrac_tabSection .tab-content .rrac_appt_det{font-size:16px;line-height:21px;color:#555}\r\n.rrac_tabSection .tab-content .rrac_appt_det span{color:#154780}\r\n.rrac_tabSection .tab-content .tab-pane.fade.active.in .col-md-12{width:100%;float:left;display:block;background:#fff;margin:0 0 5px;padding:20px;border-bottom:1px solid #efefef}\r\n.rrac_tabSection .tab-content .appna",
+      "postData": "site_id=1669&action=&ready_script=dom_load&template_type=&source=&property_id=&zpopUp="
+    },
+    {
+      "url": "https://listings-api.peek.us/rest/v2/listings/units",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 3350,
+      "interesting": true,
+      "preview": "{\"status\":\"SUCCESS\",\"message\":\"Listings fetched successfully\",\"data\":{\"result\":[{\"_id\":\"67e4513b04fc3b3b6537a821\",\"layout_type\":\"0B\",\"is_model_unit\":false,\"unit\":\"319A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"65c13d170c89d4e14ab26f69\",\"layout_type\":\"0C\",\"is_model_unit\":true,\"unit\":\"317A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"65c13d1215593269a00c805e\",\"building_name\":\"\"},{\"_id\":\"65c13d1a1d35591e914629b3\",\"layout_type\":\"1H\",\"is_model_unit\":true,\"unit\":\"408A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"65c13d1215593269a00c805e\",\"building_name\":\"\"},{\"_id\":\"67e4514004fc3b3b6537aa79\",\"layout_type\":\"2B\",\"is_model_unit\":false,\"unit\":\"503A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"67e4514168c0ffccfcde7990\",\"layout_type\":\"2B-Loft\",\"is_model_unit\":false,\"unit\":\"604A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"67e4514168c0ffccfcde79cc\",\"layout_type\":\"2F\",\"is_model_unit\":false,\"unit\":\"610A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"65c13d1315593269a00c80a5\",\"layout_type\":\"2I\",\"is_model_unit\":true,\"unit\":\"205B\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"65c13d1215593269a00c805e\",\"building_name\":\"\"},{\"_id\":\"65c13d1459080b21126246b6\",\"layout_type\":\"2J\",\"is_model_unit\":true,\"unit\":\"216\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"65c13d1215593269a00c805e\",\"building_name\":\"\"},{\"_id\":\"65c13d210c89d4e14ab27702\",\"l",
+      "postData": "{\"units\":[],\"building_ids\":[],\"layout_types\":[\"2B\",\"4E\",\"5C\",\"3D\",\"1H\",\"2I\",\"3A\",\"4B\",\"2B\",\"4E\",\"5C\",\"3D\",\"1H\",\"2I\",\"3A\",\"4B\",\"0B\",\"0C\",\"1H-Loft\",\"2B-Loft\",\"2F\",\"2J\",\"2J-Loft\",\"2K\",\"2M\",\"2M-Loft\",\"2N\",\"4B-Loft\",\"4E-Loft\",\"4G\",\"0B\",\"0C\",\"1H\",\"1H-Loft\",\"2B\",\"2I\",\"2B-Loft\",\"2F\",\"2J\",\"2J-Loft\",\"2K\",\"2M\",\"2M-Loft\",\"2N\",\"3D\",\"3A\",\"4E\",\"4B\",\"4B-Loft\",\"4E-Loft\",\"4G\",\"5C\"],\"agent_ids\":[\"65ae8adb876ba3023204c980\"],\"is_model_unit\":true}"
+    },
+    {
+      "url": "https://listings-api.peek.us/rest/v2/listings/units",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1053,
+      "interesting": true,
+      "preview": "{\"status\":\"SUCCESS\",\"message\":\"Listings fetched successfully\",\"data\":{\"result\":[{\"_id\":\"67e4513e04fc3b3b6537a989\",\"layout_type\":\"2B\",\"is_model_unit\":false,\"unit\":\"303A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"67e4513f04fc3b3b6537aa01\",\"layout_type\":\"2B\",\"is_model_unit\":false,\"unit\":\"403A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"67e4514004fc3b3b6537aa79\",\"layout_type\":\"2B\",\"is_model_unit\":false,\"unit\":\"503A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"67e4514e31e76a9679615baa\",\"layout_type\":\"4B\",\"is_model_unit\":false,\"unit\":\"413A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"67e4514f31e76a9679615c4a\",\"layout_type\":\"4B\",\"is_model_unit\":false,\"unit\":\"513A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"},{\"_id\":\"67e4515031e76a9679615cea\",\"layout_type\":\"4B-Loft\",\"is_model_unit\":false,\"unit\":\"613A\",\"agent_id\":\"65ae8adb876ba3023204c980\",\"building\":\"\",\"building_name\":\"\"}]}}",
+      "postData": "{\"units\":[\"2B\",\"4E\",\"5C\",\"3D\",\"1H\",\"2I\",\"3A\",\"4B\",\"2B\",\"4E\",\"5C\",\"3D\",\"1H\",\"2I\",\"3A\",\"4B\",\"0B\",\"0C\",\"1H-Loft\",\"2B-Loft\",\"2F\",\"2J\",\"2J-Loft\",\"2K\",\"2M\",\"2M-Loft\",\"2N\",\"4B-Loft\",\"4E-Loft\",\"4G\",\"0B\",\"0C\",\"1H\",\"1H-Loft\",\"2B\",\"2I\",\"2B-Loft\",\"2F\",\"2J\",\"2J-Loft\",\"2K\",\"2M\",\"2M-Loft\",\"2N\",\"3D\",\"3A\",\"4E\",\"4B\",\"4B-Loft\",\"4E-Loft\",\"4G\",\"5C\"],\"building_ids\":[],\"layout_types\":[],\"agent_ids\":[\"65ae8adb876ba3023204c980\"],\"is_model_unit\":true}"
+    },
+    {
+      "url": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/speculationrules+json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=18216666.1783482290&gtm=45He6761v9175969794za200zd9175969794xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&ae=g&auid=18216666.1783482290&dt=Regents%20West%20at%2024th%20%7C%201%2C%202%2C%203%2C%204%2C%20and%205%20bedroom&en=page_view&dl=https%3A%2F%2Fwww.regentswest24.com%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=275640569.1783482290&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v9175969794za200zd9175969794xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616986~115938466~115938469~118395333~119027224&apve=1&apvf=f&apvc=1&tft=1783482290346&tfd=641&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-16KBV0W266&gtm=45je6761v9135863960z89175969794za20gzb9175969794zd9175969794&_p=1783482290090&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&are=1&cid=1272345430.1783482290&frm=0&pscdl=noapi&rcb=6&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~118395333~119027224~119576881~119576885~119576891~119576895&sid=1783482290&sct=1&seg=0&dl=https%3A%2F%2Fwww.regentswest24.com%2Ffloor-plans&dt=Regents%20West%20at%2024th%20%7C%201%2C%202%2C%203%2C%204%2C%20and%205%20bedroom&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=795",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.myshowing.com/concierge/validateprop/integration_anyonehome_conciergekey",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 43,
+      "interesting": false
+    },
+    {
+      "url": "https://leads.multihub.io/beacon",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/html",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/performance/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/performance/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://webchat.omni.cafe/api/conversation/context",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://webchat.omni.cafe/api/channel/fdd65597-3b23-11f0-8a1c-42010aa8d42b/settings/tour",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 130,
+      "interesting": false
+    },
+    {
+      "url": "https://www.woorank.com/en/onpage-assistant/check?url=https%3A%2F%2Fwww.regentswest24.com%2Ffloor-plans&projectUrl=www.regentswest24.com&pubkey=REDACTED&siteName=1631edf0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 119,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.peek.us/web-event",
+      "method": "PUT",
+      "status": 200,
+      "ct": "application/json",
+      "len": 110,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.audioeye.com/v2/report",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/feature/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/feature/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.regentswest24.com/floor-plans#dm_content",
+      "text": "Skip To Main Content"
+    },
+    {
+      "href": "javascript:;",
+      "text": "Lease Now"
+    },
+    {
+      "href": "https://www.regentswest24.com/floor-plans",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.regentswest24.com/floor-plans#",
+      "text": "Price"
+    }
+  ],
+  "title": "Regents West at 24th | 1, 2, 3, 4, and 5 bedroom",
+  "error": null,
+  "html_len": 818587
+}

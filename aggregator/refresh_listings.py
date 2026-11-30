@@ -15,6 +15,7 @@ failing goes back to the build phase (enrich_listings.py) or gets a hand-saved d
   python3 refresh_listings.py <campus> [--only X] [--patch]
 """
 import argparse, glob, json, os, time
+from pathlib import Path
 from collections import Counter, defaultdict
 from urllib.parse import urlparse
 from common import campus
@@ -38,6 +39,8 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--patch", action="store_true")
     ap.add_argument("--strict", action="store_true", help="exit 2 when any building was skipped as saved-HTML")
+    ap.add_argument("--retry-failed", action="store_true",
+                    help="re-run only the buildings that failed in the latest units file, merged into it (implies --patch)")
     a = ap.parse_args()
     cfg = campus(a.campus)
     conf = json.load(open(cfg["dir"] / "listing_config.json"))["properties"]
@@ -47,11 +50,17 @@ def main():
     out_dir = cfg["dir"] / "out"
     prev_files = sorted(glob.glob(str(out_dir / "units_20*.json")))
     prev = json.load(open(prev_files[-1])) if prev_files else []
+    if a.retry_failed:
+        a.patch = True
+        failed = {u["property_objectID"] for u in prev if u.get("name") == "(extraction failed)"}
+        conf = [p for p in conf if p["objectID"] in failed]
+        print(f"retrying {len(conf)} failed buildings from {Path(prev_files[-1]).name}", flush=True)
     prev_by = defaultdict(list)
     for u in prev:
         prev_by[u["property_objectID"]].append(u)
 
     raw_cache, last_host, units, log = {}, None, [], []
+    run_log = []   # FML_Data run_log.txt lines; discrepancy_updater --run-log reads "scraping X [", "FAILED: X:", "wrote N rows for X"
     legacy_records, legacy_flat, legacy_ids = [], [], []
     banned = []
     scraped_at, scraped_ts, _day = scraped_stamps()
@@ -111,7 +120,30 @@ def main():
                     "rows_before": len(prev_by.get(p["objectID"], [])), "median_now": pm_new, "median_before": pm_old,
                     "swing": bool(swing)})
         print(f"  {p['property_name'][:36]:36} {p['backend']:20} {status[:28]:28} rows={len(rows) if ok else 0}", flush=True)
+        stamp = time.strftime("%Y-%m-%dT%H:%M:%S")
+        run_log.append(f"[{stamp}] scraping {p['property_name']} [{p['backend']}] {p['url']}")
+        run_log.append(f"[{stamp}]   wrote {len(rows)} rows for {p['property_name']}" if ok else
+                       f"[{stamp}]   FAILED: {p['property_name']}: {status if status != 'ok' else 'no rows extracted'}")
 
+    if legacy_records and a.patch:
+        # merge into the day's legacy file instead of overwriting it with the re-run subset
+        prev_legacy = sorted(out_dir.glob("advertised_prices_20*-[0-9][0-9].json"))
+        if prev_legacy:
+            day = prev_legacy[-1].stem.replace("advertised_prices_", "")
+            redo = {r["property_name"] for r in legacy_records}
+            keep = [r for r in json.loads(prev_legacy[-1].read_text()) if r["property_name"] not in redo]
+            legacy_records = keep + legacy_records
+            legacy_flat, legacy_ids = [], []
+            for rec in legacy_records:
+                for u in rec["units"]:
+                    legacy_flat.append({**{k: rec.get(k) for k in ("property_name", "address", "source_url", "source_type",
+                                                                     "scraped_at")}, **u})
+                made = unit_object_ids(rec["objectID"], rec["units"])
+                for item in made:
+                    item["source_type"] = rec["source_type"]
+                    item["property_name"] = rec["property_name"]
+                legacy_ids.extend(made)
+            today = day
     if legacy_records:
         write_legacy(legacy_records, legacy_flat, legacy_ids, out_dir, today)
         print(f"legacy CSV+JSON: {len(legacy_records)} locked properties, {len(legacy_flat)} rows")
@@ -134,6 +166,8 @@ def main():
          [f"- {x['objectID']}: rows {x['rows_before']} -> {x['rows']}" for x in log
           if x["ok"] and x["rows_before"] and abs(x["rows"] - x["rows_before"]) > max(3, 0.5 * x["rows_before"])]
     (out_dir / f"refresh_{today}.md").write_text("\n".join(md))
+    with (out_dir / f"run_log_{today}.txt").open("a" if a.patch else "w") as f:   # later lines win in the updater
+        f.write("\n".join(run_log) + "\n")
     print("\n".join(md[:4]), f"\n-> {target}")
     if banned:
         print(f"WARNING {len(banned)} buildings skipped (saved-HTML adapters need a live adapter or rescue); "

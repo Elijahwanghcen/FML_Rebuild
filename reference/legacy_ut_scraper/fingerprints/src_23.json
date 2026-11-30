@@ -1,0 +1,283 @@
+{
+  "src_id": "src_23",
+  "url": "https://www.sabinaaustin.com/floor-plans",
+  "final_url": "https://www.sabinaaustin.com/floor-plans",
+  "platforms": {
+    "entrata": 1,
+    "realpage": 1,
+    "rentcafe": 1
+  },
+  "network": [
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/11125818839/?random=1783451749013&cv=11&fst=1783451749013&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6760z89104845755za20gzb9104845755zd9104845755xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&rcb=2&label=FXqbCLKN_pMYENeLmrkp&capi=1&frm=0&tiba=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=747320225.1783451748&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3140,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11125818839/?random=1848447227&cv=11&fst=1783451749013&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6760z89104845755za20gzb9104845755zd9104845755xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&rcb=2&label=FXqbCLKN_pMYENeLmrkp&capi=1&frm=0&tiba=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=747320225.1783451748&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQII_eOxAgjJ47ECCJfUsQIIyduxAgjN5rECCNTmsQIIseGxAgiz4bECCKbdsQIIsN6xAgiA27ECSjBub3QtbmF2aWdhdGlvbi1zb3VyY2UsIG5vdC1ldmVudC1zb3VyY2UsIHRyaWdnZXJaAwoBAWIDCgED&cerd=Cgjbib4tpqe-LQ&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHL7SSuqQt54XDxH3hhAR-8AsgVWe8wQt5w&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQrIqFU6P0LhVJxpf3LPKDwpsJE5LTQiqOPKyHqzrkWPYMZukVfuygRoCouY&pscrd=IhMI1rvov6PBlQMV244AAB33sS26Oh1odHRwczovL3d3dy5zYWJpbmFhdXN0aW4uY29tL0JWQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWl3QXVmWDJ0VHRkdmxGSXV3aVdhVHFNZV9XMjktN",
+      "postData": null
+    },
+    {
+      "url": "https://webchat.omni.cafe/assets/i18n/en.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 13928,
+      "interesting": true,
+      "preview": "{\n  \"FORM\": {\n    \"academicTerm\": \"{{value}}\",\n    \"academicTermError\": \"{{label}} {{error}}\",\n    \"academicYear\": \"{{value}}\",\n    \"academicYearError\": \"{{label}} {{error}}\",\n    \"firstName\": \"{{value}}\",\n    \"firstNameError\": \"{{label}} {{error}}\",\n    \"lastName\": \"{{value}}\",\n    \"lastNameError\": \"{{label}} {{error}}\",\n    \"phoneNumber\": \"{{value}}\",\n    \"phoneNumberError\": \"{{label}} {{error}}\",\n    \"emailAddress\": \"{{value}}\",\n    \"emailAddressError\": \"Must be a valid email address.\",\n    \"preferredRent\": \"{{value}}\",\n    \"preferredRentError\": \"{{label}} {{error}}\",\n    \"preferredLanguage\": \"{{value}}\",\n    \"preferredLanguageError\": \"{{label}} {{error}}\",\n    \"moveinDate\": \"{{value}}\",\n    \"moveinDateError\": \"{{label}} {{error}}\",\n    \"bedrooms\": \"{{value}}\",\n    \"bedroomsError\": \"{{label}} {{error}}\",\n    \"message\": \"{{value}}\",\n    \"messageError\": \"{{label}} {{error}}\",\n    \"smsTelError\": \"Error: {{error}}\",\n    \"optIn\": \"Terms of Use\",\n    \"optInError\": \"{{error}}\",\n    \"requiredError\": \"This is a required field.\",\n    \"PN_ERROR\": \"Must be a valid phone number.\",\n    \"PN_INVALID_REGION\": \"Unserviced country code.\",\n    \"WEBCHAT_SUBMIT\": \"{{value}}\",\n    \"TERMS\": {\n      \"I_ACCEPT\": \"Yes, I'd be happy to receive text messages!\",\n      \"TERMS_OF_USE\": \"Show Details\",\n      \"PRIVACY_POLICY\": \"Privacy Policy\",\n      \"TEXT\": {\n        \"US\": \"By checking the box, you agree to receive marketing text messages via automated technology from {{companyName}}, and its affiliates, ",
+      "postData": null
+    },
+    {
+      "url": "https://webchat.omni.cafe/api/channel/1c9fb3bb-5dc5-11ec-9afd-42010aa8d42b/settings/form",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 59777,
+      "interesting": true,
+      "preview": "{\"enableTermsCheckbox\":false,\"showAdditionalFields\":false,\"bedrooms\":{\"label\":\"Bedrooms\",\"required\":false,\"hide\":false},\"preferredRent\":{\"label\":\"Preferred Rent\",\"required\":false,\"hide\":false},\"preferredLanguage\":{\"label\":\"\",\"required\":false,\"hide\":true},\"moveinDate\":{\"label\":\"Move-In Date\",\"required\":false,\"hide\":false},\"privacyStatement\":\"<h1 class=\\\"entry-title uk-margin-top\\\">PRIVACY POLICY</h1>\\n<div class=\\\"entry-content\\\">\\n<p>This privacy policy (the &ldquo;Privacy Policy&rdquo; or &ldquo;Policy&rdquo;) of CWS Apartment Homes LLC (&ldquo;Company,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) describes our privacy practices regarding personal information we collect, including from persons (&ldquo;you&rdquo; or &ldquo;your&rdquo;) who access our property&rsquo;s RENTCafé Resident Portal website or our related mobile applications that may be available for download (collectively, the &ldquo;Site&rdquo;). To access the Privacy Policy of RENTCafé, please visit: <a href=\\\"https://www.rentcafe.com/apartments/privacypolicy.aspx\\\">https://www.rentcafe.com/apartments/privacypolicy.aspx</a>.</p>\\n\\n<p><strong>PURPOSE.</strong>&nbsp;The purpose of this Privacy Policy is to inform you about the types of personal information we gather about you, including personal information gathered when you visit the Site, and personal information we may receive from third parties or affiliates in addition to that online information, how we may use that information, whether we ",
+      "postData": null
+    },
+    {
+      "url": "https://app.repli360.com/admin/template-render",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 605758,
+      "interesting": true,
+      "preview": "<style type=\"text/css\" class=\"main-css\" media=\"all\">*{margin:0;padding:0;box-sizing:border-box;}\r\n.rrac_loader_container{width:100%;height:100%;position:fixed;z-index:1;background:#fff;opacity:.9;display:none}\r\n.rrac_loader_container .img_section{width:100px;margin:20% auto}\r\n.rrac_loader_container .img_section img{width:100px}\r\n#rrac_apartment_details .modal-dialog{width:90%;transform:translateY(0%)!important}\r\n.rrac_tabSection{background:#fff;padding:30px 0;overflow:initial;width:100%}\r\n.rrac_tabSection .nav.nav-tabs{text-align:center}\r\n.rrac_tabSection .nav.nav-tabs li{float:none;display:inline-block;margin-right:0;outline:none;overflow:hidden}\r\n.rrac_tabSection .nav.nav-tabs li a{color:#fff;border-color:#444!important;margin:0!important;border:none!important;outline:none;font-size:16px;list-style:none;text-decoration:none!important;border-radius:0;padding:12px 26px}\r\n.rrac_tabSection .nav.nav-tabs li.active a{color:#fff;background:#da6761}\r\n.rrac_tabSection .tab-content{float:left;width:100%;border:1px solid #c4c4c4;text-align:left;margin-top:50px}\r\n.rrac_tabSection.rracHighland .tab-content{margin-top:0}\r\n.rrac_tabSection .tab-content .rrac_appt_det{font-size:16px;line-height:21px;color:#555}\r\n.rrac_tabSection .tab-content .rrac_appt_det span{color:#154780}\r\n.rrac_tabSection .tab-content .tab-pane.fade.active.in .col-md-12{width:100%;float:left;display:block;background:#fff;margin:0 0 5px;padding:20px;border-bottom:1px solid #efefef}\r\n.rrac_tabSection .tab-content .appna",
+      "postData": "site_id=1671&action=&ready_script=dom_load&template_type=&source=&property_id=&zpopUp="
+    },
+    {
+      "url": "https://listings-api.peek.us/rest/v2/listings/units",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 5004,
+      "interesting": true,
+      "preview": "{\"status\":\"SUCCESS\",\"message\":\"Listings fetched successfully\",\"data\":{\"result\":[{\"_id\":\"65c13cf21d35591e91460f52\",\"layout_type\":\"0A - AMFI 80% - INCOME RESTRICTIONS APPLY\",\"is_model_unit\":false,\"unit\":\"127\",\"agent_id\":\"65ae8b27bef69396fd933e68\",\"building\":\"65c13cf01a5c775e938aff6b\",\"building_name\":\"\"},{\"_id\":\"65c13d09deed8368ffd09e75\",\"layout_type\":\"0B\",\"is_model_unit\":false,\"unit\":\"447\",\"agent_id\":\"65ae8b27bef69396fd933e68\",\"building\":\"65c13cf01a5c775e938aff6b\",\"building_name\":\"\"},{\"_id\":\"65c13d10dab10fd9da469a75\",\"layout_type\":\"0B - AMFI 135% - INCOME RESTRICTIONS APPLY\",\"is_model_unit\":false,\"unit\":\"540\",\"agent_id\":\"65ae8b27bef69396fd933e68\",\"building\":\"65c13cf01a5c775e938aff6b\",\"building_name\":\"\"},{\"_id\":\"65c13d08deed8368ffd09e05\",\"layout_type\":\"0B - AMFI 150% -  INCOME RESTRICTIONS APPLY\",\"is_model_unit\":false,\"unit\":\"434\",\"agent_id\":\"65ae8b27bef69396fd933e68\",\"building\":\"65c13cf01a5c775e938aff6b\",\"building_name\":\"\"},{\"_id\":\"65c13d06c273f694e178a34a\",\"layout_type\":\"0B - AMFI 80% - INCOME RESTRICTIONS APPLY\",\"is_model_unit\":false,\"unit\":\"416\",\"agent_id\":\"65ae8b27bef69396fd933e68\",\"building\":\"65c13cf01a5c775e938aff6b\",\"building_name\":\"\"},{\"_id\":\"65c13d13dab10fd9da469b85\",\"layout_type\":\"1A\",\"is_model_unit\":false,\"unit\":\"570\",\"agent_id\":\"65ae8b27bef69396fd933e68\",\"building\":\"65c13cf01a5c775e938aff6b\",\"building_name\":\"\"},{\"_id\":\"65c13d1259080b2112624636\",\"layout_type\":\"1B\",\"is_model_unit\":false,\"unit\":\"567\",\"agent_id\":\"65ae8b27bef69396fd933e68\",\"building\":\"65c13cf01a5c775e938",
+      "postData": "{\"units\":[],\"building_ids\":[],\"layout_types\":[\"0B - AMFI 80% - INCOME RESTRICTIONS APPLY\",\"1C\",\"1D\",\"1E\",\"1F\",\"1G\",\"1H\",\"1I\",\"1J\",\"2B\",\"2F\",\"0A - AMFI 80% - INCOME RESTRICTIONS APPLY\",\"0B\",\"0B - AMFI 80% - INCOME RESTRICTIONS APPLY\",\"0B - AMFI 135% - INCOME RESTRICTIONS APPLY\",\"0B - AMFI 150% -  INCOME RESTRICTIONS APPLY\",\"1A\",\"1A - AMFI 150% -  INCOME RESTRICTIONS APPLY\",\"1B\",\"1B - AMFI 150% -  INCOME RESTRICTIONS APPLY\",\"1C\",\"1D\",\"1D - AMFI 150% -  INCOME RESTRICTIONS APPLY\",\"1E\",\"1F\",\"1G\",\"1G"
+    },
+    {
+      "url": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/speculationrules+json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&ae=g&auid=747320225.1783451748&dt=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&en=page_view&dl=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=1307272609.1783451748&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761h2v9175956015za200zd9175956015xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938465~115938468~118395333~119027224&apve=1&apvf=f&apvc=1&tft=1783451748489&tfd=535&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=747320225.1783451748&gtm=45He6761h2v9175956015za200zd9175956015xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&ae=g&auid=747320225.1783451748&dt=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&en=page_view&dl=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=1307272609.1783451748&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6760v9104845755za200zd9104845755xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616986~115938465~115938469~118395334~119027224&apve=1&apvf=f&apvc=0&tft=1783451748582&tfd=628&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/18054857084/?random=1783451748829&cv=11&fst=1783451748829&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761h2v9248142388z89175956015za20gzb9175956015zd9175956015xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118395335~118826210~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&rcb=10&frm=0&tiba=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=747320225.1783451748&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-T43740JLL5&gtm=45je6761h2v9123750025z89175956015za20gzb9175956015zd9175956015&_p=1783451748228&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&are=1&cid=639805308.1783451749&frm=0&pscdl=noapi&rcb=15&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938465~115938469~118395333~119027224~119576881~119576885~119576891~119576895&sid=1783451748&sct=1&seg=0&dl=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&dt=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=837",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&auid=747320225.1783451748&dt=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&en=page_view&dl=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=1307272609.1783451748&navt=n&npa=0&gtm=45be6761h2v9248142388z89175956015za20gzb9175956015zd9175956015xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118395335~118826210~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-18054857084&tid=AW-18054857084&tft=1783451748838&tfd=884&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://leads.multihub.io/beacon",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/html",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-5WFZ32DYHG&gtm=45je6760v9176526776z89104845755za20gzb9104845755zd9104845755&_p=1783451748228&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1549367996&are=1&cid=639805308.1783451749&frm=0&pscdl=noapi&rcb=3&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895~119793973&sid=1783451748&sct=1&seg=0&dl=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&dt=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&en=page_view&_fv=1&_ss=1&tfd=918",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-WFM7T5LM8L&gtm=45je6760v9176526776z89104845755za20gzb9104845755zd9104845755&_p=1783451748228&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=639805308.1783451749&frm=0&pscdl=noapi&rcb=3&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895~119793973&sid=1783451748&sct=1&seg=0&dl=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&dt=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&en=page_view&_fv=1&_ss=1&tfd=923",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11125818839/?random=1783451749018&cv=11&fst=1783451749018&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6760z89104845755za20gzb9104845755zd9104845755xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&rcb=2&frm=0&tiba=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=747320225.1783451748&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&ae=g&auid=747320225.1783451748&dt=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&dl=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=1307272609.1783451748&navt=n&npa=0&_tu=CA&gtm=45be6760z89104845755za20gzb9104845755zd9104845755xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-11125818839&tid=AW-11125818839&tft=1783451749021&tfd=1067&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/performance/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/performance/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://webchat.omni.cafe/api/conversation/context",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11125818839/?random=1848447227&cv=11&fst=1783451749013&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6760z89104845755za20gzb9104845755zd9104845755xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&rcb=2&label=FXqbCLKN_pMYENeLmrkp&capi=1&frm=0&tiba=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=747320225.1783451748&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQII_eOxAgjJ47ECCJfUsQIIyduxAgjN5rECCNTmsQIIseGxAgiz4bECCKbdsQIIsN6xAgiA27ECSjBub3QtbmF2aWdhdGlvbi1zb3VyY2UsIG5vdC1ldmVudC1zb3VyY2UsIHRyaWdnZXJaAwoBAWIDCgED&cerd=Cgjbib4tpqe-LQ&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHL7SSuqQt54XDxH3hhAR-8AsgVWe8wQt5w&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQrIqFU6P0LhVJxpf3LPKDwpsJE5LTQiqOPKyHqzrkWPYMZukVfuygRoCouY&pscrd=IhMI1rvov6PBlQMV244AAB33sS26Oh1odHRwczovL3d3dy5zYWJpbmFhdXN0aW4uY29tL0JWQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWl3QXVmWDJ0VHRkdmxGSXV3aVdhVHFNZV9XMjktNThJeDZVWU5tUl9QU2FSNjFYXzE5cE5TdUl2WWZaYXd6DAgJYggIABAAGAAgAA",
+      "method": "POST",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/1p-conversion/11125818839/?random=1848447227&cv=11&fst=1783451749013&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6760z89104845755za20gzb9104845755zd9104845755xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&rcb=2&label=FXqbCLKN_pMYENeLmrkp&capi=1&frm=0&tiba=Floor%20Plans%20%7C%20Studio%2C%201%2C%202%2C%20%26%203%20Bedroom%20Apartments%20Austin%20TX&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=747320225.1783451748&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQII_eOxAgjJ47ECCJfUsQIIyduxAgjN5rECCNTmsQIIseGxAgiz4bECCKbdsQIIsN6xAgiA27ECSjBub3QtbmF2aWdhdGlvbi1zb3VyY2UsIG5vdC1ldmVudC1zb3VyY2UsIHRyaWdnZXJaAwoBAWIDCgED&cerd=Cgjbib4tpqe-LQ&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQrIqFU6P0LhVJxpf3LPKDwpsJE5LTQiqOPKyHqzrkWPYMZukVfuygRoCouY&pscrd=IhMI1rvov6PBlQMV244AAB33sS26Oh1odHRwczovL3d3dy5zYWJpbmFhdXN0aW4uY29tL0JWQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWl3QXVmWDJ0VHRkdmxGSXV3aVdhVHFNZV9XMjktNThJeDZVWU5tUl9QU2FSNjFYXzE5cE5TdUl2WWZaYXd6DAgJYggIABAAGAAgAA&is_vtc=1&cid=CAQS4QEAEQoqgc-mineI4eIm_TgXGnE7WFvCOVsEV8d1lrrJk4-yb4REEJAGrVb5NujYHm_SYxyGgcjqpCt15H9KdTVfVK5uvApG2m4rVsuS5ZQyf_ccQ65p9Pk9IkfeAjdFt_62La77bbRlZ-yt54tEjt9qFjq_ubadMPaXEVgu2LNl_xDWK_D56mswKV4Rj3uBb0kFBx9yHaqkV_VKV2HC151aV9zT-MS9PuCicr9jgYytP4FZSKEf8CY9gO5QrKrvoD25_k17J_NYCQDD5m5onOYYkyewrIyjegZaZunjLropuFs&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHB1EqGCzsMJ0imYwqsmOnN8hhYB-ibNlEg&random=938654162",
+      "method": "GET",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://my.hy.ly/api/v1/tags/translate?in_page_url=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&hybeacon_cookie_value=Property%20Website&ssid=dda285574aeb0ed34d739342edb832b6&container_id=GTM-KC5GMPR%2C%20GTM-MHM5G8ZB",
+      "method": "POST",
+      "status": 404,
+      "ct": "application/json",
+      "len": 30,
+      "interesting": false
+    },
+    {
+      "url": "https://webchat.omni.cafe/api/channel/1c9fb3bb-5dc5-11ec-9afd-42010aa8d42b/settings/tour",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 130,
+      "interesting": false
+    },
+    {
+      "url": "https://www.woorank.com/en/onpage-assistant/check?url=https%3A%2F%2Fwww.sabinaaustin.com%2Ffloor-plans&projectUrl=www.sabinaaustin.com&pubkey=REDACTED&siteName=b5c8db3d",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 119,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.audioeye.com/v2/report",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.peek.us/web-event",
+      "method": "PUT",
+      "status": 200,
+      "ct": "application/json",
+      "len": 110,
+      "interesting": false
+    },
+    {
+      "url": "https://listings-api.peek.us/rest/v2/listings/units",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 83,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/feature/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://rtc.multiscreensite.com/feature/metrics",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "javascript:;",
+      "text": "Lease Now"
+    },
+    {
+      "href": "https://www.sabinaaustin.com/floor-plans#dm_content",
+      "text": "Skip To Main Content"
+    },
+    {
+      "href": "https://www.sabinaaustin.com/floor-plans",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.sabinaaustin.com/floor-plans#",
+      "text": "Price"
+    }
+  ],
+  "title": "Floor Plans | Studio, 1, 2, & 3 Bedroom Apartments Austin TX",
+  "error": null,
+  "html_len": 876567
+}

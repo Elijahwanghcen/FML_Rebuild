@@ -1,0 +1,257 @@
+{
+  "src_id": "src_18",
+  "url": "https://www.rambleratx.com/floorplans/",
+  "final_url": "https://www.rambleratx.com/floorplans/",
+  "platforms": {
+    "entrata": 2,
+    "cardinal": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://forms.hsforms.com/embed/v3/form/19951732/b896921d-f905-4e54-b290-5510f1b988e4/json?hs_static_app=forms-embed&hs_static_app_version=1.11140&X-HubSpot-Static-App-Info=forms-embed-1.11140",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json;charset=utf-8",
+      "len": 11564,
+      "interesting": true,
+      "preview": "{\"form\":{\"portalId\":19951732,\"guid\":\"b896921d-f905-4e54-b290-5510f1b988e4\",\"cssClass\":\"hs-form stacked\",\"inlineMessage\":\"<p style=\\\"text-align: center;\\\">Thanks for signing up!</p>\",\"redirectUrl\":\"\",\"submitText\":\"Join Now\",\"formFieldGroups\":[{\"fields\":[{\"name\":\"firstname\",\"label\":\"First name\",\"type\":\"string\",\"fieldType\":\"text\",\"description\":\"\",\"groupName\":\"contactinformation\",\"displayOrder\":-1,\"required\":true,\"selectedOptions\":[],\"options\":[],\"validation\":{\"name\":\"\",\"message\":\"\",\"data\":\"\",\"useDefaultBlockList\":false,\"blockedEmailAddresses\":[],\"checkPhoneFormat\":false},\"enabled\":true,\"hidden\":false,\"defaultValue\":\"\",\"isSmartField\":false,\"unselectedLabel\":\"\",\"placeholder\":\"\",\"dependentFieldFilters\":[],\"labelHidden\":false,\"propertyObjectType\":\"CONTACT\",\"metaData\":[],\"objectTypeId\":\"0-1\"},{\"name\":\"lastname\",\"label\":\"Last name\",\"type\":\"string\",\"fieldType\":\"text\",\"description\":\"\",\"groupName\":\"contactinformation\",\"displayOrder\":-1,\"required\":true,\"selectedOptions\":[],\"options\":[],\"validation\":{\"name\":\"\",\"message\":\"\",\"data\":\"\",\"useDefaultBlockList\":false,\"blockedEmailAddresses\":[],\"checkPhoneFormat\":false},\"enabled\":true,\"hidden\":false,\"defaultValue\":\"\",\"isSmartField\":false,\"unselectedLabel\":\"\",\"placeholder\":\"\",\"dependentFieldFilters\":[],\"labelHidden\":false,\"propertyObjectType\":\"CONTACT\",\"metaData\":[],\"objectTypeId\":\"0-1\"}],\"default\":true,\"isSmartGroup\":false,\"richText\":{\"content\":\"\",\"type\":\"TEXT\"},\"isPageBreak\":false},{\"fields\":[{\"name\":\"email\",\"label\":\"Email\",\"type\":\"string\",\"field",
+      "postData": null
+    },
+    {
+      "url": "https://cta-service-cms2.hubspot.com/web-interactives/public/v1/embed/combinedConfigs?portalId=19951732&currentUrl=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json;charset=utf-8",
+      "len": 899,
+      "interesting": true,
+      "preview": "{\"sortedAudienceConfigs\":[{\"containerStyles\":{\"position\":\"CENTER\",\"width\":{\"value\":460,\"units\":\"px\"},\"height\":{\"value\":236.078125,\"units\":\"px\"},\"scaleHeightToFitContent\":true,\"useOverlay\":false},\"containerType\":\"MODAL\",\"iframeSrc\":\"https://lvcollective-19951732.hs-sites.com/hs-web-interactive-19951732-192769733561\",\"hideInteractiveOnSmallScreen\":true,\"webInteractiveId\":444291726751,\"contentModelId\":192769733561,\"audienceId\":null,\"triggers\":{\"showOnPageScroll\":false,\"showOnExitIntent\":true,\"showAfterDelay\":false,\"showAfterInactivity\":false,\"delayInSeconds\":7},\"specificity\":1,\"campaignGuid\":\"f5ed9994-513b-454d-9732-e85ae2ef17cc\",\"displayFrequency\":null,\"isDismissable\":true,\"isHTMLVersionOnly\":false,\"shouldUseJsTracking\":false,\"useSameOriginRedirectTracking\":false,\"shouldCloseOnFormSubmission\":false,\"isActiveAbTest\":false,\"isPersonalizationEnabled\":false}],\"requestedConfigs\":[],\"gates\":[]}",
+      "postData": null
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1562027766&t=pageview&_s=1&dl=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F&ul=en-us&dt=Floor%20Plans%20%7C%20Rambler%20%7C%20West%20Campus%20Student%20Apartments&sr=1440x900&vp=1440x900&_u=IEBAAEABAAAAACAAI~&jid=658063045&gjid=1773439821&cid=723481772.1783451707&tid=306432845&_gid=286122776.1783451707&_r=1&_slc=1&z=1366844355",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1562027766&t=pageview&_s=1&dl=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F&ul=en-us&dt=Floor%20Plans%20%7C%20Rambler%20%7C%20West%20Campus%20Student%20Apartments&sr=1440x900&vp=1440x900&_u=aEDAAEABAAAAACAAI~&jid=1000518570&gjid=2108062777&cid=723481772.1783451707&tid=UA-49919521-92&_gid=286122776.1783451707&_r=1&_slc=1&gtm=45He6760n915BDCJMZDv9227103375za200zd9227103375&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938469~119027224&z=1256229507",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 15,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1562027766&t=pageview&_s=1&dl=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F&ul=en-us&dt=Floor%20Plans%20%7C%20Rambler%20%7C%20West%20Campus%20Student%20Apartments&sr=1440x900&vp=1440x900&_u=aGDAiEABBAAAACAAI~&jid=113871991&gjid=1215649490&cid=723481772.1783451707&tid=UA-194967672-4&_gid=286122776.1783451707&_slc=1&gtm=45He6760n915BDCJMZDv9227103375za200zd9227103375&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938469~119027224&z=589678182",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://stats.g.doubleclick.net/j/collect?t=dc&aip=1&_r=3&v=1&_v=j102&tid=UA-194967672-4&cid=723481772.1783451707&jid=113871991&gjid=1215649490&_gid=286122776.1783451707&_u=aGDAiEABBAAAAGAAI~&z=1927860625",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 1,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1979839993.1783451707&gtm=45He6760v9227103375za200zd9227103375xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&ae=g&auid=1979839993.1783451707&dt=Floor%20Plans%20%7C%20Rambler%20%7C%20West%20Campus%20Student%20Apartments&en=page_view&dl=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=1488903952.1783451707&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6760v9227103375za200zd9227103375xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938469~119027224&apve=1&apvf=f&apvc=1&tft=1783451707312&tfd=821&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/17509972224/?random=1783451707431&cv=11&fst=1783451707431&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6760z89227103375za20gzb9227103375zd9227103375xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~118897920~118897930~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F&rcb=6&frm=0&tiba=Floor%20Plans%20%7C%20Rambler%20%7C%20West%20Campus%20Student%20Apartments&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1979839993.1783451707&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&auid=1979839993.1783451707&dt=Floor%20Plans%20%7C%20Rambler%20%7C%20West%20Campus%20Student%20Apartments&en=page_view&dl=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=1488903952.1783451707&navt=n&npa=0&gtm=45be6760z89227103375za20gzb9227103375zd9227103375xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~118897920~118897930~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-17509972224&tid=AW-17509972224&tft=1783451707442&tfd=951&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://forms.hscollectedforms.net/collected-forms/v1/config/json?portalId=19951732&utk=",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json;charset=utf-8",
+      "len": 134,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DL7QE11TFB&gtm=45je6760v9133854613za20g&_p=1783451706846&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EBAI&are=1&cid=723481772.1783451707&frm=0&ir=1&pscdl=noapi&rcb=5&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118897921~118897931~119027224~119381664~119576881~119576885~119576891~119576895~119773331&dl=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F&dt=Floor%20Plans%20%7C%20Rambler%20%7C%20West%20Campus%20Student%20Apartments&sid=1783451707&sct=1&seg=0&_tu=wAQ&en=page_view&_fv=1&_ss=1&_ee=1&gap.uat=0~115938466~115938469~119027224&tfd=1099",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-TE4X90LYFT&gtm=45je6760h1v9136993271z8860311738za20gzb860311738zd860311738&_p=1783451706846&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&are=1&cid=723481772.1783451707&frm=0&pscdl=noapi&rcb=10&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&sid=1783451707&sct=1&seg=0&dl=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F&dt=Floor%20Plans%20%7C%20Rambler%20%7C%20West%20Campus%20Student%20Apartments&en=page_view&_fv=1&_ss=1&tfd=1128",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-SCM0C4HZ28&gtm=45je6760h1v9100728412z8860311738za20gzb860311738zd860311738&_p=1783451706846&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGAC&are=1&cid=723481772.1783451707&frm=0&ir=1&pscdl=noapi&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616985~115938466~115938468~118395335~119027224~119576881~119576885~119576891~119576895&sid=1783451707&sct=1&seg=0&dl=https%3A%2F%2Fwww.rambleratx.com%2Ffloorplans%2F&dt=Floor%20Plans%20%7C%20Rambler%20%7C%20West%20Campus%20Student%20Apartments&en=page_view&_fv=1&_ss=1&gap.plf=5&tfd=1159",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://mpc-prod-23-s6uit34pua-ue.a.run.app/events?cee=no",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://566433.tctm.co/x.json",
+      "method": "POST",
+      "status": 201,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://566433.tctm.co/x.json",
+      "method": "POST",
+      "status": 201,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.rambleratx.com/floorplans/#inner-content",
+      "text": "Skip to main content"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/",
+      "text": "Reset"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/#",
+      "text": "close"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/sepia",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/122/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/sandstone",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/117/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/santa-fe",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/119/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/desert-lily",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/96/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/prickly-pear",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/112/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/palo-verde",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/110/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/moonstone",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/105/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/sedona",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/120/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/southwestern",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/125/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/arroyo",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/91/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    },
+    {
+      "href": "https://www.rambleratx.com/floorplans/agave",
+      "text": ""
+    },
+    {
+      "href": "https://rambleratx.prospectportal.com/Apartments/module/application_authentication/popup/false/kill_session/1/propertyid/1167724/property_floorplan[id]/89/lease_term_id/21067/lease_start_window_id/58020/space_configuration_id//?__hstc=137644207.586f8d1412d7ff80aa70c5c73d697962.1783451708454.1783451708454.1783451708454.1&__hssc=137644207.1.1783451708454&__hsfp=a2a956b1e2bd79d3988732f7b935b3f7",
+      "text": "APPLY"
+    }
+  ],
+  "title": "Floor Plans | Rambler | West Campus Student Apartments",
+  "error": null,
+  "html_len": 348909
+}

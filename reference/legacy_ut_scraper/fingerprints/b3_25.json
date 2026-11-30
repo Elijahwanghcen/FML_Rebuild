@@ -1,0 +1,469 @@
+{
+  "src_id": "b3_25",
+  "url": "https://villason26.com/floorplans/",
+  "final_url": "https://villason26.com/floorplans/",
+  "platforms": {
+    "entrata": 1,
+    "knock": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://static.matterport.com/geoip/",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 204,
+      "interesting": true,
+      "preview": "{\"ip\":\"73.136.107.183\",\"country_code\":\"US\",\"country_name\":\"united states\",\"region\":\"TX\",\"city\":\"houston\",\"locality\":\"Houston\",\"continent\":\"NA\",\"timezone\":\"America/Chicago\",\"colo\":\"IAH\",\"metro_code\":\"618\"}",
+      "postData": null
+    },
+    {
+      "url": "https://my.matterport.com/api/v2/users/current",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4946,
+      "interesting": true,
+      "preview": "{\"flags\":[\"android_capture/axis-1.3.0\",\"android_capture/use_insta360_sdk-2.65.0\",\"ios_capture/export_jobs-4.2.0\",\"ios_capture/motor_mount-4.7.0\",\"discover/zaya\",\"android_capture/hide_skip-1.3.0\",\"cloud_ui/workshop_3_ga\",\"workshop/blur_suggestions\",\"cloud_ui/features/measurements\",\"ingest/distributed_pipeline\",\"cloud_ui/space_classifications\",\"workshop/tools/360_management\",\"android_capture/upload_folder-2.73.0\",\"android_capture/zaya_scanning-1.6.0\",\"pacioli/gsv_billing\",\"workshop/tools/start_location\",\"workshop/features/meta_link\",\"workshop_webgl\",\"android_capture/address_upload_checklist-2.81.0\",\"android_capture/detect_floors-2.23.0\",\"workshop/features/autotours-feedback\",\"cloud_ui/showcase_3_transition\",\"workshop/features/panels\",\"workshop/blur_pipeline\",\"ws_360snapshots\",\"cloud_ui/filter_panel\",\"policy/manual_blur\",\"ios_capture/3D_minimap_field_tags-5.43.0\",\"ws_zooming\",\"android_capture/3D_minimap_walkthrough-2.56.0\",\"labels\",\"android_capture/import_360-1.2.0\",\"vrworkshop\",\"ios_capture/import_jobs-4.2.0\",\"showcase/features/model-rating-dialog\",\"workshop/features/meshtrim\",\"workshop/features/roomnav-3.1.44.19\",\"cloud_ui/react_photos\",\"ios_capture/spc_beta_tag-4.3.0\",\"show360views\",\"showcase/dollhouse-peekaboo\",\"android_capture/zuma-2.9.0\",\"android_capture/3D_minimap_floorplan-2.56.0\",\"cloud_ui/use_zuma_space_flex_details\",\"showcase/features/sc2pandirection\",\"policy/verisk\",\"cloud_ui/react_developer\",\"cloud_ui/homeaway\",\"ios_capture/mcp_refactor-5.7.0\",\"android_capture/3D_mi",
+      "postData": null
+    },
+    {
+      "url": "https://static.matterport.com/showcase/26.7.1_webgl-945-g209097e2a8/locale/strings.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71714,
+      "interesting": true,
+      "preview": "{\"ACCORDIONS\":{\"COLLAPSE\":\"Collapse\",\"EXPAND\":\"Expand\"},\"ALT_MATTERPORT_LOGO\":\"Matterport logo.\",\"ALT_HOMES_LOGO\":\"Homes.com logo.\",\"ALT_APARTMENTS_LOGO\":\"Apartments.com logo.\",\"ALT_LOOPNET_LOGO\":\"LoopNet logo.\",\"CLOSE\":\"Close\",\"CLOSE_HIGHLIGHTS\":\"Close\",\"COLORS\":{\"CANARY\":\"Canary\",\"CERULEAN\":\"Cerulean\",\"COBALT\":\"Cobalt\",\"EMERALD\":\"Emerald\",\"FOG\":\"Fog\",\"FOREST\":\"Forest\",\"IRON\":\"Iron\",\"LIME\":\"Lime\",\"MAGENTA\":\"Magenta\",\"MINT\":\"Mint\",\"OCEAN\":\"Ocean\",\"PINK\":\"Pink\",\"PLUM\":\"Plum\",\"PURPLE\":\"Purple\",\"SIERRA\":\"Sierra\",\"SUNFLOWER\":\"Sunflower\",\"SUNSET\":\"Sunset\",\"TANGERINE\":\"Tangerine\",\"TEAL\":\"Teal\"},\"COPY\":\"Copy\",\"COPY_LINK\":\"Copy Link\",\"COPY_URL\":\"Copy URL\",\"CTA_EXPLORE_SPACE\":\"Explore this space on your own\",\"CTA_RESTART_TOUR\":\"Restart Tour\",\"CTA_SHARE\":\"Share\",\"CTA_TOUR_COMPLETE\":\"Tour complete\",\"DEFURN_BULLET1\":\"All tags, notes, and other annotations will be preserved.\",\"DEFURN_BULLET2\":\"Works best on living spaces, like homes and apartments.\",\"DEFURN_BULLET3\":\"Choose to show both versions of the space or just the original in Settings.\",\"DEFURN_BULLET4\":\"Defurnishing may take up to several hours to complete.\",\"DEFURN_COMPLETE_TEXT1\":\"Click the \",\"DEFURN_COMPLETE_TEXT2\":\" icon in the bottom left to switch between the original and defurnished versions of the space.\",\"DEFURN_COMPLETE_TITLE\":\"Your space has been defurnished.\",\"DEFURN_CONTACT_SUPPORT\":\"Reach out to support.\",\"DEFURN_ERR_CONTACT\":\"Reach out to our support team to unlock more.\",\"DEFURN_ERR_PERMS\":\"You do not have permissio",
+      "postData": null
+    },
+    {
+      "url": "https://my.matterport.com/api/v1/plugins?manifest=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 7695,
+      "interesting": true,
+      "preview": "[{\"name\":\"compass\",\"currentVersion\":\"1.0.14-1\",\"sesStrict\":false,\"versions\":{\"1.0.14-1\":{\"requiredPolicies\":[\"spaces.sdk.qa\"]},\"1.0.14\":{\"requiredPolicies\":[]},\"1.0.13\":{\"requiredPolicies\":[]},\"1.0.12\":{\"requiredPolicies\":[]},\"1.0.11\":{\"requiredPolicies\":[]},\"1.0.10\":{\"requiredPolicies\":[]},\"1.0.9\":{\"requiredPolicies\":[]},\"1.0.8\":{\"requiredPolicies\":[]},\"1.0.7\":{\"requiredPolicies\":[]},\"1.0.6\":{\"requiredPolicies\":[]},\"1.0.5\":{\"requiredPolicies\":[]},\"1.0.4\":{\"requiredPolicies\":[]},\"1.0.3\":{\"requiredPolicies\":[]},\"1.0.2\":{\"requiredPolicies\":[]},\"1.0.1\":{\"requiredPolicies\":[]},\"1.0.0\":{\"requiredPolicies\":[]}},\"id\":\"nbz19u9n2hyxyb22aw2cskbua\"},{\"name\":\"minimap\",\"currentVersion\":\"1.0.19\",\"sesStrict\":false,\"versions\":{\"1.0.19\":{\"requiredPolicies\":[]},\"1.0.18\":{\"requiredPolicies\":[]},\"1.0.17\":{\"requiredPolicies\":[]},\"1.0.16\":{\"requiredPolicies\":[]},\"1.0.15\":{\"requiredPolicies\":[]},\"1.0.14\":{\"requiredPolicies\":[]},\"1.0.13\":{\"requiredPolicies\":[]},\"1.0.12\":{\"requiredPolicies\":[]},\"1.0.11\":{\"requiredPolicies\":[]},\"1.0.10\":{\"requiredPolicies\":[]},\"1.0.9\":{\"requiredPolicies\":[]},\"1.0.8\":{\"requiredPolicies\":[]},\"1.0.7\":{\"requiredPolicies\":[]},\"1.0.6\":{\"requiredPolicies\":[]},\"1.0.5\":{\"requiredPolicies\":[]},\"1.0.4\":{\"requiredPolicies\":[]},\"1.0.3\":{\"requiredPolicies\":[]},\"1.0.2\":{\"requiredPolicies\":[]},\"1.0.1\":{\"requiredPolicies\":[]},\"1.0.0\":{\"requiredPolicies\":[]}},\"id\":\"7i4y1gz0p32dekydnz2fdq0xa\"},{\"name\":\"roomplan-minimap\",\"currentVersion\":\"1.0.8\",\"sesStrict\":false,\"fetchLevel\":2,\"versions",
+      "postData": null
+    },
+    {
+      "url": "https://static.matterport.com/showcase-sdk/plugins/published/compass/1.0.14/plugin.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1303,
+      "interesting": true,
+      "preview": "{\n  \"config\":   {\n    \"north\":     {\n      \"description\": \"Face \\\"north\\\" in the 3D view and click \\\"Set North.\\\"\",\n      \"type\": \"number\",\n      \"maximum\": 360,\n      \"minimum\": 0,\n      \"default\": 0,\n      \"title\": \"rotation (degrees)\",\n      \"ui:buttonOperation\": \"Camera.getPose\",\n      \"ui:buttonText\": \"Set North\"\n    },\n    \"size\":     {\n      \"description\": \"What size should the compass be?\",\n      \"type\": \"number\",\n      \"ui:widget\": \"slider\",\n      \"maximum\": 4,\n      \"minimum\": 0\n    },\n    \"style\":     {\n      \"description\": \"How should the compass arrow look?\",\n      \"type\": \"string\",\n      \"enum\":       [\n        \"analog\",\n        \"arrow\",\n        \"minimal\"\n      ]\n    },\n    \"disableInTours\":     {\n      \"description\": \"Disable compass when playing highlight reel?\",\n      \"type\": \"boolean\",\n      \"title\": \"Disable in tours\"\n    },\n    \"position\":     {\n      \"description\": \"Where should the compass be positioned?\",\n      \"type\": \"string\",\n      \"default\": \"top-left\",\n      \"enum\":       [\n        \"top-right\",\n        \"bottom-right\",\n        \"bottom-left\",\n        \"top-left\"\n      ]\n    }\n  },\n  \"description\": \"Shows a customizable gauge indicating which direction is north relative to the current viewport.\",\n  \"options\":   {\n    \"mlsEnabled\": true,\n    \"icon\": true\n  }\n}",
+      "postData": null
+    },
+    {
+      "url": "https://static.matterport.com/showcase-sdk/plugins/published/roomplan-minimap/1.0.8/plugin.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2205,
+      "interesting": true,
+      "preview": "{\n  \"config\":   {\n    \"theme\":     {\n      \"title\": \"Theme\",\n      \"description\": \"Select a color theme\",\n      \"type\": \"string\",\n      \"default\": \"dark\",\n      \"enum\":       [\n        \"dark\",\n        \"glass\",\n        \"blueprint\",\n        \"transparent\"\n      ]\n    },\n    \"coloredRooms\":     {\n      \"title\": \"Colored Rooms\",\n      \"description\": \"Display rooms with categorized colors\",\n      \"type\": \"boolean\"\n    },\n    \"position\":     {\n      \"title\": \"Screen Position\",\n      \"description\": \"Select minimap position\",\n      \"type\": \"string\",\n      \"default\": \"top-right\",\n      \"enum\":       [\n        \"top-right\",\n        \"bottom-right\",\n        \"top-left\",\n        \"bottom-left\"\n      ]\n    },\n    \"locationMarker\":     {\n      \"title\": \"Location Marker\",\n      \"description\": \"Choose current location icon\",\n      \"type\": \"string\",\n      \"default\": \"chevron\",\n      \"enum\":       [\n        \"chevron\",\n        \"classic\"\n      ]\n    },\n    \"size\":     {\n      \"title\": \"Width\",\n      \"description\": \"Maximum map size\",\n      \"type\": \"integer\",\n      \"ui:widget\": \"rcSlider\",\n      \"ui:units\": \"px\",\n      \"maximum\": 600,\n      \"minimum\": 300,\n      \"default\": 450,\n      \"multipleOf\": 10\n    },\n    \"navigationMode\":     {\n      \"description\": \"Focus on current position, ideal for larger spaces.\",\n      \"title\": \"Enable Navigation Mode - Center map on current position\",\n      \"type\": \"boolean\"\n    },\n    \"zoom\":     {\n      \"title\": \"Navigation Mode Zoom\",\n      \"description\": \"Zoom for Na",
+      "postData": null
+    },
+    {
+      "url": "https://static.matterport.com/showcase-sdk/plugins/published/minimap/1.0.19/plugin.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1535,
+      "interesting": true,
+      "preview": "{\n  \"config\":   {\n    \"north\":     {\n      \"description\": \"Face \\\"north\\\" in the 3D view and click \\\"Set North.\\\"\",\n      \"type\": \"number\",\n      \"maximum\": 360,\n      \"minimum\": 0,\n      \"default\": 0,\n      \"title\": \"rotation (degrees)\",\n      \"ui:buttonOperation\": \"Camera.getPose\",\n      \"ui:buttonText\": \"Set North\"\n    },\n    \"size\":     {\n      \"description\": \"How big is the map?\",\n      \"type\": \"integer\",\n      \"ui:widget\": \"slider\",\n      \"maximum\": 4,\n      \"minimum\": 0,\n      \"default\": 2\n    },\n    \"display\":     {\n      \"description\": \"How should the map appear superimposed?\",\n      \"type\": \"string\",\n      \"default\": \"circle\",\n      \"enum\":       [\n        \"square\",\n        \"circle\",\n        \"no-background\"\n      ]\n    },\n    \"position\":     {\n      \"description\": \"Where should the map be positioned?\",\n      \"type\": \"string\",\n      \"default\": \"top-right\",\n      \"enum\":       [\n        \"top-right\",\n        \"bottom-right\",\n        \"top-left\",\n        \"bottom-left\"\n      ]\n    },\n    \"zoom\":     {\n      \"description\": \"How zoomed in is the map?\",\n      \"type\": \"integer\",\n      \"ui:widget\": \"slider\",\n      \"maximum\": 4,\n      \"default\": 2,\n      \"minimum\": 0\n    },\n    \"disableInTours\":     {\n      \"description\": \"Disable minimap when playing highlight reel?\",\n      \"title\": \"Disable in tours\",\n      \"type\": \"boolean\"\n    }\n  },\n  \"description\": \"Provides a customizable display showing where the current view is located in the larger space.\",\n  \"options\":   {\n    \"mlsEna",
+      "postData": null
+    },
+    {
+      "url": "https://static.matterport.com/showcase-sdk/plugins/published/color-grade/0.9.3-beta.5/plugin.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2336,
+      "interesting": true,
+      "preview": "{\n  \"config\":   {\n    \"exposure\":     {\n      \"title\": \"Exposure\",\n      \"type\": \"number\",\n      \"ui:widget\": \"rcSlider\",\n      \"ui:slider\":       {\n        \"showLiveValue\": \"label\",\n        \"marks\": false\n      },\n      \"ui:icon\": \"cg-exposure\",\n      \"maximum\": 2,\n      \"minimum\": -2,\n      \"multipleOf\": 0.01,\n      \"default\": 0\n    },\n    \"contrast\":     {\n      \"title\": \"Contrast\",\n      \"type\": \"integer\",\n      \"ui:widget\": \"rcSlider\",\n      \"ui:slider\":       {\n        \"showLiveValue\": \"label\",\n        \"marks\": false\n      },\n      \"ui:icon\": \"cg-contrast\",\n      \"ui:units\": \"%\",\n      \"maximum\": 150,\n      \"minimum\": 50,\n      \"multipleOf\": 1,\n      \"default\": 100\n    },\n    \"highlights\":     {\n      \"title\": \"Highlights\",\n      \"type\": \"integer\",\n      \"ui:widget\": \"rcSlider\",\n      \"ui:slider\":       {\n        \"showLiveValue\": \"label\",\n        \"marks\": false\n      },\n      \"ui:icon\": \"cg-highlights\",\n      \"maximum\": 100,\n      \"minimum\": -100,\n      \"multipleOf\": 1,\n      \"default\": 0\n    },\n    \"shadows\":     {\n      \"title\": \"Shadows\",\n      \"type\": \"integer\",\n      \"ui:widget\": \"rcSlider\",\n      \"ui:slider\":       {\n        \"showLiveValue\": \"label\",\n        \"marks\": false\n      },\n      \"ui:icon\": \"cg-shadows\",\n      \"maximum\": 100,\n      \"minimum\": -100,\n      \"multipleOf\": 1,\n      \"default\": 0\n    },\n    \"temperature\":     {\n      \"title\": \"Temperature\",\n      \"type\": \"integer\",\n      \"ui:widget\": \"rcSlider\",\n      \"ui:slider\":       {\n        \"showLiveValue\":",
+      "postData": null
+    },
+    {
+      "url": "https://my.matterport.com/api/mp/models/graph?operationName=GetSnapshots&variables=%7B%22modelId%22%3A%22ANAVEUfTJMF%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%226cc214b557ce3a722b973e119b784c245cae184fc099db44c17ccf3704aeeea2%22%7D%7D",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 40615,
+      "interesting": true,
+      "preview": "{\n  \"data\" : {\n    \"model\" : {\n      \"id\" : \"ANAVEUfTJMF\",\n      \"rootModelId\" : \"ANAVEUfTJMF\",\n      \"assets\" : {\n        \"photos\" : [ {\n          \"id\" : \"pi9JseX9NZi\",\n          \"label\" : \"Dollhouse View\",\n          \"classification\" : \"Dollhouse View\",\n          \"category\" : \"snapshot\",\n          \"model\" : {\n            \"id\" : \"ANAVEUfTJMF\",\n            \"rootModelId\" : \"ANAVEUfTJMF\"\n          },\n          \"height\" : 4320,\n          \"width\" : 7680,\n          \"created\" : \"2019-09-06T02:13:00Z\",\n          \"modified\" : \"2019-09-06T02:13:01Z\",\n          \"status\" : \"available\",\n          \"filename\" : \"Dollhouse-View.jpg\",\n          \"format\" : \"image\",\n          \"url\" : \"https://cdn-2.matterport.com/apifs/models/ANAVEUfTJMF/images/pi9JseX9NZi/pi9JseX9NZi-Dollhouse_View.jpg?t=2-ad73d023ab1c10267317aafe7abb92e9f6d66cdd-1783486869-1\",\n          \"downloadUrl\" : \"https://cdn-2.matterport.com/apifs/models/ANAVEUfTJMF/images/pi9JseX9NZi/pi9JseX9NZi-Dollhouse_View.jpg?t=2-ad73d023ab1c10267317aafe7abb92e9f6d66cdd-1783486869-1&download=Dollhouse-View.jpg\",\n          \"resolutions\" : [ \"icon\", \"thumbnail\", \"preview\", \"web\", \"presentation\", \"original\" ],\n          \"type\" : \"photo2D\",\n          \"origin\" : \"vision\",\n          \"validUntil\" : \"2026-07-08T05:01:09Z\",\n          \"thumbnailUrl\" : \"https://cdn-2.matterport.com/apifs/models/ANAVEUfTJMF/images/pi9JseX9NZi/pi9JseX9NZi-Dollhouse_View.jpg?t=2-ad73d023ab1c10267317aafe7abb92e9f6d66cdd-1783486869-1&width=200&height=140&fit=crop&disable=upscale",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/community/a922e1b9f11ea20a",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 18806,
+      "interesting": true,
+      "preview": "{\"property\": {\"assigned_manager_id\": null, \"created_time\": \"2019-12-10T22:48:05.597152+00:00\", \"data\": {\"affordableHousing\": {}, \"amenities\": {\"additional\": [{\"available\": true, \"name\": \"Hardwood floor\"}, {\"available\": false, \"name\": \"Tile floor\"}, {\"available\": true, \"name\": \"Granite countertop\"}, {\"available\": false, \"name\": \"Fireplace\"}, {\"available\": false, \"name\": \"Vaulted ceiling\"}, {\"available\": false, \"name\": \"Jacuzzi\"}, {\"available\": false, \"name\": \"Sauna\"}, {\"available\": false, \"name\": \"Hot tub / Spa\"}, {\"available\": false, \"name\": \"Skylights\"}, {\"available\": false, \"name\": \"Non-Smoking Property\"}], \"exterior\": [{\"available\": true, \"name\": \"Private pool\"}, {\"available\": true, \"name\": \"Balcony/patio\"}, {\"available\": false, \"name\": \"Deck\"}, {\"available\": false, \"name\": \"Yard\"}, {\"available\": false, \"name\": \"Yard-Fenced\"}, {\"available\": false, \"name\": \"Pond\"}, {\"available\": false, \"name\": \"Lake\"}, {\"available\": false, \"name\": \"Porch\"}, {\"available\": false, \"name\": \"Garden\"}, {\"available\": false, \"name\": \"Sprinkler system\"}, {\"available\": false, \"name\": \"Greenhouse\"}], \"heatingAndCooling\": [{\"available\": false, \"name\": \"Heat: forced air\"}, {\"available\": true, \"name\": \"Central AC\"}, {\"available\": true, \"name\": \"Air conditioning\"}, {\"available\": true, \"name\": \"Ceiling fans\"}, {\"available\": false, \"name\": \"Double pane / Storm windows\"}], \"recreation\": [{\"available\": false, \"name\": \"Shared pool\"}, {\"available\": true, \"name\": \"Fitness center\"}, {\"available\": false, \"name\": \"",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/community/a922e1b9f11ea20a",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 18806,
+      "interesting": true,
+      "preview": "{\"property\": {\"assigned_manager_id\": null, \"created_time\": \"2019-12-10T22:48:05.597152+00:00\", \"data\": {\"affordableHousing\": {}, \"amenities\": {\"additional\": [{\"available\": true, \"name\": \"Hardwood floor\"}, {\"available\": false, \"name\": \"Tile floor\"}, {\"available\": true, \"name\": \"Granite countertop\"}, {\"available\": false, \"name\": \"Fireplace\"}, {\"available\": false, \"name\": \"Vaulted ceiling\"}, {\"available\": false, \"name\": \"Jacuzzi\"}, {\"available\": false, \"name\": \"Sauna\"}, {\"available\": false, \"name\": \"Hot tub / Spa\"}, {\"available\": false, \"name\": \"Skylights\"}, {\"available\": false, \"name\": \"Non-Smoking Property\"}], \"exterior\": [{\"available\": true, \"name\": \"Private pool\"}, {\"available\": true, \"name\": \"Balcony/patio\"}, {\"available\": false, \"name\": \"Deck\"}, {\"available\": false, \"name\": \"Yard\"}, {\"available\": false, \"name\": \"Yard-Fenced\"}, {\"available\": false, \"name\": \"Pond\"}, {\"available\": false, \"name\": \"Lake\"}, {\"available\": false, \"name\": \"Porch\"}, {\"available\": false, \"name\": \"Garden\"}, {\"available\": false, \"name\": \"Sprinkler system\"}, {\"available\": false, \"name\": \"Greenhouse\"}], \"heatingAndCooling\": [{\"available\": false, \"name\": \"Heat: forced air\"}, {\"available\": true, \"name\": \"Central AC\"}, {\"available\": true, \"name\": \"Air conditioning\"}, {\"available\": true, \"name\": \"Ceiling fans\"}, {\"available\": false, \"name\": \"Double pane / Storm windows\"}], \"recreation\": [{\"available\": false, \"name\": \"Shared pool\"}, {\"available\": true, \"name\": \"Fitness center\"}, {\"available\": false, \"name\": \"",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/profile?code=w&domain=&refresh=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 461,
+      "interesting": true,
+      "preview": "{\"profile\": {\"id\": 1197831289, \"token\": \"155bc6d6-7fd6-4e01-825f-6fb95ec30624\", \"property\": \"2007319\", \"application\": \"a7873cb8\", \"type\": \"prospect\", \"type_id\": null, \"renter_id\": null, \"stream_id\": null, \"knock_access_token\": null, \"knock_prospect_id\": null, \"entered_name\": null, \"first_name\": null, \"last_name\": null, \"email\": null, \"phone\": null, \"target_move_date\": null, \"is_texted\": false, \"is_takeover\": false, \"takeover_time\": null, \"meta_data\": null}}",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/2007319/phone-relays",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 901,
+      "interesting": true,
+      "preview": "{\"phone_relays\": [{\"id\": 65833, \"number\": \"+15127684845\", \"source\": {\"code\": \"w\", \"created_time\": null, \"default_attribute\": \"Organic Direct\", \"default_parent_source_id\": null, \"domain\": null, \"id\": 92, \"is_default\": true, \"is_deleted\": null, \"modified_time\": \"2020-10-27T17:05:26.866884+00:00\", \"name\": \"Property Website\", \"source_lookup\": \"property_website\"}, \"templates\": {\"greeting_url\": \"https://stage-relay-template-recordings.s3.amazonaws.com/eae18722769adb11.mp3\", \"greeting_url_applicant\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-prerecorded-voice-templates/applicant-greeting.wav\", \"greeting_url_resident\": \"https://stage-relay-template-recordings.s3.amazonaws.com/f009adb11eae4d47.mp3\", \"greeting_url_sms_opted_in\": \"https://prod-relay-template-recordings.s3.amazonaws.com/knock-prerecorded-voice-templates/default-greeting-sms-opted-in.wav\"}, \"templates_id\": null}]}",
+      "postData": null
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/event",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 378,
+      "interesting": true,
+      "preview": "{\"event\": {\"id\": -331825970, \"utm_source\": null, \"url\": \"https://villason26.com/floorplans/\", \"profile_id\": 1197831289, \"name\": \"Page Viewed\", \"referrer\": \"\", \"description\": \"User viewed website\", \"metadata\": {\"browser\": {\"name\": \"Chrome\", \"version\": \"126.0.0.0\"}, \"os\": {\"name\": \"Mac OS\", \"version\": \"10.15.7\"}, \"device\": {\"type\": null, \"vendor\": null, \"model\": \"Macintosh\"}}}}",
+      "postData": "{\"marketing_source\":\"w\",\"referrer\":\"\",\"url\":\"https://villason26.com/floorplans/\",\"event_name\":\"Page Viewed\",\"event_description\":\"User viewed website\",\"metadata\":{\"browser\":{\"name\":\"Chrome\",\"version\":\"126.0.0.0\"},\"os\":{\"name\":\"Mac OS\",\"version\":\"10.15.7\"},\"device\":{\"type\":null,\"vendor\":null,\"model\":\"Macintosh\"}}}"
+    },
+    {
+      "url": "https://doorway-api.knockrentals.com/v1/property/2007319",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 18760,
+      "interesting": true,
+      "preview": "{\"property\": {\"assigned_manager_id\": null, \"created_time\": \"2019-12-10T22:48:05.597152+00:00\", \"data\": {\"affordableHousing\": {}, \"amenities\": {\"additional\": [{\"available\": true, \"name\": \"Hardwood floor\"}, {\"available\": false, \"name\": \"Tile floor\"}, {\"available\": true, \"name\": \"Granite countertop\"}, {\"available\": false, \"name\": \"Fireplace\"}, {\"available\": false, \"name\": \"Vaulted ceiling\"}, {\"available\": false, \"name\": \"Jacuzzi\"}, {\"available\": false, \"name\": \"Sauna\"}, {\"available\": false, \"name\": \"Hot tub / Spa\"}, {\"available\": false, \"name\": \"Skylights\"}, {\"available\": false, \"name\": \"Non-Smoking Property\"}], \"exterior\": [{\"available\": true, \"name\": \"Private pool\"}, {\"available\": true, \"name\": \"Balcony/patio\"}, {\"available\": false, \"name\": \"Deck\"}, {\"available\": false, \"name\": \"Yard\"}, {\"available\": false, \"name\": \"Yard-Fenced\"}, {\"available\": false, \"name\": \"Pond\"}, {\"available\": false, \"name\": \"Lake\"}, {\"available\": false, \"name\": \"Porch\"}, {\"available\": false, \"name\": \"Garden\"}, {\"available\": false, \"name\": \"Sprinkler system\"}, {\"available\": false, \"name\": \"Greenhouse\"}], \"heatingAndCooling\": [{\"available\": false, \"name\": \"Heat: forced air\"}, {\"available\": true, \"name\": \"Central AC\"}, {\"available\": true, \"name\": \"Air conditioning\"}, {\"available\": true, \"name\": \"Ceiling fans\"}, {\"available\": false, \"name\": \"Double pane / Storm windows\"}], \"recreation\": [{\"available\": false, \"name\": \"Shared pool\"}, {\"available\": true, \"name\": \"Fitness center\"}, {\"available\": false, \"name\": \"",
+      "postData": null
+    },
+    {
+      "url": "https://app.launchdarkly.com/sdk/evalx/6529b3ffc8369f12849cb883/contexts/eyJrZXkiOiJsZWFzaW5nLXRlYW0tNjI3NCIsInByb3BlcnR5IjoyMDA3MzE5LCJraW5kIjoidXNlciJ9",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 34676,
+      "interesting": true,
+      "preview": "{\"Admin_AI_agents\":{\"flagVersion\":5,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"Renter_AI_Test_Temp\":{\"flagVersion\":7,\"trackEvents\":false,\"value\":{\"properties\":[\"ALL PROPERTIES\"]},\"variation\":0,\"version\":1155},\"accordion-guestcard\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"active-building-resident-receive-messages\":{\"flagVersion\":7,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"activity-report-ana\":{\"flagVersion\":5,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-a2p-campaign-registration-removal\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-access-page-enhancement\":{\"flagVersion\":8,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-affordable-leasing\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-ai-email-trigger\":{\"flagVersion\":5,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1155},\"admin-ai-templates\":{\"flagVersion\":2,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1155},\"admin-assigned-manager\":{\"flagVersion\":4,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1155},\"admin-batch-source-cost\":{\"flagVersion\":2,\"trackEvents\":false,\"value\":false,\"variation\":1,\"version\":1155},\"admin-books-mapping\":{\"flagVersion\":3,\"trackEvents\":false,\"value\":true,\"variation\":0,\"version\":1155},\"admin-brand-content-enhancements\":{\"flagVersion\":5,\"trackEvents\":false,\"value",
+      "postData": null
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1352244025&t=pageview&_s=1&dl=https%3A%2F%2Fvillason26.com%2Ffloorplans%2F&ul=en-us&dt=Floor%20Plans%20%7C%20Villas%20on%2026th%20%7C%20Student%20Apartments%20in%20Austin&sr=1440x900&vp=1440x900&_u=YEDAAUABAAAAACAAI~&jid=989745145&gjid=1486434487&cid=1611320527.1783482368&tid=UA-87019929-45&_gid=765848086.1783482368&_r=1&_slc=1&gtm=45He6761n81NWVZX7Nv854762639za200zd854762639&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938465~115938469~118826209~119027224~119787195&z=831996251",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 15,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=62299005.1783482368&gtm=45He6761v854762639za200zd854762639xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SY2G528JDP&gtm=45je6761v9135676479za20g&_p=1783482367450&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAIAAAC&are=1&cid=1611320527.1783482368&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~119027224~119381663~119576881~119576885~119576891~119576895~119787195&sid=1783482367&sct=1&seg=0&dl=https%3A%2F%2Fvillason26.com%2Ffloorplans%2F&dt=Floor%20Plans%20%7C%20Villas%20on%2026th%20%7C%20Student%20Apartments%20in%20Austin&_tu=CA&en=page_view&_fv=1&_ss=1&tfd=952",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&ae=g&auid=62299005.1783482368&dt=Floor%20Plans%20%7C%20Villas%20on%2026th%20%7C%20Student%20Apartments%20in%20Austin&en=page_view&dl=https%3A%2F%2Fvillason26.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=129880925.1783482368&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v854762639za200zd854762639xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938465~115938469~118826209~119027224~119787195&apve=1&apvf=f&apvc=1&tft=1783482367891&tfd=853&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/10810128596/wcm?cc=ZZ&dn=512474280912600&cl=tFepCLiH8Z4ZENTx1aIo&dma=0&npa=0&ct_eid=2",
+      "method": "GET",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-HM0V7Q3EZL&gtm=45je6761h1v9129323473za20g&_p=1783482367450&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EBAI&are=1&cid=1611320527.1783482368&frm=0&ir=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895~119787195&dl=https%3A%2F%2Fvillason26.com%2Ffloorplans%2F&dt=Floor%20Plans%20%7C%20Villas%20on%2026th%20%7C%20Student%20Apartments%20in%20Austin&sid=1783482368&sct=1&seg=0&_tu=yAQ&en=page_view&_fv=1&_ss=1&_ee=1&gap.uat=0~115938465~115938469~118826209~119027224~119787195&tfd=1055",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-NDXNX391W0&gtm=45je6761v9102600952z8854762639za20gzb854762639zd854762639&_p=1783482367450&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACAC&are=1&cid=1611320527.1783482368&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=15&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118395334~118826210~119027224~119576881~119576885~119576891~119576895~119787195&sid=1783482368&sct=1&seg=0&dl=https%3A%2F%2Fvillason26.com%2Ffloorplans%2F&dt=Floor%20Plans%20%7C%20Villas%20on%2026th%20%7C%20Student%20Apartments%20in%20Austin&en=page_view&_fv=1&_ss=1&tfd=1003",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/10810128596/?random=1783482368674&cv=11&fst=1783482368674&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761h1v9212199640z8854762639za20gzb854762639zd854762639xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fvillason26.com%2Ffloorplans%2F&rcb=10&frm=0&tiba=Floor%20Plans%20%7C%20Villas%20on%2026th%20%7C%20Student%20Apartments%20in%20Austin&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=62299005.1783482368&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/10810128596/?random=1783482368669&cv=11&fst=1783482368669&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761h1v9212199640z8854762639za20gzb854762639zd854762639xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895~119787195&u_w=1440&u_h=900&url=https%3A%2F%2Fvillason26.com%2Ffloorplans%2F&rcb=10&frm=0&tiba=Floor%20Plans%20%7C%20Villas%20on%2026th%20%7C%20Student%20Apartments%20in%20Austin&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=62299005.1783482368&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.userway.org/api/v1/tunings/hI0A2Z40tM",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 583,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/attribution/wcm?cc=ZZ&dn=512474280912600&cl=tFepCLiH8Z4ZENTx1aIo&dma=0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 80,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&ae=g&auid=62299005.1783482368&dt=Floor%20Plans%20%7C%20Villas%20on%2026th%20%7C%20Student%20Apartments%20in%20Austin&dl=https%3A%2F%2Fvillason26.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=129880925.1783482368&navt=n&npa=0&_tu=CA&gtm=45be6761h1v9212199640z8854762639za20gzb854762639zd854762639xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895~119787195&apve=1&apvf=f&apvc=0&tids=AW-10810128596&tid=AW-10810128596&tft=1783482368676&tfd=1638&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.userway.org/widgetapp/2026-07-07-10-43-48/locales/en-US.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://entrata.villason26.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.5214824911255455:1783479919:gCU4VSu-576EGhF56-6SjIhmEQ8baQkOEdAUxdEO0SY/a17c19a08da25324",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-VTBS87KBF4&gtm=45je6761v875311841za200&_p=1783482368677&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=933162815&_eu=AAAAAGAC&are=1&cid=1611320527.1783482368&ec_mode=a&frm=2&pscdl=noapi&rcb=13&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938466~115938468~119027224~119576881~119576885~119576891~119576895~119787195&sid=1783482368&sct=1&seg=0&dl=https%3A%2F%2Fentrata.villason26.com%2F%3Fmodule%3Dcontact_button%26action%3Dcontact_button%26origin%3Dvillason26.com%26events_url%3Dhttps%3A%2F%2Fvillason26.com%2Ffloorplans%2F%26is_responsive_snippet%3D1%26snippet_type%3Dcontact_button%26time_zone%3DAmerica%2FChicago&dr=https%3A%2F%2Fvillason26.com%2F&dt=Contact%20Button&en=page_view&_fv=1&_ss=1&_ee=1&ep.is_property_page=Villas%20on%2026th&ep.module_name=contact_button&ep.snippet_type=contact_button&ep.client_name=&ep.is_seo_service_enabled=N&ep.is_ppc_service_enabled=N&ep.city_name=Austin-Texas&ep.state_name=Texas&ep.website_id=&ep.property_id=&ep.cid=&ep.cid_and_website_id=_&ep.property_type=&ep.template_type=&ep.template_name=Majestic%20(Legacy)&ep.company_status_type=&ep.locale_info=en_US&ep.cluster_name=&ep.is_force_macro_url=false&ep.is_highrise=N&ep.is_multi_occupancy_website=N&ep.apartment_search_page_structure=&ep.floorplan_layout_type=&ep.conventional_floorplan_layout_type=&ep.student_floorplan_layout_type=&ep.amenities_layout_type=&ep.is_contact_method_enabled=N&ep.is_modern_template=N&ep.website_type=Single%20Property&ep.conversion_origin=Self&tfd=1127",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://my.matterport.com/api/mp/models/graph?operationName=GetModelViewPrefetch&variables=%7B%22viewLookup%22%3A%22default%22%2C%22modelId%22%3A%22ANAVEUfTJMF%22%2C%22includeDisabled%22%3Afalse%2C%22includeLayers%22%3Afalse%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%22100e6059ba15186f36a825e6224513a77cf3ca0c32be2abe0aee47649abed382%22%7D%7D",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/10810128596/wcm?cc=ZZ&dn=undefined&cl=tFepCLiH8Z4ZENTx1aIo&ref=https%3A%2F%2Fvillason26.com%2F&dma=0&npa=0&ct_eid=2",
+      "method": "GET",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1738675796&t=pageview&_s=1&dl=https%3A%2F%2Fentrata.villason26.com%2F%3Fmodule%3Dcontact_button%26action%3Dpopup%26origin%3Dvillason26.com%26events_url%3Dhttps%3A%2F%2Fvillason26.com%2Ffloorplans%2F%26is_responsive_snippet%3D1%26snippet_type%3Dcontact_button%26time_zone%3DAmerica%2FChicago&dr=https%3A%2F%2Fvillason26.com%2F&ul=en-us&dt=Contact%20Button%20Popup&sr=1440x900&vp=384x78&_u=QACAAEABAAAAACAAI~&jid=&gjid=&cid=1611320527.1783482368&tid=UA-87019929-45&_gid=765848086.1783482368&_slc=1&gtm=45He6761n81NWVZX7Nv854762639za200zd854762639&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938469~119027224&z=89551059",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain",
+      "len": 15,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=62299005.1783482368&gtm=45He6761v854762639za200zd854762639xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=1&frm=2&ae=g&auid=62299005.1783482368&dt=Contact%20Button%20Popup&en=page_view&dl=https%3A%2F%2Fentrata.villason26.com%2F&dr=villason26.com&top=https%3A%2F%2Fvillason26.com%2F&scrsrc=www.googletagmanager.com&rnd=1951806202.1783482369&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v854762639za200zd854762639xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938469~119027224&apve=1&apvf=f&apvc=1&tft=1783482369111&tfd=1353&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/attribution/wcm?cc=ZZ&dn=undefined&cl=tFepCLiH8Z4ZENTx1aIo&dma=0",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 80,
+      "interesting": false
+    },
+    {
+      "url": "https://static.matterport.com/showcase-sdk/plugins/published/salesperson-info/1.0.21/plugin.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://static.matterport.com/showcase-sdk/plugins/published/quick-link/1.0.15/plugin.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 549,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/10810128596/?random=1783482369248&cv=11&fst=1783482369248&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761v9212199640z8854762639za20gzb854762639zd854762639xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fentrata.villason26.com%2F%3Fmodule%3Dcontact_button%26action%3Dpopup%26origin%3Dvillason26.com%26events_url%3Dhttps%3A%2F%2Fvillason26.com%2Ffloorplans%2F%26is_responsive_snippet%3D1%26snippet_type%3Dcontact_button%26time_zone%3DAmerica%2FChicago&ref=https%3A%2F%2Fvillason26.com%2F&top=https%3A%2F%2Fvillason26.com%2F&rcb=16&frm=2&tiba=Contact%20Button%20Popup&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=62299005.1783482368&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/10810128596/?random=1783482369261&cv=11&fst=1783482369261&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761v9212199640z8854762639za20gzb854762639zd854762639xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fentrata.villason26.com%2F%3Fmodule%3Dcontact_button%26action%3Dpopup%26origin%3Dvillason26.com%26events_url%3Dhttps%3A%2F%2Fvillason26.com%2Ffloorplans%2F%26is_responsive_snippet%3D1%26snippet_type%3Dcontact_button%26time_zone%3DAmerica%2FChicago&ref=https%3A%2F%2Fvillason26.com%2F&top=https%3A%2F%2Fvillason26.com%2F&rcb=16&frm=2&tiba=Contact%20Button%20Popup&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=62299005.1783482368&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=16&frm=2&ae=g&auid=62299005.1783482368&dt=Contact%20Button%20Popup&dl=https%3A%2F%2Fentrata.villason26.com%2F&dr=villason26.com&top=https%3A%2F%2Fvillason26.com%2F&scrsrc=www.googletagmanager.com&rnd=1951806202.1783482369&navt=n&npa=0&_tu=CA&gtm=45be6761v9212199640z8854762639za20gzb854762639zd854762639xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-10810128596&tid=AW-10810128596&tft=1783482369263&tfd=1506&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://my.matterport.com/api/v1/jsonstore/model/plugins/ANAVEUfTJMF",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-VTBS87KBF4&gtm=45je6761v875311841za200zb854762639zd854762639&_p=1783482369094&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=933162815&_eu=AAAAAGQC&are=1&cid=1611320527.1783482368&ec_mode=a&frm=2&pscdl=noapi&rcb=12&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616985~115938466~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783482368&sct=1&seg=1&dl=https%3A%2F%2Fentrata.villason26.com%2F%3Fmodule%3Dcontact_button%26action%3Dpopup%26origin%3Dvillason26.com%26events_url%3Dhttps%3A%2F%2Fvillason26.com%2Ffloorplans%2F%26is_responsive_snippet%3D1%26snippet_type%3Dcontact_button%26time_zone%3DAmerica%2FChicago&dr=https%3A%2F%2Fvillason26.com%2F&dt=Contact%20Button%20Popup&_tu=yAQ&en=page_view&_ee=1&ep.is_property_page=Villas%20on%2026th&ep.module_name=contact_button&ep.snippet_type=contact_button&ep.client_name=&ep.is_seo_service_enabled=N&ep.is_ppc_service_enabled=N&ep.city_name=Austin-Texas&ep.state_name=Texas&ep.website_id=&ep.property_id=&ep.cid=&ep.cid_and_website_id=_&ep.property_type=&ep.template_type=&ep.template_name=Majestic%20(Legacy)&ep.company_status_type=&ep.locale_info=en_US&ep.cluster_name=&ep.is_force_macro_url=false&ep.is_highrise=N&ep.is_multi_occupancy_website=N&ep.apartment_search_page_structure=&ep.floorplan_layout_type=&ep.conventional_floorplan_layout_type=&ep.student_floorplan_layout_type=&ep.amenities_layout_type=&ep.is_contact_method_enabled=N&ep.is_modern_template=N&ep.website_type=Single%20Property&ep.conversion_origin=Self&tfd=1637",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://entrata.villason26.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.5214824911255455:1783479919:gCU4VSu-576EGhF56-6SjIhmEQ8baQkOEdAUxdEO0SY/a17c19a08da55324",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://events.matterport.com/api/v1/event?ev=showcase_gui",
+      "method": "POST",
+      "status": 204,
+      "ct": "application/json",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://entrata.villason26.com/Apartments/module/application_authentication/",
+      "text": "Lease"
+    },
+    {
+      "href": "https://villason26.com/floorplans/specials",
+      "text": "Call us today to see what special you qualify for!"
+    },
+    {
+      "href": "https://villason26.com/floorplans/#",
+      "text": ""
+    },
+    {
+      "href": "https://villason26.com/floorplans/",
+      "text": ".cls-1{fill:#231f20;}icon-plansPlans"
+    },
+    {
+      "href": "https://villason26.com/floorplans/#virtual-tour",
+      "text": "View 3D Virtual Tour"
+    },
+    {
+      "href": "https://villason26.com/wp-content/uploads/2020/04/1x1-Floor-Plan.png",
+      "text": "Save"
+    },
+    {
+      "href": "https://villason26.com/wp-content/uploads/2020/04/3x2-Floor-Plan.png",
+      "text": "Save"
+    },
+    {
+      "href": "https://villason26.com/wp-content/uploads/2020/04/3x3-Floor-Plan.png",
+      "text": "Save"
+    },
+    {
+      "href": "https://villason26.com/wp-content/uploads/2020/04/4x3-Floor-Plan.png",
+      "text": "Save"
+    },
+    {
+      "href": "https://villason26.com/wp-content/uploads/2020/04/4x4-Floor-Plan.png",
+      "text": "Save"
+    },
+    {
+      "href": "https://villason26.com/wp-content/uploads/2020/04/4x4-Media-Floor-Plan.png",
+      "text": "Save"
+    },
+    {
+      "href": "https://villason26.com/wp-content/uploads/2020/04/5x5-Floor-Plan.png",
+      "text": "Save"
+    },
+    {
+      "href": "https://villason26.com/wp-content/uploads/2020/04/6x6-Floor-Plan.png",
+      "text": "Save"
+    }
+  ],
+  "title": "Floor Plans | Villas on 26th | Student Apartments in Austin",
+  "error": null,
+  "html_len": 625678
+}

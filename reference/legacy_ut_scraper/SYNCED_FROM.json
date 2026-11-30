@@ -8,5 +8,19 @@
     "properties_config.json": "49279fece3388bf46315e3733cfd082b87be45af5b941760bc13315fc00e4d09"
   },
   "dom_overlay": "default-off DOM_PROFILE / DOM_HEADED / DOM_CHALLENGE_WAIT_S",
-  "note": "Byte-copies except dom_extract.js, which adds the gated browser options."
+  "note": "Byte-copies except dom_extract.js, which adds the gated browser options.",
+  "copied_2026_11_30": {
+    "from_commit": "a953774",
+    "note": "Copied so FML_rebuild stands alone. Not hash-checked by sync_fml_extractors.py.",
+    "files": [
+      "CLAUDE_WEEKLY.md",
+      "ingest_headed_rescues.py",
+      "scripts/*",
+      "test/*",
+      "master/concessions_sidecar.py",
+      "fingerprints/*.json (api_key= and token= values replaced with REDACTED; FML_Data is private, this repo is public)",
+      "-> data/ut_austin/publish/{properties.csv, price_name_aliases.json}",
+      "-> tools/rmr-discrepancy-updater/{discrepancy_updater.py, mcp_client.py, README.md, tools.json}"
+    ]
+  }
 }

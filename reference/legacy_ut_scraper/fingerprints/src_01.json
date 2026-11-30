@@ -1,0 +1,227 @@
+{
+  "src_id": "src_01",
+  "url": "https://www.americancampus.com/student-apartments/tx/austin/the-block",
+  "final_url": "https://www.americancampus.com/student-apartments/tx/austin/the-block",
+  "platforms": {
+    "americancampus": 1
+  },
+  "network": [
+    {
+      "url": "https://theblock2.engine.betterbot.com/api/details",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5360,
+      "interesting": true,
+      "preview": "[{\"tour_notify_property\":\"\",\"property_type\":\"Student\",\"yardi_property_id\":\"\",\"property_deleted\":\"\",\"property_country\":\"United States\",\"property_welcome_intent\":\"heartbeat\",\"map_property_pin_color_primary\":\"#0f0538\",\"map_property_pin_color_secondary\":\"#42accd\",\"rentcafe_property_id\":\"\",\"rentcafe_property_code\":\"\",\"property_appointment_parsing_emails_template\":\"\",\"property_appointment_parsing_emails\":\"redacted@example.com\",\"property_appointment_emails\":\"redacted@example.com\",\"anyonehome_property_id\":\"\",\"property_api\":\"\",\"i_love_leasing_property_id\":\"\",\"i_love_leasing_property_name\":\"\",\"property_city\":\"Austin\",\"property_state\":\"TX\",\"property_photo\":\"\",\"property_resident_portal\":\"https:\\/\\/mycommunity.americancampus.com\\/Signin?pNum=671\",\"property_title\":\"The Block\",\"property_time_zone\":\"-5\",\"property_website\":\"https:\\/\\/www.americancampus.com\\/student-apartments\\/tx\\/austin\\/the-block\",\"property_lead_emails\":\"redacted@example.com\",\"property_lead_parsing_emails\":\"redacted@example.com\",\"property_lead_parsing_emails_template\":\"\",\"hyly_rest_property_id\":\"\",\"hyly_graphql_property_id\":\"\",\"rd_property_group_id\":\"\",\"rd_property_id\":\"\",\"entrata_property_id\":\"\",\"property_phone\":\"\",\"property_street_address\":\"\",\"rentsync_property_id\":\"\",\"lead2lease_property_id\":\"\",\"basic_rentcafe_property_code\":\"\",\"basic_rentcafe_property_id\":\"\",\"property_skip_betterbot_indexing\":\"0\"},{\"embed_icon\":\"https:\\/\\/betterbot-media-files.s3.amazonaws.com\\/api\\/public\\/uploads\\/personalize\\/yourbrand\\/image5edcccb50b65",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.userway.org/remediations/consolidated/2378229/yJiX46ChLWFAbcbj.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1152615,
+      "interesting": true,
+      "preview": "{\"VagueLinks\":[],\"Headings\":[],\"Forms\":[],\"AriaEditorValues\":[],\"EmptyControls\":[],\"Language\":[],\"Contrast\":[],\"ExternalLink\":[],\"BrokenLink\":[],\"Pdfs\":[{\"id\":1668558,\"pdf_hash\":\"5922014266013631\"},{\"id\":1668566,\"pdf_hash\":\"3447963972658512\"},{\"id\":1668578,\"pdf_hash\":\"831074909899618\"},{\"id\":3059137,\"pdf_hash\":\"5570225420096250\"},{\"id\":3245312,\"pdf_hash\":\"5671286009442578\"},{\"id\":3373725,\"pdf_hash\":\"2998277754647639\"},{\"id\":3496138,\"pdf_hash\":\"5076186340534322\"},{\"id\":3496140,\"pdf_hash\":\"8475474393943501\"},{\"id\":4002579,\"pdf_hash\":\"4172661334410784\"},{\"id\":4002586,\"pdf_hash\":\"1074555372872759\"},{\"id\":4002588,\"pdf_hash\":\"4863498774881659\"},{\"id\":4002589,\"pdf_hash\":\"2767512084974345\"},{\"id\":4002784,\"pdf_hash\":\"4100001645451996\"},{\"id\":4002788,\"pdf_hash\":\"4695967570328555\"},{\"id\":4002792,\"pdf_hash\":\"1684536860955010\"},{\"id\":4002795,\"pdf_hash\":\"3016496050278031\"},{\"id\":4002801,\"pdf_hash\":\"812340088739722\"},{\"id\":4002805,\"pdf_hash\":\"8543727527225270\"},{\"id\":4003280,\"pdf_hash\":\"852574377882983\"},{\"id\":4003287,\"pdf_hash\":\"8763068964168281\"},{\"id\":4003290,\"pdf_hash\":\"8250830608326786\"},{\"id\":4003292,\"pdf_hash\":\"2719758111600567\"},{\"id\":4003296,\"pdf_hash\":\"6470382446936412\"},{\"id\":4003503,\"pdf_hash\":\"8093030019962952\"},{\"id\":4004005,\"pdf_hash\":\"7744533227680993\"},{\"id\":4004300,\"pdf_hash\":\"7902989256266744\"},{\"id\":4004340,\"pdf_hash\":\"4686986367943882\"},{\"id\":4004342,\"pdf_hash\":\"6324221823898838\"},{\"id\":4004344,\"pdf_hash\":\"5508388941318100\"},{\"id\":4004347,\"pdf_hash\":\"3456654446745729\"},",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.userway.org/remediations/consolidated/2378229/yJiX46ChLWFAbcbj.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1152615,
+      "interesting": true,
+      "preview": "{\"VagueLinks\":[],\"Headings\":[],\"Forms\":[],\"AriaEditorValues\":[],\"EmptyControls\":[],\"Language\":[],\"Contrast\":[],\"ExternalLink\":[],\"BrokenLink\":[],\"Pdfs\":[{\"id\":1668558,\"pdf_hash\":\"5922014266013631\"},{\"id\":1668566,\"pdf_hash\":\"3447963972658512\"},{\"id\":1668578,\"pdf_hash\":\"831074909899618\"},{\"id\":3059137,\"pdf_hash\":\"5570225420096250\"},{\"id\":3245312,\"pdf_hash\":\"5671286009442578\"},{\"id\":3373725,\"pdf_hash\":\"2998277754647639\"},{\"id\":3496138,\"pdf_hash\":\"5076186340534322\"},{\"id\":3496140,\"pdf_hash\":\"8475474393943501\"},{\"id\":4002579,\"pdf_hash\":\"4172661334410784\"},{\"id\":4002586,\"pdf_hash\":\"1074555372872759\"},{\"id\":4002588,\"pdf_hash\":\"4863498774881659\"},{\"id\":4002589,\"pdf_hash\":\"2767512084974345\"},{\"id\":4002784,\"pdf_hash\":\"4100001645451996\"},{\"id\":4002788,\"pdf_hash\":\"4695967570328555\"},{\"id\":4002792,\"pdf_hash\":\"1684536860955010\"},{\"id\":4002795,\"pdf_hash\":\"3016496050278031\"},{\"id\":4002801,\"pdf_hash\":\"812340088739722\"},{\"id\":4002805,\"pdf_hash\":\"8543727527225270\"},{\"id\":4003280,\"pdf_hash\":\"852574377882983\"},{\"id\":4003287,\"pdf_hash\":\"8763068964168281\"},{\"id\":4003290,\"pdf_hash\":\"8250830608326786\"},{\"id\":4003292,\"pdf_hash\":\"2719758111600567\"},{\"id\":4003296,\"pdf_hash\":\"6470382446936412\"},{\"id\":4003503,\"pdf_hash\":\"8093030019962952\"},{\"id\":4004005,\"pdf_hash\":\"7744533227680993\"},{\"id\":4004300,\"pdf_hash\":\"7902989256266744\"},{\"id\":4004340,\"pdf_hash\":\"4686986367943882\"},{\"id\":4004342,\"pdf_hash\":\"6324221823898838\"},{\"id\":4004344,\"pdf_hash\":\"5508388941318100\"},{\"id\":4004347,\"pdf_hash\":\"3456654446745729\"},",
+      "postData": null
+    },
+    {
+      "url": "https://cdn77.api.userway.org/api/img-dscr/v2/8Wv955I7K8/2378229/7K8eYvPPtEfBCJOl/alts.json?dto=%7B%22sorted%22%3A%5B%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F0b9ea619-77ef-457a-a972-2e9012557e68%2F671-GC-Promo-Box-4-13-262.jpg%22%2C%22alt%22%3A%22%24500%20Gift%20Card%20Special%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F22d60715-ec8a-4f23-9932-9c700d61e18a%2F671-Summerween-Promo-Box-6-29-26.jpg%22%2C%22alt%22%3A%22Summerween%20Event%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F90a1ab7e-7009-45ac-af2a-db2f145359c2%2F671-Hero-Image-1440x576-1-8-262.jpg%22%2C%22alt%22%3A%22Extraordinary%20spaces.%20Extraordinary%20living.%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F96e627e5-a5ac-4d23-beca-edbc6d06df4a%2F671-Rio-4-Bed-4-Bath-Premium-ORIGINAL-01%3Fext%3D.png%22%2C%22alt%22%3A%22Rio%3A%204%20Bed%20-%204%20Bath%20Premium%20Private%20Balcony%20Bedroom%20-%20Private%20Bathroom%20-%20Furnished%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fa0861fde-c8ed-414a-a41d-a9d9d0976ec7%2Fynllt-txt.png%22%2C%22alt%22%3A%22You%27ve%20never%20lived%20like%20this%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fa97d18c9-31e2-40ab-afc6-6e43d3e52798%2F671-3-Bed-3-Bath-Promo-Box-2-20-262-(1).jpg%22%2C%22alt%22%3A%22Fewer%20than%205%20full%203%20bed%20-%203%20bath%20unites%20remaining!%20Apply%20Today%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fb377e5e3-6053-44dd-ae6a-a163fd5bc75f%2F671-Fees-Promo-Box-1-21-262.jpg%22%2C%22alt%22%3A%22Fee%20Savings%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fb3c6ca73-04f5-486f-9782-d30e5a8bf8c5%2F671-Summer-Backfill-Promo-Box-3-26-26.jpg%22%2C%22alt%22%3A%22Summer%20Spaces%20Available!%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fb42cafc1-b7a7-4c35-9bb3-8fdb22972bff%2F671-Savings-Promo-Box-6-29-26.jpg%22%2C%22alt%22%3A%22Rate%20Special%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fc41bdaa5-8a60-4240-ba93-70d9188460ba%2F671-23rd-2-Bed-2-Bath-A-Premium-Private-01%3Fext%3D.png%22%2C%22alt%22%3A%2223rd%3A%202%20Bed%20-%202%20Bath%20A%20Premium%20Private%20Bedroom%20-%20Unfurnished%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fdbe2c79e-ab0c-43dc-96b5-33c29e8464c5%2FATX-Summer-CB-Promo-Box-5-14-26.jpg%22%2C%22alt%22%3A%22College%20Better%20Tour%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Ff8f459ea-2685-460d-a1c5-f6e15f8dfabf%2Fblock-logo-white-294x100.png%22%2C%22alt%22%3A%22The%20Block%20Image%22%2C%22dir%22%3A%22RO%22%7D%5D%2C%22tier%22%3A%22PAID_QUOTA_TIER%22%2C%22pageUrl%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fthe-block%22%7D",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 3019,
+      "interesting": true,
+      "preview": "{\"payload\":{\"missingAlts\":[{\"src\":\"https://www.americancampus.com/getmedia/0b9ea619-77ef-457a-a972-2e9012557e68/671-GC-Promo-Box-4-13-262.jpg\",\"alt\":\"Promotion for the next 10 sign-ups for an unfurnished floor plan to receive a $500 gift card. Terms and conditions apply.\",\"approved\":false,\"decorative\":false,\"originalAlt\":\"3995800335166067\",\"metadata\":{\"foundDescription\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/22d60715-ec8a-4f23-9932-9c700d61e18a/671-Summerween-Promo-Box-6-29-26.jpg\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/90a1ab7e-7009-45ac-af2a-db2f145359c2/671-Hero-Image-1440x576-1-8-262.jpg\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/96e627e5-a5ac-4d23-beca-edbc6d06df4a/671-Rio-4-Bed-4-Bath-Premium-ORIGINAL-01?ext=.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/a0861fde-c8ed-414a-a41d-a9d9d0976ec7/ynllt-txt.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/a97d18c9-31e2-40ab-afc6-6e43d3e52798/671-3-Bed-3-Bath-Promo-Box-2-20-262-(1).jpg\",\"alt\":null,\"approved\":fals",
+      "postData": null
+    },
+    {
+      "url": "https://api.userway.org/api/br-links/v0/links/2378229",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1395,
+      "interesting": true,
+      "preview": "{\"thisPageItems\":[{\"href\":\"https://www.americancampus.com/getmedia/ee453833-8183-49a3-a796-9bf22aa33cf9/563LeaseContract-Rules-Regs-Guaranty.pdf\"},{\"href\":\"https://www.americancampus.com/student-apartments/ky/louisville/cardinal-towne\"},{\"href\":\"https://www.americancampus.com/student-apartments/az/flagstaff/honors-college\"},{\"href\":\"https://redirect.viglink.com/?key=REDACTED&u=https://www.akamai.com/content/dam/site/en/documents/akamai/akamai-privacy-statement.pdf\"},{\"href\":\"https://www.adobe.com/privacy/policy.html\"},{\"href\":\"https://www.americancampus.com/about-us/media/covid-19\"},{\"href\":\"https://image.e.america<mark class='color0'><mark class='color0'>nc</mark></mark>ampus.com/lib/fe4215707564057f711170/m/1/934+Agora+Non+Resident+Meal+Pricing+as+of+2.28.23.pdf\"},{\"href\":\"https://image.e.america%3Cmark%20class%3D%27color0%27%3E%3Cmark%20class%3D%27color0%27%3Enc%3C/mark%3E%3C/mark%3Eampus.com/lib/fe4215707564057f711170/m/1/934+Agora+Non+Resident+Meal+Pricing+as+of+2.28.23.pdf\"},{\"href\":\"https://image.e.americancampus.com/lib/fe4215707564057f711170/m/1/934+%3Cmark%20class='color0'%3E%3Cmark%20class='color0'%3EAgora%3C/mark%3E%3C/mark%3E+Non+Resident+Meal+Pricing+as+of+2.28.23.pdf\"},{\"href\":\"https://www.akamai.com/content/dam/site/en/documents/akamai/akamai-privacy-statement.pdf\"}],\"totalNumber\":10,\"lastPageIndex\":1,\"pageItemType\":\"BrokenLinkHref\"}",
+      "postData": null
+    },
+    {
+      "url": "https://cdn77.api.userway.org/api/img-dscr/v2/8Wv955I7K8/2378229/7K8eYvPPtEfBCJOl/alts.json?dto=%7B%22sorted%22%3A%5B%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F4464c975-6540-4009-b72e-d44f7f8fa9a6%2F671_09_kitchen.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F83bc0759-f872-4a62-b534-1c7aadf81d97%2F671_07_lounge.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F846628b7-15ea-487b-b622-4ddad0117c91%2F671_01_exterior.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F8d709626-92c6-4690-bc68-836eb703537e%2F671_08_lounge.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fa32634b9-4680-469e-9e17-616e5cbc65bf%2F671_15_closet.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Facfd7ae3-d5ea-40f1-af2e-b8e03e5cc0e4%2F671_13_bedroom.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fb4c4f6bc-1c93-4088-855d-86dcb17bb01c%2F671_05_gym.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fb75b4f38-86f4-4694-bbab-8382034e73a8%2F671_10_living.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fc5a0c5ea-c21b-4813-bd55-f19a107db69e%2F671_06_gym.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fc8675b4d-0dc3-403c-bdc8-33e7f10a1ca4%2F671_12_bedroom.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fcff8cfae-ef97-4ab7-9001-4cae18f14b80%2F671_04_roof.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fd62be5ec-099b-43b9-a314-5cde59175415%2F671_14_bath.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fe0bde69a-087a-465d-b0de-c54ba6ecdb16%2F671_11_living.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fea5d6123-e51c-4f77-b146-7fa101600b4a%2F671_03_roof.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Ff7c9d412-efd6-44f4-8c64-07ad6fb13096%2F671_12_bedroom_a.jpg%22%2C%22alt%22%3A%22%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Ffbbb41a2-831f-48dd-b786-4c650cb2ea1e%2F671_02_roof.jpg%22%2C%22alt%22%3A%22%22%7D%5D%2C%22tier%22%3A%22PAID_QUOTA_TIER%22%2C%22pageUrl%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fthe-block%22%7D",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 5351,
+      "interesting": true,
+      "preview": "{\"payload\":{\"missingAlts\":[{\"src\":\"https://www.americancampus.com/getmedia/4464c975-6540-4009-b72e-d44f7f8fa9a6/671_09_kitchen.jpg\",\"alt\":\"A modern kitchen with a dark wood island, open to a cozy living area featuring a sofa, coffee table, and dining space.\",\"approved\":false,\"decorative\":false,\"metadata\":{\"foundDescription\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/83bc0759-f872-4a62-b534-1c7aadf81d97/671_07_lounge.jpg\",\"alt\":\"A spacious common area with purple chairs, wooden flooring, a vending machine, and seating arrangements for relaxation.\",\"approved\":false,\"decorative\":false,\"metadata\":{\"foundDescription\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/846628b7-15ea-487b-b622-4ddad0117c91/671_01_exterior.jpg\",\"alt\":\"A modern multi-story building with a mix of orange and gray facades, featuring balconies and large windows, situated on a street corner.\",\"approved\":false,\"decorative\":false,\"metadata\":{\"foundDescription\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/8d709626-92c6-4690-bc68-836eb703537e/671_08_lounge.jpg\",\"alt\":\"A spacious room with wooden flooring, featuring a table and purple chairs, and a seating area in the background.\",\"approved\":false,\"decorative\":false,\"metadata\":{\"foundDescription\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/a32634b9-4680-469e-9e17-616e5cbc65bf/671_15_closet.jpg\",\"alt\":\"A small closet wit",
+      "postData": null
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&auid=771909145.1783451438&dt=West%20Campus%20Apartments%20%7C%20The%20Block%20%7C%20Austin%20Student%20Housing&en=page_view&dl=https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fthe-block&scrsrc=www.googletagmanager.com&rnd=1444263786.1783451438&navt=n&npa=0&ep.property=671%20-%20The%20Block&ep.page_path=%2Fstudent-apartments%2Ftx%2Faustin%2Fthe-block&did=dMmY1Mm&gdid=dMmY1Mm&_tu=CA&gtm=45je6760v869593374z8812096575za20gzb812096575zd812096575xec&gcs=G111&gcd=13r3r3r3r5l1&dma=0&tag_exp=115938466~115938468~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=1&tids=AW-999938743&tid=AW-999938743&tft=1783451438234&tfd=1946&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "method": "GET",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-CB6GNP750E&gtm=45je6760v869593374z8812096575za20gzb812096575zd812096575&_p=1783451437148&_gaz=1&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dMmY1Mm&_eu=EAAAAGAC&are=1&cid=1946907255.1783451438&frm=0&ir=1&pscdl=noapi&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938468~119027224~119576881~119576885~119576891~119576895&dp=%2Fstudent-apartments%2Ftx%2Faustin%2Fthe-block&sid=1783451438&sct=1&seg=0&dl=https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fthe-block&dt=West%20Campus%20Apartments%20%7C%20The%20Block%20%7C%20Austin%20Student%20Housing&_tu=CA&en=page_view&_fv=1&_nsi=1&_ss=1&ep.property=671%20-%20The%20Block&tfd=1945",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "method": "GET",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=771909145.1783451438&gtm=45je6760v869593374z8812096575za20gzb812096575zd812096575xec",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.userway.org/api/v1/tunings/8Wv955I7K8",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id?slf_rd=1",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 100,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.userway.org/widgetapp/2026-07-07-10-43-48/locales/en-US.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.betterbot.com/api/embed/theblock2?referer=https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fthe-block&source=&cookie=CookieScriptConsent%3D%7B%22googleconsentmap%22%3A%7B%22ad_storage%22%3A%22performance%22%2C%22analytics_storage%22%3A%22performance%22%2C%22ad_personalization%22%3A%22performance%22%2C%22ad_user_data%22%3A%22performance%22%2C%22functionality_storage%22%3A%22performance%22%2C%22personalization_storage%22%3A%22performance%22%2C%22security_storage%22%3A%22performance%22%7D%7D%3B%20ai_user%3D78eI2SMpRkKnvk1LdYiR8R%7C2026-07-07T19%3A10%3A38.194Z%3B%20_gcl_au%3D1.1.771909145.1783451438%3B%20_ga_CB6GNP750E%3DGS2.1.s1783451438%24o1%24g0%24t1783451438%24j60%24l0%24h0%3B%20_ga%3DGA1.1.1946907255.1783451438%3B%20ai_session%3Dsg3kGNTh5IT1TgqNaxH%2Bhk%7C1783451438695%7C1783451438695",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id?slf_rd=1",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 100,
+      "interesting": false
+    },
+    {
+      "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json+protobuf; charset=UTF-8",
+      "len": 106,
+      "interesting": false
+    },
+    {
+      "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json+protobuf; charset=UTF-8",
+      "len": 106,
+      "interesting": false
+    },
+    {
+      "url": "https://southcentralus-3.in.applicationinsights.azure.com//v2/track",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 62,
+      "interesting": false
+    },
+    {
+      "url": "https://validator.cookie-script.com/failed?id=0d59301206c4ab5d0b99049bb1b0b991&url=https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fthe-block&reason=gtag_no_default_consent",
+      "method": "GET",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 28,
+      "interesting": false
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 28,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.americancampus.com/student-apartments/tx/austin/the-block#floor-plans",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.americancampus.com/student-apartments/tx/austin/the-block/floor-plans",
+      "text": "View All Available Floor Plans"
+    },
+    {
+      "href": "https://www.americancampus.com/student-apartments/tx/austin/the-block/floor-plans#/detail/671-rio_4bed-4bathpremiumprivatebalconybedroom-privatebathroom-furnished-balconybedroom_privatebathroom-furnished-fall2026_fullterm_08_2026-07_2027",
+      "text": "Rio: 4 Bed - 4 Bath Premium Private Balcony Bedroom - Privat"
+    },
+    {
+      "href": "https://www.americancampus.com/student-apartments/tx/austin/the-block/floor-plans#/detail/671-23rd_2bed-2bathapremiumprivatebedroom-unfurnished-unfurnished-fall2026_fullterm_08_2026-07_2027",
+      "text": "23rd: 2 Bed - 2 Bath A Premium Private Bedroom - Unfurnished"
+    },
+    {
+      "href": "https://leasetrack.ai/acc/",
+      "text": "leasetrack.ai/acc"
+    },
+    {
+      "href": "mailto:ACC@LeaseTrack.AI",
+      "text": "ACC@LeaseTrack.AI"
+    }
+  ],
+  "title": "West Campus Apartments | The Block | Austin Student Housing",
+  "error": null,
+  "html_len": 224310
+}

@@ -1,0 +1,159 @@
+{
+  "src_id": "b4_12",
+  "url": "https://legacyonrio.com/floorplans/",
+  "final_url": "https://legacyonrio.com/floorplans/",
+  "platforms": {
+    "entrata": 2,
+    "landmark": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=3c7fe7e",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 13510,
+      "interesting": true,
+      "preview": "{\n  \"advanced-gcm-defaults-disclosure.disclosure\": \"Default Google Consent Mode settings currently granted: {consentList}. Updating your preferences below will override these default settings.\",\n  \"back-button.back\": \"Back\",\n  \"blocked-content.enable\": \"Enable\",\n  \"blocked-content.notice\": \"This content is served by a third party, <b>{ site }</b>. If enabled, <b>{ site }</b> may collect information about your activity.\",\n  \"blocked-content.prefs\": \"Preferences\",\n  \"blocked-content.title\": \"Enable this content?\",\n  \"blocked-content.to-allow-content\": \"Manage preferences to always allow this content.\",\n  \"categories-tab-content.subtitle\": \"Choose which categories of cookies you consent to for non-TCF vendors and purposes\",\n  \"consent-prompt-content.accept\": \"Accept\",\n  \"consent-prompt-content.decline\": \"Decline\",\n  \"consent-prompt-content.powered-by\": \"<link>Cookie Consent Manager</link> by {logo}\",\n  \"consent-settings-table.advertising-description\": \"These cookies are used to make advertising messages more relevant to you. They prevent the same ad from continuously reappearing, ensure that ads are properly displayed for advertisers, and in some cases select advertisements that are based on your interests.\",\n  \"consent-settings-table.advertising-title\": \"Advertising Cookies\",\n  \"consent-settings-table.analytics-description\": \"These cookies collect information that can help us understand how our websites are being used. This information can also be used to measure effectiveness ",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/60e72df1-7b20-4bac-8e99-f08798c8f21a/cookies?lang=en",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 5339,
+      "interesting": true,
+      "preview": "{\"cookies\":{\"unclassified\":[{\"category\":\"unclassified\",\"domain\":\"player.vimeo.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"PLAYER_PICOX_SAMPLING_SEED\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"legacyonrio.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-icon-locales\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"legacyonrio.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-tunings\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"b55685555563zb52g3n3n3o091566838.us-1.evergage.com\",\"expire\":\"7 days\",\"purpose\":\"\",\"name\":\"AWSALBTG\",\"service_policy_link\":null,\"tracker_type\":\"server_cookie\"},{\"category\":\"unclassified\",\"domain\":\"legacyonrio.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-uid\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"legacyonrio.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"uw-tunings-checksum\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"player.vimeo.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"LOCAL_STORAGE_ID_VIMEO_PLAYER\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"},{\"category\":\"unclassified\",\"domain\":\"b55685555563zb52g3n3n3o091566838.us-1.evergage.com\",\"expire\":\"7 days\",\"purpose\":\"\",\"name\":\"AWSALBTGCORS\",\"service_policy_link\":null,\"tracker_type\":\"serve",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/d073d964-1b0c-45d7-a6f1-ad1a8317048e/building/a29b6ea6-c773-11ed-acf6-87feb4f5ad71/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2965,
+      "interesting": true,
+      "preview": "{\"id\":10810,\"orgId\":294,\"name\":\"Legacy on Rio\",\"userId\":24030437,\"active\":1,\"userFirstName\":\"Athena\",\"userLastName\":\"C\",\"primaryColor\":\"#8D95C3\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Athena! If you have any questions about Legacy on Rio or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://goo.gl/maps/hjhzobJ2KdhiwWNU9\",\"chatWidgets\":null,\"streetAddress\":\"2614 Rio Grande St.\",\"postalCode\":\"78705\",\"state\":\"TX\",\"phoneNumber\":\"+18443112732\",\"textWithUsPhoneNumber\":\"+19036086769\",\"layoutOptions\":[{\"value\":30,\"label\":\"Three bedroom\"},{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":10,\"label\":\"One bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"},{\"value\":\"SELF_GUIDED\",\"label\":\"Self guided\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":\"\",\"escortedToursLink\":\"\",\"virtualToursLink\":\"\",\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_B",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/a29b6ea6-c773-11ed-acf6-87feb4f5ad71/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 737,
+      "interesting": true,
+      "preview": "[\"Google Ads\",\"Early Access\",\"Billboard/Sign\",\"Friends/Resident Referral\",\"Website\",\"Reddit Ad\",\"Social Media\",\"Google\",\"Brochure/Flyer\",\"Facebook\",\"Tour24\",\"Google My Business\",\"Campus Event\",\"Duck Duck Go\",\"Snapchat\",\"WeChat\",\"VIP List\",\"ChatGPT\",\"Instagram\",\"Reddit\",\"Launch Kickoff Event\",\"Veryapt.com\",\"Print Marketing\",\"Bing\",\"Rentgrata\",\"Direct Mailer\",\"Orientation Event\",\"UHomes\",\"Unknown\",\"Property Website\",\"TikTok\",\"Corporate/University Master Agreement\",\"Drive By\",\"Apartment Website Listing\",\"Instagram Ad\",\"Other\",\"Facebook Ads\",\"Yahoo\",\"Housing Fair\",\"University Website\",\"Rent College Pads\",\"Resident Referral\",\"Email Marketing\",\"Black Sheep\",\"Twitter\",\"Word of Mouth\",\"Rent.com\",\"Amber Student\",\"Newspaper\",\"TikTok Ad\"]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/10810/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 20333,
+      "interesting": true,
+      "preview": "{\"availability\":{\"SELF_GUIDED\":{\"tourDurationInMinutes\":45,\"availableTourStartTimes\":[\"2026-07-08T07:00:00-05:00\",\"2026-07-08T07:45:00-05:00\",\"2026-07-08T08:30:00-05:00\",\"2026-07-08T09:15:00-05:00\",\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:45:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:15:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:45:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T15:15:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:45:00-05:00\",\"2026-07-08T17:30:00-05:00\",\"2026-07-08T18:15:00-05:00\",\"2026-07-08T19:00:00-05:00\",\"2026-07-09T07:00:00-05:00\",\"2026-07-09T07:45:00-05:00\",\"2026-07-09T08:30:00-05:00\",\"2026-07-09T09:15:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:45:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:15:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:45:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T15:15:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:45:00-05:00\",\"2026-07-09T17:30:00-05:00\",\"2026-07-09T18:15:00-05:00\",\"2026-07-09T19:00:00-05:00\",\"2026-07-10T07:00:00-05:00\",\"2026-07-10T07:45:00-05:00\",\"2026-07-10T08:30:00-05:00\",\"2026-07-10T09:15:00-05:00\",\"2026-07-10T10:00:00-05:00\",\"2026-07-10T10:45:00-05:00\",\"2026-07-10T11:30:00-05:00\",\"2026-07-10T12:15:00-05:00\",\"2026-07-10T13:00:00-05:00\",\"2026-07-10T13:45:00-05:00\",\"2026-07-10T14:30:00-05:00\",\"2026-07-10T15:15:00-05:00\",\"2026-07-10T16:00:00-05:00\",\"2026-07-10T16:45:00-05:00\",\"2026-07-10T17:30:00-05:00\",\"2026-07-10T18:15:00-05:00\",\"2026-07-10T19",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/60e72df1-7b20-4bac-8e99-f08798c8f21a/statistics",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=4&frm=0&ae=g&en=page_view&dl=https%3A%2F%2Flegacyonrio.com%2Ffloorplans%2F&scrsrc=www.googletagmanager.com&rnd=1088821763.1783485034&navt=n&npa=1&ep.ads_data_redaction=0&_tu=CA&gtm=45He6761h1v861301259za200zd861301259xea&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=0~115616986~115938466~115938468~118395335~118826210~119027224~119787196&apve=1&apvf=f&apvc=1&tft=1783485034063&tfd=1168&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/microsite_slug?uri=https%3A%2F%2Flegacyonrio.com%2Ffloorplans%2F",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 38,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/a29b6ea6-c773-11ed-acf6-87feb4f5ad71/chat-ui-feature-flag?building_slug=a29b6ea6-c773-11ed-acf6-87feb4f5ad71&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/a29b6ea6-c773-11ed-acf6-87feb4f5ad71/chat-ui-feature-flag?building_slug=a29b6ea6-c773-11ed-acf6-87feb4f5ad71&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/a29b6ea6-c773-11ed-acf6-87feb4f5ad71/chat-ui-feature-flag?building_slug=a29b6ea6-c773-11ed-acf6-87feb4f5ad71&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/a29b6ea6-c773-11ed-acf6-87feb4f5ad71/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 36,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/a29b6ea6-c773-11ed-acf6-87feb4f5ad71/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://legacyonrio.com/floorplans/",
+      "text": "Sign for our D3 No-Window floor plan for monthly installment"
+    },
+    {
+      "href": "https://legacyonrio.com/price-calculator/",
+      "text": "Price Calculator"
+    },
+    {
+      "href": "https://legacyonrio.com/floorplans/#",
+      "text": "Consent Preferences"
+    }
+  ],
+  "title": "Apartment Floor Plans | Legacy on Rio",
+  "error": null,
+  "html_len": 473126
+}

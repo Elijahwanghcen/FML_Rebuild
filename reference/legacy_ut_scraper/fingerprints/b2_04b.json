@@ -1,0 +1,79 @@
+{
+  "src_id": "b2_04b",
+  "url": "https://9hundred.com/floorplans/",
+  "final_url": "https://9hundred.com/floorplans/",
+  "platforms": {
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://9hundred.com/cdn-cgi/speculation",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/speculationrules+json",
+      "len": 151,
+      "interesting": false
+    },
+    {
+      "url": "https://9hundred.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.7705251338004057:1783461921:kVR86tFZydmx9SFP0QQaiZDMujE90V-SxWy-fw1_IeA/a17a5d566e1a28d2",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://9hundred.com/cdn-cgi/rum?",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://9hundred.com/wp-admin/admin-ajax.php",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 242,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://9hundred.com/floorplans/#ajax-content-wrap",
+      "text": "Skip to main content"
+    },
+    {
+      "href": "https://9hundred.com/floorplans/#",
+      "text": "Close Search"
+    },
+    {
+      "href": "https://9hundred.com/floorplans/#slide-out-widget-area",
+      "text": "Menu"
+    },
+    {
+      "href": "https://9hundred.com/floorplans/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://9hundred.com/wp-content/uploads/2023/02/2A-2x2-L-9hundred-floorplan.jpeg",
+      "text": ""
+    },
+    {
+      "href": "https://9hundred.com/wp-content/uploads/2023/02/2B-2x2-9hundred-floorplan.jpeg",
+      "text": ""
+    },
+    {
+      "href": "https://9hundred.com/wp-content/uploads/2023/02/3B-3x2-9hundred-floorplan.jpeg",
+      "text": ""
+    },
+    {
+      "href": "https://9hundred.com/wp-content/uploads/2023/06/9HUNDRED-Floorplan-3X2-C-low.jpg",
+      "text": ""
+    }
+  ],
+  "title": "UT Off-Campus Housing for Rent | Floor Plans | Apartment 9HUNDRED",
+  "error": null,
+  "html_len": 107384
+}

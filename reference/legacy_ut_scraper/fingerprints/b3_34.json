@@ -1,0 +1,397 @@
+{
+  "src_id": "b3_34",
+  "url": "https://larkaustin.com/rates-floorplans/",
+  "final_url": "https://larkaustin.com/rates-floorplans/",
+  "platforms": {
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://edge.fullstory.com/s/settings/o-1NFW5R-na1/v1/web",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 18187,
+      "interesting": true,
+      "preview": "{\"AjaxWatches\":[{\"URLRegex\":\"https://bam.nr-data.net/events/*\",\"RecordReq\":0,\"RecordRsp\":0,\"ReqWhitelist\":\"\",\"RspWhitelist\":\"\",\"ReqAllowlist\":\"\",\"RspAllowlist\":\"\",\"ReqBody\":false,\"RspBody\":false},{\"URLRegex\":\"https://bam.nr-data.net/jserrors/*\",\"RecordReq\":0,\"RecordRsp\":0,\"ReqWhitelist\":\"\",\"RspWhitelist\":\"\",\"ReqAllowlist\":\"\",\"RspAllowlist\":\"\",\"ReqBody\":false,\"RspBody\":false}],\"BehaviorSignalSettings\":{\"ElementBlocks\":[{\"Selector\":\"body.home.mobile.page.page-template.page-template-page-home.page-template-page-home-php.phone div#page div#banner\",\"Signals\":[1,2]},{\"Selector\":\"header.app-section-header h1.section-heading\",\"Signals\":[2,1]},{\"Selector\":\"span.tier-contracts\",\"Signals\":[1]},{\"Selector\":\".flex-next\",\"Signals\":[2]},{\"Selector\":\".flex-prev\",\"Signals\":[2]}]},\"Domains\":{\"OnlyKnownDomains\":false},\"ElementBlocks\":[{\"Selector\":\"input[type=password]\",\"Consent\":false,\"Type\":1,\"GroupId\":0},{\"Selector\":\"input[type=hidden]\",\"Consent\":false,\"Type\":1,\"GroupId\":0},{\"Selector\":\"[autocomplete^=cc-]\",\"Consent\":false,\"Type\":1,\"GroupId\":0},{\"Selector\":\"input:not([name=\\\"rates-tabset\\\"])\",\"Consent\":false,\"Type\":2,\"GroupId\":1},{\"Selector\":\"textarea\",\"Consent\":false,\"Type\":2,\"GroupId\":1},{\"Selector\":\"select\",\"Consent\":false,\"Type\":2,\"GroupId\":1},{\"Selector\":\"[contenteditable]\",\"Consent\":false,\"Type\":2,\"GroupId\":1},{\"Selector\":\"input[type=radio]:not([name=\\\"rates-tabset\\\"])\",\"Consent\":false,\"Type\":1,\"GroupId\":1},{\"Selector\":\"input[type=checkbox]\",\"Consent\":false,\"Type\":1,\"GroupId\":1},{\"Selec",
+      "postData": null
+    },
+    {
+      "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v4-shims.min.css?token=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 21082,
+      "interesting": true,
+      "preview": "/*!\n * Font Awesome Pro 6.7.2 by @fontawesome - https://fontawesome.com\n * License - https://fontawesome.com/license (Commercial License)\n * Copyright 2024 Fonticons, Inc.\n */.fa.fa-glass{--fa:\"\\f000\"}.fa.fa-envelope-o{--fa:\"\\f0e0\"}.fa.fa-envelope-o,.fa.fa-star-o{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-star-o{--fa:\"\\f005\"}.fa.fa-close,.fa.fa-remove{--fa:\"\\f00d\"}.fa.fa-gear{--fa:\"\\f013\"}.fa.fa-trash-o{font-family:\"Font Awesome 6 Pro\";font-weight:400;--fa:\"\\f2ed\"}.fa.fa-home{--fa:\"\\f015\"}.fa.fa-file-o{--fa:\"\\f15b\"}.fa.fa-clock-o,.fa.fa-file-o{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-clock-o{--fa:\"\\f017\"}.fa.fa-arrow-circle-o-down{--fa:\"\\f358\"}.fa.fa-arrow-circle-o-down,.fa.fa-arrow-circle-o-up{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-arrow-circle-o-up{--fa:\"\\f35b\"}.fa.fa-play-circle-o{font-family:\"Font Awesome 6 Pro\";font-weight:400;--fa:\"\\f144\"}.fa.fa-repeat,.fa.fa-rotate-right{--fa:\"\\f01e\"}.fa.fa-refresh{--fa:\"\\f021\"}.fa.fa-list-alt{font-family:\"Font Awesome 6 Pro\";font-weight:400;--fa:\"\\f022\"}.fa.fa-dedent{--fa:\"\\f03b\"}.fa.fa-video-camera{--fa:\"\\f03d\"}.fa.fa-picture-o{--fa:\"\\f03e\"}.fa.fa-photo,.fa.fa-picture-o{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-photo{--fa:\"\\f03e\"}.fa.fa-image{font-family:\"Font Awesome 6 Pro\";font-weight:400;--fa:\"\\f03e\"}.fa.fa-map-marker{--fa:\"\\f3c5\"}.fa.fa-pencil-square-o{--fa:\"\\f044\"}.fa.fa-edit,.fa.fa-pencil-square-o{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-edit{--fa:\"\\f044\"",
+      "postData": null
+    },
+    {
+      "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro.min.css?token=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 483279,
+      "interesting": true,
+      "preview": "/*!\n * Font Awesome Pro 6.7.2 by @fontawesome - https://fontawesome.com\n * License - https://fontawesome.com/license (Commercial License)\n * Copyright 2024 Fonticons, Inc.\n */.fa{font-family:var(--fa-style-family,\"Font Awesome 6 Pro\");font-weight:var(--fa-style,900)}.fa,.fa-brands,.fa-classic,.fa-duotone,.fa-light,.fa-regular,.fa-sharp,.fa-sharp-duotone,.fa-solid,.fa-thin,.fab,.fad,.fadl,.fadr,.fadt,.fal,.far,.fas,.fasdl,.fasdr,.fasds,.fasdt,.fasl,.fasr,.fass,.fast,.fat{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:var(--fa-display,inline-block);font-style:normal;font-variant:normal;line-height:1;text-rendering:auto}.fa-brands:before,.fa-classic:before,.fa-duotone:before,.fa-light:before,.fa-regular:before,.fa-sharp-duotone:before,.fa-sharp:before,.fa-solid:before,.fa-thin:before,.fa:before,.fab:before,.fad:before,.fadl:before,.fadr:before,.fadt:before,.fal:before,.far:before,.fas:before,.fasdl:before,.fasdr:before,.fasds:before,.fasdt:before,.fasl:before,.fasr:before,.fass:before,.fast:before,.fat:before{content:var(--fa)}.fa-duotone.fa-light:after,.fa-duotone.fa-regular:after,.fa-duotone.fa-solid:after,.fa-duotone.fa-thin:after,.fa-duotone:after,.fa-sharp-duotone.fa-light:after,.fa-sharp-duotone.fa-regular:after,.fa-sharp-duotone.fa-solid:after,.fa-sharp-duotone.fa-thin:after,.fa-sharp-duotone:after,.fad:after,.fadl:after,.fadr:after,.fadt:after,.fasdl:after,.fasdr:after,.fasds:after,.fasdt:after{content:var(--fa--fa)}.fa-classic.fa-duotone{fo",
+      "postData": null
+    },
+    {
+      "url": "https://rs.fullstory.com/rec/page",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1481,
+      "interesting": true,
+      "preview": "{\"Consented\":false,\"CookieDomain\":\"larkaustin.com\",\"PrivacyHash\":\"\",\"UserUUID\":\"f3b3854b-b58f-4770-a1c5-12e630dc918b\",\"SessionUUID\":\"92e52850-a804-445f-bf0c-ce81ec52d3d5\",\"PageUUID\":\"81c07bb7-3095-472c-a15a-9bf35c7f5c64\",\"UserIntId\":\"0\",\"SessionIntId\":\"0\",\"PageIntId\":\"0\",\"EmbedToken\":\"\",\"PageStart\":1783482412367,\"IsNewSession\":false,\"Flags\":{\"AjaxFetch\":true,\"AjaxWatcher\":true,\"CaptureAnimations\":true,\"ConsoleWatcher\":true,\"FetchChildIntegrations\":true,\"FetchIntegrations\":true,\"GetCurrentSession\":true,\"UseBufferedPO\":true,\"UseClientSideId\":true,\"UseCompression\":true,\"UseDwellTime\":true,\"UseLZEncoding\":true,\"UseStatelessConsent\":true,\"UseStaticSettings\":true,\"UseTreeWalker\":true},\"GCLBSubdomain\":\"rs\",\"Blocks\":[],\"Watches\":[],\"AjaxFetchEnabled\":true,\"AjaxWatcherEnabled\":true,\"ConsoleWatcherEnabled\":true,\"GetCurrentSessionEnabled\":true,\"ResourceUploadingEnabled\":false,\"WhitelistElementsEnabled\":false,\"ElementBlocks\":[],\"ElementDeferreds\":[],\"ElementKeeps\":[],\"ElementWatches\":[],\"UrlKeeps\":[],\"DwellTime\":0,\"AjaxWatches\":[],\"OrgSettings\":{\"AttributeBlocklist\":[],\"HttpRequestHeadersAllowlist\":[],\"HttpResponseHeadersAllowlist\":[],\"MaxAjaxPayloadLength\":0,\"MaxConsoleLogPerPage\":0,\"MaxPerfMarksPerPage\":0,\"MaxUrlLength\":0,\"RecordPerformanceResourceImg\":false,\"RecordPerformanceResourceTiming\":false,\"SessionLimits\":{\"MaxPages\":0},\"UrlPathBlocklist\":[],\"UrlPrivacyConfig\":[],\"UrlQueryStringBlocklist\":[]},\"BehaviorSignalSettings\":{\"ElementBlocks\":[]},\"DataLayerRules\":[]}\n",
+      "postData": "{\"OrgId\":\"o-1NFW5R-na1\",\"UserId\":\"\",\"SessionId\":\"cfac6296-989e-41a1-921d-3e04d535387d\",\"PageId\":\"9b3cb8b8-31d1-465f-8415-73aa4e390fdb\",\"Url\":\"https://larkaustin.com/rates-floorplans/\",\"Base\":\"https://larkaustin.com/rates-floorplans/\",\"Width\":1440,\"Height\":900,\"ScreenWidth\":1440,\"ScreenHeight\":900,\"SnippetVersion\":\"1.3.0\",\"Referrer\":\"\",\"Preroll\":2328,\"Doctype\":\"<!DOCTYPE html>\",\"CompiledVersion\":\"2a079539c84f3abe3015464484b3a6271debf951\",\"CompiledTimestamp\":1783101399,\"TabId\":\"44ce4976fa0a18\",\"Se"
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/f1ba5a20-d207-4e5a-879e-65199e7d0a53/building/50686e00-5caa-11ee-b427-1758177bd1cd/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2835,
+      "interesting": true,
+      "preview": "{\"id\":16249,\"orgId\":444,\"name\":\"Lark Austin\",\"userId\":22645075,\"active\":1,\"userFirstName\":\"Liam\",\"userLastName\":\"A\",\"primaryColor\":\"#4A68A1\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Liam! If you have any questions about Lark Austin or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/Hy9oGTftzwQFEXUx7\",\"chatWidgets\":null,\"streetAddress\":\"2100 Nueces Street\",\"postalCode\":\"78705\",\"state\":\"TX\",\"phoneNumber\":\"+14323563019\",\"textWithUsPhoneNumber\":\"+18335455378\",\"layoutOptions\":[{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"},{\"value\":0,\"label\":\"Studio\"},{\"value\":10,\"label\":\"One bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":\"\",\"escortedToursLink\":\"\",\"virtualToursLink\":\"\",\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":null,\"usesDynamicScheduling\":true,\"numAvailableU",
+      "postData": null
+    },
+    {
+      "url": "https://api.theconversioncloud.com/public_token",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 2690,
+      "interesting": true,
+      "preview": "{\"ga_id\":\"\",\"gm_id\":\"G-Y2M99VJ265\",\"data_layer_name\":\"\",\"host_element_id\":\"clx-drawer\",\"host_element_type\":\"div\",\"host_element_parent\":\"body\",\"meet_elise_config\":{\"enabled\":false,\"modules\":{}},\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjo3NTA4LCJpYXQiOjE3ODM0ODI0MTIsImV4cCI6MTc4MzY1NTIxMn0.jdqowexcxOUf8NhuFlG2o85C3ue5QVD40HuGXMURoNs\",\"company_id\":6283,\"company_phone\":\"+14323563019\",\"agency_id\":null,\"widget_hidden\":false,\"widget_disabled\":false,\"widget_animation_style\":\"heartBeat\",\"widget_skin\":\"default\",\"widget_skin_desktop\":\"default\",\"widget_skin_mobile\":\"default\",\"is_mini\":false,\"is_ulm_company\":false,\"crm_step_flags\":[],\"widgets_order\":[\"MODULE_CONCESSIONMANAGER\",\"MODULE_CHATBOT\"],\"widgets_order_mobile\":[\"MODULE_CONCESSIONMANAGER\",\"MODULE_CHATBOT\"],\"hidden_widgets\":[],\"hidden_widgets_mobile\":[],\"collapse_threshhold\":4,\"collapse_threshhold_mobile\":4,\"widget_spacer_color\":\"transparent\",\"widget_spacer_enabled\":false,\"widget_adjustments\":{\"top\":0,\"left\":0,\"right\":0,\"bottom\":65,\"mobile_top\":0,\"mobile_left\":0,\"mobile_right\":0,\"mobile_bottom\":10},\"widget_launcher_button\":\"multi\",\"widgetbar_expanded\":false,\"widget_position\":\"bottom-left\",\"widget_position_mobile\":\"bottom-left\",\"widget_draggable\":false,\"widget_color_invert\":false,\"widget_icons_only_mobile\":false,\"widget_icons_only_desktop\":false,\"widget_direction\":\"horizontal\",\"widget_icons_only\":false,\"widget_logo\":null,\"widget_notification_bar_message\":\"\",\"widget_notification_bar_color\":\"\",\"widget_notification_bar_back",
+      "postData": "{\"api_key\":\"9b71a5cd-8faf-4166-95e6-5f24d2cff3fc\"}"
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/17495459113/?random=1783482412587&cv=11&fst=1783482412587&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761v9227839669z89193071640za20gzb9193071640zd9193071640xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395333~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&rcb=5&label=9lKNCP32vIobEKmKvpZB&capi=1&frm=0&tiba=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=961312626.1783482412&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3206,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17495459113/?random=1336816961&cv=11&fst=1783482412587&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761v9227839669z89193071640za20gzb9193071640zd9193071640xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395333~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&rcb=5&label=9lKNCP32vIobEKmKvpZB&capi=1&frm=0&tiba=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=961312626.1783482412&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKMHRyaWdnZXIsIG5vdC1ldmVudC1zb3VyY2UsIG5vdC1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=CgEA&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHJWBCvwjkMrLUzDabsmB74GXJ5D8tFHGMg&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQvo6-xjVDXDfZGurvFmuC3jqGoSVV7Wh3FDEoOGNr5JPJrlF8Pz5GxoCS-k&pscrd=IhMIrICw3ZXClQMVv-n1Ah0OvRv0OhdodHRwczovL2xhcmthdXN0aW4uY29tL0JXQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWkwQXVmW",
+      "postData": null
+    },
+    {
+      "url": "https://api.theconversioncloud.com/api/concessions/9187",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1529,
+      "interesting": true,
+      "preview": "{\"id\":9187,\"company_id\":6283,\"offer_text\":\"Waived Add-Ons!\",\"offer_description\":\"Sign today & get your add-on upgrades included on us!\",\"offer_menu_title\":\"Waived Add-Ons!\",\"call_to_action\":\"Save Today!\",\"disclaimer\":\"Contact us now for more information and secure your spot!\",\"fine_print\":\"Contact us for details\",\"image\":null,\"active\":true,\"question_bundle\":{\"questions\":[{\"id\":1,\"tag\":\"Ad hoc\",\"level\":\"global\",\"text\":\"What type of floor plan are you interested in?\",\"response_format\":\"text\",\"picklist\":[],\"business_category_id\":null},{\"id\":1,\"tag\":\"Ad hoc\",\"level\":\"global\",\"text\":\"What is your preferred move-in date?\",\"response_format\":\"text\",\"picklist\":[],\"business_category_id\":null},{\"id\":1,\"tag\":\"Ad hoc\",\"level\":\"global\",\"text\":\"What is the budget you hope to stay within?\",\"response_format\":\"text\",\"picklist\":[],\"business_category_id\":null}]},\"suggest_schedule_appointment\":false,\"pathnames\":[],\"hide_offer_on_specific_pages\":false,\"concession_automation_enabled\":false,\"widget_icon\":\"clxicon-icons_info\",\"create_success_message\":\"\",\"thanks_for_concession_manager_text\":\"\",\"submission_button_text\":\"Submit\",\"is_ulm_offer\":false,\"order\":0,\"template\":\"floor_plans\",\"accepting_influencers_info\":false,\"question1\":\"What type of floor plan are you interested in?\",\"question2\":\"What is your preferred move-in date?\",\"question3\":\"What is the budget you hope to stay within?\",\"question4\":null,\"question5\":null,\"question6\":null,\"question7\":null,\"question8\":null,\"question9\":null,\"question10\":null,",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/16249/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5883,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":45,\"availableTourStartTimes\":[\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:45:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:15:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:45:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T15:15:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:45:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:45:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:15:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:45:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T15:15:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:45:00-05:00\",\"2026-07-10T10:00:00-05:00\",\"2026-07-10T11:30:00-05:00\",\"2026-07-10T12:15:00-05:00\",\"2026-07-10T13:00:00-05:00\",\"2026-07-10T13:45:00-05:00\",\"2026-07-10T14:30:00-05:00\",\"2026-07-10T15:15:00-05:00\",\"2026-07-10T16:00:00-05:00\",\"2026-07-10T16:45:00-05:00\",\"2026-07-13T10:00:00-05:00\",\"2026-07-13T10:45:00-05:00\",\"2026-07-13T11:30:00-05:00\",\"2026-07-13T12:15:00-05:00\",\"2026-07-13T13:00:00-05:00\",\"2026-07-13T13:45:00-05:00\",\"2026-07-13T14:30:00-05:00\",\"2026-07-13T15:15:00-05:00\",\"2026-07-13T16:00:00-05:00\",\"2026-07-13T16:45:00-05:00\",\"2026-07-14T10:00:00-05:00\",\"2026-07-14T10:45:00-05:00\",\"2026-07-14T11:30:00-05:00\",\"2026-07-14T12:15:00-05:00\",\"2026-07-14T13:00:00-05:00\",\"2026-07-14T13:45:00-05:00\",\"2026-07-14T14:30:00-05:00\",\"2026-07-14T15:15:00-05:00\",\"2026-07-14T16:00:00-05:00\",\"2026-07-14T16:45:00-05:00\",\"2026-07-15T10:00:00-05:00\",\"2026-07-15T10:",
+      "postData": null
+    },
+    {
+      "url": "https://kit.fontawesome.com/1c25528784/127053005/kit-upload.css",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&ae=g&auid=961312626.1783482412&dt=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&en=page_view&dl=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&scrsrc=www.googletagmanager.com&rnd=1497324172.1783482412&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v9193071640za200zd9193071640xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~118395334~118897921~118897931~119027224&apve=1&apvf=f&apvc=1&tft=1783482412175&tfd=2400&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v5-font-face.min.css?token=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v4-font-face.min.css?token=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=961312626.1783482412&gtm=45He6761v9193071640za200zd9193071640xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-Y2M99VJ265&gtm=45je6761v894726891z89193071640za20gzb9193071640zd9193071640&_p=1783482411818&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=174424629&_eu=EAAAAGAC&are=1&cid=664820308.1783482412&ec_mode=a&frm=0&ir=1&pscdl=noapi&rcb=12&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895&sid=1783482412&sct=1&seg=0&dl=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&dt=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2537",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-5WFZ32DYHG&gtm=45je6761v9176526776z89193071640za20gzb9193071640zd9193071640&_p=1783482411818&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=769637118&are=1&cid=664820308.1783482412&frm=0&pscdl=noapi&rcb=10&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783482412&sct=1&seg=0&dl=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&dt=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&en=page_view&_fv=1&_ss=1&tfd=2578",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-WFM7T5LM8L&gtm=45je6761v9176526776z89193071640za20gzb9193071640zd9193071640&_p=1783482411818&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=664820308.1783482412&frm=0&pscdl=noapi&rcb=10&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783482412&sct=1&seg=0&dl=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&dt=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&en=page_view&_fv=1&_ss=1&tfd=2580",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/16703802375/?random=1783482412560&cv=11&fst=1783482412560&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761z89193071640za20gzb9193071640zd9193071640xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~118897921~118897931~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&rcb=19&frm=0&tiba=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=961312626.1783482412&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/17495459113/?random=1783482412593&cv=11&fst=1783482412593&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761v9227839669z89193071640za20gzb9193071640zd9193071640xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395333~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&rcb=5&frm=0&tiba=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=961312626.1783482412&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&ae=g&auid=961312626.1783482412&dt=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&dl=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&scrsrc=www.googletagmanager.com&rnd=1497324172.1783482412&navt=n&npa=0&_tu=CA&gtm=45be6761z89193071640za20gzb9193071640zd9193071640xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~118897921~118897931~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-16703802375&tid=AW-16703802375&tft=1783482412565&tfd=2790&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://tags.srv.stackadapt.com/sa.jpeg",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/jpeg",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&ae=g&auid=961312626.1783482412&dt=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&dl=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&scrsrc=www.googletagmanager.com&rnd=1497324172.1783482412&navt=n&npa=0&_tu=CA&gtm=45be6761v9227839669z89193071640za20gzb9193071640zd9193071640xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395333~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-17495459113&tid=AW-17495459113&tft=1783482412597&tfd=2822&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://tags.srv.stackadapt.com/sa.jpeg",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/jpeg",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://tags.srv.stackadapt.com/saq_pxl?uid=9gRT_nkFKqUlGKxTk9Nglw&is_js=true&landing_url=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&t=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&tip=k7erbm0CrpfaMHv9b7ni32LqDxxlF28bol3JOXkeTdE&host=https%3A%2F%2Flarkaustin.com&sa_conv_data_css_value=&sa_conv_data_image_value=ffd8ffe000104a46494600010101006000600000ffdb004300080606070605080707070909080a0c140d0c0b0b0c1912130f141d1a1f1e1d1a1c1c20242e2720222c231c1c2837292c30313434341f27393d38323c2e333432ffdb0043010909090c0b0c180d0d1832211c213232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232ffc00011080001000103012200021101031101ffc4001f0000010501010101010100000000000000000102030405060708090a0bffc400b5100002010303020403050504040000017d01020300041105122131410613516107227114328191a1082342b1c11552d1f02433627282090a161718191a25262728292a3435363738393a434445464748494a535455565758595a636465666768696a737475767778797a838485868788898a92939495969798999aa2a3a4a5a6a7a8a9aab2b3b4b5b6b7b8b9bac2c3c4c5c6c7c8c9cad2d3d4d5d6d7d8d9dae1e2e3e4e5e6e7e8e9eaf1f2f3f4f5f6f7f8f9faffc4001f0100030101010101010101010000000000000102030405060708090a0bffc400b51100020102040403040705040400010277000102031104052131061241510761711322328108144291a1b1c109233352f0156272d10a162434e125f11718191a262728292a35363738393a434445464748494a535455565758595a636465666768696a737475767778797a82838485868788898a92939495969798999aa2a3a4a5a6a7a8a9aab2b3b4b5b6b7b8b9bac2c3c4c5c6c7c8c9cad2d3d4d5d6d7d8d9dae2e3e4e5e6e7e8e9eaf2f3f4f5f6f7f8f9faffda000c03010002110311003f00f7fa28a2803fffd9c64e40094834546a523a84209b0eb24349886bb7&l_src=&l_src_d=&u_src=&u_src_d=&shop=false&sa-user-id-v4=s%253A.o6W7wkJsHSTU4%252BLlDruZ%252FwNjVcUZZMvakQpSatDoAgo&sa-user-id-v3=s%253A.o6W7wkJsHSTU4%252BLlDruZ%252FwNjVcUZZMvakQpSatDoAgo&sa-user-id-v2=s%253Axk5ACUg0VGpSOoQgmw6yQ0mIa7c.IIvk3dryjZmXlA8f2Gy1kHm5NFg8splvTO9LFPsxTKA&sa-user-id=s%253A0-c64e4009-4834-546a-523a-84209b0eb243.M9ILUOQFN9Xs3g933DjQX0w11O%252B2oKhE3a8CHN2gK3Q",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/plain; charset=utf-8",
+      "len": 116,
+      "interesting": false
+    },
+    {
+      "url": "https://api.theconversioncloud.com/public_apps_view",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 69,
+      "interesting": false
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17495459113/?random=1336816961&cv=11&fst=1783482412587&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761v9227839669z89193071640za20gzb9193071640zd9193071640xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395333~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&rcb=5&label=9lKNCP32vIobEKmKvpZB&capi=1&frm=0&tiba=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=961312626.1783482412&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKMHRyaWdnZXIsIG5vdC1ldmVudC1zb3VyY2UsIG5vdC1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=CgEA&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHJWBCvwjkMrLUzDabsmB74GXJ5D8tFHGMg&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQvo6-xjVDXDfZGurvFmuC3jqGoSVV7Wh3FDEoOGNr5JPJrlF8Pz5GxoCS-k&pscrd=IhMIrICw3ZXClQMVv-n1Ah0OvRv0OhdodHRwczovL2xhcmthdXN0aW4uY29tL0JXQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWkwQXVmWDJ0Wm10dTFjaG44STd0RjktNmlJbFhZbnNSUUVqeFZGcnB1SkYyVl9FZlNseFVNa0dONkNLWGk0egwICWIICAAQABgAIAA",
+      "method": "POST",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50686e00-5caa-11ee-b427-1758177bd1cd/chat-ui-feature-flag?building_slug=50686e00-5caa-11ee-b427-1758177bd1cd&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/1p-conversion/17495459113/?random=1336816961&cv=11&fst=1783482412587&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761v9227839669z89193071640za20gzb9193071640zd9193071640xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395333~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Flarkaustin.com%2Frates-floorplans%2F&rcb=5&label=9lKNCP32vIobEKmKvpZB&capi=1&frm=0&tiba=Rates%2FFloorplans%20-%20Studio%2C%201%2C%202%2C%203%2C%204%20Bedroom%20Apartments%20in%20Austin%2C%20TX&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=961312626.1783482412&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKMHRyaWdnZXIsIG5vdC1ldmVudC1zb3VyY2UsIG5vdC1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=CgEA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQvo6-xjVDXDfZGurvFmuC3jqGoSVV7Wh3FDEoOGNr5JPJrlF8Pz5GxoCS-k&pscrd=IhMIrICw3ZXClQMVv-n1Ah0OvRv0OhdodHRwczovL2xhcmthdXN0aW4uY29tL0JXQ2hBSThNZXkwZ1lRanNqXzdOV0s5cWtSRWkwQXVmWDJ0Wm10dTFjaG44STd0RjktNmlJbFhZbnNSUUVqeFZGcnB1SkYyVl9FZlNseFVNa0dONkNLWGk0egwICWIICAAQABgAIAA&is_vtc=1&cid=CAQS0wEAEQoqgd7gsfMmk9oaUQCaL1R31E2BcMWYC8qrRhmZ7S-L2yZWPW1osYv67KVGgEPZkcuWuStMr43jrcmpyEm4wOQv2QRUehdOWA_e63ZzR2-zB0b9mwu4OP-tfn4TGZgo7A3UBlk5zXvSBfVyoY18Yb8VlqifYgK7xz5pp9tNVI6J85DneMOp55WcOU4TfGiDGmuazIfnMusmFtILLh__TWAPSkt0-xmnONSarHsY-ZK9A57Dm2FCXliUcEb7Lbs8J5_r3IqmMrbHZSL0iA3DgcKg&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHNwbCvDSXNDGfhZXwY9CnKmnx3zHp16DCg&random=1950347127",
+      "method": "GET",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.theconversioncloud.com/widget_metrics",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 55,
+      "interesting": false
+    },
+    {
+      "url": "https://api.theconversioncloud.com/widget_metrics/22fd2eda-39c1-460b-a9ea-ce0f52b726a2/performance",
+      "method": "POST",
+      "status": 201,
+      "ct": "text/html",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50686e00-5caa-11ee-b427-1758177bd1cd/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 36,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50686e00-5caa-11ee-b427-1758177bd1cd/chat-ui-feature-flag?building_slug=50686e00-5caa-11ee-b427-1758177bd1cd&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50686e00-5caa-11ee-b427-1758177bd1cd/chat-ui-feature-flag?building_slug=50686e00-5caa-11ee-b427-1758177bd1cd&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50686e00-5caa-11ee-b427-1758177bd1cd/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 195,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50686e00-5caa-11ee-b427-1758177bd1cd/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    },
+    {
+      "url": "https://rs.fullstory.com/rec/bundle/v2?OrgId=o-1NFW5R-na1&UserId=f3b3854b-b58f-4770-a1c5-12e630dc918b&SessionId=92e52850-a804-445f-bf0c-ce81ec52d3d5&PageId=81c07bb7-3095-472c-a15a-9bf35c7f5c64&Seq=1&ClientTime=1783482414955&CompiledVersion=2a079539c84f3abe3015464484b3a6271debf951&PageStart=1783482412393&PrevBundleTime=0&LastActivity=2364&IsNewSession=true&ContentEncoding=gzip",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 29,
+      "interesting": false
+    },
+    {
+      "url": "https://rs.fullstory.com/rec/bundle/v2?OrgId=o-1NFW5R-na1&UserId=f3b3854b-b58f-4770-a1c5-12e630dc918b&SessionId=92e52850-a804-445f-bf0c-ce81ec52d3d5&PageId=81c07bb7-3095-472c-a15a-9bf35c7f5c64&Seq=2&ClientTime=1783482417432&CompiledVersion=2a079539c84f3abe3015464484b3a6271debf951&PageStart=1783482412393&PrevBundleTime=1783482415035&LastActivity=4858&IsNewSession=true&ContentEncoding=gzip",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 29,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://larkaustin.com/rates-floorplans/#",
+      "text": ""
+    },
+    {
+      "href": "https://larkaustin.com/rates-floorplans/",
+      "text": "Rates/Floorplans"
+    },
+    {
+      "href": "https://larkaustin.com/rates-floorplans/#floorplan-1",
+      "text": "4 Bedrooms"
+    },
+    {
+      "href": "https://larkaustin.com/rates-floorplans/#floorplan-2",
+      "text": "3 Bedrooms"
+    },
+    {
+      "href": "https://larkaustin.com/rates-floorplans/#floorplan-3",
+      "text": "2 Bedrooms"
+    },
+    {
+      "href": "https://larkaustin.com/rates-floorplans/#floorplan-4",
+      "text": "Studio"
+    },
+    {
+      "href": "https://larkaustin.com/rates-floorplans/#floorplan-5",
+      "text": "1 Bedroom"
+    },
+    {
+      "href": "https://larkaustin.com/rates-floorplans/#special-banner",
+      "text": "Specials"
+    },
+    {
+      "href": "https://larkaustin.com/wp-content/uploads/sites/14/2025/03/LAUS_Floorplans_4x4_UPDATED.pdf",
+      "text": "Download Floorplan PDF"
+    },
+    {
+      "href": "https://larkaustin.com/wp-content/uploads/sites/14/2020/05/LAUS_Floorplans_Downloadable-3x3_0513.pdf",
+      "text": "Download Floorplan PDF"
+    },
+    {
+      "href": "https://larkaustin.com/wp-content/uploads/sites/14/2025/03/LAUS_Floorplans_Downloadable_2x2.pdf",
+      "text": "Download Floorplan PDF"
+    },
+    {
+      "href": "https://larkaustin.com/wp-content/uploads/sites/14/2020/05/LAUS_Floorplans_Downloadable-Sutdio_0513.pdf",
+      "text": "Download Floorplan PDF"
+    },
+    {
+      "href": "https://larkaustin.com/wp-content/uploads/sites/14/2020/05/LAUS_Floorplans_Downloadable-1x1_0513.pdf",
+      "text": "Download Floorplan PDF"
+    }
+  ],
+  "title": "Rates/Floorplans - Studio, 1, 2, 3, 4 Bedroom Apartments in Austin, TX",
+  "error": null,
+  "html_len": 788661
+}

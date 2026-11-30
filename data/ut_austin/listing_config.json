@@ -331,19 +331,13 @@
    "address": "3401 Red River Street, Austin, TX 78705",
    "building_type": "apartment",
    "source_id": "src_6620afd7",
-   "backend": "text_plan_list",
+   "backend": "text_plan_live",
    "url": "https://thehiveredriver.com/floor-plans/",
-   "params": {
-    "html_files": [
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/the-hive-red-river/floorplans.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/the-hive-red-river/floorplans2.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/the-hive-red-river/fpdetail.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/the-hive-red-river/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 6,
    "detected_priced": 2,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-30",
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)"
   },
   {
    "objectID": "legacy-on-rio",
@@ -781,19 +775,18 @@
    "address": "910 W 26th St, Austin, TX 78705,",
    "building_type": "student_housing",
    "source_id": "src_326d0858",
-   "backend": "text_plan_list",
-   "url": "https://www.westsidegroup.com/barranca-square-apartments/apartments/",
+   "backend": "westside_prose",
+   "url": "https://www.westsidegroup.com/barranca-square-apartments/",
    "params": {
-    "html_files": [
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/barranca-square-student-apartments/floorplans.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/barranca-square-student-apartments/floorplans2.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/barranca-square-student-apartments/fpdetail.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/barranca-square-student-apartments/home.html"
+    "portal": "https://westsidegroup.appfolio.com",
+    "address_match": [
+     "barranca"
     ]
    },
    "detected_rows": 1,
    "detected_priced": 0,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-30",
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)"
   },
   {
    "objectID": "montage-apartments",
@@ -822,19 +815,13 @@
    "address": "2604 Manor Rd, Austin, TX 78722",
    "building_type": "apartment",
    "source_id": "src_157c6bf6",
-   "backend": "rentcafe_inline",
-   "url": "http://www.volumeapartments.com/floorplans",
-   "params": {
-    "html_files": [
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/volume/floorplans.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/volume/floorplans2.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/volume/fingerprint.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/volume/home.html"
-    ]
-   },
+   "backend": "rentcafe_ysi",
+   "url": "https://www.volumeapartments.com/floorplans",
+   "params": {},
    "detected_rows": 7,
    "detected_priced": 7,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-30",
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)"
   },
   {
    "objectID": "hyde-park-court",
@@ -940,19 +927,18 @@
    "address": "3408 Speedway, Austin, TX 78705",
    "building_type": "apartment",
    "source_id": "src_fa45fcce",
-   "backend": "text_plan_list",
-   "url": "https://www.westsidegroup.com/melroy-apartments/apartments/",
+   "backend": "westside_prose",
+   "url": "https://www.westsidegroup.com/melroy-apartments/",
    "params": {
-    "html_files": [
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/melroy-apartments/floorplans.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/melroy-apartments/floorplans2.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/melroy-apartments/fpdetail.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/melroy-apartments/home.html"
+    "portal": "https://westsidegroup.appfolio.com",
+    "address_match": [
+     "melroy"
     ]
    },
    "detected_rows": 1,
    "detected_priced": 0,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-30",
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)"
   },
   {
    "objectID": "su-casa-apartment-homes",
@@ -1463,19 +1449,13 @@
    "address": "4003 Red River Street, Austin, TX 78751",
    "building_type": "apartment",
    "source_id": "src_4d4220ac",
-   "backend": "rentcafe_inline",
+   "backend": "rentcafe_ysi",
    "url": "https://www.north40apts.com/floorplans",
-   "params": {
-    "html_files": [
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/north-40/floorplans.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/north-40/floorplans2.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/north-40/fingerprint.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/north-40/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-30",
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand) - headless gets the RentCafe wall; needs a Chrome rescue or profile solve"
   },
   {
    "objectID": "avana-apartments",
@@ -1483,19 +1463,13 @@
    "address": "4525 Guadalupe, Austin, TX 78751",
    "building_type": "apartment",
    "source_id": "src_e03974e5",
-   "backend": "rentcafe_inline",
+   "backend": "rentcafe_ysi",
    "url": "https://www.avanaatx.com/floorplans",
-   "params": {
-    "html_files": [
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/avana-apartments/floorplans.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/avana-apartments/floorplans2.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/avana-apartments/fingerprint.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/avana-apartments/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 4,
    "detected_priced": 4,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-30",
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)"
   },
   {
    "objectID": "mosaic-at-mueller",
@@ -1593,19 +1567,13 @@
    "address": "2802 Nueces St, Austin, TX 78705, USA",
    "building_type": "condo",
    "source_id": "src_48213d0b",
-   "backend": "text_plan_list",
+   "backend": "no_public_pricing",
    "url": "https://www.realtyprosaustin.com/ut-condo-guide/wedgewood-condominiums/floor-plans/",
-   "params": {
-    "html_files": [
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/wedgewood-condos/floorplans.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/wedgewood-condos/floorplans2.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/wedgewood-condos/fpdetail.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/wedgewood-condos/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 5,
    "detected_priced": 1,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-30",
+   "source_note": "realtyprosaustin condo-guide page is gone (404, 2026-11-30); saved rows were listing blurbs (\"Nice\", \"Move in ready!\"), not plans"
   },
   {
    "objectID": "lenox-condos",
@@ -1613,19 +1581,13 @@
    "address": "915 W 23rd St, Austin, TX 78705, USA",
    "building_type": "condo",
    "source_id": "src_7d41a751",
-   "backend": "text_plan_list",
+   "backend": "no_public_pricing",
    "url": "https://www.realtyprosaustin.com/ut-condo-guide/lennox-condominiums/floor-plans/",
-   "params": {
-    "html_files": [
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/lenox-condos/floorplans.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/lenox-condos/floorplans2.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/lenox-condos/fpdetail.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/lenox-condos/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 4,
    "detected_priced": 0,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-30",
+   "source_note": "realtyprosaustin condo-guide page is gone (404, 2026-11-30); saved rows were listing blurbs (\"Nice\", \"Move in ready!\"), not plans"
   },
   {
    "objectID": "salado-place",
@@ -1674,19 +1636,13 @@
    "address": "914 W 26th St, Austin, TX 78705, USA",
    "building_type": "condo",
    "source_id": "src_447c64d6",
-   "backend": "text_plan_list",
+   "backend": "no_public_pricing",
    "url": "https://www.realtyprosaustin.com/ut-condo-guide/westridge-condominiums/floor-plans/",
-   "params": {
-    "html_files": [
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/west-ridge-condos/floorplans.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/west-ridge-condos/floorplans2.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/west-ridge-condos/fpdetail.html",
-     "/Users/elijahwangchen/FML_rebuild/data/ut_austin/raw/west-ridge-condos/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 4,
    "detected_priced": 0,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-30",
+   "source_note": "realtyprosaustin condo-guide page is gone (404, 2026-11-30); saved rows were listing blurbs (\"Nice\", \"Move in ready!\"), not plans"
   },
   {
    "objectID": "the-block-on-25th-west",

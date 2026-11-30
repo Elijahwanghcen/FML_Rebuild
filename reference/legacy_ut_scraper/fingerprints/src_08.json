@@ -1,0 +1,160 @@
+{
+  "src_id": "src_08",
+  "url": "https://www.21rio.com/floor-plans/",
+  "final_url": "https://www.21rio.com/floor-plans/",
+  "platforms": {
+    "entrata": 2,
+    "sightmap": 1,
+    "wordpress": 1,
+    "entrata_embed": 1
+  },
+  "network": [
+    {
+      "url": "https://www.21rio.com/wp-json/theme/entrata/v1/lead-source-tracking/",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 1372,
+      "interesting": true,
+      "preview": "[{\"@attributes\":{\"name\":\"Apartments.com\",\"id\":94982,\"webVisible\":\"true\",\"vanityNumber\":\"7373583911\"}},{\"@attributes\":{\"name\":\"Bonfire Text\",\"id\":97615,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Email Campaign\",\"id\":97074,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Google Search\",\"id\":95130,\"webVisible\":\"true\",\"vanityNumber\":\"7373583913\"}},{\"@attributes\":{\"name\":\"Housing Fair\",\"id\":95132,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Internet (Non-specific)\",\"id\":95124,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Other\",\"id\":95100,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Outreach\\/ Flyer\",\"id\":97616,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Property Website\",\"id\":95134,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Rentcollegepads.com\",\"id\":95428,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Signage\",\"id\":95648,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Social Media\",\"id\":97582,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"University Student List\",\"id\":97117,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Unknown\",\"id\":95234,\"webVisible\":\"false\"}},{\"@attributes\":{\"name\":\"Website\",\"id\":94978,\"webVisible\":\"true\",\"vanityNumber\":\"7373583915\"}},{\"@attributes\":{\"name\":\"Word of Mouth\",\"id\":95127,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Yelp\",\"id\":95185,\"webVisible\":\"true\"}},{\"@attributes\":{\"name\":\"Youtube\",\"id\":95655,\"webVisible\":\"true\"}}]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/6b808682-867f-4ad1-9e7e-68c2855c68eb/building/1f945dc6-dae8-11ef-9964-0bfd99c5065e/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2807,
+      "interesting": true,
+      "preview": "{\"id\":124241,\"orgId\":776,\"name\":\"21 Rio\",\"userId\":26194123,\"active\":1,\"userFirstName\":\"Emma\",\"userLastName\":\"E\",\"primaryColor\":\"#b8552e\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Emma! If you have any questions about 21 Rio or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/dTVdzvsv2T2j82eL8\",\"chatWidgets\":null,\"streetAddress\":\"2101 Rio Grande Street\",\"postalCode\":\"78705\",\"state\":\"TX\",\"phoneNumber\":\"(512) 391-1991\",\"textWithUsPhoneNumber\":\"+18778799359\",\"layoutOptions\":[{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"},{\"value\":10,\"label\":\"One bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":null,\"escortedToursLink\":null,\"virtualToursLink\":null,\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"usesDynamicScheduling\":false,\"numAvailableUnits\":20,\"shouldBuildingScheduleTo",
+      "postData": null
+    },
+    {
+      "url": "https://www.21rio.com/wp-json/theme/entrata/v1/floor-plans",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 326510,
+      "interesting": true,
+      "preview": "{\"categories\":{\"1 Bedroom\":{\"description\":\"\",\"floorplans\":[{\"id\":4970,\"name\":\"A1 City\",\"slug\":\"a1-city\",\"thumbnail\":{\"abs_url\":null,\"object_type\":\"image\",\"file_loc\":\"\\/home\\/up202521rio\\/public_html\\/wp-content\\/uploads\\/2025\\/09\\/258697_100059722_668c30fdc5f037.78815186822.png\",\"file\":\"2025\\/09\\/258697_100059722_668c30fdc5f037.78815186822.png\",\"id\":5082,\"sizes\":{\"thumbnail\":{\"file\":\"258697_100059722_668c30fdc5f037.78815186822-150x150.png\",\"width\":150,\"height\":150,\"mime-type\":\"image\\/png\",\"filesize\":12730},\"placeholder\":{\"file\":\"258697_100059722_668c30fdc5f037.78815186822-40x40.png\",\"width\":40,\"height\":40,\"mime-type\":\"image\\/png\",\"filesize\":1949}},\"caption\":\"\",\"ImageClass\":\"Timber\\\\Image\",\"PostClass\":\"Timber\\\\Post\",\"TermClass\":\"Timber\\\\Term\",\"custom\":[],\"ID\":5082,\"post_author\":\"1\",\"post_content\":\"\",\"post_date\":\"2025-09-30 17:17:15\",\"post_excerpt\":\"\",\"post_parent\":0,\"post_status\":\"inherit\",\"post_title\":\"258697_100059722_668c30fdc5f037.78815186822.png\",\"post_type\":\"attachment\",\"slug\":null,\"filesize\":947983,\"image_meta\":{\"aperture\":\"0\",\"credit\":\"\",\"camera\":\"\",\"caption\":\"\",\"created_timestamp\":\"0\",\"copyright\":\"\",\"focal_length\":\"0\",\"iso\":\"0\",\"shutter_speed\":\"0\",\"title\":\"\",\"orientation\":\"0\",\"keywords\":[]},\"wp-smush-ignore-bulk\":\"0\",\"_wp_attachment_metadata\":\"a:6:{s:5:\\\"width\\\";i:1000;s:6:\\\"height\\\";i:1000;s:4:\\\"file\\\";s:55:\\\"2025\\/09\\/258697_100059722_668c30fdc5f037.78815186822.png\\\";s:8:\\\"filesize\\\";i:947983;s:5:\\\"sizes\\\";a:2:{s:9:\\\"thumbnail\\\";a:5:{s:4:\\\"file\\\";s:55:\\\"258697_10005",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1f945dc6-dae8-11ef-9964-0bfd99c5065e/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 278,
+      "interesting": true,
+      "preview": "[\"Social Media\",\"Signage\",\"Apartments.com\",\"Property Website\",\"Other\",\"Unknown\",\"Website\",\"Internet (Non-specific)\",\"Google Search\",\"Email Campaign\",\"Rentcollegepads.com\",\"Outreach/ Flyer\",\"University Student List\",\"Housing Fair\",\"Yelp\",\"Bonfire Text\",\"Youtube\",\"Word of Mouth\"]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/124241/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 12155,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":30,\"availableTourStartTimes\":[\"2026-07-07T14:30:00-05:00\",\"2026-07-07T15:00:00-05:00\",\"2026-07-07T15:30:00-05:00\",\"2026-07-07T16:00:00-05:00\",\"2026-07-07T16:30:00-05:00\",\"2026-07-07T17:00:00-05:00\",\"2026-07-07T17:30:00-05:00\",\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:30:00-05:00\",\"2026-07-08T11:00:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:00:00-05:00\",\"2026-07-08T12:30:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:30:00-05:00\",\"2026-07-08T14:00:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T15:00:00-05:00\",\"2026-07-08T15:30:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:30:00-05:00\",\"2026-07-08T17:00:00-05:00\",\"2026-07-08T17:30:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:30:00-05:00\",\"2026-07-09T11:00:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:00:00-05:00\",\"2026-07-09T12:30:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:30:00-05:00\",\"2026-07-09T14:00:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T15:00:00-05:00\",\"2026-07-09T15:30:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:30:00-05:00\",\"2026-07-09T17:00:00-05:00\",\"2026-07-09T17:30:00-05:00\",\"2026-07-10T10:00:00-05:00\",\"2026-07-10T10:30:00-05:00\",\"2026-07-10T11:00:00-05:00\",\"2026-07-10T11:30:00-05:00\",\"2026-07-10T12:00:00-05:00\",\"2026-07-10T12:30:00-05:00\",\"2026-07-10T13:00:00-05:00\",\"2026-07-10T13:30:00-05:00\",\"2026-07-10T14:00:00-05:00\",\"2026-07-10T14:30:00-05:00\",\"2026-07-10T15:00:00-05:00\",\"2026-07-10T15:",
+      "postData": null
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-SFHF6XDWCM&gtm=45je6760h1v9217178716z89217165173za20gzb9217165173zd9217165173&_p=1783451513486&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1856771398&_eu=AgAAAGAC&are=1&cid=884425021.1783451514&ec_mode=a&frm=0&pscdl=noapi&rcb=15&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616985~115938466~115938469~119027224~119527019~119576881~119576885~119576891~119576895&sid=1783451513&sct=1&seg=0&dl=https%3A%2F%2Fwww.21rio.com%2Ffloor-plans%2F&dt=Floor%20Plans%20%7C%2021%20Rio%20Apartments&en=page_view&_fv=1&_nsi=1&_ss=1&gap.plf=5&tfd=734",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-SFHF6XDWCM&gtm=45je6760h1v9217178716za20gzb9217165173zd9217165173&_p=1783451513486&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1856771398&_eu=AAgAAGQC&_prs=ok&are=1&cid=884425021.1783451514&ec_mode=a&frm=0&pscdl=noapi&rcb=15&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115616985~115938466~115938469~119027224~119527019~119576881~119576885~119576891~119576895&sid=1783451513&sct=1&seg=0&dl=https%3A%2F%2Fwww.21rio.com%2Ffloor-plans%2F&dt=Floor%20Plans%20%7C%2021%20Rio%20Apartments&en=floor_plans_page_view&_c=1&gap.plf=5&_et=2&tfd=741",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/measurement/conversion?random=1783451513859&cv=11&tid=G-SFHF6XDWCM&fst=1783451513859&fmt=8&en=floor_plans_page_view&gtm=45je6760h1v9217178716za20gzb9217165173zd9217165173xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~119027224~119527019~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&hl=en&gl=us&url=https%3A%2F%2Fwww.21rio.com%2Ffloor-plans%2F&gacid=884425021.1783451514&frm=0&tiba=Floor%20Plans%20%7C%2021%20Rio%20Apartments&npa=0&pscdl=noapi&auid=1282131378.1783451514&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&rcb=15&gap.plf=5",
+      "method": "POST",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/measurement/1p-conversion/?random=1355222988&cv=11&tid=G-SFHF6XDWCM&fst=1783451513859&fmt=8&en=floor_plans_page_view&gtm=45je6760h1v9217178716za20gzb9217165173zd9217165173xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~119027224~119527019~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&hl=en&gl=us&url=https%3A%2F%2Fwww.21rio.com%2Ffloor-plans%2F&gacid=884425021.1783451514&frm=0&tiba=Floor%20Plans%20%7C%2021%20Rio%20Apartments&npa=0&pscdl=noapi&auid=1282131378.1783451514&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&rcb=15&gap.plf=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQI&cerd=CgEA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQvjQZLuYkWWqrA9--RFqnt0udmCFM9yoKpwJhlOlAWSxINLpDnGK2BoCGjE&pscrd=IhMIxufXz6LBlQMVpKumBB1KUQyBOhZodHRwczovL3d3dy4yMXJpby5jb20vQldDaEFJOE1leTBnWVFqc2pfN05XSzlxa1JFaTBBdWZYMnRSY1M3b3NpMHpDZmc3WnA0NTRBaEFOOElsTWF6MFFRb2phV3hCSGZBVXE1UWxnVkhGT1VVXzR6DAgJYggIABAAGAAgAA",
+      "method": "GET",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1f945dc6-dae8-11ef-9964-0bfd99c5065e/chat-ui-feature-flag?building_slug=1f945dc6-dae8-11ef-9964-0bfd99c5065e&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1f945dc6-dae8-11ef-9964-0bfd99c5065e/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 37,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1f945dc6-dae8-11ef-9964-0bfd99c5065e/chat-ui-feature-flag?building_slug=1f945dc6-dae8-11ef-9964-0bfd99c5065e&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1f945dc6-dae8-11ef-9964-0bfd99c5065e/chat-ui-feature-flag?building_slug=1f945dc6-dae8-11ef-9964-0bfd99c5065e&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1f945dc6-dae8-11ef-9964-0bfd99c5065e/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.21rio.com/floor-plans/",
+      "text": "Sign within 24 hours to save $850 on waived fees!"
+    }
+  ],
+  "title": "Floor Plans | 21 Rio Apartments",
+  "error": null,
+  "html_len": 1004935
+}

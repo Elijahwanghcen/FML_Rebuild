@@ -1,0 +1,54 @@
+{
+  "src_id": "b4_11",
+  "url": "https://centralproperties.com/leon-place-condominiums/",
+  "final_url": "https://centralproperties.com/leon-place-condominiums/",
+  "platforms": {
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://centralproperties.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.7170113750191829:1783483520:rcAxr1M6XS4IHWXoFZbE06WTZiFlL8jGgOK4TLIqwWI/a17c5a7388bb16b5",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps_api_js_slo/log?hasfast=true",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 99,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps_api_js_slo/log?hasfast=true",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 99,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [],
+  "title": "Leon Place Condominiums – Campus & Central Properties",
+  "error": null,
+  "html_len": 211633
+}

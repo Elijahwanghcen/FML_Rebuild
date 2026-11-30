@@ -1,0 +1,376 @@
+{
+  "src_id": "b2_18",
+  "url": "https://redpoint-sanmarcos.com/rates-floorplans/",
+  "final_url": "https://redpoint-sanmarcos.com/rates-floorplans/",
+  "platforms": {
+    "entrata": 1,
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v4-shims.min.css?token=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 21082,
+      "interesting": true,
+      "preview": "/*!\n * Font Awesome Pro 6.7.2 by @fontawesome - https://fontawesome.com\n * License - https://fontawesome.com/license (Commercial License)\n * Copyright 2024 Fonticons, Inc.\n */.fa.fa-glass{--fa:\"\\f000\"}.fa.fa-envelope-o{--fa:\"\\f0e0\"}.fa.fa-envelope-o,.fa.fa-star-o{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-star-o{--fa:\"\\f005\"}.fa.fa-close,.fa.fa-remove{--fa:\"\\f00d\"}.fa.fa-gear{--fa:\"\\f013\"}.fa.fa-trash-o{font-family:\"Font Awesome 6 Pro\";font-weight:400;--fa:\"\\f2ed\"}.fa.fa-home{--fa:\"\\f015\"}.fa.fa-file-o{--fa:\"\\f15b\"}.fa.fa-clock-o,.fa.fa-file-o{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-clock-o{--fa:\"\\f017\"}.fa.fa-arrow-circle-o-down{--fa:\"\\f358\"}.fa.fa-arrow-circle-o-down,.fa.fa-arrow-circle-o-up{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-arrow-circle-o-up{--fa:\"\\f35b\"}.fa.fa-play-circle-o{font-family:\"Font Awesome 6 Pro\";font-weight:400;--fa:\"\\f144\"}.fa.fa-repeat,.fa.fa-rotate-right{--fa:\"\\f01e\"}.fa.fa-refresh{--fa:\"\\f021\"}.fa.fa-list-alt{font-family:\"Font Awesome 6 Pro\";font-weight:400;--fa:\"\\f022\"}.fa.fa-dedent{--fa:\"\\f03b\"}.fa.fa-video-camera{--fa:\"\\f03d\"}.fa.fa-picture-o{--fa:\"\\f03e\"}.fa.fa-photo,.fa.fa-picture-o{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-photo{--fa:\"\\f03e\"}.fa.fa-image{font-family:\"Font Awesome 6 Pro\";font-weight:400;--fa:\"\\f03e\"}.fa.fa-map-marker{--fa:\"\\f3c5\"}.fa.fa-pencil-square-o{--fa:\"\\f044\"}.fa.fa-edit,.fa.fa-pencil-square-o{font-family:\"Font Awesome 6 Pro\";font-weight:400}.fa.fa-edit{--fa:\"\\f044\"",
+      "postData": null
+    },
+    {
+      "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro.min.css?token=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 483279,
+      "interesting": true,
+      "preview": "/*!\n * Font Awesome Pro 6.7.2 by @fontawesome - https://fontawesome.com\n * License - https://fontawesome.com/license (Commercial License)\n * Copyright 2024 Fonticons, Inc.\n */.fa{font-family:var(--fa-style-family,\"Font Awesome 6 Pro\");font-weight:var(--fa-style,900)}.fa,.fa-brands,.fa-classic,.fa-duotone,.fa-light,.fa-regular,.fa-sharp,.fa-sharp-duotone,.fa-solid,.fa-thin,.fab,.fad,.fadl,.fadr,.fadt,.fal,.far,.fas,.fasdl,.fasdr,.fasds,.fasdt,.fasl,.fasr,.fass,.fast,.fat{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:var(--fa-display,inline-block);font-style:normal;font-variant:normal;line-height:1;text-rendering:auto}.fa-brands:before,.fa-classic:before,.fa-duotone:before,.fa-light:before,.fa-regular:before,.fa-sharp-duotone:before,.fa-sharp:before,.fa-solid:before,.fa-thin:before,.fa:before,.fab:before,.fad:before,.fadl:before,.fadr:before,.fadt:before,.fal:before,.far:before,.fas:before,.fasdl:before,.fasdr:before,.fasds:before,.fasdt:before,.fasl:before,.fasr:before,.fass:before,.fast:before,.fat:before{content:var(--fa)}.fa-duotone.fa-light:after,.fa-duotone.fa-regular:after,.fa-duotone.fa-solid:after,.fa-duotone.fa-thin:after,.fa-duotone:after,.fa-sharp-duotone.fa-light:after,.fa-sharp-duotone.fa-regular:after,.fa-sharp-duotone.fa-solid:after,.fa-sharp-duotone.fa-thin:after,.fa-sharp-duotone:after,.fad:after,.fadl:after,.fadr:after,.fadt:after,.fasdl:after,.fasdr:after,.fasds:after,.fasdt:after{content:var(--fa--fa)}.fa-classic.fa-duotone{fo",
+      "postData": null
+    },
+    {
+      "url": "https://edge.fullstory.com/s/settings/o-1NFW5R-na1/v1/web",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 18187,
+      "interesting": true,
+      "preview": "{\"AjaxWatches\":[{\"URLRegex\":\"https://bam.nr-data.net/events/*\",\"RecordReq\":0,\"RecordRsp\":0,\"ReqWhitelist\":\"\",\"RspWhitelist\":\"\",\"ReqAllowlist\":\"\",\"RspAllowlist\":\"\",\"ReqBody\":false,\"RspBody\":false},{\"URLRegex\":\"https://bam.nr-data.net/jserrors/*\",\"RecordReq\":0,\"RecordRsp\":0,\"ReqWhitelist\":\"\",\"RspWhitelist\":\"\",\"ReqAllowlist\":\"\",\"RspAllowlist\":\"\",\"ReqBody\":false,\"RspBody\":false}],\"BehaviorSignalSettings\":{\"ElementBlocks\":[{\"Selector\":\".flex-next\",\"Signals\":[2]},{\"Selector\":\"header.app-section-header h1.section-heading\",\"Signals\":[2,1]},{\"Selector\":\"body.home.mobile.page.page-template.page-template-page-home.page-template-page-home-php.phone div#page div#banner\",\"Signals\":[1,2]},{\"Selector\":\"span.tier-contracts\",\"Signals\":[1]},{\"Selector\":\".flex-prev\",\"Signals\":[2]}]},\"Domains\":{\"OnlyKnownDomains\":false},\"ElementBlocks\":[{\"Selector\":\"input[type=password]\",\"Consent\":false,\"Type\":1,\"GroupId\":0},{\"Selector\":\"input[type=hidden]\",\"Consent\":false,\"Type\":1,\"GroupId\":0},{\"Selector\":\"[autocomplete^=cc-]\",\"Consent\":false,\"Type\":1,\"GroupId\":0},{\"Selector\":\"input:not([name=\\\"rates-tabset\\\"])\",\"Consent\":false,\"Type\":2,\"GroupId\":1},{\"Selector\":\"textarea\",\"Consent\":false,\"Type\":2,\"GroupId\":1},{\"Selector\":\"select\",\"Consent\":false,\"Type\":2,\"GroupId\":1},{\"Selector\":\"[contenteditable]\",\"Consent\":false,\"Type\":2,\"GroupId\":1},{\"Selector\":\"input[type=radio]:not([name=\\\"rates-tabset\\\"])\",\"Consent\":false,\"Type\":1,\"GroupId\":1},{\"Selector\":\"input[type=checkbox]\",\"Consent\":false,\"Type\":1,\"GroupId\":1},{\"Selec",
+      "postData": null
+    },
+    {
+      "url": "https://rs.fullstory.com/rec/page",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1489,
+      "interesting": true,
+      "preview": "{\"Consented\":false,\"CookieDomain\":\"redpoint-sanmarcos.com\",\"PrivacyHash\":\"\",\"UserUUID\":\"3ef34403-2b2d-40ca-b023-8d465bdd9bb2\",\"SessionUUID\":\"fe945461-2581-4fa4-9bc9-a961b37cf74a\",\"PageUUID\":\"8964eaad-b11a-4329-8dc5-33bbd4d30cd5\",\"UserIntId\":\"0\",\"SessionIntId\":\"0\",\"PageIntId\":\"0\",\"EmbedToken\":\"\",\"PageStart\":1783463867077,\"IsNewSession\":false,\"Flags\":{\"AjaxFetch\":true,\"AjaxWatcher\":true,\"CaptureAnimations\":true,\"ConsoleWatcher\":true,\"FetchChildIntegrations\":true,\"FetchIntegrations\":true,\"GetCurrentSession\":true,\"UseBufferedPO\":true,\"UseClientSideId\":true,\"UseCompression\":true,\"UseDwellTime\":true,\"UseLZEncoding\":true,\"UseStatelessConsent\":true,\"UseStaticSettings\":true,\"UseTreeWalker\":true},\"GCLBSubdomain\":\"rs\",\"Blocks\":[],\"Watches\":[],\"AjaxFetchEnabled\":true,\"AjaxWatcherEnabled\":true,\"ConsoleWatcherEnabled\":true,\"GetCurrentSessionEnabled\":true,\"ResourceUploadingEnabled\":false,\"WhitelistElementsEnabled\":false,\"ElementBlocks\":[],\"ElementDeferreds\":[],\"ElementKeeps\":[],\"ElementWatches\":[],\"UrlKeeps\":[],\"DwellTime\":0,\"AjaxWatches\":[],\"OrgSettings\":{\"AttributeBlocklist\":[],\"HttpRequestHeadersAllowlist\":[],\"HttpResponseHeadersAllowlist\":[],\"MaxAjaxPayloadLength\":0,\"MaxConsoleLogPerPage\":0,\"MaxPerfMarksPerPage\":0,\"MaxUrlLength\":0,\"RecordPerformanceResourceImg\":false,\"RecordPerformanceResourceTiming\":false,\"SessionLimits\":{\"MaxPages\":0},\"UrlPathBlocklist\":[],\"UrlPrivacyConfig\":[],\"UrlQueryStringBlocklist\":[]},\"BehaviorSignalSettings\":{\"ElementBlocks\":[]},\"DataLayerRules\":[]}\n",
+      "postData": "{\"OrgId\":\"o-1NFW5R-na1\",\"UserId\":\"\",\"SessionId\":\"85cc85a5-1121-4f43-b8c9-833e00c932f7\",\"PageId\":\"fe887074-16b8-4487-a1b6-92a2a225aeee\",\"Url\":\"https://redpoint-sanmarcos.com/rates-floorplans/\",\"Base\":\"https://redpoint-sanmarcos.com/rates-floorplans/\",\"Width\":1440,\"Height\":900,\"ScreenWidth\":1440,\"ScreenHeight\":900,\"SnippetVersion\":\"2.0.0\",\"Referrer\":\"\",\"Preroll\":1987,\"Doctype\":\"<!DOCTYPE html>\",\"CompiledVersion\":\"2a079539c84f3abe3015464484b3a6271debf951\",\"CompiledTimestamp\":1783101399,\"TabId\":\"14d"
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/f1ba5a20-d207-4e5a-879e-65199e7d0a53/building/50689092-5caa-11ee-b431-3739c4bdb297/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2826,
+      "interesting": true,
+      "preview": "{\"id\":16259,\"orgId\":444,\"name\":\"Redpoint San Marcos\",\"userId\":22056866,\"active\":1,\"userFirstName\":\"Remi\",\"userLastName\":\"E\",\"primaryColor\":\"#333F48\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Remi! If you have any questions about Redpoint San Marcos or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/b5JkicdQRSYjKHbb8\",\"chatWidgets\":null,\"streetAddress\":\"650 River Road\",\"postalCode\":\"78666\",\"state\":\"TX\",\"phoneNumber\":\"+14302345006\",\"textWithUsPhoneNumber\":\"+18666843871\",\"layoutOptions\":[{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":\"\",\"escortedToursLink\":\"\",\"virtualToursLink\":\"\",\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":null,\"usesDynamicScheduling\":true,\"numAvailableUnits\":71,\"shouldBuildingScheduleTours\":true,\"orgLega",
+      "postData": null
+    },
+    {
+      "url": "https://www.googleadservices.com/pagead/conversion/16991235218/?random=1783463867147&cv=11&fst=1783463867147&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761z89193084744za20gzb9193084744zd9193084744xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&rcb=10&label=UETKCLePg7YaEJLZhqY_&capi=1&frm=0&tiba=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=941716036.1783463867&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3184,
+      "interesting": true,
+      "preview": "event: message\ndata: {\"fetch\":[\"https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16991235218/?random=144072009&cv=11&fst=1783463867147&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761z89193084744za20gzb9193084744zd9193084744xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&rcb=10&label=UETKCLePg7YaEJLZhqY_&capi=1&frm=0&tiba=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=941716036.1783463867&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQII_eOxAgjJ47ECCJfUsQIIyduxAgjN5rECCLHhsQIIs-GxAgim3bECCLDesQIIgNuxAkoZdHJpZ2dlcj1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=CgEA&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHDjAXXIwr4oA80c6LCnmXo2onHNDltzKmA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQnJFlvoWfU_zAwqTWN4G6B4lkcEeSYPQXqvCGf2ljuQXMLL4ZQwsWRoCH2A&pscrd=IhMIvp2d0tDBlQMVHer1Ah37Myp4Oh9odHRwczovL3JlZHBvaW50LXNhbm1hcmNvcy5jb20vQldDaEFJOE1leTBnWVFqc2pfN05XSzlxa1JFaTBBdWZYMnRVclh2cmF",
+      "postData": null
+    },
+    {
+      "url": "https://api.theconversioncloud.com/public_token",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 2663,
+      "interesting": true,
+      "preview": "{\"ga_id\":\"\",\"gm_id\":\"G-G0SPLJL2TC\",\"data_layer_name\":\"\",\"host_element_id\":\"clx-drawer\",\"host_element_type\":\"div\",\"host_element_parent\":\"body\",\"meet_elise_config\":{\"enabled\":false,\"modules\":{}},\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjo3NDkxLCJpYXQiOjE3ODM0NjM4NjcsImV4cCI6MTc4MzYzNjY2N30.D0TluuAMRa-AKj-H5LeF0fNjJF25-kIoB8u5L0w8gUY\",\"company_id\":6266,\"company_phone\":\"+14302345006\",\"agency_id\":null,\"widget_hidden\":false,\"widget_disabled\":false,\"widget_animation_style\":\"heartBeat\",\"widget_skin\":\"default\",\"widget_skin_desktop\":\"default\",\"widget_skin_mobile\":\"default\",\"is_mini\":false,\"is_ulm_company\":false,\"crm_step_flags\":[],\"widgets_order\":[\"MODULE_CONCESSIONMANAGER\"],\"widgets_order_mobile\":[\"MODULE_CONCESSIONMANAGER\"],\"hidden_widgets\":[],\"hidden_widgets_mobile\":[],\"collapse_threshhold\":4,\"collapse_threshhold_mobile\":4,\"widget_spacer_color\":\"transparent\",\"widget_spacer_enabled\":false,\"widget_adjustments\":{\"top\":0,\"left\":0,\"right\":0,\"bottom\":65,\"mobile_top\":0,\"mobile_left\":0,\"mobile_right\":0,\"mobile_bottom\":5},\"widget_launcher_button\":\"multi\",\"widgetbar_expanded\":false,\"widget_position\":\"bottom-left\",\"widget_position_mobile\":\"bottom-left\",\"widget_draggable\":false,\"widget_color_invert\":false,\"widget_icons_only_mobile\":false,\"widget_icons_only_desktop\":false,\"widget_direction\":\"horizontal\",\"widget_icons_only\":false,\"widget_logo\":null,\"widget_notification_bar_message\":\"\",\"widget_notification_bar_color\":\"\",\"widget_notification_bar_background_color\":\"\",\"widget_notificati",
+      "postData": "{\"api_key\":\"e233ce88-eaed-42a1-a1e7-09553e0f8ee7\"}"
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/16259/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5883,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":45,\"availableTourStartTimes\":[\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:45:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:15:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:45:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T15:15:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:45:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:45:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:15:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:45:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T15:15:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:45:00-05:00\",\"2026-07-10T10:00:00-05:00\",\"2026-07-10T10:45:00-05:00\",\"2026-07-10T11:30:00-05:00\",\"2026-07-10T12:15:00-05:00\",\"2026-07-10T13:00:00-05:00\",\"2026-07-10T13:45:00-05:00\",\"2026-07-10T14:30:00-05:00\",\"2026-07-10T15:15:00-05:00\",\"2026-07-10T16:00:00-05:00\",\"2026-07-10T16:45:00-05:00\",\"2026-07-13T10:00:00-05:00\",\"2026-07-13T10:45:00-05:00\",\"2026-07-13T11:30:00-05:00\",\"2026-07-13T12:15:00-05:00\",\"2026-07-13T13:00:00-05:00\",\"2026-07-13T13:45:00-05:00\",\"2026-07-13T14:30:00-05:00\",\"2026-07-13T16:00:00-05:00\",\"2026-07-13T16:45:00-05:00\",\"2026-07-14T10:00:00-05:00\",\"2026-07-14T10:45:00-05:00\",\"2026-07-14T11:30:00-05:00\",\"2026-07-14T12:15:00-05:00\",\"2026-07-14T13:00:00-05:00\",\"2026-07-14T13:45:00-05:00\",\"2026-07-14T14:30:00-05:00\",\"2026-07-14T15:15:00-05:00\",\"2026-07-14T16:00:00-05:00\",\"2026-07-14T16:45:00-05:00\",\"2026-07-15T10:00:00-05:00\",\"2026-07-15T10:",
+      "postData": null
+    },
+    {
+      "url": "https://kit.fontawesome.com/1c25528784/127053005/kit-upload.css",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v4-font-face.min.css?token=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v5-font-face.min.css?token=REDACTED",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&ae=g&auid=941716036.1783463867&dt=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&en=page_view&dl=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&scrsrc=www.googletagmanager.com&rnd=343032579.1783463867&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6761v9193084744za200zd9193084744xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938466~115938468~118395333~119027224&apve=1&apvf=f&apvc=1&tft=1783463866706&tfd=1889&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-4.convertexperiments.com/api/v1/project-optional-settings/10049961/100412645",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 120,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=941716036.1783463867&gtm=45He6761v9193084744za200zd9193084744xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-G0SPLJL2TC&gtm=45je6761v894771915z89193084744za20gzb9193084744zd9193084744&_p=1783463866397&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&are=1&cid=1893887314.1783463867&frm=0&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938466~115938468~119027224~119348851~119576881~119576885~119576891~119576895~119773331&sid=1783463866&sct=1&seg=0&dl=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&dt=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2026",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-WFM7T5LM8L&gtm=45je6761v9176526776z89193084744za20gzb9193084744zd9193084744&_p=1783463866397&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1893887314.1783463867&frm=0&pscdl=noapi&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118395333~119027224~119576881~119576885~119576891~119576895&sid=1783463866&sct=1&seg=0&dl=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&dt=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&en=page_view&_fv=1&_ss=1&tfd=2082",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-5WFZ32DYHG&gtm=45je6761v9176526776z89193084744za20gzb9193084744zd9193084744&_p=1783463866397&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1212896046&are=1&cid=1893887314.1783463867&frm=0&pscdl=noapi&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118395333~119027224~119576881~119576885~119576891~119576895&sid=1783463866&sct=1&seg=0&dl=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&dt=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&en=page_view&_fv=1&_ss=1&tfd=2080",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://tags.srv.stackadapt.com/sa.jpeg",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/jpeg",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://tags.srv.stackadapt.com/sa.jpeg",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/jpeg",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/16686500236/?random=1783463867124&cv=11&fst=1783463867124&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761z89193084744za20gzb9193084744zd9193084744xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395334~118826210~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&rcb=0&frm=0&tiba=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=941716036.1783463867&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&ae=g&auid=941716036.1783463867&dt=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&dl=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&scrsrc=www.googletagmanager.com&rnd=343032579.1783463867&navt=n&npa=0&_tu=CA&gtm=45be6761z89193084744za20gzb9193084744zd9193084744xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395334~118826210~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-16686500236&tid=AW-16686500236&tft=1783463867129&tfd=2312&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/16991235218/?random=1783463867153&cv=11&fst=1783463867153&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6761z89193084744za20gzb9193084744zd9193084744xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&rcb=10&frm=0&tiba=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=941716036.1783463867&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&ae=g&auid=941716036.1783463867&dt=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&dl=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&scrsrc=www.googletagmanager.com&rnd=343032579.1783463867&navt=n&npa=0&_tu=CA&gtm=45be6761z89193084744za20gzb9193084744zd9193084744xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=0&tids=AW-16991235218&tid=AW-16991235218&tft=1783463867155&tfd=2338&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://tags.srv.stackadapt.com/saq_pxl?uid=9gRT_nkFKqUlGKxTk9Nglw&is_js=true&landing_url=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&t=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&tip=A8cItsIlR40e8z52ENepjB92IML2ofGzCBGzkaY5UwA&host=https%3A%2F%2Fredpoint-sanmarcos.com&sa_conv_data_css_value=&sa_conv_data_image_value=ffd8ffe000104a46494600010101006000600000ffdb004300080606070605080707070909080a0c140d0c0b0b0c1912130f141d1a1f1e1d1a1c1c20242e2720222c231c1c2837292c30313434341f27393d38323c2e333432ffdb0043010909090c0b0c180d0d1832211c213232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232ffc00011080001000103012200021101031101ffc4001f0000010501010101010100000000000000000102030405060708090a0bffc400b5100002010303020403050504040000017d01020300041105122131410613516107227114328191a1082342b1c11552d1f02433627282090a161718191a25262728292a3435363738393a434445464748494a535455565758595a636465666768696a737475767778797a838485868788898a92939495969798999aa2a3a4a5a6a7a8a9aab2b3b4b5b6b7b8b9bac2c3c4c5c6c7c8c9cad2d3d4d5d6d7d8d9dae1e2e3e4e5e6e7e8e9eaf1f2f3f4f5f6f7f8f9faffc4001f0100030101010101010101010000000000000102030405060708090a0bffc400b51100020102040403040705040400010277000102031104052131061241510761711322328108144291a1b1c109233352f0156272d10a162434e125f11718191a262728292a35363738393a434445464748494a535455565758595a636465666768696a737475767778797a82838485868788898a92939495969798999aa2a3a4a5a6a7a8a9aab2b3b4b5b6b7b8b9bac2c3c4c5c6c7c8c9cad2d3d4d5d6d7d8d9dae2e3e4e5e6e7e8e9eaf2f3f4f5f6f7f8f9faffda000c03010002110311003f00f7fa28a2803fffd9c64e40094834546a523a84209b0eb24349886bb7&l_src=&l_src_d=&u_src=&u_src_d=&shop=false&sa-user-id-v4=s%253A.o6W7wkJsHSTU4%252BLlDruZ%252FwNjVcUZZMvakQpSatDoAgo&sa-user-id-v3=s%253A.o6W7wkJsHSTU4%252BLlDruZ%252FwNjVcUZZMvakQpSatDoAgo&sa-user-id-v2=s%253Axk5ACUg0VGpSOoQgmw6yQ0mIa7c.IIvk3dryjZmXlA8f2Gy1kHm5NFg8splvTO9LFPsxTKA&sa-user-id=s%253A0-c64e4009-4834-546a-523a-84209b0eb243.M9ILUOQFN9Xs3g933DjQX0w11O%252B2oKhE3a8CHN2gK3Q",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/plain; charset=utf-8",
+      "len": 116,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50689092-5caa-11ee-b431-3739c4bdb297/chat-ui-feature-flag?building_slug=50689092-5caa-11ee-b431-3739c4bdb297&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://api.theconversioncloud.com/public_apps_view",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 76,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16991235218/?random=144072009&cv=11&fst=1783463867147&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761z89193084744za20gzb9193084744zd9193084744xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&rcb=10&label=UETKCLePg7YaEJLZhqY_&capi=1&frm=0&tiba=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=941716036.1783463867&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQII_eOxAgjJ47ECCJfUsQIIyduxAgjN5rECCLHhsQIIs-GxAgim3bECCLDesQIIgNuxAkoZdHJpZ2dlcj1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=CgEA&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHDjAXXIwr4oA80c6LCnmXo2onHNDltzKmA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQnJFlvoWfU_zAwqTWN4G6B4lkcEeSYPQXqvCGf2ljuQXMLL4ZQwsWRoCH2A&pscrd=IhMIvp2d0tDBlQMVHer1Ah37Myp4Oh9odHRwczovL3JlZHBvaW50LXNhbm1hcmNvcy5jb20vQldDaEFJOE1leTBnWVFqc2pfN05XSzlxa1JFaTBBdWZYMnRVclh2cmFka1hoRzBMcU9xT3RtcnRZVzdBb0FQMUhWWkhTMkpSVFBOazR6LUtZYXlFREd0RmN6DAgJYggIABAAGAAgAA",
+      "method": "POST",
+      "status": 302,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/pagead/1p-conversion/16991235218/?random=144072009&cv=11&fst=1783463867147&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6761z89193084744za20gzb9193084744zd9193084744xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895&u_w=1440&u_h=900&url=https%3A%2F%2Fredpoint-sanmarcos.com%2Frates-floorplans%2F&rcb=10&label=UETKCLePg7YaEJLZhqY_&capi=1&frm=0&tiba=Rates%20%26%20Floorplans%20-%202%2C%203%20%26%204%20Bedroom%20Apartment%20In%20San%20Marcos%2C%20TX&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=941716036.1783463867&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQII_eOxAgjJ47ECCJfUsQIIyduxAgjN5rECCLHhsQIIs-GxAgim3bECCLDesQIIgNuxAkoZdHJpZ2dlcj1uYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=CgEA&fsk=ChAI8Mey0gYQueX-ttXGgOkMEiwAxXvfQnJFlvoWfU_zAwqTWN4G6B4lkcEeSYPQXqvCGf2ljuQXMLL4ZQwsWRoCH2A&pscrd=IhMIvp2d0tDBlQMVHer1Ah37Myp4Oh9odHRwczovL3JlZHBvaW50LXNhbm1hcmNvcy5jb20vQldDaEFJOE1leTBnWVFqc2pfN05XSzlxa1JFaTBBdWZYMnRVclh2cmFka1hoRzBMcU9xT3RtcnRZVzdBb0FQMUhWWkhTMkpSVFBOazR6LUtZYXlFREd0RmN6DAgJYggIABAAGAAgAA&is_vtc=1&cid=CAQS0wEAEQoqgUWh4HbdKxvlCoebUHjBdb9IDkq83aNe61RRJxOpZBlfWNdgk5KZFTKWTjB4BQxIDceZU3t3p_JL_2dEe64XIUElqiJw7kbQdSeyIV3KOzs8FhdvKVCg5gzl7wdCP7RCojR9LyV3PJdyfGxq27RG8nEpw7DKA4MOo4TW-P9W9J5S6rpVwS4x6iDncMs27qoLUEMJpcrb2Tw2CPE0v-rCVVBnE9SIif64Eki1j8pXTzBDIYFLUEFeIY7suzCQdS8NdIm8me-CnnIZZoZrOOTf&eitems=ChAI8Mey0gYQz5mssfmZ0pRSEh0A9CqRHNYS-gj9yo-nh9Slvsaxc2RaezCn9a-7HA&random=1816210991",
+      "method": "GET",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.theconversioncloud.com/api/concessions/12838",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://api.theconversioncloud.com/widget_metrics",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 55,
+      "interesting": false
+    },
+    {
+      "url": "https://api.theconversioncloud.com/api/concessions/12535",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://api.theconversioncloud.com/widget_metrics/81761ea3-aafb-48d0-af96-1d8d8641b372/performance",
+      "method": "POST",
+      "status": 201,
+      "ct": "text/html",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50689092-5caa-11ee-b431-3739c4bdb297/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 200,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50689092-5caa-11ee-b431-3739c4bdb297/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 36,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50689092-5caa-11ee-b431-3739c4bdb297/chat-ui-feature-flag?building_slug=50689092-5caa-11ee-b431-3739c4bdb297&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/50689092-5caa-11ee-b431-3739c4bdb297/chat-ui-feature-flag?building_slug=50689092-5caa-11ee-b431-3739c4bdb297&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://redpoint-sanmarcos.com/rates-floorplans/#",
+      "text": ""
+    },
+    {
+      "href": "https://redpoint-sanmarcos.com/rates-floorplans/",
+      "text": "Floorplans"
+    },
+    {
+      "href": "https://redpoint-sanmarcos.com/rates-floorplans/#floorplan-1",
+      "text": "4 Bedrooms"
+    },
+    {
+      "href": "https://redpoint-sanmarcos.com/rates-floorplans/#floorplan-2",
+      "text": "3 Bedrooms"
+    },
+    {
+      "href": "https://redpoint-sanmarcos.com/rates-floorplans/#floorplan-3",
+      "text": "2 Bedrooms"
+    },
+    {
+      "href": "https://redpoint-sanmarcos.com/rates-floorplans/#special-banner",
+      "text": "Specials"
+    },
+    {
+      "href": "https://redpoint-sanmarcos.com/wp-content/uploads/sites/13/2020/02/RSM_Floorplans-Downloadable_0203-4x4-1.pdf",
+      "text": "Download PDF\n Floorplan"
+    },
+    {
+      "href": "https://redpoint-sanmarcos.com/wp-content/uploads/sites/13/2020/02/RSM_Floorplans-Downloadable_0203-3x3-1.pdf",
+      "text": "Download PDF\n Floorplan"
+    },
+    {
+      "href": "https://redpoint-sanmarcos.com/wp-content/uploads/sites/13/2020/02/RSM_Floorplans-Downloadable_0203-2x2-1.pdf",
+      "text": "Download PDF\n Floorplan"
+    },
+    {
+      "href": "https://redpoint-sanmarcos.com/wp-content/uploads/sites/13/2020/02/RSM_Floorplans-Downloadable_0203-2x2.5.pdf",
+      "text": "Download PDF\n Floorplan"
+    }
+  ],
+  "title": "Rates & Floorplans - 2, 3 & 4 Bedroom Apartment In San Marcos, TX",
+  "error": null,
+  "html_len": 735887
+}

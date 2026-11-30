@@ -565,7 +565,15 @@ image. The images were mostly in pages we had already saved, but the extractors 
 - `qc_report.md` should list image coverage per building and for the campus (to do, from the post-mortem).
 - Each row records `layout_image_how`: the step that produced it.
 
-## 5. Photos (`reference/photo_pass/`)
+## 5. Photos (`aggregator/building_photos.py`, hand kit in `reference/photo_pass/`)
+
+**Automatic part (2026-11-30):** `python3 building_photos.py <campus>` runs 5b–5c and the cover rule of 5e over the
+pages the build saved (`data/<campus>/raw/<objectID>/{gallery*,home,amenities*}.html`). When three or more saved image
+links are dead (404/403), it re-reads the live gallery and home pages once. Output `data/<campus>/out/photos.json`, every
+entry `check_by_eye: true`. First run: UT 116/150 buildings, A&M 137/156. The look in 5d is still mandatory; a 16-photo
+sample of UT had 2 lifestyle shots of people and 1 unlabelled rendering. Publish only through
+`tools/rmr-building-publisher` (fills an empty gallery or cover, never replaces). FML_Data's UT photos were mostly
+Google Places photos (342 of 414); Rebuild takes photos from the property's own site only.
 
 CONFIRMED by test (second-campus pass, 2026-11-16, 162 buildings). 100 buildings had no
 property photo. A first pass that read only home pages filled 54. Reading gallery pages and
@@ -707,8 +715,11 @@ python3 enrich_amenities.py <campus> [roster_file]
 python3 enrich_listings.py <campus> [roster_file]
 python3 build_json.py <campus> [roster_file]
 python3 eval_amenities.py <campus> <legacy amenities_features.json>   # UT only
+python3 building_photos.py <campus>                  # photos.json; then the look by eye (5d)
+python3 refresh_listings.py <campus>                 # first refresh; --retry-failed after a network blip
 ```
 
-Photos are run by hand for now; see `reference/photo_pass/README.md`.
+Then put it on the site: `docs/NEW_CAMPUS_RUNBOOK.md` stage 5 (`tools/rmr-building-publisher`; UT uses
+`emit_flat_units.py` + `tools/rmr-discrepancy-updater`).
 
 <!-- VERBAL NUANCE: -->

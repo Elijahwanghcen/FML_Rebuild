@@ -1,0 +1,83 @@
+{
+  "src_id": "b4_25",
+  "url": "https://collegehouses.org/laurel/",
+  "final_url": "https://collegehouses.org/laurel/",
+  "platforms": {
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-31RPKTZW8Q&gtm=45je6761v9101705357za200zb832342839zd832342839&_p=1783485107266&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dZTNiMT&_eu=AAAAACAC&are=1&cid=1814899529.1783485108&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118826210~119027224~119576881~119576885~119576891~119576895&sid=1783485107&sct=1&seg=0&dl=https%3A%2F%2Fcollegehouses.org%2Flaurel%2F&dt=Page%20not%20found%20%E2%80%93%20College%20Houses&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1002",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/776922853/?random=1783485107680&cv=11&fst=1783485107680&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6761za200zb832342839zd832342839xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895~119793973&u_w=1440&u_h=900&url=https%3A%2F%2Fcollegehouses.org%2Flaurel%2F&rcb=6&frm=0&tiba=Page%20not%20found%20%E2%80%93%20College%20Houses&did=dZTNiMT&gdid=dZTNiMT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1807719388.1783485108&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&auid=1807719388.1783485108&dt=Page%20not%20found%20%E2%80%93%20College%20Houses&en=page_view&dl=https%3A%2F%2Fcollegehouses.org%2Flaurel%2F&scrsrc=www.googletagmanager.com&rnd=951871826.1783485108&navt=n&npa=0&did=dZTNiMT&gdid=dZTNiMT&gtm=45be6761za200zb832342839zd832342839xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895~119793973&apve=1&apvf=f&apvc=1&tids=AW-776922853&tid=AW-776922853&tft=1783485107688&tfd=1127&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8LZDCB0WD5&gtm=45je6761v887305264z8832342839za20gzb832342839zd832342839&_p=1783485107266&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAAAC&are=1&cid=1814899529.1783485108&frm=0&ir=1&pscdl=noapi&rcb=8&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~119027224~119576881~119576885~119576891~119576895&sid=1783485107&sct=1&seg=0&dl=https%3A%2F%2Fcollegehouses.org%2Flaurel%2F&dt=Page%20not%20found%20%E2%80%93%20College%20Houses&en=page_view&_fv=1&_ss=1&tfd=1155",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1807719388.1783485108&gtm=45be6761za200zb832342839zd832342839xec",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://collegehouses.org/cdn-cgi/rum?",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://collegehouses.org/rates/",
+      "text": "Rates"
+    },
+    {
+      "href": "https://collegehouses.org/availability/",
+      "text": "Availability"
+    },
+    {
+      "href": "https://collegehouses.org/?page_id=1255",
+      "text": "Community Meal-Plan"
+    }
+  ],
+  "title": "Page not found – College Houses",
+  "error": null,
+  "html_len": 123308
+}

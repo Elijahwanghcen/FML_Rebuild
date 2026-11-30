@@ -366,7 +366,7 @@ def attach_layout_images(rows, pages, fetch=None, overrides=None, verify=False):
 
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
-      "Chrome/130.0 Safari/537.36")      # a short UA gets 403 from several WordPress hosts (Charleston Mills)
+      "Chrome/126.0.0.0 Safari/537.36")  # full 4-part version: "Chrome/130.0" gets 403 (Charleston Mills) and 130 is dropped by Ion/Lark hosts
 PLAN_BORDER_MIN = 0.40                   # 11-24 sample: 273/273 accepted plans >= 0.43; 9/9 rejected photos <= 0.35
 
 
@@ -385,8 +385,22 @@ def image_gate(url, timeout=25):
         data = r.read(40_000_000)          # some plan PNGs are 15+ MB (12 North)
         out.update(final_url=r.geturl(), content_type=r.headers.get("Content-Type", ""))
     except Exception as e:
-        out["error"] = str(e)[:80]
-        return out
+        # some hosts drop Python's TLS client (Ion / Lark Austin: "Remote end closed connection") or 403 it while
+        # curl gets a 200: retry once with curl before giving up
+        import subprocess
+        try:
+            cp = subprocess.run(["curl", "-sL", "--max-time", str(timeout), "-A", UA, "-H",
+                                 "Accept: image/avif,image/webp,image/*,*/*", "-w", "\n%{http_code} %{url_effective}",
+                                 re.sub(r"^http://", "https://", url)], capture_output=True, timeout=timeout + 5)
+            body, _, tail = cp.stdout.rpartition(b"\n")
+            code, _, final = tail.decode(errors="replace").partition(" ")
+            if cp.returncode != 0 or code != "200" or not body:
+                raise RuntimeError(f"curl {code}")
+            data = body
+            out.update(final_url=final or url)
+        except Exception:
+            out["error"] = str(e)[:80]
+            return out
     try:
         from PIL import Image
         im = Image.open(io.BytesIO(data)); im.load()

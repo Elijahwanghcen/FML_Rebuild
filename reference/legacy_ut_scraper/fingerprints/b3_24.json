@@ -1,0 +1,66 @@
+{
+  "src_id": "b3_24",
+  "url": "https://www.villason24th.com/floor-plans/",
+  "final_url": "https://www.villason24th.com/floor-plans/",
+  "platforms": {
+    "entrata": 1,
+    "sightmap": 1,
+    "wordpress": 1,
+    "entrata_embed": 1
+  },
+  "network": [
+    {
+      "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=3c7fe7e",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 13510,
+      "interesting": true,
+      "preview": "{\n  \"advanced-gcm-defaults-disclosure.disclosure\": \"Default Google Consent Mode settings currently granted: {consentList}. Updating your preferences below will override these default settings.\",\n  \"back-button.back\": \"Back\",\n  \"blocked-content.enable\": \"Enable\",\n  \"blocked-content.notice\": \"This content is served by a third party, <b>{ site }</b>. If enabled, <b>{ site }</b> may collect information about your activity.\",\n  \"blocked-content.prefs\": \"Preferences\",\n  \"blocked-content.title\": \"Enable this content?\",\n  \"blocked-content.to-allow-content\": \"Manage preferences to always allow this content.\",\n  \"categories-tab-content.subtitle\": \"Choose which categories of cookies you consent to for non-TCF vendors and purposes\",\n  \"consent-prompt-content.accept\": \"Accept\",\n  \"consent-prompt-content.decline\": \"Decline\",\n  \"consent-prompt-content.powered-by\": \"<link>Cookie Consent Manager</link> by {logo}\",\n  \"consent-settings-table.advertising-description\": \"These cookies are used to make advertising messages more relevant to you. They prevent the same ad from continuously reappearing, ensure that ads are properly displayed for advertisers, and in some cases select advertisements that are based on your interests.\",\n  \"consent-settings-table.advertising-title\": \"Advertising Cookies\",\n  \"consent-settings-table.analytics-description\": \"These cookies collect information that can help us understand how our websites are being used. This information can also be used to measure effectiveness ",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/662467a1-5f8c-4c2f-931c-ccd013a24d0e/cookies?lang=en",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 7519,
+      "interesting": true,
+      "preview": "{\"cookies\":{\"unclassified\":[{\"category\":\"unclassified\",\"domain\":\"www.villason24th.com\",\"expire\":\"Persistent\",\"purpose\":\"\",\"name\":\"ZPUzCOW2ud8bENrH6vRA,7377370042\",\"service_policy_link\":null,\"tracker_type\":\"html_local_storage\"}],\"essential\":[{\"category\":\"essential\",\"domain\":\"www.google.com\",\"expire\":\"Persistent\",\"purpose\":\"Used to track and analyze user behavior to distinguish humans from bots or automated software.\",\"name\":\"rc::a\",\"service_policy_link\":\"https://business.safety.google/privacy/\",\"tracker_type\":\"html_local_storage\"},{\"category\":\"essential\",\"domain\":\"www.villason24th.com\",\"expire\":\"1 year\",\"purpose\":\"Used to store visitor's consent result in order to improve performance of the consent banner.\",\"name\":\"TERMLY_API_CACHE\",\"service_policy_link\":\"https://termly.io/our-privacy-policy/\",\"tracker_type\":\"html_local_storage\"},{\"category\":\"essential\",\"domain\":\"www.villason24th.com\",\"expire\":\"29 days\",\"purpose\":\"Protects against hacking and malicious actors.\",\"name\":\"csrf_token\",\"service_policy_link\":\"https://www.djangoproject.com/foundation/faq/\",\"tracker_type\":\"http_cookie\"},{\"category\":\"essential\",\"domain\":\".my.matterport.com\",\"expire\":\"30 minutes\",\"purpose\":\"Cloudflare places the cookie on end-user devices that access customer sites protected by Bot Management or Bot Fight Mode.\",\"name\":\"__cf_bm\",\"service_policy_link\":\"https://www.cloudflare.com/privacypolicy/\",\"tracker_type\":\"server_cookie\"}],\"performance\":[{\"category\":\"performance\",\"domain\":\"www.youtube.com\",\"expire\":\"",
+      "postData": null
+    },
+    {
+      "url": "https://app.termly.io/api/v1/snippets/websites/662467a1-5f8c-4c2f-931c-ccd013a24d0e/statistics",
+      "method": "POST",
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=13&frm=0&ae=g&en=page_view&dl=https%3A%2F%2Fwww.villason24th.com%2Ffloor-plans%2F&scrsrc=www.googletagmanager.com&rnd=1699342715.1783482357&navt=n&npa=1&ep.ads_data_redaction=0&gtm=45He6761v9226298532za200zd9226298532xea&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=0~115938466~115938468~119027224~119787195&apve=1&apvf=f&apvc=1&tft=1783482357135&tfd=1411&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.villason24th.com/floor-plans/",
+      "text": "Floor Plans(current)"
+    },
+    {
+      "href": "https://www.villason24th.com/contact/",
+      "text": "Call for availability"
+    },
+    {
+      "href": "https://www.villason24th.com/floor-plans/#",
+      "text": "Consent Preferences"
+    }
+  ],
+  "title": "Floor Plans | Villas on 24th",
+  "error": null,
+  "html_len": 374248
+}

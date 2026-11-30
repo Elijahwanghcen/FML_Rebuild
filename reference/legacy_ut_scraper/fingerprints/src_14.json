@@ -1,0 +1,427 @@
+{
+  "src_id": "src_14",
+  "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-rio",
+  "final_url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-rio",
+  "platforms": {
+    "entrata": 1
+  },
+  "network": [
+    {
+      "url": "https://us.widget-b.api.rentsabi.com/api/verify/",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 237,
+      "interesting": true,
+      "preview": "{\"scriptFile\":\"https://cdn.rentsabi.com/widget/rentsabi-chat-functions-v3.03.03.01.min.js\",\"host\":\"https://us.widget-a.api.rentsabi.com/\",\"settingsURL\":\"https://cdn.rentsabi.com/widget/settings/0f61a060-aaaf-4cbf-9e45-35cdcb7e6477.json\"}",
+      "postData": "{\"Path\":\"/en-us/global/united-states-of-america/austin-tx/yugo-austin-rio\",\"Language\":\"en-US\"}"
+    },
+    {
+      "url": "https://geoip-js.com/geoip/v2.1/country/me?referrer=https%3A%2F%2Fyugo.com",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/vnd.maxmind.com-country+json; charset=UTF-8; version=2.1",
+      "len": 660,
+      "interesting": true,
+      "preview": "{\"continent\":{\"code\":\"NA\",\"geoname_id\":6255149,\"names\":{\"es\":\"Norteamérica\",\"fr\":\"Amérique du Nord\",\"ja\":\"北アメリカ\",\"pt-BR\":\"América do Norte\",\"ru\":\"Северная Америка\",\"zh-CN\":\"北美洲\",\"de\":\"Nordamerika\",\"en\":\"North America\"}},\"country\":{\"iso_code\":\"US\",\"geoname_id\":6252001,\"names\":{\"ja\":\"アメリカ\",\"pt-BR\":\"EUA\",\"ru\":\"США\",\"zh-CN\":\"美国\",\"de\":\"USA\",\"en\":\"United States\",\"es\":\"Estados Unidos\",\"fr\":\"États-Unis\"}},\"registered_country\":{\"iso_code\":\"US\",\"geoname_id\":6252001,\"names\":{\"en\":\"United States\",\"es\":\"Estados Unidos\",\"fr\":\"États-Unis\",\"ja\":\"アメリカ\",\"pt-BR\":\"EUA\",\"ru\":\"США\",\"zh-CN\":\"美国\",\"de\":\"USA\"}},\"traits\":{\"ip_address\":\"73.136.107.183\",\"network\":\"73.136.0.0/13\"}}",
+      "postData": null
+    },
+    {
+      "url": "https://geoip-js.com/geoip/v2.1/country/me?referrer=https%3A%2F%2Fyugo.com",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/vnd.maxmind.com-country+json; charset=UTF-8; version=2.1",
+      "len": 660,
+      "interesting": true,
+      "preview": "{\"continent\":{\"code\":\"NA\",\"geoname_id\":6255149,\"names\":{\"ru\":\"Северная Америка\",\"zh-CN\":\"北美洲\",\"de\":\"Nordamerika\",\"en\":\"North America\",\"es\":\"Norteamérica\",\"fr\":\"Amérique du Nord\",\"ja\":\"北アメリカ\",\"pt-BR\":\"América do Norte\"}},\"country\":{\"iso_code\":\"US\",\"geoname_id\":6252001,\"names\":{\"zh-CN\":\"美国\",\"de\":\"USA\",\"en\":\"United States\",\"es\":\"Estados Unidos\",\"fr\":\"États-Unis\",\"ja\":\"アメリカ\",\"pt-BR\":\"EUA\",\"ru\":\"США\"}},\"registered_country\":{\"iso_code\":\"US\",\"geoname_id\":6252001,\"names\":{\"fr\":\"États-Unis\",\"ja\":\"アメリカ\",\"pt-BR\":\"EUA\",\"ru\":\"США\",\"zh-CN\":\"美国\",\"de\":\"USA\",\"en\":\"United States\",\"es\":\"Estados Unidos\"}},\"traits\":{\"ip_address\":\"73.136.107.183\",\"network\":\"73.136.0.0/13\"}}",
+      "postData": null
+    },
+    {
+      "url": "https://geoip-js.com/geoip/v2.1/country/me?referrer=https%3A%2F%2Fyugo.com",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/vnd.maxmind.com-country+json; charset=UTF-8; version=2.1",
+      "len": 660,
+      "interesting": true,
+      "preview": "{\"continent\":{\"code\":\"NA\",\"geoname_id\":6255149,\"names\":{\"en\":\"North America\",\"es\":\"Norteamérica\",\"fr\":\"Amérique du Nord\",\"ja\":\"北アメリカ\",\"pt-BR\":\"América do Norte\",\"ru\":\"Северная Америка\",\"zh-CN\":\"北美洲\",\"de\":\"Nordamerika\"}},\"country\":{\"iso_code\":\"US\",\"geoname_id\":6252001,\"names\":{\"es\":\"Estados Unidos\",\"fr\":\"États-Unis\",\"ja\":\"アメリカ\",\"pt-BR\":\"EUA\",\"ru\":\"США\",\"zh-CN\":\"美国\",\"de\":\"USA\",\"en\":\"United States\"}},\"registered_country\":{\"iso_code\":\"US\",\"geoname_id\":6252001,\"names\":{\"pt-BR\":\"EUA\",\"ru\":\"США\",\"zh-CN\":\"美国\",\"de\":\"USA\",\"en\":\"United States\",\"es\":\"Estados Unidos\",\"fr\":\"États-Unis\",\"ja\":\"アメリカ\"}},\"traits\":{\"ip_address\":\"73.136.107.183\",\"network\":\"73.136.0.0/13\"}}",
+      "postData": null
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translate?api_key=REDACTED&v=1783412302",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 290,
+      "interesting": true,
+      "preview": "{\"l_from\":\"en\",\"l_to\":\"a0\",\"request_url\":\"https:\\/\\/yugo.com\\/en-gb\\/global\\/united-states-of-america\\/austin-tx\\/yugo-austin-waterloo\",\"bot\":0,\"preview\":false,\"from_words\":[\"United States: +1\",\"United States\"],\"to_words\":[\"United States: +1\",\"United States\"],\"ids\":[4290485905,4290487244]}",
+      "postData": "{\"l_from\":\"en\",\"l_to\":\"a0\",\"words\":[{\"t\":1,\"w\":\"United States: +1\",\"p\":[\"/html/body/main/div[5]/div/div[8]/form/div/div[6]/div/div/div\",\"/html/body/main/div[5]/div/div[9]/form/div/div[6]/div/div/div\",\"/html/body/main/div[5]/div/section/div[2]/div/div/div[4]/div/form/div/div[8]/div/div/div\"],\"l\":[\"Dynamic\",\"dynamic-selector: .js-form\"]},{\"t\":1,\"w\":\"United States\",\"p\":[\"/html/body/main/div[5]/div/div[8]/form/div/div[6]/div/div/ul/li/span\",\"/html/body/main/div[5]/div/div[9]/form/div/div[6]/div/div/"
+    },
+    {
+      "url": "https://cookie-cdn.cookiepro.com/consent/f0bd7fa5-1114-495a-aff3-1dd7ae127400/018e5755-8e34-722d-b73f-7f8d89a640bf/en-us.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-javascript",
+      "len": 68879,
+      "interesting": true,
+      "preview": "{\"DomainData\":{\"pccloseButtonType\":\"Icon\",\"pclifeSpanYr\":\"Year\",\"pclifeSpanYrs\":\"Years\",\"pclifeSpanSecs\":\"A few seconds\",\"pclifeSpanWk\":\"Week\",\"pclifeSpanWks\":\"Weeks\",\"pccontinueWithoutAcceptText\":\"Continue without Accepting\",\"MainText\":\"Do Not Sell My Personal Information\",\"MainInfoText\":\"When you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.\",\"AboutText\":\"More information\",\"AboutCookiesText\":\"Your Privacy\",\"ConfirmText\":\"Allow All\",\"AllowAllText\":\"Save Settings\",\"CookiesUsedText\":\"Cookies used\",\"CookiesDescText\":\"Description\",\"AboutLink\":\"https://cookiepedia.co.uk/giving-consent-to-cookies\",\"ActiveText\":\"Active\",\"AlwaysActiveText\":\"",
+      "postData": null
+    },
+    {
+      "url": "https://yugo.com/en-gb/map/644148",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json;charset=UTF-8",
+      "len": 800,
+      "interesting": true,
+      "preview": "{\"mapTypeId\":\"ROADMAP\",\"enableFilters\":true,\"fitBounds\":true,\"controls\":{\"zoomControl\":true},\"center\":{\"lat\":\"30\",\"lng\":\"13\"},\"zoom\":3,\"markers\":[{\"type\":\"residence\",\"title\":\"Yugo - Austin Rio\",\"subTitle\":\"Texas\",\"lng\":\"-97.7445729767097\",\"lat\":\"30.288466658641795\"},{\"subTitle\":\"\",\"lng\":\"-97.73406743208326\",\"link\":{\"target_api_link\":\"/en-gb/map/813344\",\"contentId\":813344,\"title\":\"Explore off-campus housing\",\"target\":\"https://yugo.com/en-gb/global/united-states-of-america/austin-tx/ut-austin\"},\"type\":\"universities\",\"title\":\"University of Texas at Austin \",\"lat\":\"30.285196421017844\"},{\"type\":\"green_spaces\",\"title\":\"Pease District Park\",\"subTitle\":\"\",\"lng\":\" -97.753105\",\"lat\":\"30.285027\"},{\"type\":\"grocery\",\"title\":\"Target\",\"subTitle\":\"\",\"lng\":\"-97.74154274557436\",\"lat\":\"30.283480388940813\"}]}",
+      "postData": null
+    },
+    {
+      "url": "https://cookie-cdn.cookiepro.com/scripttemplates/202411.2.0/assets/otFlat.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 13554,
+      "interesting": true,
+      "preview": "\n            {\n                \"name\": \"otFlat\",\n                \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtYmFubmVyLXNkayIgY2xhc3M9Im90RmxhdCI+PGRpdiByb2xlPSJkaWFsb2ciPjxkaXYgY2xhc3M9Im90LXNkay1jb250YWluZXIiPjxkaXYgY2xhc3M9Im90LXNkay1yb3ciPjxkaXYgaWQ9Im9uZXRydXN0LWdyb3VwLWNvbnRhaW5lciIgY2xhc3M9Im90LXNkay1laWdodCBvdC1zZGstY29sdW1ucyI+PGRpdiBjbGFzcz0iYmFubmVyX2xvZ28iPjwvZGl2PjxkaXYgaWQ9Im9uZXRydXN0LXBvbGljeSI+PGgyIGlkPSJvbmV0cnVzdC1wb2xpY3ktdGl0bGUiPlRpdGxlPC9oMj48ZGl2IGlkPSJvbmV0cnVzdC1wb2xpY3ktdGV4dCI+dGl0bGU8YSBocmVmPSIjIj5wb2xpY3k8L2E+PC9kaXY+PGRpdiBjbGFzcz0ib3QtZHBkLWNvbnRhaW5lciI+PGgzIGNsYXNzPSJvdC1kcGQtdGl0bGUiPldlIGNvbGxlY3QgZGF0YSBpbiBvcmRlciB0byBwcm92aWRlOjwvaDM+PGRpdiBjbGFzcz0ib3QtZHBkLWNvbnRlbnQiPjxwIGNsYXNzPSJvdC1kcGQtZGVzYyI+ZGVzY3JpcHRpb248L3A+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PGRpdiBpZD0ib25ldHJ1c3QtYnV0dG9uLWdyb3VwLXBhcmVudCIgY2xhc3M9Im90LXNkay10aHJlZSBvdC1zZGstY29sdW1ucyI+PGRpdiBpZD0ib25ldHJ1c3QtYnV0dG9uLWdyb3VwIj48YnV0dG9uIGlkPSJvbmV0cnVzdC1wYy1idG4taGFuZGxlciI+Y2hvaWNlPC9idXR0b24+IDxidXR0b24gaWQ9Im9uZXRydXN0LXJlamVjdC1hbGwtaGFuZGxlciI+UmVqZWN0PC9idXR0b24+IDxidXR0b24gaWQ9Im9uZXRydXN0LWFjY2VwdC1idG4taGFuZGxlciI+QWNjZXB0PC9idXR0b24+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0ib3Qtc2RrLWNvbnRhaW5lciIgaWQ9ImJhbm5lci1vcHRpb25zIj48ZGl2IGNsYXNzPSJvdC1zZGstZm91ciBvdC1zZGstY29sdW1ucyBiYW5uZXItb3B0aW9uIj48YnV0dG9uIGFyaWEtZXhwYW5kZWQ9ImZhbHNlIiBjbGFzcz0iYmFubmVyLW9wdGlvbi1pbnB1dCI+PHNwYW4gY2xhc3M9ImJhbm5lci1vcHRpb24taGVhZGVyIj48c3Bhbj5QdXJwb3NlIHdlIHVzZTwvc3Bhbj4gPHNwYW4gY2xhc3",
+      "postData": null
+    },
+    {
+      "url": "https://cookie-cdn.cookiepro.com/scripttemplates/202411.2.0/assets/otCommonStyles.css",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 24897,
+      "interesting": true,
+      "preview": "#onetrust-banner-sdk .onetrust-vendors-list-handler{cursor:pointer;color:#1f96db;font-size:inherit;font-weight:bold;text-decoration:none;margin-left:5px}#onetrust-banner-sdk .onetrust-vendors-list-handler:hover{color:#1f96db}#onetrust-banner-sdk:focus{outline:2px solid #000;outline-offset:-2px}#onetrust-banner-sdk a:focus{outline:2px solid #000}#onetrust-banner-sdk #onetrust-accept-btn-handler,#onetrust-banner-sdk #onetrust-reject-all-handler,#onetrust-banner-sdk #onetrust-pc-btn-handler{outline-offset:1px}#onetrust-banner-sdk.ot-bnr-w-logo .ot-bnr-logo{height:64px;width:64px}#onetrust-banner-sdk .ot-tcf2-vendor-count.ot-text-bold{font-weight:bold}#onetrust-banner-sdk .ot-close-icon,#onetrust-pc-sdk .ot-close-icon,#ot-sync-ntfy .ot-close-icon{background-size:contain;background-repeat:no-repeat;background-position:center;height:12px;width:12px}#onetrust-banner-sdk .powered-by-logo,#onetrust-banner-sdk .ot-pc-footer-logo a,#onetrust-pc-sdk .powered-by-logo,#onetrust-pc-sdk .ot-pc-footer-logo a,#ot-sync-ntfy .powered-by-logo,#ot-sync-ntfy .ot-pc-footer-logo a{background-size:contain;background-repeat:no-repeat;background-position:center;height:25px;width:152px;display:block;text-decoration:none;font-size:.75em}#onetrust-banner-sdk .powered-by-logo:hover,#onetrust-banner-sdk .ot-pc-footer-logo a:hover,#onetrust-pc-sdk .powered-by-logo:hover,#onetrust-pc-sdk .ot-pc-footer-logo a:hover,#ot-sync-ntfy .powered-by-logo:hover,#ot-sync-ntfy .ot-pc-footer-logo a:hover{color:#565656}#onet",
+      "postData": null
+    },
+    {
+      "url": "https://form-assets.mailchimp.com/snippet/config/34484101?site=c435d1d3685d55c32c3e5f993",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1714,
+      "interesting": true,
+      "preview": "{\"appVersion\":\"1.0.0\",\"version\":15872345982129,\"accountId\":34484101,\"realmId\":\"9130356182484376\",\"experiences\":[],\"segments\":[{\"id\":51102,\"title\":\"Already known visitors\",\"account_id\":34484101,\"rules\":[{\"id\":51508,\"operation\":\"AND\",\"rules\":[{\"id\":65188,\"type\":\"HAS_VISITED_PAGE\",\"qualifier\":\"LIFETIME\",\"url\":{\"subject\":\"URL\",\"predicate\":\"CONTAINS\",\"paths\":[\"/thank_you\",\"/orders\",\"/account\",\"utm_medium=email\",\"utm_source=email\",\"utm_medium=sms\",\"utm_source=sms\",\"utm_medium=text\",\"utm_source=text\"]},\"occurrencesMode\":\"MORE_THAN\",\"occurrencesCount\":0}],\"type\":\"RULESET\"}]},{\"id\":51103,\"title\":\"Anonymous Visitors\",\"account_id\":34484101,\"rules\":[{\"id\":51509,\"operation\":\"AND\",\"rules\":[{\"id\":65189,\"type\":\"SEGMENT_DOES_NOT_MATCH\",\"segmentId\":51102},{\"id\":65190,\"type\":\"DATA_CAPTURED\",\"dataType\":\"EMAIL_ADDRESS\",\"capturedByExperience\":\"ANY\",\"occurrencesMode\":\"ZERO\",\"occurrencesCount\":0,\"qualifier\":\"LIFETIME\"}],\"type\":\"RULESET\"}]},{\"id\":51104,\"title\":\"All visitors\",\"account_id\":34484101,\"rules\":[{\"id\":51510,\"operation\":\"AND\",\"rules\":[{\"id\":65191,\"type\":\"CURRENTLY_VIEWING_PAGE\",\"subject\":\"URL\",\"predicate\":\"CONTAINS\",\"paths\":[\"/\"]}],\"type\":\"RULESET\"}]},{\"id\":51105,\"title\":\"Has Placed an Order\",\"account_id\":34484101,\"rules\":[{\"id\":51511,\"operation\":\"AND\",\"rules\":[{\"id\":65192,\"type\":\"HAS_VISITED_PAGE\",\"qualifier\":\"LIFETIME\",\"url\":{\"subject\":\"URL\",\"predicate\":\"CONTAINS\",\"paths\":[\"/orders/\",\"/thank_you\"]},\"occurrencesMode\":\"MORE_THAN\",\"occurrencesCount\":0}],\"type\":\"RULESET\"}]}],\"analyticsEndpoint",
+      "postData": null
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translate?api_key=REDACTED&v=1783412302",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1822,
+      "interesting": true,
+      "preview": "{\"l_from\":\"en\",\"l_to\":\"a0\",\"request_url\":\"https:\\/\\/yugo.com\\/en-gb\\/global\\/united-states-of-america\\/austin-tx\\/yugo-austin-rio\",\"bot\":0,\"preview\":false,\"from_words\":[\"reCAPTCHA\",\"https:\\/\\/www.google.com\\/recaptcha\\/api2\\/anchor?ar=1\\u0026k=6LcZDSYqAAAAALqyU0gOewXJLdZc6UuRVDPS3NyP\\u0026co=aHR0cHM6Ly95dWdvLmNvbTo0NDM.\\u0026hl=en\\u0026v=TnA7HacJFoBWt9hnlunBlYfK\\u0026size=normal\\u0026anchor-ms=20000\\u0026execute-ms=30000\\u0026cb=u3tb03kanqz2\",\"https:\\/\\/www.google.com\\/recaptcha\\/api2\\/anchor?ar=1\\u0026k=6LcZDSYqAAAAALqyU0gOewXJLdZc6UuRVDPS3NyP\\u0026co=aHR0cHM6Ly95dWdvLmNvbTo0NDM.\\u0026hl=en\\u0026v=TnA7HacJFoBWt9hnlunBlYfK\\u0026size=normal\\u0026anchor-ms=20000\\u0026execute-ms=30000\\u0026cb=gyxjch3pvn3a\",\"https:\\/\\/www.google.com\\/recaptcha\\/api2\\/anchor?ar=1\\u0026k=6LcZDSYqAAAAALqyU0gOewXJLdZc6UuRVDPS3NyP\\u0026co=aHR0cHM6Ly95dWdvLmNvbTo0NDM.\\u0026hl=en\\u0026v=TnA7HacJFoBWt9hnlunBlYfK\\u0026size=normal\\u0026anchor-ms=20000\\u0026execute-ms=30000\\u0026cb=dxrkb7xsi3yz\"],\"to_words\":[\"reCAPTCHA\",\"https:\\/\\/www.google.com\\/recaptcha\\/api2\\/anchor?ar=1\\u0026k=6LcZDSYqAAAAALqyU0gOewXJLdZc6UuRVDPS3NyP\\u0026co=aHR0cHM6Ly95dWdvLmNvbTo0NDM.\\u0026hl=en\\u0026v=TnA7HacJFoBWt9hnlunBlYfK\\u0026size=normal\\u0026anchor-ms=20000\\u0026execute-ms=30000\\u0026cb=u3tb03kanqz2\",\"https:\\/\\/www.google.com\\/recaptcha\\/api2\\/anchor?ar=1\\u0026k=6LcZDSYqAAAAALqyU0gOewXJLdZc6UuRVDPS3NyP\\u0026co=aHR0cHM6Ly95dWdvLmNvbTo0NDM.\\u0026hl=en\\u0026v=TnA7HacJFoBWt9hnlunBlYfK\\u0026size=normal\\u0026anchor-ms=20000\\u0026exe",
+      "postData": "{\"l_from\":\"en\",\"l_to\":\"a0\",\"words\":[{\"t\":1,\"w\":\"reCAPTCHA\",\"p\":[\"/html/body/main/div[5]/div/div[8]/form/div/div[8]/div/div/iframe\",\"/html/body/main/div[5]/div/div[9]/form/div/div[9]/div/div/iframe\",\"/html/body/main/div[5]/div/section/div[2]/div/div/div[4]/div/form/div/div[13]/div/div/iframe\"],\"l\":[\"Dynamic\",\"dynamic-selector: .js-form\"]},{\"t\":10,\"w\":\"https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcZDSYqAAAAALqyU0gOewXJLdZc6UuRVDPS3NyP&co=aHR0cHM6Ly95dWdvLmNvbTo0NDM.&hl=en&v=TnA7HacJFoBWt9"
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translate?api_key=REDACTED&v=1783412302",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 784,
+      "interesting": true,
+      "preview": "{\"l_from\":\"en\",\"l_to\":\"a0\",\"request_url\":\"https:\\/\\/yugo.com\\/en-gb\\/global\\/united-states-of-america\\/state-college-pa\\/echelon\\/rooms\",\"bot\":0,\"preview\":false,\"from_words\":[\"This website uses cookies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners.\",\"Do Not Sell My Personal Information\",\"Accept Cookies\"],\"to_words\":[\"This website uses cookies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners.\",\"Do Not Sell My Personal Information\",\"Accept Cookies\"],\"ids\":[4290491123,4290491125,4290491128]}",
+      "postData": "{\"l_from\":\"en\",\"l_to\":\"a0\",\"words\":[{\"t\":1,\"w\":\"This website uses cookies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners.\",\"p\":[\"/html/body/div[8]/div[2]/div/div/div/div/div[2]/div\"],\"l\":[\"Dynamic\",\"dynamic-selector: #onetrust-banner-sdk\"]},{\"t\":1,\"w\":\"Do Not Sell My Personal Information\",\"p\":[\"/html/body/div[8]/div[2]/div/div/div/div[2]/div/button\"],\""
+    },
+    {
+      "url": "https://api2.flockr.co/api/v3/visit.json?k=72fcb4927ac7f2f3039d6aa3f7b794d2404f8ee9c0259d50668775b59f05f33c",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 666,
+      "interesting": true,
+      "preview": "{\"result\":{\"success\":true},\"socialProof\":[{\"product\":{\"id\":\"4-bed-4-bath-plus-644172\"},\"messages\":[{\"code\":\"CAP\",\"time\":\"hour120_view_count\",\"message\":\"<div class=\\\"flockr-dt\\\"><strong>Popular choice!</strong>48 people viewed in the last 5 days</div><div class=\\\"flockr-mb\\\"><strong>Popular!</strong>48 viewed in the last 5 days</div>\",\"category\":\"AUDIENCE\",\"raw\":{\"data\":48,\"short\":{\"heading\":\"<strong>Popular!</strong>\",\"text\":\"48 viewed in the last 5 days\"},\"long\":{\"heading\":\"<strong>Popular choice!</strong>\",\"text\":\"48 people viewed in the last 5 days\"}}}],\"rank\":0}],\"recommendations\":[],\"newProducts\":[],\"lowStockProducts\":[],\"tracking\":{},\"bestProducts\":{}}",
+      "postData": null
+    },
+    {
+      "url": "https://api.flockr.co/api/v2/key/yugo/product/visit",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 697,
+      "interesting": true,
+      "preview": "{\"result\":{\"success\":true},\"socialProof\":[{\"product\":{\"id\":\"united-states-of-america\"},\"messages\":[{\"code\":\"CAP\",\"time\":\"hour120_view_count\",\"message\":\"<div class=\\\"flockr-dt\\\"><strong>Popular choice!</strong>33,303 people viewed in the last 5 days</div><div class=\\\"flockr-mb\\\"><strong>Popular!</strong>33,303 viewed in the last 5 days</div>\",\"category\":\"AUDIENCE\",\"raw\":{\"data\":33303,\"short\":{\"heading\":\"<strong>Popular!</strong>\",\"text\":\"33,303 viewed in the last 5 days\"},\"long\":{\"heading\":\"<strong>Popular choice!</strong>\",\"text\":\"33,303 people viewed in the last 5 days\"}}}],\"productVariants\":{}}],\"recommendations\":[],\"newProducts\":[],\"lowStockProducts\":[],\"tracking\":{},\"bestProducts\":{}}",
+      "postData": "{\"visitor\":{\"sessionId\":\"ad363f07-7cd6-41aa-bac6-f33c8477f27a\",\"id\":\"2573ba50-0e40-4aee-8c44-373b19e8ff23\"},\"location\":{\"host\":\"yugo.com\"},\"locale\":{\"language\":\"en\"},\"device\":{\"screen\":{\"width\":1440,\"height\":900},\"userAgent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 apartment-research/1.0\",\"deviceType\":\"desktop\"},\"product\":{\"id\":\"united-states-of-america\"}}"
+    },
+    {
+      "url": "https://api.flockr.co/api/v2/key/yugo/product/visit",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 697,
+      "interesting": true,
+      "preview": "{\"result\":{\"success\":true},\"socialProof\":[{\"product\":{\"id\":\"united-states-of-america\"},\"messages\":[{\"code\":\"CAP\",\"time\":\"hour120_view_count\",\"message\":\"<div class=\\\"flockr-dt\\\"><strong>Popular choice!</strong>33,304 people viewed in the last 5 days</div><div class=\\\"flockr-mb\\\"><strong>Popular!</strong>33,304 viewed in the last 5 days</div>\",\"category\":\"AUDIENCE\",\"raw\":{\"data\":33304,\"short\":{\"heading\":\"<strong>Popular!</strong>\",\"text\":\"33,304 viewed in the last 5 days\"},\"long\":{\"heading\":\"<strong>Popular choice!</strong>\",\"text\":\"33,304 people viewed in the last 5 days\"}}}],\"productVariants\":{}}],\"recommendations\":[],\"newProducts\":[],\"lowStockProducts\":[],\"tracking\":{},\"bestProducts\":{}}",
+      "postData": "{\"visitor\":{\"sessionId\":\"ad363f07-7cd6-41aa-bac6-f33c8477f27a\",\"id\":\"2573ba50-0e40-4aee-8c44-373b19e8ff23\"},\"location\":{\"host\":\"yugo.com\"},\"locale\":{\"language\":\"en\"},\"device\":{\"screen\":{\"width\":1440,\"height\":900},\"userAgent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 apartment-research/1.0\",\"deviceType\":\"desktop\"},\"product\":{\"category\":\"global\",\"id\":\"united-states-of-america\"}}"
+    },
+    {
+      "url": "https://cdn.rentsabi.com/widget/settings/0f61a060-aaaf-4cbf-9e45-35cdcb7e6477.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 8745,
+      "interesting": true,
+      "preview": "{\r\n\t\"menus\": [{\r\n\t\t\"menuName\": \"Main\",\r\n\t\t\"menuIDCode\": \"38587dc1-74dc-40e4-82ba-d77be7eba035\",\r\n\t\t\"menuTitle\": \"\",\r\n\t\t\"menuDescription\": \"<span style='font-size:1.2em;'>Welcome!</span><br>How can we help you today?\",\r\n\t\t\"menuFooter\": null,\r\n\t\t\"buttons\": [\r\n\t\t\t{\r\n\t\t\t\t\"buttonTitle\": \"Chat With Us\",\r\n\t\t\t\t\"buttonURL\": \"\",\r\n\t\t\t\t\"menuIDCode\": null,\r\n\t\t\t\t\"videoIDCode\": null,\r\n\t\t\t\t\"videoPlayListIDCode\": null,\r\n\t\t\t\t\"type\": \"webchat\",\r\n\t\t\t\t\"isHighlighted\": true,\r\n\t\t\t\t\"buttonColor\": \"#ff8c9c\",\r\n\t\t\t\t\"buttonHoverColor\": \"#4fe0be\",\r\n\t\t\t\t\"buttonTextColor\": \"\",\r\n\t\t\t\t\"buttonTextHoverColor\": \"\",\r\n\t\t\t\t\"buttonBorder\": null\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"buttonTitle\": \"Take a Tour\",\r\n\t\t\t\t\"buttonURL\": null,\r\n\t\t\t\t\"menuIDCode\": \"39be8329-45ce-4b5d-85e7-dbd642e0cbe4\",\r\n\t\t\t\t\"videoIDCode\": null,\r\n\t\t\t\t\"videoPlayListIDCode\": null,\r\n\t\t\t\t\"buttonHoverColor\": \"#4fe0be\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"buttonTitle\": \"Apply Now\",\r\n\t\t\t\t\"buttonURL\": \"https://www.yugoaustinrio.com/Apartments/module/application_authentication/\",\r\n\t\t\t\t\"menuIDCode\": null,\r\n\t\t\t\t\"videoIDCode\": null,\r\n\t\t\t\t\"videoPlayListIDCode\": null,\r\n\t\t\t\t\"buttonHoverColor\": \"#4fe0be\"\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\t\"buttonTitle\": \"Contact Us\",\r\n\t\t\t\t\"buttonURL\": null,\r\n\t\t\t\t\"menuIDCode\": \"9336265b-4b31-41de-8628-a312fdf3e64c\",\r\n\t\t\t\t\"videoIDCode\": null,\r\n\t\t\t\t\"videoPlayListIDCode\": null,\r\n\t\t\t\t\"buttonHoverColor\": \"#4fe0be\"\r\n\t\t\t}\r\n\t\t],\r\n\t\t\"videoIDCode\": \"5e4764a1-617b-4f40-a931-7a2f57ae209b\",\r\n\t\t\"videoPlayListIDCode\": null\r\n\t}, {\r\n\t\t\"menuName\": \"Take a Tour\",\r\n\t\t\"menuIDCode\": \"39be8329-45ce-4b5d",
+      "postData": null
+    },
+    {
+      "url": "https://yugo.com/cdn-cgi/speculation",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/speculationrules+json",
+      "len": 151,
+      "interesting": false
+    },
+    {
+      "url": "https://cookie-cdn.cookiepro.com/consent/f0bd7fa5-1114-495a-aff3-1dd7ae127400/f0bd7fa5-1114-495a-aff3-1dd7ae127400.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/x-javascript",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 66,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-4.convertexperiments.com/api/v1/project-optional-settings/10049808/100412165",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 153,
+      "interesting": false
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=UTF-8",
+      "len": 3,
+      "interesting": false
+    },
+    {
+      "url": "https://ipinfo.io/json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 324,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a5&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a7&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a0&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a3&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a2&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a1&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a6&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a4&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a0&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a4&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a3&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a2&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a1&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn-api-weglot.com/translations/slugs?api_key=REDACTED&language_to=a6&v=1765545967",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11016378063/?random=1783451663787&cv=11&fst=1783451663787&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45Pe6760v9173698709z8852411817za20gzb852411817zd852411817xec&gcd=13r3r3r3r5l1&dma=0&tag_exp=115938466~115938469~118826209~119027224~119576881~119576885~119576891~119576895~119724320~119793974&u_w=1440&u_h=900&url=https%3A%2F%2Fyugo.com%2Fen-us%2Fglobal%2Funited-states-of-america%2Faustin-tx%2Fyugo-austin-rio&rcb=17&frm=0&tiba=Austin%20Rio%20Student%20Housing%20%7C%20Texas%20Student%20Housing%20%7C%20Yugo&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=213381232.1783451664&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://cookie-cdn.cookiepro.com/scripttemplates/202411.2.0/assets/v2/otPcCenter.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&ae=g&auid=213381232.1783451664&dt=Austin%20Rio%20Student%20Housing%20%7C%20Texas%20Student%20Housing%20%7C%20Yugo&en=page_view&dl=https%3A%2F%2Fyugo.com%2Fen-us%2Fglobal%2Funited-states-of-america%2Faustin-tx%2Fyugo-austin-rio&scrsrc=www.googletagmanager.com&rnd=1646410393.1783451664&navt=n&npa=0&ep.ads_data_redaction=1&_tu=CA&gtm=45He6760v852411817za200zd852411817xea&gcs=G111&gcd=13r3r3r3r5l1&dma=0&tag_exp=115938466~115938469~118395333~118897921~118897931~119027224~119724320&apve=1&apvf=f&apvc=1&tft=1783451664050&tfd=2478&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=17&frm=0&auid=213381232.1783451664&dt=Austin%20Rio%20Student%20Housing%20%7C%20Texas%20Student%20Housing%20%7C%20Yugo&en=page_view&dl=https%3A%2F%2Fyugo.com%2Fen-us%2Fglobal%2Funited-states-of-america%2Faustin-tx%2Fyugo-austin-rio&scrsrc=www.googletagmanager.com&rnd=1646410393.1783451664&navt=n&npa=0&_tu=CA&gtm=45Pe6760v9173698709z8852411817za20gzb852411817zd852411817xec&gcs=G111&gcd=13r3r3r3r5l1&dma=0&tag_exp=115938466~115938469~118826209~119027224~119576881~119576885~119576891~119576895~119724320~119793974&apve=1&apvf=f&apvc=0&tids=AW-11016378063&tid=AW-11016378063&tft=1783451664050&tfd=2478&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=213381232.1783451664&gtm=45He6760v852411817za200zd852411817xea",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-4J3ZRPYM3G&gtm=45je6760v867904759z8852411817za20gzb852411817zd852411817&_p=1783451663097&_gaz=1&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=EAAAACAC&are=1&cid=940570002.1783451664&frm=0&ibt=1&ir=1&ngs=1&pscdl=noapi&rcb=12&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118826210~118897920~118897930~119027224~119576881~119576885~119576891~119576895~119724320&sid=1783451663&sct=1&seg=0&dl=https%3A%2F%2Fyugo.com%2Fen-us%2Fglobal%2Funited-states-of-america%2Faustin-tx%2Fyugo-austin-rio&dt=Austin%20Rio%20Student%20Housing%20%7C%20Texas%20Student%20Housing%20%7C%20Yugo&_tu=CA&en=page_view&_fv=1&_nsi=1&_ss=1&ep.content_group=PropertyDetails&ep.site_country=united-states-of-america&tfd=2465",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-Q51EC2PQTV&gtm=45je6760v875068387z8852411817za20gzb852411817zd852411817&_p=1783451663097&_gaz=1&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&ecid=1914899822&_eu=EAAAAGAC&are=1&cid=940570002.1783451664&ec_mode=a&frm=0&ir=1&pscdl=noapi&rcb=18&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938466~115938469~118897920~118897930~119027224~119576881~119576885~119576891~119576895~119724320&sid=1783451663&sct=1&seg=0&dl=https%3A%2F%2Fyugo.com%2Fen-us%2Fglobal%2Funited-states-of-america%2Faustin-tx%2Fyugo-austin-rio&dt=Austin%20Rio%20Student%20Housing%20%7C%20Texas%20Student%20Housing%20%7C%20Yugo&_tu=SA&en=page_view&_fv=1&_ss=1&ep.content_group=PropertyDetails&ep.site_country=united-states-of-america&ep.item_name=Yugo%20Austin%20Rio&tfd=2473",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://cookie-cdn.cookiepro.com/logos/static/ot_guard_logo.svg",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "len": 497,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-JC40Q3S9RG&gtm=45je6760v9228460343z8852411817za20gzb852411817zd852411817&_p=1783451663097&_gaz=1&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=EAAAAGAC&are=1&cid=940570002.1783451664&frm=0&ir=1&pscdl=noapi&rcb=14&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616985~115938466~115938468~119027224~119576881~119576885~119576891~119576895~119724320&sid=1783451664&sct=1&seg=0&dl=https%3A%2F%2Fyugo.com%2Fen-us%2Fglobal%2Funited-states-of-america%2Faustin-tx%2Fyugo-austin-rio&dt=Austin%20Rio%20Student%20Housing%20%7C%20Texas%20Student%20Housing%20%7C%20Yugo&_tu=CA&en=page_view&_fv=1&_ss=1&tfd=2805",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://process.iconnode.com/google-ads/",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/html; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://yugo.com/en-us/global/united-arab-emirates/dubai",
+      "text": "Dubai"
+    },
+    {
+      "href": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-rio/rooms",
+      "text": "View all floorplans"
+    },
+    {
+      "href": "https://yugo.com/en-us/global/united-arab-emirates",
+      "text": "UAE"
+    }
+  ],
+  "title": "Austin Rio Student Housing | Texas Student Housing | Yugo",
+  "error": null,
+  "html_len": 1607170
+}

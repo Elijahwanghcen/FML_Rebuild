@@ -1,0 +1,317 @@
+{
+  "src_id": "b3_02",
+  "url": "https://www.collectiveonriverside.com/floorplans",
+  "final_url": "https://www.collectiveonriverside.com/floorplans",
+  "platforms": {
+    "rentcafe": 3
+  },
+  "network": [
+    {
+      "url": "https://cdn.cookielaw.org/consent/0198148a-20bd-7b5b-ae00-7371ad46c205/0198148a-20bd-7b5b-ae00-7371ad46c205.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4649,
+      "interesting": true,
+      "preview": "{\"CookieSPAEnabled\":false,\"CookieSameSiteNoneEnabled\":false,\"CookieV2CSPEnabled\":false,\"MultiVariantTestingEnabled\":false,\"UseV2\":true,\"MobileSDK\":false,\"SkipGeolocation\":false,\"ScriptType\":\"PRODUCTION\",\"Version\":\"202510.2.0\",\"OptanonDataJSON\":\"0198148a-20bd-7b5b-ae00-7371ad46c205\",\"GeolocationUrl\":\"https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location\",\"BulkDomainCheckUrl\":\"https://cookies-data.onetrust.io/bannersdk/v1/domaingroupcheck\",\"RuleSet\":[{\"Id\":\"018ea490-2c6d-7154-a4f2-a0b29de50f56\",\"Name\":\"Global\",\"Countries\":[\"pr\",\"ps\",\"pw\",\"py\",\"qa\",\"ad\",\"ae\",\"af\",\"ag\",\"ai\",\"al\",\"am\",\"ao\",\"aq\",\"ar\",\"as\",\"au\",\"aw\",\"az\",\"ba\",\"bb\",\"rs\",\"bd\",\"ru\",\"bf\",\"rw\",\"bh\",\"bi\",\"bj\",\"bl\",\"bm\",\"bn\",\"bo\",\"sa\",\"bq\",\"sb\",\"sc\",\"br\",\"bs\",\"sd\",\"bt\",\"bv\",\"sg\",\"bw\",\"sh\",\"by\",\"sj\",\"bz\",\"sl\",\"sn\",\"so\",\"ca\",\"sr\",\"ss\",\"cc\",\"st\",\"cd\",\"cf\",\"sv\",\"cg\",\"sx\",\"ch\",\"ci\",\"sy\",\"sz\",\"ck\",\"cl\",\"cm\",\"cn\",\"co\",\"cr\",\"tc\",\"td\",\"tf\",\"cu\",\"cv\",\"tg\",\"th\",\"cw\",\"cx\",\"tj\",\"tk\",\"tl\",\"tm\",\"tn\",\"to\",\"tr\",\"tt\",\"tv\",\"tw\",\"tz\",\"dj\",\"dm\",\"do\",\"ua\",\"ug\",\"dz\",\"um\",\"us\",\"ec\",\"eg\",\"eh\",\"uy\",\"uz\",\"va\",\"er\",\"vc\",\"ve\",\"et\",\"vg\",\"vi\",\"vn\",\"vu\",\"fj\",\"fk\",\"fm\",\"fo\",\"wf\",\"ga\",\"gb\",\"ws\",\"gd\",\"ge\",\"gg\",\"gh\",\"gi\",\"gl\",\"gm\",\"gn\",\"gq\",\"gs\",\"gt\",\"gu\",\"gw\",\"gy\",\"xk\",\"hk\",\"hm\",\"hn\",\"ye\",\"ht\",\"id\",\"il\",\"im\",\"in\",\"io\",\"za\",\"iq\",\"ir\",\"zm\",\"je\",\"zw\",\"jm\",\"jo\",\"jp\",\"ke\",\"kg\",\"kh\",\"ki\",\"km\",\"kn\",\"kp\",\"kr\",\"kw\",\"ky\",\"kz\",\"la\",\"lb\",\"lc\",\"lk\",\"lr\",\"ls\",\"ly\",\"ma\",\"md\",\"me\",\"mg\",\"mh\",\"mk\",\"ml\",\"mm\",\"mn\",\"mo\",\"mp\",\"mr\",\"ms\",\"mu\",\"mv\",\"mw\",\"mx\",\"my\",\"mz\",\"",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/consent/0198148a-20bd-7b5b-ae00-7371ad46c205/018ea490-2c6d-7154-a4f2-a0b29de50f56/en.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 63481,
+      "interesting": true,
+      "preview": "{\"DomainData\":{\"pclifeSpanYr\":\"Year\",\"pclifeSpanYrs\":\"Years\",\"pclifeSpanSecs\":\"A few seconds\",\"pclifeSpanWk\":\"Week\",\"pclifeSpanWks\":\"Weeks\",\"pccontinueWithoutAcceptText\":\"Continue without Accepting\",\"pccloseButtonType\":\"Icon\",\"MainText\":\"Privacy Preference Center\",\"MainInfoText\":\"When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\",\"AboutText\":\"Cookie Notice\",\"AboutCookiesText\":\"Your Privacy\",\"ConfirmText\":\"Allow All\",\"AllowAllText\":\"Save Settings\",\"CookiesUsedText\":\"Cookies used\",\"CookiesDescText\":\"Description\",\"AboutLink\":\"/privacypolicy\",\"ActiveText\":\"Active\",\"AlwaysActiveText\":\"Always Active\",\"AlwaysInactiveText\":\"Always Inactive\",\"PCShowAlwaysActiveToggle\":true,\"AlertNoticeText\":\"We use cookies to make interactions with our websites and services easy and meaningful and to better understand how they are used. You can find out more about which cookies we are using and update you",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202510.2.0/assets/otFlat.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 15345,
+      "interesting": true,
+      "preview": "\n            {\n                \"name\": \"otFlat\",\n                \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtYmFubmVyLXNkayIgY2xhc3M9Im90RmxhdCI+PGRpdiByb2xlPSJkaWFsb2ciPjxkaXYgY2xhc3M9Im90LXNkay1jb250YWluZXIiPjxkaXYgY2xhc3M9Im90LXNkay1yb3ciPjxkaXYgaWQ9Im9uZXRydXN0LWdyb3VwLWNvbnRhaW5lciIgY2xhc3M9Im90LXNkay1laWdodCBvdC1zZGstY29sdW1ucyI+PGRpdiBjbGFzcz0iYmFubmVyX2xvZ28iPjwvZGl2PjxkaXYgaWQ9Im9uZXRydXN0LXBvbGljeSI+PGgyIGlkPSJvbmV0cnVzdC1wb2xpY3ktdGl0bGUiPlRpdGxlPC9oMj48ZGl2IGlkPSJvbmV0cnVzdC1wb2xpY3ktdGV4dCI+dGl0bGU8YSBocmVmPSIjIj5wb2xpY3k8L2E+PC9kaXY+PGRpdiBjbGFzcz0ib3QtZHBkLWNvbnRhaW5lciI+PGgzIGNsYXNzPSJvdC1kcGQtdGl0bGUiPldlIGNvbGxlY3QgZGF0YSBpbiBvcmRlciB0byBwcm92aWRlOjwvaDM+PGRpdiBjbGFzcz0ib3QtZHBkLWNvbnRlbnQiPjxwIGNsYXNzPSJvdC1kcGQtZGVzYyI+ZGVzY3JpcHRpb248L3A+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PGRpdiBpZD0ib25ldHJ1c3QtYnV0dG9uLWdyb3VwLXBhcmVudCIgY2xhc3M9Im90LXNkay10aHJlZSBvdC1zZGstY29sdW1ucyI+PGRpdiBpZD0ib25ldHJ1c3QtYnV0dG9uLWdyb3VwIj48YnV0dG9uIGlkPSJvbmV0cnVzdC1wYy1idG4taGFuZGxlciI+Y2hvaWNlPC9idXR0b24+IDxidXR0b24gaWQ9Im9uZXRydXN0LXJlamVjdC1hbGwtaGFuZGxlciI+UmVqZWN0PC9idXR0b24+IDxidXR0b24gaWQ9Im9uZXRydXN0LWFjY2VwdC1idG4taGFuZGxlciI+QWNjZXB0PC9idXR0b24+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0ib3Qtc2RrLWNvbnRhaW5lciIgaWQ9ImJhbm5lci1vcHRpb25zIj48ZGl2IGNsYXNzPSJvdC1zZGstZm91ciBvdC1zZGstY29sdW1ucyBiYW5uZXItb3B0aW9uIj48YnV0dG9uIGFyaWEtZXhwYW5kZWQ9ImZhbHNlIiBjbGFzcz0iYmFubmVyLW9wdGlvbi1pbnB1dCI+PHNwYW4gY2xhc3M9ImJhbm5lci1vcHRpb24taGVhZGVyIj48aDQ+UHVycG9zZSB3ZSB1c2U8L2g0PjxzcGFuIGNsYXNzPSJvdC",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202510.2.0/assets/otCommonStyles.css",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/css",
+      "len": 26749,
+      "interesting": true,
+      "preview": "#onetrust-banner-sdk .onetrust-vendors-list-handler{cursor:pointer;color:#1f96db;font-size:inherit;font-weight:bold;text-decoration:none;margin-left:5px;white-space:normal;word-wrap:break-word;text-align:left}#onetrust-banner-sdk .onetrust-vendors-list-handler:hover{color:#1f96db}#onetrust-banner-sdk:focus{outline:2px solid #000;outline-offset:-2px}#onetrust-banner-sdk a:focus{outline:2px solid #000}#onetrust-banner-sdk #onetrust-accept-btn-handler,#onetrust-banner-sdk #onetrust-reject-all-handler,#onetrust-banner-sdk #onetrust-pc-btn-handler{outline-offset:1px}#onetrust-banner-sdk.ot-bnr-w-logo .ot-bnr-logo{height:64px;width:64px}#onetrust-banner-sdk #onetrust-policy svg,#onetrust-banner-sdk .banner-option svg{height:13px;width:13px;margin-left:1px}#onetrust-banner-sdk .ot-tcf2-vendor-count.ot-text-bold{font-weight:bold}#onetrust-banner-sdk .ot-button-order-0{order:0}#onetrust-banner-sdk .ot-button-order-1{order:1}#onetrust-banner-sdk .ot-button-order-2{order:2}#onetrust-banner-sdk #onetrust-close-btn-container svg{height:10px;width:10px;pointer-events:none}#onetrust-banner-sdk .ot-close-icon,#onetrust-pc-sdk .ot-close-icon,#ot-sync-ntfy .ot-close-icon{background-size:contain;background-repeat:no-repeat;background-position:center;height:12px;width:12px}#onetrust-banner-sdk .powered-by-logo,#onetrust-banner-sdk .ot-pc-footer-logo a,#onetrust-pc-sdk .powered-by-logo,#onetrust-pc-sdk .ot-pc-footer-logo a,#ot-sync-ntfy .powered-by-logo,#ot-sync-ntfy .ot-pc-footer-logo a{backgrou",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/60176fdc-a98d-4f97-b26b-80c8699a041f/building/d7da2b1e-2a2d-11f1-a12a-5fb65e75c267/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 2985,
+      "interesting": true,
+      "preview": "{\"id\":921401,\"orgId\":848,\"name\":\"Collective on Riverside\",\"userId\":26455792,\"active\":1,\"userFirstName\":\"Piper\",\"userLastName\":\"\",\"primaryColor\":\"#eb2a2a\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Piper! If you have any questions about Collective on Riverside or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://www.google.com/maps?cid=6702056214188840231\",\"chatWidgets\":null,\"streetAddress\":\"1515 Wickersham Lane\",\"postalCode\":\"78741\",\"state\":\"TX\",\"phoneNumber\":\"+15123565500\",\"textWithUsPhoneNumber\":\"+17373797596\",\"layoutOptions\":[{\"value\":10,\"label\":\"One bedroom\"},{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":30,\"label\":\"Three bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":null,\"escortedToursLink\":null,\"virtualToursLink\":null,\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7da2b1e-2a2d-11f1-a12a-5fb65e75c267/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 667,
+      "interesting": true,
+      "preview": "[\"Social Media\",\"Smart City Locators\",\"Presidium Sister Property Referral\",\"Textbot\",\"Apartment Ratings\",\"Resident Referral\",\"Yelp\",\"Realtor / Locator Referral\",\"Chat IQ\",\"Other Referral / Agency\",\"Property Signage\",\"Former Resident Referral\",\"Apartment List\",\"Paid Search & Display Ads\",\"Corporate Website\",\"Walk-in\",\"Employee\",\"Craigslist\",\"General Contact\",\"Corporate Housing\",\"Property Website\",\"Apple Maps\",\"Paid Social Ads\",\"Zumper.com\",\"RENTCafe.com ILS\",\"Zillow Network\",\"Presidium Employee Referral\",\"Mobile Geofencing\",\"Organic Search Engine\",\"Apartments.com Network\",\"Employer / Preferred Employer Referral\",\"Transfer Unit\",\"Collateral & Outreach\",\"Reply\"]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/921401/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 24139,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":60,\"availableTourStartTimes\":[\"2026-07-08T08:45:00-05:00\",\"2026-07-08T09:00:00-05:00\",\"2026-07-08T09:15:00-05:00\",\"2026-07-08T09:30:00-05:00\",\"2026-07-08T09:45:00-05:00\",\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:15:00-05:00\",\"2026-07-08T10:30:00-05:00\",\"2026-07-08T10:45:00-05:00\",\"2026-07-08T11:00:00-05:00\",\"2026-07-08T11:15:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T11:45:00-05:00\",\"2026-07-08T12:00:00-05:00\",\"2026-07-08T12:15:00-05:00\",\"2026-07-08T12:30:00-05:00\",\"2026-07-08T12:45:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:15:00-05:00\",\"2026-07-08T13:30:00-05:00\",\"2026-07-08T13:45:00-05:00\",\"2026-07-08T14:00:00-05:00\",\"2026-07-08T14:15:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T14:45:00-05:00\",\"2026-07-08T15:00:00-05:00\",\"2026-07-08T15:15:00-05:00\",\"2026-07-08T15:30:00-05:00\",\"2026-07-08T15:45:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:15:00-05:00\",\"2026-07-08T16:30:00-05:00\",\"2026-07-09T08:45:00-05:00\",\"2026-07-09T09:00:00-05:00\",\"2026-07-09T11:00:00-05:00\",\"2026-07-09T11:15:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T11:45:00-05:00\",\"2026-07-09T12:00:00-05:00\",\"2026-07-09T12:15:00-05:00\",\"2026-07-09T12:30:00-05:00\",\"2026-07-09T12:45:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:15:00-05:00\",\"2026-07-09T13:30:00-05:00\",\"2026-07-09T13:45:00-05:00\",\"2026-07-09T14:00:00-05:00\",\"2026-07-09T14:15:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T14:45:00-05:00\",\"2026-07-09T15:",
+      "postData": null
+    },
+    {
+      "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 66,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202510.2.0/assets/v2/otPcPanel.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202510.2.0/assets/otCookieSettingsButton.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "len": 497,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8CV17JK3WB&gtm=45je6761v883742205za200zd883742205&_p=1783482190099&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=265948476.1783482191&frm=0&pscdl=noapi&rcb=6&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895&sid=1783482190&sct=1&seg=0&dl=https%3A%2F%2Fwww.collectiveonriverside.com%2Ffloorplans&dt=1%2C%202%2C%203%20%26%204-Bed%20Apartments%20in%20East%20Riverside%2C%20Austin%20%7C%20Collective%20on%20Riverside&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2179",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-BE7FXM53SP&gtm=45je6770h2v9178051881z89178020493za20gzb9178020493zd9178020493&_p=1783482190100&gcs=G100&gcd=13u3u3u3u5l1&npa=1&dma_cps=-&dma=0&ecid=1799842173&_eu=AAAAAAAC&_prs=gs&are=1&cid=1827991239.1783482191&ec_mode=a&frm=0&pscdl=denied&rcb=10&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783482190&sct=1&seg=0&dl=https%3A%2F%2Fwww.collectiveonriverside.com%2Ffloorplans&dt=1%2C%202%2C%203%20%26%204-Bed%20Apartments%20in%20East%20Riverside%2C%20Austin%20%7C%20Collective%20on%20Riverside&en=page_view&_fv=2&_nsi=1&_ss=2&_c=1&tfd=2422",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.collectiveonriverside.com/ajaxhandler?handler=LeadAttributionAndDNI",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=utf-8",
+      "len": 134,
+      "interesting": false
+    },
+    {
+      "url": "https://t.rentcafe.com/rct?screen=1440x900&title=1%2C%202%2C%203%20%26%204-Bed%20Apartments%20in%20East%20Riverside%2C%20Austin%20%7C%20Collective%20on%20Riverside&url=https%3A%2F%2Fwww.collectiveonriverside.com%2Ffloorplans&referrer=&clientTime=1783482190829&language=en-US&UTMSC=&idle=0&yTrackUser=GF01ZROF7UQEMNEBTUJRAT3482190829&yTrackVisit=APCWLG192TWR2Z626G992E3482190829&yTrackPage=GUUHDVDN2G5I3LLJVVMBXY3482190829&SiteSection=PropertyPortal&_PageDisplayName=Rmxvb3IgUGxhbnMjU3lzdGVtLlJhbmRvbQ%253d%253d-WFFrxUS42po%253d&_yTrackUser=null&_yTrackVisit=null&_yTrackPage=undefined&_CCDisplayName=&CCQS=&_ULI=&_Property=MTM4Nzc5OCNTeXN0ZW0uUmFuZG9t-wP58xSF3FP0%253d&isPreview=&",
+      "method": "GET",
+      "status": 200,
+      "ct": "text/html",
+      "len": 224,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-WJ8G88S69P&gtm=45je6761v9118267255za200zb883742205zd883742205&_p=1783482190099&gcs=G100&gcd=13u3u3-3u5l1&npa=1&dma_cps=-&dma=0&_eu=EAAAAGA&are=1&cid=1827991239.1783482191&frm=0&ir=1&pscdl=denied&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938469~118012009~118395333~119027224~119576881~119576885~119576891~119576895&sid=1783482190&sct=1&seg=0&dl=https%3A%2F%2Fwww.collectiveonriverside.com%2Ffloorplans&dt=1%2C%202%2C%203%20%26%204-Bed%20Apartments%20in%20East%20Riverside%2C%20Austin%20%7C%20Collective%20on%20Riverside&en=page_view&_fv=1&_ss=1&_ee=1&tfd=2446",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-FLK5J6Y89X&gtm=45je6761v896563955za200zb883742205zd883742205&_p=1783482190099&gcs=G100&gcd=13u3u3-3u5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGAC&are=1&cid=1827991239.1783482191&frm=0&pscdl=denied&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938465~115938469~118826209~119027224~119576881~119576885~119576891~119576895~119773332&sid=1783482190&sct=1&seg=0&dl=https%3A%2F%2Fwww.collectiveonriverside.com%2Ffloorplans&dt=1%2C%202%2C%203%20%26%204-Bed%20Apartments%20in%20East%20Riverside%2C%20Austin%20%7C%20Collective%20on%20Riverside&en=page_view&_fv=1&_ss=1&_ee=1&tfd=2489",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.collectiveonriverside.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.5214824911255455:1783479919:gCU4VSu-576EGhF56-6SjIhmEQ8baQkOEdAUxdEO0SY/a17c1540effac6c2",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-W7SJLSF85N&gtm=45je6761v9114846052za20gzd883742205&_p=1783482190099&gcs=G100&gcd=13u3u3-3u5l1&npa=1&dma_cps=-&dma=0&_eu=EAAI&are=1&cid=1827991239.1783482191&frm=0&ir=1&pscdl=denied&rcb=8&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783482191&sct=1&seg=0&dl=https%3A%2F%2Fwww.collectiveonriverside.com%2Ffloorplans&dt=1%2C%202%2C%203%20%26%204-Bed%20Apartments%20in%20East%20Riverside%2C%20Austin%20%7C%20Collective%20on%20Riverside&en=page_view&_fv=1&_ss=1&tfd=3096",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7da2b1e-2a2d-11f1-a12a-5fb65e75c267/chat-ui-feature-flag?building_slug=d7da2b1e-2a2d-11f1-a12a-5fb65e75c267&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7da2b1e-2a2d-11f1-a12a-5fb65e75c267/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 37,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7da2b1e-2a2d-11f1-a12a-5fb65e75c267/chat-ui-feature-flag?building_slug=d7da2b1e-2a2d-11f1-a12a-5fb65e75c267&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7da2b1e-2a2d-11f1-a12a-5fb65e75c267/chat-ui-feature-flag?building_slug=d7da2b1e-2a2d-11f1-a12a-5fb65e75c267&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/d7da2b1e-2a2d-11f1-a12a-5fb65e75c267/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/connectors/talk_js/analytics",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/logging",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/logging",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans#main-content",
+      "text": "Skip to main content"
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans#nudgeTopExtra",
+      "text": "Receive 1.5 Months free!*"
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans#",
+      "text": "Login"
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/featuredfloorplans/featured-floorplans",
+      "text": "Featured Floorplans"
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans/1-bedroom",
+      "text": "Availability  for 1 Bedroom"
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans/2-bedroom",
+      "text": "Availability  for 2 Bedroom"
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans/3-bedroom",
+      "text": "Availability  for 3 Bedroom"
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans/4-bedroom",
+      "text": "Availability  for 4 Bedroom"
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans#FPImagecarousel-3994787-0",
+      "text": ""
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans#FPImagecarousel-3994784-1",
+      "text": ""
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans#FPImagecarousel-3994785-2",
+      "text": ""
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans#carousel-i-m-subarea01_nestin_floorplans_row_5_col_1_gallery_1778684099949",
+      "text": ""
+    },
+    {
+      "href": "https://www.collectiveonriverside.com/floorplans#fpaModal1",
+      "text": "Floor Plan Assistant opens a dialog"
+    }
+  ],
+  "title": "1, 2, 3 & 4-Bed Apartments in East Riverside, Austin | Collective on Riverside",
+  "error": null,
+  "html_len": 387547
+}

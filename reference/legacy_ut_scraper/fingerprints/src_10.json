@@ -1,0 +1,157 @@
+{
+  "src_id": "src_10",
+  "url": "https://www.americancampus.com/student-apartments/tx/austin/crest-at-pearl/floor-plans",
+  "final_url": "https://www.americancampus.com/student-apartments/tx/austin/crest-at-pearl/floor-plans#/",
+  "platforms": {
+    "americancampus": 1
+  },
+  "network": [
+    {
+      "url": "https://www.americancampus.com/api/lightning/floorplans/675",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 93933,
+      "interesting": true,
+      "preview": "{\r\n  \"MessageType\": \"ListingUpdate\",\r\n  \"FloorplanListID\": \"675\",\r\n  \"Theme\": {\r\n    \"PrimaryColor\": \"#BF5700\",\r\n    \"SecondaryColor\": \"#C9C8C8\"\r\n  },\r\n  \"Title\": \"Crest at Pearl\",\r\n  \"TermsFilter\": {\r\n    \"Values\": [\r\n      {\r\n        \"Route\": \"/api/nextgen/term/a16TP000007X6dhYAC\",\r\n        \"Default\": true,\r\n        \"IsLegacy\": false,\r\n        \"ID\": \"a16TP000007X6dhYAC\",\r\n        \"Text\": \"Fall 2026: Full Term (08/2026 - 07/2027)\"\r\n      },\r\n      {\r\n        \"Route\": \"/api/nextgen/term/a16TP000007X7czYAC\",\r\n        \"Default\": false,\r\n        \"IsLegacy\": false,\r\n        \"ID\": \"a16TP000007X7czYAC\",\r\n        \"Text\": \"Spring 2026: Spring & Summer (01/2026 - 07/2026)\"\r\n      },\r\n      {\r\n        \"Route\": \"/api/nextgen/term/a16TP000007X7hpYAC\",\r\n        \"Default\": false,\r\n        \"IsLegacy\": false,\r\n        \"ID\": \"a16TP000007X7hpYAC\",\r\n        \"Text\": \"Summer 2026: Summer Only (06/2026 - 07/2026)\"\r\n      }\r\n    ],\r\n    \"Label\": \"Select Lease Term\",\r\n    \"SubLabel\": null,\r\n    \"ID\": \"Terms\",\r\n    \"Type\": \"select\"\r\n  },\r\n  \"Terms\": [\r\n    {\r\n      \"ID\": \"a16TP000007X6dhYAC\",\r\n      \"Text\": \"Fall 2026: Full Term (08/2026 - 07/2027)\",\r\n      \"Filters\": [\r\n        {\r\n          \"Values\": {\r\n            \"Max\": 2299,\r\n            \"Min\": 1064\r\n          },\r\n          \"Label\": \"Price Up To $\",\r\n          \"SubLabel\": \"Per Installment/Person\",\r\n          \"ID\": \"PriceMax\",\r\n          \"Type\": \"range\"\r\n        },\r\n        {\r\n          \"Values\": [\r\n            {\r\n              \"ID\": null,\r\n      ",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.userway.org/remediations/consolidated/2378229/yJiX46ChLWFAbcbj.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1152615,
+      "interesting": true,
+      "preview": "{\"VagueLinks\":[],\"Headings\":[],\"Forms\":[],\"AriaEditorValues\":[],\"EmptyControls\":[],\"Language\":[],\"Contrast\":[],\"ExternalLink\":[],\"BrokenLink\":[],\"Pdfs\":[{\"id\":1668558,\"pdf_hash\":\"5922014266013631\"},{\"id\":1668566,\"pdf_hash\":\"3447963972658512\"},{\"id\":1668578,\"pdf_hash\":\"831074909899618\"},{\"id\":3059137,\"pdf_hash\":\"5570225420096250\"},{\"id\":3245312,\"pdf_hash\":\"5671286009442578\"},{\"id\":3373725,\"pdf_hash\":\"2998277754647639\"},{\"id\":3496138,\"pdf_hash\":\"5076186340534322\"},{\"id\":3496140,\"pdf_hash\":\"8475474393943501\"},{\"id\":4002579,\"pdf_hash\":\"4172661334410784\"},{\"id\":4002586,\"pdf_hash\":\"1074555372872759\"},{\"id\":4002588,\"pdf_hash\":\"4863498774881659\"},{\"id\":4002589,\"pdf_hash\":\"2767512084974345\"},{\"id\":4002784,\"pdf_hash\":\"4100001645451996\"},{\"id\":4002788,\"pdf_hash\":\"4695967570328555\"},{\"id\":4002792,\"pdf_hash\":\"1684536860955010\"},{\"id\":4002795,\"pdf_hash\":\"3016496050278031\"},{\"id\":4002801,\"pdf_hash\":\"812340088739722\"},{\"id\":4002805,\"pdf_hash\":\"8543727527225270\"},{\"id\":4003280,\"pdf_hash\":\"852574377882983\"},{\"id\":4003287,\"pdf_hash\":\"8763068964168281\"},{\"id\":4003290,\"pdf_hash\":\"8250830608326786\"},{\"id\":4003292,\"pdf_hash\":\"2719758111600567\"},{\"id\":4003296,\"pdf_hash\":\"6470382446936412\"},{\"id\":4003503,\"pdf_hash\":\"8093030019962952\"},{\"id\":4004005,\"pdf_hash\":\"7744533227680993\"},{\"id\":4004300,\"pdf_hash\":\"7902989256266744\"},{\"id\":4004340,\"pdf_hash\":\"4686986367943882\"},{\"id\":4004342,\"pdf_hash\":\"6324221823898838\"},{\"id\":4004344,\"pdf_hash\":\"5508388941318100\"},{\"id\":4004347,\"pdf_hash\":\"3456654446745729\"},",
+      "postData": null
+    },
+    {
+      "url": "https://cdn.userway.org/remediations/consolidated/2378229/yJiX46ChLWFAbcbj.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 1152615,
+      "interesting": true,
+      "preview": "{\"VagueLinks\":[],\"Headings\":[],\"Forms\":[],\"AriaEditorValues\":[],\"EmptyControls\":[],\"Language\":[],\"Contrast\":[],\"ExternalLink\":[],\"BrokenLink\":[],\"Pdfs\":[{\"id\":1668558,\"pdf_hash\":\"5922014266013631\"},{\"id\":1668566,\"pdf_hash\":\"3447963972658512\"},{\"id\":1668578,\"pdf_hash\":\"831074909899618\"},{\"id\":3059137,\"pdf_hash\":\"5570225420096250\"},{\"id\":3245312,\"pdf_hash\":\"5671286009442578\"},{\"id\":3373725,\"pdf_hash\":\"2998277754647639\"},{\"id\":3496138,\"pdf_hash\":\"5076186340534322\"},{\"id\":3496140,\"pdf_hash\":\"8475474393943501\"},{\"id\":4002579,\"pdf_hash\":\"4172661334410784\"},{\"id\":4002586,\"pdf_hash\":\"1074555372872759\"},{\"id\":4002588,\"pdf_hash\":\"4863498774881659\"},{\"id\":4002589,\"pdf_hash\":\"2767512084974345\"},{\"id\":4002784,\"pdf_hash\":\"4100001645451996\"},{\"id\":4002788,\"pdf_hash\":\"4695967570328555\"},{\"id\":4002792,\"pdf_hash\":\"1684536860955010\"},{\"id\":4002795,\"pdf_hash\":\"3016496050278031\"},{\"id\":4002801,\"pdf_hash\":\"812340088739722\"},{\"id\":4002805,\"pdf_hash\":\"8543727527225270\"},{\"id\":4003280,\"pdf_hash\":\"852574377882983\"},{\"id\":4003287,\"pdf_hash\":\"8763068964168281\"},{\"id\":4003290,\"pdf_hash\":\"8250830608326786\"},{\"id\":4003292,\"pdf_hash\":\"2719758111600567\"},{\"id\":4003296,\"pdf_hash\":\"6470382446936412\"},{\"id\":4003503,\"pdf_hash\":\"8093030019962952\"},{\"id\":4004005,\"pdf_hash\":\"7744533227680993\"},{\"id\":4004300,\"pdf_hash\":\"7902989256266744\"},{\"id\":4004340,\"pdf_hash\":\"4686986367943882\"},{\"id\":4004342,\"pdf_hash\":\"6324221823898838\"},{\"id\":4004344,\"pdf_hash\":\"5508388941318100\"},{\"id\":4004347,\"pdf_hash\":\"3456654446745729\"},",
+      "postData": null
+    },
+    {
+      "url": "https://cdn77.api.userway.org/api/img-dscr/v2/8Wv955I7K8/2378229/7K8eYvPPtEfBCJOl/alts.json?dto=%7B%22sorted%22%3A%5B%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F00b2140d-b28c-4718-9e38-1288df5d2147%2Fcrest-at-pearl-horz-white-logo.png%22%2C%22alt%22%3A%22Crest%20at%20Pearl%20Image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F31d55581-d48a-4a89-b543-197c7cae1094%2F675_1-bed-1-bath-A-SMART-ORIGINAL-01.png%22%2C%22alt%22%3A%221%20Bed%20-%201%20Bath%20A%20-%20SMART%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F41f5c2cc-9af2-4340-b854-01f9b4d9d694%2F675_Studio-E-ORIGINAL-01.png%22%2C%22alt%22%3A%22Studio%20E%20-%20SMART%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F423a16a2-07fa-4b10-8d8f-600422a80fe7%2F675_1-bed-1-bath-D-ORIGINAL-01.png%22%2C%22alt%22%3A%221%20Bed%20-%201%20Bath%20D%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F5769402b-18bd-4262-8dba-0cc25a570cdd%2F675_Studio-D-ORIGINAL-01.png%22%2C%22alt%22%3A%22Studio%20D%20-%20SMART%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F5fd20b8d-b091-498d-8e50-52ca3a4a47fc%2F675_Studio-C-01.png%22%2C%22alt%22%3A%22Studio%20C%20-%20SMART%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F67cde5d6-6d01-4987-a4b8-faacccec71e3%2F675_2-Bed-1-Bath-A-ORIGINAL-01.png%22%2C%22alt%22%3A%222%20Bed%20-%201%20Bath%20A%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F83712d7f-1b59-4e5d-a831-70bb2db3aa44%2F675_Studio-B-01.png%22%2C%22alt%22%3A%22Studio%20B%20-%20SMART%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F83d64a49-fc33-48de-ba25-3790c574c99d%2F675_-2-bed-1-bath-B-ORIGINAL-01.png%22%2C%22alt%22%3A%222%20Bed%20-%201%20Bath%20B%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fb176ff48-2f46-4086-a687-8e2158ac79dd%2F675_1-Bed-1-Bath-C-ORIGINAL-01.png%22%2C%22alt%22%3A%221%20Bed%20-%201%20Bath%20C%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fc73f5a4b-0f6b-497a-931c-267470c84f81%2F675_Studio-A-ORIGINAL-01.png%22%2C%22alt%22%3A%22Studio%20A%20-%20SMART%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Ff9c259c2-9c2f-41d5-b543-530831793531%2F675_1-bed-1-bath-A-ORIGINAL-01.png%22%2C%22alt%22%3A%221%20Bed%20-%201%20Bath%20A%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Ffa7eec7c-bafd-4e9d-b0da-e0a2a0fad4e9%2F675_1-bed-1-bath-B-ORIGINAL-01.png%22%2C%22alt%22%3A%221%20Bed%20-%201%20Bath%20B%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%5D%2C%22tier%22%3A%22PAID_QUOTA_TIER%22%2C%22pageUrl%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fcrest-at-pearl%2Ffloor-plans%23%2F%22%7D",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 3074,
+      "interesting": true,
+      "preview": "{\"payload\":{\"missingAlts\":[{\"src\":\"https://www.americancampus.com/getmedia/00b2140d-b28c-4718-9e38-1288df5d2147/crest-at-pearl-horz-white-logo.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/31d55581-d48a-4a89-b543-197c7cae1094/675_1-bed-1-bath-A-SMART-ORIGINAL-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/41f5c2cc-9af2-4340-b854-01f9b4d9d694/675_Studio-E-ORIGINAL-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/423a16a2-07fa-4b10-8d8f-600422a80fe7/675_1-bed-1-bath-D-ORIGINAL-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/5769402b-18bd-4262-8dba-0cc25a570cdd/675_Studio-D-ORIGINAL-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/5fd20b8d-b091-498d-8e50-52ca3a4a47fc/675_Studio-C-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/67cde5d6-6d01-4987-a4b8-faacccec71e3",
+      "postData": null
+    },
+    {
+      "url": "https://api.userway.org/api/br-links/v0/links/2378229",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1395,
+      "interesting": true,
+      "preview": "{\"thisPageItems\":[{\"href\":\"https://www.americancampus.com/getmedia/ee453833-8183-49a3-a796-9bf22aa33cf9/563LeaseContract-Rules-Regs-Guaranty.pdf\"},{\"href\":\"https://www.americancampus.com/student-apartments/ky/louisville/cardinal-towne\"},{\"href\":\"https://www.americancampus.com/student-apartments/az/flagstaff/honors-college\"},{\"href\":\"https://redirect.viglink.com/?key=REDACTED&u=https://www.akamai.com/content/dam/site/en/documents/akamai/akamai-privacy-statement.pdf\"},{\"href\":\"https://www.adobe.com/privacy/policy.html\"},{\"href\":\"https://www.americancampus.com/about-us/media/covid-19\"},{\"href\":\"https://image.e.america<mark class='color0'><mark class='color0'>nc</mark></mark>ampus.com/lib/fe4215707564057f711170/m/1/934+Agora+Non+Resident+Meal+Pricing+as+of+2.28.23.pdf\"},{\"href\":\"https://image.e.america%3Cmark%20class%3D%27color0%27%3E%3Cmark%20class%3D%27color0%27%3Enc%3C/mark%3E%3C/mark%3Eampus.com/lib/fe4215707564057f711170/m/1/934+Agora+Non+Resident+Meal+Pricing+as+of+2.28.23.pdf\"},{\"href\":\"https://image.e.americancampus.com/lib/fe4215707564057f711170/m/1/934+%3Cmark%20class='color0'%3E%3Cmark%20class='color0'%3EAgora%3C/mark%3E%3C/mark%3E+Non+Resident+Meal+Pricing+as+of+2.28.23.pdf\"},{\"href\":\"https://www.akamai.com/content/dam/site/en/documents/akamai/akamai-privacy-statement.pdf\"}],\"totalNumber\":10,\"lastPageIndex\":1,\"pageItemType\":\"BrokenLinkHref\"}",
+      "postData": null
+    },
+    {
+      "url": "https://cdn77.api.userway.org/api/img-dscr/v2/8Wv955I7K8/2378229/7K8eYvPPtEfBCJOl/alts.json?dto=%7B%22sorted%22%3A%5B%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F0381d64b-e63a-43c7-aa0b-1afc7a78fcfb%2F675_2-Bed-2-Bath-F-ORIGINAL-01.png%22%2C%22alt%22%3A%222%20Bed%20-%202%20Bath%20F%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F45f6b2fc-eca6-4365-bc8b-64b3fe1554f9%2F675_2-Bed-2-Bath-H-ORIGINAL-01.png%22%2C%22alt%22%3A%222%20Bed%20-%202%20Bath%20H%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F49bfdb04-62d0-4e9a-a059-44afe6fdbcd2%2F675_4-bed-4-bath-B-ORIGINAL-01.png%22%2C%22alt%22%3A%224%20Bed%20-%204%20Bath%20B%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F4b459b9f-e54a-4db2-9edb-b4139d07b6bf%2F675_3-bed-3-bath-C-ORIGINAL-01.png%22%2C%22alt%22%3A%223%20Bed%20-%203%20Bath%20C%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F66e4db87-adf8-45d6-8403-c7c98aaaa29a%2F675_3-Bed-3-Bath-B-ORIGINAL-01_1.png%22%2C%22alt%22%3A%223%20Bed%20-%203%20Bath%20B%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2F8d7917e8-f4a0-4df2-9112-520465fe15c2%2F675_2-Bed-2-Bath-B-ORIGINAL-01.png%22%2C%22alt%22%3A%222%20Bed%20-%202%20Bath%20B%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fb31ffe61-48ea-4ecc-a271-7586d831d713%2F675_2-Bed-2-Bath-E-01.png%22%2C%22alt%22%3A%222%20Bed%20-%202%20Bath%20E%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fb7d88c51-810d-4db7-9f19-a3a732909aa8%2F675_4-Bed-4-Bath-C-ORIGINAL-01.png%22%2C%22alt%22%3A%224%20Bed%20-%204%20Bath%20C%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fe177c0d5-10a9-49f2-89b0-edda285c6a7c%2F675_2-Bed-2-Bath-A-ORIGINAL-01.png%22%2C%22alt%22%3A%222%20Bed%20-%202%20Bath%20A%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fe1d5d790-4e99-416e-8124-e995238b07ce%2F675_2-Bed-2-Bath-G-ORIGINAL-01.png%22%2C%22alt%22%3A%222%20Bed%20-%202%20Bath%20G%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Fe4e4a3ce-eeaf-4dab-8f4c-5293bfcf5e1e%2F675_3-Bed-3-Bath-A-ORIGINAL-01.png%22%2C%22alt%22%3A%223%20Bed%20-%203%20Bath%20A%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Ff8f7d892-753f-4b11-8084-c9605cf208f9%2F675_2-Bed-2-Bath-C-ORIGINAL-01.png%22%2C%22alt%22%3A%222%20Bed%20-%202%20Bath%20C%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%2C%7B%22src%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fgetmedia%2Ffb377891-8285-4f99-85f3-90e3e18695e2%2F675_2-Bed-2-Bath-D-ORIGINAL-01.png%22%2C%22alt%22%3A%222%20Bed%20-%202%20Bath%20D%20floorplan%20image%22%2C%22dir%22%3A%22RO%22%7D%5D%2C%22tier%22%3A%22PAID_QUOTA_TIER%22%2C%22pageUrl%22%3A%22https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fcrest-at-pearl%2Ffloor-plans%23%2F%22%7D",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 3108,
+      "interesting": true,
+      "preview": "{\"payload\":{\"missingAlts\":[{\"src\":\"https://www.americancampus.com/getmedia/0381d64b-e63a-43c7-aa0b-1afc7a78fcfb/675_2-Bed-2-Bath-F-ORIGINAL-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/45f6b2fc-eca6-4365-bc8b-64b3fe1554f9/675_2-Bed-2-Bath-H-ORIGINAL-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/49bfdb04-62d0-4e9a-a059-44afe6fdbcd2/675_4-bed-4-bath-B-ORIGINAL-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/4b459b9f-e54a-4db2-9edb-b4139d07b6bf/675_3-bed-3-bath-C-ORIGINAL-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/66e4db87-adf8-45d6-8403-c7c98aaaa29a/675_3-Bed-3-Bath-B-ORIGINAL-01_1.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/8d7917e8-f4a0-4df2-9112-520465fe15c2/675_2-Bed-2-Bath-B-ORIGINAL-01.png\",\"alt\":null,\"approved\":false,\"decorative\":false,\"metadata\":{\"skippedForReadOnly\":true,\"foundCachedResponse\":true}},{\"src\":\"https://www.americancampus.com/getmedia/b31ffe61-48ea",
+      "postData": null
+    },
+    {
+      "url": "https://api.userway.org/api/br-links/v0/links/2378229",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 1395,
+      "interesting": true,
+      "preview": "{\"thisPageItems\":[{\"href\":\"https://www.americancampus.com/getmedia/ee453833-8183-49a3-a796-9bf22aa33cf9/563LeaseContract-Rules-Regs-Guaranty.pdf\"},{\"href\":\"https://www.americancampus.com/student-apartments/ky/louisville/cardinal-towne\"},{\"href\":\"https://www.americancampus.com/student-apartments/az/flagstaff/honors-college\"},{\"href\":\"https://redirect.viglink.com/?key=REDACTED&u=https://www.akamai.com/content/dam/site/en/documents/akamai/akamai-privacy-statement.pdf\"},{\"href\":\"https://www.adobe.com/privacy/policy.html\"},{\"href\":\"https://www.americancampus.com/about-us/media/covid-19\"},{\"href\":\"https://image.e.america<mark class='color0'><mark class='color0'>nc</mark></mark>ampus.com/lib/fe4215707564057f711170/m/1/934+Agora+Non+Resident+Meal+Pricing+as+of+2.28.23.pdf\"},{\"href\":\"https://image.e.america%3Cmark%20class%3D%27color0%27%3E%3Cmark%20class%3D%27color0%27%3Enc%3C/mark%3E%3C/mark%3Eampus.com/lib/fe4215707564057f711170/m/1/934+Agora+Non+Resident+Meal+Pricing+as+of+2.28.23.pdf\"},{\"href\":\"https://image.e.americancampus.com/lib/fe4215707564057f711170/m/1/934+%3Cmark%20class='color0'%3E%3Cmark%20class='color0'%3EAgora%3C/mark%3E%3C/mark%3E+Non+Resident+Meal+Pricing+as+of+2.28.23.pdf\"},{\"href\":\"https://www.akamai.com/content/dam/site/en/documents/akamai/akamai-privacy-statement.pdf\"}],\"totalNumber\":10,\"lastPageIndex\":1,\"pageItemType\":\"BrokenLinkHref\"}",
+      "postData": null
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-CB6GNP750E&gtm=45je6760v869593374z8812096575za20gzb812096575zd812096575&_p=1783451616935&_gaz=1&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dMmY1Mm&_eu=EAAAAGAC&are=1&cid=1135644831.1783451618&frm=0&ir=1&pscdl=noapi&rcb=18&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895&dp=%2Fstudent-apartments%2Ftx%2Faustin%2Fcrest-at-pearl%2Ffloor-plans%2F&sid=1783451617&sct=1&seg=0&dl=https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fcrest-at-pearl%2Ffloor-plans&dt=Floor%20Plans%20-%20Crest%20at%20Pearl%20-%20Student%20Housing%20-%20Austin%2C%20TX&_tu=CA&en=page_view&_fv=1&_nsi=1&_ss=1&ep.property=675%20-%20Crest%20at%20Pearl&tfd=1144",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1456556745.1783451618&gtm=45je6760v869593374z8812096575za20gzb812096575zd812096575xec",
+      "method": "POST",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&auid=1456556745.1783451618&dt=Floor%20Plans%20-%20Crest%20at%20Pearl%20-%20Student%20Housing%20-%20Austin%2C%20TX&en=page_view&dl=https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fcrest-at-pearl%2Ffloor-plans&scrsrc=www.googletagmanager.com&rnd=1307317686.1783451618&navt=n&npa=0&ep.property=675%20-%20Crest%20at%20Pearl&ep.page_path=%2Fstudent-apartments%2Ftx%2Faustin%2Fcrest-at-pearl%2Ffloor-plans%2F&did=dMmY1Mm&gdid=dMmY1Mm&_tu=CA&gtm=45je6760v869593374z8812096575za20gzb812096575zd812096575xec&gcs=G111&gcd=13r3r3r3r5l1&dma=0&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895&apve=1&apvf=f&apvc=1&tids=AW-999938743&tid=AW-999938743&tft=1783451617741&tfd=1145&fmt=8",
+      "method": "POST",
+      "status": 200,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://api.userway.org/api/v1/tunings/8Wv955I7K8",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://cdn.userway.org/widgetapp/2026-07-07-10-43-48/locales/en-US.json",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://validator.cookie-script.com/failed?id=0d59301206c4ab5d0b99049bb1b0b991&url=https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fcrest-at-pearl%2Ffloor-plans&reason=gtag_no_default_consent",
+      "method": "GET",
+      "status": 204,
+      "ct": "",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://southcentralus-3.in.applicationinsights.azure.com//v2/track",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 62,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-CB6GNP750E&gtm=45je6760v869593374z8812096575za20gzb812096575zd812096575&_p=1783451616935&gcs=G111&gcd=13v3v3v3v5l1&npa=0&dma=0&gdid=dMmY1Mm&_eu=EAAAAGQC&are=1&cid=1135644831.1783451618&frm=0&ir=1&pscdl=noapi&rcb=18&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115938465~115938469~119027224~119576881~119576885~119576891~119576895&dp=%2Fstudent-apartments%2Ftx%2Faustin%2Fcrest-at-pearl%2Ffloor-plans%2F&sid=1783451617&sct=1&seg=0&dl=https%3A%2F%2Fwww.americancampus.com%2Fstudent-apartments%2Ftx%2Faustin%2Fcrest-at-pearl%2Ffloor-plans&dt=Floor%20Plans%20-%20Crest%20at%20Pearl%20-%20Student%20Housing%20-%20Austin%2C%20TX&_tu=CA&en=select_content&ep.property=675%20-%20Crest%20at%20Pearl&ep.content_type=CookieScript%20firstshown&_et=360&tfd=6506",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://www.americancampus.com/student-apartments/tx/austin/crest-at-pearl/floor-plans#content",
+      "text": "Skip To Content"
+    },
+    {
+      "href": "https://www.americancampus.com/student-apartments/tx/austin/crest-at-pearl#floor-plans",
+      "text": "Floor Plans"
+    }
+  ],
+  "title": "Floor Plans - Crest at Pearl - Student Housing - Austin, TX",
+  "error": null,
+  "html_len": 173020
+}

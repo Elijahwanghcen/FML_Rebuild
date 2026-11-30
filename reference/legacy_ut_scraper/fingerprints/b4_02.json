@@ -1,0 +1,209 @@
+{
+  "src_id": "b4_02",
+  "url": "https://noble2500.com/apartments/",
+  "final_url": "https://noble2500.com/apartments/",
+  "platforms": {
+    "wordpress": 1
+  },
+  "network": [
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/organization/24aef9cf-f04a-44fe-9cbf-f552c6c46028/building/1ada93ec-d6c1-11f0-af3e-7becc7c48f1d/v2",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 3195,
+      "interesting": true,
+      "preview": "{\"id\":688281,\"orgId\":445,\"name\":\"Noble 2500\",\"userId\":28206008,\"active\":1,\"userFirstName\":\"Sam\",\"userLastName\":\"C\",\"primaryColor\":\"#06353a\",\"backgroundColor\":null,\"logoSrc\":null,\"welcomeMessage\":\"Welcome, I'm Sam! If you have any questions about Noble 2500 or would like to schedule a tour, I'm happy to help. To start may I please have your name?\",\"customAdditionalDisclaimer\":null,\"systemWelcomeMessage\":null,\"chatTitle\":null,\"chatSubtitle\":null,\"bannerColor\":null,\"bannerTextColor\":null,\"messageColor\":null,\"messageTextColor\":null,\"launchButtonColor\":null,\"launchButtonIconColor\":null,\"launchButtonSize\":null,\"avatarType\":null,\"avatarSrc\":null,\"avatarInitials\":null,\"themeId\":null,\"chatCallUsHeader\":null,\"googleMapsUrl\":\"https://maps.app.goo.gl/BMPLDNv4hKoFJrHM8\",\"chatWidgets\":null,\"streetAddress\":\"2500 San Gabriel Street\",\"postalCode\":\"78705\",\"state\":\"TX\",\"phoneNumber\":\"+17372425885\",\"textWithUsPhoneNumber\":\"+18558567418\",\"layoutOptions\":[{\"value\":30,\"label\":\"Three bedroom\"},{\"value\":40,\"label\":\"Four bedroom\"},{\"value\":20,\"label\":\"Two bedroom\"},{\"value\":0,\"label\":\"Studio\"},{\"value\":10,\"label\":\"One bedroom\"}],\"tourTypeOptions\":[{\"value\":\"WITH_AGENT\",\"label\":\"In person\"},{\"value\":\"VIRTUAL_SHOWING\",\"label\":\"Virtual\"}],\"autoOpenChatWidget\":false,\"conversationMaintenanceMode\":false,\"sgtUrl\":null,\"escortedToursLink\":null,\"virtualToursLink\":null,\"escortedToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_ME\",\"virtualToursTypeOffered\":\"SCHEDULED_BY_ME_MANAGED_BY_CLIENT\",\"selfGuidedToursTypeOff",
+      "postData": null
+    },
+    {
+      "url": "https://tkweddqlriikqgylsuxz.supabase.co/rest/v1/Community?select=*,community_magnets(*)&alias=eq.noble2500",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "len": 211680,
+      "interesting": true,
+      "preview": "[{\"id\":459,\"name\":\"Noble 2500\",\"url\":\"https://www.noble2500.com/\",\"units\":100,\"property_type\":\"student_housing\",\"website_type\":\"portfolio\",\"hidden\":false,\"img_url\":\"https://medialibrarycf.entrata.com/15647/MLv3/3/27/2023/05/24/014833/646e6a0f811867.37832217660.jpg\",\"community_magnets\":\"9b086459-eb1e-44b6-a0d0-0129a4c9d7a3\",\"photos\":[],\"rooms\":[{\"name\": \"Studio S1 — Studio / 1 Bath (434 sq ft)\"}, {\"name\": \"Studio S1-A — Studio / 1 Bath (346 sq ft)\"}, {\"name\": \"Studio B — Studio / 1 Bath (380 sq ft)\"}, {\"name\": \"Studio C — Studio / 1 Bath (380 sq ft)\"}, {\"name\": \"1x1 A — 1 Bed / 1 Bath (504-566 sq ft)\"}, {\"name\": \"1x1 Deluxe — 1 Bed / 1 Bath (500-595 sq ft)\"}, {\"name\": \"1x1 Grand Upgrade — 1 Bed / 1 Bath (689-773 sq ft)\"}, {\"name\": \"1x1 Upgrade — 1 Bed / 1 Bath (751 sq ft)\"}, {\"name\": \"2x2 A — 2 Bed / 2 Bath (801 sq ft)\"}, {\"name\": \"2x2 Deluxe — 2 Bed / 2 Bath (821 sq ft)\"}, {\"name\": \"2x2 Upgrade — 2 Bed / 2 Bath (878 sq ft)\"}, {\"name\": \"3x3 A — 3 Bed / 3 Bath (1112 sq ft)\"}, {\"name\": \"3x3 Deluxe — 3 Bed / 3 Bath (1163 sq ft)\"}, {\"name\": \"4x4 B — 4 Bed / 4 Bath (1283 sq ft)\"}, {\"name\": \"4x4 Upgrade — 4 Bed / 4 Bath (1392 sq ft)\"}],\"reviews\":{},\"ai\":{\"last_ai_enrichment\": {\"run_id\": \"trun_c39da4ad929a473c814b7bcc2a7b24a1\", \"completed_at\": \"2026-01-06T18:05:31.126Z\"}, \"enriched_floor_plans\": [{\"name\": \"Studio S1 — Studio / 1 Bath (434 sq ft)\", \"size\": \"434 sq ft\", \"pricing\": \"Starting at $1859/installment (per person)\", \"number_of_beds\": \"Image unavailable\"}, {\"name\": \"Studio S1-",
+      "postData": null
+    },
+    {
+      "url": "https://storage.googleapis.com/leasemagnets---dummy-db.appspot.com/community/459/intro_intro_video_option_2/Noble_2500_intro_2026_revision_mp4_1.gif",
+      "method": "GET",
+      "status": 200,
+      "ct": "image/gif",
+      "len": 2787854,
+      "interesting": true,
+      "preview": "GIF89a�\u0001\u001a\u0001�\b\u0000\u001a\u0015\u0012�¤zr[()&jbJ\u0014\u0013\u0012��uŒ]\u0002\u0002\u0001\u0019&&\u0011\u000e\f\f\f\u000bixwۼ�h6\u0018�V*gJ5ܽ�Xhh�M38E;x�|ҭ�N+\u0012���XS=��[�|��vY�fGXVH�����k���8:7Ɯu�������yg\n\u0004\u0000������t`3jfW5\u0019\u0007KQH�uF\u0012\f\u0003GJF�̳���HF:*0.\f\n\u0002�}eL4*�q>ո�HWW���\u0004\t\u0007�m<\u000e\u000f\u000e�D\u0019�tC�d5��N�����ttJ\u0019ٵ����\u0018\u0013\u00048'\u0017�����╍t���Ʊ�ʣ{ɸ�\u001a\u0014\u000b���;lie\u001c\u0001o��Rqs3OO���J\u001d\u0005iZe�lCs��\\�k�����ϝ�Əf\u001b���ϻ�Pw�U���ɶg��)YfR��\u00138K�w`�2D��̧L\u0017`\u001f���������ڲ|\u0014oɣR$ճ��8\u000f�L\"�n�G\u001c\u000fo��c+̈Q'�Q\u0000\u0000\u0000!�\u000bNETSCAPE2.0\u0003\u0001\u0000\u0000\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImageMagick\rgamma=0.50994\u0000!�\u000bImag",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1ada93ec-d6c1-11f0-af3e-7becc7c48f1d/lead-sources",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 384,
+      "interesting": true,
+      "preview": "[\"Housing Fair\",\"Drive By\",\"Property Website\",\"Email\",\"University Living\",\"UHomes\",\"Resident Referral\",\"Yelp\",\"Local Phone\",\"Rent College Pads\",\"University Email\",\"Unilodgers\",\"Tik Tok\",\"Apartment List\",\"Amber Student\",\"LeaseMagnets\",\"Google\",\"Website\",\"Facebook\",\"Instagram\",\"Campus Event\",\"Student.com\",\"Unknown\",\"Brochure/Flyer\",\"Geofencing Ad\",\"Rentable (Abodo)\",\"Apartments.com\"]",
+      "postData": null
+    },
+    {
+      "url": "https://app.meetelise.com/api/pub/v1/buildings/688281/tour/availabilities?startTime=2026-07-07T00%3A00%3A00-05%3A00&endTime=2026-08-06T23%3A59%3A59-05%3A00",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 21885,
+      "interesting": true,
+      "preview": "{\"availability\":{\"WITH_AGENT\":{\"tourDurationInMinutes\":30,\"availableTourStartTimes\":[\"2026-07-08T10:00:00-05:00\",\"2026-07-08T10:30:00-05:00\",\"2026-07-08T11:00:00-05:00\",\"2026-07-08T11:30:00-05:00\",\"2026-07-08T12:00:00-05:00\",\"2026-07-08T12:30:00-05:00\",\"2026-07-08T13:00:00-05:00\",\"2026-07-08T13:30:00-05:00\",\"2026-07-08T14:00:00-05:00\",\"2026-07-08T14:30:00-05:00\",\"2026-07-08T15:00:00-05:00\",\"2026-07-08T15:30:00-05:00\",\"2026-07-08T16:00:00-05:00\",\"2026-07-08T16:30:00-05:00\",\"2026-07-08T17:00:00-05:00\",\"2026-07-08T17:30:00-05:00\",\"2026-07-09T10:00:00-05:00\",\"2026-07-09T10:30:00-05:00\",\"2026-07-09T11:00:00-05:00\",\"2026-07-09T11:30:00-05:00\",\"2026-07-09T12:00:00-05:00\",\"2026-07-09T12:30:00-05:00\",\"2026-07-09T13:00:00-05:00\",\"2026-07-09T13:30:00-05:00\",\"2026-07-09T14:00:00-05:00\",\"2026-07-09T14:30:00-05:00\",\"2026-07-09T15:00:00-05:00\",\"2026-07-09T15:30:00-05:00\",\"2026-07-09T16:00:00-05:00\",\"2026-07-09T16:30:00-05:00\",\"2026-07-09T17:00:00-05:00\",\"2026-07-09T17:30:00-05:00\",\"2026-07-10T10:00:00-05:00\",\"2026-07-10T10:30:00-05:00\",\"2026-07-10T11:00:00-05:00\",\"2026-07-10T11:30:00-05:00\",\"2026-07-10T12:00:00-05:00\",\"2026-07-10T12:30:00-05:00\",\"2026-07-10T13:00:00-05:00\",\"2026-07-10T13:30:00-05:00\",\"2026-07-10T14:00:00-05:00\",\"2026-07-10T14:30:00-05:00\",\"2026-07-10T15:00:00-05:00\",\"2026-07-10T15:30:00-05:00\",\"2026-07-10T16:00:00-05:00\",\"2026-07-10T16:30:00-05:00\",\"2026-07-10T17:00:00-05:00\",\"2026-07-10T17:30:00-05:00\",\"2026-07-11T12:00:00-05:00\",\"2026-07-11T12:30:00-05:00\",\"2026-07-11T13:",
+      "postData": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4XSZHBQFEC&gtm=45je6761v9244013731za200zd9244013731&_p=1783484982714&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAAC&are=1&cid=1414177006.1783484983&frm=0&pscdl=noapi&rcb=1&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~118897921~118897931~119027224~119576881~119576885~119576891~119576895&sid=1783484982&sct=1&seg=0&dl=https%3A%2F%2Fnoble2500.com%2Fapartments%2F&dt=Apartments%20Near%20UT%20Austin%20%7C%20Apartments%20%7C%20Noble%202500&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&gap.plf=5&tfd=1329",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1ada93ec-d6c1-11f0-af3e-7becc7c48f1d/chat-ui-feature-flag?building_slug=1ada93ec-d6c1-11f0-af3e-7becc7c48f1d&flag_type=bool&feature_flag=webchat-leasing-in-maintenance-mode&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://api.leasemagnets.com/ip_to_location",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 189,
+      "interesting": false
+    },
+    {
+      "url": "https://us.i.posthog.com/e/?ip=1&_=1783484983633&ver=1.155.0&compression=base64",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 15,
+      "interesting": false
+    },
+    {
+      "url": "https://us.i.posthog.com/decide/?v=3&ip=1&_=1783484983612&ver=1.155.0&compression=base64",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 600,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/init",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 206,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/current-parsed-lead-source",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1ada93ec-d6c1-11f0-af3e-7becc7c48f1d/aip",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 37,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1ada93ec-d6c1-11f0-af3e-7becc7c48f1d/chat-ui-feature-flag?building_slug=1ada93ec-d6c1-11f0-af3e-7becc7c48f1d&flag_type=bool&feature_flag=webchat-use-override-contact-us-form&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 4,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1ada93ec-d6c1-11f0-af3e-7becc7c48f1d/chat-ui-feature-flag?building_slug=1ada93ec-d6c1-11f0-af3e-7becc7c48f1d&flag_type=bool&feature_flag=webchat-use-applications-link-replacement&default_bool=false",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 5,
+      "interesting": false
+    },
+    {
+      "url": "https://app.meetelise.com/platformApi/webchat/1ada93ec-d6c1-11f0-af3e-7becc7c48f1d/phone-number-by-source",
+      "method": "GET",
+      "status": 200,
+      "ct": "application/json",
+      "len": 71,
+      "interesting": false
+    },
+    {
+      "url": "https://apply.noble2500.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.7170113750191829:1783483520:rcAxr1M6XS4IHWXoFZbE06WTZiFlL8jGgOK4TLIqwWI/a17c59772db82a2d",
+      "method": "POST",
+      "status": 200,
+      "ct": "text/plain; charset=UTF-8",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-VTBS87KBF4&gtm=45je6761v875311841za200&_p=1783484984985&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1442610455&_eu=AAAAAGAC&are=1&cid=1414177006.1783484983&ec_mode=a&frm=2&pscdl=noapi&rcb=15&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616985~115938465~115938468~118826210~118897920~118897930~119027224~119576881~119576885~119576891~119576895&sid=1783484985&sct=1&seg=0&dl=https%3A%2F%2Fapply.noble2500.com%2Faustin%2Fnoble-2500%2F%3F%26is_responsive_snippet%3D1%26snippet_type%3Dwebsite%26occupancy_type%3D10%26locale_code%3Den_US%26is_collapsed%3D0%26include_paragraph_content%3D0%26is_show_map%3D0%26host_domain%3Dnoble2500.com&dr=https%3A%2F%2Fnoble2500.com%2F&dt=Noble%202500%20Apartment%20Rentals&en=page_view&_fv=1&_ss=1&_ee=1&ep.is_property_page=Noble_2500_%7C_Student_Housing&ep.module_name=student_property_info&ep.snippet_type=website&ep.client_name=Student_Quarters&ep.is_seo_service_enabled=N&ep.is_ppc_service_enabled=N&ep.city_name=Austin-Texas&ep.state_name=Texas&ep.website_id=29849&ep.property_id=100135648&ep.cid=16593&ep.cid_and_website_id=16593_29849&ep.property_type=Student&ep.template_type=Public&ep.template_name=Nexus_V2&ep.company_status_type=Client&ep.locale_info=en_US&ep.cluster_name=standard&ep.macro_url=%2Ffloorplans&ep.is_force_macro_url=false&ep.is_highrise=N&ep.is_multi_occupancy_website=N&ep.apartment_search_page_structure=&ep.floorplan_layout_type=stacked&ep.conventional_floorplan_layout_type=&ep.student_floorplan_layout_type=stacked&ep.amenities_layout_type=&ep.is_contact_method_enabled=N&ep.is_modern_template=N&ep.website_type=Single%20Property&ep.conversion_origin=Self&tfd=3009",
+      "method": "POST",
+      "status": 204,
+      "ct": "text/plain",
+      "len": 0,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=apply.noble2500.com/floorplans&rst=3111&ck=0&s=75f8305f04221124&ref=https://apply.noble2500.com/austin/noble-2500/&ptid=3e84d31629e21f34&af=err,spa,xhr,stn,ins&ap=377&be=1993&fe=1018&dc=281&at=QkATRAkZHBoUBBtYQ0Qf&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1783484982717,%22n%22:0,%22f%22:1,%22dn%22:1,%22dne%22:96,%22c%22:96,%22s%22:116,%22ce%22:151,%22rq%22:151,%22rp%22:1994,%22rpe%22:1997,%22di%22:2272,%22ds%22:2272,%22de%22:2275,%22dc%22:3010,%22l%22:3011,%22le%22:3011%7D,%22navigation%22:%7B%7D%7D",
+      "method": "POST",
+      "status": 200,
+      "ct": "application/json",
+      "len": 199,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/events/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=apply.noble2500.com/floorplans&rst=3318&ck=0&s=75f8305f04221124&ref=https://apply.noble2500.com/austin/noble-2500/&ptid=3e84d31629e21f34",
+      "method": "POST",
+      "status": 200,
+      "ct": "image/gif",
+      "len": 24,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/jserrors/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=apply.noble2500.com/floorplans&rst=3319&ck=0&s=75f8305f04221124&ref=https://apply.noble2500.com/austin/noble-2500/&ptid=3e84d31629e21f34&ri=%7B%22resource_version%22:%223182800%22%7D",
+      "method": "POST",
+      "status": 200,
+      "ct": "image/gif",
+      "len": 24,
+      "interesting": false
+    },
+    {
+      "url": "https://bam.nr-data.net/events/1/NRBR-a8e34d3e32edf382bc4?a=1070505223&v=1.317.0&to=bgcEMkEDD0VXBk0LV1dNJRNAFg5bGRZNF1xcDBI5QxAORlMXTRtnUAwACRw%3D&ct=apply.noble2500.com/floorplans&rst=3320&ck=0&s=75f8305f04221124&ref=https://apply.noble2500.com/austin/noble-2500/&ptid=3e84d31629e21f34",
+      "method": "POST",
+      "status": 200,
+      "ct": "image/gif",
+      "len": 24,
+      "interesting": false
+    }
+  ],
+  "pricing_links": [
+    {
+      "href": "https://noble2500.com/apartments/",
+      "text": "Floor Plans"
+    },
+    {
+      "href": "https://leasemagnets.com/",
+      "text": ""
+    }
+  ],
+  "title": "Apartments Near UT Austin | Apartments | Noble 2500",
+  "error": null,
+  "html_len": 79962
+}
