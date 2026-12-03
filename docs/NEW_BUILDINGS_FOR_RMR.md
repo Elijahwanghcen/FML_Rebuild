@@ -89,3 +89,5 @@ Mosaic at Mueller (3 priced, no area), Waterloo Flats (16 plans, 11 priced).
 
 | Building | Done / skipped | Live id | Photos | Plans | Note |
 |---|---|---|---|---|---|
+| 26 buildings (River Oaks, Mark Embers, Hive Red River, Diplomat West Campus, Rio Grande Square Apartments, Warwick, Lantana, Somerset, Barranca Square, Volume Apartments, Melroy, Su Casa, Nob Hill Homes, Metropolis, Elle West Ave, Red River Place, University Quarters, Whitis Lofts, Alexan Waterloo, Fountain Terrace, Star West Condos, Pease Parkside, North 40, Eastwood Apartments, Casa Del Rio, Salado Place) | Done 2026-12-03 | slug of name | checked by eye | 85 total | see docs/lessons/2026-12-03-am-leases-fill.md |
+| Oak Park, Avana, Mosaic at Mueller, Waterloo Flats | Held | | | | Tier 4, more than 2.5 km out: Elijah decides |

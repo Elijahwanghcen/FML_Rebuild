@@ -92,7 +92,8 @@
    },
    "detected_rows": 2,
    "detected_priced": 2,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "river-oaks"
   },
   {
    "objectID": "union-on-san-antonio",
@@ -189,7 +190,8 @@
    },
    "detected_rows": 7,
    "detected_priced": 7,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "mark-embers"
   },
   {
    "objectID": "the-block-on-25-east",
@@ -221,7 +223,9 @@
    },
    "detected_rows": 25,
    "detected_priced": 19,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "duplicate_of": "hilltop",
+   "note": "2026-12-03: same building as the locked config/catalog listing hilltop; not published separately"
   },
   {
    "objectID": "camino-flats",
@@ -337,7 +341,8 @@
    "detected_rows": 6,
    "detected_priced": 2,
    "detected_at": "2026-11-30",
-   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)"
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)",
+   "rmr_listing_id": "hive-red-river"
   },
   {
    "objectID": "legacy-on-rio",
@@ -390,7 +395,9 @@
    },
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "duplicate_of": "envoy-apartments",
+   "note": "2026-12-03: same building as the locked config/catalog listing envoy-apartments; not published separately"
   },
   {
    "objectID": "the-block-on-28th",
@@ -533,7 +540,8 @@
    },
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "diplomat-west-campus"
   },
   {
    "objectID": "san-gabriel-square-apartments",
@@ -571,7 +579,8 @@
    },
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "rio-grande-square-apartments"
   },
   {
    "objectID": "west-campus-flats",
@@ -615,7 +624,9 @@
    },
    "detected_rows": 15,
    "detected_priced": 15,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "duplicate_of": "the-block-on-rio",
+   "note": "2026-12-03: same building as the locked config/catalog listing the-block-on-rio; not published separately"
   },
   {
    "objectID": "the-block-on-leon",
@@ -656,7 +667,8 @@
    },
    "detected_rows": 6,
    "detected_priced": 6,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "warwick-apartments"
   },
   {
    "objectID": "ballpark-north",
@@ -708,7 +720,8 @@
    },
    "detected_rows": 22,
    "detected_priced": 22,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "lantana-apartments"
   },
   {
    "objectID": "the-block-on-23rd",
@@ -724,7 +737,9 @@
    },
    "detected_rows": 22,
    "detected_priced": 22,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "duplicate_of": "the-block-23",
+   "note": "2026-12-03: same building as the locked config/catalog listing the-block-23; not published separately"
   },
   {
    "objectID": "venue-on-guadalupe",
@@ -736,7 +751,7 @@
    "extractor_type": "http",
    "url": "https://venueonguadalupe.prospectportal.com/austin/venue-on-guadalupe/student/",
    "params": {
-    "reason": "Entrata ProspectPortal loads but reports 'No lease terms available for this property' \u2014 no plans or rates published"
+    "reason": "Entrata ProspectPortal loads but reports 'No lease terms available for this property' — no plans or rates published"
    },
    "source_type": "first_party",
    "locked": true,
@@ -753,7 +768,8 @@
    "params": {},
    "detected_rows": 2,
    "detected_priced": 2,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "somerset"
   },
   {
    "objectID": "noble-2500",
@@ -786,7 +802,8 @@
    "detected_rows": 1,
    "detected_priced": 0,
    "detected_at": "2026-11-30",
-   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)"
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)",
+   "rmr_listing_id": "barranca-square-student-apartments"
   },
   {
    "objectID": "montage-apartments",
@@ -821,7 +838,8 @@
    "detected_rows": 7,
    "detected_priced": 7,
    "detected_at": "2026-11-30",
-   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)"
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)",
+   "rmr_listing_id": "volume-apartments"
   },
   {
    "objectID": "hyde-park-court",
@@ -938,7 +956,8 @@
    "detected_rows": 1,
    "detected_priced": 0,
    "detected_at": "2026-11-30",
-   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)"
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand)",
+   "rmr_listing_id": "melroy-apartments"
   },
   {
    "objectID": "su-casa-apartment-homes",
@@ -962,7 +981,8 @@
    },
    "detected_rows": 4,
    "detected_priced": 4,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "su-casa-apartment-homes"
   },
   {
    "objectID": "oak-park-apartments",
@@ -999,7 +1019,7 @@
   },
   {
    "objectID": "the-quarters-nueces-house",
-   "property_name": "Quarters on Campus \u2013 Nueces",
+   "property_name": "Quarters on Campus – Nueces",
    "address": "2222 Rio Grande St (leasing office), Austin, TX 78705",
    "building_type": "apartment",
    "source_id": "src_03",
@@ -1138,7 +1158,9 @@
    "params": {},
    "detected_rows": 5,
    "detected_priced": 5,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "duplicate_of": "treehouse-condominiums",
+   "note": "2026-12-03: same building as the locked config/catalog listing treehouse-condominiums; not published separately"
   },
   {
    "objectID": "the-villas-at-san-gabriel",
@@ -1191,7 +1213,8 @@
    },
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "nob-hill-homes"
   },
   {
    "objectID": "metropolis",
@@ -1206,7 +1229,8 @@
    },
    "detected_rows": 32,
    "detected_priced": 11,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "metropolis"
   },
   {
    "objectID": "elle-west-ave",
@@ -1219,7 +1243,8 @@
    "params": {},
    "detected_rows": 156,
    "detected_priced": 13,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "elle-west-ave"
   },
   {
    "objectID": "red-river-place-apartments",
@@ -1232,7 +1257,8 @@
    "params": {},
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "red-river-place-apartments"
   },
   {
    "objectID": "villas-on-nueces",
@@ -1279,7 +1305,8 @@
    },
    "detected_rows": 2,
    "detected_priced": 2,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "university-quarters"
   },
   {
    "objectID": "littlefield-house",
@@ -1292,7 +1319,9 @@
    "params": {},
    "detected_rows": 2,
    "detected_priced": 2,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "duplicate_of": "littlefield-apartments",
+   "note": "2026-12-03: same building as the locked config/catalog listing littlefield-apartments; not published separately"
   },
   {
    "objectID": "whitis-lofts",
@@ -1311,7 +1340,8 @@
    },
    "detected_rows": 9,
    "detected_priced": 9,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "whitis-lofts"
   },
   {
    "objectID": "texan-west-campus",
@@ -1327,7 +1357,9 @@
    },
    "detected_rows": 9,
    "detected_priced": 9,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "duplicate_of": "texan-vintage-west-campus",
+   "note": "2026-12-03: same building as the locked config/catalog listing texan-vintage-west-campus; not published separately"
   },
   {
    "objectID": "yugo-austin-corner",
@@ -1376,7 +1408,8 @@
    },
    "detected_rows": 25,
    "detected_priced": 10,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "alexan-waterloo"
   },
   {
    "objectID": "texan-shoal-creek",
@@ -1403,7 +1436,8 @@
    "params": {},
    "detected_rows": 3,
    "detected_priced": 0,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "fountain-terrace"
   },
   {
    "objectID": "starwest-condos",
@@ -1416,7 +1450,8 @@
    "params": {},
    "detected_rows": 3,
    "detected_priced": 3,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "star-west-condos"
   },
   {
    "objectID": "pease-parkside-apartments",
@@ -1441,7 +1476,8 @@
    },
    "detected_rows": 2,
    "detected_priced": 2,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "pease-parkside-apartments"
   },
   {
    "objectID": "north-40",
@@ -1455,7 +1491,8 @@
    "detected_rows": 1,
    "detected_priced": 1,
    "detected_at": "2026-11-30",
-   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand) - headless gets the RentCafe wall; needs a Chrome rescue or profile solve"
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand) - headless gets the RentCafe wall; needs a Chrome rescue or profile solve",
+   "rmr_listing_id": "north-40"
   },
   {
    "objectID": "avana-apartments",
@@ -1521,7 +1558,8 @@
    },
    "detected_rows": 7,
    "detected_priced": 7,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "eastwood-apartments"
   },
   {
    "objectID": "casa-del-rio-apartments",
@@ -1545,7 +1583,8 @@
    },
    "detected_rows": 12,
    "detected_priced": 12,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "casa-del-rio-apartments"
   },
   {
    "objectID": "9hundred",
@@ -1600,7 +1639,8 @@
    "params": {},
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "rmr_listing_id": "salado-place"
   },
   {
    "objectID": "marq-uptown",
@@ -1697,7 +1737,7 @@
   },
   {
    "objectID": "quarters-on-campus-grayson",
-   "property_name": "Quarters on Campus \u2013 Grayson",
+   "property_name": "Quarters on Campus – Grayson",
    "address": "2222 Rio Grande St (leasing office), Austin, TX 78705",
    "building_type": "student_housing",
    "source_id": "src_02",
@@ -1711,7 +1751,7 @@
   },
   {
    "objectID": "quarters-on-campus-karnes-house",
-   "property_name": "Quarters on Campus \u2013 Karnes House",
+   "property_name": "Quarters on Campus – Karnes House",
    "address": "2222 Rio Grande St (leasing office), Austin, TX 78705",
    "building_type": "student_housing",
    "source_id": "src_04",
@@ -1725,7 +1765,7 @@
   },
   {
    "objectID": "quarters-on-campus-sterling-house",
-   "property_name": "Quarters on Campus \u2013 Sterling House",
+   "property_name": "Quarters on Campus – Sterling House",
    "address": "2222 Rio Grande St (leasing office), Austin, TX 78705",
    "building_type": "student_housing",
    "source_id": "src_05",
@@ -2268,7 +2308,7 @@
    "extractor_type": "http",
    "url": "https://www.texan26.com/floor-plans",
    "params": {
-    "reason": "first-party page is an image slider with no plan data; Entrata portal (entrata.texan26.com student path) is hard-blocked by Cloudflare \u2014 needs manual handling"
+    "reason": "first-party page is an image slider with no plan data; Entrata portal (entrata.texan26.com student path) is hard-blocked by Cloudflare — needs manual handling"
    },
    "source_type": "first_party",
    "locked": true,

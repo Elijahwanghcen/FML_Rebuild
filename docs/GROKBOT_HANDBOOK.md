@@ -227,11 +227,19 @@ Two write paths, one policy:
 
 ```bash
 cd aggregator && python3 emit_flat_units.py ut_austin          # -> data/ut_austin/out/flat_units_YYYY-MM-DD.json
-cd ../tools/rmr-discrepancy-updater
+python3 emit_unlocked_flat_units.py ut_austin                   # -> flat_units_new_YYYY-MM-DD.json (the 26 added 12-03)
+python3 -c "import json,sys; a=sum((json.load(open(f)) for f in sys.argv[2:]),[]); json.dump(a,open(sys.argv[1],'w'))" \
+  ../data/ut_austin/out/flat_units_all_YYYY-MM-DD.json ../data/ut_austin/out/flat_units_YYYY-MM-DD.json ../data/ut_austin/out/flat_units_new_YYYY-MM-DD.json
+cd ../tools/rmr-discrepancy-updater                             # then --scrape the flat_units_all file below
 python3 discrepancy_updater.py --refresh-live \
   --scrape ../../data/ut_austin/out/flat_units_YYYY-MM-DD.json --scrape-date YYYY-MM-DD \
   --run-log ../../data/ut_austin/out/run_log_YYYY-MM-DD.txt
 ```
+
+The 26 buildings Rebuild found and added to the UT catalog on 2026-12-03 have Rebuild-only sources (unlocked
+configs with `rmr_listing_id`), so `emit_flat_units.py` (locked buildings only) does not carry them:
+`emit_unlocked_flat_units.py` does, from the units file. Configs with `duplicate_of` are the same building as a locked
+one and are never published on their own.
 
 Names resolve through `data/ut_austin/publish/properties.csv` and `price_name_aliases.json` (copied from FML_Data):
 a name that does not resolve stops the conversion, so add the building or an alias there first. Send Elijah
