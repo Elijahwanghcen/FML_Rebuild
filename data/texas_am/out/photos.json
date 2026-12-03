@@ -2117,44 +2117,9 @@
  "north-ramparts": {
   "candidates": 17,
   "check_by_eye": true,
-  "cover": "https://www.bcsonlinerealestate.com/images/slide1.jpg",
-  "gallery": [
-   {
-    "h": 2370,
-    "source_page": "https://www.bcsonlinerealestate.com/",
-    "src": "https://www.bcsonlinerealestate.com/images/slide1.jpg",
-    "title": "North Ramparts photo",
-    "w": 3008
-   },
-   {
-    "h": 2135,
-    "source_page": "https://www.bcsonlinerealestate.com/",
-    "src": "https://www.bcsonlinerealestate.com/images/slide8.jpg",
-    "title": "North Ramparts photo",
-    "w": 4288
-   },
-   {
-    "h": 2421,
-    "source_page": "https://www.bcsonlinerealestate.com/",
-    "src": "https://www.bcsonlinerealestate.com/images/slide4.jpg",
-    "title": "North Ramparts photo",
-    "w": 4288
-   },
-   {
-    "h": 2355,
-    "source_page": "https://www.bcsonlinerealestate.com/",
-    "src": "https://www.bcsonlinerealestate.com/images/slide6.jpg",
-    "title": "North Ramparts photo",
-    "w": 4288
-   },
-   {
-    "h": 2425,
-    "source_page": "https://www.bcsonlinerealestate.com/",
-    "src": "https://www.bcsonlinerealestate.com/images/slide5.jpg",
-    "title": "North Ramparts photo",
-    "w": 4288
-   }
-  ]
+  "cover": null,
+  "gallery": [],
+  "rejected_by_eye": "2026-12-03: realtor home-page slides (bcsonlinerealestate), not this building"
  },
  "northgate-lofts": {
   "candidates": 30,
@@ -3012,44 +2977,9 @@
  "soho-lofts-and-apartment-homes": {
   "candidates": 5,
   "check_by_eye": true,
-  "cover": "https://media.base44.com/images/public/6a15d8dddd9cb5f054e1067e/52570945d_generated_eb8bb652.png",
-  "gallery": [
-   {
-    "h": 768,
-    "source_page": "http://www.oakforestmanagement.com/",
-    "src": "https://media.base44.com/images/public/6a15d8dddd9cb5f054e1067e/52570945d_generated_eb8bb652.png",
-    "title": "Beautiful Texas-style home at golden hour",
-    "w": 1344
-   },
-   {
-    "h": 626,
-    "source_page": "http://www.oakforestmanagement.com/",
-    "src": "https://media.base44.com/images/public/6a15d8dddd9cb5f054e1067e/83aece2cf_906Front.jpg",
-    "title": "906 McAshan St",
-    "w": 1000
-   },
-   {
-    "h": 3088,
-    "source_page": "http://www.oakforestmanagement.com/",
-    "src": "https://media.base44.com/images/public/6a15d8dddd9cb5f054e1067e/8bd479068_2103.png",
-    "title": "2103 Forge Hill",
-    "w": 4608
-   },
-   {
-    "h": 2988,
-    "source_page": "http://www.oakforestmanagement.com/",
-    "src": "https://media.base44.com/images/public/6a15d8dddd9cb5f054e1067e/da965eb0e_Bright-front.jpg",
-    "title": "Bright Circle Town Homes",
-    "w": 5312
-   },
-   {
-    "h": 1300,
-    "source_page": "http://www.oakforestmanagement.com/",
-    "src": "https://media.base44.com/images/public/6a15d8dddd9cb5f054e1067e/66f6f10ce_IMG_20190803_121902131.jpg",
-    "title": "4004 Old College Rd (studios and lofts)",
-    "w": 2600
-   }
-  ]
+  "cover": null,
+  "gallery": [],
+  "rejected_by_eye": "2026-12-03: manager site shows other properties and an AI-generated image (base44 *_generated_*)"
  },
  "sonoma-apartments": {
   "candidates": 0,
@@ -3534,7 +3464,8 @@
  "the-gables-apartments": {
   "candidates": 22,
   "check_by_eye": true,
-  "cover": "https://www.liveatgablescollegestation.com/wp-content/uploads/2020/12/Gables_10.27.20_tennis-2-1024x683.jpg",
+  "checked_by_eye": "2026-12-03 cover: entrance sign + building",
+  "cover": "https://www.liveatgablescollegestation.com/wp-content/uploads/2020/12/Gables_10.27.20_ext_sign-1.jpg",
   "gallery": [
    {
     "h": 683,

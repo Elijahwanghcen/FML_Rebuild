@@ -98,17 +98,40 @@ def cmd_map(a):
 
 
 # ------------------------------------------------------------------ 2. plan
-UNIT_SUFFIX = re.compile(r"\s+[—-]\s+(unit|apt\.?|apartment|#)\s*[\w-]+\s*$", re.I)
+UNIT_SUFFIX = re.compile(r"\s+[—-]\s+(unit|apt\.?|apartment|home|#)\s*[\w-]+\s*$", re.I)
+JSON_NAME = re.compile(r'^\{[^{}]*"name"\s*:\s*"([^"]+)"[^{}]*\}')        # Parcside feed: '{"name":"B2","provider_id":"2"}'
+JUNK_LABEL = re.compile(r"^(the home|in every home|every home|all homes|our homes?|features|amenities)\b", re.I)
 CODE = re.compile(r"^\s*([A-Z]{1,3}\d{1,2}[A-Z]?)\b")
 UPTO = re.compile(r"up to \$([\d,]+)", re.I)
 
 
+ADDR_UNIT = re.compile(r"^\d+\s+\S.*[—-]\s*(\d+|studio)\s*(bd|bed)", re.I)   # AppFolio vacancy rows: "1402 Holleman Dr 2 - 202 — 2 bd, 1 ba, 800 Sq. Ft."
+VARIANT = re.compile(r"\s*\((?:[^()]*)\)\s*$")
+
+
 def clean_label(label):
     label = re.sub(r"\s+", " ", label or "").strip()
+    label = JSON_NAME.sub(lambda m: m.group(1), label)
+    if JUNK_LABEL.search(label):
+        return ""
     parts = [x.strip() for x in label.split(" — ")]
     if len(parts) == 2 and parts[0] == parts[1]:       # sightmap "X — X"
         label = parts[0]
     return UNIT_SUFFIX.sub("", label).strip()
+
+
+def base_label(label, beds=None, baths=None):
+    """The plan a scraped row belongs to. Rate tiers and room options the leasing feed appends in parentheses
+    ("A1 (Private)", "The Pecos (Signature, Walk-In Closet)", "Two BR/One Bath (Premium) [whole apartment]") are one
+    plan on the site, shown as a price range. Vacancy lists (one row per address) become "N Bed / M Bath"."""
+    label = clean_label(label)
+    if ADDR_UNIT.search(label):
+        b = "Studio" if beds == 0 else f"{int(beds) if beds is not None else '?'} Bed"
+        return f"{b} / {('%g' % baths) if baths is not None else '?'} Bath"
+    label = re.sub(r"\s*\[(?![Pp]er [Ii]nstallment)[^\]]*\]", "", label).strip()
+    while VARIANT.search(label):
+        label = VARIANT.sub("", label).strip()
+    return label
 
 
 def plan_code(label):
@@ -127,15 +150,19 @@ def avail_text(raw, lo, hi):
     return avail_class(raw) if raw else None
 
 
-def scraped_plans(rows, live_tagged=False):
+def scraped_plans(rows, live_tagged=False, live_cores=()):
     """Rebuild unit rows -> {plan id: plan fields} in the site's floor-plan shape. Unit-level rows ("A1 — Unit 1123")
     are rolled up into their plan: lowest rent, price range in availability."""
     groups = {}
     for r in rows:
-        label = clean_label(r.get("name"))
-        if not label or label.startswith("("):
+        if (r.get("name") or "").strip().startswith("("):
             continue
         beds, baths = num(r.get("beds")), num(r.get("baths"))
+        label = clean_label(r.get("name"))
+        if core(label) not in live_cores:      # the site keeps this variant as its own plan: keep it separate
+            label = base_label(r.get("name"), beds, baths)
+        if not label:
+            continue
         pid = f"{int(beds) if beds is not None else 'x'}x{int(baths) if baths is not None else 'x'}-{core(label)}"[:80]
         groups.setdefault(pid, []).append((label, r))
     out = {}
@@ -146,13 +173,14 @@ def scraped_plans(rows, live_tagged=False):
                if (num(r.get("price_min")) or 0) >= MIN_SANE_RENT]
         lo, hi = (min(los), max(his)) if los else (None, None)
         r = min(items, key=lambda x: num(x[1].get("price_min")) or 1e9)[1]
-        per_bed = r.get("rent_basis") == "per_bed" or live_tagged
+        per_bed = any(x.get("rent_basis") == "per_bed" for _, x in items) or live_tagged
         full = f"{label} {PER_PERSON}" if per_bed and PER_PERSON not in label else label
-        imgs = [x.get("layout_image_url") for _, x in items if x.get("layout_image_url")]
+        imgs = [x.get("layout_image_url") for _, x in items if x.get("layout_image_url")
+                and not re.search(r"coming[-_ ]?soon|placeholder|no[-_]?image", x["layout_image_url"], re.I)]
         plan = {"unit_label": full, "beds": num(r.get("beds")), "baths": num(r.get("baths")), "sqft": num(r.get("sqft")),
                 "base_rent": lo, "availability": avail_text(r.get("availability"), lo, hi),
                 "layout_image_url": imgs[0] if imgs else None,
-                "source_url": r.get("source_url") if (r.get("source_url") or "").startswith("https://") else None}
+                "source_url": re.sub(r"^http://", "https://", r.get("source_url") or "") or None}   # the site takes https only
         if len(items) > 1 and plan["availability"] is None:
             plan["availability"] = "Available"
         out[pid] = {k: v for k, v in plan.items() if v is not None}
@@ -166,6 +194,9 @@ def match(live, pid, plan, taken):
     for k, lp in free.items():
         if core(lp.get("unit_label")) == core(plan["unit_label"]) and num(lp.get("beds")) == plan.get("beds"):
             return k, "label"
+    c = [k for k, lp in free.items() if core(lp.get("unit_label")) == core(plan["unit_label"])]
+    if len(c) == 1:         # same name, beds recorded differently (a studio as 0 or 1 bed)
+        return c[0], "label"
     code = plan_code(plan["unit_label"])
     if code:
         c = [k for k, lp in free.items() if plan_code(lp.get("unit_label")) == code
@@ -176,41 +207,127 @@ def match(live, pid, plan, taken):
             return c[0], "plan code"
     c = [k for k, lp in free.items() if num(lp.get("beds")) == plan.get("beds") and plan.get("sqft")
          and num(lp.get("sqft")) == plan.get("sqft")]
-    return (c[0], "beds+sqft") if len(c) == 1 else (None, None)
+    if len(c) > 1:      # a plan beats a single open unit of that plan ("Unit 1902 (2 Bedroom/2 bath Large)")
+        c = [k for k in c if not re.match(r"\s*(unit|apt\.?)\s*#?\d", free[k].get("unit_label") or "", re.I)] or c
+    if len(c) > 1:      # "B1" and "B1 Premium" share a size: the word premium / deluxe / xl must agree
+        tag = lambda s: frozenset(re.findall(r"premium|deluxe|platinum|elite|prime|penthouse|xl|large|balcony|loft|"
+                                             r"townhome|corner", (s or "").lower()))
+        c = [k for k in c if tag(free[k].get("unit_label")) == tag(plan["unit_label"])]
+    if len(c) == 1:
+        return c[0], "beds+sqft"
+    sc = core(plan["unit_label"])
+    c = [k for k, lp in free.items() if num(lp.get("beds")) == plan.get("beds") and core(lp.get("unit_label"))
+         and (core(lp.get("unit_label")).startswith(sc + "-") or sc.startswith(core(lp.get("unit_label")) + "-"))]
+    return (c[0], "label prefix") if len(c) == 1 else (None, None)
 
 
-def building_ops(oid, live_plans, scraped, failed):
+def dup_key(lp):
+    return (core(lp.get("unit_label")), num(lp.get("beds")), num(lp.get("baths")), num(lp.get("sqft")), num(lp.get("base_rent")))
+
+
+def per_person_by_rents(scraped):
+    """Student buildings price per bed: the 4-bed plan advertises less than the 1-bed. When the medians fall at every
+    step up in beds (at least three bed counts), the feed is per person even if it did not say so."""
+    by = {}
+    for p in scraped.values():
+        if p.get("beds") is not None and p.get("base_rent"):
+            by.setdefault(p["beds"], []).append(p["base_rent"])
+    meds = [statistics.median(v) for _, v in sorted(by.items())]
+    return len(meds) >= 3 and all(x > y for x, y in zip(meds, meds[1:]))
+
+
+def building_ops(oid, live_plans, scraped, failed, vacancy_list=False, hand=None):
     ops, notes, held = {}, [], None
     if failed:
         return {}, [f"scrape failed ({failed}): left as is"], "scrape_failed"
-    used = set()
-    for pid, p in scraped.items():
-        k, how = match(live_plans, pid, p, used)
-        if k is None:
-            ops[pid] = p
+    live_tagged = any(PER_PERSON in (lp.get("unit_label") or "") for lp in live_plans.values())
+    if PER_PERSON not in json.dumps(scraped) and not live_tagged and not vacancy_list and per_person_by_rents(scraped):
+        notes.append("rent falls at every step up in beds: tagged per person")
+        for p in scraped.values():
+            p["unit_label"] = f"{p['unit_label']} {PER_PERSON}"
+    # the same plan pushed twice (identical label, size, rent): keep the oldest id, drop the copies before matching
+    seen, dups = {}, []
+    for k in sorted(live_plans, key=lambda k: (len(k), k)):
+        if live_plans[k].get("availability") == NLA:
             continue
-        used.add(k)
+        if dup_key(live_plans[k]) in seen:
+            dups.append(k)
+            ops[k] = None
+            notes.append(f"duplicate of {seen[dup_key(live_plans[k])]} removed: {live_plans[k].get('unit_label')}")
+        else:
+            seen[dup_key(live_plans[k])] = k
+    used = set(dups)
+    exact = lambda pid: pid in live_plans or any(core(lp.get("unit_label")) == core(scraped[pid]["unit_label"])
+                                                 for lp in live_plans.values())
+    pairs, unmatched = [], []
+    for pid in list(scraped):       # data/<campus>/publish/plan_matches.json: {objectID: {scraped plan label: live plan id}}
+        k = (hand or {}).get(clean_label(scraped[pid]["unit_label"]).replace(PER_PERSON, "").strip())
+        if k in live_plans and k not in used:
+            used.add(k)
+            pairs.append((pid, k, "hand match"))
+    for pid in sorted(scraped, key=lambda x: not exact(x)):      # exact ids / labels first, fuzzy matches after
+        if any(pid == x[0] for x in pairs):
+            continue
+        k, how = match(live_plans, pid, scraped[pid], used)
+        if k is None:
+            unmatched.append(pid)
+        else:
+            used.add(k)
+            pairs.append((pid, k, how))
+    # leftovers: one renamed plan per bed count ("2A" -> "2 Bedroom, 2 Bathroom") when the sizes agree or one is unknown
+    for beds in {scraped[x].get("beds") for x in unmatched}:
+        sp = [x for x in unmatched if scraped[x].get("beds") == beds]
+        lv = [k for k, lp in live_plans.items() if k not in used and num(lp.get("beds")) == beds
+              and lp.get("availability") != NLA and not re.match(r"\s*(unit|apt\.?)\s*#?\d", lp.get("unit_label") or "", re.I)]
+        if len(sp) == 1 and len(lv) == 1:
+            a, b = scraped[sp[0]].get("sqft"), num(live_plans[lv[0]].get("sqft"))
+            if not a or not b or abs(a - b) <= 0.1 * b:
+                used.add(lv[0])
+                unmatched.remove(sp[0])
+                pairs.append((sp[0], lv[0], "only plan left with these beds"))
+    for pid in unmatched:
+        if scraped[pid].get("beds") is None and not scraped[pid].get("base_rent"):
+            notes.append(f"not added (no beds, no rent): {scraped[pid]['unit_label']}")
+            continue
+        ops[pid] = scraped[pid]
+    for pid, k, how in pairs:
+        p = scraped[pid]
         lp, ch = live_plans[k], {}
         for f in ("base_rent", "sqft", "baths", "availability", "source_url"):
             if f in p and p[f] != lp.get(f):
-                if (f == "availability" and str(lp.get(f) or "").startswith("advertised range")
-                        and p[f] == "Available" and p.get("base_rent") == num(lp.get("base_rent"))):
-                    continue      # a bare "Available" never replaces a live price range for the same rent
+                if (f == "availability" and p[f] == "Available" and lp.get(f)
+                        and not re.search(r"sold out|no longer|wait ?list|unavailable|not available", str(lp[f]), re.I)
+                        and p.get("base_rent") == num(lp.get("base_rent"))):
+                    continue      # a bare "Available" never replaces a more specific live note (range, "2 left") at the same rent
+                if f == "availability" and p[f] and str(lp.get(f) or "").startswith(p[f] + ";"):
+                    continue      # same range, the live text also carries the special: keep it
+                if f == "sqft" and num(lp.get(f)) and p[f] < 0.6 * num(lp[f]):
+                    notes.append(f"kept sqft {lp.get('unit_label')}: {lp[f]} (feed says {p[f]}, looks like one bedroom's share)")
+                    continue
+                if f == "baths" and num(lp.get(f)) and num(lp[f]) % 1 == 0.5 and abs(p[f] - num(lp[f])) == 0.5:
+                    continue      # feeds round 2.5 baths down to 2; keep the half bath the marketing page shows
                 if f == "base_rent" and num(lp.get(f)) and abs(p[f] - num(lp[f])) / num(lp[f]) > MAX_PRICE_JUMP:
                     notes.append(f"held price {lp.get('unit_label')}: ${lp[f]} -> ${p[f]} (over {int(MAX_PRICE_JUMP*100)}%)")
                     continue
                 ch[f] = p[f]
         if p.get("layout_image_url") and p["layout_image_url"] != lp.get("layout_image_url"):
             ch["layout_image_url"] = p["layout_image_url"]
+        if PER_PERSON in p["unit_label"] and PER_PERSON not in (lp.get("unit_label") or "") and not vacancy_list:
+            ch["unit_label"] = f"{lp.get('unit_label')} {PER_PERSON}"
         if ch:
             ops[k] = ch
         if how != "id" and core(lp.get("unit_label")) != core(p["unit_label"]):
             notes.append(f"matched by {how}: live \"{lp.get('unit_label')}\" = scraped \"{p['unit_label']}\"")
     flips = [k for k, lp in live_plans.items() if k not in used and lp.get("availability") != NLA]
+    if vacancy_list and flips:
+        notes.append(f"vacancy list (one row per open unit): {len(flips)} plans not in it left as they are")
+        flips = []
     live_priced = sum(1 for lp in live_plans.values() if num(lp.get("base_rent")))
     if live_priced >= 3 and not any(p.get("base_rent") for p in scraped.values()):
         return {}, notes + ["scrape has no prices but the site has; left as is"], "no_prices"
-    if flips and (len(flips) > FLIP_CAP_ABS or len(flips) > FLIP_CAP_FRAC * max(1, len(live_plans))):
+    unit_rows = [k for k in flips if re.match(r"\s*(unit|apt\.?)\s*#?\d", live_plans[k].get("unit_label") or "", re.I)]
+    n_flip = len(flips) - len(unit_rows)        # one open unit that was rented is normal churn, not a sign of a bad scrape
+    if n_flip and (n_flip > FLIP_CAP_ABS or n_flip > FLIP_CAP_FRAC * max(1, len(live_plans) - len(unit_rows))):
         held = "too_many_flips"
         notes.append(f"{len(flips)} of {len(live_plans)} live plans would become '{NLA}'; flips and adds held")
         ops = {k: v for k, v in ops.items() if k in live_plans}
@@ -224,7 +341,7 @@ def building_ops(oid, live_plans, scraped, failed):
         for k in adds:
             ops.pop(k)
     rents = sorted((p["beds"], p["base_rent"]) for p in scraped.values() if p.get("beds") and p.get("base_rent"))
-    if len({b for b, _ in rents}) >= 2 and PER_PERSON not in json.dumps(scraped):
+    if len({b for b, _ in rents}) >= 2 and PER_PERSON not in json.dumps(scraped) and not live_tagged:
         by = {}
         for b, r in rents:
             by.setdefault(b, []).append(r)
@@ -247,12 +364,16 @@ def cmd_plan(a):
             failed[u["property_objectID"]] = u.get("availability") or "failed"
     photos_f = d / "out" / "photos.json"
     photos = json.loads(photos_f.read_text()) if photos_f.exists() and not a.no_photos else {}
+    hand_f = d / "publish" / "plan_matches.json"
+    hand = json.loads(hand_f.read_text()) if hand_f.exists() else {}
     run = HERE / "runs" / a.campus / day
     (run / "approvals").mkdir(parents=True, exist_ok=True)
     m = mcp()
     batches, review = [], [f"# {rmr} floor-plan and photo update from {units_f.name}", "",
                            "Dry run. Nothing was written. Approve per building (see README).", ""]
     for oid, bid in sorted(ids.items()):
+        if a.only and oid not in a.only.split(","):
+            continue
         if not bid or (oid not in rows and not (photos.get(oid) or {}).get("gallery")):
             continue
         g = m.call("get_building", {"campus": rmr, "id": bid})
@@ -268,12 +389,15 @@ def cmd_plan(a):
             photo_ch["image"] = photos[oid].get("cover") or pg[0]["src"]
         rows.setdefault(oid, [])
         tagged = sum(PER_PERSON in (lp.get("unit_label") or "") for lp in live.values()) > len(live) / 2
-        ops, notes, held = building_ops(oid, live, scraped_plans(rows[oid], tagged), failed.get(oid)) \
+        live_cores = {core(clean_label(lp.get("unit_label"))) for lp in live.values()} | {core(k) for k in hand.get(oid) or {}}
+        vac = sum(bool(ADDR_UNIT.search(clean_label(r.get("name")))) for r in rows[oid]) > len(rows[oid]) / 2
+        ops, notes, held = building_ops(oid, live, scraped_plans(rows[oid], tagged, live_cores), failed.get(oid), vac,
+                                        hand.get(oid)) \
             if rows[oid] else ({}, [], None)
         name = (g.get("building") or {}).get("name") or oid
         if ops or photo_ch:
             changes = dict(photo_ch, **({"floorPlans": ops} if ops else {}))
-            srcs = sorted({p.get("source_url") for p in ops.values() if p.get("source_url")}) + \
+            srcs = sorted({p.get("source_url") for p in ops.values() if p and p.get("source_url")}) + \
                 sorted({x["source_page"] for x in pg if (x.get("source_page") or "").startswith("https://")} if photo_ch else set())
             b = {"objectID": oid, "id": bid, "name": name, "changes": changes, "live_sha": sha(live_state),
                  "sourceUrls": srcs[:20] or [u for u in [(rows[oid] or [{}])[0].get("source_url")]
@@ -284,14 +408,18 @@ def cmd_plan(a):
                 {"objectID": oid, "batch_sha256": b["batch_sha256"], "approved_by": None, "approved_at": None}, indent=1))
         adds = [k for k in ops if k not in live]
         flips = [k for k, v in ops.items() if v == {"availability": NLA}]
-        review.append(f"## {name} (`{oid}`, id {bid}): {len(adds)} add, {len(ops) - len(adds) - len(flips)} update, "
+        dups = [k for k, v in ops.items() if v is None]
+        review.append(f"## {name} (`{oid}`, id {bid}): {len(adds)} add, {len(ops) - len(adds) - len(flips) - len(dups)} update, "
+                      + (f"{len(dups)} duplicate removed, " if dups else "") + 
                       f"{len(flips)} no longer advertised" + (f" — HELD: {held}" if held else ""))
         for k in adds:
             p = ops[k]
             review.append(f"- **Add** {p['unit_label']}: {p.get('beds')} bd / {p.get('baths')} ba, {p.get('sqft')} sqft, "
                           f"${p.get('base_rent')}{', image' if p.get('layout_image_url') else ''}")
         for k, ch in ops.items():
-            if k in live and ch != {"availability": NLA}:
+            if ch is None:
+                review.append(f"- **Remove duplicate** {live[k].get('unit_label')} (`{k}`)")
+            elif k in live and ch != {"availability": NLA}:
                 review.append(f"- **Update** {live[k].get('unit_label')}: " + ", ".join(
                     f"{f} {live[k].get(f)!r} -> {v!r}" for f, v in ch.items() if f != "layout_image_url")
                     + (" (image refreshed)" if "layout_image_url" in ch else ""))
@@ -342,6 +470,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("map"); s.add_argument("campus")
     s = sub.add_parser("plan"); s.add_argument("campus"); s.add_argument("--units")
+    s.add_argument("--only", help="comma-separated objectIDs (default: every mapped building)")
     s.add_argument("--no-photos", action="store_true", help="floor plans only")
     s = sub.add_parser("apply"); s.add_argument("campus"); s.add_argument("--plan", required=True)
     s.add_argument("--only", required=True); s.add_argument("--approval", required=True)

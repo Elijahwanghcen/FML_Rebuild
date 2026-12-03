@@ -33,10 +33,11 @@ CAPTIONS = [(r"pool", "Pool"), (r"fitness|gym|weight", "Fitness center"), (r"kit
             (r"clubhouse|lounge|lobby", "Resident lounge"), (r"study", "Study room"), (r"courtyard|patio", "Courtyard"),
             (r"roof|sky", "Rooftop"), (r"aerial|drone", "Aerial view"), (r"exterior|building|facade|outside|front", "Building exterior")]
 PAGE_ORDER = [r"^gallery", r"^photos?", r"^home$", r"^amenit"]
-# not the place (PLAYBOOK_2 5a): the campus, landmarks, maps, team shots, promo graphics. Names only; the eye check decides.
+# not the place (PLAYBOOK_2 5a): the campus, landmarks, maps, team shots, promo graphics, AI-generated images
+# (base44 "*_generated_*"), a realtor home page's slider. Names only; the eye check decides.
 NOT_PLACE = re.compile(r"ut[-_]?tower|stadium|capitol|skyline|downtown|campus[-_]?map|[-_]map[-_.]|neighborhood|"
                        r"team|staff|headshot|award|promo|special|move[-_]?in[-_]?special|apply[-_]?now|opengraph[-_]default|"
-                       r"instagram|fbcdn|^\d{6,}_\d{6,}_\d+_n",
+                       r"instagram|fbcdn|^\d{6,}_\d{6,}_\d+_n|_generated_|^slide\d+\.",
                        re.I)
 
 

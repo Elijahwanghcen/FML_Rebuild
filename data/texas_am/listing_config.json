@@ -2138,6 +2138,146 @@
    "source_type": "first_party",
    "locked": true,
    "locked_from": "texas_am_live_verified_2026-11-25"
+  },
+  {
+   "objectID": "the-lofts-at-wolf-pen-creek",
+   "property_name": "The Lofts at Wolf Pen Creek",
+   "address": "1111 Rio Grande Blvd, College Station, TX 77840",
+   "building_type": "apartment",
+   "source_id": "src_lofts_wpc_entrata",
+   "backend": "entrata_pp",
+   "url": "https://loftsatwolfpencreekapts.prospectportal.com/college-station/lofts-at-wolf-pen-creek-new/student/",
+   "params": {},
+   "detected_rows": 59,
+   "detected_priced": 59,
+   "detected_at": "2026-12-03",
+   "source_type": "first_party",
+   "note": "Entrata portal linked from loftsatwolfpen.com; found by live probe 2026-12-03"
+  },
+  {
+   "objectID": "university-heights",
+   "property_name": "University Heights",
+   "address": "3612 Kenyon Dr, College Station, TX",
+   "building_type": "student_housing",
+   "source_id": "src_univheights_fp",
+   "backend": "text_plan_live",
+   "url": "https://universityheightscs.com/floor-plans/",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-03",
+   "source_type": "first_party",
+   "note": "plans printed on the floor-plans page (per person); live probe 2026-12-03"
+  },
+  {
+   "objectID": "the-lory-of-college-station",
+   "property_name": "The Lory of College Station (The Point on Redmond)",
+   "address": "309 Redmond Dr, College Station, TX",
+   "building_type": "apartment",
+   "source_id": "src_the_lory_of_college_station_cards",
+   "backend": "bullet_cards",
+   "url": "https://www.pointonredmond.com/floor-plans",
+   "params": {},
+   "detected_at": "2026-12-03",
+   "source_type": "first_party",
+   "note": "plan cards printed on the floor-plans page (bullet_cards); live probe 2026-12-03"
+  },
+  {
+   "objectID": "lory-of-bryan",
+   "property_name": "Lory of Bryan",
+   "address": "3150 Finfeather Rd, Bryan, TX",
+   "building_type": "apartment",
+   "source_id": "src_lory_of_bryan_cards",
+   "backend": "bullet_cards",
+   "url": "https://www.loryofbryan.com/floor-plans",
+   "params": {},
+   "detected_at": "2026-12-03",
+   "source_type": "first_party",
+   "note": "plan cards printed on the floor-plans page (bullet_cards); live probe 2026-12-03"
+  },
+  {
+   "objectID": "hunters-point-apartments",
+   "property_name": "Hunters Point Apartments",
+   "address": "1806 Yellowhouse Cir, College Station, TX 77840, USA",
+   "building_type": "apartment",
+   "source_id": "src_hunters_point_apartments_cards",
+   "backend": "bullet_cards",
+   "url": "https://www.hunterspointapts.com/floor-plans",
+   "params": {},
+   "detected_at": "2026-12-03",
+   "source_type": "first_party",
+   "note": "plan cards printed on the floor-plans page (bullet_cards); live probe 2026-12-03"
+  },
+  {
+   "objectID": "the-halston",
+   "property_name": "The Halston",
+   "address": "",
+   "building_type": "apartment",
+   "backend": "headed_rescue",
+   "url": "https://www.thehalstonapt.com/college-station/the-halston/conventional/",
+   "note": "Entrata (thehalstonapt.com/.../conventional/) is behind Cloudflare for headless runs; rescue captured in Chrome 2026-12-03 is FROZEN: re-capture to update",
+   "source_id": "src_the_halston",
+   "params": {
+    "file": "data/texas_am/rescues/the-halston.json"
+   },
+   "detected_at": "2026-12-03",
+   "source_type": "first_party"
+  },
+  {
+   "objectID": "21-gramercy-park",
+   "property_name": "21 Gramercy Park Apartments",
+   "address": "",
+   "building_type": "apartment",
+   "backend": "headed_rescue",
+   "url": "https://www.21gramercy.com/bryan/21-gramercy-park/conventional/",
+   "note": "Entrata behind Cloudflare for headless runs; captured 2026-12-03 (no public prices), FROZEN",
+   "source_id": "src_21_gramercy_park",
+   "params": {
+    "file": "data/texas_am/rescues/21-gramercy-park.json"
+   },
+   "detected_at": "2026-12-03",
+   "source_type": "first_party"
+  },
+  {
+   "objectID": "the-reserve-at-college-station",
+   "property_name": "The Reserve at College Station",
+   "address": "3405 Treeline Drive, College Station, TX 77845",
+   "building_type": "student_housing",
+   "backend": "bullet_cards",
+   "url": "https://reserveatcollegestation.com/apartments/",
+   "note": "Resident360 plan cards, per person (individual leases) (2026-12-03)",
+   "source_id": "src_the_reserve_at_college_station",
+   "params": {},
+   "detected_at": "2026-12-03",
+   "source_type": "first_party"
+  },
+  {
+   "objectID": "madison-pointe-apartments",
+   "property_name": "Madison Pointe Apartments",
+   "address": "503 Southwest Pkwy, College Station, TX 77840, USA",
+   "building_type": "apartment",
+   "source_id": "src_madison_pointe_yotta",
+   "backend": "headed_rescue",
+   "url": "https://adaraportal.yottareal.com/dba/floorplans?dbaid=54",
+   "params": {
+    "file": "data/texas_am/rescues/madison-pointe-apartments.json"
+   },
+   "detected_at": "2026-12-03",
+   "source_type": "first_party",
+   "note": "Yotta/Adara Angular portal; captured in Chrome 2026-12-03, FROZEN"
+  },
+  {
+   "objectID": "the-penny-on-college-main",
+   "property_name": "The Penny on College Main",
+   "address": "415 College Main, College Station, TX",
+   "building_type": "student_housing",
+   "source_id": "src_penny_entrata",
+   "backend": "entrata_pp",
+   "url": "https://applynow.livethepenny.com/college-station/the-penny/student/",
+   "params": {},
+   "detected_at": "2026-12-03",
+   "source_type": "first_party",
+   "note": "Entrata portal linked as 'Apply' on livethepenny.com; the marketing site prints no prices (2026-12-03)"
   }
  ]
 }

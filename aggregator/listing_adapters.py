@@ -1054,6 +1054,92 @@ def text_plan_live(url, params):
 HX.EXTRACTORS["text_plan_live"] = text_plan_live
 
 
+def _rendered(url):
+    """Live page after its scripts ran (headless Chromium via render.js). Not cached: refresh runs need today's page."""
+    import os, subprocess, tempfile
+    out = Path(tempfile.mkdtemp()) / "page.html"
+    npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
+    subprocess.run(["node", str(Path(__file__).resolve().parent / "render.js"), url, str(out)], capture_output=True,
+                   timeout=150, env={**os.environ, "NODE_PATH": npm_root})
+    return out.read_text(errors="replace") if out.exists() else ""
+
+
+CARD_BEDS = re.compile(r"^[•·]?\s*(studio|\d)\s*bed(?:room)?s?$", re.I)
+CARD_BATHS = re.compile(r"^[•·]?\s*(\d(?:\.\d)?)\s*bath(?:room)?s?$", re.I)
+CARD_SQFT = re.compile(r"^[•·]?\s*([\d,]{3,5})\s*(?:sq\.?\s*ft\.?|sqft|sf)$", re.I)
+CARD_COMBO = re.compile(r"^(studio|\d)\s*bed(?:room)?s?\s*[,|/]?\s*(\d(?:\.\d)?)\s*bath(?:room)?s?\s*[,|/]?\s*(?:([\d,]{3,5})\s*sq\.?\s*ft\.?)?$", re.I)
+CARD_PRICE = re.compile(r"^[•·\-]?\s*(?:starting at\s*)?\$\s?([\d,]{3,6})(?:\s*[-–]\s*\$\s?([\d,]{3,6}))?\s*(?:/\s*month|/mo)?$", re.I)
+
+
+def bullet_cards(url, params):
+    """Webflow / site-builder floor-plan cards that print each fact on its own line (Lory of Bryan, The Point on Redmond,
+    Hunters Point - one template, 2026-12-03):
+        A1 / [1 Available] / • 1 Bedroom / • 1 Bathroom / • 623 sq ft / [• $660 - $947/ month | • Call for pricing]
+    Plain HTTP first; when the cards are filled by script, the rendered page. The same card list is often printed twice
+    (desktop + mobile), so the first copy of each plan name wins."""
+    from webtext import to_text
+    h = HX.fetch(url)
+    if not any(CARD_BEDS.match(l.strip()) or CARD_COMBO.match(l.strip()) for l in to_text(h or "").split("\n")):
+        h = _rendered(url)
+    lines = [l.strip() for l in to_text(h or "").split("\n") if l.strip()]
+    rows, seen = [], set()
+    for i, l in enumerate(lines):
+        c = CARD_COMBO.match(l)
+        if c and i >= 2:
+            # "ASPEN / $710 / 4 BED 4.5 BATH 2,400 SQ.FT." (Resident360 sites: The Reserve at College Station)
+            pr = CARD_PRICE.match(lines[i - 1])
+            label = lines[i - 2] if pr else lines[i - 1]
+            if label and len(label) <= 40 and label not in seen and not CARD_PRICE.match(label):
+                seen.add(label)
+                lo = float(pr.group(1).replace(",", "")) if pr else None
+                hi = float(pr.group(2).replace(",", "")) if pr and pr.group(2) else None
+                rows.append({"unit_or_floorplan_label": label.title() if label.isupper() else label,
+                             "beds": 0 if c.group(1).lower() == "studio" else int(c.group(1)), "baths": float(c.group(2)),
+                             "sqft": int(c.group(3).replace(",", "")) if c.group(3) else None, "base_rent": lo,
+                             "availability": f"advertised range ${int(lo)}-${int(hi)}" if lo and hi and hi > lo else None,
+                             "price_status": "advertised" if lo else "not_publicly_listed", "source_url": url})
+            continue
+        m = CARD_BEDS.match(l)
+        if not m or i + 1 >= len(lines) or not CARD_BATHS.match(lines[i + 1]):
+            continue        # a card states beds then baths; a bare "1 Bedroom" heading is a plan name, not a fact
+        j, pre_price = i - 1, None
+        while j >= 0 and (re.match(r"^\d+\s+available$|^(only\s+)?\d+\s+left|^\(img", lines[j], re.I)
+                          or CARD_PRICE.match(lines[j])):
+            pre_price = pre_price or CARD_PRICE.match(lines[j])
+            j -= 1
+        label = lines[j] if j >= 0 else ""
+        if not label or len(label) > 40 or CARD_PRICE.match(label) or label.startswith(("[", "•")):
+            continue
+        beds = 0 if m.group(1).lower() == "studio" else int(m.group(1))
+        baths = sqft = lo = hi = None
+        avail = lines[i - 1] if re.match(r"^\d+\s+available$", lines[i - 1], re.I) else None
+        for k in lines[i + 1:i + 5]:
+            if CARD_BATHS.match(k):
+                baths = float(CARD_BATHS.match(k).group(1))
+            elif CARD_SQFT.match(k):
+                sqft = int(CARD_SQFT.match(k).group(1).replace(",", ""))
+            elif CARD_PRICE.match(k):
+                mm = CARD_PRICE.match(k)
+                lo = float(mm.group(1).replace(",", ""))
+                hi = float(mm.group(2).replace(",", "")) if mm.group(2) else None
+            elif CARD_BEDS.match(k):
+                break
+        if lo is None and pre_price:          # Resident360 cards print the price above the facts
+            lo = float(pre_price.group(1).replace(",", ""))
+            hi = float(pre_price.group(2).replace(",", "")) if pre_price.group(2) else None
+        if label in seen:
+            continue
+        seen.add(label)
+        rows.append({"unit_or_floorplan_label": label, "beds": beds, "baths": baths, "sqft": sqft,
+                     "base_rent": lo, "availability": (f"advertised range ${int(lo)}-${int(hi)}" if lo and hi and hi > lo
+                                                       else avail or ("Call for pricing" if lo is None else None)),
+                     "price_status": "advertised" if lo else "not_publicly_listed", "source_url": url})
+    return rows
+
+
+HX.EXTRACTORS["bullet_cards"] = bullet_cards
+
+
 def lv_fp_ajax(url, params):
     """Landmark 'lv-master-template' WordPress sites (The Heights at College Station, 2026-11-25): the floor-plans page
     is an empty shell; floorplan.js POSTs action=fp_submit_search to /wp-admin/admin-ajax.php (no nonce) and gets the
@@ -1298,8 +1384,34 @@ def _n(v):
         return None
 
 
+GLUED_CARD = re.compile(r"^(?P<label>.*?)(?P<beds>studio|\d)\s*bed(?:room)?s?,\s*(?P<baths>\d(?:\.\d)?)\s*bath(?:room)?s?"
+                        r"(?:,\s*(?P<sqft>[\d,]{3,5})\s*sq\.?\s*ft)?(?P<avail>\d+\s*available)?\s*(?:from)?\s*"
+                        r"(?:\$(?P<rent>[\d,]{3,6})\s*/\s*month)?", re.I)
+
+
+def unglue(r):
+    """Entrata card text read as one label (The Halston, 2026-12-03): "A11 Bed, 1 Bath, 868 SqFt2 AvailableFrom
+    $1,075/month..." -> label A1, 1 bed, 1 bath, 868 sqft, "2 Available", $1075. Beds are one digit, so the label is
+    everything before the digit that starts "N Bed"."""
+    m = GLUED_CARD.match(r.get("unit_or_floorplan_label") or "")
+    if not m or not m.group("label").strip() or r.get("beds") not in (None, ""):
+        return r
+    r = dict(r)
+    r["unit_or_floorplan_label"] = m.group("label").strip()
+    r["beds"] = 0 if m.group("beds").lower() == "studio" else int(m.group("beds"))
+    r["baths"] = float(m.group("baths"))
+    if m.group("sqft"):
+        r["sqft"] = int(m.group("sqft").replace(",", ""))
+    if m.group("rent") and not r.get("base_rent"):
+        r["base_rent"] = m.group("rent").replace(",", "")
+    if m.group("avail"):
+        r["availability"] = m.group("avail").strip()
+    return r
+
+
 def convert(r, cand, basis_fn, btype):
     """Legacy scraper row -> rebuild units row."""
+    r = unglue(r)
     label = r.get("unit_or_floorplan_label") or ""
     avail = r.get("availability") or None
     pmin = _n(r.get("base_rent"))

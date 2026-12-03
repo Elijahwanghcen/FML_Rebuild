@@ -1,0 +1,31 @@
+{
+ "_why": "Scraped plan label -> live plan id, for renames the matcher cannot see (feed codes vs. marketing names). Checked by hand against the property's floor-plans page and sqft.",
+ "woodlands-of-college-station": {
+  "r2flat": "2x2-2-bedroom-flat",
+  "r2garden": "2x2-2-bedroom-garden",
+  "r2cotth": "2x2-5-2-bedroom-cottage",
+  "r2th": "2x2-5-2-bedroom-townhome",
+  "r3flat": "3x3-3-bedroom-flat",
+  "r3th": "3x3-3-bedroom-townhome",
+  "r4garden": "4x4-4-bedroom-garden"
+ },
+ "campus-village-apartments": {
+  "Studio Lg": "0x1-studio-large",
+  "Studio Sm": "0x1-studio-small",
+  "1x1 Lg": "1x1-1-bedroom-large",
+  "1x1 Sm": "1x1-1-bedroom-small",
+  "2x2 Lg": "2x2-2-bedroom-large",
+  "2x2 Sm": "2x2-2-bedroom-small",
+  "3x3": "3x3-3-bedroom",
+  "4x4A": "4x4-4-bedroom-a",
+  "4x4B": "4x4-4-bedroom-b",
+  "4x4C": "4x4-4-bedroom-c",
+  "4x4D": "4x4-4-bedroom-d",
+  "4x4.5": "4x4-5-4-bedroom-townhome",
+  "5x5": "5x5-5-bedroom"
+ },
+ "lark-northgate": {
+  "4 Bedroom4 Bath* (Standard)": "4x4-4-bedroom-4-bath-standard",
+  "4 Bedroom4 Bath* (XL Bedroom)": "4x4-4-bedroom-4-bath-xl-bedroom"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "source_url": "https://adaraportal.yottareal.com/dba/floorplans?dbaid=54",
+ "backend": "yotta_portal",
+ "captured_at": "2026-12-03",
+ "how": "Claude in Chrome read of the Yotta/Adara portal the property site links (madisonpointeapts.com -> dbaid=54; dbaid=58 is a San Antonio property); FROZEN until re-captured",
+ "rows": [
+  {
+   "unit_or_floorplan_label": "A1 1X1",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 609,
+   "base_rent": "898",
+   "availability": "Available",
+   "layout_image_url": "https://s3.amazonaws.com/data.yottareal.com/Adara/FloorPlans/54/3D/384_floor.jpg",
+   "price_status": "advertised",
+   "price_basis": "From (lowest advertised)"
+  },
+  {
+   "unit_or_floorplan_label": "A2 1X1",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 690,
+   "base_rent": "1038",
+   "availability": "Available",
+   "layout_image_url": "https://s3.amazonaws.com/data.yottareal.com/Adara/FloorPlans/54/3D/385_floor.jpg",
+   "price_status": "advertised",
+   "price_basis": "From (lowest advertised)"
+  },
+  {
+   "unit_or_floorplan_label": "B1 2X1.5",
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": 810,
+   "base_rent": "1103",
+   "availability": "Available",
+   "layout_image_url": "https://s3.amazonaws.com/data.yottareal.com/Adara/FloorPlans/54/3D/386_floor.jpg",
+   "price_status": "advertised",
+   "price_basis": "From (lowest advertised)"
+  },
+  {
+   "unit_or_floorplan_label": "B2 2X2",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 922,
+   "base_rent": "1220",
+   "availability": "Available",
+   "layout_image_url": "https://s3.amazonaws.com/data.yottareal.com/Adara/FloorPlans/54/3D/387_floor.jpg",
+   "price_status": "advertised",
+   "price_basis": "From (lowest advertised)"
+  },
+  {
+   "unit_or_floorplan_label": "C1 3X2",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1089,
+   "base_rent": "",
+   "availability": "Call for pricing",
+   "layout_image_url": "https://s3.amazonaws.com/data.yottareal.com/Adara/FloorPlans/54/3D/388_floor.jpg",
+   "price_status": "not_publicly_listed",
+   "price_basis": "From (lowest advertised)"
+  }
+ ]
+}
