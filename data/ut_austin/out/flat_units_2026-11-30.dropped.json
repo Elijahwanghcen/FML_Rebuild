@@ -1,0 +1,25 @@
+[
+ {
+  "objectID": "aura-thirty2__floorplan-4010870-797",
+  "property_objectID": "aura-thirty2",
+  "canonical_name": "Aura Thirty2",
+  "address": "3233 Harmon Avenue, Austin, TX 78705",
+  "unit_label": "Floorplan 4010870",
+  "beds": 1,
+  "baths": 1,
+  "sqft": 797,
+  "occupancy": "unknown",
+  "base_rent": 124.49,
+  "total_price_with_mandatory_fees": null,
+  "price_basis": "base",
+  "price_status": "listed",
+  "availability": "none available \u2014 from 0001-01-01",
+  "concessions_type": "other",
+  "concessions_value": null,
+  "layout_image_url": null,
+  "source_type": "first_party",
+  "source_url": "https://www.aurathirty2.com/floorplans",
+  "scraped_ts": 1795996800,
+  "_drop_reason": "base_rent 124.49 < 300 (parse error)"
+ }
+]
