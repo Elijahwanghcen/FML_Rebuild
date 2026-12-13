@@ -4,7 +4,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+# One browser UA for every fetch (HTTP adapters, Playwright, curl). Keep it a CURRENT Chrome, full 4-part version:
+# 2026-12-13 SiteGround (35.209.150.94: 8 A&M + 4 UT sites) reset every request carrying Chrome/126 while Chrome/143+
+# passed; "Chrome/130.0" (2-part) got 403s before. Bump it with Chrome (navigator.userAgent in a real browser), or set FML_UA.
+UA = os.environ.get("FML_UA") or "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+os.environ.setdefault("FML_UA", UA)   # child node scripts (render.js, dom_*.js, ua_preload.js) read it
 
 
 def load_env():

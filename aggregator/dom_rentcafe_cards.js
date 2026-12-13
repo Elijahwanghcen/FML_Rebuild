@@ -7,7 +7,7 @@
 // Prints one JSON line: {"status": ..., "rows": [...]}.
 const { chromium } = require('playwright');
 
-const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
+const UA = process.env.FML_UA || 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36';
 const WALL = /just a moment|attention required|access denied/i;
 
 function row(kw) {

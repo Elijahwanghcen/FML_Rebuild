@@ -25,3 +25,6 @@ tools/rmr-discrepancy-updater/*.log
 **/*admin*key*
 **/*mcp*key*
 tools/rmr-building-publisher/runs/
+
+# Google Places / Routes results (ratings, place ids): never commit
+data/*/private/

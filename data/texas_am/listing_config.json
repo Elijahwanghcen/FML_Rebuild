@@ -94,18 +94,17 @@
    "address": "717 University Dr, College Station, TX",
    "building_type": "apartment",
    "source_id": "src_d75c5476",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://riseatnorthgateapts.prospectportal.com/college-station/the-rise-at-northgate/student/",
-   "params": {
-    "file": "data/texas_am/rescues/the-rise-at-northgate.json"
-   },
+   "params": {},
    "detected_rows": 16,
    "detected_priced": 16,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/the-rise-at-northgate.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "university-square",
@@ -148,18 +147,17 @@
    "address": "2001 W Holleman Dr, College Station, TX",
    "building_type": "condo",
    "source_id": "src_a16f9f4e",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://www.zoneatcollegestation.com/college-station-college-station/the-zone-the-zone/student/",
-   "params": {
-    "file": "data/texas_am/rescues/the-zone.json"
-   },
+   "params": {},
    "detected_rows": 6,
    "detected_priced": 6,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/the-zone.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "dwell-at-1600",
@@ -221,18 +219,17 @@
    "address": "601 Luther St W, College Station, TX",
    "building_type": "student_housing",
    "source_id": "src_a2106d67",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://thedoce.prospectportal.com/college-station/the-doce/student/",
-   "params": {
-    "file": "data/texas_am/rescues/the-doce-student-living.json"
-   },
+   "params": {},
    "detected_rows": 6,
    "detected_priced": 6,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/the-doce-student-living.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "university-trails",
@@ -257,18 +254,17 @@
    "address": "1725 Harvey Mitchell Pky S, College Station, TX",
    "building_type": "condo",
    "source_id": "src_5c83f8d4",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://entrata.woodlandsofcollegestation.com/college-station/woodlands-apartments-721/student/",
-   "params": {
-    "file": "data/texas_am/rescues/woodlands-of-college-station.json"
-   },
+   "params": {},
    "detected_rows": 7,
    "detected_priced": 7,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/woodlands-of-college-station.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "west-university-gardens",
@@ -453,18 +449,17 @@
    "address": "100 Church Ave, College Station, TX 77840, USA",
    "building_type": "student_housing",
    "source_id": "src_47154c2c",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://aspirereserve.prospectportal.com/college-station/aspire-reserve/student/",
-   "params": {
-    "file": "data/texas_am/rescues/aspire-reserve.json"
-   },
+   "params": {},
    "detected_rows": 97,
    "detected_priced": 97,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/aspire-reserve.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "the-tradition",
@@ -491,7 +486,7 @@
    "address": "315 Boyett St, College Station, TX 77840, USA",
    "building_type": "apartment",
    "source_id": "src_b0527caa",
-   "backend": "yugo",
+   "backend": "yugo_rsc",
    "url": "https://yugo.com/en-us/global/united-states-of-america/college-station-tx/apex/rooms",
    "params": {
     "gtm_name": "Apex"
@@ -499,10 +494,11 @@
    "detected_rows": 18,
    "detected_priced": 18,
    "detected_at": "2026-11-18",
-   "extractor_type": "dom",
+   "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "Yugo site redesign (Next.js RSC) broke the old dom 'yugo' extractor; yugo_rsc reads the page data, as UT since 2026-12-11"
   },
   {
    "objectID": "100-park",
@@ -653,18 +649,17 @@
    "address": "711 Church Ave #101, College Station, TX 77840, USA",
    "building_type": "apartment",
    "source_id": "src_e31028a8",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://entrata.stackstudentliving.com/college-station/the-stack/student/",
-   "params": {
-    "file": "data/texas_am/rescues/the-stack-at-legacy-point.json"
-   },
+   "params": {},
    "detected_rows": 7,
    "detected_priced": 7,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/the-stack-at-legacy-point.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "ever-college-station",
@@ -910,18 +905,17 @@
    "address": "106 College Main St, College Station, TX 77840, USA",
    "building_type": "student_housing",
    "source_id": "src_9df1c0b1",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://thejaycollegestation.prospectportal.com/college-station/the-jay/student/",
-   "params": {
-    "file": "data/texas_am/rescues/the-jay-college-station.json"
-   },
+   "params": {},
    "detected_rows": 41,
    "detected_priced": 41,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/the-jay-college-station.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "the-callaway-house",
@@ -1037,18 +1031,17 @@
    "address": "950 Colgate Dr, College Station, TX",
    "building_type": "apartment",
    "source_id": "src_ffb07afa",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://entrata.livethejane.com/college-station/the-jane-at-college-station/student/",
-   "params": {
-    "file": "data/texas_am/rescues/the-jane-at-college-station.json"
-   },
+   "params": {},
    "detected_rows": 7,
    "detected_priced": 6,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/the-jane-at-college-station.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "regency-gardens",
@@ -1111,18 +1104,17 @@
    "address": "405 Cross St, College Station, TX 77840, USA",
    "building_type": "apartment",
    "source_id": "src_2b3a9edc",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://entrata.warehouseandfactory.com/college-station/warehouse-and-factory/student/",
-   "params": {
-    "file": "data/texas_am/rescues/warehouse-and-factory-apartments-at-northgate.json"
-   },
+   "params": {},
    "detected_rows": 12,
    "detected_priced": 12,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/warehouse-and-factory-apartments-at-northgate.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "thomas-park-lofts",
@@ -1286,19 +1278,14 @@
    "address": "301 Southwest Pkwy, College Station, TX 77840, USA",
    "building_type": "condo",
    "source_id": "src_248c0a52",
-   "backend": "text_plan_list",
+   "backend": "no_public_pricing",
    "url": "https://longitudebcs.com/search/listing/301-southwest-pkwy-unit-328-college-station-tx--25003613/",
-   "params": {
-    "html_files": [
-     "data/texas_am/raw/copper-creek-condos/floorplans.html",
-     "data/texas_am/raw/copper-creek-condos/floorplans2.html",
-     "data/texas_am/raw/copper-creek-condos/fpdetail.html",
-     "data/texas_am/raw/copper-creek-condos/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "extractor_type": null,
+   "note": "only source is a realtor's single-unit sale listing (longitudebcs.com); no building rents (checked live 2026-12-13; was a saved-page text_plan_list config that never ran)"
   },
   {
    "objectID": "sundance-apartments",
@@ -1369,19 +1356,14 @@
    "address": "1198 Jones-Butler Rd, College Station, TX 77840, USA",
    "building_type": "condo",
    "source_id": "src_27482da5",
-   "backend": "text_plan_list",
+   "backend": "no_public_pricing",
    "url": "https://kendrahudson.com/neighborhood/lakeridge-townhomes/",
-   "params": {
-    "html_files": [
-     "data/texas_am/raw/lakeridge-townhomes/floorplans.html",
-     "data/texas_am/raw/lakeridge-townhomes/floorplans2.html",
-     "data/texas_am/raw/lakeridge-townhomes/fpdetail.html",
-     "data/texas_am/raw/lakeridge-townhomes/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 14,
    "detected_priced": 14,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "extractor_type": null,
+   "note": "only source is a realtor's neighborhood page (kendrahudson.com): owner-rented units, no rents (checked live 2026-12-13; was a saved-page text_plan_list config that never ran)"
   },
   {
    "objectID": "campus-village-apartments",
@@ -1389,18 +1371,17 @@
    "address": "1711 Harvey Mitchell Pkwy S, College Station, TX 77840, USA",
    "building_type": "apartment",
    "source_id": "src_fab3d213",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://campusvillagecollegestationnew.prospectportal.com/college-station/campus-village-college-station/student/",
-   "params": {
-    "file": "data/texas_am/rescues/campus-village-apartments.json"
-   },
+   "params": {},
    "detected_rows": 13,
    "detected_priced": 13,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/campus-village-apartments.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "the-element-at-university-park",
@@ -1470,16 +1451,17 @@
    "address": "3900 Old College Rd, Bryan, TX 77801, USA",
    "building_type": "apartment",
    "source_id": "src_b4b601dc",
-   "backend": "jsonld_offers",
+   "backend": "no_public_pricing",
    "url": "https://bellpropertiesbcs.com/properties/3900-old-college-road-21-bryan-tx-77801-26000071",
    "params": {},
    "detected_rows": 1,
    "detected_priced": 1,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": null,
    "source_type": "first_party",
-   "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked": null,
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was one realtor unit listing (bellpropertiesbcs.com 3900 Old College Rd #21, $700); 404 on 2026-12-13 (leased) and Bell lists no other unit there. Recheck the realtor's listings each term"
   },
   {
    "objectID": "north-ramparts",
@@ -1487,19 +1469,14 @@
    "address": "400 Nagle St, College Station, TX 77840, USA",
    "building_type": "apartment",
    "source_id": "src_40845495",
-   "backend": "text_plan_list",
+   "backend": "no_public_pricing",
    "url": "https://www.bcsonlinerealestate.com/",
-   "params": {
-    "html_files": [
-     "data/texas_am/raw/north-ramparts/floorplans.html",
-     "data/texas_am/raw/north-ramparts/floorplans2.html",
-     "data/texas_am/raw/north-ramparts/fpdetail.html",
-     "data/texas_am/raw/north-ramparts/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 1,
    "detected_priced": 0,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "extractor_type": null,
+   "note": "bcsonlinerealestate.com is a template site (placeholder listings); no rents for the building (checked live 2026-12-13; was a saved-page text_plan_list config that never ran)"
   },
   {
    "objectID": "midtown-townhomes",
@@ -1590,18 +1567,17 @@
    "address": "1001 Harvey Rd, College Station, TX 77840, USA",
    "building_type": "condo",
    "source_id": "src_48b1880a",
-   "backend": "headed_rescue",
+   "backend": "rentcafe_cards",
    "url": "https://www.sundance-and-sausalito.com/featuredfloorplans/sausalito-floor-plans",
-   "params": {
-    "file": "data/texas_am/rescues/sausalito-apartments.json"
-   },
+   "params": {},
    "detected_rows": 5,
    "detected_priced": 3,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (captured 2026-11-18); RentCafe oculus cards read headless 2026-12-13, all 5 plans priced"
   },
   {
    "objectID": "willow-oaks-apartments",
@@ -1627,19 +1603,14 @@
    "address": "317 Cherry St, College Station, TX 77840, USA",
    "building_type": "apartment",
    "source_id": "src_f1ee7029",
-   "backend": "text_plan_list",
+   "backend": "no_public_pricing",
    "url": "http://aggievillas.net/floor-plans/",
-   "params": {
-    "html_files": [
-     "data/texas_am/raw/cherry-hill-apartments/floorplans.html",
-     "data/texas_am/raw/cherry-hill-apartments/floorplans2.html",
-     "data/texas_am/raw/cherry-hill-apartments/fpdetail.html",
-     "data/texas_am/raw/cherry-hill-apartments/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 1,
    "detected_priced": 0,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "extractor_type": null,
+   "note": "JQF Management page (aggievillas.net/?p=95) shows one 2x2 1200 sqft plan, no price (checked live 2026-12-13; was a saved-page text_plan_list config that never ran)"
   },
   {
    "objectID": "holleman-by-the-park",
@@ -1908,19 +1879,14 @@
    "address": "4004 Old College Rd, Bryan, TX 77801, USA",
    "building_type": "apartment",
    "source_id": "src_b3a2f0e1",
-   "backend": "text_plan_list",
+   "backend": "no_public_pricing",
    "url": "http://www.oakforestmanagement.com/",
-   "params": {
-    "html_files": [
-     "data/texas_am/raw/soho-lofts-and-apartment-homes/floorplans.html",
-     "data/texas_am/raw/soho-lofts-and-apartment-homes/floorplans2.html",
-     "data/texas_am/raw/soho-lofts-and-apartment-homes/fpdetail.html",
-     "data/texas_am/raw/soho-lofts-and-apartment-homes/home.html"
-    ]
-   },
+   "params": {},
    "detected_rows": 4,
    "detected_priced": 4,
-   "detected_at": "2026-11-18"
+   "detected_at": "2026-11-18",
+   "extractor_type": null,
+   "note": "oakforestmanagement.com lists 19 houses, none at SOHO Lofts; no public rents (checked live 2026-12-13; was a saved-page text_plan_list config that never ran)"
   },
   {
    "objectID": "falcon-point-condos",
@@ -1982,18 +1948,17 @@
    "address": "2400 Central Park Ln, College Station, TX 77840, USA",
    "building_type": "apartment",
    "source_id": "src_8ecc13ae",
-   "backend": "headed_rescue",
+   "backend": "entrata_pp",
    "url": "https://entrata.eastmarkaptsbcs.com/college-station/eastmark-apartments/conventional/",
-   "params": {
-    "file": "data/texas_am/rescues/eastmark-apartments.json"
-   },
+   "params": {},
    "detected_rows": 5,
    "detected_priced": 4,
    "detected_at": "2026-11-18",
-   "extractor_type": "http",
+   "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "was a frozen Chrome rescue (data/texas_am/rescues/eastmark-apartments.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
   },
   {
    "objectID": "fox-meadows-apartments",
@@ -2278,6 +2243,83 @@
    "detected_at": "2026-12-03",
    "source_type": "first_party",
    "note": "Entrata portal linked as 'Apply' on livethepenny.com; the marketing site prints no prices (2026-12-03)"
+  },
+  {
+   "objectID": "the-grove-at-southwood",
+   "property_name": "The Grove at Southwood",
+   "address": "603 Southwest Pkwy, College Station, TX 77840, USA",
+   "building_type": "apartment",
+   "source_id": "src_the-grove-at-southwood_1213",
+   "source_type": "first_party",
+   "detected_at": "2026-12-13",
+   "backend": "bullet_cards",
+   "url": "https://www.grovesouthwood.com/floor-plans",
+   "params": {},
+   "extractor_type": "http",
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "note": "on the site with 3 plans but had no config (never refreshed); Webflow plan cards read live 2026-12-13. Its Entrata portal gives no rows headless"
+  },
+  {
+   "objectID": "northgate-proper",
+   "property_name": "Northgate Proper",
+   "address": "424 Tauber St, College Station, TX 77840, USA",
+   "building_type": "apartment",
+   "source_id": "src_northgate-proper_1213",
+   "source_type": "first_party",
+   "detected_at": "2026-12-13",
+   "backend": "appfolio_smart",
+   "url": "https://precisionpropertymanagement.appfolio.com/listings",
+   "params": {
+    "portal": "https://precisionpropertymanagement.appfolio.com",
+    "street": [
+     424,
+     "tauber"
+    ]
+   },
+   "extractor_type": "http",
+   "detected_rows": 14,
+   "detected_priced": 14,
+   "note": "on the site with 1 plan but had no config; Precision PM AppFolio vacancies at 424 Tauber St (street match only: the 150 m radius also caught 602 Cherry St) 2026-12-13"
+  },
+  {
+   "objectID": "huntington-apartments",
+   "property_name": "Huntington Apartments",
+   "address": "1907 Dartmouth St, College Station, TX 77840, USA",
+   "building_type": "apartment",
+   "source_id": "src_huntington-apartments_1213",
+   "source_type": "first_party",
+   "detected_at": "2026-12-13",
+   "backend": "no_public_pricing",
+   "url": "https://www.liveathuntingtoncollegestation.com/floor-plans/",
+   "params": {},
+   "note": "on the site with unpriced plans and no config; its site shows plans without rents (checked 2026-12-13)"
+  },
+  {
+   "objectID": "cedar-creek-apartments",
+   "property_name": "Cedar Creek Apartments",
+   "address": "1000 University Dr E Ste 808, College Station, TX 77840, USA",
+   "building_type": "apartment",
+   "source_id": "src_cedar-creek-apartments_1213",
+   "source_type": "first_party",
+   "detected_at": "2026-12-13",
+   "backend": "no_public_pricing",
+   "url": "https://cedarbcs.com/floorplans/",
+   "params": {},
+   "note": "on the site with unpriced plans and no config; its site shows plans without rents (checked 2026-12-13)"
+  },
+  {
+   "objectID": "park-place-apartments",
+   "property_name": "Park Place Apartments",
+   "address": "1505 Park Pl, College Station, TX 77840, USA",
+   "building_type": "apartment",
+   "source_id": "src_park-place-apartments_1213",
+   "source_type": "first_party",
+   "detected_at": "2026-12-13",
+   "backend": "no_public_pricing",
+   "url": "https://www.parkplacecollegestation.com/apartments",
+   "params": {},
+   "note": "on the site with unpriced plans and no config; its site shows plans without rents (checked 2026-12-13)"
   }
  ]
 }

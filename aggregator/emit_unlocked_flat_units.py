@@ -45,17 +45,32 @@ def main():
         rows = [u for u in units if u["property_objectID"] == p["objectID"] and u.get("name") != "(extraction failed)"]
         plans = PB.scraped_plans(rows)
         priced = sum(1 for x in plans.values() if x.get("base_rent"))
+        # RentCafe floor plan prices with no open unit (Avana: "none available — from 0001-01-01" on every row)
+        none_open = bool(rows) and all(str(u.get("availability") or "").lower().startswith("none available") for u in rows)
+        # one image on plans with different bed counts is a placeholder, not a layout (Avana: a 1-bed render on all 4)
+        beds_by_img = {}
+        for x in plans.values():
+            if x.get("layout_image_url"):
+                beds_by_img.setdefault(x["layout_image_url"], set()).add(x.get("beds"))
+        for x in plans.values():
+            if len(beds_by_img.get(x.get("layout_image_url"), ())) > 1:
+                x["layout_image_url"] = None
         seen = set()
         for x in plans.values():
             if priced >= 3 and not x.get("base_rent") and "sold out" in str(x.get("availability")).lower():
                 continue
+            if re.fullmatch(r"(?i)floor ?plan \d+", x["unit_label"]) and x.get("beds") is not None:
+                # internal RentCafe ids as names (Avana): name the plan by its beds/baths, like the other buildings
+                x["unit_label"] = ("Studio" if not x["beds"] else f"{x['beds']:g} Bed") + f" / {x.get('baths') or 1:g} Bath"
+            if none_open:
+                x["availability"] = "No units open now"
             base = slugify(x["unit_label"].replace(PB.PER_PERSON, ""))
             oid = f"{lid}__{base}" + (f"-{int(x['sqft'])}" if x.get("sqft") else "")
             k = 2
             while oid in seen:
                 oid, k = f"{lid}__{base}-{k}", k + 1
             seen.add(oid)
-            out.append({"objectID": oid, "property_objectID": lid, "canonical_name": names[lid], "address": p.get("address"),
+            out.append({"objectID": oid, "property_objectID": lid, "canonical_name": names[lid], "address": re.sub(r"\s*[\r\n]+\s*", ", ", p.get("address") or "") or None,
                         "unit_label": x["unit_label"], "beds": x.get("beds"), "baths": x.get("baths"), "sqft": x.get("sqft"),
                         "occupancy": occupancy(x["unit_label"]), "base_rent": x.get("base_rent"),
                         "price_status": "advertised" if x.get("base_rent") else "not_publicly_listed",

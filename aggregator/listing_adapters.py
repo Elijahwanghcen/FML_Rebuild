@@ -24,6 +24,8 @@ from common import ROOT, norm_name, is_ils
 LEGACY = ROOT / "reference" / "legacy_ut_scraper" / "extractors"
 sys.path.insert(0, str(LEGACY))
 import http_extractors as HX  # noqa: E402
+from common import UA as _UA  # noqa: E402
+HX.UA = _UA   # http_extractors.py is a byte copy with a Chrome/126 UA that SiteGround now refuses (common.UA)
 
 DOM_JS = LEGACY / "dom_extract.js"
 VERSION = 10         # bump when detection/adapters change: cached listings.json with a lower version is redone
@@ -358,7 +360,9 @@ REBUILD_DOM_JS = {"rentcafe_cards": Path(__file__).resolve().parent / "dom_rentc
 def _dom(cand, env_extra):
     npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
     script = REBUILD_DOM_JS.get(cand["backend"], DOM_JS)
-    out = subprocess.run(["node", str(script), cand["backend"], cand["url"], json.dumps(cand["params"])],
+    # ua_preload.js swaps the byte-copied dom_extract.js's Chrome/126 UA for common.UA (FML_UA)
+    out = subprocess.run(["node", "--require", str(Path(__file__).resolve().parent / "ua_preload.js"), str(script),
+                          cand["backend"], cand["url"], json.dumps(cand["params"])],
                          capture_output=True, text=True, timeout=480,
                          env={**os.environ, "NODE_PATH": npm_root, **env_extra}).stdout
     j = json.loads(out.strip().splitlines()[-1])
@@ -487,6 +491,85 @@ def headed_rescue(url, params):
 
 
 HX.EXTRACTORS["headed_rescue"] = headed_rescue
+
+
+def jonah_paced(url, params):
+    """FML_Data's jonah_detail_json (one detail page per plan, jd-fp-data-script-resource JSON), with the detail pages
+    downloaded params.detail_workers at a time (default 3) before the unchanged parser runs on them with no pause.
+    Elle West lists 156 plans: one at a time with a 2 s pause took 9 min of a UT run. Same rows; the synced
+    extractor file stays a byte copy."""
+    import re as _re, time as _t, types
+    from concurrent.futures import ThreadPoolExecutor
+    workers = int((params or {}).get("detail_workers", 3))
+    html = HX.fetch(url)
+    base = _re.match(r"(https://[^/]+)", url).group(1)
+    slugs = list(dict.fromkeys(m.group(1) for m in _re.finditer(
+        r'href="(?:' + _re.escape(base) + r')?/floorplans/([a-z0-9\-]+)/"', html)))
+
+    def get(slug):
+        try:
+            HX.fetch(f"{base}/floorplans/{slug}/")
+        except Exception:  # noqa: BLE001  (the parser skips a page it cannot fetch, as before)
+            pass
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        list(ex.map(get, slugs))
+    shim = types.SimpleNamespace(**vars(_t))
+    shim.sleep = lambda _s: None
+    real_import = __builtins__["__import__"] if isinstance(__builtins__, dict) else __builtins__.__import__
+    blt = dict(__builtins__) if isinstance(__builtins__, dict) else dict(vars(__builtins__))
+    blt["__import__"] = lambda name, *a, **k: shim if name == "time" else real_import(name, *a, **k)
+    f = HX.jonah_detail_json
+    g = types.FunctionType(f.__code__, {**f.__globals__, "__builtins__": blt}, f.__name__, f.__defaults__, f.__closure__)
+    return g(url, params)
+
+
+HX.EXTRACTORS["jonah_paced"] = jonah_paced
+
+
+def yugo_rsc(url, params):
+    """Yugo's 2026 site (Next.js): the /rooms page embeds every floor plan as JSON in its self.__next_f payload
+    (name, bedroomCount, bathroomCount, floorArea, priceFrom, priceBeforeDiscount, available). The FML_Data
+    DOM extractor waited for '.product-tile', which the redesign removed (all 4 UT Yugo buildings: no rows 2026-12-11).
+    Rows keep that extractor's shape: base_rent = the price shown (after any discount), "was X, now Y" as a concession,
+    "SOLD OUT" when not available. Plain HTTP; no browser."""
+    html = HX.fetch(url)
+    text = ""
+    for m in re.finditer(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', html):
+        try:
+            text += json.loads(m.group(1))
+        except ValueError:
+            continue
+    rows, seen = [], set()
+    for m in re.finditer(r'\{"id":"\d+","name":"[^"]+","(?:bedroomCount|unitCount)".*?"cmsPriceValueFrom":"[^"]*"\}', text):
+        try:
+            d = json.loads(m.group(0))
+        except ValueError:
+            continue
+        if d["name"] in seen:
+            continue
+        seen.add(d["name"])
+        minor = lambda v: (v.get("amountMinor") / 100 if v.get("amountMinor") is not None else None) \
+            if isinstance(v, dict) else v
+        price, was = minor(d.get("priceFrom")), minor(d.get("priceBeforeDiscount"))
+        fa = d.get("floorArea") or {}
+        avail = bool(d.get("available")) and price is not None
+        rows.append(HX._row(
+            unit_or_floorplan_label=d["name"],
+            # "The Sutton - Studio" carries bedroomCount 1 (A&M Apex, 2026-12-13); a studio is 0 beds, as the old extractor had it
+            beds=0 if re.search(r"\bstudio\b", d["name"], re.I) else d.get("bedroomCount", ""),
+            baths=d.get("bathroomCount", ""), sqft=fa.get("min") or "",
+            base_rent=price if avail else "",
+            price_basis="base" if avail else "",
+            concessions_raw=f"was ${was:,.2f}, now ${price:,.2f}" if avail and was and was > price else "",
+            concessions_type="flat_discount" if avail and was and was > price else "",
+            concessions_value=str(round(was - price, 2)) if avail and was and was > price else "",
+            availability="Available" if avail else "SOLD OUT",
+            layout_image_url="",   # imageUrl is a room photo, not a floor plan (the old extractor left this blank too)
+            price_status="listed" if avail else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["yugo_rsc"] = yugo_rsc
 
 
 def _js_array(h, var):

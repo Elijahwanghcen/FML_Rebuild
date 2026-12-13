@@ -365,8 +365,7 @@ def attach_layout_images(rows, pages, fetch=None, overrides=None, verify=False):
     return n
 
 
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
-      "Chrome/126.0.0.0 Safari/537.36")  # full 4-part version: "Chrome/130.0" gets 403 (Charleston Mills) and 130 is dropped by Ion/Lark hosts
+from common import UA  # noqa: E402  full 4-part current Chrome (common.py): 2-part/old versions get 403s or resets
 PLAN_BORDER_MIN = 0.40                   # 11-24 sample: 273/273 accepted plans >= 0.43; 9/9 rejected photos <= 0.35
 
 

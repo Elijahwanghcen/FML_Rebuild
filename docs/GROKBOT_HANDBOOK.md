@@ -83,7 +83,11 @@ python3 -u refresh_listings.py ut_austin --only <objectID_or_source_id> --patch
 python3 -u refresh_listings.py ut_austin --retry-failed
 ```
 
-A full UT refresh is about 40 minutes on the Mac (185 buildings; Elle West alone is 8). If many buildings fail at once
+A full UT refresh is about 7 minutes on the Mac (185 buildings, 2026-12-11): sources are fetched 4 servers at once
+(`--workers`, default 4; `--workers 1` is the old one-at-a-time run), one request at a time per server IP with the
+4-second pause, and Elle West reads its 156 plan pages 3 at a time (`jonah_paced`). Keep the lid open: on battery a
+closed lid sleeps the Mac and the run stalls (12-06: 25 minutes of work took 85). The refresh holds a `caffeinate`
+assertion and prints a warning when on battery. If many buildings fail at once
 with `nodename nor servname`, `ERR_INTERNET_DISCONNECTED` or `Remote end closed connection`, the network dropped: run
 `--retry-failed`, do not debug the sites. A patch or retry rewrites `refresh_<date>.md` for the re-run buildings only;
 `units_<date>.json`, the 20-column files and `run_log_<date>.txt` keep everything.
@@ -227,7 +231,7 @@ Two write paths, one policy:
 
 ```bash
 cd aggregator && python3 emit_flat_units.py ut_austin          # -> data/ut_austin/out/flat_units_YYYY-MM-DD.json
-python3 emit_unlocked_flat_units.py ut_austin                   # -> flat_units_new_YYYY-MM-DD.json (the 26 added 12-03)
+python3 emit_unlocked_flat_units.py ut_austin                   # -> flat_units_new_YYYY-MM-DD.json (the 30 added 12-03 / 12-06)
 python3 -c "import json,sys; a=sum((json.load(open(f)) for f in sys.argv[2:]),[]); json.dump(a,open(sys.argv[1],'w'))" \
   ../data/ut_austin/out/flat_units_all_YYYY-MM-DD.json ../data/ut_austin/out/flat_units_YYYY-MM-DD.json ../data/ut_austin/out/flat_units_new_YYYY-MM-DD.json
 cd ../tools/rmr-discrepancy-updater                             # then --scrape the flat_units_all file below
@@ -236,7 +240,7 @@ python3 discrepancy_updater.py --refresh-live \
   --run-log ../../data/ut_austin/out/run_log_YYYY-MM-DD.txt
 ```
 
-The 26 buildings Rebuild found and added to the UT catalog on 2026-12-03 have Rebuild-only sources (unlocked
+The 30 buildings Rebuild found and added to the UT catalog on 2026-12-03 (26) and 2026-12-06 (4 far out) have Rebuild-only sources (unlocked
 configs with `rmr_listing_id`), so `emit_flat_units.py` (locked buildings only) does not carry them:
 `emit_unlocked_flat_units.py` does, from the units file. Configs with `duplicate_of` are the same building as a locked
 one and are never published on their own.
@@ -274,6 +278,29 @@ the site, renamed plans, unit-level AppFolio rows, failed scrapes).
 
 ---
 
+### Walk times and Google ratings (replaces FML_Data `rentright_buildings/places/`)
+
+`aggregator/places_enrich.py` with Rebuild's own key (`GOOGLE_PLACES_API_KEY` in `.env`; the Routes API must be on
+for that key). Run it after the updater's `--refresh-live`, which saves every live building to
+`tools/rmr-discrepancy-updater/live/`:
+
+```bash
+cd aggregator
+python3 -u places_enrich.py ut_austin --buildings ../tools/rmr-discrepancy-updater/live --fresh-ratings   # ~$4 for 175
+python3 -u places_enrich.py ut_austin --buildings ../tools/rmr-discrepancy-updater/live --site-tables --only <ids>
+```
+
+- **Rating:** Place Details by the record's `place_id`, else a text search accepted only within 150 m of the pin and
+  with the name (similarity 55+) or street number agreeing. Push with `update_listing` (`google_rating`,
+  `google_rating_count`); never blank a rating Google no longer returns.
+- **Walk:** the site does not read `walk_minutes_to_ut` from the catalog (and the MCP refuses it). Building pages and
+  listing cards use the product's static tables `Wg` (miles by pin) and `Wgm` (route by name) in rate-my-rent
+  `products/ut-leases.tsx`, measured to Guadalupe St (`site_walk_segment` in `campuses/ut_austin.json`).
+  `--site-tables` writes `data/ut_austin/private/site_walk_tables.json` in that shape; merge only missing keys into
+  the product, rerun `scripts/reference/lease-static.mjs`, and ship it as a rate-my-rent PR.
+- Outputs live in `data/<campus>/private/` (gitignored: Google content and place ids never go in this public repo).
+  Every billed call is logged in `data/<campus>/places_call_log.csv`.
+
 ## 7. Troubleshooting
 
 | Symptom | Fix |
@@ -299,6 +326,11 @@ the site, renamed plans, unit-level AppFolio rows, failed scrapes).
 | Many buildings fail at once with `nodename nor servname`, `ERR_INTERNET_DISCONNECTED` or `Remote end closed connection` | The network dropped mid-run (2026-11-30: 34 UT buildings). `refresh_listings.py <campus> --retry-failed`. Do not touch the configs. |
 | A host drops Python but curl gets a 200 | User-Agent. Use a full 4-part Chrome version (`Chrome/126.0.0.0`): `Chrome/130.0` is refused by some WordPress hosts (403) and Chrome 130 is dropped by the Ion / Lark Austin hosts. `plan_images.image_gate` also retries once with curl. |
 | `emit_flat_units.py` stops with unresolved names | Add the building to `data/<campus>/publish/properties.csv` or an alias to `price_name_aliases.json`. Never publish an unresolved name. |
+| Several sites on one server fail together with `ERR_HTTP2_PROTOCOL_ERROR` / reset, but load in Chrome | **Check the user-agent first.** 2026-12-13: SiteGround (35.209.150.94, 8 A&M + 4 UT sites) reset every request whose UA said Chrome/126 and served Chrome/143+; it was never an IP ban. `curl -s -o /dev/null -w '%{http_code}' -A '<UA>' <url>` with the old and a current UA tells which. Keep `common.UA` a current Chrome (read `navigator.userAgent` in Chrome); every Rebuild fetch, Playwright context (`ua_preload.js` for the byte-copied dom_extract.js) and curl reads it, or set `FML_UA`. The refresh still queues by server IP. |
+| Many buildings show "0 changes" week after week | Frozen rescues (`headed_rescue`) replay the same rows. The refresh report lists those older than 14 days; try the live adapter again (A&M 12-13: 11 Entrata portals and a RentCafe site worked headless again) before re-capturing in Chrome. |
+| A building on the site has plans but never changes | It has no `listing_config.json` entry (A&M 12-13: Grove at Southwood, Northgate Proper). Compare the site's buildings with plans against the config and add one. |
+| A site works in Chrome but the extractor gets 0 rows | Usually a redesign (12-11: Yugo -> `yugo_rsc`, reads the embedded JSON over plain HTTP). Fix the adapter; use Chrome only to look. |
+| Last fallback for any failure | After `--retry-failed` and the cheap fixes: capture in Claude in Chrome, run it through the extractor's own parser (`chrome_rescue_patch.py ... --raw-backend <backend>` uses dom_extract.js `normalize`), patch one day. The config stays on the live adapter. |
 | `publish_buildings.py` holds a building for flips | Usually duplicate plans already on the site (the same plans pushed twice), renamed plans, or unit-level rows. Read the notes in review.md; fix the site by hand or approve with care. |
 | A held building still has flips after the 12-03 matcher | The matcher already folds rate tiers ("A1 (Private)", "(Signature)"), drops exact duplicate plans, pairs the one renamed plan per bed count, and skips flips for vacancy lists. What is left is a real rename: add `"scraped label": "live plan id"` to `data/<campus>/publish/plan_matches.json` (Woodlands "r2flat", Campus Village "1x1 Lg") and plan again. |
 | A site passes Cloudflare in one run and not the next | Try `FML_ALLOW_HEADED=0` (Global College Station passed headless when the headed retry was blocked). If every route is blocked, capture it in Chrome as `data/<campus>/rescues/<objectID>.json` (backend `headed_rescue`) and say it is frozen. |

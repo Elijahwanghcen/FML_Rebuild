@@ -158,6 +158,11 @@ def scraped_plans(rows, live_tagged=False, live_cores=()):
         if (r.get("name") or "").strip().startswith("("):
             continue
         beds, baths = num(r.get("beds")), num(r.get("baths"))
+        if not baths:
+            # American Campus (acc_lightning) feeds say baths 0 for "2 Bed - 2 Bath": 0 is unknown, the name knows
+            m = re.search(r"(\d(?:\.5)?)\s*-?\s*bath", r.get("name") or "", re.I)
+            baths = float(m.group(1)) if m else None
+            r = dict(r, baths=baths)
         label = clean_label(r.get("name"))
         if core(label) not in live_cores:      # the site keeps this variant as its own plan: keep it separate
             label = base_label(r.get("name"), beds, baths)
@@ -301,6 +306,8 @@ def building_ops(oid, live_plans, scraped, failed, vacancy_list=False, hand=None
                     continue      # a bare "Available" never replaces a more specific live note (range, "2 left") at the same rent
                 if f == "availability" and p[f] and str(lp.get(f) or "").startswith(p[f] + ";"):
                     continue      # same range, the live text also carries the special: keep it
+                if f in ("baths", "sqft") and not p[f]:
+                    continue      # 0 / blank is "unknown" in the feeds (acc_lightning baths 0): never written over a value
                 if f == "sqft" and num(lp.get(f)) and p[f] < 0.6 * num(lp[f]):
                     notes.append(f"kept sqft {lp.get('unit_label')}: {lp[f]} (feed says {p[f]}, looks like one bedroom's share)")
                     continue
@@ -354,7 +361,7 @@ def building_ops(oid, live_plans, scraped, failed, vacancy_list=False, hand=None
 def cmd_plan(a):
     rmr, d = campus_ids(a.campus)
     ids = json.loads((d / "publish" / "rmr_ids.json").read_text())
-    units_f = Path(a.units) if a.units else sorted((d / "out").glob("units_20*.json"))[-1]
+    units_f = Path(a.units).resolve() if a.units else sorted((d / "out").glob("units_20*.json"))[-1]
     units = json.loads(units_f.read_text())
     day = re.search(r"(\d{4}-\d{2}-\d{2})", units_f.name).group(1)
     rows, failed = {}, {}
@@ -400,8 +407,8 @@ def cmd_plan(a):
             srcs = sorted({p.get("source_url") for p in ops.values() if p and p.get("source_url")}) + \
                 sorted({x["source_page"] for x in pg if (x.get("source_page") or "").startswith("https://")} if photo_ch else set())
             b = {"objectID": oid, "id": bid, "name": name, "changes": changes, "live_sha": sha(live_state),
-                 "sourceUrls": srcs[:20] or [u for u in [(rows[oid] or [{}])[0].get("source_url")]
-                                             if (u or "").startswith("https://")]}
+                 "sourceUrls": srcs[:20] or [u for u in [re.sub(r"^http://", "https://", (rows[oid] or [{}])[0].get("source_url") or "")]
+                                             if u.startswith("https://")]}   # the site takes https only (Gateway Villas 12-13)
             b["batch_sha256"] = sha({k: b[k] for k in ("id", "changes", "live_sha")})
             batches.append(b)
             (run / "approvals" / f"{oid}.TEMPLATE.json").write_text(json.dumps(

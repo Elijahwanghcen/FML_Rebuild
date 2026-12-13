@@ -9,6 +9,7 @@ enrich_listings.py uses when the live adapters are blocked. The clearance cookie
 Blocked buildings = listings.json coverage_flags containing blocked_bot_wall_needs_headed_browser.
 """
 import argparse, json, os, subprocess, time
+from pathlib import Path
 from common import campus
 import listing_adapters as LA
 
@@ -37,7 +38,7 @@ def main():
                  if c["backend"] in LA.DOM_BACKENDS and (not cands or c["backend"] in {t["backend"] for t in cands})]
         for c in found[:1]:
             print(f"{slug}: opening {c['url']} - solve the challenge in the window", flush=True)
-            out = subprocess.run(["node", str(LA.DOM_JS), c["backend"], c["url"], json.dumps(c["params"])],
+            out = subprocess.run(["node", "--require", str(Path(__file__).resolve().parent / "ua_preload.js"), str(LA.DOM_JS), c["backend"], c["url"], json.dumps(c["params"])],
                                  capture_output=True, text=True, timeout=a.wait + 120,
                                  env={**os.environ, "NODE_PATH": npm_root, "DOM_HEADED": "1",
                                       "DOM_PROFILE": os.path.expanduser("~/.fml_dom_profile_manual"),

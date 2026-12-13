@@ -1,0 +1,342 @@
+[2026-12-13T15:18:22] scraping Northpoint Crossing [gogetter_wc_floorplans] https://northpoint-crossing.com/rates-floorplans
+[2026-12-13T15:18:22]   FAILED: Northpoint Crossing: error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://northpoint-crossing.com/rates-floorplans
+Call log:
+[2m  - navigating to "https://northpoint-crossing.com/rates-floorplans", waiting until "domconte
+[2026-12-13T15:18:26] scraping Domain Northgate [entrata_pp] https://www.domainatnorthgate.com/college-station-tx-apartments/domain-northgate/student/
+[2026-12-13T15:18:26]   wrote 11 rows for Domain Northgate
+[2026-12-13T15:18:26] scraping Lark Northgate [ion_wp] https://larknorthgate.com/rates-floorplans
+[2026-12-13T15:18:26]   FAILED: Lark Northgate: error: page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://larknorthgate.com/rates-floorplans
+Call log:
+[2m  - navigating to "https://larknorthgate.com/rates-floorplans", waiting until "domcontentloaded"[22m
+[2026-12-13T15:20:00] scraping Park West [text_plan_live] https://parkwestlife.com/floor-plans
+[2026-12-13T15:20:00]   wrote 18 rows for Park West
+[2026-12-13T15:18:31] scraping Ion College Station [ion_wp] https://ion-collegestation.com/rates-floorplans
+[2026-12-13T15:18:31]   FAILED: Ion College Station: error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://ion-collegestation.com/rates-floorplans
+Call log:
+[2m  - navigating to "https://ion-collegestation.com/rates-floorplans", waiting until "domcontent
+[2026-12-13T15:18:30] scraping The Rise at Northgate [headed_rescue] https://riseatnorthgateapts.prospectportal.com/college-station/the-rise-at-northgate/student/
+[2026-12-13T15:18:30]   wrote 16 rows for The Rise at Northgate
+[2026-12-13T15:18:21] scraping University Square [webflow_cms_floorplans] https://www.liveuniversitysquare.com/floor-plans
+[2026-12-13T15:18:21]   wrote 2 rows for University Square
+[2026-12-13T15:20:00] scraping The Aria at College Station [text_plan_live] https://theariastudentliving.com/floor-plans/
+[2026-12-13T15:20:00]   wrote 6 rows for The Aria at College Station
+[2026-12-13T15:18:34] scraping The Zone [headed_rescue] https://www.zoneatcollegestation.com/college-station-college-station/the-zone-the-zone/student/
+[2026-12-13T15:18:34]   wrote 6 rows for The Zone
+[2026-12-13T15:18:54] scraping Dwell at 1600 [rentcafe_cards] https://www.dwellat1600.com/floorplans
+[2026-12-13T15:18:54]   wrote 9 rows for Dwell at 1600
+[2026-12-13T15:19:18] scraping The Ivy Apartments [jsonld_offers] https://www.liveativy.com/floorplans/
+[2026-12-13T15:19:18]   wrote 16 rows for The Ivy Apartments
+[2026-12-13T15:20:01] scraping Rev Northgate Student Living [cg_synergy] https://revstudentliving.com/floor-plans/
+[2026-12-13T15:20:01]   wrote 19 rows for Rev Northgate Student Living
+[2026-12-13T15:18:38] scraping The Doce Student Living [headed_rescue] https://thedoce.prospectportal.com/college-station/the-doce/student/
+[2026-12-13T15:18:38]   wrote 6 rows for The Doce Student Living
+[2026-12-13T15:19:39] scraping University Trails [villas_wp] https://www.utrailscollegestation.com/floor-plans
+[2026-12-13T15:19:39]   wrote 7 rows for University Trails
+[2026-12-13T15:18:42] scraping Woodlands of College Station [headed_rescue] https://entrata.woodlandsofcollegestation.com/college-station/woodlands-apartments-721/student/
+[2026-12-13T15:18:42]   wrote 7 rows for Woodlands of College Station
+[2026-12-13T15:20:01] scraping West University Gardens [swifty_fp_ajax] https://www.westugardens.com/floorplans/
+[2026-12-13T15:20:01]   wrote 4 rows for West University Gardens
+[2026-12-13T15:19:23] scraping The Grand 1501 [jsonld_offers] https://www.thegrand1501.com/floorplans/
+[2026-12-13T15:19:23]   wrote 6 rows for The Grand 1501
+[2026-12-13T15:19:00] scraping Aggie Station Apartments [acc_lightning] https://www.americancampus.com/student-apartments/tx/college-station/aggie-station/floor-plans
+[2026-12-13T15:19:00]   wrote 3 rows for Aggie Station Apartments
+[2026-12-13T15:18:25] scraping Stadium View Apartments [webflow_cms_floorplans] https://www.livestadiumview.com/floor-plans
+[2026-12-13T15:18:25]   wrote 3 rows for Stadium View Apartments
+[2026-12-13T15:18:52] scraping The Enclave [entrata_pp] https://www.enclaveatcollegestation.com/college-station-college-station/the-enclave-the-enclave/
+[2026-12-13T15:18:52]   wrote 10 rows for The Enclave
+[2026-12-13T15:19:02] scraping Reveille Ranch [entrata_pp] https://www.reveilleranchapartments.com/bryan/reveille-ranch/student/
+[2026-12-13T15:19:02]   wrote 6 rows for Reveille Ranch
+[2026-12-13T15:19:10] scraping Global College Station [entrata_pp] https://www.globalcollegestation.com/college-station/95262-global-college-station/student/
+[2026-12-13T15:19:10]   wrote 18 rows for Global College Station
+[2026-12-13T15:18:21] scraping Parkway Circle Apartments [text_plan_live] https://www.liveatparkwaycirclecollegestation.com/floor-plans/
+[2026-12-13T15:18:21]   wrote 4 rows for Parkway Circle Apartments
+[2026-12-13T15:18:36] scraping Redpoint at College Station [ion_wp] https://redpoint-collegestation.com/rates-floorplans
+[2026-12-13T15:18:36]   FAILED: Redpoint at College Station: error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://redpoint-collegestation.com/rates-floorplans
+Call log:
+[2m  - navigating to "https://redpoint-collegestation.com/rates-floorplans", waiting until "
+[2026-12-13T15:19:48] scraping Holleman Crossing [villas_wp] https://www.hollemancrossing.com/floor-plans/
+[2026-12-13T15:19:48]   wrote 4 rows for Holleman Crossing
+[2026-12-13T15:19:14] scraping Aspire Reserve [headed_rescue] https://aspirereserve.prospectportal.com/college-station/aspire-reserve/student/
+[2026-12-13T15:19:14]   wrote 97 rows for Aspire Reserve
+[2026-12-13T15:20:01] scraping The Tradition [cg_synergy] https://live12north.com/floor-plans/
+[2026-12-13T15:20:01]   wrote 14 rows for The Tradition
+[2026-12-13T15:20:32] scraping Yugo Apex College Station [yugo] https://yugo.com/en-us/global/united-states-of-america/college-station-tx/apex/rooms
+[2026-12-13T15:20:32]   FAILED: Yugo Apex College Station: no_rows
+[2026-12-13T15:19:29] scraping 100 Park [rentcafe_cards] https://www.100parkliving.com/floorplans
+[2026-12-13T15:19:29]   wrote 9 rows for 100 Park
+[2026-12-13T15:20:08] scraping Cambridge Hall at College Station [villas_wp] https://www.cambridgehallcs.com/floorplans/
+[2026-12-13T15:20:08]   wrote 6 rows for Cambridge Hall at College Station
+[2026-12-13T15:18:26] scraping Walden Pond Apartments [text_plan_live] https://www.liveatwaldenpondcollegestation.com/floor-plans/
+[2026-12-13T15:18:26]   wrote 3 rows for Walden Pond Apartments
+[2026-12-13T15:19:19] scraping The Ridge [sightmap] https://www.ridgeapartments.com/college-station/the-ridge/conventional/
+[2026-12-13T15:19:19]   wrote 24 rows for The Ridge
+[2026-12-13T15:20:13] scraping The Junction at College Station [landmark] https://thejunctionatcollegestation.com/floorplans/
+[2026-12-13T15:20:13]   wrote 17 rows for The Junction at College Station
+[2026-12-13T15:18:56] scraping The Cottages of College Station [sinclair_wp] https://thecottagesofcollegestation.com/floor-plans/
+[2026-12-13T15:18:56]   wrote 14 rows for The Cottages of College Station
+[2026-12-13T15:19:01] scraping The Harbor At The Barracks [text_plan_live] https://theharborbcs.com/floor-plans/
+[2026-12-13T15:19:01]   wrote 4 rows for The Harbor At The Barracks
+[2026-12-13T15:20:14] scraping The Barracks Townhomes [text_plan_live] https://barrackstownhomes.com/floorplans/
+[2026-12-13T15:20:14]   wrote 10 rows for The Barracks Townhomes
+[2026-12-13T15:19:23] scraping The Stack at Legacy Point [headed_rescue] https://entrata.stackstudentliving.com/college-station/the-stack/student/
+[2026-12-13T15:19:23]   wrote 7 rows for The Stack at Legacy Point
+[2026-12-13T15:19:29] scraping EVER College Station [fp_units_modal_v2] https://evercollegestation.com/floor-plans/
+[2026-12-13T15:19:29]   wrote 16 rows for EVER College Station
+[2026-12-13T15:18:40] scraping Cherry Street [gogetter_wc_floorplans] https://cherrystreetapts.com/rates-floorplans/
+[2026-12-13T15:18:40]   FAILED: Cherry Street: error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://cherrystreetapts.com/rates-floorplans/
+Call log:
+[2m  - navigating to "https://cherrystreetapts.com/rates-floorplans/", waiting until "domcontentlo
+[2026-12-13T15:19:10] scraping Otto Northgate [rambler_lvbode] https://ottostudentliving.com/floorplans/
+[2026-12-13T15:19:10]   wrote 28 rows for Otto Northgate
+[2026-12-13T15:18:45] scraping Hudson [ion_wp] https://hudsonnorthgate.com/rates-floorplans/
+[2026-12-13T15:18:45]   FAILED: Hudson: error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://hudsonnorthgate.com/rates-floorplans/
+Call log:
+[2m  - navigating to "https://hudsonnorthgate.com/rates-floorplans/", waiting until "domcontentload
+[2026-12-13T15:19:04] scraping U Centre at Northgate [acc_lightning] https://www.americancampus.com/student-apartments/tx/college-station/u-centre-at-northgate/floor-plans
+[2026-12-13T15:19:04]   wrote 3 rows for U Centre at Northgate
+[2026-12-13T15:19:33] scraping The Gardens Apartments [university_rates] https://reslife.tamu.edu/rates/
+[2026-12-13T15:19:33]   wrote 19 rows for The Gardens Apartments
+[2026-12-13T15:18:31] scraping College Main Apartments [text_plan_live] https://www.liveatcollegemaincollegestation.com/floor-plans/
+[2026-12-13T15:18:31]   wrote 5 rows for College Main Apartments
+[2026-12-13T15:18:36] scraping Scandia Apartments [text_plan_live] https://www.liveatscandiacollegestation.com/floor-plans/
+[2026-12-13T15:18:36]   wrote 4 rows for Scandia Apartments
+[2026-12-13T15:18:41] scraping The Gables Apartments [text_plan_live] https://www.liveatgablescollegestation.com/floor-plans/
+[2026-12-13T15:18:41]   wrote 6 rows for The Gables Apartments
+[2026-12-13T15:19:03] scraping Arbors At Wolf Pen Creek [rentcafe_ysi] https://www.myarbors.com/floorplans
+[2026-12-13T15:19:03]   wrote 4 rows for Arbors At Wolf Pen Creek
+[2026-12-13T15:20:15] scraping Sonoma Apartments [text_plan_live] https://www.sonomaapartmenthomes.com/floor-plans/
+[2026-12-13T15:20:15]   wrote 3 rows for Sonoma Apartments
+[2026-12-13T15:19:28] scraping Residence at Oakmont Apartments [jsonld_offers] https://www.residenceatoakmont.com/floorplans/
+[2026-12-13T15:19:28]   wrote 8 rows for Residence at Oakmont Apartments
+[2026-12-13T15:19:19] scraping Honcho Student Apartments [rambler_lvbode] https://livehoncho.com/floor-plans/
+[2026-12-13T15:19:19]   wrote 20 rows for Honcho Student Apartments
+[2026-12-13T15:19:27] scraping The Jay College Station [headed_rescue] https://thejaycollegestation.prospectportal.com/college-station/the-jay/student/
+[2026-12-13T15:19:27]   wrote 41 rows for The Jay College Station
+[2026-12-13T15:19:08] scraping The Callaway House [acc_lightning] https://www.americancampus.com/student-apartments/tx/college-station/the-callaway-house/floor-plans
+[2026-12-13T15:19:08]   wrote 5 rows for The Callaway House
+[2026-12-13T15:19:13] scraping Callaway Villas [acc_lightning] https://www.americancampus.com/student-apartments/tx/college-station/callaway-villas/floor-plans
+[2026-12-13T15:19:13]   wrote 5 rows for Callaway Villas
+[2026-12-13T15:19:36] scraping Southgate Village Apartments [rentcafe_cards] https://www.southgate-village-apartments.com/floorplans
+[2026-12-13T15:19:36]   wrote 3 rows for Southgate Village Apartments
+[2026-12-13T15:20:16] scraping Sierra Condos [jsonld_offers] http://sierracondosbcs.com/floorplans/
+[2026-12-13T15:20:16]   wrote 5 rows for Sierra Condos
+[2026-12-13T15:19:43] scraping Holleman Oaks [jsonld_offers] https://www.hollemanoaksapts.com/floorplans/
+[2026-12-13T15:19:43]   wrote 6 rows for Holleman Oaks
+[2026-12-13T15:18:48] scraping Redstone Apartments [text_plan_live] https://www.liveatredstonecollegestation.com/floor-plans/
+[2026-12-13T15:18:48]   wrote 1 rows for Redstone Apartments
+[2026-12-13T15:19:31] scraping The Jane at College Station [headed_rescue] https://entrata.livethejane.com/college-station/the-jane-at-college-station/student/
+[2026-12-13T15:19:31]   wrote 7 rows for The Jane at College Station
+[2026-12-13T15:19:48] scraping Regency Gardens [jsonld_offers] https://www.liveregencygardens.com/floorplans/
+[2026-12-13T15:19:48]   wrote 6 rows for Regency Gardens
+[2026-12-13T15:19:48] scraping Fifteen12 [sightmap] https://fifteen12bryanapts.com/floorplans/
+[2026-12-13T15:19:48]   wrote 25 rows for Fifteen12
+[2026-12-13T15:19:51] scraping SoCo at Tower Point [repli360_feed] https://www.socotowerpoint.com/floor-plans
+[2026-12-13T15:19:51]   wrote 7 rows for SoCo at Tower Point
+[2026-12-13T15:19:35] scraping Warehouse and Factory Apartments at Northgate [headed_rescue] https://entrata.warehouseandfactory.com/college-station/warehouse-and-factory/student/
+[2026-12-13T15:19:35]   wrote 12 rows for Warehouse and Factory Apartments at Northgate
+[2026-12-13T15:20:18] scraping Thomas Park Lofts [appfolio_smart] https://patriarchpm.com/property/thomas-park-lofts/floor-plans/
+[2026-12-13T15:20:18]   wrote 16 rows for Thomas Park Lofts
+[2026-12-13T15:19:37] scraping White Creek Apartments [university_rates] https://reslife.tamu.edu/rates/
+[2026-12-13T15:19:37]   wrote 6 rows for White Creek Apartments
+[2026-12-13T15:18:29] scraping Eastgate Apartments [webflow_cms_floorplans] https://www.eastgatebcs.com/floor-plans
+[2026-12-13T15:18:29]   wrote 3 rows for Eastgate Apartments
+[2026-12-13T15:20:18] scraping Berkeley House [gogetter_wc_floorplans] https://www.liveberkeleyhouse.com/
+[2026-12-13T15:20:18]   FAILED: Berkeley House: error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.liveberkeleyhouse.com/
+Call log:
+[2m  - navigating to "https://www.liveberkeleyhouse.com/", waiting until "domcontentloaded"[22m
+
+[2026-12-13T15:20:18] scraping Tower Park Apartments [text_plan_live] https://towerparkapts.com/tower-park-apartments-floor-plans/
+[2026-12-13T15:20:18]   wrote 5 rows for Tower Park Apartments
+[2026-12-13T15:18:50] scraping Z Islander [gogetter_wc_floorplans] https://zislander.com/rates-floorplans
+[2026-12-13T15:18:50]   FAILED: Z Islander: error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://zislander.com/rates-floorplans
+Call log:
+[2m  - navigating to "https://zislander.com/rates-floorplans", waiting until "domcontentloaded"[22m
+
+[2026-12-13T15:19:17] scraping U Club Townhomes on Marion Pugh [acc_lightning] https://www.americancampus.com/student-apartments/tx/college-station/u-club-townhomes-on-marion-pugh/floor-plans
+[2026-12-13T15:19:17]   wrote 2 rows for U Club Townhomes on Marion Pugh
+[2026-12-13T15:20:22] scraping The Landing College Station [leaseleads_embed] https://thelandingcollegestation.com/floor-plans/
+[2026-12-13T15:20:22]   wrote 6 rows for The Landing College Station
+[2026-12-13T15:20:18] scraping Copper Creek Condos [text_plan_list] https://longitudebcs.com/search/listing/301-southwest-pkwy-unit-328-college-station-tx--25003613/
+[2026-12-13T15:20:18]   FAILED: Copper Creek Condos: error: saved_html_banned
+[2026-12-13T15:19:12] scraping Sundance Apartments [rentcafe_cards] https://www.sundance-and-sausalito.com/featuredfloorplans/sundance-floor-plans
+[2026-12-13T15:19:12]   wrote 4 rows for Sundance Apartments
+[2026-12-13T15:19:56] scraping Hillstone on the Parkway [appfolio_smart] https://www.twincityproperties.com/hillstone
+[2026-12-13T15:19:56]   wrote 3 rows for Hillstone on the Parkway
+[2026-12-13T15:18:34] scraping Crossing Place [webflow_cms_floorplans] https://www.crossingplacecollegestation.com/floor-plans
+[2026-12-13T15:18:34]   wrote 2 rows for Crossing Place
+[2026-12-13T15:19:41] scraping Lakeridge Townhomes [text_plan_list] https://kendrahudson.com/neighborhood/lakeridge-townhomes/
+[2026-12-13T15:19:41]   FAILED: Lakeridge Townhomes: error: saved_html_banned
+[2026-12-13T15:19:39] scraping Campus Village Apartments [headed_rescue] https://campusvillagecollegestationnew.prospectportal.com/college-station/campus-village-college-station/student/
+[2026-12-13T15:19:39]   wrote 13 rows for Campus Village Apartments
+[2026-12-13T15:20:32] scraping The Element at University Park [g5_sniff] https://www.theelementuniversitypark.com/apartments/tx/bryan/floor-plans
+[2026-12-13T15:20:32]   wrote 12 rows for The Element at University Park
+[2026-12-13T15:20:23] scraping Gateway Villas [appfolio_smart] http://www.aggielandproperties.com/
+[2026-12-13T15:20:23]   wrote 8 rows for Gateway Villas
+[2026-12-13T15:19:33] scraping Canyon Village Apartments [jsonld_offers] http://www.liveatcanyonvillage.com/floorplans/
+[2026-12-13T15:19:33]   wrote 2 rows for Canyon Village Apartments
+[2026-12-13T15:20:24] scraping Academic Village [jsonld_offers] https://bellpropertiesbcs.com/properties/3900-old-college-road-21-bryan-tx-77801-26000071
+[2026-12-13T15:20:24]   FAILED: Academic Village: error: HTTP Error 404: Not Found
+[2026-12-13T15:20:23] scraping North Ramparts [text_plan_list] https://www.bcsonlinerealestate.com/
+[2026-12-13T15:20:23]   FAILED: North Ramparts: error: saved_html_banned
+[2026-12-13T15:19:54] scraping Midtown Townhomes [text_plan_live] https://www.midtown-foxmeadows.com/campus/midtown-townhomes/index.html
+[2026-12-13T15:19:54]   wrote 3 rows for Midtown Townhomes
+[2026-12-13T15:20:24] scraping Saddlewood Club [text_plan_live] https://www.saddlewoodclubapts.com/floorplans.html
+[2026-12-13T15:20:24]   wrote 3 rows for Saddlewood Club
+[2026-12-13T15:20:25] scraping Richmond Ridge Townhomes [appfolio_smart] https://richmondridge.com/floor-plans/
+[2026-12-13T15:20:25]   wrote 6 rows for Richmond Ridge Townhomes
+[2026-12-13T15:20:24] scraping Broadstone Ranch at Wolf Pen Creek [text_plan_live] https://www.broadstoneranch.com/floor-plans
+[2026-12-13T15:20:24]   wrote 4 rows for Broadstone Ranch at Wolf Pen Creek
+[2026-12-13T15:19:16] scraping Sausalito Apartments [headed_rescue] https://www.sundance-and-sausalito.com/featuredfloorplans/sausalito-floor-plans
+[2026-12-13T15:19:16]   wrote 5 rows for Sausalito Apartments
+[2026-12-13T15:19:25] scraping Willow Oaks Apartments [rentcafe_ysi] https://www.willowoaksapt.com/floorplans
+[2026-12-13T15:19:25]   wrote 10 rows for Willow Oaks Apartments
+[2026-12-13T15:20:24] scraping Cherry Hill Apartments [text_plan_list] http://aggievillas.net/floor-plans/
+[2026-12-13T15:20:24]   FAILED: Cherry Hill Apartments: error: saved_html_banned
+[2026-12-13T15:20:25] scraping Holleman by the Park [appfolio_smart] https://hollemanbythepark.com/availability/
+[2026-12-13T15:20:25]   wrote 7 rows for Holleman by the Park
+[2026-12-13T15:20:26] scraping Pearl Apartments Buildings A-P [appfolio_listings] https://originalgroup.appfolio.com/listings/
+[2026-12-13T15:20:26]   wrote 1 rows for Pearl Apartments Buildings A-P
+[2026-12-13T15:20:26] scraping The Vintage at College Station [duda_appfolio_feed] https://www.vintageaptscollegestation.com/availability
+[2026-12-13T15:20:26]   wrote 4 rows for The Vintage at College Station
+[2026-12-13T15:20:10] scraping The Wick [rentcafe_ysi] https://www.willowickapt.com/floorplans
+[2026-12-13T15:20:10]   wrote 5 rows for The Wick
+[2026-12-13T15:18:53] scraping Villa West [text_plan_live] https://www.liveatvillawestbryan.com/floor-plans/
+[2026-12-13T15:18:53]   wrote 8 rows for Villa West
+[2026-12-13T15:18:59] scraping Arbor Square Apartments [text_plan_live] https://www.liveatarborsquarecollegestation.com/floor-plans/
+[2026-12-13T15:18:59]   wrote 2 rows for Arbor Square Apartments
+[2026-12-13T15:20:57] scraping Sterling College Station [jonah_detail_json] https://sterlingcollegestation.com/floorplans/
+[2026-12-13T15:20:57]   wrote 11 rows for Sterling College Station
+[2026-12-13T15:20:27] scraping The Heights at College Station [lv_fp_ajax] https://www.theheightscs.com/floorplans/
+[2026-12-13T15:20:27]   wrote 9 rows for The Heights at College Station
+[2026-12-13T15:19:23] scraping Charleston Mills Luxury Townhomes [text_plan_live] https://charleston-mills.com/floorplans/
+[2026-12-13T15:19:23]   wrote 3 rows for Charleston Mills Luxury Townhomes
+[2026-12-13T15:20:28] scraping Pershing Pointe Villas [appfolio_smart] http://pershingpointe.com/floor-plans
+[2026-12-13T15:20:28]   wrote 11 rows for Pershing Pointe Villas
+[2026-12-13T15:19:44] scraping Camber Villas [sightmap] https://www.cambervillas.com/bryan/camber-villas/student/
+[2026-12-13T15:19:44]   wrote 22 rows for Camber Villas
+[2026-12-13T15:19:56] scraping Brazos Oaks [headed_rescue] https://brazosoaksapts.com/floor-plans/
+[2026-12-13T15:19:56]   wrote 7 rows for Brazos Oaks
+[2026-12-13T15:20:41] scraping Caprock Crossing [g5_sniff] https://www.caprockcrossingapts.com/apartments/tx/college-station/floor-plans
+[2026-12-13T15:20:41]   wrote 11 rows for Caprock Crossing
+[2026-12-13T15:20:32] scraping SOHO lofts and Apartment Homes [text_plan_list] http://www.oakforestmanagement.com/
+[2026-12-13T15:20:32]   FAILED: SOHO lofts and Apartment Homes: error: saved_html_banned
+[2026-12-13T15:20:33] scraping Falcon Point Condos [realpage_cms_proxy] https://www.falconpointcondo.com/Floor-Plans.aspx
+[2026-12-13T15:20:33]   wrote 13 rows for Falcon Point Condos
+[2026-12-13T15:20:33] scraping Limestone Terrace Apartments [inventory_models] https://www.limestoneterrace.live/models
+[2026-12-13T15:20:33]   wrote 3 rows for Limestone Terrace Apartments
+[2026-12-13T15:20:34] scraping Asher College Station [sightmap] https://asherlivingtx.com/college-station/floor-plans/
+[2026-12-13T15:20:34]   wrote 21 rows for Asher College Station
+[2026-12-13T15:19:48] scraping Eastmark Apartments [headed_rescue] https://entrata.eastmarkaptsbcs.com/college-station/eastmark-apartments/conventional/
+[2026-12-13T15:19:48]   wrote 5 rows for Eastmark Apartments
+[2026-12-13T15:19:58] scraping Fox Meadows Apartments [text_plan_live] https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html
+[2026-12-13T15:19:58]   wrote 3 rows for Fox Meadows Apartments
+[2026-12-13T15:20:20] scraping EnVue Apartment [rentcafe_ysi] https://www.envueapt.com/floorplans
+[2026-12-13T15:20:20]   wrote 4 rows for EnVue Apartment
+[2026-12-13T15:19:53] scraping Parcside Townhomes Apartments [sightmap] https://parcsidetownhomes.com/floorplans/
+[2026-12-13T15:19:53]   wrote 28 rows for Parcside Townhomes Apartments
+[2026-12-13T15:20:33] scraping Brazos Point Apartments [appfolio_smart] http://www.brazospointapartments.com/floor-plans/
+[2026-12-13T15:20:33]   wrote 5 rows for Brazos Point Apartments
+[2026-12-13T15:19:27] scraping Charleston Mills Townhomes [text_plan_live] https://charleston-mills.com/floorplans/
+[2026-12-13T15:19:27]   wrote 3 rows for Charleston Mills Townhomes
+[2026-12-13T15:20:34] scraping 31Thirty Apartments [duda_appfolio_feed] https://www.originalmanagement.net/vacancies
+[2026-12-13T15:20:34]   FAILED: 31Thirty Apartments: no rows extracted
+[2026-12-13T15:20:34] scraping Azura Residences [buildium_search] https://boardwalkbcs.managebuilding.com/Resident/PublicPages/ApartmentSearch.aspx/floor-plans/
+[2026-12-13T15:20:34]   wrote 14 rows for Azura Residences
+[2026-12-13T15:19:57] scraping The Lofts at Wolf Pen Creek [entrata_pp] https://loftsatwolfpencreekapts.prospectportal.com/college-station/lofts-at-wolf-pen-creek-new/student/
+[2026-12-13T15:19:57]   wrote 59 rows for The Lofts at Wolf Pen Creek
+[2026-12-13T15:20:03] scraping University Heights [text_plan_live] https://universityheightscs.com/floor-plans/
+[2026-12-13T15:20:03]   wrote 5 rows for University Heights
+[2026-12-13T15:18:38] scraping The Lory of College Station (The Point on Redmond) [bullet_cards] https://www.pointonredmond.com/floor-plans
+[2026-12-13T15:18:38]   wrote 9 rows for The Lory of College Station (The Point on Redmond)
+[2026-12-13T15:18:42] scraping Lory of Bryan [bullet_cards] https://www.loryofbryan.com/floor-plans
+[2026-12-13T15:18:42]   wrote 7 rows for Lory of Bryan
+[2026-12-13T15:18:47] scraping Hunters Point Apartments [bullet_cards] https://www.hunterspointapts.com/floor-plans
+[2026-12-13T15:18:47]   wrote 3 rows for Hunters Point Apartments
+[2026-12-13T15:20:01] scraping The Halston [headed_rescue] https://www.thehalstonapt.com/college-station/the-halston/conventional/
+[2026-12-13T15:20:01]   wrote 11 rows for The Halston
+[2026-12-13T15:20:05] scraping 21 Gramercy Park Apartments [headed_rescue] https://www.21gramercy.com/bryan/21-gramercy-park/conventional/
+[2026-12-13T15:20:05]   wrote 24 rows for 21 Gramercy Park Apartments
+[2026-12-13T15:20:34] scraping The Reserve at College Station [bullet_cards] https://reserveatcollegestation.com/apartments/
+[2026-12-13T15:20:34]   wrote 5 rows for The Reserve at College Station
+[2026-12-13T15:20:34] scraping Madison Pointe Apartments [headed_rescue] https://adaraportal.yottareal.com/dba/floorplans?dbaid=54
+[2026-12-13T15:20:34]   wrote 5 rows for Madison Pointe Apartments
+[2026-12-13T15:20:17] scraping The Penny on College Main [entrata_pp] https://applynow.livethepenny.com/college-station/the-penny/student/
+[2026-12-13T15:20:17]   wrote 34 rows for The Penny on College Main
+[2026-12-13T15:25:27] scraping The Rise at Northgate [entrata_pp] https://riseatnorthgateapts.prospectportal.com/college-station/the-rise-at-northgate/student/
+[2026-12-13T15:25:27]   wrote 16 rows for The Rise at Northgate
+[2026-12-13T15:25:36] scraping The Zone [entrata_pp] https://www.zoneatcollegestation.com/college-station-college-station/the-zone-the-zone/student/
+[2026-12-13T15:25:36]   wrote 6 rows for The Zone
+[2026-12-13T15:25:47] scraping The Doce Student Living [entrata_pp] https://thedoce.prospectportal.com/college-station/the-doce/student/
+[2026-12-13T15:25:47]   wrote 6 rows for The Doce Student Living
+[2026-12-13T15:25:56] scraping Woodlands of College Station [entrata_pp] https://entrata.woodlandsofcollegestation.com/college-station/woodlands-apartments-721/student/
+[2026-12-13T15:25:56]   wrote 7 rows for Woodlands of College Station
+[2026-12-13T15:26:23] scraping Aspire Reserve [entrata_pp] https://aspirereserve.prospectportal.com/college-station/aspire-reserve/student/
+[2026-12-13T15:26:23]   FAILED: Aspire Reserve: blocked_bot_wall
+[2026-12-13T15:25:23] scraping Yugo Apex College Station [yugo_rsc] https://yugo.com/en-us/global/united-states-of-america/college-station-tx/apex/rooms
+[2026-12-13T15:25:23]   wrote 21 rows for Yugo Apex College Station
+[2026-12-13T15:26:35] scraping The Stack at Legacy Point [entrata_pp] https://entrata.stackstudentliving.com/college-station/the-stack/student/
+[2026-12-13T15:26:35]   wrote 7 rows for The Stack at Legacy Point
+[2026-12-13T15:27:08] scraping The Jay College Station [entrata_pp] https://thejaycollegestation.prospectportal.com/college-station/the-jay/student/
+[2026-12-13T15:27:08]   wrote 41 rows for The Jay College Station
+[2026-12-13T15:27:19] scraping The Jane at College Station [entrata_pp] https://entrata.livethejane.com/college-station/the-jane-at-college-station/student/
+[2026-12-13T15:27:19]   wrote 7 rows for The Jane at College Station
+[2026-12-13T15:27:34] scraping Warehouse and Factory Apartments at Northgate [entrata_pp] https://entrata.warehouseandfactory.com/college-station/warehouse-and-factory/student/
+[2026-12-13T15:27:34]   wrote 12 rows for Warehouse and Factory Apartments at Northgate
+[2026-12-13T15:25:24] scraping Berkeley House [gogetter_wc_floorplans] https://www.liveberkeleyhouse.com/
+[2026-12-13T15:25:24]   FAILED: Berkeley House: error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.liveberkeleyhouse.com/
+Call log:
+[2m  - navigating to "https://www.liveberkeleyhouse.com/", waiting until "domcontentloaded"[22m
+
+[2026-12-13T15:25:21] scraping Copper Creek Condos [no_public_pricing] https://longitudebcs.com/search/listing/301-southwest-pkwy-unit-328-college-station-tx--25003613/
+[2026-12-13T15:25:21]   FAILED: Copper Creek Condos: no rows extracted
+[2026-12-13T15:25:21] scraping Lakeridge Townhomes [no_public_pricing] https://kendrahudson.com/neighborhood/lakeridge-townhomes/
+[2026-12-13T15:25:21]   FAILED: Lakeridge Townhomes: no rows extracted
+[2026-12-13T15:27:46] scraping Campus Village Apartments [entrata_pp] https://campusvillagecollegestationnew.prospectportal.com/college-station/campus-village-college-station/student/
+[2026-12-13T15:27:46]   wrote 13 rows for Campus Village Apartments
+[2026-12-13T15:25:21] scraping Academic Village [no_public_pricing] https://bellpropertiesbcs.com/properties/3900-old-college-road-21-bryan-tx-77801-26000071
+[2026-12-13T15:25:21]   FAILED: Academic Village: no rows extracted
+[2026-12-13T15:25:21] scraping North Ramparts [no_public_pricing] https://www.bcsonlinerealestate.com/
+[2026-12-13T15:25:21]   FAILED: North Ramparts: no rows extracted
+[2026-12-13T15:25:25] scraping Sausalito Apartments [rentcafe_cards] https://www.sundance-and-sausalito.com/featuredfloorplans/sausalito-floor-plans
+[2026-12-13T15:25:25]   wrote 5 rows for Sausalito Apartments
+[2026-12-13T15:25:23] scraping Cherry Hill Apartments [no_public_pricing] http://aggievillas.net/floor-plans/
+[2026-12-13T15:25:23]   FAILED: Cherry Hill Apartments: no rows extracted
+[2026-12-13T15:25:23] scraping SOHO lofts and Apartment Homes [no_public_pricing] http://www.oakforestmanagement.com/
+[2026-12-13T15:25:23]   FAILED: SOHO lofts and Apartment Homes: no rows extracted
+[2026-12-13T15:27:58] scraping Eastmark Apartments [entrata_pp] https://entrata.eastmarkaptsbcs.com/college-station/eastmark-apartments/conventional/
+[2026-12-13T15:27:58]   wrote 5 rows for Eastmark Apartments
+[2026-12-13T15:30:34] scraping Aspire Reserve [entrata_pp] https://aspirereserve.prospectportal.com/college-station/aspire-reserve/student/
+[2026-12-13T15:30:34]   wrote 97 rows for Aspire Reserve
+[2026-12-13T15:30:25] scraping Berkeley House [gogetter_wc_floorplans] https://www.liveberkeleyhouse.com/
+[2026-12-13T15:30:25]   FAILED: Berkeley House: error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.liveberkeleyhouse.com/
+Call log:
+[2m  - navigating to "https://www.liveberkeleyhouse.com/", waiting until "domcontentloaded"[22m
+
+[2026-12-13T15:34:19] scraping The Grove at Southwood [bullet_cards] https://www.grovesouthwood.com/floor-plans
+[2026-12-13T15:34:19]   wrote 3 rows for The Grove at Southwood
+[2026-12-13T15:34:20] scraping Northgate Proper [appfolio_smart] https://precisionpropertymanagement.appfolio.com/listings
+[2026-12-13T15:34:20]   wrote 14 rows for Northgate Proper
+[2026-12-13T15:34:18] scraping Huntington Apartments [no_public_pricing] https://www.liveathuntingtoncollegestation.com/floor-plans/
+[2026-12-13T15:34:18]   FAILED: Huntington Apartments: no rows extracted
+[2026-12-13T15:34:18] scraping Cedar Creek Apartments [no_public_pricing] https://cedarbcs.com/floorplans/
+[2026-12-13T15:34:18]   FAILED: Cedar Creek Apartments: no rows extracted
+[2026-12-13T15:34:18] scraping Park Place Apartments [no_public_pricing] https://www.parkplacecollegestation.com/apartments
+[2026-12-13T15:34:18]   FAILED: Park Place Apartments: no rows extracted
+[2026-12-13T15:58:29] scraping Northpoint Crossing [gogetter_wc_floorplans] https://northpoint-crossing.com/rates-floorplans
+[2026-12-13T15:58:29]   wrote 13 rows for Northpoint Crossing
+[2026-12-13T15:58:34] scraping Lark Northgate [ion_wp] https://larknorthgate.com/rates-floorplans
+[2026-12-13T15:58:34]   FAILED: Lark Northgate: error: page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://larknorthgate.com/rates-floorplans
+Call log:
+[2m  - navigating to "https://larknorthgate.com/rates-floorplans", waiting until "domcontentloaded"[22m
+[2026-12-13T15:58:49] scraping Ion College Station [ion_wp] https://ion-collegestation.com/rates-floorplans
+[2026-12-13T15:58:49]   wrote 7 rows for Ion College Station
+[2026-12-13T15:59:00] scraping Redpoint at College Station [ion_wp] https://redpoint-collegestation.com/rates-floorplans
+[2026-12-13T15:59:00]   wrote 6 rows for Redpoint at College Station
+[2026-12-13T15:59:10] scraping Cherry Street [gogetter_wc_floorplans] https://cherrystreetapts.com/rates-floorplans/
+[2026-12-13T15:59:10]   wrote 3 rows for Cherry Street
+[2026-12-13T15:59:21] scraping Hudson [ion_wp] https://hudsonnorthgate.com/rates-floorplans/
+[2026-12-13T15:59:21]   wrote 4 rows for Hudson
+[2026-12-13T15:58:29] scraping Berkeley House [gogetter_wc_floorplans] https://www.liveberkeleyhouse.com/
+[2026-12-13T15:58:29]   wrote 3 rows for Berkeley House
+[2026-12-13T15:59:31] scraping Z Islander [gogetter_wc_floorplans] https://zislander.com/rates-floorplans
+[2026-12-13T15:59:31]   wrote 6 rows for Z Islander

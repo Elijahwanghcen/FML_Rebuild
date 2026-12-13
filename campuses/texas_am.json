@@ -21,5 +21,9 @@
  "city_words": ["college", "station", "bryan", "cstat", "bcs"],
  "rcp_urls": ["https://www.rentcollegepads.com/off-campus-housing/tamu/search"],
  "ocp_base": "https://aggiesearch.tamu.edu",
- "extra_pm_sites": ["https://precisionpropertymanagement.appfolio.com/listings"]
+ "extra_pm_sites": ["https://precisionpropertymanagement.appfolio.com/listings"],
+ "walk_target": {"kind": "polygon",
+  "note": "Texas A&M main campus (east of the railroad): University Dr (NW), Texas Ave (NE), George Bush Dr (SE), Wellborn Rd (SW). Corners are the OpenStreetMap intersection nodes (2026-12-13); University Dr passes over Wellborn, so the W corner is the midpoint of their 93 m closest approach. Real road centerlines stay within 42 m of these straight edges. West Campus (west of Wellborn) is not counted as campus, as UT counts only its main campus.",
+  "points": [[30.61612, -96.34837], [30.627681, -96.334838], [30.618475, -96.323465], [30.604599, -96.339109]],
+  "edge_names": ["university_dr", "texas_ave", "george_bush_dr", "wellborn_rd"]}
 }

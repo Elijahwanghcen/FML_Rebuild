@@ -79,9 +79,38 @@ def failure_stub(status):
     )
 
 
+# Offer ribbons some pages print before the plan name, on a second copy of the card (Icon at Austin, Entrata,
+# 2026-12-13: "Waived App and Admin Fees 4x3" next to "4x3", "Specials Available 5x5 Style 1" next to "5x5 Style 1").
+BANNER_HEAD_RE = re.compile(
+    r"^(?:(?:waived\s+)?app(?:lication)?\s+(?:and|&)\s+admin(?:istrative)?\s+fees?(?:\s+waived)?|specials?\s+available"
+    r"|special\s+offer|limited[- ]time\s+(?:offer|special)|move[- ]in\s+special)\s*[:\-\u2013|!]?\s+", re.I)
+
+
+def strip_banner_heads(rows):
+    """Cut an offer ribbon off the front of a plan name; a ribboned copy of a plan already listed is merged into it
+    (blank fields filled), never kept as a plan of its own."""
+    out, by_label = [], {}
+    for r in rows:
+        raw = r.get("unit_or_floorplan_label") or ""
+        label = BANNER_HEAD_RE.sub("", raw).strip() or raw
+        key = label.casefold()
+        if key in by_label:
+            cur = by_label[key]
+            for k, v in r.items():
+                if k != "unit_or_floorplan_label" and cur.get(k) in (None, "") and v not in (None, ""):
+                    cur[k] = v
+            continue
+        new = dict(r, unit_or_floorplan_label=label) if label != raw else r
+        by_label[key] = new
+        out.append(new)
+    return out
+
+
 def apply_row_policy(rows, params, status="ok"):
-    """clean_labels, then the same failure stub run.py writes."""
+    """offer ribbons off plan names, clean_labels, then the same failure stub run.py writes."""
     params = params or {}
+    if rows and any(BANNER_HEAD_RE.match(r.get("unit_or_floorplan_label") or "") for r in rows):
+        rows = strip_banner_heads(rows)
     if rows and params.get("clean_labels"):
         rows = clean_dedupe_rows(rows)
     if status != "ok" or not rows:

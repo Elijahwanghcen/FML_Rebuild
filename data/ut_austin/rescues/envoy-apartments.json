@@ -1,0 +1,42 @@
+{
+ "source_url": "https://www.westsidegroup.com/envoy-apartments/",
+ "backend": "westside_prose",
+ "captured_at": "2026-12-11",
+ "how": "Claude in Chrome 2026-12-11: westsidegroup.com returns 520 to the scraper (Chrome loads it); page fragments run through FML_Data westside_prose, AppFolio read live; config left on the live adapter (one-day patch)",
+ "rows": [
+  {
+   "unit_or_floorplan_label": "Full Apartment Unit (1BR/1BA)",
+   "beds": "1",
+   "baths": "1",
+   "sqft": "425",
+   "base_rent": 1175.0,
+   "total_price_with_mandatory_fees": "",
+   "price_basis": "base",
+   "concessions_raw": "",
+   "concessions_type": "",
+   "concessions_value": "",
+   "availability": "price in page icon list",
+   "layout_image_url": "https://www.westsidegroup.com/wp-content/uploads/envoy-1br-floor-dimension.png",
+   "price_image_url": "",
+   "concessions_image_url": "",
+   "price_status": "listed"
+  },
+  {
+   "unit_or_floorplan_label": "(no public pricing found)",
+   "beds": "",
+   "baths": "",
+   "sqft": "",
+   "base_rent": "",
+   "total_price_with_mandatory_fees": "",
+   "price_basis": "",
+   "concessions_raw": "",
+   "concessions_type": "",
+   "concessions_value": "",
+   "availability": "no active AppFolio vacancy for this property",
+   "layout_image_url": "",
+   "price_image_url": "",
+   "concessions_image_url": "",
+   "price_status": "not_publicly_listed"
+  }
+ ]
+}

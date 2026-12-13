@@ -57,7 +57,7 @@ Of the 40 UT buildings Rebuild scrapes that FML_Data did not, 7 were already in 
 address (Hilltop ATX = Hilltop, Envoy West Campus = Envoy Apartments, The Block Rio Grande = The Block on Rio, The Block
 on 23rd = The Block 23, Tree House = Treehouse Condominiums, Texan West Campus = Texan & Vintage West Campus, Littlefield
 House = Littlefield Apartments): marked `duplicate_of` in `listing_config.json`, not added. 3 condos have no public
-pricing. 4 are far out (Oak Park, Avana, Mosaic at Mueller, Waterloo Flats): held for Elijah.
+pricing. 4 are far out (Oak Park, Avana, Mosaic at Mueller, Waterloo Flats): added 2026-12-06 after Elijah said yes (19 plans).
 
 The other 26 were re-scraped on 12-03 and added with `add_listing_record` (building, cover, gallery checked by eye,
 amenities), named like their community profiles where one exists (Hive Red River, Volume Apartments, Eastwood
@@ -68,3 +68,33 @@ pictures and were all rejected; Metropolis lost 3 (other towers, a rendering).
 
 Weekly: `aggregator/emit_unlocked_flat_units.py ut_austin` makes their flat units (same ids as published); merge with
 `emit_flat_units.py`'s file before the updater (GROKBOT_HANDBOOK §6).
+
+## 2026-12-06 follow-up
+
+- The 4 far-out UT buildings went in the same way (catalog 175): Oak Park 6 plans, Avana 4, Mosaic at Mueller 3, Waterloo Flats 6.
+- `emit_unlocked_flat_units.py` now (1) names RentCafe "Floorplan 4724968" plans by beds/baths, (2) marks a building
+  whose every row says "none available" as "No units open now", (3) drops a layout image shared by plans with
+  different bed counts, (4) flattens line breaks in addresses.
+- (3) caught a live mistake from 12-03: all 11 Elle West Ave plans showed one living-room photo as their layout. Removed
+  with `update_listing` (layout_image_url null). Lesson: look at plan images per building, not one sample.
+- A&M refresh 12-06 (115/123 ok, 1,129 rows): only 17 buildings changed since 12-03. Written: 12 (Apex 16 prices, Ever
+  16 plan images checked by eye, Aspire/Z Islander/Junction/Fifteen12/Parcside/Regency/Thomas Park prices, Asher
+  sold out, Berkeley 1x1 no longer advertised + new 2x2 image, Holleman source link). Not written: Lark (held, partial
+  feed), Campus Village (feed sqft unreliable, no price change), Limestone (new image links 404), Gateway Villas (sqft
+  from a vacancy list of houses), Pershing Pointe (whole-house AppFolio rents tagged per person by its config's
+  `rent_basis`: fix the config before adding plans).
+- `publish_buildings.py plan --units` with a relative path crashed after the whole live read: now resolved first.
+
+## 2026-12-11: UT scrape speed and the last FML_Data pieces
+
+- Why 12-06 took 85 min: the lid closed at 19:30 on battery; the Mac slept except 45-second maintenance wakes. Awake
+  time was 25 min, and on the 143 buildings both scrapers share Rebuild took 14.2 min vs FML_Data's 15.5 (09-29 log).
+  Rebuild was never slower per building; its extra time was the 40 extra buildings (Elle West 9 min).
+- Speed-ups: 4 servers at once (`--workers`), queued by server IP (100 hostnames = 48 servers: 12 Entrata sites on one
+  IP, 4 sites on one SiteGround IP), Elle West 551 s -> 64 s (`jonah_paced`, same parser), `caffeinate` + battery
+  warning. Full run 6.9 min. First version queued by hostname and SiteGround blocked the scraper: fixed.
+- Failures handled in order (retry, cheap fix, Chrome last): Yugo x4 fixed for good (`yugo_rsc`); SiteGround x4,
+  Westside x2 (520), North 40 (one plan, "No Availability"), Villas on 26th (new Entrata template, now priced) captured
+  in Chrome as one-day patches (`aggregator/chrome_rescue_patch.py`). Left: 1883 at Montgomery House (page removed).
+- Ratings and walk times moved off FML_Data: `aggregator/places_enrich.py` (handbook §6). 135 ratings written live;
+  walk tables for 56 buildings are a rate-my-rent branch (`elijah/walk-time-edits`, not pushed).
