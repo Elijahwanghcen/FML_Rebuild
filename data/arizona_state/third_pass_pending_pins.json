@@ -1,0 +1,40 @@
+{
+ "_comment": "Third pass 2026-12-14: pins prepared and verified live with locked_scrape.scrape_property, NOT merged into listing_config.json (identity waiting on Elijah). To apply: copy the entry into listing_config.json properties (lock + re-read), set locked true + locked_from '<campus>_third_pass_verified_<date>', add floorplans_url + listing_note in resolutions.json, then refresh_listings.py <campus> --only <id> --patch.",
+ "pins": {
+  "sakara-villas-at-tempe": {
+   "backend": "appfolio_units",
+   "url": "https://sundial.appfolio.com/listings",
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "params": {
+    "address_match": [
+     "910 E Lemon St"
+    ]
+   },
+   "source_id": "src_34e1f24f",
+   "locked": false,
+   "note": "PENDING Elijah: Sundial Real Estate AppFolio brands 910 E Lemon St as 'The Brentwood Apartments'; roster name Sakara Villas at Tempe, same address (exact match). Verified live 2026-12-14: 5 units, 2BR/2BA 977-992 sf, $1,445-$1,545, 'ALL UTILITIES INCLUDED', first month free."
+  },
+  "decco-121": {
+   "backend": "text_rows",
+   "url": "https://apply.tenantcloud.com/find?Bounds=-111.94211125373707,33.40457159052724,-111.93266987800482,33.40909449245687",
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "params": {
+    "fetch": "render",
+    "price_basis": "listed_unit",
+    "patterns": [
+     {
+      "pattern": "(?P<name>Broadway Residences, Unit \\S+) (?P<addr>\\d+ E Broadway Rd), Tempe[^$]{0,60}? (?P<beds>\\d) bed (?P<baths>\\d(?:\\.\\d)?) bath (?P<sqft>[\\d,]+) sqft \\$(?P<price>[\\d,]+) /mo",
+      "label": "{addr} - {name}"
+     }
+    ],
+    "note": "AZ Leasing Co TenantCloud listing; listed unit (price for this unit only)",
+    "empty_label": "AZ Leasing Co TenantCloud page loaded; no unit listed today"
+   },
+   "source_id": "src_03232512",
+   "locked": false,
+   "note": "PENDING Elijah: AZ Leasing Co (owner Broadway 121 LLC, own site broadway121.com) TenantCloud listing 'Broadway Residences, Unit 1BD' at 123 E Broadway Rd; roster address 121 E Broadway Rd (Decco 121, now Broadway 121). Rendered page (TenantCloud is a JS app). Verified live 2026-12-14: 1 unit, 1BR/1BA 650 sf $1,200. The search URL is a map-bounds query; a listing outside the box would be missed."
+  }
+ }
+}

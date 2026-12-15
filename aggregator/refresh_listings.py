@@ -135,6 +135,8 @@ def main():
         prev_by[u["property_objectID"]].append(u)
 
     units, log = [], []
+    fb_added, nopub_stated, qc_lines = [], [], []   # postmortem 2026-12-14 fixes 1, 3, 7 (report sections)
+    import price_fallback as PF
     run_log = []   # FML_Data run_log.txt lines; discrepancy_updater --run-log reads "scraping X [", "FAILED: X:", "wrote N rows for X"
     legacy_records, legacy_flat, legacy_ids = [], [], []
     banned = []
@@ -148,6 +150,26 @@ def main():
         cand = {"backend": p["backend"], "url": p["url"], "params": params}
         key = (p["source_id"], json.dumps(params, sort_keys=True), bool(p.get("locked")))
         raw, status, done_at, took = raw_cache[key]
+        # Fix 1 (postmortem 2026-12-14): range fallback on the LIVE home / floor-plans pages when the pin gave no priced
+        # row. Automatic for unlocked pins only; a locked pin must opt in with params.range_fallback (true, or a list of
+        # extra page URLs), so a locked layout-only pin ("Call for pricing") never grows a price on its own. An unlocked
+        # no_public_pricing pin is only checked: a stated rent is reported (fix 3), its rows are not changed.
+        real = [r for r in raw if not str(r.get("unit_or_floorplan_label") or "").startswith("(")]
+        mode = range_fallback_mode(p, raw, status)
+        eligible = mode == "apply"
+        if mode:
+            try:
+                fr = PF.refresh_fallback(p, raw, cfg)
+            except Exception as e:  # noqa: BLE001
+                fr = []
+                print(f"    range fallback error {p['objectID']}: {str(e)[:80]}", flush=True)
+            if fr and eligible:
+                raw = real + fr
+                fb_added.append(f"- {p['objectID']}: {len(fr)} row(s) " + "; ".join(
+                    f"{r['unit_or_floorplan_label']} ${int(r['base_rent'])}" for r in fr[:4]))
+            elif fr:
+                nopub_stated.append(f"- {p['objectID']}: page states " + "; ".join(
+                    f"{r['unit_or_floorplan_label']} ${int(r['base_rent'])}" for r in fr[:3]) + " -> recheck the label")
         if status == "error: saved_html_banned" and p.get("property_name") not in banned:
             print(f"ERROR saved-html adapter banned for production: {p.get('property_name')} backend={p.get('backend')}", flush=True)
             banned.append(p.get("property_name"))
@@ -164,14 +186,26 @@ def main():
         else:
             raw = [r for r in raw if (r.get("unit_or_floorplan_label") or "").strip() and not str(r.get("unit_or_floorplan_label")).startswith("(")]
             rows = [LA.convert(r, cand, basis, p.get("building_type")) for r in raw]
-        if rows and any(not r.get("layout_image_url") for r in rows):
-            # plan images from the build phase's saved pages (no new crawling, no plan-page follow-ups here)
+        if rows and not params.get("no_page_images") and any(not r.get("layout_image_url") for r in rows):
+            # plan images from the build phase's saved pages (no new crawling, no plan-page follow-ups here).
+            # params.no_page_images (opt-in pin flag, 2026-12-14 third pass): the site has no plan image (checked by eye),
+            # so a photo beside a price card is not attached as a layout (Tempe Palms: a bathroom photo).
             rd = cfg["dir"] / "raw" / p["objectID"]
             htmls = {f.stem: f.read_text(errors="replace") for f in rd.glob("*.html")} if rd.exists() else {}
             mp = rd / "meta.json"
             try:
                 LA.attach_images({"website": p["url"]}, p["objectID"], rows, htmls,
                                  json.loads(mp.read_text()) if mp.exists() else {}, cfg, fetch=False)
+            except Exception:
+                pass
+        # Fix 7 (postmortem 2026-12-14): layout QC on the build's saved pages; report only, rows unchanged
+        rdq = cfg["dir"] / "raw" / p["objectID"]
+        if rdq.exists():
+            try:
+                qh = {k: (rdq / f"{k}.html").read_text(errors="replace") for k in ("floorplans", "floorplans2", "fpdetail", "home")
+                      if (rdq / f"{k}.html").exists()}
+                for fl in PF.layout_qc(rows, qh):
+                    qc_lines.append(f"- {p['objectID']} ({p['backend']}): {fl.split(':', 1)[1].replace('_', ' ')}")
             except Exception:
                 pass
         if not rows:
@@ -259,6 +293,7 @@ def main():
                 stale.append(f"- {p['objectID']}: captured {cap} ({int(age)} days ago)")
     if stale:
         md += ["", f"## Frozen rescues older than 14 days ({len(stale)}): move to a live adapter or re-capture in Chrome", ""] + stale
+    md += report_postmortem_sections(cfg, all_conf, today, fb_added, nopub_stated, qc_lines)
     (out_dir / f"refresh_{today}.md").write_text("\n".join(md))
     with (out_dir / f"run_log_{today}.txt").open("a" if a.patch else "w") as f:   # later lines win in the updater
         f.write("\n".join(run_log) + "\n")
@@ -268,6 +303,84 @@ def main():
               f"outputs written. --strict makes this exit 2.", flush=True)
         if a.strict:
             raise SystemExit(2)
+
+
+def range_fallback_mode(p, raw, status):
+    """Fix 1 at refresh: "apply" (add stated-rent rows), "check" (report only) or None. Locked pins return None unless
+    the pin opts in with params.range_fallback; an unlocked no_public_pricing pin is "check"; a pin whose rows already
+    carry a price, a range_fallback pin and a saved-HTML refusal are None."""
+    params = p.get("params") or {}
+    if p.get("backend") == "range_fallback" or status == "error: saved_html_banned":
+        return None
+    if p.get("locked") and not params.get("range_fallback"):
+        return None
+    real = [r for r in raw if not str(r.get("unit_or_floorplan_label") or "").startswith("(")]
+    if any(LA._n(r.get("base_rent")) or LA._n(r.get("total_price_with_mandatory_fees")) for r in real):
+        return None
+    if p.get("backend") == "no_public_pricing" and not p.get("locked"):
+        return "check"
+    return "apply"
+
+
+def report_postmortem_sections(cfg, all_conf, today, fb_added, nopub_stated, qc_lines):
+    """Report sections added by the 2026-12-14 pricing postmortem (fixes 1, 3, 7, 8). Report only."""
+    import price_fallback as PF
+    from common import is_locator
+    out = []
+    if fb_added:
+        out += ["", f"## Range fallback: stated rent read from the live page ({len(fb_added)}; unlocked pins, or locked with "
+                    "params.range_fallback)", ""] + fb_added
+    t0 = time.mktime(time.strptime(today, "%Y-%m-%d"))
+    ev_ok, ev_old, ev_none = [], [], []
+    for p in all_conf:
+        if p.get("backend") != "no_public_pricing":
+            continue
+        ev = p.get("no_public_pricing_evidence") or {}
+        if ev.get("quote") and not ev.get("portal_links"):
+            try:
+                age = int((t0 - time.mktime(time.strptime(ev["checked_at"][:10], "%Y-%m-%d"))) // 86400)
+            except (KeyError, ValueError):
+                age = 999
+            line = f"- {p['objectID']}: \"{ev['quote'][:120]}\" ({ev.get('url') or '?'}; checked {ev.get('checked_at')}, {age} days)"
+            (ev_old if age > PF_RECHECK_DAYS else ev_ok).append(line)
+        else:
+            why = f"portal link(s) on the site: {', '.join(ev['portal_links'][:2])}" if ev.get("portal_links") else "no quote stored"
+            ev_none.append(f"- {p['objectID']}: unverified ({why})")
+    n = len(ev_ok) + len(ev_old) + len(ev_none)
+    if n or nopub_stated:
+        out += ["", f"## No public pricing: evidence ({n} pins; valid = a quoted 'call for pricing' phrase on the home or "
+                    "floor-plans page and no portal link; `python3 no_pricing_evidence.py <campus> --live --write` rechecks)", ""]
+        out += ev_ok
+        if ev_old:
+            out += ["", f"### Recheck: evidence older than {PF_RECHECK_DAYS} days ({len(ev_old)})", ""] + ev_old
+        if ev_none:
+            out += ["", f"### Unverified ({len(ev_none)}): no stored quote, or a portal link exists", ""] + ev_none
+        if nopub_stated:
+            out += ["", f"### The live page states a rent ({len(nopub_stated)}): the label is probably wrong", ""] + nopub_stated
+    if qc_lines:
+        out += ["", f"## Layout QC ({len(qc_lines)}; report only: give the pin named plan rows, plan_gallery or "
+                    "params.unpriced_label)", ""] + qc_lines
+    loc = []
+    roster = {}
+    rp = cfg["dir"] / "roster_final.json"
+    if rp.exists():
+        from enrich_site import slugify
+        roster = {slugify(b["canonical_name"]): b for b in json.loads(rp.read_text())}
+    for p in all_conf:
+        if not is_locator(p.get("url")):
+            continue
+        b = roster.get(p["objectID"]) or {}
+        mp = cfg["dir"] / "raw" / p["objectID"] / "meta.json"
+        seed = json.loads(mp.read_text()).get("seed") if mp.exists() else None
+        own = [u for u in (b.get("website"), seed) if u and not is_locator(u)]
+        loc.append(f"- {p['objectID']}: {p['url']}" + (f" -- the building has its own site ({own[0]}): locator policy says "
+                                                        "do not use the locator" if own else " -- no own site known (allowed)"))
+    if loc:
+        out += ["", f"## Locator sources ({len(loc)}; allowed only when the building has no site, manager page or portal)", ""] + loc
+    return out
+
+
+PF_RECHECK_DAYS = 30
 
 
 if __name__ == "__main__":

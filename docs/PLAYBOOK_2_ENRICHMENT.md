@@ -373,11 +373,11 @@ reads, and not the site's own domain.
 | Entrata portal in an `<iframe>` | `entrata_pp` | iframe page | FML_scraper Noble 2500 |
 | Only an Apply link to `<x>.prospectportal.com` or `entrata.<site>` | (Chrome, see below) | `https://<host>/Apartments/module/application_authentication/` links to `/<city>/<slug>/`; plans at `<base>student/` or `<base>conventional/` | Slugs are not guessable (`woodlands-apartments-721`). Portal hosts are almost always Cloudflare-protected |
 | `CmsSiteManager/callback.aspx` | `realpage_cms_proxy` | RealPage WS via site proxy | |
-| `sightmap.com/embed/<code>` | `sightmap` | SightMap API (embed page names it) | gzip |
+| `sightmap.com/embed/<code>` | `sightmap` | SightMap API (embed page names it) | gzip. Since 2026-12 `floor_plans[].name` can be an object `{"name","provider_id"}`; the byte-copied extractor writes it into the label raw, and `convert()` strips it back to the name (found on ASU, also hit UT, A&M and UCF) |
 | `app.repli360.com/admin/rrac-website-script/<token>` | `repli360_feed` | `POST app.repli360.com/admin/template-render` with `site_id` from the script | Off the property's domain, so it works when the site blocks headless browsers (Marq Uptown, 2026-11-17). The widget repeats each card under every bedroom tab: dedupe on (name, price, size); the old browser parser double-counted |
-| `knockDoorway.init(...)`, `doorway-api.knockrentals.com/v1/property/<id>` | `knock_doorway` | Knock API | Needs the numeric property id from the network call, not the `community` id in `init()`. Units may carry no price |
+| `knockDoorway.init(...)`, `doorway-api.knockrentals.com/v1/property/<id>` | `knock_doorway` | Knock API | Needs the numeric property id from the network call, not the `community` id in `init()`. `detect()` passes the hex community id: resolve it with `doorway-api.knockrentals.com/v1/property/community/<hex>` → `property.id` (3 UCF sites fixed by hand, 2026-12-14). Units may carry no price |
 | `jd-fp` | `jonah_detail_json` | detail-page JSON | |
-| `ysi.floorplansList` | `rentcafe_inline` | JSON inside the page | Reads the crawler's saved copy first; RentCafe sites 403 plain requests |
+| `ysi.floorplansList` | `rentcafe_inline` | JSON inside the page | Reads the crawler's saved copy first; RentCafe sites 403 plain requests. UCF 2026-12-14: `rentcafe_ysi` returned no_rows on 10 sites where `rentcafe_cards` on `/floorplans` priced all 10 (rows carry `base_rent`): try the cards before calling a RentCafe site unpriced |
 | `a.show-inclusive-fee-button` | `rentcafe_inline` (fee buttons) | button attributes | Gives base, mandatory fees and total separately (FML_scraper Duval Villas) |
 | `id="fp-container-<n>"` or `card-title` + `resource.rentcafe.com` | `rentcafe_inline` (cards) | server-rendered cards | 2026 RentCafe template (Dwell at 1600, 100 Park, Sundance/Sausalito). A card ends at its own "Schedule a Tour"; "Call for details" means no price |
 | `"@type":"Offer"` JSON-LD with `itemOffered` | `jsonld_offers` | schema.org data in the page | Vendor-neutral; found on apts247 sites and all three ResMan sites, so ResMan needed no adapter |
@@ -388,13 +388,59 @@ reads, and not the site's own domain.
 | `(reslife\|housing).<univ>.edu` page | `university_rates` | one rate page for every hall | Section picked by the building's name in a heading; keeps per person vs whole apartment and month vs semester; semester rates are not converted |
 | `themes/landmark-`, `product-tile`, `floor-plan-card`, `fp-option-rates`, G5 … | browser parsers in `dom_extract.js` | rendered page | Headless first, saved Chromium profile second |
 | none of the above | `text_plan_list` | printed lines "name / N bed \| N bath \| N sqft / $X" | Last deterministic step. Wins only with more priced rows. Junk names fall back to "N bed / N bath"; >60 rows means a multi-listing page and is rejected |
-| page states only a range | `advertised_range` | "Starting at $X" | One row, labelled as a range (FML_scraper `fallback_range`) |
+| page states only a range | `advertised_range` / `advertised_from` | "Starting at $X" | Automatic now: `range_fallback` (§4 "After the adapters"), one row per bed type the text names |
 | Manager site with its own layout | `HOST_ADAPTERS`, or `listing_adapters` in the campus config | | |
 | `data-ll-floor-plan-lease-terms` | `villas_wp` (DOM, synced from FML_Data `a953774`) | JSON on `[data-ll-floor-plan-card]`: `base_rent`, `price`, `price_with_fees` | The old `.floor-plan-card` selector returned no rows. The synced parser reads the attribute. An HTTP skim of the same JSON is not auto-selected: it under-counts and would block the DOM parser |
 | `/wp-json/gmh-student/floorplans/categories` | `wp_entrata_json` with that `api_url` | GMH JSON | Torre. The theme path `/wp-json/theme/entrata/v1/floor-plans` is a different feed. `force_not_listed` is honored only when the pin sets it. FML_Data's current Torre pin does not set it |
 | `housing.utexas.edu` path `nueces-rates` / `dobie` / other rate table | `ut_housing_nueces`, `ut_housing_dobie`, `ut_rates_table` | the rate table | `university_rates` is the generic fallback, not a replacement for these |
 | `collegehouses.org` | `collegehouses_rates` | `https://collegehouses.org/rates/` | `params.house` selects the block. One fetch for every house |
 | `product-tile` and a residence `gtm_name` | `yugo` | rendered tiles, one row per room type | Pin `gtm_name`. Not `text_plan_list` |
+| UDR site, inline `"floorPlans":[{Name,bedRooms,...,units:[{marketingName,lowestRent}]}]` | `udr_floorplans` | JSON in the page, plain HTTP 200 | One row per available unit at its lowest lease-term rent (a unit repeats once per term); a plan with no unit keeps one row at `rentMin`. Ashton at Waterford Lakes, Alafaya Woods (UCF, 2026-12-14) |
+| SecureCafe `onlineleasing/.../floorplans.aspx` (own site has no prices) | `rentcafe_fp_detail` (OSU backend) | rendered `FP_Detail_` panes (403 to plain HTTP) | Keeps the low end of "Rent $1,279 - to $2,115". Summerlin at Winter Park |
+| McKinley (`mckinley.com`, Gatsby + TanStack), plans load via `_serverFn/<hash>` | `text_rows` with `fetch: render`, `keep_links` | rendered `/floorplans/all/` cards | The `_serverFn` hash changes with each deploy, so the rendered card is read instead; the pattern anchors on the community's own `/floorplans/` link (cross-sell cards of sister communities are excluded); struck old price skipped, current price kept. Indigo Winter Park |
+| Entrata `.fp-card` with `.fee-transparency-text` ("Starting from $X per month") | `entrata_fp_cards` (OSU backend) | rendered page (403 to plain HTTP) | The Phoenix Orlando, Liv at Winter Park. Advenir at Polos East prints its plans only as home-page cards ("Beds / Baths: 1 / 1 Square footage: 640 rent: $1,363/month"): `text_rows` with `fetch: auto`. Calibre Bend not re-pinned |
+| ResMan applicant portal (`<x>.myresman.com/Portal/Applicants/Availability`), rent printed without `$` | `resman_portal` | server-rendered panels, plain HTTP 200 | `div.unit-type` plans + `div.unit.available-unit` units (`data-total-rent-value` per lease term); one row per unit at its lowest term rent. `data-unit-type` doubles "Ft Ft"; normalised. The Vista at Winter Park |
+| AIR Communities `residences.html` cards "Design 1A / Starting at $1,612 / 698 Sq. Ft." | `text_rows` + `jsonld_merge` | page text + JSON-LD `FloorPlan` | Beds/baths joined from the JSON-LD by plan name (`jsonld_floorplans` alone gave 6 unpriced plans). The Blake |
+| Asset Living Webflow template (`/floor-plan-cards/<plan>`): list cards "Rates as low as: $X", or prices only on each plan's page ("Standard: Call for Pricing  Upgrade: $769") | `text_rows` (list page, or `params.urls` = every plan page) | page text | Per bed. One row per tier (Standard / Upgrade / Plus); "Call for Pricing" and "SOLD OUT" kept unpriced. Arden Villas (UCF), The Cleo Tempe (ASU; the Mark-Taylor Union CRM feed had 2 unpriced plans) |
+| University rate page of plain tables with a Community column (`housing.ucf.edu/rates/`) | `rates_table_rows` (`community`, `period_col`) | one rate page | One row per room type, per person **per semester** (`price_basis: per_semester`), not converted; other periods in `availability`. NorthView (UCF) |
+| Zendoor manager page (`zendoor.com/our-properties/<slug>`): "2BR BEDROOm 1BA BATHROOM 726 - 726 SQUARE FEET ... Rent Range $1395 - $1650" | `text_rows` | page text, plain HTTP | One `advertised_range` row per stated bed type, not a unit. The availability widget is usually empty. Echo Tempe, Moda Tempe, The Modern Near ASU |
+| Duda + AppFolio site whose home page says "Terms Rent $925 - $1125" while the AppFolio feed is empty | `text_rows` with `prefer: duda_appfolio_feed` | home page text | The feed's priced units win when it has any; otherwise one `advertised_range` row. Stadium View (real address 858 Kinnear Rd), Kenny Road (OSU) |
+| Prices only in a brochure PDF with no text layer | `text_rows` with `fetch: pdf_ocr` (`pdftoppm` + `tesseract`, Homebrew) and `fallback` | OCR of the PDF page | `pdf_first_page`/`pdf_last_page` limit the pages. The fallback reads the home page's "RENT RANGE" if OCR is unavailable. Colony Club (OSU) |
+| Small sites stating a range or "from" figure in prose: "Rentals can range from around $1,800 per month to $2,500", "Studios as low as $899", "rates of $849.00 per room", "starting at $665.00/month", a WordPress table "BEDROOM / BATH / ... / monthly payments" | `text_rows` (`price_basis` `advertised_range` / `advertised_from` / `base`; `fetch: auto` for a 403 home page) | page text | 525 Town Lake, Grandes Cortes, Tempe Terrace (ASU); Boardwalk (UCF, per room); Riverview Plaza (OSU) |
+| Local apartment locator page (`407apartments.com/<property>`), plan cards "4BD / 4BA 1,498 Sq. Ft. $799/rm" | `text_rows` | page text | Last fallback only (Elijah, 2026-12-15): `common.is_locator()`; allowed only when the building has no site, manager page or portal of its own; pin gets `source_type: "locator"` and a note. Riverwind (UCF) has its own site (riverwindapts.net), so its locator pin is listed for replacement |
+| Sierra Interactive IDX saved search of a local brokerage (`kennethjamesrealty.com/<building>-for-rent/`), `div.si-listing` cards | `sierra_idx_listings` (`address_match`) | server-rendered cards, plain HTTP | One `listed_unit` row per MLS unit; cards labelled "Sold on ..." / "Leased" skipped; none -> `(no active listings)`. Hayden Square, North Shore (ASU) |
+| Weichert neighborhood for-rent page, `section.listingSummaryDisplay[data-listing]` JSON | `weichert_listings` (`address_match`) | JSON attribute per card | One `listed_unit` row per unit. The Commons On Lemon (ASU) |
+| One realtor MLS page per unit (`floridahomegrouprealty.com/en/mls-properties/property/<slug>/` "Listed price: $1,295/mo. MLS status: active."; `houseswithhart.net` IDX "$2,650/month ... Overview Active") | `realtor_unit_pages` (`urls: [{url, label}]`) | the unit page | Page gone (404/410/500) or status not active -> skipped; none left -> `(no active listings)`. New units are added to `urls` by hand. Waterford Landing, Windmill Point, Royal Vista (UCF) |
+| Kohr Royer Griffith community page (`krgre.com/community-details/?propid=<n>`), one card per available unit | `krg_units` | server-rendered cards | Beds from the card's `var beds` field, not its title (title "1 Bedroom" vs field and unit page "2 bedroom"). Sonnenblick (OSU; units at 722-738 Thurber Dr W, roster 730) |
+| **Local realtor / manager feeds** (realtor pass, ASU + OSU, 2026-12-14; all `listed_unit`, one row per unit, none -> `(no active listings)`) | | | |
+| Kenneth James Realty Tempe condos-for-rent feed (`kennethjamesrealty.com/tempe-condos-for-rent/?pg=N`, ~17 pages, sale and rent cards mixed, many buildings) | `sierra_idx_feed` (`address_match`, `max_rent`) | the same `div.si-listing` cards as `sierra_idx_listings`, every page | `sierra_idx_listings` reads one page and takes `data-price` as rent (sale cards would pass): the feed backend scans all pages **once per process** (cached 1 h, locked, shared by every building on that url) and keeps only "$X / month" cards whose street matches. A page failing twice raises (failure, not "no listings"). `max_rent` drops furnished short-stay cards (Vale #2008 "$5,500 / month" = Jan-Apr seasonal rate). Greenhouse, Worthington Place, Chesapeake, Rialto, Hermosa, The Vale |
+| Manager AppFolio listings page (`gerson.appfolio.com/listings`), many small buildings on one street | `appfolio_units` (`address_match`) | `div.listing-item` cards (RENT, Square Feet, Bed / Bath, Available, address) | `appfolio_smart`'s street +-80 rule would pull neighbours; this one matches the exact street address and labels the unit ("1117 E 8th St #B2005"). Card title kept as concession when it names one ("1st FULL MONTH RENT FREE"). Tempe Horizons, Hermosa Place |
+| Propertyware listing widget (`div#pw-listing-widget` data-customer-id / website-id / widget-id; Nexus Property Management Tempe vacancies) | `propertyware_listings` (`address_match`) | `POST connect.propertyware.com/auth/apikey` (key = data-customer-id) -> bearer -> `/api/marketing/listings?website_id&widget_id` JSON | Ids re-read from the page each run. `target_rent`, beds, baths, `total_area`, `available_date`. The Vale (Unit 3014), Hayden Crossing (1923/1925 E Hayden Ln, marketed as "Hayden Terrace") |
+| 7rent.com (Wix) community page linking one page per unit (`7rent.com/90-e-8th-ave-<n>`) | `sevenrent_units` (`unit_link` regex) | each unit page: "$1,845 per month ... Status: Leased Available: August 1, 2027" | Wix splits digits ("$1,84 5"): re-joined. Leased units are kept as `listed_unit` rows with status and next available date in `availability`. Park Place Weinland Park (real address 90 E 8th Ave) |
+| One building, several of the above (condo owners listing through different firms) | `combined_listings` (`sources: [{backend, url, params}]`) | each source | Concatenated, deduped by normalized street + unit, first source wins; each source's placeholder dropped; all sources failing raises. Hermosa (Gerson + KJ), The Vale (KJ + Nexus) |
+| Camden Living community (`camdenliving.com/apartments/<city-st>/<community>/available-apartments`, Next.js) | `camden_next` | `__NEXT_DATA__` `pageProps.data.availableApartments` | One row per available plan, base (lowest unit) + total with mandatory fees, plan image. The community page's `suggestedFloorPlans` holds only 10 plans and text reads got 4. Camden Tempe (13 plans) |
+| RealPage Online Leasing (`oll-leasing.<pmc>.com/oll/?siteId=N#!/oll/search-floorplan`; the property site may be a DataDome CAPTCHA) | `realpage_oll` | `dom_realpage_oll.js` in the shared scrape Chrome: waits up to 90 s for the Angular cards, then name / `N Beds \| N Baths \| sqft` / `$X*` or `$X - $Y*` / `(N) Available` or `Check Availability` / background-image plan (`capi.myleasestar.com/v2/dimg/<id>/320x320`, swap to 1000x1000) | render.js's 3.5 s wait sees only "Loading...": the app is slow, not blocked. The shared Chrome passes the DataDome interstitial on its own (never solve a CAPTCHA). Prices are for the default move-in date. The Deco (OSU, Loft Living, 11 plans, link from Elijah) |
+| Razz leasing site (`<community>.myrazz.site/models`; Meteor app, units arrive over sockjs after load, plain HTTP is an empty shell) | `text_rows` with `fetch: render` (one per building, `combined_listings` for a two-building community) | rendered text: `<N> Beds \| <N> Baths Unit <n> - ... Rent $X ... Sq. Ft. <n>` per plan card | Each plan card shows only the cheapest open unit plus "N Other Available Units" behind a click: the rows are one unit per plan, said in the note. The Flats at Avalon Park (UCF, Town Center 1 + 2, 2026-12-15) |
+| TenantCloud manager listings (`apply.tenantcloud.com/find?Bounds=...`, a map box) | `text_rows` with `fetch: render` | rendered cards `<Name>, Unit <x> <address> ... <n> bed <n> bath <sqft> sqft $X /mo` | A listing outside the map box is missed: keep the box tight around the building and match the street address in the pattern. Broadway 121 (ASU, AZ Leasing Co) |
+| AppFolio website of a manager (`acoraam.com/<property>`, client-side listings) | `appfolio_smart` with `street: [1617, "apache"]` | portal `acora.appfolio.com/listings` markers | Street-number match; labels lose the unit number (existing adapter). Apache Lofts (ASU) |
+| ZRS / Yardi CMS (`sxxweb8cdn` `zrs2019` template), `article[data-fp][data-name][data-min-price]` cards | `zrs_fp_cards` | server-rendered cards, plain HTTP 200 | `/floorplans/` shows one bedroom tab: every `/floorplans/<n>bedroom/` tab is read, cards deduped on `data-fp`. Base = `data-base-unit-price`/`data-base-price`; total = base + `data-fee-total` (or `-property` + `-floorplan`): one template version puts the base in `data-min-price`, the other the total. `data-max-price` is not a range top. "Call For Pricing" kept unpriced. Villa Valencia (UCF) |
+| Plan images but no rents anywhere on the site (tabs, galleries, cards; "Call for pricing") | `plan_gallery` (`aggregator/layout_only.py`, opt-in by pin) | the plan `<img>`: file name or alt names the plan; beds/baths/sqft from the text after the image, the plan-name line, the tab heading (`#2BED2BATH`), the alt, or the file name | One row per named plan with `layout_image_url`, price null, `price_label` "Call for pricing" (or the site's words via `params.price_label`). Params pick the images (`img_regex` / `url_regex` / `alt_regex`, `exclude_regex`) and the name source (`name_from`: regex group, `text_after`, `text_before`, `beds`); `full_size: "link"` for TheGem galleries; `render: true` for script-drawn cards (apts247, RentCafe 403). Wilson Place, StateHouse, University Pointe family, Golden Oaks, River Park (2026-12-14, `data/<campus>/layout_only_survey.json`). An existing backend that already names unpriced plans keeps its backend and gets `params.unpriced_label` |
+| **Third pass** (ASU / UCF / OSU, 2026-12-14; manager pages and the property's own files) | | | |
+| MRI ProspectConnect availability search (`<pmc>.mriprospectconnect.com/Search/Index/<community>`); the page itself is an empty form ("Start your search above") | `mri_prospectconnect` | `POST /Search/Search` with the form's `__RequestVerificationToken` + cookie, `Bedroom` "" = any: server-rendered `div.pc-card` per unit type, button `data-rent-range` (monthly; the weekly span is ignored), `data-available-date`, `data-term`, plan image `a[data-src]` (`mricdncus01.azureedge.net`, spaces URL-encoded) | One row per unit type: range -> `advertised_range`, one figure -> `base`. A "Join Waitlist" button keeps the rent (the manager's offer) and says "waitlist only" in `availability`. `params.sqft_by_beds` for sqft printed only in the plan image. Plain HTTP. Roosevelt Park (ASU, Clerel; a page read without the POST looked unpriced) |
+| Rents only in an application / brochure PDF **with a text layer**, linked from the home page | `text_rows` with `pdf_link` + `fetch: pdf_text` | the PDF the site links to (`pdftotext -layout`, OCR only if there is no text layer) | `pdf_link` is a regex on the link text or file name: the link is followed each run, so a renamed file is picked up; no matching link raises (failure stub, not "no listings"). Text is whitespace-collapsed like the HTML modes. Undated PDF: say so in the note. University Apartments (UCF, "Application Package (PDF)", "(Starting from) $1,549 for standard") |
+| Plans only as one PDF per plan linked from a manager page (`jskilken.com/properties/<x>/` "FLOORPLANS One Bedroom" -> `Neil-A.pdf`), no image file online | `pdf_plan_links` (`aggregator/layout_only.py`) | each PDF: page 1 rendered (`pdftoppm` 110 dpi) and OCR'd upright, then turned 270 / 90 degrees (sheets printed sideways) | One row per PDF ("Plan A"), beds/baths/sqft from the OCR, then the link text, then `params.plan_facts`; `layout_image_url` blank and the PDF URL in `availability` (§4x D5 render + upload is a person's step). "Call for pricing". Royal Neil, Park Royal (OSU) |
+| Price-card sites whose only images are photos (Wix "Price$ 1650" cards) | pin flag `params.no_page_images` (read by `refresh_listings.py`) | | The refresh's saved-page image post-pass (`attach_images`, no gate in the weekly run) attached a bathroom photo beside the Tempe Palms "Two Bedroom" card as a layout. Set the flag when the site has no plan image (checked by eye). Tempe Palms, Del Toro (ASU), University Apartments (UCF) |
+
+**Layouts seen, no adapter yet** (queued in `docs/QUEUED_AFTER_RUNS.md`; move a row into the catalog above when its
+adapter is built). Found on the UCF build, 2026-12-14; evidence per building in `data/ucf/stage2_adapter_missing.json`.
+
+| Marker / where it shows | Where the data really is | How to read it | Seen on |
+|---|---|---|---|
+| Entrata page with `li.fp-group-item` and `.fp-col.rent .fee-transparency-text` ("Starting from $X/month") | Entrata page (Cloudflare; a headed retry passes) | `entrata_pp` knows only `.fp-card` / `.fp-table-wrapper`; Phoenix and Liv now run on `entrata_fp_cards`, Advenir on `text_rows` (catalog above); try `entrata_fp_cards` first | Calibre Bend |
+| G5 GraphQL with `rate` / `total_rent` / `startingRate` | G5 feed | `g5_sniff` reads only `priceType == 'min_rent'`; add the new fields (6 UCF sites run on a partial 3-card render) | 6 UCF G5 sites |
+| `ion_wp` single-rate rows | page | reads the 4BR rows only; read every bedroom tab | Lark |
+| `wp_entrata_json` with term-rent format | WordPress JSON | new rent field format; the portal works meanwhile | Current |
+| Rates only in the property's own PDF | PDF | DONE 2026-12-14 (third pass): `text_rows` with `pdf_link` + `fetch: pdf_text`, catalog above | University Apartments (UCF) |
 
 **Locked pins.** `listing_config.json` rows with `"locked": true` are the FML_Data source (backend, url, params, source_type, source_id). `write_listing_config` merges: detection adds unlocked buildings and does not replace a locked source. New buildings that discovery never ranked use status `ADD` in `resolutions.json` or `added_buildings.json`. `include_pinned.py` unions them into the enrich slice.
 
@@ -405,6 +451,7 @@ reads, and not the site's own domain.
 | `clean_labels` | Icon. Merge overlapping Entrata cards and keep the copy that has the image |
 | `no_public_pricing` / a label starting with `(` and `price_status=not_publicly_listed` | Keep the placeholder and `params.reason`. Do not drop it |
 | `force_not_listed` | Inside `wp_entrata_json`. Clears rents only when the pin sets the flag |
+| `unpriced_label` | Opt-in (2026-12-14). Rows with no base or total rent get the pin's words as `price_label` ("Call for pricing"); `convert()` keeps a row's own `price_label` when it has no price. Placeholder labels `(...)` are left alone |
 | failure stub | No rows or a bad status becomes `(extraction failed)` with the status in `availability` |
 
 **Rescue modes** (`aggregator/rescue_prices.py`), on a hand-saved file. Nobody solves a challenge.
@@ -424,6 +471,18 @@ reads, and not the site's own domain.
 
 **Price basis.** `convert()` treats a total-only row (base blank, total present) as priced, so an Entrata "Total Monthly" card is not marked unlisted.
 
+`price_basis` values written by the second-pass backends (2026-12-14), so a price says what it is: `base` (the plan's or
+unit's own rent, as every other adapter), `advertised_range` (a stated range for a bed type or the property; `price_max`
+comes from "advertised range $lo-$hi" in `availability`), `advertised_from` (a "from / starting at / as low as" figure for a
+bed type or the property), `listed_unit` (one unit listed by a realtor or manager, the price is for that unit only) and
+`per_semester` (university rate per person per semester, not converted; `price_min` holds the semester amount, so a
+consumer that shows monthly rent must check `price_basis`). Per bed vs per unit stays in `rent_basis`: the notes say
+"per bed" / "per room" where the building type alone would not.
+
+**Pages whose units come and go** (realtor IDX pages, single-unit MLS pages, a manager's unit cards): when the page
+loads but lists no unit of the building, the backend returns one `(no active listings)` row (`price_status
+not_publicly_listed`, kept like the other `(`-placeholders) instead of the `(extraction failed)` stub.
+
 **When nothing matches: open the site once in the user's Chrome (Claude in Chrome).** This is
 a build step, not a weekly one, and it is how five of the adapters above were found.
 
@@ -440,7 +499,11 @@ a build step, not a weekly one, and it is how five of the adapters above were fo
    a snapshot and is re-collected when the refresh report shows it failing.
 4. Record what was found in `resolutions.json` (`floorplans_url`, `listing_note`), so the next
    build goes straight to it.
-5. Tool limits: tool output stops at about 1,000 characters and blocks query strings, so return
+5. Every Playwright route (`render.js`, `fingerprint.js`, `dom_*.js`) runs in one long-lived plain Chrome
+   (`aggregator/shared_browser.js`, CDP 127.0.0.1:9335, profile `~/.fml_scrape_profile`), so cookies and Cloudflare
+   clearances persist between sites and runs. Don't start a separate Chromium to test a layout; don't clear that
+   profile. Before calling a site blocked, retry it once there (2026-12-14).
+6. Tool limits: tool output stops at about 1,000 characters and blocks query strings, so return
    hosts and paths, not full URLs. Wait about 4 s after a navigation before running script
    (portals redirect across domains). A user-solved CAPTCHA does not carry over to headless
    runs: Cloudflare ties clearance to the browser fingerprint.
@@ -451,7 +514,19 @@ site publishes none; The Jane 0 priced vs 6. Keep it for case-by-case use only (
 
 **Sites that publish no prices** (stay unpriced, not a parser gap): RealPage-managed
 "liveat<name>collegestation.com" WordPress sites (plans plus "contact us about availability"),
-Cambridge Hall, Lory of Bryan, Arena Group rooms (`$0`), pre-leasing buildings (The Penny).
+Cambridge Hall, Lory of Bryan, Arena Group rooms (`$0`), pre-leasing buildings (The Penny). UCF (2026-12-14): Riverwind, River Park, The Park,
+Golden Oaks and The Flats at Avalon Park show no rents.
+Their layouts are still captured: when the site shows plan images, `plan_gallery` (or the existing backend with
+`params.unpriced_label`) emits one row per named plan with its image and `price_label` "Call for pricing" (or the site's
+own words), price null. Only a site with no layouts at all (blank portal, contact form, PDF-only plans) keeps the
+`no_public_pricing` pin; the reason is in `data/<campus>/layout_only_survey.json` (2026-12-14: 24 of 48 ASU/UCF/OSU
+buildings captured).
+
+**Before calling a building unpriced, run the NEW_CAMPUS_RUNBOOK Stage 2b passes** (second pass, local realtor pass,
+manager-first pass). On ASU/UCF/OSU they took priced buildings from 378 to 430 and layout-only buildings from
+10 to 28; 16 more turned out not to be rentals, and 30 are held with a reason. Most finds were one click away from the property site (an Apply or Floor Plans link to a
+SightMap, RealPage OLL, Razz or MRI page), a small local manager's own listings, or a local brokerage's IDX feed.
+See `docs/POSTMORTEM_PRICING_2026-12-14.md` for why each was missed.
 
 Checks that run on every building (`coverage_flags` in `listings.json`, listed in the QC report
 under "Listings likely undercounted"):
@@ -481,6 +556,46 @@ Platform quirks worth knowing (CONFIRMED, UT build notes): SightMap responses ar
 RealPage image URLs contain a `%s` size token; Jonah floor-plan cards never hydrate in
 headless, use the detail JSON; ASP.NET sites wrap the page in one `<form>`; Yugo cards are
 `div.amenities-desc` with no list items.
+
+### 4r. After the adapters: hop, range fallback, evidence, QC (`aggregator/price_fallback.py`, 2026-12-15)
+
+`listing_adapters.extract()` runs `post_fallbacks()` after every adapter and the rescue step, for every building whose
+best result still has no price (`LA.VERSION` 11). Build and enrich only: the winner is frozen in `listing_config.json` and
+the refresh reads that pin.
+
+1. **Hop (one link).** `hop_targets()` reads the saved home / floor-plans pages for `<a>` and `<iframe>` links whose text
+   or path says Apply, Availability, See units, Floor plans, Pricing or brochure PDF, and links to portal hosts
+   (securecafe, rentcafe, myresman, entrata, prospectportal, appfolio, sightmap, oll-leasing / loftliving, myrazz.site,
+   mriprospectconnect, tenantcloud, propertyware, knock, rentmanager, buildium). Known portal links go straight to their
+   backend (`rentcafe_fp_detail`, `resman_portal`, `mri_prospectconnect`, `realpage_oll`, Razz `text_rows`,
+   `appfolio_smart`, `buildium_search`, Entrata `/<city>/<slug>/conventional/` -> `entrata_fp_cards`); other pages run
+   through the same `detect()`; PDFs go through `pdf_text` (OCR fallback). At most 6 hop pages, never `is_ils`, never a
+   locator. An Entrata path on another property's host (template leftovers) is skipped. Never an application, sign-in,
+   contact, tour or resident page (`FORM_URL`), and a fetched page that is a password / email form with no $ is dropped.
+   Floor-plan / availability / pricing paths first (prospectportal `property_info`, securecafe `floorplans.aspx`); an
+   "Apply" link only when its URL is one of those.
+2. **Range fallback.** Still no price: `scan_text()` reads the saved pages plus the hop pages for a stated rent ("starting
+   at", "from", "as low as", "rates of", "/mo", "per room", a bed type next to a figure) and writes `advertised_range` /
+   `advertised_from` rows, one per bed type when the text names them, with the quote in `availability`. Guards: deposit,
+   fees, application, pet, parking, "save $X", "up to $X off", specials, sale prices, first-person / review text,
+   cross-sell carousels ("other communities", slider text), a lease year older than last year, figures under $300 or
+   over $6,000, a range whose top is more than 3x its bottom, and any page with 3+ street addresses (a manager's or
+   realtor's list). The pin is `backend: range_fallback` (`params.urls`, `params.base` = the unpriced adapter, which
+   wins again once it prices).
+3. **Evidence for `no_public_pricing`.** Valid only with a quoted phrase ("call for pricing", "contact us for rates")
+   on the home or floor-plans page **and** no portal link. Stored as `no_public_pricing_evidence: {quote, url,
+   checked_at}`. `python3 aggregator/no_pricing_evidence.py <campus> [--live] [--write]` rechecks the pins (writes
+   evidence only on valid ones). On 2026-12-15 none of the 24 `no_public_pricing` pins had a valid quote: most had a
+   portal link or a stated rent.
+4. **Refresh.** `refresh_listings.range_fallback_mode()`: an unlocked pin with no priced row gets the range rows from
+   its live pages; an unlocked `no_public_pricing` pin is report-only; a **locked pin never does** unless it opts in with
+   `params.range_fallback: true` (locked = checked by hand; "Call for pricing" layout pins must not grow prices).
+5. **Layout QC (report only).** `layout_qc()` flags "page shows N plan images but rows have no plan names" and "named
+   plans on the page, 0 rows" in `coverage_flags` and the refresh report. Fix with named rows, `plan_gallery` or
+   `params.unpriced_label`.
+6. **Own domain first** (`enrich_site.pick_seed`). When the seed is a corporate or manager page and the roster has a
+   URL whose host carries the building's name (thecleotempe.com vs mark-taylor.com), crawl that. A locked `website_url`
+   stays. A locator seed goes last when any other URL exists.
 
 <!-- VERBAL NUANCE: -->
 
@@ -623,6 +738,23 @@ In order. Do not stop at the first page that has an image.
    directory) as a photo source. A building with no site and no realtor page is recorded with
    a reason (`no_site_found`, 5e) and left without photos.
 
+**Reaching the pages, in order (stop at the first that yields the building's photos):**
+
+1. The pages the build saved (`building_photos.py`, automatic).
+2. The live gallery and home pages over plain HTTP with `common.UA` (automatic when 3 or more saved images are dead).
+   A site that resets or 403s here: check the user-agent first (GROKBOT_HANDBOOK, SiteGround 2026-12-13).
+3. Headless Playwright for galleries drawn by script: `webtext.fetch_html(url, dir, render="always")`.
+4. **Last fallback: Claude in Chrome.** Only for a site every headless route still blocks (Cloudflare "just a moment",
+   Entrata / RentCafe portals in the 11-16 pass). Open the gallery page in a new tab, run
+   `reference/photo_pass/browser_collect_images.js` (scrolls, reads lazy images, CSS backgrounds, script JSON and up
+   to 5 of the site's own gallery links), and hand the result back through `recv_window_name.py` (`window.name` ->
+   `http://127.0.0.1:8777/recv`). **Chrome only collects image URLs.** The image hosts are not behind the bot check
+   (2026-12-13: Entrata `medialibrarycfo`, RentCafe `resource.rentcafe.com`, americancampus.com, apts247 and Webflow
+   all served a plain script, even with a bot user-agent), so `dl.py` / `filt.py` / `sheet.py` download and check them,
+   the picks go into `photos.json` by hand, and the publisher writes the URLs. Never download files through Chrome,
+   never solve a CAPTCHA, never read a listing site. Several buildings can be split across tabs, one JSON per building.
+5. Still nothing: record `site_blocked` (or another 5e reason).
+
 ### 5c. Filters before the visual check
 
 - Minimum 500 px wide and 300 px tall. Small condo and owners' association sites top out
@@ -674,7 +806,7 @@ A first pass must be clean before it is big. Every building gets `publish_status
 | Status | When | Effect |
 |---|---|---|
 | `publish` | Identity verified: a street address, plus an accepted website (2a) or two independent listing sources that agree on name and address | Shown |
-| `hold` | Real, but not ready: not yet built or open, or identity verified but nothing else found | Kept in the data, not shown |
+| `hold` | Real, but not ready: not yet built or open, or identity verified but nothing else found (no rent and no layouts after the NEW_CAMPUS_RUNBOOK Stage 2b passes) | Kept in the data and refreshed, not shown. Set as `publish_hold` (reason) in `resolutions.json`; `build_json` writes it, the RMR publisher skips it |
 | `drop` | Not a building for this product, or cannot be verified | Removed from the output, kept in a rejects file with the reason |
 
 Drop reasons: `no_address_no_source` (a name with nothing behind it after the full ladder),

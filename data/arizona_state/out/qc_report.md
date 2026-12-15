@@ -1,0 +1,298 @@
+# Arizona State University - QC report (2026-12-15)
+
+- buildings: **210**  by type: {'student_housing': 6, 'apartment': 170, 'condo': 33, 'dorm': 1}
+- by area: {'Apache Boulevard': 75, 'Downtown Tempe': 30, 'Tempe Town Lake': 8, 'Apache Station East': 38, 'campus_core': 6, 'University Drive East': 1, 'Maple-Ash': 19, None: 4, 'South Tempe': 14, 'North Tempe': 6, 'Broadway': 9}
+- coord methods: {'nad_address+footprint_centroid': 191, 'places_pin+footprint_centroid': 12, 'pin_unverified': 5, 'resolution_pin': 2}
+- with amenities: 145  (median 16)
+- price status: {'listed': 114, 'not_publicly_listed': 96}  unit rows: 2555
+- with aliases: 54
+- held back from publishing (publish_hold): 25
+
+## Coordinates needing a manual right-click check
+
+- Canvas Tempe (1028 E Orange St., Tempe, AZ 85281,) - nad_address+footprint_centroid
+- Union Tempe (712 S. Forest Avenue, Tempe, AZ 85281) - nad_address+footprint_centroid
+- Paseo on University (1255 E University Dr, Tempe, AZ 85281) - nad_address+footprint_centroid
+- Nexa (1221 E Apache Blvd, Tempe, AZ 85281,) - nad_address+footprint_centroid
+- Vertex Apartments (1050 S Terrace Road, Tempe, AZ 85281) - nad_address+footprint_centroid
+- Vela at Tempe Town Lake (555 North College Avenue, Tempe, AZ 85288) - nad_address+footprint_centroid
+- Gateway at Tempe (1655 E University Dr, Tempe, AZ 85288) - nad_address+footprint_centroid
+- Alight Tempe (1900 E Apache Blvd, Tempe, AZ 85281,) - nad_address+footprint_centroid
+- Emerson Mill Avenue (101 W 5th St, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Westmount at Downtown Tempe Apartments (615 S Hardy Dr, Tempe, AZ 85281) - nad_address+footprint_centroid
+- Redpoint Tempe (708 S Lindon Ln, Tempe, AZ 85281,) - nad_address+footprint_centroid
+- Lakeside Drive Apartments (500 W 1st St, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Ten01 (1001 E Playa Del Norte Dr, Tempe, AZ 85288, USA) - nad_address+footprint_centroid
+- The Alyssa (98 S River Dr, Tempe, AZ 85288, USA) - nad_address+footprint_centroid
+- Greenhouse Apartments (950 S Terrace Rd, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Skywater at Tempe Town Lake (601 W Rio Salado Pkwy, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Emerson Square Apartments (1701 E 8th St, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Modera Rio Salado (835 W Rio Salado Pkwy, Tempe, AZ 85281,) - pin_unverified
+- San Marbeya (1720 E Broadway Rd, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- Blue Eastline (2058 E Apache Blvd, Tempe, AZ 85281,) - nad_address+footprint_centroid
+- Smith & Rio (1979 E Rio Salado Pkwy, Tempe, AZ 85288, USA) - nad_address+footprint_centroid
+- Parkside Apartments (825 S River Dr, Tempe, AZ 85281,) - nad_address+footprint_centroid
+- Onnix (1500 E Broadway Rd, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- Culdesac Tempe Apartments & Retail (2025 E Apache Blvd, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Scottsdale Gateway (2100 N Scottsdale Rd, Tempe, AZ 85288, USA) - nad_address+footprint_centroid
+- Valor on Eighth (1001 E 8th St, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Hayden Square Condos (154 W 5th St, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Aura Watermark (420 N Scottsdale Rd, Tempe, AZ 85288, USA) - nad_address+footprint_centroid
+- Volta on Broadway (1221 E Broadway Rd, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- Studio 710 Apartments (710 S Hardy Dr, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Skye at McClintock Station (1831 E Apache Blvd, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Sentry Tempe Apartments (3730 S Mill Ave, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- Broadstone Tempe Station (2323 E Apache Blvd, Tempe, AZ 85288, USA) - nad_address+footprint_centroid
+- Harper (4690 S Lakeshore Dr, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- Suncadia Apartments (505 W Baseline Rd, Tempe, AZ 85283, USA) - nad_address+footprint_centroid
+- Ascent on Spence (1249 E Spence Ave, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Salado Springs Apartments (242 S Beck Ave, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Solaire on Scottsdale (801 E McKellips Rd, Tempe, AZ 85288, USA) - nad_address+footprint_centroid
+- Tempe Villa Apartments (3425 S Priest Dr, Tempe, AZ 85282, USA) - pin_unverified
+- Station 21 (2121 W Main St, Mesa, AZ 85202, USA) - nad_address+footprint_centroid
+- San Jose Manor (1112 South San Jose, Mesa, AZ 85202,) - pin_unverified
+- George Ann (1122 E Lemon St, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Shorehaven (1306 Vista Del Lago Dr, Tempe, AZ 85281, USA) - pin_unverified
+- The Vale Condos (1111 W University Dr #1016, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Luna Bear 1133 West Fifth (1133 W 5th St, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Vue Nineteen 01 (1901 E Apache Blvd, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Tempe Vista (2045 E Broadway Rd, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- TwentyOne41 Apartments (2141 E University Dr, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Aqua Apartments (1532 S Price Rd, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Galleria Palms Apartments (1600 La Jolla Dr, Tempe, AZ 85282, USA) - pin_unverified
+- Sofia Apartments (208 E Baseline Rd, Tempe, AZ 85283, USA) - nad_address+footprint_centroid
+- The Remy (2354 W University Dr, Mesa, AZ 85201, USA) - nad_address+footprint_centroid
+- Northbend Apartments (906 N Miller Rd, Tempe, AZ 85288, USA) - nad_address+footprint_centroid
+- Lyndon Lane Apartments (1548 W University Dr, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Villatree Apartments (1750 S Price Rd, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- The MadEry Apartments (1865 E Broadway Rd, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- Tempe Park Place Apartments (4540 S Rural Rd, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- Mercury on Mill Apartments (5101 S Mill Ave, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- Pala Mesa (2433 W Main St, Mesa, AZ 85201, USA) - nad_address+footprint_centroid
+- IMT Riverview (711 N Evergreen Rd, Mesa, AZ 85201, USA) - nad_address+footprint_centroid
+- The Morrison Apartments (2343 W Main St, Mesa, AZ 85201, USA) - nad_address+footprint_centroid
+- Central on Broadway (2145 W Broadway Rd, Mesa, AZ 85202, USA) - nad_address+footprint_centroid
+- Rialto Apartments (1125 E Broadway Rd, Tempe, AZ 85282, USA) - nad_address+footprint_centroid
+- Worthington Place (616 S Hardy Dr, Tempe, AZ 85281, USA) - nad_address+footprint_centroid
+- Parque Villa Apartments (36 E El Parque Dr, Scottsdale, AZ 85257, USA) - nad_address+footprint_centroid
+- Riviera Palms (914 E Lemon St, Tempe, AZ 85281) - resolution_pin
+- Yugo Tempe Terrace (1111 E Apache Blvd, Tempe, AZ 85281) - resolution_pin
+
+## Listings likely undercounted (feed platform with no adapter rows, or page shows more prices than rows)
+
+listing source per building: {'none': 69, 'text_plan_list': 29, 'sightmap': 28, 'rentcafe_cards': 14, 'appfolio_smart': 14, 'jsonld_floorplans': 13, 'rentcafe_inline': 11, 'entrata_pp': 9, 'jsonld_offers': 4, 'ion_wp': 3, 'repli360_feed': 3, 'g5_sniff': 3, 'wp_entrata_json': 2, 'realpage_cms_proxy': 2, 'lv_fp_ajax': 1, 'fp_units_modal_v2': 1, 'cg_synergy': 1, 'inventory_models': 1, 'swifty_fp_ajax': 1, 'duda_appfolio_feed': 1}
+
+- Canvas Tempe - 28 rows via text_plan_list - plan_images_missing:4/28 - tried: jsonld_floorplans=30, entrata_pp=0, text_plan_list=28
+- The Carmin - 8 rows via entrata_pp - adapter_rows_unpriced_but_page_shows_prices - tried: entrata_pp=8, text_plan_list=0
+- Paseo on University - 4 rows via rentcafe_cards - page_shows_13_distinct_prices_vs_4_rows - tried: knock_doorway=0, rentcafe_cards=4, rentcafe_inline=4, jsonld_floorplans=4
+- Flare - 25 rows via text_plan_list - plan_images_check_by_eye:25 - tried: jsonld_floorplans=16, villas_wp=0, entrata_pp=0, realpage_sniff=0, text_plan_list=25
+- West 6th - 19 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices - tried: villas_wp=0, entrata_pp=0, text_plan_list=19
+- The Apollo - 6 rows via text_plan_list - plan_images_check_by_eye:3 - tried: jsonld_floorplans=6, entrata_pp=0, text_plan_list=6
+- Yugo Tempe Villas - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: entrata_pp=0, text_plan_list=3
+- Nine20 Tempe - 2 rows via text_plan_list - plan_images_missing:2/2 - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=2
+- University Pointe - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Cleo Tempe - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, realpage_sniff=0, text_plan_list=0
+- Vela at Tempe Town Lake - 37 rows via sightmap - plan_images_missing:37/37 - tried: sightmap=37, jsonld_floorplans=13
+- Gateway at Tempe - 45 rows via sightmap - plan_images_missing:18/45 - tried: sightmap=45, jonah_detail_json=16, jsonld_floorplans=16, jsonld_offers=1
+- Mira in Tempe - 85 rows via sightmap - plan_images_missing:2/85 - tried: sightmap=85, jonah_detail_json=23, jsonld_floorplans=23
+- Emerson Mill Avenue - 21 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=21, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=0
+- Westmount at Downtown Tempe Apartments - 3 rows via text_plan_list - plan_images_missing:3/3 - tried: jsonld_floorplans=3, rentcafe_ysi=0, text_plan_list=3
+- El Adobe Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Bradford - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- The Local Apartments - 12 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=12, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=0
+- The Marshall Tempe - 15 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=15, villas_wp=0, entrata_pp=0, text_plan_list=9
+- Thrive Tempe Apartments - 3 rows via inventory_models - plan_images_missing:3/3 - tried: knock_doorway=0, inventory_models=3, jsonld_floorplans=3
+- The Hyve - 17 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=17, jsonld_offers=0, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=0
+- Lakeside Drive Apartments - 12 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=12, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=0
+- Ten01 - 25 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=25, jsonld_offers=0, villas_wp=0, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=0
+- Tides at South - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Greenhouse Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University Square - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Rise at the Retreat - 7 rows via text_plan_list - page_shows_20_distinct_prices_vs_7_rows; plan_images_missing:5/7 - tried: jsonld_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=7
+- Echo Tempe - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hudson on Farmer - 19 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:3/19 - tried: jsonld_floorplans=19, jsonld_offers=0, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=0
+- Agave - 8 rows via rentcafe_inline - plan_images_missing:3/8 - tried: rentcafe_cards=5, rentcafe_inline=8, jsonld_floorplans=8
+- Cape Cod Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- Lofts on 8th - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Warhol - 3 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=3, entrata_pp=3, text_plan_list=0
+- Riverside - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,g5; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: g5_sniff=0, realpage_sniff=0, text_plan_list=0
+- Parq on 5th Apartments - 5 rows via text_plan_list - plan_images_missing:5/5 - tried: jsonld_floorplans=6, rentcafe_ysi=0, text_plan_list=5
+- Emerson Park Apartment Homes - 3 rows via entrata_pp - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_offers=0, entrata_pp=3, text_plan_list=3
+- Emerson Square Apartments - 4 rows via entrata_pp - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_offers=0, entrata_pp=4, text_plan_list=4
+- Modera Rio Salado - 21 rows via entrata_pp - adapter_rows_unpriced_but_page_shows_prices - tried: entrata_pp=21, text_plan_list=0
+- San Marbeya - 7 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=7, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=1
+- Smith & Rio - 52 rows via sightmap - plan_images_missing:4/52 - tried: sightmap=52, jsonld_floorplans=3
+- Parkside Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; blocked_bot_wall_needs_headed_browser:entrata_pp; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: webflow_cms_floorplans=0, entrata_pp=0, text_plan_list=0
+- Sakara Villas at Tempe - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hidden Glen Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2, jsonld_floorplans=2, jsonld_offers=2
+- Solaris on University - 4 rows via text_plan_list - plan_images_missing:4/4 - tried: jsonld_floorplans=6, entrata_pp=0, text_plan_list=4
+- Rise on McClintock - 6 rows via text_plan_list - page_shows_19_distinct_prices_vs_6_rows - tried: jsonld_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=6
+- Culdesac Tempe Apartments & Retail - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- Scottsdale Gateway - 45 rows via sightmap - plan_images_missing:1/45 - tried: sightmap=45
+- Avana Tempe Apartments - 29 rows via sightmap - plan_images_missing:1/29 - tried: sightmap=29, jsonld_floorplans=0
+- Aster on University - 7 rows via appfolio_smart - plan_images_missing:7/7 - tried: appfolio_smart=7, jsonld_floorplans=2, jsonld_offers=2
+- Hayden Square Condos - 40 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:40/40 - tried: text_plan_list=40
+- Tempe Terrace Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Aura Watermark - 50 rows via sightmap - plan_images_missing:1/50 - tried: sightmap=50, rentcafe_inline=10, jsonld_floorplans=20
+- Studio 710 Apartments - 8 rows via appfolio_smart - plan_images_missing:8/8 - tried: appfolio_smart=8, jsonld_floorplans=2, jsonld_offers=2
+- Trovita Rio - 15 rows via rentcafe_inline - plan_images_missing:10/15 - tried: rentcafe_cards=8, rentcafe_inline=15, jsonld_floorplans=15
+- Skye at McClintock Station - 10 rows via entrata_pp - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_offers=0, entrata_pp=10, text_plan_list=3
+- Camden Sotelo Apartments - 5 rows via text_plan_list - plan_images_missing:5/5 - tried: jsonld_floorplans=0, villas_wp=0, realpage_sniff=0, text_plan_list=5
+- Suncadia Apartments - 10 rows via jsonld_floorplans - page_shows_71_distinct_prices_vs_10_rows; adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=10, jsonld_offers=0, gogetter_wc_floorplans=0, rentcafe_ysi=0, text_plan_list=0
+- Tempe Palms Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Residences on Farmer - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: duda_appfolio_feed=1, appfolio_smart=2
+- The Heights on Lemon Apartments - 3 rows via rentcafe_inline - plan_images_missing:2/3 - tried: rentcafe_cards=1, rentcafe_inline=3, jsonld_floorplans=3
+- Farmer Avenue Lofts - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Lemon Grove - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Decco 109 - 6 rows via appfolio_smart - plan_images_missing:6/6 - tried: appfolio_smart=6
+- The Place On Jentilly Townhome Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, text_plan_list=0
+- Roosevelt Place Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Ascent on Spence - 5 rows via rentcafe_inline - plan_images_missing:2/5 - tried: rentcafe_cards=3, rentcafe_inline=5, jsonld_floorplans=5
+- Regatta Pointe - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Tremezzo on the Lake - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; blocked_bot_wall_needs_headed_browser:entrata_pp; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, entrata_pp=0, text_plan_list=0
+- Salado Springs Apartments - 2 rows via rentcafe_inline - plan_images_missing:1/2 - tried: rentcafe_cards=1, rentcafe_inline=2, jsonld_floorplans=2
+- Moda Tempe - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Willow Creek Apartments - 6 rows via entrata_pp - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_offers=0, entrata_pp=6, text_plan_list=4
+- Solaire on Scottsdale - 6 rows via text_plan_list - plan_images_missing:6/6 - tried: jsonld_floorplans=6, entrata_pp=0, entrata_pp=6, text_plan_list=6
+- San Jose Manor - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: duda_appfolio_feed=1, appfolio_smart=2
+- Bryn Mawr Condos - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- George Ann - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Modern Near ASU - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Commons On Lemon - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Suite 16 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Venture on Wilson - 5 rows via text_plan_list - page_shows_16_distinct_prices_vs_5_rows; plan_images_missing:5/5 - tried: duda_appfolio_feed=1, appfolio_smart=0, text_plan_list=5
+- Willowbrook Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Axio Apartments - 2 rows via text_plan_list - plan_images_missing:2/2 - tried: knock_doorway=0, text_plan_list=2
+- Roosevelt Park Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 525 Town Lake - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Shorehaven - 187 rows via sightmap - plan_images_missing:1/187 - tried: sightmap=187
+- The Vale Condos - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Aces on Apache - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Tempe La Mirage Apartments - 8 rows via appfolio_smart - plan_images_missing:8/8 - tried: appfolio_smart=8
+- Luna Bear 1133 West Fifth - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Papago Park Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Novaire Tempe - 26 rows via rentcafe_inline - plan_images_missing:12/26 - tried: rentcafe_cards=12, rentcafe_inline=26, jsonld_floorplans=26
+- Element at Tempe North Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Vue Nineteen 01 - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0
+- La Paloma Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- The Palms on Scottsdale Apartments - 3 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=3, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=1
+- Tempe Vista - 0 rows via None - feed_platform_but_no_adapter_rows:sightmap; page_shows_17_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, sightmap=0, text_plan_list=0
+- TwentyOne41 Apartments - 3 rows via jsonld_offers - page_shows_13_distinct_prices_vs_3_rows - tried: appfolio_smart=1, jsonld_floorplans=3, jsonld_offers=3
+- Aqua Apartments - 13 rows via appfolio_smart - plan_images_missing:13/13 - tried: appfolio_smart=13, jsonld_floorplans=2, jsonld_offers=2
+- Galleria Palms Apartments - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: rentcafe_ysi=0, g5_sniff=23, text_plan_list=3
+- CityScape at Lakeshore - 29 rows via sightmap - plan_images_missing:1/29 - tried: sightmap=29, rentcafe_inline=6, jsonld_floorplans=7
+- The Remy - 32 rows via sightmap - plan_images_missing:1/32 - tried: sightmap=32
+- University Gardens - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Cortez Palms - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Tempe Horizons - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Landmark Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Rockford - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hermosa Place Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Del Sol Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Decco 121 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- North Shore - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Apache lofts - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- El Diablo Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Dwell @ 5th and Farmer - 8 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=8, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=1
+- Parkview on 5th - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Alegra - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Red Sea Grove Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Northbend Apartments - 44 rows via sightmap - plan_images_missing:1/44 - tried: sightmap=44, jonah_detail_json=25, jsonld_floorplans=25
+- Lyndon Lane Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Silverwood Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Atrium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Del Toro Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Howe Apartments - 4 rows via text_plan_list - plan_images_missing:4/4 - tried: text_plan_list=4
+- San Marquis - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: g5_sniff=20, text_plan_list=3
+- The Bower Rio Salado - 2 rows via appfolio_smart - plan_images_missing:1/2 - tried: duda_appfolio_feed=1, appfolio_smart=2
+- The Residences on Ash - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Ivy Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- FREIGHT Tempe - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- West Fifth Apartments - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- The MadEry Apartments - 3 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices; plan_images_check_by_eye:1 - tried: jsonld_floorplans=3, entrata_pp=3, text_plan_list=2
+- Apache Rock Apartments - 4 rows via text_plan_list - plan_images_missing:3/4 - tried: text_plan_list=4
+- The Harlow Apartments - 6 rows via duda_appfolio_feed - page_shows_17_distinct_prices_vs_6_rows; plan_images_missing:6/6 - tried: duda_appfolio_feed=6, appfolio_smart=0, appfolio_smart=6
+- Mercury on Mill Apartments - 11 rows via appfolio_smart - plan_images_missing:11/11 - tried: appfolio_smart=11, jsonld_floorplans=3, jsonld_offers=3
+- Melrose Gardens Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hayden Crossing Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Rothko Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Chesapeake Condominiums - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1
+- V on Broadway Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0
+- The Morrison Apartments - 11 rows via appfolio_smart - plan_images_missing:11/11 - tried: appfolio_smart=11, jsonld_floorplans=12, jsonld_offers=12
+- Central on Broadway - 12 rows via rentcafe_inline - plan_images_missing:3/12 - tried: rentcafe_cards=9, rentcafe_inline=12, jsonld_floorplans=12
+- Rialto Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Worthington Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- McKemy Place Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Urbana At Broadway - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Parque Villa Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Tempe Arizona Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Riviera Palms - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Yugo Tempe Terrace - 0 rows via None - feed_platform_but_no_adapter_rows:entrata,yugo; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+
+## No amenity data (site missing / blocked / condo without a page)
+
+- Rambler - blocked_or_empty - https://ramblertempe.com/?lv_src=gbp
+- West 6th - blocked_or_empty - https://www.west6th.com//?utm_source=google%20-%20entrataseo&utm_medium=organic&utm_campaign=gmb&utm_content=websiteclick
+- The Cleo Tempe - blocked_or_empty - https://www.mark-taylor.com/apartments/az/tempe/the-cleo/
+- El Adobe Condominiums - no_website - None
+- Thrive Tempe Apartments - blocked_or_empty - https://www.thrivetempeapts.com/
+- Norte Town Lake Apartments - blocked_or_empty - https://www.nortetownlakeapartments.com/?utm_source=googlemybusiness
+- Tides at South - no_website - None
+- Greenhouse Apartments - no_website - None
+- Echo Tempe - no_website - None
+- Cape Cod Apartments - ok - http://www.capecodapartmentstempe.com/
+- Lofts on 8th - blocked_or_empty - https://www.loftson8th.com/
+- Modera Rio Salado - blocked_or_empty - https://www.moderariosalado.com/?switch_cls[id]=95005&utm_source=google%20-%20entrataseo&utm_medium=organic&utm_campaign=gmb&utm_content=websiteclick
+- Parkside Apartments - blocked_or_empty - https://www.parksideaptsaz.com/
+- Sakara Villas at Tempe - no_website - None
+- The Rev - blocked_or_empty - https://www.westernwealthcommunities.com/apartments/az/tempe/s-rural-rd
+- Hayden Square Condos - no_website - None
+- Tempe Terrace Apartments - ok - http://tempeterrace.com/
+- Aura Watermark - ok - https://www.aurawatermarktempe.com/?rccustomid=NDk4MTE%3D-Pjl4dfpM6xI%3D&utm_source=gmb&utm_medium=organic
+- Volta on Broadway - ok - https://www.decron.com/apartments/az/tempe/volta-on-broadway/?utm_source=GBP&utm_medium=organic
+- Studio 710 Apartments - ok - https://www.studio710apartments.com/?utm_source=GBP&utm_medium=organic
+- Trovita Rio - blocked_or_empty - https://www.trovitario.com/?rcstdid=Mg%3D%3D-YRjTEizZPgM%3D&utm_source=gmb&utm_medium=organic
+- NOVO Broadway Apartments - ok - https://www.novobroadway.com/?rcstdid=Mg%3D%3D-YRjTEizZPgM%3D
+- Grandes Cortes Apartments - ok - http://www.grandescortesapts.com/
+- The Access - ok - https://www.liveattheaccess.com/?utm_knock=gmb
+- Skye at McClintock Station - ok - https://www.skyeatmcclintockstation.com/?utm_source=gmb&utm_medium=organic
+- Camden Sotelo Apartments - ok - https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D
+- Sentry Tempe Apartments - ok - https://www.sentrytempe.com/?utm_knock=g
+- Broadstone Tempe Station - ok - https://www.livebroadstonetempestation.com/?ilm=obl&utm_source=gmb&utm_medium=organic
+- Harper - ok - https://www.liveatharper.com/?utm_source=googleorganic
+- Suncadia Apartments - ok - https://www.harborgroupmanagement.com/apartments/az/tempe/505-west
+- Farmer Avenue Lofts - blocked_or_empty - https://the-farmeravelofts.com/
+- Roosevelt Place Apartments - no_website - None
+- Regatta Pointe - blocked_or_empty - https://regattapointecondos.com/
+- Moda Tempe - no_website - None
+- Bryn Mawr Condos - no_website - None
+- The Modern Near ASU - no_website - None
+- The Commons On Lemon - ok - http://www.commonsonlemon.com/
+- The Vale Condos - ok - http://www.valecondos.com/
+- Element at Tempe North Apartments - no_website - https://www.elementtempenorth.com/?utm_knock=gmb
+- Tempe Horizons - no_website - None
+- Landmark Apartments - no_website - None
+- The Rockford - no_website - None
+- Hermosa Place Condominiums - no_website - None
+- Del Sol Apartments - no_website - None
+- Decco 121 - no_website - None
+- North Shore - no_website - None
+- Apache lofts - no_website - None
+- El Diablo Apartments - no_website - None
+- Parkview on 5th - no_website - https://www.parkviewon5th.com/
+- Alegra - no_website - None
+- Lyndon Lane Apartments - no_website - http://www.lyndonlaneapts.com/
+- Silverwood Apartments - no_website - None
+- The Atrium - no_website - https://liveatatriumtempe.com
+- Del Toro Apartments - ok - http://www.goldenresourcesgroup.com/id15.html
+- The Residences on Ash - no_website - https://www.theresidencesonash.com/
+- The Ivy Apartments - no_website - None
+- Melrose Gardens Apartments - no_website - None
+- Hayden Crossing Apartments - no_website - None
+- Rothko Apartments - no_website - None
+- Rialto Apartments - no_website - None
+- Worthington Place - no_website - None
+- McKemy Place Apartments - no_website - None
+- Urbana At Broadway - no_website - None
+- Parque Villa Apartments - no_website - None
+- Tempe Arizona Apartments - no_website - None

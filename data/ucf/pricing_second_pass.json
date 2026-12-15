@@ -1,0 +1,493 @@
+[
+ {
+  "slug": "university-apartments",
+  "name": "University Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "http://www.universityapartmentsorlando.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Home page says 'check current rental rates ... by clicking on the rental application link'; only links are Word/PDF pre-qualifying questionnaire and application package. No rent text on page. Rates likely inside the application PDF (not downloaded, per no-download rule).",
+  "platform": "static html + PDF/DOCX links",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Address 12017 Solon Drive matches. 1BR/2BR, rent includes cable/internet. A person would have to open the application package PDF; not verified."
+ },
+ {
+  "slug": "boardwalk-at-alafaya-trail",
+  "name": "Boardwalk at Alafaya Trail",
+  "verdict": "found_priced_source",
+  "url": "https://boardwalkapts.net/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Plain page text on home: 'Smart rates of $849.00 per room, subject to change'. /leasing/ says call for current rates.",
+  "platform": "WordPress static text",
+  "price_samples": [
+   {
+    "plan": "4BR/4BA individually leased",
+    "beds": "4",
+    "price": 849
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Per-room (per-bed) rent. Address 11801 Boardwalk Dr matches. Needs regex 'rates of $N per room'."
+ },
+ {
+  "slug": "arden-villas",
+  "name": "Arden Villas",
+  "verdict": "found_priced_source",
+  "url": "https://www.ardenvillasorlando.com/floor-plans",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Webflow CMS cards div.floor-plans-item (8 plans), each prints 'Rates as low as: $X' plus beds/baths/sqft; fs-cmsfilter-field attributes carry price.",
+  "platform": "Webflow (Asset Living template)",
+  "price_samples": [
+   {
+    "plan": "A1",
+    "beds": "Studio",
+    "price": 1190
+   },
+   {
+    "plan": "A1 Furnished",
+    "beds": "Studio",
+    "price": 1190
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address 3303 Arden Villas Blvd matches. Entrata portal redirect shows no rent; Webflow page does. Per first pass range $910-$1,470 across plans (conflicts with $1,190 for A1 studio sample; verify per-bed vs per-unit when parsing)."
+ },
+ {
+  "slug": "ashton-at-waterford-lakes",
+  "name": "Ashton at Waterford Lakes",
+  "verdict": "found_priced_source",
+  "url": "https://www.udr.com/orlando-apartments/waterford-lakes/ashton-at-waterford-lakes/floor-plans/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Plain page text on UDR floor-plans page: '1 BEDROOM (STARTING AT $1,547)' headers and per-plan 'Rent starting at: $X'. No JSON XHR seen in resource list.",
+  "platform": "UDR site (Episerver)",
+  "price_samples": [
+   {
+    "plan": "1 Bedroom group",
+    "beds": "1",
+    "price": 1547
+   },
+   {
+    "plan": "2 Bedroom group",
+    "beds": "2",
+    "price": 1653
+   },
+   {
+    "plan": "3 Bedroom group",
+    "beds": "3",
+    "price": 2084
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address 12137 Ashton Manor Way matches. Page also lists 3BR plan 'Rent starting at $2,184' (header says $2,084; minor mismatch, check on parse)."
+ },
+ {
+  "slug": "riverwind-at-alafaya-trail",
+  "name": "Riverwind At Alafaya Trail",
+  "verdict": "found_priced_source",
+  "url": "https://www.407apartments.com/riverwind-apartments",
+  "source_type": "local_realtor",
+  "identity_match": true,
+  "how_shown": "Plain page text on a floor-plans/pricing section: 'FROM $749 / ROOM' and 'Spring move-ins available at $749/month'.",
+  "platform": "407apartments.com (Orlando apartment locator service)",
+  "price_samples": [
+   {
+    "plan": "4BR/4BA per room",
+    "beds": "4",
+    "price": 749
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "BORDERLINE source: 407apartments.com is a free local Orlando apartment-locator brokerage, not a national ILS (is_ils False) but is a listing-style site; coordinator may reject. Own site riverwindapts.net shows no rent (bare '799' only; Facebook post says 799/month). Address not printed on the 407 page; matched by name + Alafaya Trail. ILS also list it (apartments.com, zillow)."
+ },
+ {
+  "slug": "the-phoenix-orlando",
+  "name": "The Phoenix Orlando",
+  "verdict": "found_priced_source",
+  "url": "https://www.livephoenixorlando.com/orlando/the-phoenix-orlando/conventional/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Entrata cards .fp-card: name, beds/baths, sqft, '$1,631/month' or 'Starting from $1,414/month' in fee-transparency-text; JSON-LD ApartmentComplex has Monthly Rent additionalProperty. Header text 'ranges from $1,414.00 to $2,066.00 /month'.",
+  "platform": "Entrata website (fee-transparency variant)",
+  "price_samples": [
+   {
+    "plan": "The Azalea",
+    "beds": "1",
+    "price": 1631
+   },
+   {
+    "plan": "The Lotus",
+    "beds": "1",
+    "price": 1414
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address 10801 Heather Ridge Circle matches. Confirms first-pass adapter gap."
+ },
+ {
+  "slug": "northview",
+  "name": "NorthView",
+  "verdict": "found_priced_source",
+  "url": "https://www.housing.ucf.edu/rates/",
+  "source_type": "university",
+  "identity_match": true,
+  "how_shown": "HTML table (3 tables on page) with columns Community, Room Type, Building, Fall, Spring, Summer; NorthView rows priced per semester per person. Page currently shows 2027-28 year.",
+  "platform": "UCF Housing static html table",
+  "price_samples": [
+   {
+    "plan": "Private Bedroom 4/4 Apartments (Fl 1-7)",
+    "beds": "4",
+    "price": 5789
+   },
+   {
+    "plan": "Private Bedroom 4/4 Loft",
+    "beds": "4",
+    "price": 6009
+   },
+   {
+    "plan": "Private Bedroom 2/2 Apartments",
+    "beds": "2",
+    "price": 6209
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Prices are PER SEMESTER (Fall 2027 $5,789 and Spring 2028 $5,789; Summer C $3,860), not monthly. NorthView page housing.ucf.edu/choices/northview/ itself has no $ and links to /rates/. Is university housing, 3925 Lockwood address not printed on rates page."
+ },
+ {
+  "slug": "advenir-at-polos-east",
+  "name": "Advenir at Polos East",
+  "verdict": "found_priced_source",
+  "url": "https://www.advenirliving.com/poloseast/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Plain page text on home page cards: plan name, 'BEDS / BATHS', 'SQUARE FOOTAGE', 'RENT: $1,363/MONTH'. Entrata website template (commoncf.entrata.com assets).",
+  "platform": "Entrata website",
+  "price_samples": [
+   {
+    "plan": "Austin",
+    "beds": "1",
+    "price": 1363
+   },
+   {
+    "plan": "Addison",
+    "beds": "1",
+    "price": 1408
+   },
+   {
+    "plan": "Belmont",
+    "beds": "2",
+    "price": 1756
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address 1700 Woodbury Rd matches. /floorplans redirects to /poloseast/."
+ },
+ {
+  "slug": "river-park-apartments-ltd",
+  "name": "River Park Apartments, Ltd.",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": false,
+  "how_shown": "Own site riverpark.info shows plans only, no rent. Prices only on ILS (apartments.com, zillow, trulia).",
+  "platform": "",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Google results: own site + ILS only. RealPage OneSite used for resident login only."
+ },
+ {
+  "slug": "alafaya-woods",
+  "name": "Alafaya Woods",
+  "verdict": "found_priced_source",
+  "url": "https://www.udr.com/orlando-apartments/oviedo/alafaya-woods/floor-plans/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Plain page text: '2 BEDROOMS (STARTING AT $1,848)', per-plan 'Rent starting at: $X'.",
+  "platform": "UDR site",
+  "price_samples": [
+   {
+    "plan": "2 Bedroom group",
+    "beds": "2",
+    "price": 1848
+   },
+   {
+    "plan": "3 Bedroom group",
+    "beds": "3",
+    "price": 2052
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address 407 Alafaya Woods Blvd matches."
+ },
+ {
+  "slug": "the-flats-at-avalon-park",
+  "name": "The Flats At Avalon Park",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.theflatsatavalonpark.com/orlando",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Own site renders no body text (JS shell, 0 chars innerText) and no prices; Avalon Park community page avalonparkorlando.com/live/apartments/ describes 1-3BR with PDF/phone only, no rent.",
+  "platform": "Razz site; community page static",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Address 12001 Avalon Lake Dr; avalonparkorlando.com (master community) says call 407.273.4337. ILS (apartments.com, rentseeker) list it. Parkside at Avalon Park is a separate Greystar property."
+ },
+ {
+  "slug": "waterford-landing-condominium",
+  "name": "Waterford Landing Condominium",
+  "verdict": "found_priced_source",
+  "url": "https://floridahomegrouprealty.com/en/mls-properties/property/2550-n-alafaya-trail-unit-10202-o6444515/",
+  "source_type": "local_realtor",
+  "identity_match": true,
+  "how_shown": "Plain page text on an MLS-fed brokerage listing: 'Listed price: $1,295/mo' for Unit 10202; title 'Condo for rent'. Single unit only.",
+  "platform": "FHG Realty (Florida Home Group) IDX/MLS page",
+  "price_samples": [
+   {
+    "plan": "Unit 10202 condo",
+    "beds": "",
+    "price": 1295
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "Unit-level, not building-level; many other 2550 N Alafaya units on ILS (zumper 35 units, apartments.com). Beds not read. Address matches 2550 N Alafaya Trail."
+ },
+ {
+  "slug": "royal-vista-townhomes",
+  "name": "Royal Vista Townhomes",
+  "verdict": "found_priced_source",
+  "url": "https://houseswithhart.net/home-search/listings/7930420519217415846-2018-ROYAL-VISTA-CT",
+  "source_type": "local_realtor",
+  "identity_match": true,
+  "how_shown": "Plain page text on brokerage IDX listing: '5 Beds | 3.5 Baths | 1,604 sqft | $2,650/month'. Listed Aug 27 2026, Active.",
+  "platform": "Houses with Hart IDX (courtesy Atlis Realty Group)",
+  "price_samples": [
+   {
+    "plan": "2018 Royal Vista Ct townhome",
+    "beds": "5",
+    "price": 2650
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "Unit-level. Phone is a 941 (Sarasota) number, so 'local' is loose; stellarmls.com also has Royal Vista listings (e.g. 2036 Royal Vista Ct). Other ILS listings: realtor.com 2043 Royal Vista Ct. Per-unit rent, not per bed."
+ },
+ {
+  "slug": "the-vista-at-winter-park",
+  "name": "The Vista at Winter Park",
+  "verdict": "found_priced_source",
+  "url": "https://sns.myresman.com/Portal/Applicants/Availability?a=1550&p=a24caa6f-cad9-40a7-97b3-9a0f7b06c1cf",
+  "source_type": "leasing_portal",
+  "identity_match": true,
+  "how_shown": "ResMan applicant portal server-rendered text: plan blocks show 'Rent 1,579.00 - 1,649.00' (no $ sign), unit rows '12 Month 1,649.00'. Resource list shows no JSON XHR on load (only /Portal/Applicants/PetPolicy).",
+  "platform": "ResMan portal",
+  "price_samples": [
+   {
+    "plan": "Classic - 2 Bed 2 Bath (910 sf)",
+    "beds": "2",
+    "price": 1579
+   },
+   {
+    "plan": "Classic - 2 Bed 2 Bath max",
+    "beds": "2",
+    "price": 1649
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Wix site thevistaatwinterpark.com has no prices. Query string contains portal GUID p=a24caa6f-... Address on page not printed, matched via site link."
+ },
+ {
+  "slug": "villa-valencia-apartments",
+  "name": "Villa Valencia Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.villavalenciaorlando.com/floorplans",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Floor plan cards show 'Call For Pricing'; only fees ($95 app etc.) have $ amounts. 'Total Monthly Leasing Price' label exists on plans with availability (hidden/off-screen, not readable).",
+  "platform": "Entrata-like template site",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Address 8100 Claire Ann Dr matches. 2 months free through 12/31/2026 promo. Plans: 1 BD W/Balcony, 2 BD W/Den, 3 BD W/Solarium, 2 BD W/Balcony, 2 BD W/Solarium (5 and 4 available)."
+ },
+ {
+  "slug": "the-place-at-alafaya",
+  "name": "The Place at Alafaya",
+  "verdict": "site_found_no_prices",
+  "url": "https://knockcrm.com/community/PBjdmPVGNrDRBgx8",
+  "source_type": "leasing_portal",
+  "identity_match": true,
+  "how_shown": "Knock community page shows description/amenities only, no $ amounts.",
+  "platform": "Knock CRM page",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Own domain dead. Address 11600 Mackay Blvd matches. ILS (apartmentfinder, apartmenthomeliving, homes.com) list it. 1,395-bed student property per JLL."
+ },
+ {
+  "slug": "hunters-reserve",
+  "name": "Hunters Reserve",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": false,
+  "how_shown": "Only realtor.com/zillow/apartments.com/hotpads/trulia unit listings; no local brokerage listing found in two searches.",
+  "platform": "",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Condo on Reserve Cir Oviedo. ucf.offcampuspartners.com also lists units (campus directory, banned)."
+ },
+ {
+  "slug": "the-park-apartments",
+  "name": "The Park Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": false,
+  "how_shown": "Own site thepark-winterpark.com has plans only; prices appear only on apartments.com, zillow, realtor.com, rent.com, apartmentguide, trulia.",
+  "platform": "",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Address 7528 Park Promenade Dr matches ILS."
+ },
+ {
+  "slug": "indigo-winter-park-apartments",
+  "name": "Indigo Winter Park Apartments",
+  "verdict": "found_priced_source",
+  "url": "https://www.mckinley.com/apartments/florida/winter-park/indigo/",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "JS-rendered (Gatsby) cards in page text: plan name, '$1299 - $1659', beds/baths/sqft, filters by Max Rent. Data comes from page-data JSON on mckinley.com (/page-data/apartments/florida/winter-park/indigo/page-data.json).",
+  "platform": "McKinley Gatsby site",
+  "price_samples": [
+   {
+    "plan": "Harmony",
+    "beds": "1",
+    "price": 1299
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Old URL .../indigo-winter-park redirects to .../indigo/. Address 220 South Semoran Blvd matches. Range $1299-$1659 'utilities included'. Rent shown as a range; floorplans link /floorplans/pre-lease/."
+ },
+ {
+  "slug": "liv-at-winter-park-apartment-homes",
+  "name": "Liv at Winter Park Apartment Homes",
+  "verdict": "found_priced_source",
+  "url": "https://www.livatwinterpark.com/orlando/liv-at-winter-park/conventional/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Entrata .fp-card with 'Starting from $1,116 per month' per plan (E1 Studio, A1, A2 ...). 17mo/16mo lease terms noted.",
+  "platform": "Entrata website (fee-transparency variant)",
+  "price_samples": [
+   {
+    "plan": "E1",
+    "beds": "Studio",
+    "price": 1116
+   },
+   {
+    "plan": "A1",
+    "beds": "1",
+    "price": 1193
+   },
+   {
+    "plan": "A2",
+    "beds": "1",
+    "price": 1248
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address not printed on this page; site belongs to property (domain livatwinterpark). Confirms first-pass adapter gap."
+ },
+ {
+  "slug": "summerlin-at-winter-park",
+  "name": "Summerlin at Winter Park",
+  "verdict": "found_priced_source",
+  "url": "https://summerlinatwinterpark.securecafe.com/onlineleasing/summerlin-at-winter-park-apartments/floorplans.aspx",
+  "source_type": "leasing_portal",
+  "identity_match": true,
+  "how_shown": "SecureCafe/RentCafe floorplans.aspx server-rendered text: plan name, Bed, Bath, Sq.Ft., 'Rent $1,279 - $2,115'. Own site shows no prices and links to this portal.",
+  "platform": "SecureCafe (RentCafe)",
+  "price_samples": [
+   {
+    "plan": "Aqua",
+    "beds": "1",
+    "price": 1279
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address 3207 Rosebud Lane matches on own site. Plans: Aqua, Gardenia, Sunshine. Rent shown as min-max range (possibly across unit terms)."
+ },
+ {
+  "slug": "hudson-at-east",
+  "name": "Hudson at East",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": false,
+  "how_shown": "Own site dead (per first pass). starlightinvest.com/properties/hudson-at-east is the owner page, no prices, links to dead theeastapartments.com/p/hudson/. Prices only on ILS (apartments.com 43 units).",
+  "platform": "",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Owner Starlight; Bainbridge/Greystar mentioned on yelp. ILS addresses say 12530 Innovation East Dr (ours 12518)."
+ },
+ {
+  "slug": "the-blake",
+  "name": "The Blake",
+  "verdict": "found_priced_source",
+  "url": "https://www.livetheblakeapts.com/residences.html",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Plain page text cards: 'Design 1A / Starting at $1,612 / 698 Sq. Ft.'; JSON-LD FloorPlan has beds/baths/sqft; unit rows on /floor-plan/<n>-bedroom/design-xx.html.",
+  "platform": "AIR Communities static site",
+  "price_samples": [
+   {
+    "plan": "Design 1A",
+    "beds": "1",
+    "price": 1612
+   },
+   {
+    "plan": "(2nd plan)",
+    "beds": "",
+    "price": 1710
+   },
+   {
+    "plan": "(3rd plan)",
+    "beds": "",
+    "price": 1867
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address 151 Michael Blake Blvd matches. Only first sample plan mapped to beds; join 'Starting at' to JSON-LD by name."
+ },
+ {
+  "slug": "windmill-point",
+  "name": "Windmill Point",
+  "verdict": "found_priced_source",
+  "url": "https://floridahomegrouprealty.com/en/mls-properties/property/2541-n-alafaya-trail-unit-79-o6458042/",
+  "source_type": "local_realtor",
+  "identity_match": true,
+  "how_shown": "Plain page text on MLS-fed brokerage listing: 'Listed price: $1,245/mo' Unit 79, 2541 N Alafaya Trail ('Condo for rent').",
+  "platform": "FHG Realty IDX/MLS page",
+  "price_samples": [
+   {
+    "plan": "2541 N Alafaya Trail Unit 79",
+    "beds": "",
+    "price": 1245
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "Unit-level; 2541 is within Windmill Point's 2501-2541 N Alafaya range. Dwellsy lists Watson Real Estate and Management as manager (watsonrealestate.managebuilding.com Buildium page showed no Windmill units today). ILS: apartments.com, zillow, forrent."
+ },
+ {
+  "slug": "golden-oaks",
+  "name": "Golden Oaks",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.goldenoaksfl.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Every plan card says 'Call for Pricing' / 'Contact for Pricing' (income-restricted).",
+  "platform": "Own site",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Address 7701 Acorn Woods Cir matches. ILS forrent shows 'Starting at $925'. skybriz.com/SkyNest page is a staging/aggregator, ignore."
+ }
+]

@@ -1,0 +1,867 @@
+[
+ {
+  "name": "Hayden Ferry Lakeside",
+  "address": "60 E Rio Salado Pkwy, Tempe, AZ 85281, USA",
+  "original_name": "Hayden Ferry Lakeside",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "office/mixed-use development (haydenferry.com is the office complex); its Bridgeview condo tower has no first-party leasing page",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Encore on Farmer Apartments",
+  "address": "601 S Farmer Ave, Tempe, AZ 85281, USA",
+  "original_name": "Encore on Farmer Apartments",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "income-restricted affordable housing (Pacifica 'Affordable Apartments'); not open-market student rental",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Vela Apartment Gym",
+  "address": "400 N Scottsdale Rd, Tempe, AZ 85288, USA",
+  "original_name": "Vela Apartment Gym",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "support facility of Vela at Tempe Town Lake",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Palo Verde East",
+  "address": "510 E University Dr, Tempe, AZ 85281, USA",
+  "original_name": "Palo Verde East",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hassayampa Academic Village",
+  "address": "1201 S McAllister Ave, Tempe, AZ 85281, USA",
+  "original_name": "Hassayampa Academic Village",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Barrett, The Honors College at Arizona State University",
+  "address": "751 East Lemon Mall, Tempe, AZ 85281, USA",
+  "original_name": "Barrett, The Honors College at Arizona State University",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "University Towers",
+  "address": null,
+  "original_name": "University Towers",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "922 Place",
+  "address": "922 E Apache Blvd, Tempe, AZ 85281, USA",
+  "original_name": "922 Place",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "College Avenue Commons",
+  "address": "660 S College Ave, Tempe, AZ 85281, USA",
+  "original_name": "College Avenue Commons",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Student Pavilion",
+  "address": "400 E Orange St., Tempe, AZ 85287, USA",
+  "original_name": "Student Pavilion",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Villas at Vista del Sol",
+  "address": "551 E Apache Blvd, Tempe, AZ 85281, USA",
+  "original_name": "Villas at Vista del Sol",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Barrett Residential Complex",
+  "address": null,
+  "original_name": "Barrett Residential Complex",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "ASU Greek Leadership Village",
+  "address": "975 S Rural Rd, Tempe, AZ 85281, USA",
+  "original_name": "ASU Greek Leadership Village",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Sterling 920 Terrace",
+  "address": "920 S Terrace",
+  "original_name": "Sterling 920 Terrace",
+  "status": "ALIAS_TO",
+  "alias_to": "Nine20 Tempe",
+  "reason": "same address 920 S Terrace Rd; Sterling 920 Terrace is the former name",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Canvas",
+  "address": "740 S Mill Ave Ste 120",
+  "original_name": "Canvas",
+  "status": "ALIAS_TO",
+  "alias_to": "Canvas Tempe",
+  "reason": "same building, Overture row with the leasing suite address",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Carole's House Cleaning",
+  "address": "2121 S Mill Ave #218, Tempe, AZ 85282, USA",
+  "original_name": "Carole's House Cleaning",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "business (house cleaning), not housing",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Aura Watermark",
+  "address": "420 N Scottsdale Rd, Tempe, AZ 85288",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Aura Watermark",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "La Estancia Apartments",
+  "address": "6445 S Maple Ave, Tempe, AZ 85283, USA",
+  "original_name": "La Estancia Apartments",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "out of range: 6.3 km, outside every student area; only r/Tempe general-population mentions",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "MK",
+  "address": null,
+  "original_name": "MK",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit / no address, nothing behind the name",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Emmalee's Apt.",
+  "address": null,
+  "original_name": "Emmalee's Apt.",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit / no address, nothing behind the name",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Camden Tempe Apartments building E",
+  "address": null,
+  "original_name": "Camden Tempe Apartments building E",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "one building of Camden Tempe Apartments (600 E Curry Rd), added as a whole",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hayden Library",
+  "address": "300 Orange Mall, Tempe, AZ 85281, USA",
+  "original_name": "Hayden Library",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Memorial Union",
+  "address": "301 E Orange St., Tempe, AZ 85281, USA",
+  "original_name": "Memorial Union",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "ASU - Tempe Campus",
+  "address": "1151 S Forest Ave, Tempe, AZ 85287, USA",
+  "original_name": "ASU - Tempe Campus",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Arizona State University Graduate College",
+  "address": null,
+  "original_name": "Arizona State University Graduate College",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "ASU University Housing",
+  "address": "711 E Lemon St, Tempe, AZ 85281, USA",
+  "original_name": "ASU University Housing",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Vista Del Sol",
+  "address": "701 E Apache Blvd",
+  "original_name": "Vista Del Sol",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Marina Heights",
+  "address": "300 E Rio Salado Pkwy, Tempe, AZ 85281, USA",
+  "original_name": "Marina Heights",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "office campus (State Farm), not housing",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Offerpad Phoenix",
+  "address": "433 S Farmer Ave Ste 500, Tempe, AZ 85281, USA",
+  "original_name": "Offerpad Phoenix",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "business (home-buying company office), not housing",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Place of Tempe",
+  "address": "627 W 19th St, Tempe, AZ 85281, USA",
+  "original_name": "The Place of Tempe",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "hotel (Hyatt Place), not housing",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Landing Furnished Apartments at The Access",
+  "address": "1811 E Apache Blvd, Tempe, AZ 85281, USA",
+  "original_name": "Landing Furnished Apartments at The Access",
+  "status": "ALIAS_TO",
+  "alias_to": "The Access",
+  "reason": "Landing furnished-rental listing inside The Access (same address 1811 E Apache Blvd)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Studio 710",
+  "address": "710 S Hardy Dr",
+  "original_name": "Studio 710",
+  "status": "ALIAS_TO",
+  "alias_to": "Studio 710 Apartments",
+  "reason": "same building (710 S Hardy Dr)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Palms at South Mountain",
+  "address": "4424 E Baseline Rd, Phoenix, AZ 85042, USA",
+  "original_name": "Palms at South Mountain",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "out of range: Phoenix, 6.6 km; only r/Tempe mentions",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "San Sonoma",
+  "address": "9010 S Priest Dr, Tempe, AZ 85284, USA",
+  "original_name": "San Sonoma",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "out of range: 10 km south Tempe; only r/Tempe mentions",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Arun Apartment",
+  "address": null,
+  "original_name": "Arun Apartment",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit / no address, nothing behind the name",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "White House Rentals",
+  "address": "416 W 10th St, Tempe, AZ 85251, USA",
+  "original_name": "White House Rentals",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "rental business pin with a wrong ZIP; no building",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Sago garden",
+  "address": "1015 S Stanley Pl #11, Tempe, AZ 85281, USA",
+  "original_name": "Sago garden",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit listing (1015 S Stanley Pl #11)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Roosevelt Commons",
+  "address": null,
+  "original_name": "Roosevelt Commons",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no address, no site, no listing",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Dwell @ 5th and Farmer",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Parkview on 5th",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Roosevelt Park Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Tempe Cottages",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Corsican Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Hardy Tempe Townhomes",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Alegra",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Red Sea Grove Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Salado Springs Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Northbend Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Camden Tempe Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Lyndon Lane Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Southern Manor Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Tempe Vista",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Meridian At 101",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Silverwood Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Villatree Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Retreat at Rio Salado",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Ovation at Tempe",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "University Shadows",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Aria On Mill",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Atrium",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Del Toro Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Howe Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "San Marquis",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Bower Rio Salado",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Residences on Ash",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Ivy Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "FREIGHT Tempe",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Sonoran Ridge Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "West Fifth Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hayden Lane Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The MadEry Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Apache Rock Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Harlow Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Nollie Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Tempe Park Place Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Mercury on Mill Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Melrose Gardens Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hayden Crossing Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Rothko Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Chesapeake Condominiums",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Polanco",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "V on Broadway Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Pala Mesa",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "IMT Riverview",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Morrison Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Central on Broadway",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Broadway Vista Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Joshua Square Condominiums",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Rialto Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Worthington Place",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "McKemy Place Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Urbana At Broadway",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Del Sol Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Kenneth Place Townhomes",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Parque Villa Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Amerine Family Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Tempe Arizona Apartments",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "George Ann",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Suite 16",
+  "status": "ADD",
+  "miss_cause": "ranked_below_cut",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Riviera Palms",
+  "status": "ADD",
+  "miss_cause": "shared_leasing_address",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Yugo Tempe Terrace",
+  "status": "ADD",
+  "miss_cause": "name_collision",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Desert Willow Apartments",
+  "address": "1895 E Don Carlos, Tempe, AZ 85281, USA",
+  "original_name": "Desert Willow Apartments",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "income-restricted tax-credit affordable housing (Housing for Hope / Catholic Charities); same rule as Encore on Farmer",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Del Coronado",
+  "address": "843 S Longmore, Mesa, AZ 85202, USA",
+  "original_name": "Del Coronado",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "out of range: 6.8 km, outside every student area; reddit-only general-population mention",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Arcadia Cove Apartment Homes",
+  "address": "2252 N 44th St, Phoenix, AZ 85008, USA",
+  "original_name": "Arcadia Cove Apartment Homes",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "out of range: 7.7 km, outside every student area; reddit-only general-population mention",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Finisterra on Grove",
+  "address": "1250 W Grove Pkwy, Tempe, AZ 85283, USA",
+  "original_name": "Finisterra on Grove",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "out of range: 7.8 km, outside every student area; reddit-only general-population mention",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Visconti at Camelback",
+  "address": "7979 E Camelback Rd, Scottsdale, AZ 85251, USA",
+  "original_name": "Visconti at Camelback",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "out of range: 9.4 km, outside every student area; reddit-only general-population mention",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Glen at Mesa",
+  "address": "1233 N Mesa Dr, Mesa, AZ 85201, USA",
+  "original_name": "Glen at Mesa",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "out of range: 10.5 km, outside every student area; reddit-only general-population mention",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "George Ann",
+  "address": "1122 E Lemon St, Tempe, AZ 85281",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "George Ann",
+  "file": "roster_enrich.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Suite 16",
+  "address": "1402 S Terrace Rd, Tempe, AZ 85281",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Suite 16",
+  "file": "roster_enrich.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Apache ASL Trails",
+  "address": "2428 E Apache Blvd, Tempe, AZ 85288, USA",
+  "original_name": "Apache ASL Trails",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "income-restricted affordable housing for deaf and hard-of-hearing seniors (Cardinal Capital); same rule as Encore on Farmer",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ }
+]

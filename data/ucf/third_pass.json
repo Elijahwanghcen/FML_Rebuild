@@ -1,0 +1,138 @@
+[
+ {
+  "slug": "university-apartments",
+  "name": "University Apartments",
+  "part": "A",
+  "manager": "Self-managed (University Apartments leasing office, 407-273-4097)",
+  "manager_source": "universityapartmentsorlando.com; application package PDF letterhead",
+  "verdict": "found_priced_source",
+  "url": "https://www.universityapartmentsorlando.com/University%20Apartments%20Rental%20Application%20Package.pdf",
+  "how_shown": "Home page says check current rates via rental application link; the Rental Application Package PDF (page 1, opened in browser, not saved) lists starting-from rents. Undated PDF; 7-month lease; security deposit $350",
+  "platform": "own site PDF",
+  "price_samples": [
+   {
+    "beds": 2,
+    "price": 1549,
+    "note": "starting from, standard; 900 sf"
+   },
+   {
+    "beds": 2,
+    "price": 1599,
+    "note": "upgraded"
+   },
+   {
+    "beds": 1,
+    "price": 1449,
+    "note": "starting from, standard; 650 sf"
+   },
+   {
+    "beds": 1,
+    "price": 1499,
+    "note": "upgraded"
+   }
+  ],
+  "units_real": null,
+  "size_class": "unknown (not assessed)",
+  "in_area": "yes, 12017 Solon Dr, across from UCF",
+  "market_rate": "yes (not student housing; rent whole apt)",
+  "recommendation": "keep",
+  "notes": "Layouts: 1BR 650sf, 2BR 900sf. Cats only. Utilities: cable/internet/trash included, residents pay electric+water. PDF undated so price freshness unknown."
+ },
+ {
+  "slug": "the-flats-at-avalon-park",
+  "name": "The Flats At Avalon Park",
+  "part": "A",
+  "manager": "Not named on site; Razz-hosted own leasing site (leasing 407-273-4337). Manager company not identified",
+  "manager_source": "theflatsatavalonpark.com/orlando links to avalon-park-tc1/tc2.myrazz.site/models",
+  "verdict": "found_priced_source",
+  "url": "https://avalon-park-tc1.myrazz.site/models",
+  "how_shown": "Own site Orlando page links Town Center building leasing pages (Razz). Live unit cards with rent, sqft, floor, availability. TC1 and TC2 pages both read 2026-12-14",
+  "platform": "Razz (myrazz.site)",
+  "price_samples": [
+   {
+    "unit": "TC1 #211",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 790,
+    "price": 1630
+   },
+   {
+    "unit": "TC1 #207",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1095,
+    "price": 2030
+   },
+   {
+    "unit": "TC1 #424",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1296,
+    "price": 2440
+   },
+   {
+    "unit": "TC2 #326",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 855,
+    "price": 1745
+   },
+   {
+    "unit": "TC2 #324",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 990,
+    "price": 1935
+   },
+   {
+    "unit": "TC2 #313",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1188,
+    "price": 2250
+   }
+  ],
+  "units_real": null,
+  "size_class": "real complex (two 4-5 story buildings TC1/TC2, 1-3BR)",
+  "in_area": "Avalon Park, east Orlando 32828; roughly 9-10 mi from UCF (not adjacent)",
+  "market_rate": "yes",
+  "recommendation": "keep only if east-Orlando commuter coverage wanted; far from campus",
+  "notes": "ADDRESS CAVEAT: own site says 3855 Avalon Park E Blvd, Orlando 32828; our row says 12001 Avalon Lake Dr Ste L (same Avalon Park town center area, likely leasing/suite address). Needs human identity confirmation. Own site also has Wesley Chapel (separate property). Prior input note said no plans/prices: it never followed the Razz links."
+ },
+ {
+  "slug": "the-place-at-alafaya",
+  "name": "The Place at Alafaya",
+  "part": "A",
+  "manager": "Not identified (Knock CRM community page exists; owner/developer Beachwold Residential LLC building new project)",
+  "manager_source": "Bing: JLL, REBusinessOnline, Multi-Housing News Jul 2026",
+  "verdict": "drop_candidate",
+  "url": "https://knockcrm.com/community/PBjdmPVGNrDRBgx8",
+  "how_shown": "Knock page is marketing copy only (1 and 2BR text), no units/prices. News (Jul 2026): old 36-building 1970s community at 11600 MacKay Blvd is being redeveloped as a new 1,395-bed student project, financed by $176.6M construction loan",
+  "platform": "Knock (no data)",
+  "price_samples": [],
+  "units_real": null,
+  "size_class": "real complex historically (36 buildings); now redevelopment site",
+  "in_area": "yes, directly across from UCF southwest boundary",
+  "market_rate": "old: yes; new: student housing under construction",
+  "recommendation": "drop (no rent source; old community being demolished/rebuilt). Revisit when new project opens",
+  "notes": "JLL/MHN Jul 2026 reporting. Confirm demolition status before dropping if wanted."
+ },
+ {
+  "slug": "hunters-reserve",
+  "name": "Hunters Reserve",
+  "part": "B",
+  "manager": "HOA only: Hunters Reserve Condominium Association Inc, HOA management First Service Residential (Oviedo); units individually owned, no rental manager",
+  "manager_source": "florida-condo-associations.com directory page (lead only); association est. 1988, 117 Reserve Cir Oviedo",
+  "verdict": "still_nothing",
+  "url": null,
+  "how_shown": "No building-level rent source possible; individual owners and agents only",
+  "platform": null,
+  "price_samples": [],
+  "units_real": null,
+  "size_class": "real condo community (multiple buildings, amenities incl. pool/tennis/clubhouse); unit count not found",
+  "in_area": "Oviedo, 100 Reserve Cir, about 5 mi NE of UCF",
+  "market_rate": "owner-rented condos",
+  "recommendation": "keep as roster building only if unit-level rents accepted; low priority",
+  "notes": "Seminole County appraiser not queried (no open API found)."
+ }
+]

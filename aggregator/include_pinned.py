@@ -52,6 +52,7 @@ def additions(cfg):
             "needs_review": True,
             "resolution_status": "ADD",
             "miss_cause": r.get("miss_cause") or "ranked_below_cut",
+            "publish_hold": r.get("publish_hold"),
         })
     return out
 

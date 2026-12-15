@@ -3,11 +3,12 @@
 // Ported from FML_scraper/austin_leases_units/scraper/scripts/fingerprint.js: watch the page's own XHR/JSON calls to
 // find the floor-plan feed when the HTML has no marker (widgets load data after the page opens).
 // Writes fingerprints/<src_id>.json with markers, network captures, and candidate pricing links.
+require('./shared_browser');   // attach to the one long-lived scrape Chrome (FML_SHARED_BROWSER=0: off)
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
-const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36';
+const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36';
 let OUT_DIR = path.join(__dirname, '..', 'fingerprints');
 
 const PLATFORM_MARKERS = {

@@ -1,0 +1,124 @@
+[
+  {
+    "slug": "river-park-apartments-ltd",
+    "name": "River Park Apartments, Ltd.",
+    "verdict": "still_ils_only",
+    "url": null,
+    "site_name": null,
+    "page_kind": null,
+    "identity_match": false,
+    "how_shown": "Bing address/name searches: only own site (plans, no rent) plus Trulia, ApartmentGuide, Homes.com, Apartment Finder, RentSeeker, HotPads.",
+    "platform": "",
+    "price_samples": [],
+    "other_candidates": [],
+    "notes": "No local brokerage or manager page found. Rent shown on ILS only (about $1,365-1,403 start, not recorded as source)."
+  },
+  {
+    "slug": "hunters-reserve",
+    "name": "Hunters Reserve",
+    "verdict": "still_ils_only",
+    "url": null,
+    "site_name": null,
+    "page_kind": null,
+    "identity_match": false,
+    "how_shown": "Condo units on Reserve Cir, Oviedo (100-304 Reserve Cir; Zillow says 140/120 Reserve Cir). Three Bing queries returned only Realtor.com, Zillow, Apartments.com, ForRent, Zumper, Redfin, ApartmentGuide.",
+    "platform": "",
+    "price_samples": [],
+    "other_candidates": [],
+    "notes": "Individual condo owners list through MLS/ILS. No local brokerage page found with rent. Possible next step: search MLS-fed local agent sites unit by unit; low yield. Extra pass: Infinity Real Estate Group (infinityrent.com/rental_listings, 11 listings, none on Reserve Cir) and RE/MAX Town & Country PM (showmojo 6778e3b052, 3 listings, none Reserve Cir; prorentorlando.com) checked: no Hunters Reserve units. Both local, is_ils not run on infinityrent/prorentorlando."
+  },
+  {
+    "slug": "the-park-apartments",
+    "name": "The Park Apartments",
+    "verdict": "still_ils_only",
+    "url": null,
+    "site_name": null,
+    "page_kind": null,
+    "identity_match": false,
+    "how_shown": "Bing for 7528 Park Promenade Dr: Rent.com, HotPads, Trulia, Apartment Finder, Zumper, Realtor.com, apartments.com, apartmentcities.com only.",
+    "platform": "",
+    "price_samples": [],
+    "other_candidates": [],
+    "notes": "Own site thepark-winterpark.com, phone (407) 679-4226, no rent. No management company named in results."
+  },
+  {
+    "slug": "hudson-at-east",
+    "name": "Hudson at East",
+    "verdict": "not_found",
+    "url": "https://sightmap.com/embed/8xvr5mkmwjk",
+    "site_name": "East at Innovation (own site eastatinnovation.com)",
+    "page_kind": "unit_listing",
+    "identity_match": false,
+    "how_shown": "Own-site SightMap embed, LIST VIEW tab shows unit, beds/baths, sqft, lease months, availability, Total Monthly Price and Base Rent. Not a local realtor; verdict kept not_found for the realtor pass but priced data is here. Page text shows 'Hudson-At-East' image names and Starlight.",
+    "platform": "SightMap (Engrain)",
+    "price_samples": [
+      {
+        "unit": "11-109EA1",
+        "beds": 1,
+        "baths": 1,
+        "price": 1506,
+        "date": "avail Dec 23 (base rent; total monthly $1,586.50) 811sf"
+      },
+      {
+        "unit": "11-102HA3",
+        "beds": 1,
+        "baths": 1,
+        "price": 1531,
+        "date": "avail Feb 3 (total $1,611.50) 813sf"
+      },
+      {
+        "unit": "17-102HA3",
+        "beds": 1,
+        "baths": 1,
+        "price": 1531,
+        "date": "avail now 813sf"
+      },
+      {
+        "unit": "17-110EA1B",
+        "beds": 1,
+        "baths": 1,
+        "price": 1606,
+        "date": "avail Dec 25 820sf"
+      },
+      {
+        "unit": "15-105EB1",
+        "beds": 2,
+        "baths": 2,
+        "price": 1844,
+        "date": "avail now 1124sf"
+      },
+      {
+        "unit": "17-106HB2",
+        "beds": 2,
+        "baths": 2,
+        "price": 1851,
+        "date": "avail Jan 16 1209sf"
+      },
+      {
+        "unit": "9-101HC2",
+        "beds": 3,
+        "baths": 2,
+        "price": 2229,
+        "date": "avail now 1345sf"
+      },
+      {
+        "unit": "1-101EC1",
+        "beds": 3,
+        "baths": 2,
+        "price": 2293,
+        "date": "avail Feb 2 1345sf"
+      }
+    ],
+    "other_candidates": [
+      {
+        "url": "https://eastatinnovation.com/floorplans/",
+        "note": "OWN SITE (not realtor) renamed East at Innovation. Platform: SightMap (Engrain) embed https://sightmap.com/embed/8xvr5mkmwjk, list view readable, 12 units. Tower pricing script cdn.jonahdigital.com widget + rpm.expenseguide.com/api/engrain/v1/assets/ptw4bsvgw0m/expenses (Jonah Digital site). Shows Total Monthly Price and Base Rent, lease 12/16 months."
+      },
+      {
+        "url": "https://starlightinvest.com/properties/hudson-at-east",
+        "note": "Owner page, no prices"
+      }
+    ],
+    "notes": "Address NOT confirmed from own site (no address text found on floorplans/contact); ILS all say 12530 Innovation East Dr. Verdict means no local realtor; use own-site SightMap embed as the pricing source."
+  }
+]

@@ -71,9 +71,18 @@ def sha(o):
 
 
 # ------------------------------------------------------------------ 1. map
+def held(d):
+    """objectIDs that build_json marked publish_hold (resolutions.json): kept in the data, never published."""
+    f = d / "out" / "buildings.json"
+    return {b["objectID"]: b["publish_hold"] for b in (json.loads(f.read_text()) if f.exists() else []) if b.get("publish_hold")}
+
+
 def cmd_map(a):
     rmr, d = campus_ids(a.campus)
-    conf = json.loads((d / "listing_config.json").read_text())["properties"]
+    hold = held(d)
+    conf = [p for p in json.loads((d / "listing_config.json").read_text())["properties"] if p["objectID"] not in hold]
+    if hold:
+        print(f"skipping {len(hold)} held buildings (publish_hold)")
     out = d / "publish" / "rmr_ids.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     known = json.loads(out.read_text()) if out.exists() else {}
@@ -378,8 +387,12 @@ def cmd_plan(a):
     m = mcp()
     batches, review = [], [f"# {rmr} floor-plan and photo update from {units_f.name}", "",
                            "Dry run. Nothing was written. Approve per building (see README).", ""]
+    hold = held(d)
     for oid, bid in sorted(ids.items()):
         if a.only and oid not in a.only.split(","):
+            continue
+        if oid in hold:
+            review.append(f"- held, not published: {oid} ({hold[oid]})")
             continue
         if not bid or (oid not in rows and not (photos.get(oid) or {}).get("gallery")):
             continue

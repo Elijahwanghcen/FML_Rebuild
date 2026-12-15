@@ -1,0 +1,2674 @@
+{
+ "_comment": "written by enrich_listings.py; locked pins are kept verbatim",
+ "properties": [
+  {
+   "objectID": "lumen-on-ninth",
+   "property_name": "Lumen on Ninth",
+   "address": "76 E NINTH AVE, COLUMBUS, OH 43201",
+   "building_type": "dorm",
+   "source_id": "src_d1b2ddcc",
+   "backend": "cg_synergy",
+   "url": "https://lumenonninth.com/floor-plans/",
+   "params": {
+    "domain": "lumenonninth.com"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "luxe-belle",
+   "property_name": "Luxe Belle",
+   "address": "1529 N. High Street, Columbus, OH 43201",
+   "building_type": "student_housing",
+   "source_id": "src_e3cdd1b7",
+   "backend": "gogetter_wc_floorplans",
+   "url": "https://luxebellecolumbus.com/rates-floorplans/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "altitude-columbus",
+   "property_name": "Altitude Columbus",
+   "address": "1150 Kinnear Road, Columbus, OH 43212",
+   "building_type": "student_housing",
+   "source_id": "src_a2ec0842",
+   "backend": "leaseleads_embed",
+   "url": "https://altitudecolumbus.com/floor-plans/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "wilson-place",
+   "property_name": "Wilson Place",
+   "address": "15 E. Lane Ave, Columbus, OH 43201",
+   "building_type": "student_housing",
+   "source_id": "src_1fb4436e",
+   "backend": "plan_gallery",
+   "url": "https://www.wilsonplaceapartments.com/",
+   "params": {
+    "img_regex": "^WP-floor-plans_(?P<name>[A-Za-z]+?)_(?:72|new)",
+    "full_size": "link",
+    "facts_from": [
+     "section"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "extractor_type": "http",
+   "lock_note": "TheGem WordPress gallery under bed/bath tabs (#2BED2BATH...): plan name in the image file name WP-floor-plans_<name>_72, beds/baths from the tab; full size = parent link -thegem-gallery-fullwidth. No prices on the site."
+  },
+  {
+   "objectID": "lark-columbus",
+   "property_name": "Lark Columbus",
+   "address": "1355 N. High St, Columbus, OH 43201",
+   "building_type": "student_housing",
+   "source_id": "src_92eb7934",
+   "backend": "ion_wp_rates",
+   "url": "https://larkcolumbus.com/rates-floorplans/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "tribeca-columbus",
+   "property_name": "Tribeca Columbus",
+   "address": "720 W. 3rd Avenue, Columbus, OH 43212",
+   "building_type": "apartment",
+   "source_id": "src_99b2ff44",
+   "backend": "sightmap",
+   "url": "https://www.tribecacolumbus.com/pricing",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/y8pxkd2jv19/sightmaps/71101",
+    "unwrap_json_labels": true
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-griff",
+   "property_name": "The Griff",
+   "address": "1234 Steelwood Rd, Columbus, OH 43212",
+   "building_type": "student_housing",
+   "source_id": "src_94a47d0a",
+   "backend": "entrata_pp",
+   "url": "https://entratasnipit.thegriffosu.com/columbus/the-griff/student/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "park-place-apartments-weinland-park",
+   "property_name": "Park Place Apartments - Weinland Park",
+   "address": "90 E 8th Ave, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_c931be47",
+   "backend": "sevenrent_units",
+   "url": "https://www.7rent.com/90e8thave",
+   "params": {
+    "unit_link": "https://www\\.7rent\\.com/90-e-8th-ave-\\d+"
+   },
+   "detected_rows": 10,
+   "detected_priced": 10,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked_from": "ohio_state_realtor_pass_verified_2026-12-14",
+   "lock_note": "helper C read 7rent 90 E 8th Ave as a different building; the roster row IS 90 E 8th Ave (Park Place)",
+   "note": "Realtor pass 2026-12-14: 7rent.com (local Columbus landlord) community page 90 E 8th Ave links unit pages #1-#10 (2bd/2ba townhomes, sqft incl. finished basement); one listed_unit row per priced unit, kept when Leased, with status and next available date in availability. Real address 90 E 8th Ave; the roster row says 354 E 11th Ave, which is Grant Commons (roster address left unchanged). Previous pin: text_plan_live (no rents on the community page)."
+  },
+  {
+   "objectID": "makley-place",
+   "property_name": "Makley Place",
+   "address": "210 W. 5th Ave., Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_e7a6a0af",
+   "backend": "text_plan_live",
+   "url": "https://makleyplace.com/floor-plans/",
+   "params": {
+    "studio_lines": true
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "university-village-apartments",
+   "property_name": "University Village Apartments",
+   "address": "2981 Olentangy River Road, Columbus, OH 43202",
+   "building_type": "apartment",
+   "source_id": "src_1e99e741",
+   "backend": "entrata_pp",
+   "url": "https://universityvillageosu.prospectportal.com/columbus-col/university-village-uv/conventional/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "the-view-on-high",
+   "property_name": "The View on High",
+   "address": "2020 N High St, Columbus, OH 43201, USA",
+   "building_type": "student_housing",
+   "source_id": "src_6a0a7a80",
+   "backend": "entrata_pp",
+   "url": "https://entrata.theviewonhigh.com/columbus/the-view-on-high/student/",
+   "params": {
+    "unpriced_label": "Call for pricing"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "extractor_type": "dom",
+   "lock_note": "Entrata student portal lists named plans with images and no rents; entrata_pp kept, params.unpriced_label marks them Call for pricing."
+  },
+  {
+   "objectID": "blume-on-16th",
+   "property_name": "Blume On 16th",
+   "address": "88 E 16th Ave, Columbus, OH 43201",
+   "building_type": "student_housing",
+   "source_id": "src_f1cf061c",
+   "backend": "plan_gallery",
+   "url": "https://www.blumeon16th.com/floor-plans/",
+   "params": {
+    "alt_regex": "^[0-9]x[0-9](?:\\.5)?(?: [A-Z])? floor plan$",
+    "name_from": "text_after",
+    "price_label": "Call for Pricing"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "extractor_type": "http",
+   "lock_note": "Was text_plan_live (names, images attached from the saved page: 6x6 C got the 6x6 A image). Each card has its own '<plan> floor plan' image, the name and '4 Bed | 3 Bath' after it, and 'Call for Pricing'."
+  },
+  {
+   "objectID": "rambler-columbus-apartments",
+   "property_name": "Rambler Columbus Apartments",
+   "address": "222 W Lane Ave, Columbus, OH 43201, USA",
+   "building_type": "student_housing",
+   "source_id": "src_2e333f4d",
+   "backend": "entrata_pp",
+   "url": "https://ramblercolumbus.prospectportal.com/columbus/rambler-columbus/student/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "riverwatch-tower",
+   "property_name": "Riverwatch Tower",
+   "address": "364 W Lane Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_b507687b",
+   "backend": "unit_price_lines",
+   "url": "https://riverwatchtower.com/our-listing/",
+   "params": {
+    "render": true,
+    "bare_price": true,
+    "max_rows": 200
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "founders-apartments",
+   "property_name": "Founders Apartments",
+   "address": "555 W 5th Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_22c7c5e9",
+   "backend": "sightmap",
+   "url": "https://www.foundersapartments.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/9zw4zq99v87/sightmaps/115200"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "harrison-park-apartments",
+   "property_name": "Harrison Park Apartments",
+   "address": "565 W. First Ave., Columbus, OH 43215",
+   "building_type": "apartment",
+   "source_id": "src_b153c3ba",
+   "backend": "rentcafe_cards",
+   "url": "https://www.harrisonpark-apts.com/floorplans",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "stadium-view-apartments",
+   "property_name": "Stadium View Apartments",
+   "address": "1821 Kenny Road, Columbus, OH 43212",
+   "building_type": "apartment",
+   "source_id": "src_b6912106",
+   "backend": "text_rows",
+   "url": "https://www.thestadiumviewapartments.com/",
+   "params": {
+    "price_basis": "advertised_range",
+    "note": "home page states one rent range for the 1 and 2 bedroom plans together; not a specific unit",
+    "prefer": {
+     "backend": "duda_appfolio_feed",
+     "url": "https://www.thestadiumviewapartments.com/availability",
+     "params": {
+      "feed_url": "https://www.thestadiumviewapartments.com/rts/collections/public/4a1343b0/runtime/collection/appfolio-listings/query-data?pageSize=100",
+      "address_match": [
+       "Stadium View Apartments",
+       "858 Kinnear"
+      ]
+     }
+    },
+    "patterns": [
+     {
+      "pattern": "1 Bedroom Button (?:\\(img:[^)]*\\) )?2 Bedroom Button Terms Rent \\$(?P<price>[\\d,]+) - \\$(?P<price_hi>[\\d,]+)",
+      "name": "1-2 bed (rent range)"
+     }
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "ohio_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: the site's real address is 858 Kinnear Rd, Columbus 43212 (the roster's 1821 Kenny Road is Kenny Road Apartments; roster address NOT changed). Home page 'Terms Rent $925 - $1125' for 1 and 2 bedroom: one advertised-range row. Prefers the site's AppFolio feed (Duda collection) when it lists priced units (empty today)."
+  },
+  {
+   "objectID": "the-blakely",
+   "property_name": "The Blakely",
+   "address": "1399 Delashmut Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_67b6bd88",
+   "backend": "sightmap",
+   "url": "https://www.theblakelycolumbus.com/columbus/the-blakely/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/27vq6k26pox/sightmaps/78541"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "220-east-lane-avenue",
+   "property_name": "220 East Lane Avenue",
+   "address": "220 East Lane Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_d35bad4a",
+   "backend": "unit_price_lines",
+   "url": "https://gasproperties.com/property/220-e-lane-ave/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "hubbard-park-place",
+   "property_name": "Hubbard Park Place",
+   "address": "797 N Wall St, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_rpe_hubbard-park-place",
+   "backend": "rentpress_embed",
+   "url": "https://woodcompanies.com/hubbard-park-place-apartments/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http",
+   "lock_note": "Wood Companies page embeds RentPress units JSON (Elijah 12-14); same units as the AppFolio feed it replaces",
+   "detected_rows": 4,
+   "detected_priced": 4
+  },
+  {
+   "objectID": "legacy-at-jeffrey-park",
+   "property_name": "Legacy at Jeffrey Park",
+   "address": "773 Waldron St, Columbus, OH 43215, USA",
+   "building_type": "condo",
+   "source_id": "src_221e8065",
+   "backend": "sightmap",
+   "url": "https://thrivecos.com/communities/oh/columbus/jeffrey-park/legacy-at-jeffrey-park/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/rkwnq53zwd2/sightmaps/132562",
+    "label_keep": "^Legacy\\b"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-patent-at-jeffrey-park",
+   "property_name": "The Patent at Jeffrey Park",
+   "address": "301 Dickenson St, Columbus, OH 43215, USA",
+   "building_type": "condo",
+   "source_id": "src_d426c77f",
+   "backend": "sightmap",
+   "url": "https://thrivecos.com/communities/oh/columbus/jeffrey-park/the-patent-at-jeffrey-park/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/r5v5xykjpny/sightmaps/132563",
+    "label_keep": "^The Patent\\b"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-sage-at-jeffrey-park",
+   "property_name": "The Sage at Jeffrey Park",
+   "address": "680 Civitas Ave, Columbus, OH 43215, USA",
+   "building_type": "condo",
+   "source_id": "src_2feb2038",
+   "backend": "sightmap",
+   "url": "https://thrivecos.com/communities/oh/columbus/jeffrey-park/the-sage-at-jeffrey-park/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/d7p10m02vkx/sightmaps/38043",
+    "label_keep": "^The Sage\\b"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "192-w-norwich-ave",
+   "property_name": "192 W Norwich Ave",
+   "address": "192 W Norwich Ave",
+   "building_type": "apartment",
+   "source_id": "src_03019bad",
+   "backend": "webflow_unit_listings",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings",
+   "params": {
+    "address_match": [
+     "192 W Norwich Ave"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-beeker",
+   "property_name": "The Beeker",
+   "address": "115 E 5th Ave, Columbus, OH 43201, USA",
+   "building_type": "condo",
+   "source_id": "src_8ce11eb5",
+   "backend": "rentcafe_cards",
+   "url": "https://www.thebeekercolumbus.com/floorplans",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "meridian-at-grandview",
+   "property_name": "Meridian at Grandview",
+   "address": "1401 Aschinger Blvd, Columbus, OH 43212, USA",
+   "building_type": "condo",
+   "source_id": "src_b57dc5c0",
+   "backend": "rentcafe_cards",
+   "url": "https://www.meridianatgrandview.com/floorplans",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "985-high",
+   "property_name": "985 High",
+   "address": "985 N High St, Columbus, OH 43201, USA",
+   "building_type": "condo",
+   "source_id": "src_6b8734b8",
+   "backend": "rentcafe_cards",
+   "url": "https://www.985highcolumbus.com/floorplans",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "colony-club-apartments",
+   "property_name": "Colony Club Apartments﻿",
+   "address": "1190 Chambers Rd, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_496dab28",
+   "backend": "text_rows",
+   "url": "https://irp.cdn-website.com/359d2136/files/uploaded/2026+Colony+Club+Brochure.pdf",
+   "params": {
+    "fetch": "pdf_ocr",
+    "pdf_first_page": 2,
+    "pdf_last_page": 2,
+    "price_basis": "advertised_range",
+    "note": "brochure PDF 'Floorplans & Pricing' (read by OCR); range for the layout, not a specific unit",
+    "prefer": {
+     "backend": "duda_appfolio_feed",
+     "url": "https://www.colonyclubohio.com/availability",
+     "params": {
+      "feed_url": "https://www.colonyclubohio.com/rts/collections/public/359d2136/runtime/collection/appfolio-listings/query-data?pageSize=100",
+      "address_match": [
+       "1190 chambers"
+      ]
+     }
+    },
+    "fallback": {
+     "backend": "text_rows",
+     "url": "https://www.colonyclubohio.com/",
+     "params": {
+      "price_basis": "advertised_range",
+      "note": "home page RENT RANGE for the whole property (the brochure PDF could not be read)",
+      "patterns": [
+       {
+        "pattern": "RENT RANGE \\| \\$(?P<price>[\\d,]+) - \\$(?P<price_hi>[\\d,]+)",
+        "name": "1-2 bed (property rent range)"
+       }
+      ]
+     }
+    },
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?:One|Two|Three) Bedroom(?: [A-Z][a-z]+)*?) Layout\\W+(?:\\w\\W+)?Price: \\$(?P<price>[\\d,]+) to \\$(?P<price_hi>[\\d,]+)\\W+(?:\\w\\W+)?(?P<sqft>\\d{3,4}) sq",
+      "label": "{name} (rent range)"
+     }
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "ohio_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: brochure PDF page 2 'Floorplans & Pricing' has no text layer; read by OCR (pdftoppm + tesseract, installed via Homebrew): One Bedroom $940-$1225, Two Bedroom $1085-$1395. Prefers the AppFolio feed when it lists priced units; falls back to the home page 'RENT RANGE | $940 - $1395' when OCR is unavailable."
+  },
+  {
+   "objectID": "iron-works-at-jeffrey-park",
+   "property_name": "Iron Works at Jeffrey Park",
+   "address": "772 N 4th St, Columbus, OH 43215, USA",
+   "building_type": "condo",
+   "source_id": "src_6a920bd6",
+   "backend": "sightmap",
+   "url": "https://thrivecos.com/communities/oh/columbus/jeffrey-park/iron-works-at-jeffrey-park/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/60p7qkqew7n/sightmaps/132561",
+    "label_keep": "^Iron Works\\b"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "flats-on-vine",
+   "property_name": "Flats on Vine",
+   "address": "205 Vine St, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_3b535043",
+   "backend": "realpage_cms_site",
+   "url": "https://www.flatsonvine.com/Floor-plans.aspx",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "arena-crossing-apartments",
+   "property_name": "Arena Crossing Apartments",
+   "address": "425 N Front St, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_9ca4f30b",
+   "backend": "realpage_cms_site",
+   "url": "https://www.arenacrossing.com/Floor-plans.aspx",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "94-e-18th-ave",
+   "property_name": "94 E 18th Ave",
+   "address": "94 E 18th Ave",
+   "building_type": "apartment",
+   "source_id": "src_03019bad",
+   "backend": "webflow_unit_listings",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings",
+   "params": {
+    "address_match": [
+     "94 E 18th Ave"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "96-e-woodruff-ave",
+   "property_name": "96 E Woodruff Ave",
+   "address": "96 E Woodruff Ave",
+   "building_type": "apartment",
+   "source_id": "src_03019bad",
+   "backend": "webflow_unit_listings",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings",
+   "params": {
+    "address_match": [
+     "96 E Woodruff Ave"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "102-w-8th-ave",
+   "property_name": "102 W. 8th Ave.",
+   "address": "102 W. 8th Ave., Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_c3f1b9c2",
+   "backend": "unit_price_lines",
+   "url": "https://gasproperties.com/property/102-w-8th-ave/301-2/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "53-w-8th-ave",
+   "property_name": "53 W 8th Ave",
+   "address": "53 W 8th Ave",
+   "building_type": "apartment",
+   "source_id": "src_03019bad",
+   "backend": "webflow_unit_listings",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings",
+   "params": {
+    "address_match": [
+     "53 W 8th Ave"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "lantern-square-apartments",
+   "property_name": "Lantern Square Apartments",
+   "address": "1444 N High St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_03019bad",
+   "backend": "webflow_unit_listings",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings",
+   "params": {
+    "address_match": [
+     "1444 N High St"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "4th-5th",
+   "property_name": "4th & 5th",
+   "address": "1206 N 4th St, Columbus, OH 43201, USA",
+   "building_type": "condo",
+   "source_id": "src_f91054b8",
+   "backend": "sightmap",
+   "url": "https://thrivecos.com/communities/oh/columbus/4th-5th/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/yjp2027zwxl/sightmaps/75936"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "grant-park-apartments",
+   "property_name": "Grant Park Apartments",
+   "address": "1298 N Grant Ave #105, Columbus, OH 43201, USA",
+   "building_type": "condo",
+   "source_id": "src_c5c233da",
+   "backend": "floorplan_tiles",
+   "url": "https://www.grantparkohio.com/floorplans",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-edge",
+   "property_name": "The Edge",
+   "address": "1357 Edgehill Rd, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_b19607cd",
+   "backend": "sightmap",
+   "url": "https://www.theedgecolumbus.com/columbus/the-edge/conventional/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/yjp243z5vxl/sightmaps/102020"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "lusso-apartments-in-italian-village",
+   "property_name": "Lusso Apartments in Italian Village",
+   "address": "370 Carmelina Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_14d35105",
+   "backend": "entrata_unit_cards",
+   "url": "https://lussoapts.prospectportal.com/columbus/lusso/conventional/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-residences-at-the-sutton",
+   "property_name": "The Residences at the Sutton",
+   "address": "30 W 1st Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_8dc9c4fc",
+   "backend": "sightmap",
+   "url": "http://www.thesuttoncolumbus.com/all-floor-plans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/gow321ryp2m/sightmaps/102413",
+    "unwrap_json_labels": true
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "village-west-apartments",
+   "property_name": "Village West Apartments",
+   "address": "884 Thurber Dr W, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_aa486b06",
+   "backend": "entrata_bb_cards",
+   "url": "https://villagewestapartments.prospectportal.com/columbus/village-west/conventional/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-city-apartments",
+   "property_name": "The City Apartments",
+   "address": "2875 Olentangy River Rd, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_4f7c1e98",
+   "backend": "rentcafe_cards",
+   "url": "https://www.liveatthecity.com/floorplans",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "river-house-apartments",
+   "property_name": "River House Apartments",
+   "address": "891 Ingleside Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_50f449ef",
+   "backend": "jonah_detail_json",
+   "url": "https://riverhousecolumbus.com/floorplans/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "fifth-x-northwest",
+   "property_name": "Fifth x Northwest",
+   "address": "1350 W 5th Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_ceed668b",
+   "backend": "sightmap",
+   "url": "https://www.fifthxnorthwest.com/pricing",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/5eveq6dnvqo/sightmaps/114530"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "grandview-village-apartments",
+   "property_name": "Grandview Village Apartments",
+   "address": "1444 Chesapeake Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_80ca9230",
+   "backend": "inventory_models",
+   "url": "https://www.liveatgrandviewvillage.com/models",
+   "params": {
+    "tag": "Grandview Village"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "two-twenty-vine-apartments",
+   "property_name": "Two Twenty Vine Apartments",
+   "address": "220 Vine St, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_4e97b326",
+   "backend": "realpage_cms_site",
+   "url": "https://220vine.com/Floor-plans.aspx",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-thomas-at-gvx",
+   "property_name": "The Thomas at GVX",
+   "address": "710 Grandview Xing Wy, Columbus, OH 43215, USA",
+   "building_type": "condo",
+   "source_id": "src_8359e153",
+   "backend": "sightmap",
+   "url": "https://thrivecos.com/communities/oh/columbus/gvx/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/8ywk9o29vlx/sightmaps/132639",
+    "label_keep": "^The Thomas\\b"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "one-at-the-peninsula",
+   "property_name": "One at the Peninsula",
+   "address": "111 Belle Street, Columbus, OH 43215",
+   "building_type": "apartment",
+   "source_id": "src_c57c961a",
+   "backend": "sightmap",
+   "url": "https://oneatthepeninsula.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/1ywymlj7wq0/sightmaps/100330",
+    "unwrap_json_labels": true
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "33-e-13th-avenue",
+   "property_name": "33 E. 13th Avenue",
+   "address": "33 E. 13th Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_9f2b6dff",
+   "backend": "unit_price_lines",
+   "url": "https://gasproperties.com/property/33-e-13th-avenue-columbus-oh-43201/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "ravine-flats-at-iuka",
+   "property_name": "Ravine Flats at Iuka",
+   "address": "2005 Iuka Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_3529f4dd",
+   "backend": "plan_gallery",
+   "url": "https://ravineflats.com/",
+   "params": {
+    "img_regex": "^Iuka-[A-Z-]+-FP",
+    "full_size": "link",
+    "name_from": "text_after",
+    "facts_from": [
+     "section"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "extractor_type": "http",
+   "lock_note": "Schiff Properties TheGem gallery (same template as Wilson Place): caption after each image is the plan name (Iuka C, Iuka G & J ...), beds/baths from the tab. No prices."
+  },
+  {
+   "objectID": "1907-summit-st",
+   "property_name": "1907 Summit St",
+   "address": "1907 Summit St",
+   "building_type": "apartment",
+   "source_id": "src_03019bad",
+   "backend": "webflow_unit_listings",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings",
+   "params": {
+    "address_match": [
+     "1907 Summit St"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "65-smith-pl",
+   "property_name": "65 Smith Pl",
+   "address": "65 Smith Pl",
+   "building_type": "apartment",
+   "source_id": "src_f0b0860a",
+   "backend": "unit_price_lines",
+   "url": "https://www.7rent.com/65-smith-pl-4",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "fisher-commons",
+   "property_name": "Fisher Commons",
+   "address": "900 Nettle Dr, Columbus, OH 43221, USA",
+   "building_type": "apartment",
+   "source_id": "src_aecaf06b",
+   "backend": "jonah_detail_json",
+   "url": "https://www.fishercommons.com/floorplans/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "luxe-23",
+   "property_name": "Luxe 23",
+   "address": "1079 N High St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_3d6e3ddd",
+   "backend": "appfolio_smart",
+   "url": "https://www.liveluxe23.com/floorplans",
+   "params": {
+    "portal": "https://robertweiler.appfolio.com",
+    "names": [
+     "Luxe 23"
+    ],
+    "lat": 39.98432,
+    "lng": -83.005549,
+    "street": [
+     1079,
+     "high"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "crossline",
+   "property_name": "Crossline",
+   "address": "300 E 5th Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_a926bdf3",
+   "backend": "rentcafe_cards",
+   "url": "https://www.crosslinecolumbus.com/floorplans",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "fireproof-apartments",
+   "property_name": "Fireproof Apartments",
+   "address": "1020 N High St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_fb45593b",
+   "backend": "sightmap",
+   "url": "https://www.fireproofshortnorth.com/columbus/fireproof/conventional/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/8epml2m0v6d/sightmaps/78523"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "brunner-building",
+   "property_name": "Brunner Building",
+   "address": "936 N High St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_rpe_brunner-building",
+   "backend": "rentpress_embed",
+   "url": "https://woodcompanies.com/brunner-building-apartments",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http",
+   "lock_note": "Wood Companies page embeds RentPress units JSON (Elijah 12-14); same units as the AppFolio feed it replaces",
+   "detected_rows": 2,
+   "detected_priced": 2
+  },
+  {
+   "objectID": "the-hub",
+   "property_name": "The Hub",
+   "address": "20 E Hubbard Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_c47cd7b4",
+   "backend": "sightmap",
+   "url": "https://www.thehubshortnorth.com/columbus/the-hub/conventional/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/yzvgxel6wln/sightmaps/79033"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "park-monroe",
+   "property_name": "Park Monroe",
+   "address": "770 Thurber Dr E, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_1c877ba4",
+   "backend": "sightmap",
+   "url": "https://www.parkmonroeapartments.com/columbus/park-monroe/conventional/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/yjp240l5vxl/sightmaps/92266"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "morrison-building",
+   "property_name": "Morrison Building",
+   "address": "822 Williams Ave, Grandview Heights, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_020f3e5c",
+   "backend": "realpage_cms_site",
+   "url": "https://apartmentsattheyard.com/Floor-plans.aspx",
+   "params": {
+    "site_id": "8942669"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-broadview",
+   "property_name": "The Broadview",
+   "address": "1471 Ida Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_7a758bc4",
+   "backend": "sightmap",
+   "url": "https://www.broadviewcolumbus.com/columbus/the-broadview/conventional/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/8ywkdx82plx/sightmaps/82187"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "flats-ii",
+   "property_name": "Flats II",
+   "address": "250 Vine St, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_c54a13a5",
+   "backend": "realpage_cms_site",
+   "url": "https://www.flats2.com/Floor-plans.aspx",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-guild",
+   "property_name": "The Guild",
+   "address": "303 E 6th Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_e1073326",
+   "backend": "rentcafe_cards",
+   "url": "https://www.theguildcolumbus.com/floorplans",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "kenny-road-apartments",
+   "property_name": "Kenny Road Apartments",
+   "address": "1821 Kenny Rd, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_9f78563c",
+   "backend": "text_rows",
+   "url": "https://www.kennyroadapartments.com/",
+   "params": {
+    "price_basis": "advertised_range",
+    "note": "home page states one rent range for the 1 bedroom plan; not a specific unit",
+    "prefer": {
+     "backend": "duda_appfolio_feed",
+     "url": "https://www.kennyroadapartments.com/availability",
+     "params": {
+      "feed_url": "https://www.kennyroadapartments.com/rts/collections/public/0b747ade/runtime/collection/appfolio-listings/query-data?pageSize=100",
+      "address_match": [
+       "Kenny Road Apartments",
+       "1821 Kenny Rd"
+      ]
+     }
+    },
+    "patterns": [
+     {
+      "pattern": "1 Bedroom Button Terms Rent \\$(?P<price>[\\d,]+) - \\$(?P<price_hi>[\\d,]+)",
+      "name": "1 bed (rent range)",
+      "beds": "1"
+     }
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "ohio_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: home page '1 BEDROOM Terms Rent $879 - $915': one advertised-range row. Prefers the site's AppFolio feed when it lists priced units (empty today)."
+  },
+  {
+   "objectID": "manchester-building",
+   "property_name": "Manchester Building",
+   "address": "825 Junction Wy, Grandview Heights, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_cd169cc1",
+   "backend": "realpage_cms_site",
+   "url": "https://apartmentsattheyard.com/Floor-plans.aspx",
+   "params": {
+    "site_id": "4252740"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "olentangy-village",
+   "property_name": "Olentangy Village",
+   "address": "2907 N High St, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_05347802",
+   "backend": "text_plan_live",
+   "url": "http://www.olentangyvillage.com/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "devon-at-the-yard",
+   "property_name": "Devon at the Yard",
+   "address": "875 W 1st Ave",
+   "building_type": "condo",
+   "source_id": "src_f04ed852",
+   "backend": "realpage_cms_site",
+   "url": "https://apartmentsattheyard.com/Floor-plans.aspx",
+   "params": {
+    "site_id": "9073951"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "new-yorker-townhouses",
+   "property_name": "New Yorker Townhouses",
+   "address": "411 Buttles Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_4c20b050",
+   "backend": "appfolio_smart",
+   "url": "https://www.lykenscompanies.com/",
+   "params": {
+    "portal": "https://lykens.appfolio.com",
+    "names": [
+     "New Yorker Townhouses"
+    ],
+    "lat": 39.977293,
+    "lng": -83.015114,
+    "radius_m": 100,
+    "street": [
+     411,
+     "buttles"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-rise",
+   "property_name": "The Rise",
+   "address": "825 Cleveland Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_a38251d1",
+   "backend": "sightmap",
+   "url": "https://www.therisecolumbus.com/columbus/the-rise/conventional/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/60p7xn8ev7n/sightmaps/78235"
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "king-avenue-apartments",
+   "property_name": "King Avenue Apartments",
+   "address": "1428 King Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_504c6599",
+   "backend": "entrata_bb_cards",
+   "url": "https://kingavenue.prospectportal.com/columbus/king-avenue/conventional/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "riverview-place-apartments",
+   "property_name": "Riverview Place Apartments",
+   "address": "810 Riverview Dr #17b, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_d009eb03",
+   "backend": "appfolio_smart",
+   "url": "https://www.alphapartnersmanagement.com/riverview-place",
+   "params": {
+    "portal": "https://alphapartners.appfolio.com",
+    "names": [
+     "Riverview Place Apartments"
+    ],
+    "lat": 40.024898,
+    "lng": -83.034767,
+    "street": [
+     810,
+     "riverview"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "lennox-flats",
+   "property_name": "Lennox Flats",
+   "address": "815 Kinnear Rd, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_c683b6e1",
+   "backend": "entrata_pp",
+   "url": "https://lennoxflats.prospectportal.com/columbus/lennox-flats/student/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "fourth-crossing",
+   "property_name": "Fourth Crossing",
+   "address": "1112 N 4th St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_d21bbd7e",
+   "backend": "appfolio_smart",
+   "url": "http://lykenscompanies.com/",
+   "params": {
+    "portal": "https://lykens.appfolio.com",
+    "names": [
+     "Fourth Crossing"
+    ],
+    "lat": 39.986008,
+    "lng": -82.999214,
+    "radius_m": 20,
+    "street": [
+     1112,
+     "4th"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "180-detroit",
+   "property_name": "180 Detroit",
+   "address": "180 Detroit Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_8beaf240",
+   "backend": "appfolio_smart",
+   "url": "http://lykenscompanies.com/",
+   "params": {
+    "portal": "https://lykens.appfolio.com",
+    "names": [
+     "180 Detroit"
+    ],
+    "lat": 39.984949,
+    "lng": -83.00013,
+    "radius_m": 30,
+    "street": [
+     180,
+     "detroit"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "the-woodford-apartments",
+   "property_name": "The Woodford Apartments",
+   "address": "1378 King Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_8f6885cf",
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.my1stplace.com/rentals/",
+   "params": {
+    "feed_url": "https://www.my1stplace.com/rts/collections/public/3f264ac0/runtime/collection/appfolio-listings/query-data?pageSize=100",
+    "address_match": [
+     "The Woodford Apartments",
+     "1378 King Ave"
+    ]
+   },
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "tivoli-apartments",
+   "property_name": "Tivoli Apartments",
+   "address": "412 Thurber Dr W, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_0262e1a9",
+   "backend": "entrata_bb_cards",
+   "url": "https://www.thetivoliapartments.com/columbus/tivoli-apartments/conventional/",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "http"
+  },
+  {
+   "objectID": "somerset-square-apartments",
+   "property_name": "Somerset Square Apartments",
+   "address": "1751 Kenny Road, Columbus, OH 43212",
+   "building_type": "apartment",
+   "source_id": "src_723e0dc9",
+   "backend": "rentcafe_cards",
+   "url": "https://www.somersetsquareapartments.com/floorplans",
+   "params": {},
+   "locked": true,
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "extractor_type": "dom"
+  },
+  {
+   "objectID": "the-urban",
+   "property_name": "The Urban",
+   "address": "200 W Norwich Ave, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_018ae73f",
+   "backend": "data_plan_cards",
+   "extractor_type": "http",
+   "url": "https://www.theurbanohio.com/floor-plans",
+   "params": {},
+   "locked": true,
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "uncommon-columbus",
+   "property_name": "Uncommon Columbus",
+   "address": "1396 N High St, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_128abbb2",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entrata.uncommoncolumbus.com/columbus/uncommon-columbus/student/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 19,
+   "detected_priced": 19,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "peer-on-7th",
+   "property_name": "Peer on 7th",
+   "address": "50 E 7th Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_9d75a7ed",
+   "backend": "entrata_pp",
+   "extractor_type": "dom",
+   "url": "https://entratasnipit.peeron7th.com/columbus/peer-on-7th/student/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 16,
+   "detected_priced": 15,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "statehouse-varsity",
+   "property_name": "StateHouse Varsity",
+   "address": "11 E 17th Ave., Columbus, OH 43210",
+   "building_type": "apartment",
+   "source_id": "src_cce3db5a",
+   "backend": "entrata_pp",
+   "extractor_type": "dom",
+   "url": "https://entrata.statehousecolumbus.com/columbus/statehouse-varsity/student/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-aubrey",
+   "property_name": "The Aubrey",
+   "address": "114 E 5th Ave, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_d051ecca",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://www.livetheaubrey.com/columbus/the-aubrey/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 27,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-ave",
+   "property_name": "The Ave",
+   "address": "3688 Brinell Street West, Columbus, OH 43214",
+   "building_type": "apartment",
+   "source_id": "src_7053f1d8",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://www.theaveapartments.com/columbus-columbus-apartments/the-ave-apartments-for-rent-in-clintonville-columbus,-oh/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 10,
+   "detected_priced": 10,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "langham",
+   "property_name": "Langham",
+   "address": "1124 Chambers Road, Columbus, OH 43212",
+   "building_type": "apartment",
+   "source_id": "src_3cf0c86f",
+   "backend": "rentpress_json",
+   "extractor_type": "http",
+   "url": "https://thegrandviewcollection.com/floorplans/",
+   "params": {
+    "property_name": "Langham"
+   },
+   "locked": true,
+   "detected_rows": 10,
+   "detected_priced": 7,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "steel-house",
+   "property_name": "Steel House",
+   "address": "1211 Chambers Rd, Columbus, OH 43212",
+   "building_type": "apartment",
+   "source_id": "src_30dde032",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.steelhousecolumbus.com/columbus/steel-house/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 8,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "lane-lofts",
+   "property_name": "Lane Lofts",
+   "address": "1399 W Lane Ave, Columbus, OH 43221",
+   "building_type": "apartment",
+   "source_id": "src_ab13aed1",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.livelanelofts.com/columbus/lane-lofts/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 20,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "grandview-apartments",
+   "property_name": "Grandview Apartments",
+   "address": "1717 Canvasback Lane, Columbus, OH 43215",
+   "building_type": "apartment",
+   "source_id": "src_d81d479b",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.columbusgrandviewapts.com/columbus/grandview-apartments/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 6,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "trotter-s-park",
+   "property_name": "Trotter's Park",
+   "address": "720 Michigan Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_918a4426",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.trotterspark.com/columbus/trotters-park/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "grant-commons",
+   "property_name": "Grant Commons",
+   "address": "354 E 11th Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_31a61295",
+   "backend": "thrive_unit_cards",
+   "extractor_type": "http",
+   "url": "https://thrivecos.com/communities/oh/columbus/weinland-park/grant-commons/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 7,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "fairfax-apartments",
+   "property_name": "Fairfax Apartments",
+   "address": "1550 Kenny Rd, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_6d5ce2c3",
+   "backend": "rentpress_json",
+   "extractor_type": "http",
+   "url": "https://thegrandviewcollection.com/floorplans/",
+   "params": {
+    "property_name": "Fairfax"
+   },
+   "locked": true,
+   "detected_rows": 9,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "green-house",
+   "property_name": "Green|House",
+   "address": "21 W 2nd Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_cba61a9d",
+   "backend": "g5_graphql_floorplans",
+   "extractor_type": "http",
+   "url": "https://www.greenhouseshortnorth.com/apartments/oh/columbus/floor-plans",
+   "params": {
+    "location_urn": "g5-cl-1qrjqeg7gp-crawford-communities-llc-columbus-oh"
+   },
+   "locked": true,
+   "detected_rows": 25,
+   "detected_priced": 16,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "stella-apartments-in-italian-village",
+   "property_name": "Stella Apartments in Italian Village",
+   "address": "1055 Lusso Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_e8ccfeba",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://stellaapartments.prospectportal.com/columbus/stella/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 11,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-thurber-apartments",
+   "property_name": "The Thurber Apartments",
+   "address": "684 Thurber Dr W, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_b201850a",
+   "backend": "rentcafe_fp_detail",
+   "extractor_type": "http",
+   "url": "https://www.thurberliving.com/apartments/oh/columbus/thurber-gate-apartments/default.aspx",
+   "params": {
+    "extra_urls": [
+     "https://www.thurberliving.com/apartments/oh/columbus/thurber-gate-apartments0/default.aspx"
+    ]
+   },
+   "locked": true,
+   "detected_rows": 4,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "600-goodale",
+   "property_name": "600 Goodale",
+   "address": "600 W Goodale St, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_c39f4863",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.600goodale.com/columbus/600-goodale/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 24,
+   "detected_priced": 7,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "apartments-on-edgehill",
+   "property_name": "Apartments on Edgehill",
+   "address": "1295 Edgehill Rd #10, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_b5188bc8",
+   "backend": "name_stack_cards",
+   "extractor_type": "http",
+   "url": "https://www.edgehillapartment.com/all-floor-plans",
+   "params": {},
+   "locked": true,
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "essex-apartments",
+   "property_name": "Essex Apartments",
+   "address": "1145 Chambers Rd, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_642d6788",
+   "backend": "rentpress_json",
+   "extractor_type": "http",
+   "url": "https://thegrandviewcollection.com/floorplans/",
+   "params": {
+    "property_name": "Essex"
+   },
+   "locked": true,
+   "detected_rows": 7,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-canterbury",
+   "property_name": "The Canterbury",
+   "address": "3440 Olentangy River Rd, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_a5971fb2",
+   "backend": "jsonld_floorplan_offers",
+   "extractor_type": "http",
+   "url": "https://www.harborgroupmanagement.com/apartments/oh/columbus/the-canterbury/floor-plans",
+   "params": {},
+   "locked": true,
+   "detected_rows": 6,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "1460-grant-apartments",
+   "property_name": "1460 Grant Apartments",
+   "address": "1460 N Grant Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_7531aa49",
+   "backend": "thrive_unit_cards",
+   "extractor_type": "http",
+   "url": "https://thrivecos.com/communities/oh/columbus/weinland-park/1460-grant/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "kingsbury-plaza",
+   "property_name": "Kingsbury Plaza",
+   "address": "1312 King Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_dcc407e3",
+   "backend": "jsonld_floorplan_offers",
+   "extractor_type": "http",
+   "url": "https://www.harborgroupmanagement.com/apartments/oh/columbus/kingsbury-plaza/floor-plans",
+   "params": {},
+   "locked": true,
+   "detected_rows": 3,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "8th-and-high-apartments",
+   "property_name": "8th and High Apartments",
+   "address": "1455 N High St, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_218e1774",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.8thandhighapartments.com/columbus/8th-and-high/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 7,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-view-on-pavey-square",
+   "property_name": "The View on Pavey Square",
+   "address": "10 W Northwood Ave, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_f36b2f4a",
+   "backend": "entrata_pp",
+   "url": "https://entrata.theviewonpaveysquare.com/columbus/the-view-on-pavey-square/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=0&",
+   "params": {
+    "unpriced_label": "Call for pricing"
+   },
+   "locked": true,
+   "extractor_type": "entrata_pp",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "lock_note": "Same as The View on High: Entrata portal plans with images, no rents; params.unpriced_label."
+  },
+  {
+   "objectID": "intro-columbus",
+   "property_name": "Intro Columbus",
+   "address": "1497 North High St, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_681491ca",
+   "backend": "entrata_pp",
+   "url": "https://applynow.introcolumbus.com/columbus/intro-columbus/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=0&is_show_map=0&",
+   "params": {},
+   "detected_rows": 18,
+   "detected_priced": 18,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "entrata_pp",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "east-village",
+   "property_name": "East Village",
+   "address": "266 Chittenden Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_9819f301",
+   "backend": "rentengine_rendered",
+   "url": "https://rentengine.io/c/ppgcolumbus?desktopViewStartAs=grid&mobileViewStartAs=grid&sortBy=id&paginate=false&defaultSortDirection=asc&multifamilyPropertyIds=4a461d95-ab92-4320-884b-f75e1e8d923d",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "rentengine_rendered",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "1944-iuka-avenue",
+   "property_name": "1944 Iuka Avenue",
+   "address": "1944 Iuka Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_a30ca93a",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "1944 Iuka",
+    "address_match": [
+     "1944 iuka"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "271-w-norwich-ave",
+   "property_name": "271 W Norwich Ave",
+   "address": "237 W Norwich Ave",
+   "building_type": "apartment",
+   "source_id": "src_d2e1cc0a",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "271 W Norwich",
+    "address_match": [
+     "271 w norwich"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "iuka-park-commons",
+   "property_name": "Iuka Park Commons",
+   "address": "442 E Northwood Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_993c7709",
+   "backend": "text_regex",
+   "url": "https://www.iukaparkcommons.com/overview/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?:Unfurnished|Furnished) (?P<beds>\\d) Bedroom) [^$]{0,90}?\\$(?P<price>[\\d,]+)/month",
+      "note": "as printed: now reserving for August 2026"
+     }
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "104-w-lane-ave",
+   "property_name": "104 W Lane Ave",
+   "address": "104 W Lane Ave, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_33d0ab2a",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "104 W Lane",
+    "address_match": [
+     "104 w lane"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "gateway-apartments-graduate-housing",
+   "property_name": "Gateway Apartments (Graduate Housing)",
+   "address": "1595 N High St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_c243884b",
+   "backend": "text_regex",
+   "url": "https://housing.osu.edu/incoming-students/graduate-professional-and-non-traditional-housing",
+   "params": {
+    "section": [
+     "Gateway Apartments",
+     "Water Fee"
+    ],
+    "patterns": [
+     {
+      "pattern": "Studio(?: \\(img:[^)]*\\))* \\$(?P<price>\\d[\\d,]*)",
+      "name": "Studio (1 resident)",
+      "beds": 0,
+      "baths": 1,
+      "note": "university rate 2026-27, per month; + $10/month water fee"
+     },
+     {
+      "pattern": "1-bedroom(?: \\(img:[^)]*\\))* \\$(?P<price>\\d[\\d,]*)",
+      "name": "1-bedroom (1 resident)",
+      "beds": 1,
+      "baths": 1,
+      "note": "university rate 2026-27, per month; + $10/month water fee"
+     },
+     {
+      "pattern": "2-bedroom(?: \\(img:[^)]*\\))* \\$(?P<price>\\d[\\d,]*)",
+      "name": "2-bedroom, whole apartment (1 resident)",
+      "beds": 2,
+      "note": "university rate 2026-27, per month, whole apartment; + $10/month water fee"
+     },
+     {
+      "pattern": "2-bedroom(?: \\(img:[^)]*\\))* \\$\\d[\\d,]* \\$(?P<price>\\d[\\d,]*)",
+      "name": "2-bedroom, per person (2 residents)",
+      "beds": 2,
+      "note": "university rate 2026-27, per person per month; + $10/month water fee"
+     },
+     {
+      "pattern": "3-bedroom(?: \\(img:[^)]*\\))* n/a n/a \\$(?P<price>\\d[\\d,]*)",
+      "name": "3-bedroom, per person (3 residents)",
+      "beds": 3,
+      "baths": 3,
+      "note": "university rate 2026-27, per person per month; + $10/month water fee"
+     }
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "353-east-13th-avenue",
+   "property_name": "353 East 13th Avenue",
+   "address": "353 East 13th Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_405386f8",
+   "backend": "text_regex",
+   "url": "https://landisproperties.com/OSUCampus.htm",
+   "params": {
+    "section": [
+     "353 E 13th Pricing",
+     "Click here to see floor plans and pictures for 353"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?P<beds>\\d)-Bedroom Flat)(?: \\([^)]*\\))? Rent \\$(?P<price>[\\d,]+)",
+      "note": "Landis OSU campus page, 353 E 13th section; lease term as printed (Aug 2027-28)"
+     }
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "chambers",
+   "property_name": "Chambers",
+   "address": "980 King Ave bldg 9apt4, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_db01248f",
+   "backend": "rentengine_rendered",
+   "url": "https://rentengine.io/c/ppgcolumbus?desktopViewStartAs=grid&mobileViewStartAs=grid&sortBy=beds&paginate=false&defaultSortDirection=asc&multifamilyPropertyIds=7fc19829-de95-4af0-9dc9-709e9d9304fd&subteamIds=c3d4d4b5-fe71-4642-9008-797d55e93520",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "rentengine_rendered",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-quinn-apartments",
+   "property_name": "The Quinn Apartments",
+   "address": "1341 Norton Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_f819a440",
+   "backend": "text_regex",
+   "url": "https://quinncolumbus.com/",
+   "params": {
+    "urls": [
+     "https://quinncolumbus.com/floorplans_details.php?id=2",
+     "https://quinncolumbus.com/floorplans_details.php?id=1",
+     "https://quinncolumbus.com/floorplans_details.php?id=10",
+     "https://quinncolumbus.com/floorplans_details.php?id=9",
+     "https://quinncolumbus.com/floorplans_details.php?id=12",
+     "https://quinncolumbus.com/floorplans_details.php?id=13",
+     "https://quinncolumbus.com/floorplans_details.php?id=14",
+     "https://quinncolumbus.com/floorplans_details.php?id=17",
+     "https://quinncolumbus.com/floorplans_details.php?id=16",
+     "https://quinncolumbus.com/floorplans_details.php?id=15",
+     "https://quinncolumbus.com/floorplans_details.php?id=8",
+     "https://quinncolumbus.com/floorplans_details.php?id=3",
+     "https://quinncolumbus.com/floorplans_details.php?id=11"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Unit [A-Z]\\.\\d(?: Alt)?) .{0,80}?(?P<baths>\\d(?:\\.\\d)?) Bathroom.{0,40}?(?P<beds>\\d) Bedroom.{0,60}?(?P<sqft>[\\d,]{3,5}) sq ft.{0,40}?\\$(?P<price>[\\d,]+)"
+     }
+    ]
+   },
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-anna-apartments",
+   "property_name": "The Anna Apartments",
+   "address": "680 Riverview Dr, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_8f7e2052",
+   "backend": "text_plan_live",
+   "url": "https://app.doorloop.com/listings?companyId=666b6d8d3d41411b333cdd61&background=FFFFFF",
+   "params": {
+    "render": true
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_plan_live",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "2386-n-high-st",
+   "property_name": "2386 N High St",
+   "address": "2386 N High St, Columbus, OH 43202",
+   "building_type": "apartment",
+   "source_id": "src_04984ea0",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "2386 N High",
+    "address_match": [
+     "2386 n high"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "2470-n-high-st",
+   "property_name": "2470 N High St",
+   "address": "2470 N High St, Columbus, OH 43202",
+   "building_type": "apartment",
+   "source_id": "src_220ea330",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "2470 N High",
+    "address_match": [
+     "2470 n high"
+    ]
+   },
+   "detected_rows": 8,
+   "detected_priced": 8,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "855-chambers-rd-eff",
+   "property_name": "855 Chambers Rd EFF",
+   "address": "855 Chambers Rd, Columbus, OH 43212",
+   "building_type": "apartment",
+   "source_id": "src_53dd7561",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "855 Chambers",
+    "address_match": [
+     "855 chambers"
+    ]
+   },
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "90-east-fourteenth-avenue",
+   "property_name": "90 East Fourteenth Avenue",
+   "address": "90 East Fourteenth Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_226e7e96",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "90 E 14th",
+    "address_match": [
+     "90 e 14th"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "30-east-frambes-avenue",
+   "property_name": "30 East Frambes Avenue",
+   "address": "30 East Frambes Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_90a2273f",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "30 E Frambes",
+    "address_match": [
+     "30 e frambes"
+    ]
+   },
+   "detected_rows": 8,
+   "detected_priced": 8,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "112-west-lane-avenue",
+   "property_name": "112 West Lane Avenue",
+   "address": "112 West Lane Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_f7ff8177",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "112 W Lane",
+    "address_match": [
+     "112 w lane"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "30-east-lane-avenue",
+   "property_name": "30 East Lane Avenue",
+   "address": "30 East Lane Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_db2cace0",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "30 E Lane",
+    "address_match": [
+     "30 e lane"
+    ]
+   },
+   "detected_rows": 33,
+   "detected_priced": 33,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "130-east-woodruff-avenue",
+   "property_name": "130 East Woodruff Avenue",
+   "address": "130 East Woodruff Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_38431b51",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "130 E Woodruff",
+    "address_match": [
+     "130 e woodruff"
+    ]
+   },
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "198-east-16th-avenue",
+   "property_name": "198 East 16th Avenue",
+   "address": "198 East 16th Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_4d7f226d",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "198 E 16th",
+    "address_match": [
+     "198 e 16th"
+    ]
+   },
+   "detected_rows": 11,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "188-west-patterson-avenue",
+   "property_name": "188 West Patterson Avenue",
+   "address": "188 West Patterson Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_1fbc40da",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "Patterson",
+    "address_match": [
+     "180-188 w patterson",
+     "188 w patterson"
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "2596-n-high-street",
+   "property_name": "2596 N. High Street",
+   "address": "2596 N High St, Columbus, OH 43202",
+   "building_type": "apartment",
+   "source_id": "src_f31df28f",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "2596 N High",
+    "address_match": [
+     "2596 n high"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "colony-house",
+   "property_name": "Colony House",
+   "address": "125 W Dodridge St, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_92d6fc8e",
+   "backend": "text_regex",
+   "url": "https://www.colonyhousecolumbus.com/apartments.html",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?P<beds>\\d)-Bedroom Apartments) (?P<sqft>[\\d,]+) square feet Range from \\$(?P<price>[\\d,]+)-\\$(?P<price_hi>[\\d,]+) per month",
+      "note": "plus electricity"
+     }
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-dennison",
+   "property_name": "The Dennison",
+   "address": "789 Dennison Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_rpe_the-dennison",
+   "backend": "rentpress_embed",
+   "url": "https://woodcompanies.com/apartments/789res/",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "lock_note": "Wood Companies page embeds RentPress units JSON (Elijah 12-14); same units as the AppFolio feed it replaces"
+  },
+  {
+   "objectID": "the-diplomat",
+   "property_name": "The Diplomat",
+   "address": "9 Buttles Ave #124, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_rpe_the-diplomat",
+   "backend": "rentpress_embed",
+   "url": "https://woodcompanies.com/the-diplomat-apartments/",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "lock_note": "Wood Companies page embeds RentPress units JSON (Elijah 12-14); same units as the AppFolio feed it replaces"
+  },
+  {
+   "objectID": "valencia-on-high-apartments",
+   "property_name": "Valencia on High Apartments",
+   "address": "1051 N High St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_5e0604e5",
+   "backend": "text_regex",
+   "url": "https://valenciashortnorth.com/floor-plans/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>[A-Za-z]+) Bedrooms: (?P<beds>\\d) Bathrooms?: (?P<baths>\\d(?:\\.\\d)?) Square Feet: (?P<sqft>[\\d,]+) \\$(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?"
+     }
+    ]
+   },
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "parkside-on-pearl",
+   "property_name": "Parkside On Pearl",
+   "address": "35 E Hubbard Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_rpe_parkside-on-pearl",
+   "backend": "rentpress_embed",
+   "url": "https://woodcompanies.com/parkside-on-pearl/",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14",
+   "lock_note": "Wood Companies page embeds RentPress units JSON (Elijah 12-14); same units as the AppFolio feed it replaces"
+  },
+  {
+   "objectID": "the-windsor",
+   "property_name": "The Windsor",
+   "address": "1370 Grandview Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_48cee38a",
+   "backend": "appfolio_smart",
+   "url": "https://wagsrealestate.com/property/the-windsor-apartments/rentals/",
+   "params": {
+    "portal": "https://wagenbrenner.appfolio.com",
+    "names": [
+     "The Windsor"
+    ],
+    "lat": 39.986122,
+    "lng": -83.044695,
+    "street": [
+     1370,
+     "grandview"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "statehouse-norwich",
+   "property_name": "Statehouse Norwich",
+   "address": "250 W Norwich Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "backend": "plan_gallery",
+   "url": "https://statehousecolumbus.com/properties/statehouse-norwich/norwich-floor-plans/",
+   "params": {
+    "alt_regex": "^StateHouse Norwich (?P<name>\\d\\.\\d+)\\b",
+    "name_prefix": "Norwich "
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "source_id": "src_65ab0d96",
+   "locked": true,
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "lock_note": "JetEngine portfolio cards: plan number in the image alt (StateHouse Norwich 1.1 ...), '1 Bed 1 Bath / 603 SQFT' printed after. No prices on the site."
+  },
+  {
+   "objectID": "statehouse-highline",
+   "property_name": "Statehouse Highline",
+   "address": "1494 N High St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "backend": "plan_gallery",
+   "url": "https://statehousecolumbus.com/properties/statehouse-highline/highline-floor-plans/",
+   "params": {
+    "alt_regex": "^StateHouse Highline (?P<name>\\d\\.\\d+)\\b",
+    "name_prefix": "Highline "
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "source_id": "src_fecf5ce5",
+   "locked": true,
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "lock_note": "Same StateHouse template as Norwich. No prices."
+  },
+  {
+   "objectID": "statehouse-lane",
+   "property_name": "Statehouse Lane",
+   "address": "150 W Lane Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "backend": "plan_gallery",
+   "url": "https://statehousecolumbus.com/properties/statehouse-lane/lane-floor-plans/",
+   "params": {
+    "alt_regex": "^(?:StateHouse Lane |Doric-on-Lane_)(?P<name>\\d\\.\\d+)",
+    "name_prefix": "Lane "
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "source_id": "src_97391698",
+   "locked": true,
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "lock_note": "Same StateHouse template; plan 2.5 alt is 'Doric-on-Lane_2.5_Furnished'. No prices."
+  },
+  {
+   "objectID": "the-jeffrey",
+   "property_name": "The Jeffrey",
+   "address": "224 E 1st Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "backend": "plan_gallery",
+   "url": "https://www.thejeffrey.com/floorplans/the-jeffrey-one-bedroom-units/",
+   "params": {
+    "urls": [
+     "https://www.thejeffrey.com/floorplans/the-jeffrey-one-bedroom-units/",
+     "https://www.thejeffrey.com/floorplans/the-jeffrey-two-bedroom-units/"
+    ],
+    "img_regex": "^(?P<name>[a-z]+-(?:loft|flat))(?:-e\\d+)?\\.(?:jpe?g|png)$"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "source_id": "src_08af5937",
+   "locked": true,
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "lock_note": "WordPress plan pages per bed count; plan name only in the image file name (aero-flat.jpg -> Aero Flat), '1 Bedroom / 1 Bath Flat / 683 sq. ft.' after each image. Metal Works pages (sister building, not in roster) left out. Contact form only, no prices."
+  },
+  {
+   "objectID": "the-king-luxury-apartments-columbus",
+   "property_name": "The King Luxury Apartments Columbus",
+   "address": "142 King Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "backend": "plan_gallery",
+   "url": "https://www.thekingapartments.com/",
+   "params": {
+    "img_regex": "^(?P<name>arrowslit|bailey)\\.jpg$",
+    "facts_from": [
+     "plan_facts"
+    ],
+    "plan_facts": {
+     "Arrowslit": {
+      "beds": "4",
+      "baths": "4"
+     },
+     "Bailey": {
+      "beds": "4",
+      "baths": "4"
+     }
+    },
+    "dedupe": "name"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "source_id": "src_87c22c69",
+   "locked": true,
+   "locked_from": "ohio_state_layout_only_verified_2026-12-14",
+   "lock_note": "'Our Floor Plans' gallery: arrowslit.jpg, bailey.jpg; beds/baths printed only inside the images (4 BEDROOM 4 BATH TOWNHOME, read by eye 2026-12-14) -> params.plan_facts. Contact form only."
+  },
+  {
+   "objectID": "sonnenblick-apartments",
+   "property_name": "Sonnenblick Apartments",
+   "address": "730 Thurber Dr W, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_8f0c1b0d",
+   "backend": "krg_units",
+   "url": "https://krgre.com/community-details/?propid=885",
+   "params": {},
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "ohio_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: KRG community page (propid 885, titled Sonnenblick) lists units at 722, 726 and 738 Thurber Dr W; the roster's 730 sits inside that span, so it is the same complex (identity checked). Card titles say '1 Bedroom' where the beds field and the unit-details page say 2 bedrooms: the beds field is used. One listed_unit row per unit; none -> '(no active listings)'."
+  },
+  {
+   "objectID": "riverview-plaza",
+   "property_name": "Riverview Plaza",
+   "address": "750 Riverview Dr, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_be5deaa3",
+   "backend": "text_rows",
+   "url": "https://www.bakerrentalcompany.com/property.php?id=11",
+   "params": {
+    "price_basis": "advertised_from",
+    "note": "manager page: one 'starting at' figure for the 1 and 2 bedroom flats",
+    "patterns": [
+     {
+      "pattern": "1 & 2 bedroom flat apartments starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?/month",
+      "name": "1-2 bed flat (from)"
+     }
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "ohio_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: Baker Rental Company property page '1 & 2 bedroom flat apartments starting at $665.00/month': one advertised_from row."
+  },
+  {
+   "objectID": "the-deco",
+   "property_name": "The Deco",
+   "address": "3450 Indianola Ave, Columbus, OH 43214",
+   "building_type": "apartment",
+   "backend": "realpage_oll",
+   "url": "https://oll-leasing.loftliving.com/oll/?siteId=4021219#!/oll/search-floorplan",
+   "params": {},
+   "detected_rows": 11,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "playwright",
+   "source_type": "property_site",
+   "locked_from": "ohio_state_deco_oll_verified_2026-12-14",
+   "lock_note": "Elijah pointed to the RealPage OLL page (Loft Living) 2026-12-14; livethedeco.com itself shows a DataDome CAPTCHA, the OLL app passes it in the shared scrape Chrome",
+   "note": "RealPage Online Leasing floor-plan search: 11 plans, '$X*' / '$X - $Y*' for the default move-in date (advertised_from / advertised_range), '(N) Available' or 'Check Availability', plan images from capi.myleasestar.com (1000x1000). Slow app: dom_realpage_oll.js waits up to 90 s.",
+   "source_id": "src_68dc8d8b"
+  },
+  {
+   "objectID": "royal-neil-apartments",
+   "property_name": "Royal Neil Apartments",
+   "address": "2650 Neil Ave, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_1b31483f",
+   "backend": "pdf_plan_links",
+   "url": "https://jskilken.com/properties/royal-neil/",
+   "params": {
+    "link_regex": "^Neil-(?P<name>[A-Z0-9]+)\\.pdf$",
+    "name_prefix": "Plan "
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "ohio_state_third_pass_verified_2026-12-14",
+   "note": "Third pass 2026-12-14: Joseph Skilken & Company property page: 4 floor-plan PDFs (Neil-A..D, 'One Bedroom'), no rent, contact form only. Beds/baths/sqft OCR'd from each PDF (515/545/565/620 sf). No plan image file online: the PDF URL is in availability (render + upload is a person's step, PLAYBOOK_2 §4x D5). 'Call for pricing'.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 4,
+   "detected_priced": 0
+  },
+  {
+   "objectID": "park-royal-apartments",
+   "property_name": "Park Royal Apartments",
+   "address": "580 Park St, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_563b6bbd",
+   "backend": "pdf_plan_links",
+   "url": "https://jskilken.com/properties/park-royal/",
+   "params": {
+    "link_regex": "^Park-(?P<name>[A-Z0-9]+)\\.pdf$",
+    "name_prefix": "Plan "
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "ohio_state_third_pass_verified_2026-12-14",
+   "note": "Third pass 2026-12-14: Joseph Skilken & Company property page: 3 floor-plan PDFs (Park-1..3, 'One Bedroom'), no rent. Beds/baths OCR'd from each PDF; the PDFs print no sqft (page states 465-565 sq ft for the building). No plan image file online: the PDF URL is in availability. 'Call for pricing'.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 3,
+   "detected_priced": 0
+  },
+  {
+   "objectID": "battery-b",
+   "property_name": "Battery B",
+   "address": "245 E 2nd Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_226d3725",
+   "backend": "plan_gallery",
+   "url": "https://www.livebatteryb.com/floorplans/",
+   "params": {
+    "img_regex": "^(?P<name>.+?)-Floorplan\\.(?:jpe?g|png|webp)$",
+    "name_from": "regex"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "ohio_state_third_pass_verified_2026-12-14",
+   "note": "Third pass 2026-12-14: own site (JDS Companies) floorplans page: 2 one-bedroom plans with images, The Pullman 645 sq ft and L Shape 655 sq ft, no rent (Apply goes to a Propertyware application). Layout-only rows, 'Call for pricing'.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 2,
+   "detected_priced": 0
+  }
+ ]
+}

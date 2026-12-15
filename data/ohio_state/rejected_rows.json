@@ -1,0 +1,108 @@
+[
+ {
+  "name": "30 E Frambes Ave",
+  "address": null,
+  "original_name": "30 E Frambes Ave",
+  "status": "ALIAS_TO",
+  "alias_to": "30 East Frambes Avenue",
+  "reason": "duplicate row of the same building (same address / operator page)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "30 E. Lane Ave Apt 106A ~ Efficiency",
+  "address": null,
+  "original_name": "30 E. Lane Ave Apt 106A ~ Efficiency",
+  "status": "ALIAS_TO",
+  "alias_to": "30 East Lane Avenue",
+  "reason": "duplicate row of the same building (same address / operator page)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "University Village Apartments",
+  "address": "505 Harley Dr",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "University Village Apartments",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Apartments on Edgehill",
+  "address": "1295 Edgehill Rd Ste 10",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Apartments on Edgehill",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Sutton",
+  "address": "30 W 1st Ave",
+  "original_name": "The Sutton",
+  "status": "ALIAS_TO",
+  "alias_to": "The Residences at the Sutton",
+  "reason": "duplicate row of the same building (same address / operator page)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Manche",
+  "address": "825 Junction Way",
+  "original_name": "Manche",
+  "status": "ALIAS_TO",
+  "alias_to": "Manchester Building",
+  "reason": "duplicate row of the same building (same address / operator page)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Thomas at GVX",
+  "address": "1444 City View Dr",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "The Thomas at GVX",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Flats on Vine",
+  "address": "205 Vine St",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Flats on Vine",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Apartments at the Yard: Devon",
+  "address": "875 W 1ST Ave",
+  "original_name": "Apartments at the Yard: Devon",
+  "status": "ALIAS_TO",
+  "alias_to": "Apartments at the Yard",
+  "reason": "duplicate row of the same building (same address / operator page)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Olentangy Village Maintenance",
+  "address": "3016 Neil Ave, Columbus, OH 43202, USA",
+  "original_name": "Olentangy Village Maintenance",
+  "status": "ALIAS_TO",
+  "alias_to": "Olentangy Village",
+  "reason": "duplicate row of the same building (same address / operator page)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Somerset Square Apartments",
+  "status": "ADD",
+  "miss_cause": "no_coords_in_discovery",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "8th and High Apartments",
+  "status": "ADD",
+  "miss_cause": "typed_dorm_dropped_by_select_roster",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ }
+]

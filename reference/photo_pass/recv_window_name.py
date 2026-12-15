@@ -20,4 +20,4 @@ class H(BaseHTTPRequestHandler):
         self.send_response(200);self.end_headers();self.wfile.write(msg.encode())
     def log_message(self,*a):pass
 os.makedirs(D,exist_ok=True)
-HTTPServer(('127.0.0.1',8777),H).serve_forever()
+HTTPServer(('127.0.0.1',int(sys.argv[2]) if len(sys.argv)>2 else 8777),H).serve_forever()

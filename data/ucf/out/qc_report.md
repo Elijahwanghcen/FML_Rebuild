@@ -1,0 +1,142 @@
+# University of Central Florida - QC report (2026-12-15)
+
+- buildings: **133**  by type: {'student_housing': 35, 'apartment': 95, 'condo': 3}
+- by area: {'University Blvd Collegiate Way': 9, 'Alafaya Trail South Science Drive': 17, 'Valencia East Union Park West': 10, 'Alafaya Trail North': 10, 'Waterford Lakes': 14, 'Union Park East Colonial': 7, 'University Blvd Dean Rd': 5, None: 4, 'Oviedo': 10, 'Goldenrod University Blvd': 23, 'campus_core': 1, 'Stoneybrook East Curry Ford': 2, 'Avalon Park': 4, 'Winter Springs Tuscawilla': 4, 'East Colonial Goldenrod': 11, 'Lake Underhill Rouse Rd': 2}
+- coord methods: {'nad_address+footprint_centroid': 106, 'places_pin+footprint_centroid': 15, 'nad_address_point': 5, 'pin_unverified': 7}
+- with amenities: 123  (median 20)
+- price status: {'listed': 86, 'not_publicly_listed': 47}  unit rows: 2661
+- with aliases: 33
+- held back from publishing (publish_hold): 1
+
+## Coordinates needing a manual right-click check
+
+- Lark Central Florida (3200 N Alafaya Trl, Orlando, FL) - nad_address+footprint_centroid
+- Northgate Lakes (1389 Northgate Cir, Oviedo, FL) - nad_address+footprint_centroid
+- Arden Villas (3303 Arden Villas Blvd, Orlando, FL) - nad_address+footprint_centroid
+- The Quad (10200 University Blvd, Orlando, FL) - nad_address+footprint_centroid
+- Knights Circle (12440 Golden Knight Cir, Orlando, FL) - nad_address+footprint_centroid
+- Riverwind At Alafaya Trail (100 Riverwind Way, Oviedo, FL 32765, USA) - nad_address+footprint_centroid
+- ARIUM Mission Bay (3378 Mission Lake Dr, Orlando, FL) - nad_address+footprint_centroid
+- Elmhurst Village (5691 Elmhurst Cir, Oviedo, FL) - pin_unverified
+- Vale East Student Living (9010 Running Bull Rd, Orlando, FL) - nad_address+footprint_centroid
+- Crest on University (12099 University Blvd, Orlando, FL 32817, USA) - nad_address+footprint_centroid
+- The Lofts (1805 Loftway Cir, Orlando, FL) - nad_address+footprint_centroid
+- Advenir at Polos East (1700 Woodbury Rd, Orlando, FL) - nad_address+footprint_centroid
+- University Park Apartments (9201 Nelson Park Cir, Orlando, FL) - pin_unverified
+- Waterford Pointe Apartments (12900 Waterford Wood Cir, Orlando, FL 32828, USA) - nad_address+footprint_centroid
+- Alafaya Woods (407 Alafaya Woods Blvd, Oviedo, FL 32765, USA) - nad_address+footprint_centroid
+- Oviedo Town Centre Apartments (450 Fontana Cir, Oviedo, FL 32765, USA) - nad_address+footprint_centroid
+- Pointe Parc at Avalon (13308 Wisper Palms Way, Orlando, FL 32828, USA) - nad_address+footprint_centroid
+- Promenade at Aloma Apartments (2785 Chaddsford Cir, Oviedo, FL) - pin_unverified
+- EOS (12221 E Colonial Dr, Orlando, FL 32826, USA) - nad_address+footprint_centroid
+- Cricket Club Apartments (1641 Cricket Club Cir, Orlando, FL 32828, USA) - nad_address+footprint_centroid
+- Academy on Eastern Lake (10237 Eastern Lake Ave, Orlando, FL 32817, USA) - nad_address+footprint_centroid
+- Pine Harbour Apartments (10600 Bloomfield Dr, Orlando, FL 32825, USA) - nad_address+footprint_centroid
+- Vintage Winter Park Apartments (7490 Dwell Well Way, Winter Park, FL 32792, USA) - nad_address+footprint_centroid
+- Villa Valencia Apartments (8100 Claire Ann Dr, Orlando, FL 32825, USA) - nad_address+footprint_centroid
+- Trails at Loma (5200 Loma Vista Cir, Oviedo, FL) - pin_unverified
+- Valencia Isle (898 Valencia Isle Dr, Orlando, FL) - nad_address+footprint_centroid
+- Knightsbridge at Stoneybrook (2802 Cheval St, Orlando, FL) - nad_address+footprint_centroid
+- SunBay Apartments (7001 Aloma Ave, Winter Park, FL 32792, USA) - nad_address+footprint_centroid
+- Indigo Winter Park Apartments (220 South Semoran Blvd, FL-436, Winter Park, FL 32792, USA) - pin_unverified
+- Academy at Waterford Lakes (700 Egret Landing Pl, Orlando, FL 32825, USA) - nad_address+footprint_centroid
+- Tuskawilla at Winter Springs (4545 Willa Creek Dr, Winter Springs, FL 32708, USA) - pin_unverified
+- Valencia Trace (101 Grande Valencia Dr, Orlando, FL 32825, USA) - nad_address+footprint_centroid
+- Liv at Winter Park Apartment Homes (4811 N Goldenrod Rd, Winter Park, FL 32792, USA) - nad_address+footprint_centroid
+- Avida (1000 Avida Vlg Cir, Orlando, FL 32825, USA) - pin_unverified
+- The Oasis at Crosstown (1124 Crosstown Way, Orlando, FL 32807, USA) - nad_address+footprint_centroid
+- Hudson at East (12518 Innovation East Dr, Orlando, FL 32828, USA) - nad_address+footprint_centroid
+- Aperture (12727 E Colonial Dr, Orlando, FL) - nad_address+footprint_centroid
+- Lakes at 408 (7960 Pine Crossing Cir, Orlando, FL 32807, USA) - nad_address+footprint_centroid
+
+## Listings likely undercounted (feed platform with no adapter rows, or page shows more prices than rows)
+
+listing source per building: {'text_plan_list': 29, 'sightmap': 25, 'none': 18, 'rentcafe_cards': 12, 'rentcafe_inline': 10, 'jsonld_floorplans': 10, 'entrata_pp': 8, 'appfolio_smart': 4, 'landmark': 3, 'jonah_detail_json': 3, 'inventory_models': 2, 'g5_sniff': 2, 'jsonld_offers': 2, 'ion_wp': 1, 'gogetter_wc_floorplans': 1, 'villas_wp': 1, 'fp_units_modal_v2': 1, 'realpage_cms_proxy': 1}
+
+- Lark Central Florida - 2 rows via ion_wp - page_shows_11_distinct_prices_vs_2_rows - tried: ion_wp=2
+- The Accolade Collegiate Village West - 25 rows via sightmap - plan_images_missing:10/25 - tried: sightmap=25, jsonld_floorplans=5
+- University Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Boardwalk at Alafaya Trail - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: text_plan_list=1
+- Arden Villas - 8 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: webflow_cms_floorplans=0, jsonld_floorplans=8, entrata_pp=0, villas_wp=0, gogetter_wc_floorplans=0, text_plan_list=0
+- Pointe at Central - 7 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices - tried: entrata_pp=0, villas_wp=0, text_plan_list=7
+- Orion on Orpington - 2 rows via villas_wp - page_shows_10_distinct_prices_vs_2_rows - tried: jsonld_floorplans=2, villas_wp=2
+- Current Orlando - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- The Verge - 3 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:2/3; plan_images_check_by_eye:1 - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=3
+- Hub On Campus Orlando - 745 rows via sightmap - adapter_rows_unpriced_but_page_shows_prices - tried: sightmap=745, entrata_pp=0, text_plan_list=0
+- The 9 Central Florida - 19 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:19/19 - tried: entrata_pp=0, text_plan_list=19
+- Ashton at Waterford Lakes - 0 rows via None - feed_platform_but_no_adapter_rows:realpage; page_shows_14_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, realpage_sniff=0, text_plan_list=0
+- Highpoint Club - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: rentcafe_ysi=0, g5_sniff=18, text_plan_list=3
+- Knights Circle - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: webflow_cms_floorplans=0, villas_wp=0, entrata_pp=0, text_plan_list=0
+- Riverwind At Alafaya Trail - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1
+- ARIUM at Oviedo Park - 20 rows via sightmap - plan_images_missing:5/20 - tried: sightmap=20
+- Goldenrod Pointe Apartments - 5 rows via rentcafe_inline - page_shows_16_distinct_prices_vs_5_rows - tried: rentcafe_cards=2, rentcafe_inline=5, jsonld_floorplans=5
+- NorthView - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: university_rates=0, text_plan_list=0
+- The Lofts - 16 rows via text_plan_list - plan_images_missing:4/16 - tried: jsonld_floorplans=8, entrata_pp=0, text_plan_list=16
+- Advenir at Polos East - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- Palma Orlando - 22 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=22, villas_wp=0, entrata_pp=0, realpage_sniff=0, text_plan_list=7
+- The Rexford at Waterford Lakes - 23 rows via sightmap - plan_images_missing:1/23 - tried: sightmap=23, jonah_detail_json=7, jsonld_floorplans=7
+- River Park Apartments, Ltd. - 2 rows via text_plan_list - plan_images_missing:1/2 - tried: realpage_sniff=0, text_plan_list=2
+- Alafaya Woods - 0 rows via None - feed_platform_but_no_adapter_rows:realpage; page_shows_11_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, realpage_sniff=0, text_plan_list=0
+- Oviedo Town Centre Apartments - 8 rows via rentcafe_inline - page_shows_22_distinct_prices_vs_8_rows - tried: rentcafe_cards=3, rentcafe_inline=8, jsonld_floorplans=8
+- The Flats At Avalon Park - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,rentcafe,entrata,jsonld_floorplan; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: inventory_models=0, jsonld_floorplans=0, entrata_pp=0, realpage_sniff=0, text_plan_list=0
+- Waterford Landing Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Royal Vista Townhomes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Promenade at Aloma Apartments - 4 rows via text_plan_list - plan_images_missing:4/4 - tried: jsonld_floorplans=4, rentcafe_ysi=0, text_plan_list=4
+- Cricket Club Apartments - 1 rows via rentcafe_cards - page_shows_7_distinct_prices_vs_1_rows - tried: rentcafe_cards=1, rentcafe_inline=1, jsonld_floorplans=3
+- Pine Harbour Apartments - 21 rows via sightmap - plan_images_missing:1/21 - tried: sightmap=21
+- Howell Branch Cove Apartments - 1 rows via rentcafe_cards - page_shows_12_distinct_prices_vs_1_rows - tried: rentcafe_cards=1, rentcafe_inline=1, jsonld_floorplans=1
+- The Vista at Winter Park - 2 rows via text_plan_list - plan_images_check_by_eye:2 - tried: rentcafe_ysi=0, text_plan_list=2
+- 1020 at Winter Springs - 14 rows via text_plan_list - plan_images_missing:10/14 - tried: realpage_sniff=0, text_plan_list=14
+- Central Place at Winter Park - 5 rows via text_plan_list - plan_images_check_by_eye:5 - tried: g5_sniff=38, text_plan_list=5
+- Villa Valencia Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:realpage; page_shows_18_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: realpage_sniff=0, text_plan_list=0
+- Windrift Apartments - 9 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: knock_doorway=0, jsonld_floorplans=9, text_plan_list=0
+- Venue at Winter Park Apartments - 12 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: knock_doorway=0, jsonld_floorplans=12, text_plan_list=0
+- Hunters Reserve - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Trails at Loma - 4 rows via rentcafe_cards - page_shows_18_distinct_prices_vs_4_rows - tried: rentcafe_cards=4, rentcafe_inline=4, jsonld_floorplans=4
+- Valencia Isle - 5 rows via text_plan_list - plan_images_missing:5/5 - tried: jonah_detail_json=5, jsonld_floorplans=5, entrata_pp=0, text_plan_list=5
+- Knightsbridge at Stoneybrook - 29 rows via text_plan_list - plan_images_missing:3/29 - tried: knock_doorway=0, jsonld_floorplans=10, entrata_pp=0, realpage_sniff=0, text_plan_list=29
+- Camden Waterford Lakes Apartments - 7 rows via text_plan_list - plan_images_missing:7/7 - tried: jsonld_floorplans=0, jsonld_offers=0, villas_wp=0, realpage_sniff=0, text_plan_list=7
+- The Monaco at Waterford Lakes - 45 rows via sightmap - plan_images_missing:1/45 - tried: sightmap=45, jonah_detail_json=4, jsonld_floorplans=3
+- Eastmar Commons Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0
+- Branchwood - 3 rows via jsonld_floorplans - page_shows_66_distinct_prices_vs_3_rows; adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=3, jsonld_offers=0, gogetter_wc_floorplans=0, rentcafe_ysi=0, text_plan_list=0
+- Tuscany Villas - 1 rows via appfolio_smart - page_shows_8_distinct_prices_vs_1_rows; plan_images_check_by_eye:1 - tried: appfolio_smart=1
+- Solis at Winter Park Apartments - 192 rows via sightmap - adapter_rows_unpriced_but_page_shows_prices - tried: sightmap=192, g5_sniff=53, text_plan_list=0
+- SunBay Apartments - 7 rows via text_plan_list - plan_images_missing:3/7 - tried: jsonld_offers=0, text_plan_list=7
+- Adele Place - 6 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=6, realpage_sniff=0, text_plan_list=2
+- Indigo Winter Park Apartments - 1 rows via jsonld_floorplans - plan_images_missing:1/1 - tried: jsonld_floorplans=1, text_plan_list=0
+- East at Innovation Apartments - 66 rows via sightmap - plan_images_missing:48/66 - tried: sightmap=66, jonah_detail_json=15
+- Enclave at Alafaya Apartments - 6 rows via rentcafe_inline - page_shows_19_distinct_prices_vs_6_rows - tried: rentcafe_cards=4, rentcafe_inline=6, jsonld_floorplans=6
+- Academy at Waterford Lakes - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0
+- The Rowan - 154 rows via sightmap - plan_images_missing:1/154 - tried: sightmap=154, jonah_detail_json=9, jsonld_floorplans=9, jsonld_offers=39
+- Tuskawilla at Winter Springs - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: sightmap=192, g5_sniff=35, text_plan_list=3
+- Valencia Trace - 4 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: knock_doorway=0, jsonld_floorplans=4, villas_wp=0, entrata_pp=0, text_plan_list=4
+- Liv at Winter Park Apartment Homes - 6 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=6, jsonld_offers=0, entrata_pp=0, entrata_pp=6, text_plan_list=0
+- Summerlin at Winter Park - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Atlas at Winter Park - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: g5_sniff=18, text_plan_list=3
+- The Avery - 0 rows via None - feed_platform_but_no_adapter_rows:sightmap; page_shows_10_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, sightmap=0, text_plan_list=0
+- Valencia Park Apartments - 5 rows via g5_sniff - adapter_rows_unpriced_but_page_shows_prices - tried: g5_sniff=5, text_plan_list=0
+- Cranes Landing - 7 rows via appfolio_smart - plan_images_missing:7/7 - tried: jonah_detail_json=5, appfolio_smart=7, appfolio_smart=0, appfolio_smart=0, jsonld_floorplans=5, jsonld_offers=2
+- Calibre Bend Apartments - 10 rows via text_plan_list - plan_images_missing:9/10 - tried: jsonld_floorplans=8, entrata_pp=0, text_plan_list=10
+- Vista Pines Apartments - 7 rows via rentcafe_inline - page_shows_21_distinct_prices_vs_7_rows - tried: rentcafe_cards=4, rentcafe_inline=7, jsonld_floorplans=7
+- Chapel Trace Apartments - 3 rows via rentcafe_inline - page_shows_12_distinct_prices_vs_3_rows - tried: rentcafe_cards=2, rentcafe_inline=3, jsonld_floorplans=3
+- Bellancia Apartments - 11 rows via appfolio_smart - plan_images_missing:11/11 - tried: duda_appfolio_feed=1, appfolio_smart=11, appfolio_smart=0, appfolio_smart=0
+- Reserves at Alafaya Apartments - 19 rows via sightmap - plan_images_missing:2/19 - tried: sightmap=19, jonah_detail_json=5
+- Brandywood - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: duda_appfolio_feed=1, appfolio_smart=4
+- Hudson at East - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Blake - 2 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=2, entrata_pp=0, text_plan_list=0
+- Windmill Point - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Golden Oaks - 1 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices; plan_images_check_by_eye:1 - tried: webflow_cms_floorplans=0, rentcafe_ysi=0, realpage_sniff=0, text_plan_list=1
+- Lakes at 408 - 6 rows via jsonld_offers - page_shows_20_distinct_prices_vs_6_rows - tried: knock_doorway=0, jsonld_floorplans=6, jsonld_offers=6
+
+## No amenity data (site missing / blocked / condo without a page)
+
+- Lark Central Florida - blocked_or_empty - https://larkcentralflorida.com/
+- ARIUM Mission Bay - blocked_or_empty - https://ariumliving.com/orlando-fl/mission-bay/?utm_source=gmb
+- Waterford Landing Condominium - no_website - None
+- Royal Vista Townhomes - no_website - None
+- Howell Branch Cove Apartments - blocked_or_empty - https://www.howellbranchcove.com/
+- Hunters Reserve - no_website - None
+- The Eli Winter Springs Apartments - blocked_or_empty - https://www.rent-eliwintersprings.com/
+- Valencia Park Apartments - blocked_or_empty - https://www.valenciaparkapartments.net/
+- Hudson at East - no_website - https://hudsonateastapts.com/
+- Windmill Point - no_website - None

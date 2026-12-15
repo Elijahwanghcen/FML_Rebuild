@@ -85,7 +85,7 @@ def main(slug, min_n=150):
     (cfg["dir"] / "roster_ranked.json").write_text(json.dumps(out, indent=1))
     (cfg["dir"] / "roster_final.json").write_text(json.dumps(final, indent=1))
     cols = ["rank", "tier", "student_score", "canonical_name", "aliases", "building_type", "neighborhood", "address", "lat", "lng",
-            "coord_method", "coord_review", "dist_campus_m", "units_est", "reddit_threads", "source_families", "website", "place_id"]
+            "coord_method", "coord_review", "dist_campus_m", "units_est", "reddit_threads", "source_families", "website"]   # no place_id: tracked file
     with open(cfg["dir"] / "roster_final.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         w.writeheader()

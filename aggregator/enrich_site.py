@@ -10,7 +10,7 @@ Raw HTML is saved to data/<campus>/raw/<slug>/<kind>.html so everything can be r
 import json, re, sys, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlparse
-from common import campus, norm_name, name_sim, is_ils
+from common import campus, norm_name, name_sim, is_ils, is_locator
 from webtext import fetch_html, links, to_text
 
 KINDS = {
@@ -65,6 +65,37 @@ def parent_path(u):
     return f"{p.scheme}://{p.netloc}/" + "/".join(segs[:-1]) + ("/" if segs[:-1] else "") if segs else None
 
 
+def _abs_url(u):
+    return u if "://" in (u or "") else ("https://" + u.lstrip("/") if u else u)
+
+
+def own_domain(u, toks):
+    """The URL's host carries every word of the building's name (thecleotempe.com for The Cleo Tempe): the building's own
+    site, as opposed to a corporate / portfolio page whose path names it (mark-taylor.com/apartments/az/tempe/the-cleo/)."""
+    host = urlparse(_abs_url(u)).netloc.lower().replace("www.", "").rsplit(".", 1)[0].replace("-", "")
+    return bool(toks) and all(t in host for t in toks)
+
+
+def pick_seed(cfg, b, seed, cands, toks):
+    """Postmortem 2026-12-14 fix 5 + locator policy (Elijah 2026-12-15), for an unlocked website only:
+    - the building's own domain beats a corporate / portfolio / manager page (The Cleo: Mark-Taylor page -> thecleotempe.com);
+    - a local locator is the seed only when no other candidate exists.
+    Returns (seed, rule or None)."""
+    if b.get("website_locked") or not seed:
+        return seed, None
+    non_loc = [u for u in cands if not is_locator(u)]
+    if is_locator(seed) and non_loc:
+        seed, rule = non_loc[0], "locator_last"
+    else:
+        rule = None
+    if not own_domain(seed, toks):
+        own = [u for u in non_loc if own_domain(u, toks) and urlparse(_abs_url(u)).netloc.lower().replace("www.", "")
+               != urlparse(_abs_url(seed)).netloc.lower().replace("www.", "")]
+        if own:
+            return _abs_url(own[0]), "own_domain_preferred"
+    return seed, rule
+
+
 def crawl(cfg, b):
     slug = slugify(b["canonical_name"])
     rd = cfg["dir"] / "raw" / slug
@@ -91,9 +122,14 @@ def crawl(cfg, b):
     if named and not (seed and about(seed)) and not b.get("website_locked"):
         seed = named[0]
         meta["seed"], meta["seed_rule"] = seed, "building_named_url"
-    if seed and not b.get("website_locked"):
+    seed2, rule = pick_seed(cfg, b, seed, cands, toks)
+    if rule:
+        seed, meta["seed"], meta["seed_rule"] = seed2, seed2, rule
+    if seed:
         # A locked pin may carry a lease-term query (?_lease_term=fall). Do not strip it.
-        seed = seed.split("?")[0]
+        # (2026-12-14: this test used to wrap the whole crawl, so a locked website_url was never fetched at all.)
+        if not b.get("website_locked"):
+            seed = seed.split("?")[0]
         cdir = cfg["dir"] / "cache" / "site" / slug
         home = fetch_html(seed, cdir)
         if not alive(home, seed) and not b.get("website_locked"):

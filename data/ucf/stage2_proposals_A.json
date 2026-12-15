@@ -1,0 +1,172 @@
+[
+ {
+  "objectID": "knights-circle",
+  "backend": "entrata_pp",
+  "url": "https://knightscircle.prospectportal.com/orlando/knights-circle/student/",
+  "params": {},
+  "rows": 3,
+  "priced": 3,
+  "status": "ok",
+  "note": "Asset Living Webflow site shows no prices; own Entrata ProspectPortal student page has per-bed rates (2BR $1090, 3BR $975, 4BR $965). Headless, no wall."
+ },
+ {
+  "objectID": "current-orlando",
+  "backend": "entrata_pp",
+  "url": "https://currentorlando.prospectportal.com/orlando/current-orlando/student/",
+  "params": {},
+  "rows": 19,
+  "priced": 19,
+  "status": "ok",
+  "note": "Trinitas WP site draws cards from /wp-json/entrata/v3/termrent-floor-plans (starting_at per plan, no adapter for v3 list shape; wp_entrata_json errors). Own ProspectPortal student page matches the site's prices."
+ },
+ {
+  "objectID": "university-apartments",
+  "backend": "no_public_pricing",
+  "url": "http://www.universityapartmentsorlando.com/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "needs_adapter",
+  "note": "Prices are public but only in the property's own PDF 'University Apartments Rental Application Package.pdf' (1BR from $1,449/$1,499 upgraded, 2BR from $1,549/$1,599; 650/900 sqft). No PDF adapter exists; home page has no plan text."
+ },
+ {
+  "objectID": "arden-villas",
+  "backend": "entrata_pp",
+  "url": "https://ardenvillasapts.prospectportal.com/orlando/arden-villas/student/",
+  "params": {},
+  "rows": 16,
+  "priced": 0,
+  "status": "unpriced_adapter_gap",
+  "note": "Portal redirects to entrata.ardenvillasorlando.com/orlando/arden-villas/conventional/; cards show no rent (checked in Chrome). Webflow site /floor-plans prints 'Rates as low as: $X' per plan (8 plans, $910-$1,470) in Asset Living template div.floor-plans-item.w-dyn-item with fs-cmsfilter-field=price/sqfeet/type; webflow_cms_floorplans/text_plan_live/bullet_cards all miss it. Needs a parser for that template (same template as knights-circle)."
+ },
+ {
+  "objectID": "palma-orlando",
+  "backend": "entrata_pp",
+  "url": "https://palmaorlando.prospectportal.com/orlando/palma/student/",
+  "params": {},
+  "rows": 22,
+  "priced": 22,
+  "status": "ok",
+  "note": "AgencyFIFTY3 WP site (Cardinal Group, opening Fall 2027) prints no prices; own ProspectPortal student page lists 22 plans priced (1BR ~$2070, 3BR ~$1229 per bed). cg_synergy 400s for this domain."
+ },
+ {
+  "objectID": "advenir-at-polos-east",
+  "backend": "no_public_pricing",
+  "url": "https://www.advenirliving.com/poloseast/orlando-al-apartments/advenir-at-polos-east/conventional/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "needs_adapter",
+  "note": "Prices ARE public: Entrata-hosted page (Cloudflare; headed retry gets through) lists 4 plans in li.fp-group-item > .fp-col.rent .fee-transparency-text ('Starting from $1,338/month' Austin, $1,403 Addison, $1,756 Belmont 2x2, $1,881 Carmel 3x2). entrata_pp returns no_rows: its DOM parser only knows .fp-card / .fp-table-wrapper layouts, not this fp-group-item (beans floorplan_overview) layout. Needs entrata_pp variant for li.fp-group-item."
+ },
+ {
+  "objectID": "pointe-at-central",
+  "backend": "entrata_pp",
+  "url": "https://thepointeatcentral.prospectportal.com/orlando/pointe-at-central/student/",
+  "params": {},
+  "rows": 5,
+  "priced": 5,
+  "status": "ok",
+  "note": "Webflow site says 'Call For Pricing' on every plan, but own ProspectPortal student page prices all 5 plans ($890-$960 per bed, Fall 2027 term). Slug the-pointe-at-central gives no_rows; pointe-at-central works."
+ },
+ {
+  "objectID": "the-verge",
+  "backend": "entrata_pp",
+  "url": "https://entratasnipit.thevergeorlando.com/orlando/the-verge/student/",
+  "params": {},
+  "rows": 5,
+  "priced": 5,
+  "status": "ok",
+  "note": "Squarespace /pricing page embeds the property's Entrata snippet iframe (entratasnipit.thevergeorlando.com); its /student/ page gives 5 priced plans (Studio $1619 ... 4x2 $819, 27/28 term)."
+ },
+ {
+  "objectID": "the-9-central-florida",
+  "backend": "entrata_pp",
+  "url": "https://entrata.the9centralflorida.com/orlando/the-9-central-florida/student/",
+  "params": {},
+  "rows": 14,
+  "priced": 14,
+  "status": "ok",
+  "note": "Enrich failed on protocol-relative '//entrata.' link; https form works. 14 priced plans (site lists 19 names; rest likely sold out/hidden)."
+ },
+ {
+  "objectID": "boardwalk-at-alafaya-trail",
+  "backend": "text_plan_live",
+  "url": "https://boardwalkapts.net/",
+  "params": {},
+  "rows": 1,
+  "priced": 0,
+  "status": "unpriced_adapter_gap",
+  "note": "Single plan 4BR/4BA individually leased. Home banner says 'Smart rates of $849.00 per room, subject to change' ABOVE the plan line, so text_plan_live leaves it unpriced (label '1.'); /leasing/ says 'Call for current rates'. advertised_range would catch it only with a regex for 'rates of' and it reads saved html_files only. Accept unpriced or add a live advertised_range."
+ },
+ {
+  "objectID": "riverwind-at-alafaya-trail",
+  "backend": "no_public_pricing",
+  "url": "https://riverwindapts.net/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "no_public_pricing",
+  "note": "One-page WP site: 4BR/4BA individual leases, 'Contact us today to learn more about availability, rates & specials'. Only a bare '799' heading over an image (no $, no context) - not usable as a rent. text_plan_live gives 1 junk-labelled unpriced row."
+ },
+ {
+  "objectID": "lark-central-florida",
+  "backend": "ion_wp",
+  "url": "https://larkcentralflorida.com/rates-floorplans",
+  "params": {},
+  "rows": 2,
+  "priced": 2,
+  "status": "partial",
+  "note": "ion_wp returns only the 4BR Apartment $755 / Townhome $835 options. Page also prices 3BR/3BA $815, 2BR/2BA $965, Studio $1,245, 1BR/1BA $1,389 (h4.rate inside .floorplan without .floorplan-options .upgrade) - ion_wp DOM parser skips single-rate plans. text_plan_live mis-pairs prices (don't use). Same gap likely on A&M lark-northgate."
+ },
+ {
+  "objectID": "collegiate-village-inn",
+  "backend": "site_down",
+  "url": "http://www.cvi-ucf.com/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "site_down",
+  "note": "cvi-ucf.com returns 'Error. Page cannot be displayed. Please contact your service provider'. No other own site found (only ILS listings)."
+ },
+ {
+  "objectID": "hudson-at-east",
+  "backend": "site_down",
+  "url": "https://hudsonateastapts.com/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "site_down",
+  "note": "hudsonateastapts.com (and /floorplans/) 301-redirects to an unrelated spam domain; hudsonateast.com and theeastapartments.com/p/hudson/ don't resolve. Managed by Bainbridge per owner Starlight; no working own site found."
+ },
+ {
+  "objectID": "the-place-at-alafaya",
+  "backend": "no_public_pricing",
+  "url": "https://knockcrm.com/community/PBjdmPVGNrDRBgx8",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "no_public_pricing",
+  "note": "Own domain theplaceatalafaya.com redirects to an unrelated site. Knock community page (property_id 12921) exists but doorway API returns 0 layouts/units for both ids; no prices anywhere first-party."
+ },
+ {
+  "objectID": "eastmar-commons-apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.eastmarcommonsorlando.com/floorplans",
+  "params": {},
+  "rows": 6,
+  "priced": 6,
+  "status": "ok",
+  "note": "eastmarcommons.com redirects to eastmarcommonsorlando.com (old /floorplans URL fell to home). RentCafe oculus cards: 6 plans $1372-$2418 with 'up to' ranges."
+ },
+ {
+  "objectID": "academy-at-waterford-lakes",
+  "backend": "rentcafe_cards",
+  "url": "https://www.academyatwaterfordlakes.com/floorplans",
+  "params": {},
+  "rows": 4,
+  "priced": 4,
+  "status": "ok",
+  "note": "RentCafe oculus cards (Avanath, income-restricted): 1BR $1202, 2BR $1352, 3BR $1582, 4BR $1650. rentcafe_ysi no_rows."
+ }
+]

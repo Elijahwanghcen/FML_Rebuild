@@ -1,0 +1,50 @@
+{
+ "_comment": "Third pass 2026-12-14: pins prepared and verified live with locked_scrape.scrape_property, NOT merged into listing_config.json (identity waiting on Elijah). To apply: copy the entry into listing_config.json properties (lock + re-read), set locked true + locked_from '<campus>_third_pass_verified_<date>', add floorplans_url + listing_note in resolutions.json, then refresh_listings.py <campus> --only <id> --patch.",
+ "pins": {
+  "the-flats-at-avalon-park": {
+   "backend": "combined_listings",
+   "url": "https://avalon-park-tc1.myrazz.site/models",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "params": {
+    "sources": [
+     {
+      "backend": "text_rows",
+      "url": "https://avalon-park-tc1.myrazz.site/models",
+      "params": {
+       "fetch": "render",
+       "price_basis": "listed_unit",
+       "patterns": [
+        {
+         "pattern": "(?P<beds>\\d) Beds? \\| (?P<baths>\\d(?:\\.\\d)?) Baths? Unit (?P<name>\\w+) - [^$]{0,80}? Rent \\$(?P<price>[\\d,]+) Term \\d+ Months Sq\\. Ft\\. (?P<sqft>[\\d,]+)",
+         "label": "TC1 #{name}"
+        }
+       ],
+       "note": "Razz leasing site, Town Center 1; the plan card shows one unit (others may be open)",
+       "empty_label": "Razz TC1 page loaded; no unit available today"
+      }
+     },
+     {
+      "backend": "text_rows",
+      "url": "https://avalon-park-tc2.myrazz.site/models",
+      "params": {
+       "fetch": "render",
+       "price_basis": "listed_unit",
+       "patterns": [
+        {
+         "pattern": "(?P<beds>\\d) Beds? \\| (?P<baths>\\d(?:\\.\\d)?) Baths? Unit (?P<name>\\w+) - [^$]{0,80}? Rent \\$(?P<price>[\\d,]+) Term \\d+ Months Sq\\. Ft\\. (?P<sqft>[\\d,]+)",
+         "label": "TC2 #{name}"
+        }
+       ],
+       "note": "Razz leasing site, Town Center 2; the plan card shows one unit (others may be open)",
+       "empty_label": "Razz TC2 page loaded; no unit available today"
+      }
+     }
+    ]
+   },
+   "source_id": "src_a564628a",
+   "locked": false,
+   "note": "PENDING Elijah: own site theflatsatavalonpark.com/orlando links two Razz leasing sites (Town Center 1 and 2) at 3855 Avalon Park E Blvd; roster address 12001 Avalon Lake Dr Ste L; ~9-10 mi from UCF. Rendered pages (Meteor app). Verified live 2026-12-14: 6 units TC1 #211/#207/#424, TC2 #326/#313/#324, 1-3BR 790-1296 sf, $1,630-$2,440. Each plan card shows one unit ('1 Other Available units' not expanded). Replaces the current unlocked no_public_pricing config if approved."
+  }
+ }
+}

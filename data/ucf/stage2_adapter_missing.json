@@ -1,0 +1,30 @@
+[
+ [
+  "ashton-at-waterford-lakes",
+  "UDR: plain HTTP 200. Prices are in the page twice: (1) inline JSON \"floorPlans\":[{Name,bedRooms,bathRooms,sqFtMin,rentMin,rentMax,units:[{marketingNam"
+ ],
+ [
+  "alafaya-woods",
+  "UDR, same template as ashton-at-waterford-lakes: plain HTTP 200, inline \"floorPlans\" JSON with units[].lowestRent, plus 9 JSON-LD Product.offers.price"
+ ],
+ [
+  "villa-valencia-apartments",
+  "ZRS (Yardi-based CMS, sxxweb8cdn zrs2019 template), plain HTTP 200. Plan cards are div[data-fp][data-name][data-min-price][data-max-price][data-base-p"
+ ],
+ [
+  "summerlin-at-winter-park",
+  "The own WordPress site (JUMPEM) has no prices and links 'See Available Units' to the property's SecureCafe onlineleasing floorplans.aspx. That page is"
+ ],
+ [
+  "indigo-winter-park-apartments",
+  "McKinley (Gatsby + TanStack server function). The plans come client-side from GET https://www.mckinley.com/_serverFn/ecd9a8959d6d650616ee0807fe8adbd00"
+ ],
+ [
+  "advenir-at-polos-east",
+  "Prices ARE public: Entrata-hosted page (Cloudflare; headed retry gets through) lists 4 plans in li.fp-group-item > .fp-col.rent .fee-transparency-text ('Starting from $1,338/month' Austin, $1,403 Addison, $1,756 Belmont 2x2, $1,881 Carmel 3x2). entrata_pp returns no_rows: its DOM parser only knows .fp-card / .fp-table-wrapper layouts, not this fp-group-item (beans floorplan_overview) layout. Needs entrata_pp variant for li.fp-group-item."
+ ],
+ [
+  "university-apartments",
+  "Prices are public but only in the property's own PDF 'University Apartments Rental Application Package.pdf' (1BR from $1,449/$1,499 upgraded, 2BR from $1,549/$1,599; 650/900 sqft). No PDF adapter exists; home page has no plan text."
+ ]
+]

@@ -1,0 +1,1062 @@
+[
+ {
+  "slug": "university-pointe",
+  "name": "University Pointe",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.universitypointe.com/university-pointe",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "floorplan pages (studio/one-bedroom/two-bedroom) have no prices; Apply goes to Rent Manager TWA sign-up portal (jmark.twa.rentmanager.com) requiring account",
+  "platform": "Rent Manager",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Shared site for 8 buildings (University Pointe, Square, Gardens, Cortez Palms, Riviera Palms, George Ann, Lemon Grove, Suite 16). No pricing text anywhere; tour/apply only."
+ },
+ {
+  "slug": "the-cleo-tempe",
+  "name": "The Cleo Tempe",
+  "verdict": "found_priced_source",
+  "url": "https://www.thecleotempe.com/floor-plans",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Webflow static page text: floor-plan cards (Aura/Vista/Foundry/Horizon/Oasis) and detail pages show 'Standard: Call for Pricing  Upgrade: $769' per bed space; list page has price slider. Most plans say Call for Pricing",
+  "platform": "Webflow + Hyly",
+  "price_samples": [
+   {
+    "plan": "Oasis",
+    "beds": "3BR/2BA",
+    "price": "Upgrade $769 per bed (standard: call for pricing)"
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "Address 1275 E University Tempe 85288 matches. Pricing per bed space. Partial prices only at time of check."
+ },
+ {
+  "slug": "el-adobe-condominiums",
+  "name": "El Adobe Condominiums",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Only apartments.com, forrent, apartmentfinder etc. in results; no site."
+ },
+ {
+  "slug": "tides-at-south",
+  "name": "Tides at South",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Seen as Tides at South Tempe (Zillow/Trulia/Zumper/Facebook page). No own site."
+ },
+ {
+  "slug": "greenhouse-apartments",
+  "name": "Greenhouse Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Zillow/Redfin/Trulia/ApartmentList only. A trifecta-pm.com (Scottsdale PM) listing detail URL in results is now 404; availability page 404."
+ },
+ {
+  "slug": "university-square",
+  "name": "University Square",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.universitypointe.com/university-square",
+  "source_type": "property_site",
+  "identity_match": false,
+  "how_shown": "shared University Pointe site; no prices, apply via Rent Manager account portal",
+  "platform": "Rent Manager",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Site lists University Square at 1011 E Lemon St (our input shows 919 E Lemon, which is University Pointe). Same family site as University Pointe."
+ },
+ {
+  "slug": "echo-tempe",
+  "name": "Echo Tempe",
+  "verdict": "found_priced_source",
+  "url": "https://www.zendoor.com/our-properties/echo-tempe",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "plain page text: 'Rent Range $1395 - $1650' plus 2BR/1BA 726 sf, availability link on Zendoor site",
+  "platform": "Zendoor (property manager site, AppFolio-style availability tab)",
+  "price_samples": [
+   {
+    "plan": "2BR/1BA 726sf",
+    "beds": "2",
+    "price": "$1395-$1650"
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "Address 1014 S Farmer Ave Tempe 85281 matches. Also breneman.com/portfolio/echo-tempe (owner portfolio, not checked for price). Zillow/Apartments.com/Redfin also list it."
+ },
+ {
+  "slug": "sakara-villas-at-tempe",
+  "name": "Sakara Villas at Tempe",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Redfin, Rent.com, ApartmentGuide, hoolihome, YardiMatrix only; no site."
+ },
+ {
+  "slug": "250-rio",
+  "name": "250 Rio",
+  "verdict": "not_a_rental",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Hines project 250 Rio (Tempe Town Lake high-rise) appears as for-sale luxury condos (williamsluxuryhomes/legacyrealestateteam sale pages); 250rio.com did not load."
+ },
+ {
+  "slug": "hayden-square-condos",
+  "name": "Hayden Square Condos",
+  "verdict": "found_priced_source",
+  "url": "https://www.kennethjamesrealty.com/hayden-square-for-rent/",
+  "source_type": "local_realtor",
+  "identity_match": true,
+  "how_shown": "Kenneth James Realty (Tempe) per-building page; MLS listing cards in plain text with '$X / month', address, beds, baths, sqft, MLS#",
+  "platform": "MLS IDX (Kenneth James Realty site)",
+  "price_samples": [
+   {
+    "plan": "154 W 5th St #122 1BR/1BA 672sf",
+    "beds": "1",
+    "price": "$1,395/mo"
+   },
+   {
+    "plan": "#241 3BR/2BA 1403sf",
+    "beds": "3",
+    "price": "$2,500/mo"
+   },
+   {
+    "plan": "#211",
+    "beds": "",
+    "price": "$1,900/mo"
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "Owner-rented condos; 5 listed 12/14/2026. URL pattern /<building>-for-rent/ may exist for other condo communities."
+ },
+ {
+  "slug": "tempe-terrace-apartments",
+  "name": "Tempe Terrace Apartments",
+  "verdict": "found_priced_source",
+  "url": "https://tempeterrace.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "plain HTML table in page text: BEDROOM BATH ... MONTHLY PAYMENTS columns",
+  "platform": "custom static site",
+  "price_samples": [
+   {
+    "plan": "1BR/1BA 660sf",
+    "beds": "1",
+    "price": "$999"
+   },
+   {
+    "plan": "2BR/2BA 928sf",
+    "beds": "2",
+    "price": "$1299"
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address 1130 E Orange St matches. Sells as 'Fully updated units, 90%+ occupancy'; Availability page exists too. Prices in table may be per unit."
+ },
+ {
+  "slug": "grandes-cortes-apartments",
+  "name": "Grandes Cortes Apartments",
+  "verdict": "found_priced_source",
+  "url": "https://www.grandescortesapts.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "home page banner text: 'Studios as low as $899 / One Bedrooms as low as $1139, utilities included'. RentCafe-built site (/floorplans page shows Rent 'Call for pricing')",
+  "platform": "Yardi RentCafe website",
+  "price_samples": [
+   {
+    "plan": "Studio",
+    "beds": "0",
+    "price": "as low as $899"
+   },
+   {
+    "plan": "1BR",
+    "beds": "1",
+    "price": "as low as $1139"
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Address 1150 W University Dr matches (floorplans page). Prices only as move-in special blurb on home page; per-plan rents say call for pricing."
+ },
+ {
+  "slug": "camden-hayden-apartments",
+  "name": "Camden Hayden Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Camden's own page URL redirects to Camden homepage (property no longer in Camden portfolio; sold/renamed?). Results show only corporate-housing/Zumper/veryapt/mapquest."
+ },
+ {
+  "slug": "villagio-at-tempe",
+  "name": "Villagio at Tempe",
+  "verdict": "not_a_rental",
+  "url": "https://www.villagioattempe.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Site is the HOA (residents sign-in, HOA services, documents). Condo community, no leasing."
+ },
+ {
+  "slug": "tempe-palms-apartments",
+  "name": "Tempe Palms Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.tempepalmsaz.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "single page, no prices; 'Call for more info 480-967-6368', 1&2BR all utilities included",
+  "platform": "custom static site",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "No price anywhere."
+ },
+ {
+  "slug": "farmer-avenue-lofts",
+  "name": "Farmer Avenue Lofts",
+  "verdict": "site_found_no_prices",
+  "url": "https://the-farmeravelofts.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "single-page site, contact form only",
+  "platform": "static",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "12 townhomes, managed by Acora Asset Management (Phoenix, 602-638-3300). No prices."
+ },
+ {
+  "slug": "lemon-grove",
+  "name": "Lemon Grove",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.universitypointe.com/lemon-grove",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices on page; apply via Rent Manager portal",
+  "platform": "Rent Manager",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Site address 1230 E Lemon St vs input 1236 E Lemon St (close). Part of University Pointe family site."
+ },
+ {
+  "slug": "roosevelt-place-apartments",
+  "name": "Roosevelt Place Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Only candidate: aimreservices.com/property-management/604-roosevelt-place (property manager) is behind a bot-verification page (not solved). Also Zillow/Apartments.com/Zumper/LoopNet."
+ },
+ {
+  "slug": "regatta-pointe",
+  "name": "Regatta Pointe",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.regattapointecondos.com/floorplans/",
+  "source_type": "property_site",
+  "identity_match": null,
+  "how_shown": "floorplans page lists plans (Bali, Bahama, St Tropez ...) with beds/baths/sqft/deposit $300 and 'Notify Me' button; no rents shown (no availability)",
+  "platform": "Picerne custom site",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Picerne Owned and Managed. Page address 425 W Rio Salado Pkwy vs ours 420 W 1st St (same complex/corner likely). HOA is separate site regattapointetempe.com. When units available the page lists them; recheck later."
+ },
+ {
+  "slug": "tremezzo-on-the-lake",
+  "name": "Tremezzo on the Lake",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.tremezzoonthelake.com/floor-plans",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "floor-plans cards (A1 588sf, A1R 558sf, B1R 2BR 708sf) with disclaimer 'Price shown is base rent' and a Check Availability button but no price rendered in DOM; Elise AI (app.meetelise.com) chat widget",
+  "platform": "Webflow + Elise AI",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Address 1007 W 1st St matches. Promo '1 month free with 13 month lease'. Prices likely behind availability widget/click; could retry with click on Check Availability."
+ },
+ {
+  "slug": "moda-tempe",
+  "name": "Moda Tempe",
+  "verdict": "found_priced_source",
+  "url": "https://www.zendoor.com/our-properties/moda-tempe",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "plain page text on Zendoor property page: 'Rent Range $1445 - $1845', 1-2BR, 650-900 sf, 20 units",
+  "platform": "Zendoor (property manager site)",
+  "price_samples": [
+   {
+    "plan": "1-2BR 650-900sf",
+    "beds": "1-2",
+    "price": "$1445-$1845"
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "Address 534 E Huntington Dr matches. Also breneman.com/portfolio/moda-tempe (owner). Same template as Echo Tempe."
+ },
+ {
+  "slug": "121-townhomes",
+  "name": "121 Townhomes",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "No relevant results for 121 Townhomes / 121 W 6th St."
+ },
+ {
+  "slug": "bryn-mawr-condos",
+  "name": "Bryn Mawr Condos",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Only individual condo unit pages (Zillow, Homes.com, brokerage listing pages; capstone/dgpaz stale 404, bhhsaz behind Cloudflare check). No building-level rent page."
+ },
+ {
+  "slug": "george-ann",
+  "name": "George Ann",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.universitypointe.com/george-ann",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices on page; apply via Rent Manager portal",
+  "platform": "Rent Manager",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Address 1122 E Lemon St matches. Part of University Pointe family site."
+ },
+ {
+  "slug": "the-modern-near-asu",
+  "name": "The Modern Near ASU",
+  "verdict": "found_priced_source",
+  "url": "https://www.zendoor.com/our-properties/the%20modern",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "plain page text on Zendoor property page: 'Rent Range $1225 - $1625', 2BR/1BA 810-860 sf. Property's own site themoderntempe.com shows 'No homes are open right now. Ask about our waitlist.'",
+  "platform": "Zendoor (property manager site); own site themoderntempe.com has availability widget",
+  "price_samples": [
+   {
+    "plan": "2BR/1BA 810-860sf",
+    "beds": "2",
+    "price": "$1225-$1625"
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "Address 1206 E Lemon St matches. Rent range only."
+ },
+ {
+  "slug": "the-commons-on-lemon",
+  "name": "The Commons On Lemon",
+  "verdict": "found_priced_source",
+  "url": "https://www.weichert.com/AZ/Maricopa/Tempe/Commons_On_Lemon/for-rent/",
+  "source_type": "local_realtor",
+  "identity_match": true,
+  "how_shown": "Weichert Realtors (Courtney Valleywide, Tempe) building page lists 3 rental MLS listings with price/beds in plain text cards",
+  "platform": "Weichert brokerage IDX page",
+  "price_samples": [
+   {
+    "plan": "1215 E Lemon #234 2BR/2BA",
+    "beds": "2",
+    "price": "$1,550"
+   },
+   {
+    "plan": "#217 2BR/2BA",
+    "beds": "2",
+    "price": "$1,325"
+   },
+   {
+    "plan": "#105 2BR/2BA",
+    "beds": "2",
+    "price": "$1,595"
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "commonsonlemon.com has SSL error/dead. Individual owner-listed condo units; ILS also list. Weichert is a franchise brokerage."
+ },
+ {
+  "slug": "suite-16",
+  "name": "Suite 16",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.universitypointe.com/suite-16",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices on page; apply via Rent Manager portal",
+  "platform": "Rent Manager",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Address 1402 S Terrace Rd matches. Part of University Pointe family site."
+ },
+ {
+  "slug": "venture-on-wilson",
+  "name": "Venture on Wilson",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.ventureresidences.com/availability",
+  "source_type": "manager_site",
+  "identity_match": null,
+  "how_shown": "AppFolio Websites (cdn.appfoliowebsites.com) availability search; showed 0 results at check time",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Venture Residences portfolio pages (Phoenix, Flagstaff, Mesa) - did not see Tempe/626 S Wilson listed; identity unconfirmed. Extractor may work via AppFolio listings when units are vacant."
+ },
+ {
+  "slug": "willowbrook-apartments",
+  "name": "Willowbrook Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.willowbrookapartmentstempe.com/available-rentals/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "Available Rentals page is empty (no listings, no prices); tiny WordPress site",
+  "platform": "WordPress",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Address 905 S Dorsey Ln matches. Phone (602) 753-0333."
+ },
+ {
+  "slug": "scene-one-condominiums",
+  "name": "Scene One Condominiums",
+  "verdict": "not_a_rental",
+  "url": "https://www.sceneonecondos.org/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "HOA site (board, payments, documents). Not a leasing site."
+ },
+ {
+  "slug": "roosevelt-park-apartments",
+  "name": "Roosevelt Park Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "https://clerelpropertymanagement.com/communities-/roosevelt-park/",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "community page text only: 'contact (602) 880-2134 for showings and availability'",
+  "platform": "WordPress",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Clerel Property Management; address 210 S Roosevelt St matches. No prices."
+ },
+ {
+  "slug": "525-town-lake",
+  "name": "525 Town Lake",
+  "verdict": "found_priced_source",
+  "url": "https://www.525townlake.com/lease/",
+  "source_type": "local_realtor",
+  "identity_match": true,
+  "how_shown": "plain page text on Lease page: 'Rentals can range from around $1,800 per month to $2,500 per month. Call 602.549.9000 for current pricing'; links to current rental listings",
+  "platform": "WordPress (Downtown Tempe Lofts broker site)",
+  "price_samples": [
+   {
+    "plan": "2BR/2.5BA townhome-style",
+    "beds": "2",
+    "price": "$1,800-$2,500/mo range"
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Broker/property-manager site for 525 Town Lake and other downtown Tempe lofts; range only, no per-unit prices."
+ },
+ {
+  "slug": "broadway-apartments",
+  "name": "Broadway Apartments",
+  "verdict": "not_a_rental",
+  "url": "https://mansermar.com/our-communities/broadway-apts/",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Mansermar: 48 one-bedroom apartments for mobility-impaired adults, subsidized/independent living; no market rent."
+ },
+ {
+  "slug": "the-vale-condos",
+  "name": "The Vale Condos",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "valecondos.com (has Lease_at_The_Vale.html in Google) and urbanrealtyaz.com page both give browser Privacy (cert) errors; not bypassed. exprealty rent page 404."
+ },
+ {
+  "slug": "papago-park-village",
+  "name": "Papago Park Village",
+  "verdict": "site_found_no_prices",
+  "url": "https://papagoparkvillagetempe.com/",
+  "source_type": "property_site",
+  "identity_match": null,
+  "how_shown": "blog-style page with generic text 'common to find monthly rent ranging...' - not building listing prices",
+  "platform": "static/WordPress",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Condo community info site (rent and sale blurb); not a leasing source. Address 925 N College Ave mentioned."
+ },
+ {
+  "slug": "element-at-tempe-north-apartments",
+  "name": "Element at Tempe North Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "elementtempenorth.com does not load (dead). Only Zillow/Apartments.com/Trulia/Yelp/Mapquest."
+ },
+ {
+  "slug": "vue-nineteen-01",
+  "name": "Vue Nineteen 01",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.vuenineteen01.com/floorplans",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "RentCafe-built site; floorplans page lists 1BR/1BA 550sf 'Rent: Call for Details' + deposit; waitlist",
+  "platform": "Yardi RentCafe website",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Address 1901 E Apache Blvd matches."
+ },
+ {
+  "slug": "university-gardens",
+  "name": "University Gardens",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.universitypointe.com/university-gardens",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices on page; apply via Rent Manager portal",
+  "platform": "Rent Manager",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Address 1019 E Lemon St matches. Part of University Pointe family site."
+ },
+ {
+  "slug": "cortez-palms",
+  "name": "Cortez Palms",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.universitypointe.com/cortez-palms",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices on page; apply via Rent Manager portal",
+  "platform": "Rent Manager",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Address 1031 E Lemon St matches. Part of University Pointe family site."
+ },
+ {
+  "slug": "tempe-horizons",
+  "name": "Tempe Horizons",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, ForRent, Homes.com, ApartmentFinder; dwellsy.com (aggregator) lists Gerson Realty Management."
+ },
+ {
+  "slug": "landmark-apartments",
+  "name": "Landmark Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, Trulia, ApartmentFinder, ForRent, affordablehousing.com only."
+ },
+ {
+  "slug": "the-rockford",
+  "name": "The Rockford",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, Zillow, ApartmentGuide, Redfin, Rent.com only."
+ },
+ {
+  "slug": "hermosa-place-condominiums",
+  "name": "Hermosa Place Condominiums",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Zillow/Apartments/Trulia/Realtor.com/Renthop/Zumper; exprealty.com national brokerage page only (not opened)."
+ },
+ {
+  "slug": "del-sol-apartments",
+  "name": "Del Sol Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "delsolapartments.com is a Scottsdale 'Del Sol' (phone 928, North Scottsdale) - NOT 1200 E Spence Ave Tempe; identity mismatch, not used. liveherehousing.com page only for ours."
+ },
+ {
+  "slug": "decco-121",
+  "name": "Decco 121",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Results: LinkedIn pulse about 36 apartment units listed for sale at Decco 121, realtor.com sale detail; no rental page found."
+ },
+ {
+  "slug": "north-shore",
+  "name": "North Shore",
+  "verdict": "found_priced_source",
+  "url": "https://www.kennethjamesrealty.com/northshore-condos-for-rent/",
+  "source_type": "local_realtor",
+  "identity_match": true,
+  "how_shown": "Kenneth James Realty (Tempe) per-building page; MLS cards in plain text with '$X / month', address, beds/baths/sqft, MLS#",
+  "platform": "MLS IDX (Kenneth James Realty site)",
+  "price_samples": [
+   {
+    "plan": "945 E Playa Del Norte #3025 2BR/2BA 1094sf",
+    "beds": "2",
+    "price": "$1,795/mo"
+   },
+   {
+    "plan": "#3013 3BR",
+    "beds": "3",
+    "price": "$3,500/mo"
+   },
+   {
+    "plan": "#5020",
+    "beds": "",
+    "price": "$2,195/mo"
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "5 listed 12/14/2026 (one sold). Owner-rented condos; address matches."
+ },
+ {
+  "slug": "apache-lofts",
+  "name": "Apache lofts",
+  "verdict": "found_priced_source",
+  "url": "https://www.acoraam.com/apache-lofts",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "Acora Asset Management property page: 'Available Units' list of unit cards in plain text ('Unit 61 ... $895 / MONTH Studio 1 bath 450 sqft'), 10 units; same template as parkview-on-5th",
+  "platform": "AppFolio website (acoraam.com)",
+  "price_samples": [
+   {
+    "plan": "Studio 450sf unit 61",
+    "beds": "0",
+    "price": "$895/mo"
+   },
+   {
+    "plan": "1BR/1BA unit 03",
+    "beds": "1",
+    "price": "$995/mo"
+   }
+  ],
+  "ils_only_seen": true,
+  "notes": "Address 1617 E Apache Blvd matches. Per-unit prices, move-in special all utilities flat $125-150/mo."
+ },
+ {
+  "slug": "el-diablo-apartments",
+  "name": "El Diablo Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Trulia, Homes.com, affordablehousing.com only (Google blocked, used Bing)."
+ },
+ {
+  "slug": "copper-rock-apartments",
+  "name": "Copper Rock Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, fairwayrent.ai, superpages; address in Scottsdale (85257) - likely not an ASU-adjacent rental."
+ },
+ {
+  "slug": "parkview-on-5th",
+  "name": "Parkview on 5th",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.acoraam.com/parkview-on-5th",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "Acora Asset Management page: floor plans (studio 475sf, 1BR 475sf, 2BR/1BA 800sf, 2BR/2BA 850sf) and 'Available Units' listing showing 0 results; AppFolio-websites style",
+  "platform": "AppFolio website",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Address 704-724 W 5th St matches. parkviewon5th.com own domain dead. Prices would appear in available units list when vacant."
+ },
+ {
+  "slug": "alegra",
+  "name": "Alegra",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Bing results list it as Alegre Apartments (ApartmentFinder, ForRent, Yelp, Redfin, Amber). No own site."
+ },
+ {
+  "slug": "lyndon-lane-apartments",
+  "name": "Lyndon Lane Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "lyndonlaneapts.com dead. Results: apartments.com, zillow, homes.com, redfin, realtor.com, brightplace, forrentuniversity."
+ },
+ {
+  "slug": "silverwood-apartments",
+  "name": "Silverwood Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Only ILS plus a stale Sundial Real Estate (sundialaz.com, Tempe-area PM) listing detail URL that now 404s; listings page 404. Recheck Sundial if they republish."
+ },
+ {
+  "slug": "university-shadows",
+  "name": "University Shadows",
+  "verdict": "not_a_rental",
+  "url": "https://www.universityshadows.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "HOA site (board, bulletins, payments, documents)."
+ },
+ {
+  "slug": "the-atrium",
+  "name": "The Atrium",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "liveatatriumtempe.com gives SSL privacy error (not bypassed); only fairwayrent.ai and other aggregators found. Address missing in input."
+ },
+ {
+  "slug": "del-toro-apartments",
+  "name": "Del Toro Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.goldenresourcesgroup.com/id1.html",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "Tempe rentals page lists Del Toro (909 S Priest Dr, 2BR/1BA 800sf) with text 'Sorry, no vacancies in Tempe'; vacancies would be posted on this page",
+  "platform": "static HTML",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Golden Resources Group (Las Vegas manager). No rent shown while fully leased."
+ },
+ {
+  "slug": "the-residences-on-ash",
+  "name": "The Residences on Ash",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "theresidencesonash.com domain does not exist; Zillow/Zumper/HotPads/Realtor.com/Movoto only."
+ },
+ {
+  "slug": "the-ivy-apartments",
+  "name": "The Ivy Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, Zillow, Zumper, Rentable, ApartmentFinder only."
+ },
+ {
+  "slug": "freight-tempe",
+  "name": "FREIGHT Tempe",
+  "verdict": "site_found_no_prices",
+  "url": "https://liveinfreight.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices; 'FREIGHT is now leasing, call Laurie Drake 480-603-8012'",
+  "platform": "static",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Studio and 1BR shipping-container units. Address not shown on home text (not verified)."
+ },
+ {
+  "slug": "melrose-gardens-apartments",
+  "name": "Melrose Gardens Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Zillow, Apartments.com, Trulia, ApartmentFinder only."
+ },
+ {
+  "slug": "hayden-crossing-apartments",
+  "name": "Hayden Crossing Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Zillow, Apartments.com, Trulia, ApartmentGuide, Rent.com, ForRent only."
+ },
+ {
+  "slug": "rothko-apartments",
+  "name": "Rothko Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, Trulia, ApartmentFinder, Homes.com, Redfin; showmetherent.com listing aggregator."
+ },
+ {
+  "slug": "chesapeake-condominiums",
+  "name": "Chesapeake Condominiums",
+  "verdict": "ils_only",
+  "url": "https://www.kennethjamesrealty.com/tempe-arizona-condominiums/chesapeake/",
+  "source_type": "local_realtor",
+  "identity_match": true,
+  "how_shown": "for-sale MLS listing grid only (list prices ~$150-250K)",
+  "platform": "MLS IDX",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Kenneth James Realty page lists for-sale units, no rentals. Unit-owner rentals only via ILS."
+ },
+ {
+  "slug": "joshua-square-condominiums",
+  "name": "Joshua Square Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Only individual condo unit sale/listing pages (Redfin, Realtor.com, Zillow, chuckpoulson.com agent page); no building-level rent page."
+ },
+ {
+  "slug": "rialto-apartments",
+  "name": "Rialto Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, Zillow, ApartmentFinder, Trulia, Redfin only."
+ },
+ {
+  "slug": "worthington-place",
+  "name": "Worthington Place",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "rentalsource.com, Apartments.com; exprealty.com national brokerage page (not opened)."
+ },
+ {
+  "slug": "mckemy-place-apartments",
+  "name": "McKemy Place Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, Rentable, Zillow, ApartmentFinder. Note zendoor.com/our-properties/mckemy-apartments is McKemy Homes at 6105 S McKemy St (different address) - NOT a match."
+ },
+ {
+  "slug": "urbana-at-broadway",
+  "name": "Urbana At Broadway",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Bing returned Zumper 'Campus Court', Apartments.com 'Great Community by ASU', Trulia; possible rebrand (not confirmed)."
+ },
+ {
+  "slug": "kenneth-place-townhomes",
+  "name": "Kenneth Place Townhomes",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Zillow/Redfin/Realtor.com unit pages; azarchitecture.com listing page (agent site, not opened) - no building-level rent page."
+ },
+ {
+  "slug": "parque-villa-apartments",
+  "name": "Parque Villa Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, ApartmentFinder, Yelp, ForRent; listed as Tempe in aggregators though input says Scottsdale."
+ },
+ {
+  "slug": "amerine-family-apartments",
+  "name": "Amerine Family Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "No relevant results (generic Tempe apartment pages only). Name suggests subsidized/family housing."
+ },
+ {
+  "slug": "tempe-arizona-apartments",
+  "name": "Tempe Arizona Apartments",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Apartments.com, ApartmentFinder, ForRent, chamberofcommerce only."
+ },
+ {
+  "slug": "riviera-palms",
+  "name": "Riviera Palms",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.universitypointe.com/riviera-palms",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices on page; apply via Rent Manager portal",
+  "platform": "Rent Manager",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Address 914 E Lemon St matches. Part of University Pointe family site."
+ }
+]

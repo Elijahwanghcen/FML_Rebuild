@@ -1,0 +1,403 @@
+{
+ "_comment": "Layout-only survey (2026-12-14): buildings whose sites publish floor plans but no rents. In scope: pricing_second_pass verdict site_found_no_prices, plus buildings whose latest units rows are all unpriced and that have a website (not not_a_rental, not found_priced_source). Captured buildings use backend plan_gallery (aggregator/layout_only.py) or an existing backend with params.unpriced_label; rows carry price null and price_label 'Call for pricing' (or the site's words).",
+ "surveyed": 22,
+ "captured": 11,
+ "buildings": [
+  {
+   "slug": "university-pointe",
+   "name": "University Pointe",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.universitypointe.com/university-pointe",
+    "https://www.universitypointe.com/floorplans-2",
+    "https://www.universitypointe.com/university-pointe-floorplans"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static <img> on the building's -floorplans page (Squarespace); 3D floor plan renders, beds/baths in the file name ('UP 1x1 3d HD.jpg', 'University Pointe 2 bed 2 bath 3d floorplan.jpg')",
+   "named_plans": "no (sections Studio / One Bedroom / Two Bedroom; rows named by beds/baths)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "none printed; tour/apply via Rent Manager account portal",
+   "images_removed_at_eye_check": 0,
+   "plans": 4,
+   "plans_with_image": 4,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.universitypointe.com/university-pointe-floorplans",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 4 layout images kept, none removed."
+  },
+  {
+   "slug": "university-square",
+   "name": "University Square",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.universitypointe.com/university-square",
+    "https://www.universitypointe.com/floorplans-2",
+    "https://www.universitypointe.com/university-square-floorplans"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static <img> on the building's -floorplans page (Squarespace); 3D floor plan renders, beds/baths in the file name ('UP 1x1 3d HD.jpg', 'University Pointe 2 bed 2 bath 3d floorplan.jpg')",
+   "named_plans": "no (sections Studio / One Bedroom / Two Bedroom; rows named by beds/baths)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "none printed; tour/apply via Rent Manager account portal",
+   "images_removed_at_eye_check": 0,
+   "plans": 2,
+   "plans_with_image": 2,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.universitypointe.com/university-square-floorplans",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 2 layout images kept, none removed."
+  },
+  {
+   "slug": "lemon-grove",
+   "name": "Lemon Grove",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.universitypointe.com/lemon-grove",
+    "https://www.universitypointe.com/floorplans-2",
+    "https://www.universitypointe.com/lemon-grove-floorplans"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static <img> on the building's -floorplans page (Squarespace); 3D floor plan renders, beds/baths in the file name ('UP 1x1 3d HD.jpg', 'University Pointe 2 bed 2 bath 3d floorplan.jpg')",
+   "named_plans": "no (sections Studio / One Bedroom / Two Bedroom; rows named by beds/baths)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "none printed; tour/apply via Rent Manager account portal",
+   "images_removed_at_eye_check": 0,
+   "plans": 1,
+   "plans_with_image": 1,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.universitypointe.com/lemon-grove-floorplans",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 1 layout images kept, none removed."
+  },
+  {
+   "slug": "george-ann",
+   "name": "George Ann",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.universitypointe.com/george-ann",
+    "https://www.universitypointe.com/floorplans-2",
+    "https://www.universitypointe.com/george-ann-floorplans"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static <img> on the building's -floorplans page (Squarespace); 3D floor plan renders, beds/baths in the file name ('UP 1x1 3d HD.jpg', 'University Pointe 2 bed 2 bath 3d floorplan.jpg')",
+   "named_plans": "no (sections Studio / One Bedroom / Two Bedroom; rows named by beds/baths)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "none printed; tour/apply via Rent Manager account portal",
+   "images_removed_at_eye_check": 0,
+   "plans": 1,
+   "plans_with_image": 1,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.universitypointe.com/george-ann-floorplans",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 1 layout images kept, none removed."
+  },
+  {
+   "slug": "university-gardens",
+   "name": "University Gardens",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.universitypointe.com/university-gardens",
+    "https://www.universitypointe.com/floorplans-2",
+    "https://www.universitypointe.com/university-gardens-floorplans"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static <img> on the building's -floorplans page (Squarespace); 3D floor plan renders, beds/baths in the file name ('UP 1x1 3d HD.jpg', 'University Pointe 2 bed 2 bath 3d floorplan.jpg')",
+   "named_plans": "no (sections Studio / One Bedroom / Two Bedroom; rows named by beds/baths)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "none printed; tour/apply via Rent Manager account portal",
+   "images_removed_at_eye_check": 0,
+   "plans": 3,
+   "plans_with_image": 3,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.universitypointe.com/university-gardens-floorplans",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 3 layout images kept, none removed."
+  },
+  {
+   "slug": "riviera-palms",
+   "name": "Riviera Palms",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.universitypointe.com/riviera-palms",
+    "https://www.universitypointe.com/floorplans-2",
+    "https://www.universitypointe.com/riviera-palms-floorplans"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static <img> on the building's -floorplans page (Squarespace); 3D floor plan renders, beds/baths in the file name ('UP 1x1 3d HD.jpg', 'University Pointe 2 bed 2 bath 3d floorplan.jpg')",
+   "named_plans": "no (sections Studio / One Bedroom / Two Bedroom; rows named by beds/baths)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "none printed; tour/apply via Rent Manager account portal",
+   "images_removed_at_eye_check": 0,
+   "plans": 2,
+   "plans_with_image": 2,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.universitypointe.com/riviera-palms-floorplans",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 2 layout images kept, none removed."
+  },
+  {
+   "slug": "cortez-palms",
+   "name": "Cortez Palms",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.universitypointe.com/cortez-palms",
+    "https://www.universitypointe.com/floorplans-2",
+    "https://www.universitypointe.com/cortez-palms-floorplans"
+   ],
+   "outcome": "layouts_captured",
+   "where": "same University Pointe template",
+   "named_plans": "no",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "none printed",
+   "images_removed_at_eye_check": 1,
+   "removed_note": "'UP Studio 3d HD' (alt: Studio Apartment at University Pointe) sits in Cortez's Two Bedroom section: another building's studio, excluded (params.exclude_regex). The Cortez 2x1 render under the Studio heading is kept: its file name and drawing are 2 bed / 1 bath. Cortez's own studio has no layout image.",
+   "plans": 1,
+   "plans_with_image": 1,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.universitypointe.com/cortez-palms-floorplans",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 1 layout images kept, 1 removed."
+  },
+  {
+   "slug": "suite-16",
+   "name": "Suite 16",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.universitypointe.com/suite-16",
+    "https://www.universitypointe.com/floorplans-2"
+   ],
+   "outcome": "no_layouts",
+   "reason": "floor-plans page (rendered) shows Studio / One / Two Bedroom headings and room photos only, no plan image",
+   "where": "Squarespace",
+   "no_price_text": "none"
+  },
+  {
+   "slug": "tremezzo-on-the-lake",
+   "name": "Tremezzo on the Lake",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.tremezzoonthelake.com/floor-plans",
+    "http://www.tremezzoonthelake.com/floor-plans",
+    "http://www.tremezzoonthelake.com/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static Webflow cards: <img alt='A1 layout'>, bullets 1 Bedroom / 1 Bathroom / 588 sqft",
+   "named_plans": "yes (A1, A1R, B1R)",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "price slot empty; disclaimer 'Price shown is base rent' with no number (Elise AI widget)",
+   "images_removed_at_eye_check": 0,
+   "plans": 3,
+   "plans_with_image": 3,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.tremezzoonthelake.com/floor-plans",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 3 layout images kept, none removed."
+  },
+  {
+   "slug": "regatta-pointe",
+   "name": "Regatta Pointe",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.regattapointecondos.com/floorplans/",
+    "https://regattapointecondos.com/floorplans/",
+    "https://regattapointecondos.com/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "apts247 fancyFloorplans drawn by script (plain HTTP has no cards; rendered page through the shared Chrome); name before the image, Beds/Baths/SQFT header row then values",
+   "named_plans": "yes (Bali, Bahama, St. Tropez, Mediterranean, Martinique)",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "'Call For Details' in the Rent column; 'Notify Me'",
+   "images_removed_at_eye_check": 0,
+   "plans": 5,
+   "plans_with_image": 5,
+   "price_label": "Call For Details",
+   "backend": "plan_gallery",
+   "source_url": "https://regattapointecondos.com/floorplans/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 5 layout images kept, none removed."
+  },
+  {
+   "slug": "vue-nineteen-01",
+   "name": "Vue Nineteen 01",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.vuenineteen01.com/floorplans",
+    "https://www.vuenineteen01.com/floorplans.aspx",
+    "http://www.vuenineteen01.com/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "RentCafe site, 403 to plain HTTP; rendered page: FloorPlan.jpg under 'One Bedroom One Bath Exclusive' (file name says ArbourParkApts, the property's old name)",
+   "named_plans": "yes (1 plan)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "'Rent: Call for Details', '(Contact for Availability)'",
+   "images_removed_at_eye_check": 0,
+   "plans": 1,
+   "plans_with_image": 1,
+   "price_label": "Call for Details",
+   "backend": "plan_gallery",
+   "source_url": "https://www.vuenineteen01.com/floorplans.aspx",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 1 layout images kept, none removed."
+  },
+  {
+   "slug": "parkview-on-5th",
+   "name": "Parkview on 5th",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.acoraam.com/parkview-on-5th",
+    "https://www.parkviewon5th.com/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "Acora Asset Management Duda page (parkviewon5th.com returns 500): 4 black-and-white plan images, '1 Bed | 1 Bath | 475 Sq. Ft.' after each",
+   "named_plans": "partly (Studio, 2 Bedroom 1 Bath, 2 Bedroom 2 Bath; '1 Bedroom' row named by beds)",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "Available Units list shows 0 results; no price",
+   "images_removed_at_eye_check": 0,
+   "note": "building had no listing_config entry; added",
+   "plans": 4,
+   "plans_with_image": 4,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.acoraam.com/parkview-on-5th",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 4 layout images kept, none removed."
+  },
+  {
+   "slug": "tempe-palms-apartments",
+   "name": "Tempe Palms Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.tempepalmsaz.com/",
+    "http://tempepalmsaz.com/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "single Wix page; its two images are bathroom photos (eye check), no plan",
+   "where": "Wix",
+   "no_price_text": "'Call for more info 480-967-6368'"
+  },
+  {
+   "slug": "farmer-avenue-lofts",
+   "name": "Farmer Avenue Lofts",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://the-farmeravelofts.com/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "single-page site: photos and a contact form, no plans",
+   "where": "WordPress",
+   "no_price_text": "contact form only"
+  },
+  {
+   "slug": "venture-on-wilson",
+   "name": "Venture on Wilson",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.ventureresidences.com/availability",
+    "https://ventureresidences.com/availability",
+    "https://ventureresidences.com/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "AppFolio availability widget showing 0 results; no plan pages. appfolio_smart config stays (prices appear when a unit is listed)",
+   "where": "AppFolio website",
+   "no_price_text": "none"
+  },
+  {
+   "slug": "willowbrook-apartments",
+   "name": "Willowbrook Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.willowbrookapartmentstempe.com/available-rentals/",
+    "http://www.willowbrookapartmentstempe.com/",
+    "https://www.willowbrookapartmentstempe.com",
+    "https://www.willowbrookapartmentstempe.com/feed/",
+    "https://www.willowbrookapartmentstempe.com/comments/feed/",
+    "https://www.willowbrookapartmentstempe.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.willowbrookapartmentstempe.com%2Favailable-rentals%2F"
+   ],
+   "outcome": "no_layouts",
+   "reason": "Available Rentals page is empty; no plans",
+   "where": "WordPress",
+   "no_price_text": "phone only"
+  },
+  {
+   "slug": "roosevelt-park-apartments",
+   "name": "Roosevelt Park Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://clerelpropertymanagement.com/communities-/roosevelt-park/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "Clerel community page: text and exterior photos, no plans",
+   "where": "WordPress",
+   "no_price_text": "'contact (602) 880-2134 for showings and availability'"
+  },
+  {
+   "slug": "papago-park-village",
+   "name": "Papago Park Village",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://papagoparkvillagetempe.com/",
+    "http://papagoparkvillagetempe.com/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "condo information site: a site map image and photos, no plans",
+   "where": "WordPress",
+   "no_price_text": "none"
+  },
+  {
+   "slug": "del-toro-apartments",
+   "name": "Del Toro Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.goldenresourcesgroup.com/id1.html",
+    "http://www.goldenresourcesgroup.com/id15.html"
+   ],
+   "outcome": "no_layouts",
+   "reason": "manager page lists the building as text (2BR/1BA 800 sf, 'no vacancies'), no plan image",
+   "where": "static HTML",
+   "no_price_text": "'Sorry, no vacancies in Tempe'"
+  },
+  {
+   "slug": "freight-tempe",
+   "name": "FREIGHT Tempe",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://liveinfreight.com/",
+    "http://www.liveinfreight.com/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "no named plans: the page shows renderings and one construction drawing of two units (Unit 201/202, Building A), not a plan per layout",
+   "where": "Squarespace",
+   "no_price_text": "'call Laurie Drake 480-603-8012'"
+  },
+  {
+   "slug": "the-vale-condos",
+   "name": "The Vale Condos",
+   "second_pass_verdict": "not_found",
+   "urls_checked": [
+    "http://www.valecondos.com/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "valecondos.com answers with a 693-byte page (browser certificate errors per the second pass); nothing to read",
+   "where": ""
+  },
+  {
+   "slug": "chesapeake-condominiums",
+   "name": "Chesapeake Condominiums",
+   "second_pass_verdict": "ils_only",
+   "urls_checked": [
+    "https://www.kennethjamesrealty.com/tempe-arizona-condominiums/chesapeake/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "no website of its own (config URL is a Google Maps search); the realty page is a for-sale MLS grid",
+   "where": "MLS IDX"
+  }
+ ]
+}

@@ -192,7 +192,10 @@ def load_buildings(src):
             b = x.get("building", x)
             if not b.get("_geoloc") and b.get("lat") is not None and b.get("lng") is not None:
                 # a campus's own out/buildings.json (lat, lng, google_place_id) rather than a live catalog record
-                b = dict(b, _geoloc={"lat": b["lat"], "lng": b["lng"]}, place_id=b.get("place_id") or b.get("google_place_id"))
+                pf = Path(f).resolve().parent.parent / "private" / "place_ids.json"   # place ids live outside tracked files
+                pids = json.loads(pf.read_text()) if pf.exists() else {}
+                b = dict(b, _geoloc={"lat": b["lat"], "lng": b["lng"]},
+                         place_id=b.get("place_id") or b.get("google_place_id") or pids.get(b.get("objectID")))
             if b.get("objectID") and b.get("_geoloc"):
                 out.append(b)
     return out

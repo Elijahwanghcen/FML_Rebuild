@@ -1,0 +1,142 @@
+# The Ohio State University - QC report (2026-12-15)
+
+- buildings: **145**  by type: {'dorm': 1, 'apartment': 125, 'student_housing': 8, 'condo': 11}
+- by area: {'University District': 47, 'Lane Avenue West': 7, 'Victorian Village': 6, 'Chambers Road': 11, 'Short North': 24, 'Weinland Park': 19, 'Olentangy River Road North': 6, 'Old North Columbus': 7, None: 4, 'Harrison West': 6, 'Grandview Heights': 5, 'Clintonville': 1, 'campus_core': 1, 'Italian Village': 1}
+- coord methods: {'places_pin+footprint_centroid': 14, 'nad_address+footprint_centroid': 125, 'manual_rightclick': 3, 'pin_unverified': 1, 'osu_directory_marker+footprint_centroid': 2}
+- with amenities: 135  (median 17)
+- price status: {'listed': 60, 'not_publicly_listed': 85}  unit rows: 2683
+- with aliases: 34
+- held back from publishing (publish_hold): 4
+
+## Coordinates needing a manual right-click check
+
+- Altitude Columbus (1150 Kinnear Road, Columbus, OH 43212) - nad_address+footprint_centroid
+- Intro Columbus (1497 North High St, Columbus, OH 43201) - nad_address+footprint_centroid
+- Founders Apartments (555 W 5th Ave, Columbus, OH 43201, USA) - nad_address+footprint_centroid
+- Station 324 Apartments (324 E 2nd Ave, Columbus, OH 43201, USA) - nad_address+footprint_centroid
+- River House Apartments (891 Ingleside Ave, Columbus, OH 43215, USA) - nad_address+footprint_centroid
+- One at the Peninsula (111 Belle Street, Columbus, OH 43215) - pin_unverified
+- Morrison Building (822 Williams Ave, Grandview Heights, OH 43212, USA) - nad_address+footprint_centroid
+- Flats II (250 Vine St, Columbus, OH 43215, USA) - nad_address+footprint_centroid
+
+## Listings likely undercounted (feed platform with no adapter rows, or page shows more prices than rows)
+
+listing source per building: {'none': 60, 'text_plan_list': 23, 'sightmap': 18, 'appfolio_smart': 10, 'rentcafe_cards': 7, 'realpage_cms_proxy': 7, 'jsonld_floorplans': 5, 'entrata_pp': 4, 'duda_appfolio_feed': 3, 'jonah_detail_json': 2, 'cg_synergy': 1, 'gogetter_wc_floorplans': 1, 'leaseleads_embed': 1, 'ion_wp': 1, 'rentcafe_inline': 1, 'inventory_models': 1}
+
+- The Urban - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- Uncommon Columbus - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- Wilson Place - 3 rows via text_plan_list - plan_images_missing:3/3 - tried: text_plan_list=3
+- The View on Pavey Square - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Peer on 7th - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- Lark Columbus - 2 rows via ion_wp - page_shows_19_distinct_prices_vs_2_rows - tried: ion_wp=2
+- The Griff - 6 rows via text_plan_list - plan_images_missing:4/6 - tried: entrata_pp=0, text_plan_list=6
+- StateHouse Varsity - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- Intro Columbus - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Park Place Apartments - Weinland Park - 10 rows via text_plan_list - plan_images_check_by_eye:10 - tried: text_plan_list=10
+- The Aubrey - 27 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices; plan_images_check_by_eye:2 - tried: jsonld_floorplans=27, entrata_pp=0, entrata_pp=27, text_plan_list=1
+- University Village Apartments - 1 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices; plan_images_check_by_eye:1 - tried: entrata_pp=0, text_plan_list=1
+- The View on High - 17 rows via entrata_pp - adapter_rows_unpriced_but_page_shows_prices - tried: entrata_pp=17, text_plan_list=0
+- Statehouse Norwich - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- Riverwatch Tower - 47 rows via text_plan_list - plan_images_missing:47/47 - tried: text_plan_list=47
+- Statehouse Highline - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=0
+- East Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Ave - 10 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=10, jsonld_offers=0, entrata_pp=0, entrata_pp=10, text_plan_list=1
+- Stadium View Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=0, text_plan_list=0
+- Langham - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe,entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- Steel House - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=0
+- Lane Lofts - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=0
+- 220 East Lane Avenue - 14 rows via text_plan_list - plan_images_missing:14/14 - tried: jsonld_offers=0, text_plan_list=14
+- Station 324 Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Jeffrey - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Hubbard Park Place - 6 rows via appfolio_smart - plan_images_missing:6/6 - tried: appfolio_smart=6
+- Grandview Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=0
+- 1944 Iuka Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Statehouse Lane - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- 192 W Norwich Ave - 4 rows via text_plan_list - page_shows_13_distinct_prices_vs_4_rows; adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:2/4; plan_images_check_by_eye:2 - tried: webflow_cms_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=4
+- 271 W Norwich Ave - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Iuka Park Commons - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Colony Club Apartments﻿ - 5 rows via appfolio_smart - plan_images_missing:5/5 - tried: duda_appfolio_feed=1, appfolio_smart=5, appfolio_smart=0, appfolio_smart=0
+- Trotter's Park - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=0
+- 94 E 18th Ave - 4 rows via text_plan_list - page_shows_13_distinct_prices_vs_4_rows; adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:2/4; plan_images_check_by_eye:2 - tried: webflow_cms_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=4
+- 104 W Lane Ave - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 96 E Woodruff Ave - 4 rows via text_plan_list - page_shows_13_distinct_prices_vs_4_rows; adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:2/4; plan_images_check_by_eye:2 - tried: webflow_cms_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=4
+- Gateway Apartments (Graduate Housing) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: university_rates=0, text_plan_list=0
+- 102 W. 8th Ave. - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: jsonld_offers=0, text_plan_list=1
+- 53 W 8th Ave - 4 rows via text_plan_list - page_shows_13_distinct_prices_vs_4_rows; adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:2/4; plan_images_check_by_eye:2 - tried: webflow_cms_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=4
+- Lantern Square Apartments - 4 rows via text_plan_list - page_shows_13_distinct_prices_vs_4_rows; adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:2/4; plan_images_check_by_eye:2 - tried: webflow_cms_floorplans=0, text_plan_list=4
+- The King Luxury Apartments Columbus - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 353 East 13th Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Grant Commons - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, realpage_sniff=0, text_plan_list=0
+- Grant Park Apartments - 1 rows via text_plan_list - page_shows_18_distinct_prices_vs_1_rows; adapter_rows_unpriced_but_page_shows_prices - tried: text_plan_list=1
+- Aston Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Chambers - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Jerome - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Fairfax Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe,entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, entrata_pp=0, text_plan_list=0
+- Green|House - 0 rows via None - feed_platform_but_no_adapter_rows:knock,realpage,g5; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: g5_sniff=0, realpage_sniff=0, knock_doorway=0, text_plan_list=0
+- Stella Apartments in Italian Village - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- The Quinn Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Village West Apartments - 1 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=1
+- The Thurber Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0
+- 600 Goodale - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- Grandview Village Apartments - 56 rows via inventory_models - plan_images_missing:9/56 - tried: inventory_models=56, jsonld_floorplans=9
+- The Anna Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Deco - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- One at the Peninsula - 88 rows via sightmap - plan_images_missing:54/88 - tried: sightmap=88, jonah_detail_json=45, jsonld_floorplans=45, jsonld_offers=1
+- 33 E. 13th Avenue - 4 rows via text_plan_list - plan_images_missing:4/4 - tried: jsonld_offers=0, text_plan_list=4
+- Ravine Flats at Iuka - 4 rows via text_plan_list - plan_images_missing:4/4 - tried: text_plan_list=4
+- 1907 Summit St - 4 rows via text_plan_list - page_shows_13_distinct_prices_vs_4_rows; adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:2/4; plan_images_check_by_eye:2 - tried: webflow_cms_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=4
+- 2386 N High St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 2470 N High St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 65 Smith Pl - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1
+- 855 Chambers Rd EFF - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Luxe 23 - 15 rows via appfolio_smart - plan_images_missing:15/15 - tried: appfolio_smart=15
+- Apartments on Edgehill - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; page_shows_5_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Brunner Building - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- The View on Fifth - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0
+- Essex Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe,entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0
+- The Hub - 13 rows via sightmap - plan_images_missing:1/13 - tried: sightmap=13, jsonld_floorplans=11, jsonld_offers=5
+- The Broadview - 25 rows via sightmap - plan_images_missing:3/25; plan_images_check_by_eye:1 - tried: sightmap=25, jsonld_floorplans=35, jsonld_offers=5
+- The Canterbury - 6 rows via jsonld_floorplans - page_shows_67_distinct_prices_vs_6_rows; adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=6, jsonld_offers=0, gogetter_wc_floorplans=0, rentcafe_ysi=0, text_plan_list=0
+- 90 East Fourteenth Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 30 East Frambes Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 112 West Lane Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 30 East Lane Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 130 East Woodruff Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 198 East 16th Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 188 West Patterson Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 2596 N. High Street - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- 1460 Grant Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, realpage_sniff=0, text_plan_list=0
+- Colony House - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Royal Neil Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Kenny Road Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=0, text_plan_list=0
+- Olentangy Village - 17 rows via text_plan_list - plan_images_missing:2/17 - tried: realpage_sniff=0, text_plan_list=17
+- Battery B - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- The Dennison - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- New Yorker Townhouses - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- The Diplomat - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Sonnenblick Apartments - 2 rows via text_plan_list - page_shows_12_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: text_plan_list=2
+- King Avenue Apartments - 7 rows via appfolio_smart - plan_images_missing:7/7 - tried: appfolio_smart=7
+- The Windsor - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Riverview Place Apartments - 8 rows via appfolio_smart - plan_images_missing:8/8 - tried: appfolio_smart=8
+- Valencia on High Apartments - 0 rows via None - page_shows_11_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Fourth Crossing - 9 rows via appfolio_smart - plan_images_missing:9/9 - tried: appfolio_smart=9
+- 180 Detroit - 12 rows via appfolio_smart - plan_images_missing:12/12 - tried: appfolio_smart=12
+- Parkside On Pearl - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Kingsbury Plaza - 3 rows via jsonld_floorplans - page_shows_66_distinct_prices_vs_3_rows; adapter_rows_unpriced_but_page_shows_prices - tried: jsonld_floorplans=3, jsonld_offers=0, gogetter_wc_floorplans=0, rentcafe_ysi=0, text_plan_list=0
+- The Woodford Apartments - 1 rows via duda_appfolio_feed - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- Park Royal Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0
+- Riverview Plaza - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0
+- 8th and High Apartments - 1 rows via jsonld_floorplans - plan_images_missing:1/1 - tried: jsonld_floorplans=1, entrata_pp=0, text_plan_list=0
+
+## No amenity data (site missing / blocked / condo without a page)
+
+- Park Place Apartments - Weinland Park - ok - https://www.7rent.com/90e8thave
+- Gateway Apartments (Graduate Housing) - ok - https://housing.osu.edu/living-on-campus/graduate-professional-and-non-traditional-housing/
+- 353 East 13th Avenue - ok - https://landisproperties.com/RentPayment.htm
+- The Deco - ok - https://livethedeco.com/?utm_source=google&utm_medium=gbp
+- 65 Smith Pl - ok - https://www.7rent.com/65-smith-pl-4
+- The Dennison - ok - https://woodcompanies.com/apartments/789res/
+- New Yorker Townhouses - ok - https://www.lykenscompanies.com/
+- The Diplomat - ok - https://woodcompanies.com/apartments/the-diplomat-apartments/
+- Fourth Crossing - ok - http://lykenscompanies.com/
+- 180 Detroit - ok - http://lykenscompanies.com/

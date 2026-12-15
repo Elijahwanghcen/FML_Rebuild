@@ -8,6 +8,9 @@ following docs/PLAYBOOK_1_DISCOVERY.md section 5b. Status codes:
   REVIEW               plausible but unverified: keep the row, never auto-merge, publish only after review
   REJECT_PROPERTY_ROW  not a rentable community (single unit, owner entity, facility, locator): drop, keep reason
   ADD                  a building the rank cut missed. Insert it. Do not use ADD to replace a row that is already there.
+Any KEEP / REVIEW / ADD row may carry "publish_hold": "<why>": the building stays in the roster, the refresh keeps
+scraping it, but build_json marks it and the RMR publisher skips it (real building with nothing to show yet: no
+rent, no layouts). Remove the field to publish it.
 A website_url given here is LOCKED: enrich_site will not swap it for a URL that "names the building".
 Rejected and aliased rows go to data/<campus>/rejected_rows.json with their reason, so nothing disappears silently.
 
@@ -65,12 +68,20 @@ def apply(cfg, roster, res, log):
             if r.get("manager"):
                 b["manager"] = r["manager"]
             b["needs_review"] = b.get("needs_review") or st == "REVIEW"
+            b["publish_hold"] = r.get("publish_hold")       # removing the field publishes the building again
         s = slugify(b["canonical_name"])
         if s in seen:                       # same building listed twice (e.g. a leasing-office pin)
             merge_into(seen[s], b); log.append({"name": b["canonical_name"], "address": b.get("address"),
                                                 "status": "DUPLICATE_ROW", "alias_to": seen[s]["canonical_name"]}); continue
         seen[s] = b
         out.append(b)
+    adds = {r.get("canonical_name") or r.get("original_name"): r for r in res if r.get("status") == "ADD"}
+    for b in out:                           # ADD rows are inserted by include_pinned; their hold applies here too
+        a = adds.get(b["canonical_name"])
+        if a is not None and not by.get(b["canonical_name"]):
+            b["publish_hold"] = a.get("publish_hold")
+        elif a is not None and a.get("publish_hold"):
+            b["publish_hold"] = a["publish_hold"]
     names = {b["canonical_name"] for b in out}
     for r in res:
         if r.get("status") != "ADD":

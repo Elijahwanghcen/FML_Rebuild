@@ -1,0 +1,157 @@
+{
+ "name": "Arizona State University",
+ "short": [
+  "ASU",
+  "Arizona State"
+ ],
+ "city": "Tempe",
+ "neighbor_cities": [
+  "Mesa",
+  "Scottsdale",
+  "Phoenix",
+  "Chandler",
+  "Guadalupe"
+ ],
+ "state": "AZ",
+ "center": [
+  33.419,
+  -111.933
+ ],
+ "core_radius_m": 2400,
+ "max_radius_m": 12000,
+ "pm_radius_m": 6000,
+ "neighborhoods": [
+  {
+   "name": "Downtown Tempe",
+   "center": [
+    33.4265,
+    -111.94
+   ],
+   "radius_m": 800,
+   "source": "Mill Ave district on the NW edge of campus (Wikipedia Tempe campus; RCP lead-list cluster 33.42,-111.94; Overture: Hudson on Farmer, Canvas, Emerson Mill Ave)"
+  },
+  {
+   "name": "Tempe Town Lake",
+   "center": [
+    33.433,
+    -111.935
+   ],
+   "radius_m": 900,
+   "source": "Rio Salado / Hayden Ferry Lakeside condos and towers north of downtown (Overture cluster 33.43,-111.95: Novel Rio, Parq on 5th, Bridgeview at Hayden Ferry Lakeside; RCP)"
+  },
+  {
+   "name": "Apache Boulevard",
+   "center": [
+    33.415,
+    -111.917
+   ],
+   "radius_m": 900,
+   "source": "State Press ASU Off-Campus Housing Guide (District on Apache, The Carmin hot spots); RCP cluster 33.41,-111.92 (10 listings); homes.com 'Apache neighborhood'"
+  },
+  {
+   "name": "University Drive East",
+   "center": [
+    33.422,
+    -111.916
+   ],
+   "radius_m": 800,
+   "source": "RCP cluster 33.42,-111.92 (11 listings); Overture: College Town Tempe, 12Fifty5 on University, The Hyve, Sterling 920 Terrace"
+  },
+  {
+   "name": "Maple-Ash",
+   "center": [
+    33.419,
+    -111.952
+   ],
+   "radius_m": 900,
+   "source": "Tempe neighbourhood west of Mill (homes.com 'Maple-Ash neighborhood' condos; State Press guide names West 6th; Overture: West 6th, Solaris on University, Lyndon Lane)"
+  },
+  {
+   "name": "Broadway",
+   "center": [
+    33.407,
+    -111.93
+   ],
+   "radius_m": 1200,
+   "source": "Broadway Rd south of campus (Overture: The Halston, Sanctuary on Broadway, 1221 Broadway, Park Place Tempe; RCP 33.41,-111.95)"
+  },
+  {
+   "name": "Apache Station East",
+   "center": [
+    33.416,
+    -111.893
+   ],
+   "radius_m": 1500,
+   "source": "Apache Blvd light-rail corridor McClintock to Dobson incl. west Mesa (Overture: Apache Station, McClintock Station, Gracie's Village, Omnia McClintock, Regents on University, Aqua; RCP 33.41,-111.89 / 33.42,-111.90)"
+  },
+  {
+   "name": "North Tempe",
+   "center": [
+    33.448,
+    -111.93
+   ],
+   "radius_m": 1300,
+   "source": "Scottsdale Rd / McKellips north of Town Lake toward SkySong (Overture: Palm Villas, Skysong Villas)"
+  },
+  {
+   "name": "South Tempe",
+   "center": [
+    33.392,
+    -111.938
+   ],
+   "radius_m": 1500,
+   "source": "Southern Ave to Baseline along Mill/Rural (RCP 33.39,-111.95: Solara at Mill Avenue, 201 West; Overture cluster 33.38,-111.95)"
+  }
+ ],
+ "subreddits": [
+  "ASU",
+  "Tempe",
+  "phoenix"
+ ],
+ "city_words": [
+  "tempe",
+  "asu",
+  "mesa",
+  "scottsdale",
+  "phoenix",
+  "arizona",
+  "az"
+ ],
+ "rcp_urls": [
+  "https://www.rentcollegepads.com/off-campus-housing/asu/search"
+ ],
+ "extra_pm_sites": [],
+ "walk_target": {
+  "kind": "polygon",
+  "note": "ASU Tempe main campus (dense core of classroom buildings): University Dr (N), Rural Rd (E), Apache Blvd (S), Mill Ave (W). Corners are OpenStreetMap intersection nodes (aggregator/campus_geofence.py, 2026-12-14); Apache Blvd curves NW to meet Mill at Gammage, so its bend (OSM node at College Ave/-111.9370, where the straight run starts) is an extra corner (edge was 155 m off). Left out: athletics/Sun Devil Stadium and Karsten golf land north of University Dr (OSM outline runs to Rio Salado and McClintock), Downtown Phoenix, Polytechnic, West and SkySong campuses, and ASU Research Park.",
+  "points": [
+   [
+    33.421935,
+    -111.940007
+   ],
+   [
+    33.422024,
+    -111.926324
+   ],
+   [
+    33.414761,
+    -111.926289
+   ],
+   [
+    33.41468,
+    -111.93705
+   ],
+   [
+    33.416341,
+    -111.939707
+   ]
+  ],
+  "edge_names": [
+   "university_dr",
+   "rural_rd",
+   "apache_blvd",
+   "apache_blvd_curve",
+   "mill_ave"
+  ]
+ }
+}

@@ -1,0 +1,1483 @@
+{
+ "_comment": "ASU Tempe identity decisions, 2026-12-14 (Claude, PLAYBOOK_1 5a). Website titles checked by plain HTTP; University Pointe location pages read for addresses. Same status codes as texas_am.",
+ "resolutions": [
+  {
+   "original_name": "Palo Verde East",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Hassayampa Academic Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Barrett, The Honors College at Arizona State University",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "University Towers",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "922 Place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Student Pavilion",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Villas at Vista del Sol",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Barrett Residential Complex",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "ASU Greek Leadership Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Hayden Library",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Memorial Union",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "ASU - Tempe Campus",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Arizona State University Graduate College",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "ASU University Housing",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Vista Del Sol",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "College Avenue Commons",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "ASU University Housing / campus building, not an off-campus rental (on-campus halls are assigned by ASU; housing.asu.edu)"
+  },
+  {
+   "original_name": "Carole's House Cleaning",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "business (house cleaning), not housing"
+  },
+  {
+   "original_name": "Offerpad Phoenix",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "business (home-buying company office), not housing"
+  },
+  {
+   "original_name": "Marina Heights",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office campus (State Farm), not housing"
+  },
+  {
+   "original_name": "The Place of Tempe",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "hotel (Hyatt Place), not housing"
+  },
+  {
+   "original_name": "Hayden Ferry Lakeside",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office/mixed-use development (haydenferry.com is the office complex); its Bridgeview condo tower has no first-party leasing page"
+  },
+  {
+   "original_name": "Vela Apartment Gym",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "support facility of Vela at Tempe Town Lake"
+  },
+  {
+   "original_name": "Encore on Farmer Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted affordable housing (Pacifica 'Affordable Apartments'); not open-market student rental"
+  },
+  {
+   "original_name": "MK",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit / no address, nothing behind the name"
+  },
+  {
+   "original_name": "Emmalee's Apt.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit / no address, nothing behind the name"
+  },
+  {
+   "original_name": "Arun Apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit / no address, nothing behind the name"
+  },
+  {
+   "original_name": "Sago garden",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit listing (1015 S Stanley Pl #11)"
+  },
+  {
+   "original_name": "White House Rentals",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "rental business pin with a wrong ZIP; no building"
+  },
+  {
+   "original_name": "Roosevelt Commons",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no address, no site, no listing"
+  },
+  {
+   "original_name": "Camden Tempe Apartments building E",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "one building of Camden Tempe Apartments (600 E Curry Rd), added as a whole"
+  },
+  {
+   "original_name": "La Estancia Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "out of range: 6.3 km, outside every student area; only r/Tempe general-population mentions"
+  },
+  {
+   "original_name": "Palms at South Mountain",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "out of range: Phoenix, 6.6 km; only r/Tempe mentions"
+  },
+  {
+   "original_name": "San Sonoma",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "out of range: 10 km south Tempe; only r/Tempe mentions"
+  },
+  {
+   "original_name": "Canvas",
+   "status": "ALIAS_TO",
+   "alias_to": "Canvas Tempe",
+   "reason": "same building, Overture row with the leasing suite address"
+  },
+  {
+   "original_name": "Studio 710",
+   "status": "ALIAS_TO",
+   "alias_to": "Studio 710 Apartments",
+   "reason": "same building (710 S Hardy Dr)"
+  },
+  {
+   "original_name": "Sterling 920 Terrace",
+   "status": "ALIAS_TO",
+   "alias_to": "Nine20 Tempe",
+   "reason": "same address 920 S Terrace Rd; Sterling 920 Terrace is the former name"
+  },
+  {
+   "original_name": "Landing Furnished Apartments at The Access",
+   "status": "ALIAS_TO",
+   "alias_to": "The Access",
+   "reason": "Landing furnished-rental listing inside The Access (same address 1811 E Apache Blvd)"
+  },
+  {
+   "original_name": "University Pointe Apartments",
+   "status": "KEEP",
+   "canonical_name": "University Pointe",
+   "website_url": "https://www.universitypointe.com/university-pointe",
+   "aliases_remove": [
+    "George Ann"
+   ],
+   "source_type": "operator_page",
+   "reason": "one of 8 University Pointe locations; own location page, 919 E Lemon St",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.universitypointe.com/university-pointe-floorplans -> 4 plans, 4 with layout images, price_label 'Call for pricing'. Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "original_name": "University Square",
+   "status": "KEEP",
+   "website_url": "https://www.universitypointe.com/university-square",
+   "property_address": "1011 E Lemon St, Tempe, AZ 85281",
+   "source_type": "operator_page",
+   "reason": "University Pointe location page names 1011 E Lemon St",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.universitypointe.com/university-square-floorplans -> 2 plans, 2 with layout images, price_label 'Call for pricing'. Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "original_name": "Lemon Grove Apartments",
+   "status": "KEEP",
+   "canonical_name": "Lemon Grove",
+   "website_url": "https://www.universitypointe.com/lemon-grove",
+   "property_address": "1230 E Lemon St, Tempe, AZ 85281",
+   "source_type": "operator_page",
+   "reason": "University Pointe location page",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.universitypointe.com/lemon-grove-floorplans -> 1 plans, 1 with layout images, price_label 'Call for pricing'. Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "original_name": "University Garden",
+   "status": "KEEP",
+   "canonical_name": "University Gardens",
+   "website_url": "https://www.universitypointe.com/university-gardens",
+   "property_address": "1019 E Lemon St, Tempe, AZ 85281",
+   "source_type": "operator_page",
+   "reason": "University Pointe location page",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.universitypointe.com/university-gardens-floorplans -> 3 plans, 3 with layout images, price_label 'Call for pricing'. Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "original_name": "Cortez Palms Apartments",
+   "status": "KEEP",
+   "canonical_name": "Cortez Palms",
+   "website_url": "https://www.universitypointe.com/cortez-palms",
+   "property_address": "1031 E Lemon St, Tempe, AZ 85281",
+   "source_type": "operator_page",
+   "reason": "University Pointe location page",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.universitypointe.com/cortez-palms-floorplans -> 1 plans, 1 with layout images, price_label 'Call for pricing'. Same University Pointe family template. The page's Two Bedroom section shows University Pointe's own studio render ('UP Studio 3d HD', alt names University Pointe): excluded at the 2026-12-14 eye check; the Cortez 2x1 render sits under the Studio heading but its file name and drawing are 2 bed / 1 bath."
+  },
+  {
+   "original_name": "Tides at South",
+   "status": "KEEP",
+   "website_url": null,
+   "reason": "real complex (4130 S Mill Ave); its Google website tidesatsouth.com now redirects to a malware warning (hijacked domain), so the URL is cleared",
+   "floorplans_url": "https://www.sonotempe.com/floorplans",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: text_rows (property_site). Realtor pass 2026-12-14: Tides at South is now Sono Tempe (sonotempe.com, G5/RentCafe site, Cushman & Wakefield), 4130 South Mill Avenue = roster address. One advertised_range row per plan ('Rent: $985 to -$1,604'). RentCafe 403s plain HTTP after a few requests: fetch auto falls back to the shared browser."
+  },
+  {
+   "original_name": "EL ADOBE CONDOMINUMS",
+   "status": "KEEP",
+   "canonical_name": "El Adobe Condominiums",
+   "website_url": null,
+   "property_address": "1005 E 8th St, Tempe, AZ 85281",
+   "reason": "condo community; directory 'website' was a placeholder code",
+   "publish_hold": "Not displayed yet: individually owned condos with no building manager: rent only on owners' listing-site posts (searched 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Gateway at Tempe - Lease by the bed",
+   "status": "KEEP",
+   "canonical_name": "Gateway at Tempe",
+   "reason": "directory headline suffix removed"
+  },
+  {
+   "original_name": "Echo Tempe",
+   "status": "KEEP",
+   "website_url": null,
+   "reason": "evernest.co home page is the manager's generic site; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "floorplans_url": "https://www.zendoor.com/our-properties/echo-tempe",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: Zendoor (manager) property page prints 'Rent Range $1395 - $1650' and 2BR/1BA 726 sf; one advertised-range row, not a unit. Its availability widget showed 0 units."
+  },
+  {
+   "original_name": "Moda Tempe",
+   "status": "KEEP",
+   "website_url": null,
+   "reason": "evernest.co home page is the manager's generic site; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "floorplans_url": "https://www.zendoor.com/our-properties/moda-tempe",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: Zendoor property page 'Rent Range $1445 - $1845' for 1-2BR, 650-900 sf (20 units); one advertised-range row covering both bed types."
+  },
+  {
+   "original_name": "Roosevelt Place Apartments",
+   "status": "KEEP",
+   "website_url": null,
+   "reason": "cochranstevens.rent is the manager's generic home page; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "publish_hold": "Not displayed yet: manager Arizona Investment & Management (site behind Cloudflare) has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Greenhouse Apartments",
+   "status": "KEEP",
+   "website_url": null,
+   "reason": "trifecta-pm.com is the manager's generic home page; old name College Town Tempe's domain is for sale; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "floorplans_url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: sierra_idx_feed (local_realtor). Realtor pass 2026-12-14: Kenneth James Realty Tempe condos-for-rent feed (Sierra IDX, ~17 pages, sale + rent cards; one shared scan per run), rent cards at 950 S Terrace Rd (exact roster address); unit-owner rentals. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row."
+  },
+  {
+   "original_name": "The Modern Near ASU",
+   "status": "KEEP",
+   "website_url": null,
+   "reason": "madhern.com is a generic company page; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "floorplans_url": "https://www.zendoor.com/our-properties/the%20modern",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: Zendoor property page 'Rent Range $1225 - $1625', 2BR/1BA 810-860 sf; own site themoderntempe.com shows no open homes. One advertised-range row."
+  },
+  {
+   "original_name": "Dwell @ 5th and Farmer",
+   "canonical_name": "Dwell @ 5th and Farmer",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "426 W 5th St, Tempe, AZ 85281, USA",
+   "website_url": "https://www.mark-taylor.com/apartments/az/tempe/dwell-at-5th-and-farmer/",
+   "building_type": "apartment",
+   "neighborhood": "Downtown Tempe",
+   "lat": 33.425567,
+   "lng": -111.945429,
+   "dist_campus_m": 1368,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Parkview on 5th",
+   "canonical_name": "Parkview on 5th",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "704-724 W 5th St, Tempe, AZ 85281, USA",
+   "website_url": "https://www.parkviewon5th.com/",
+   "building_type": "apartment",
+   "neighborhood": "Downtown Tempe",
+   "lat": 33.425871,
+   "lng": -111.949115,
+   "dist_campus_m": 1631,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.acoraam.com/parkview-on-5th -> 4 plans, 4 with layout images, price_label 'Call for pricing'. Acora Asset Management Duda page (own domain parkviewon5th.com dead): 4 black-and-white plans with '1 Bed | 1 Bath | 475 Sq. Ft.'; Available Units list empty, no prices."
+  },
+  {
+   "original_name": "Roosevelt Park Apartments",
+   "canonical_name": "Roosevelt Park Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "210 S Roosevelt St, Tempe, AZ 85281, USA",
+   "website_url": "https://clerelpropertymanagement.com/communities-/roosevelt-park/",
+   "building_type": "apartment",
+   "neighborhood": "Downtown Tempe",
+   "lat": 33.428164,
+   "lng": -111.947566,
+   "dist_campus_m": 1693,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "floorplans_url": "https://clerelpm.mriprospectconnect.com/Search/Index/210",
+   "listing_note": "Source found on the 2026-12-14 third pass: mri_prospectconnect (manager_site). Third pass 2026-12-14: Clerel Property Management MRI ProspectConnect search (community 210, 210 S Roosevelt St = roster address). The search result shows 4 unit types (1BR/1BA 1st + 2nd floor, 2BR/2BA 1st + 2nd floor) with monthly rent ranges and plan images; all 'Join Waitlist' today (no unit open), so the rents are offers for a waitlist move-in. The third-pass note said no rent: the rent only appears after the search POST. Sqft (1BR 487, 2BR 860) is printed only in the plan images, read by eye 2026-12-14 (params.sqft_by_beds)."
+  },
+  {
+   "original_name": "Tempe Cottages",
+   "canonical_name": "Tempe Cottages",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2309 S College Ave, Tempe, AZ 85282, USA",
+   "website_url": "https://www.wemanagemultifamily.com/tempe-cottages",
+   "building_type": "apartment",
+   "neighborhood": "Broadway",
+   "lat": 33.403184,
+   "lng": -111.934292,
+   "dist_campus_m": 1755,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Corsican Apartments",
+   "canonical_name": "Corsican Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1312 S Hardy Dr, Tempe, AZ 85281, USA",
+   "website_url": "https://www.corsicanapts.com/",
+   "building_type": "apartment",
+   "neighborhood": "Maple-Ash",
+   "lat": 33.414017,
+   "lng": -111.952647,
+   "dist_campus_m": 1930,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "The Hardy Tempe Townhomes",
+   "canonical_name": "The Hardy Tempe Townhomes",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "909 W 2nd St, Tempe, AZ 85281, USA",
+   "website_url": "https://www.thehardytempetownhomes.com/",
+   "building_type": "apartment",
+   "neighborhood": "Maple-Ash",
+   "lat": 33.427486,
+   "lng": -111.952222,
+   "dist_campus_m": 2002,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Alegra",
+   "canonical_name": "Alegra",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1827 E Lemon St, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Apache Boulevard",
+   "lat": 33.416342,
+   "lng": -111.907378,
+   "dist_campus_m": 2379,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14); rename to Alegre Park when revisited. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Red Sea Grove Apartments",
+   "canonical_name": "Red Sea Grove Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1835 E Don Carlos, Tempe, AZ 85281, USA",
+   "website_url": "http://www.redseagrove.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Boulevard",
+   "lat": 33.417266,
+   "lng": -111.907104,
+   "dist_campus_m": 2423,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Salado Springs Apartments",
+   "canonical_name": "Salado Springs Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "242 S Beck Ave, Tempe, AZ 85281, USA",
+   "website_url": "https://www.saladosprings-apts.com/",
+   "building_type": "apartment",
+   "neighborhood": "Maple-Ash",
+   "lat": 33.428299,
+   "lng": -111.957696,
+   "dist_campus_m": 2439,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Northbend Apartments",
+   "canonical_name": "Northbend Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "906 N Miller Rd, Tempe, AZ 85288, USA",
+   "website_url": "https://northbendtempe.com/",
+   "building_type": "apartment",
+   "neighborhood": "North Tempe",
+   "lat": 33.438616,
+   "lng": -111.918573,
+   "dist_campus_m": 2543,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Camden Tempe Apartments",
+   "canonical_name": "Camden Tempe Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "600 E Curry Rd, Tempe, AZ 85288, USA",
+   "website_url": "https://www.camdenliving.com/apartments/tempe-az/camden-tempe",
+   "building_type": "apartment",
+   "neighborhood": "Tempe Town Lake",
+   "lat": 33.441285,
+   "lng": -111.92953,
+   "dist_campus_m": 2562,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Lyndon Lane Apartments",
+   "canonical_name": "Lyndon Lane Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1548 W University Dr, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Maple-Ash",
+   "lat": 33.422281,
+   "lng": -111.964743,
+   "dist_campus_m": 2845,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: manager (owner LLC, out of state) has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Southern Manor Apartments",
+   "canonical_name": "Southern Manor Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "525 W Southern Ave, Tempe, AZ 85282, USA",
+   "website_url": "http://www.southernmanorapartments.com/",
+   "building_type": "apartment",
+   "neighborhood": "South Tempe",
+   "lat": 33.39245,
+   "lng": -111.947052,
+   "dist_campus_m": 3228,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Tempe Vista",
+   "canonical_name": "Tempe Vista",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2045 E Broadway Rd, Tempe, AZ 85282, USA",
+   "website_url": "https://avantiresidential.com/property/tempe-vista/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.406773,
+   "lng": -111.899248,
+   "dist_campus_m": 3539,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Meridian At 101",
+   "canonical_name": "Meridian At 101",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2148 E Apache Blvd, Tempe, AZ 85281, USA",
+   "website_url": "https://www.kaykayrealty.com/meridian101-apartments/property-51/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.415221,
+   "lng": -111.894187,
+   "dist_campus_m": 3637,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Silverwood Apartments",
+   "canonical_name": "Silverwood Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1370 S Price Rd, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.413513,
+   "lng": -111.892154,
+   "dist_campus_m": 3822,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: manager Sundial Real Estate has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Villatree Apartments",
+   "canonical_name": "Villatree Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1750 S Price Rd, Tempe, AZ 85281, USA",
+   "website_url": "https://www.villatreeapartments.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.409028,
+   "lng": -111.893122,
+   "dist_campus_m": 3922,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "The Retreat at Rio Salado",
+   "canonical_name": "The Retreat at Rio Salado",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2325 E Rio Salado Pkwy, Tempe, AZ 85288, USA",
+   "website_url": "https://www.decron.com/apartments/az/tempe/the-retreat-at-rio-salado/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.428181,
+   "lng": -111.889386,
+   "dist_campus_m": 4179,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Ovation at Tempe",
+   "canonical_name": "Ovation at Tempe",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "4505 S Hardy Dr, Tempe, AZ 85282, USA",
+   "website_url": "https://www.ovationattempe.com/",
+   "building_type": "apartment",
+   "neighborhood": "South Tempe",
+   "lat": 33.383948,
+   "lng": -111.951314,
+   "dist_campus_m": 4207,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Aria On Mill",
+   "canonical_name": "Aria On Mill",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2430 S Mill Ave, Tempe, AZ 85282, USA",
+   "website_url": "https://www.liveatariaonmill.com/",
+   "building_type": "apartment",
+   "neighborhood": "Broadway",
+   "lat": 33.403007,
+   "lng": -111.940912,
+   "dist_campus_m": 1963,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "The Atrium",
+   "canonical_name": "The Atrium",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": null,
+   "website_url": "https://liveatatriumtempe.com",
+   "building_type": "condo",
+   "neighborhood": "Apache Boulevard",
+   "lat": 33.417266,
+   "lng": -111.907104,
+   "dist_campus_m": 2425,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: manager (not identified) has no unit listed (checked 2026-12-14); recheck later; set address 1835 E Don Carlos Ave when revisited (roster row has none). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Del Toro Apartments",
+   "canonical_name": "Del Toro Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "909 S Priest Dr, Tempe, AZ 85281, USA",
+   "website_url": "http://www.goldenresourcesgroup.com/id15.html",
+   "building_type": "apartment",
+   "neighborhood": "Maple-Ash",
+   "lat": 33.421047,
+   "lng": -111.960324,
+   "dist_campus_m": 2551,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "floorplans_url": "https://www.goldenresourcesgroup.com/id1.html",
+   "listing_note": "Source found on the 2026-12-14 third pass: text_rows (manager_site). Third pass 2026-12-14: Golden Resources Group (Las Vegas) Tempe rentals page lists Del Toro Apts, 909 S Priest Dr: one layout, 2 bedrooms / 1 bath, 800 sq ft, no rent ('Sorry, no vacancies in Tempe'). No plan image. Layout-only row, 'Call for pricing'."
+  },
+  {
+   "original_name": "The Howe Apartments",
+   "canonical_name": "The Howe Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2185 E Howe Ave A1001, Tempe, AZ 85281, USA",
+   "website_url": "http://www.thehoweapartments.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.416307,
+   "lng": -111.891895,
+   "dist_campus_m": 3800,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "San Marquis",
+   "canonical_name": "San Marquis",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "577 E Baseline Rd, Tempe, AZ 85283, USA",
+   "website_url": "https://www.sanmarquisapts.com/",
+   "building_type": "apartment",
+   "neighborhood": "South Tempe",
+   "lat": 33.377139,
+   "lng": -111.933448,
+   "dist_campus_m": 4570,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "The Bower Rio Salado",
+   "canonical_name": "The Bower Rio Salado",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2428 E Modesto Lane, Tempe, AZ 85288, USA",
+   "website_url": "https://www.thebowerriosalado.com/",
+   "building_type": "condo",
+   "neighborhood": "Apache Station East",
+   "lat": 33.42934,
+   "lng": -111.883128,
+   "dist_campus_m": 4749,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "The Residences on Ash",
+   "canonical_name": "The Residences on Ash",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1209 S Ash Ave, Tempe, AZ 85281, USA",
+   "website_url": "https://www.theresidencesonash.com/",
+   "building_type": "apartment",
+   "neighborhood": "Maple-Ash",
+   "lat": 33.415684,
+   "lng": -111.941991,
+   "dist_campus_m": 932,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "The Ivy Apartments",
+   "canonical_name": "The Ivy Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1116 E Lemon St, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Apache Boulevard",
+   "lat": 33.41697,
+   "lng": -111.921411,
+   "dist_campus_m": 1104,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "floorplans_url": "https://sundial.appfolio.com/listings",
+   "listing_note": "Source found on the 2026-12-14 third pass: appfolio_units (manager_site). Third pass 2026-12-14: Sundial Real Estate AppFolio public listings, units at 1116 E Lemon St (exact roster address; card titles name The Ivy). One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row. Card title kept as concession when it names one ('4 Weeks Free Rent')."
+  },
+  {
+   "original_name": "FREIGHT Tempe",
+   "canonical_name": "FREIGHT Tempe",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1436 S Terrace Rd, Tempe, AZ 85281, USA",
+   "website_url": "http://www.liveinfreight.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Boulevard",
+   "lat": 33.411387,
+   "lng": -111.921232,
+   "dist_campus_m": 1375,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: manager (owner-operated) has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "West Fifth Apartments",
+   "canonical_name": "West Fifth Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "601 W 5th St, Tempe, AZ 85281, USA",
+   "website_url": "http://www.w5living.com/",
+   "building_type": "apartment",
+   "neighborhood": "Downtown Tempe",
+   "lat": 33.425007,
+   "lng": -111.947942,
+   "dist_campus_m": 1535,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Hayden Lane Apartments",
+   "canonical_name": "Hayden Lane Apartments",
+   "status": "ADD",
+   "aliases_add": [
+    "Evergreen on Hayden Lane Apartments"
+   ],
+   "property_address": "1896 E Hayden Ln, Tempe, AZ 85281, USA",
+   "website_url": "http://haydenlaneapts.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.419374,
+   "lng": -111.904949,
+   "dist_campus_m": 2617,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "The MadEry Apartments",
+   "canonical_name": "The MadEry Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1865 E Broadway Rd, Tempe, AZ 85282, USA",
+   "website_url": "https://www.themaderyphx.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.406727,
+   "lng": -111.905797,
+   "dist_campus_m": 2811,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Apache Rock Apartments",
+   "canonical_name": "Apache Rock Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1935 E Apache Blvd, Tempe, AZ 85281, USA",
+   "website_url": "http://www.apacherock.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.414067,
+   "lng": -111.902136,
+   "dist_campus_m": 2912,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "The Harlow Apartments",
+   "canonical_name": "The Harlow Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1917 E Broadway Rd, Tempe, AZ 85282, USA",
+   "website_url": "https://www.bohoarizona.com/the-harlow-apartments",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.407194,
+   "lng": -111.903523,
+   "dist_campus_m": 3051,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Nollie Apartments",
+   "canonical_name": "Nollie Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2125 E Apache Blvd, Tempe, AZ 85281, USA",
+   "website_url": "https://nollietempe.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.414615,
+   "lng": -111.894741,
+   "dist_campus_m": 3532,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Tempe Park Place Apartments",
+   "canonical_name": "Tempe Park Place Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "4540 S Rural Rd, Tempe, AZ 85282, USA",
+   "website_url": "http://www.tempeparkplaceapts.com/",
+   "building_type": "apartment",
+   "neighborhood": "South Tempe",
+   "lat": 33.382077,
+   "lng": -111.927972,
+   "dist_campus_m": 4054,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Mercury on Mill Apartments",
+   "canonical_name": "Mercury on Mill Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "5101 S Mill Ave, Tempe, AZ 85282, USA",
+   "website_url": "https://www.mercuryonmillapts.com/",
+   "building_type": "apartment",
+   "neighborhood": "South Tempe",
+   "lat": 33.37972,
+   "lng": -111.938291,
+   "dist_campus_m": 4499,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Melrose Gardens Apartments",
+   "canonical_name": "Melrose Gardens Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1320 S Hardy Dr, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Maple-Ash",
+   "lat": 33.413738,
+   "lng": -111.952845,
+   "dist_campus_m": 1899,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Hayden Crossing Apartments",
+   "canonical_name": "Hayden Crossing Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1921 E Hayden Ln, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.418661,
+   "lng": -111.903639,
+   "dist_campus_m": 2708,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "floorplans_url": "https://www.nexuspropertymanagement.com/arizona/tempe/vacancies",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: propertyware_listings (manager_site). Realtor pass 2026-12-14: Nexus Property Management Tempe office vacancies (Propertyware widget JSON). Units listed at 1923 / 1925 E Hayden Ln; roster address 1921 E Hayden Ln (unchanged); treated as one complex, identity approved by Elijah 2026-12-14. Nexus markets two of them as 'Hayden Terrace 1925 - <unit>'. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row."
+  },
+  {
+   "original_name": "Rothko Apartments",
+   "canonical_name": "Rothko Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2108 S Rural Rd, Tempe, AZ 85282, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Broadway",
+   "lat": 33.405247,
+   "lng": -111.926109,
+   "dist_campus_m": 1602,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Chesapeake Condominiums",
+   "canonical_name": "Chesapeake Condominiums",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "200 E Southern Ave Unit 224, Tempe, AZ 85282, USA",
+   "website_url": null,
+   "building_type": "condo",
+   "neighborhood": "South Tempe",
+   "lat": 33.393501,
+   "lng": -111.936716,
+   "dist_campus_m": 2888,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km; website cleared 2026-12-14: kennethjamesrealty.com is a for-sale condo broker, not the building",
+   "floorplans_url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: sierra_idx_feed (local_realtor). Realtor pass 2026-12-14: Kenneth James Realty Tempe condos-for-rent feed, rent cards at 200 E Southern Ave (roster 200 E Southern Ave Unit 224); sale cards skipped. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row. Previous pin: no_public_pricing (Google Maps search)"
+  },
+  {
+   "original_name": "Polanco",
+   "canonical_name": "Polanco",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "7220 E McKellips Rd, Scottsdale, AZ 85257, USA",
+   "website_url": "https://www.polancoscottsdale.com/",
+   "building_type": "apartment",
+   "neighborhood": "North Tempe",
+   "lat": 33.452283,
+   "lng": -111.92475,
+   "dist_campus_m": 3778,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "V on Broadway Apartments",
+   "canonical_name": "V on Broadway Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1890 S. Country Club Way, Tempe, AZ 85281",
+   "website_url": "https://vonbroadway.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.408413,
+   "lng": -111.900633,
+   "dist_campus_m": 3219,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Pala Mesa",
+   "canonical_name": "Pala Mesa",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2433 W Main St, Mesa, AZ 85201, USA",
+   "website_url": "https://www.palamesaapartments.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.413391,
+   "lng": -111.884723,
+   "dist_campus_m": 4576,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "IMT Riverview",
+   "canonical_name": "IMT Riverview",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "711 N Evergreen Rd, Mesa, AZ 85201, USA",
+   "website_url": "https://www.imtresidential.com/properties/imt-riverview/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.428158,
+   "lng": -111.881474,
+   "dist_campus_m": 4823,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "The Morrison Apartments",
+   "canonical_name": "The Morrison Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2343 W Main St, Mesa, AZ 85201, USA",
+   "website_url": "https://www.morrisonapts.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.412793,
+   "lng": -111.882315,
+   "dist_campus_m": 4703,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Central on Broadway",
+   "canonical_name": "Central on Broadway",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2145 W Broadway Rd, Mesa, AZ 85202, USA",
+   "website_url": "https://www.centralonbroadway.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.406272,
+   "lng": -111.879375,
+   "dist_campus_m": 5288,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Broadway Vista Apartments",
+   "canonical_name": "Broadway Vista Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2107 W Broadway Rd, Mesa, AZ 85202, USA",
+   "website_url": "https://www.broadwayvistaapartments.com/",
+   "building_type": "apartment",
+   "neighborhood": "Apache Station East",
+   "lat": 33.406621,
+   "lng": -111.877191,
+   "dist_campus_m": 5375,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km"
+  },
+  {
+   "original_name": "Rialto Apartments",
+   "canonical_name": "Rialto Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1125 E Broadway Rd, Tempe, AZ 85282, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Apache Boulevard",
+   "lat": 33.406665,
+   "lng": -111.921543,
+   "dist_campus_m": 1679,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "floorplans_url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: sierra_idx_feed (local_realtor). Realtor pass 2026-12-14: Kenneth James Realty Tempe condos-for-rent feed, rent cards at 1125 E Broadway Rd (exact roster address; the card names no building, matched by address only). One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row."
+  },
+  {
+   "original_name": "Worthington Place",
+   "canonical_name": "Worthington Place",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "616 S Hardy Dr, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "condo",
+   "neighborhood": "Maple-Ash",
+   "lat": 33.424022,
+   "lng": -111.953449,
+   "dist_campus_m": 1909,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "floorplans_url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: sierra_idx_feed (local_realtor). Realtor pass 2026-12-14: Kenneth James Realty Tempe condos-for-rent feed, rent cards at 616 S Hardy Dr (exact roster address); the feed also has Worthington units for sale, which are skipped (only '$X / month' cards). One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row."
+  },
+  {
+   "original_name": "McKemy Place Apartments",
+   "canonical_name": "McKemy Place Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "112 S McKemy St, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Downtown Tempe",
+   "lat": 33.428394,
+   "lng": -111.949642,
+   "dist_campus_m": 1933,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14) (also called The Malibu). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Urbana At Broadway",
+   "canonical_name": "Urbana At Broadway",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "2026 S Hammond Dr, Tempe, AZ 85282, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Broadway",
+   "lat": 33.406486,
+   "lng": -111.936976,
+   "dist_campus_m": 1481,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14) (also called Campus Court). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Del Sol Apartments",
+   "canonical_name": "Del Sol Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1200 E Spence Ave, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Apache Boulevard",
+   "lat": 33.413062,
+   "lng": -111.919962,
+   "dist_campus_m": 1349,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Parque Villa Apartments",
+   "canonical_name": "Parque Villa Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "36 E El Parque Dr, Scottsdale, AZ 85257, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Broadway",
+   "lat": 33.406236,
+   "lng": -111.938833,
+   "dist_campus_m": 1549,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14); city is Tempe 85282, not Scottsdale. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Tempe Arizona Apartments",
+   "canonical_name": "Tempe Arizona Apartments",
+   "status": "ADD",
+   "aliases_add": [],
+   "property_address": "1461 E Apache Blvd #1, Tempe, AZ 85281, USA",
+   "website_url": null,
+   "building_type": "apartment",
+   "neighborhood": "Apache Boulevard",
+   "lat": 33.414282,
+   "lng": -111.914869,
+   "dist_campus_m": 1758,
+   "miss_cause": "ranked_below_cut",
+   "reason": "ranked below the cut (tier C); real community with its own site or within 2 km",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "George ann @ University Pointe",
+   "canonical_name": "George Ann",
+   "status": "KEEP",
+   "property_address": "1122 E Lemon St, Tempe, AZ 85281",
+   "website_url": "https://www.universitypointe.com/george-ann",
+   "reason": "University Pointe location page; Places row now in final (was ADD before reddit rerun)",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.universitypointe.com/george-ann-floorplans -> 1 plans, 1 with layout images, price_label 'Call for pricing'. Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "original_name": "Suite 16 @ University Pointe",
+   "canonical_name": "Suite 16",
+   "status": "KEEP",
+   "property_address": "1402 S Terrace Rd, Tempe, AZ 85281",
+   "website_url": "https://www.universitypointe.com/suite-16",
+   "reason": "University Pointe location page; Places row now in final (was ADD before reddit rerun)",
+   "publish_hold": "Not displayed yet: JMark / University Pointe leasing: 'call for prices', no rent or plans online (checked 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Riviera Palms",
+   "canonical_name": "Riviera Palms",
+   "status": "ADD",
+   "property_address": "914 E Lemon St, Tempe, AZ 85281",
+   "website_url": "https://www.universitypointe.com/riviera-palms",
+   "building_type": "apartment",
+   "neighborhood": "Apache Boulevard",
+   "miss_cause": "shared_leasing_address",
+   "reason": "University Pointe location page (914 E Lemon St); the directory row carried the leasing office address 919 E Lemon St and merged away",
+   "lat": 33.417272383181874,
+   "lng": -111.92483298854542,
+   "dist_campus_m": 782,
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.universitypointe.com/riviera-palms-floorplans -> 2 plans, 2 with layout images, price_label 'Call for pricing'. Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "original_name": "Yugo Tempe Terrace",
+   "canonical_name": "Yugo Tempe Terrace",
+   "status": "ADD",
+   "property_address": "1111 E Apache Blvd, Tempe, AZ 85281",
+   "website_url": "https://yugo.com/en-us/global/united-states-of-america/tempe-az/yugo-tempe-terrace-",
+   "building_type": "student_housing",
+   "neighborhood": "Apache Boulevard",
+   "miss_cause": "name_collision",
+   "reason": "Yugo runs two residences at 1111 E Apache Blvd (Tempe Villas, Tempe Terrace) with separate pages and plans; Google has one pin 'Villas on Apache & Apache Terrace'",
+   "lat": 33.413995,
+   "lng": -111.922374,
+   "dist_campus_m": 1132
+  },
+  {
+   "original_name": "Yugo Tempe Villas",
+   "status": "KEEP",
+   "aliases_remove": [
+    "Yugo Tempe Terrace"
+   ],
+   "reason": "Tempe Terrace is its own Yugo residence (separate row)"
+  },
+  {
+   "original_name": "Nexa",
+   "status": "KEEP",
+   "aliases_add": [
+    "Sonoran Ridge Apartments"
+   ],
+   "reason": "Sonoran Ridge (1205 E Apache, older Apache Villa) was redeveloped as Nexa, 1205-1221 E Apache Blvd (homes.com/showcase); sonoranridgeapts.com no longer resolves"
+  },
+  {
+   "original_name": "Del Coronado",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "out of range: 6.8 km, outside every student area; reddit-only general-population mention"
+  },
+  {
+   "original_name": "Arcadia Cove Apartment Homes",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "out of range: 7.7 km, outside every student area; reddit-only general-population mention"
+  },
+  {
+   "original_name": "Finisterra on Grove",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "out of range: 7.8 km, outside every student area; reddit-only general-population mention"
+  },
+  {
+   "original_name": "Visconti at Camelback",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "out of range: 9.4 km, outside every student area; reddit-only general-population mention"
+  },
+  {
+   "original_name": "Glen at Mesa",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "out of range: 10.5 km, outside every student area; reddit-only general-population mention"
+  },
+  {
+   "original_name": "Desert Willow Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted tax-credit affordable housing (Housing for Hope / Catholic Charities); same rule as Encore on Farmer"
+  },
+  {
+   "original_name": "Galleria Palms Apartments",
+   "status": "KEEP",
+   "website_url": "https://www.livegalleriapalms.com/",
+   "reason": "reddit-mentioned, 4.4 km; tracking query removed"
+  },
+  {
+   "original_name": "Hayden Square Condos",
+   "status": "KEEP",
+   "website_url": null,
+   "reason": "eastvalleyurban.com is a realtor's for-sale search (Cave Creek/Payson homes), not the building; no building site found",
+   "floorplans_url": "https://www.kennethjamesrealty.com/hayden-square-for-rent/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: sierra_idx_listings (local_realtor_listing). Second pass 2026-12-14: Kenneth James Realty (Tempe brokerage) saved search for Hayden Square; owner-rented condos, one row per MLS unit listed today (listed_unit). Units come and go; none listed -> '(no active listings)' row. Previous pin: no_public_pricing https://www.google.com/maps/search/?api=1&query=154+W+5th+St+Tempe+AZ"
+  },
+  {
+   "original_name": "La Paloma Apartments",
+   "status": "KEEP",
+   "website_url": "https://culdesac.com/tempe/la-paloma",
+   "reason": "now operated by Culdesac; lapalomatempe.com serves Culdesac Tempe's page"
+  },
+  {
+   "original_name": "Apache ASL Trails",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted affordable housing for deaf and hard-of-hearing seniors (Cardinal Capital); same rule as Encore on Farmer"
+  },
+  {
+   "original_name": "Tremezzo on the Lake",
+   "status": "KEEP",
+   "reason": "entry added only to carry listing_note (layout-only reader, 2026-12-14)",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.tremezzoonthelake.com/floor-plans -> 3 plans, 3 with layout images, price_label 'Call for pricing'. Webflow cards: image alt 'A1 layout', bullets 1 Bedroom / 1 Bathroom / 588 sqft; the price slot is empty (Elise AI widget). No rent in the DOM."
+  },
+  {
+   "original_name": "Regatta Pointe",
+   "status": "KEEP",
+   "reason": "entry added only to carry listing_note (layout-only reader, 2026-12-14)",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://regattapointecondos.com/floorplans/ -> 5 plans, 5 with layout images, price_label 'Call For Details'. apts247 fancyFloorplans (script-drawn, render): plan name before the image, Beds/Baths/SQFT header row then values; Rent says 'Call For Details'."
+  },
+  {
+   "original_name": "Vue Nineteen 01",
+   "status": "KEEP",
+   "reason": "entry added only to carry listing_note (layout-only reader, 2026-12-14)",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.vuenineteen01.com/floorplans.aspx -> 1 plans, 1 with layout images, price_label 'Call for Details'. RentCafe site (403 to plain HTTP, rendered): one plan 'One Bedroom One Bath Exclusive', 'Rent: Call for Details'."
+  },
+  {
+   "original_name": "The Cleo Tempe",
+   "status": "KEEP",
+   "floorplans_url": "https://www.thecleotempe.com/floor-plans",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: property site thecleotempe.com (Webflow, Asset Living). Prices are on each plan's detail page ('Standard: Call for Pricing  Upgrade: $769'), per bed space; most tiers say Call for Pricing or Sold Out. Replaces the Mark-Taylor union_crm_fp pin, which returned 2 unpriced plans. Previous pin: union_crm_fp https://www.mark-taylor.com/apartments/az/tempe/the-cleo/floor-plans/",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Tempe Terrace Apartments",
+   "status": "KEEP",
+   "floorplans_url": "https://tempeterrace.com/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: home-page table (BEDROOM / BATH / FLR / SF / monthly payments): 2/2 928 sf $1299, 1/1 660 sf $999; per unit; utilities $200/mo extra.",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Grandes Cortes Apartments",
+   "status": "KEEP",
+   "floorplans_url": "https://www.grandescortesapts.com/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: RentCafe plan list says Call for Details; the home page (403 to plain HTTP, read rendered) says 'Studios as low as $899 / One Bedrooms as low as $1139, utilities included'. Two advertised_from rows. Previous pin: no_public_pricing http://www.grandescortesapts.com/floorplans.aspx",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "The Commons On Lemon",
+   "status": "KEEP",
+   "floorplans_url": "https://www.weichert.com/AZ/Maricopa/Tempe/Commons_On_Lemon/for-rent/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: weichert_listings (local_realtor_listing). Second pass 2026-12-14: Weichert (Courtney Valleywide) Commons On Lemon for-rent page; one row per MLS unit at 1215 E Lemon (listed_unit). commonsonlemon.com is dead. None listed -> '(no active listings)' row. Previous pin: no_public_pricing http://www.commonsonlemon.com/",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "525 Town Lake",
+   "status": "KEEP",
+   "floorplans_url": "https://www.525townlake.com/lease/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (local_broker_site). Second pass 2026-12-14: Downtown Tempe Lofts broker lease page: 'Rentals can range from around $1,800 per month to $2,500 per month' (2BR/2.5BA townhome lofts). One advertised-range row, not a unit. Previous pin: no_public_pricing https://www.525townlake.com/lease/",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "North Shore",
+   "status": "KEEP",
+   "floorplans_url": "https://www.kennethjamesrealty.com/northshore-condos-for-rent/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: sierra_idx_listings (local_realtor_listing). Second pass 2026-12-14: Kenneth James Realty Northshore condos for-rent saved search; one row per MLS unit at 945 E Playa Del Norte (listed_unit); 'Sold on' cards skipped. None listed -> '(no active listings)' row.",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Apache lofts",
+   "status": "KEEP",
+   "floorplans_url": "https://acora.appfolio.com/listings",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: appfolio_smart (first_party). Second pass 2026-12-14: Acora Asset Management (acoraam.com/apache-lofts) AppFolio portal acora.appfolio.com; markers on 1617 E Apache Blvd (street match). Per-unit rents.",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Tempe Horizons",
+   "status": "KEEP",
+   "reason": "realtor pass 2026-12-14: listing source added (no prior resolution row)",
+   "floorplans_url": "https://gerson.appfolio.com/listings",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: appfolio_units (manager_site). Realtor pass 2026-12-14: Gerson Realty & Management (Tempe) AppFolio public listings, units at 1117 E 8th St (exact roster address). Kenneth James IDX mirrors the same Gerson units, so it is not added. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row."
+  },
+  {
+   "original_name": "Hermosa Place Condominiums",
+   "status": "KEEP",
+   "reason": "realtor pass 2026-12-14: listing source added (no prior resolution row)",
+   "floorplans_url": "https://gerson.appfolio.com/listings",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: combined_listings (manager_site). Realtor pass 2026-12-14: owner-rented condos at 510 W University Dr (exact roster address) from two sources, deduped by unit: Gerson AppFolio listings + Kenneth James Realty Tempe condos-for-rent feed (rent cards only). One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row."
+  },
+  {
+   "original_name": "The Vale Condos",
+   "status": "KEEP",
+   "reason": "realtor pass 2026-12-14: listing source added (no prior resolution row)",
+   "floorplans_url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: combined_listings (local_realtor). Realtor pass 2026-12-14: owner-rented condos at 1111 W University Dr: Kenneth James Realty Tempe condos-for-rent feed (rent cards) + Nexus Property Management Tempe vacancies (Propertyware widget JSON; Unit 3014 $2,910 3/2.5), deduped by unit. max_rent 4000 drops #2008 '$5,500 / month' (MLS 7080185): a furnished short-stay rental, 'not available for 12 month lease', seasonal Jan-Apr $5,500 / May-Sep $2,600 / Oct-Dec $3,200 - not a sale price or typo. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row. Previous pin: no_public_pricing valecondos.com"
+  },
+  {
+   "original_name": "Camden Hayden Apartments",
+   "status": "ALIAS_TO",
+   "alias_to": "Camden Tempe Apartments",
+   "reason": "Camden Hayden no longer exists as its own listing: Camden lists only Camden Tempe (600 E Curry Rd). Folded into camden-tempe-apartments, which keeps its own sightmap source. Approved by Elijah 2026-12-14.",
+   "previous_listing_note": "Priced source found on the 2026-12-14 realtor pass: camden_next (property_site). Realtor pass 2026-12-14: Camden Hayden -> Camden Tempe (camdenliving.com, East + West finishes). Camden's page says 600 E Curry Rd; roster address 800 E Curry Rd (unchanged); identity approved by Elijah 2026-12-14. Every available plan from the available-apartments __NEXT_DATA__ (the community page lists only 10; the text read got 4): base rent (lowest unit) + total with mandatory fees. NOTE: roster also has camden-tempe-apartments (600 E Curry, unlocked sightmap pin) on the same community feed."
+  },
+  {
+   "original_name": "250 Rio",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: for-sale condo tower (Hines), not a rental building (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "Villagio at Tempe",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: HOA-only site, owner-leased condos, no leasing (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "Scene One Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: HOA-only site, owner-leased condos, no leasing (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "Broadway Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: subsidized independent-living housing for mobility-impaired adults (Mansermar), no market rent (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "University Shadows",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: HOA-only site, owner-leased condos, no leasing (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "Tempe Palms Apartments",
+   "status": "KEEP",
+   "reason": "third pass 2026-12-14: listing source added (no prior resolution row)",
+   "floorplans_url": "https://www.tempepalmsaz.com/items",
+   "listing_note": "Source found on the 2026-12-14 third pass: text_rows (first_party). Third pass 2026-12-14: own Wix site (self-managed, Tempe Palms LLC) Properties page /items: One Bedroom 1300, Two Bedroom 1650 (printed without $). Per unit, all utilities included (home page: 'one and two bedroom apartments with ALL utilities included'). No plan images (the item images are photos)."
+  },
+  {
+   "original_name": "121 Townhomes",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no parcel at 121 W 6th St; not a real building row (third pass 2026-12-14; drop approved by Elijah 2026-12-15)"
+  },
+  {
+   "original_name": "Copper Rock Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Scottsdale 85257, about 4-5 mi from ASU: outside the student area (third pass 2026-12-14; drop approved by Elijah 2026-12-15)"
+  },
+  {
+   "original_name": "Kenneth Place Townhomes",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "9 individually owned townhomes, no manager or leasing (third pass 2026-12-14; drop approved by Elijah 2026-12-15)"
+  },
+  {
+   "original_name": "Joshua Square Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos, no manager or leasing (third pass 2026-12-14; drop approved by Elijah 2026-12-15)"
+  },
+  {
+   "original_name": "Amerine Family Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "tiny private plex (about 4-6 units) (third pass 2026-12-14; drop approved by Elijah 2026-12-15)"
+  },
+  {
+   "original_name": "El Adobe Condominiums",
+   "status": "KEEP",
+   "reason": "canonical-name row for publish_hold",
+   "publish_hold": "Not displayed yet: individually owned condos with no building manager: rent only on owners' listing-site posts (searched 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Bryn Mawr Condos",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: individually owned condos with no building manager: rent only on owners' listing-site posts (searched 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Papago Park Village",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: individually owned condos with no building manager: rent only on owners' listing-site posts (searched 2026-12-14); 216 units, worth revisiting. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Farmer Avenue Lofts",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: manager Acora Asset Management has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Suite 16",
+   "status": "KEEP",
+   "reason": "canonical-name row for publish_hold",
+   "publish_hold": "Not displayed yet: JMark / University Pointe leasing: 'call for prices', no rent or plans online (checked 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Venture on Wilson",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: sold in 2026 (new owner LLC); old site reader fails, no current source (2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Willowbrook Apartments",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: manager (self-managed owner) has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Landmark Apartments",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: manager (small owner-operator LLC) has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "The Rockford",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: manager Sundial Real Estate (probable) has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "El Diablo Apartments",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: manager (self-managed, Diablo LLC) has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Element at Tempe North Apartments",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: small building, only the owner LLC found: no website, manager or non-listing-site rent (searched 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  }
+ ]
+}

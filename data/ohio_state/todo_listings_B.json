@@ -1,0 +1,569 @@
+[
+ {
+  "objectID": "the-view-on-pavey-square",
+  "name": "The View on Pavey Square",
+  "website": "https://www.theviewonpaveysquare.com/?utm_perq=gbp",
+  "platforms": [],
+  "pages": {
+   "home": "https://www.theviewonpaveysquare.com/",
+   "amenities": "https://www.theviewonpaveysquare.com/amenities",
+   "amenities2": "https://www.theviewonpaveysquare.com/amenities",
+   "gallery": "https://www.theviewonpaveysquare.com/gallery",
+   "gallery2": "https://www.theviewonpaveysquare.com/virtual-tour"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "intro-columbus",
+  "name": "Intro Columbus",
+  "website": "https://www.introcolumbus.com/",
+  "platforms": [
+   "squarespace"
+  ],
+  "pages": {
+   "home": "https://www.introcolumbus.com/",
+   "amenities": "https://www.introcolumbus.com/amenities",
+   "amenities2": "https://www.introcolumbus.com/amenities",
+   "floorplans": "https://www.introcolumbus.com/floor-plans",
+   "floorplans2": "https://www.introcolumbus.com/floor-plans",
+   "gallery": "https://www.introcolumbus.com/photos",
+   "gallery2": "https://www.introcolumbus.com/photos"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "east-village",
+  "name": "East Village",
+  "website": "https://www.eastvillagecolumbus.com/",
+  "platforms": [
+   "squarespace",
+   "wordpress"
+  ],
+  "pages": {
+   "home": "https://www.eastvillagecolumbus.com/",
+   "amenities": "https://www.eastvillagecolumbus.com/amenities",
+   "amenities2": "https://www.eastvillagecolumbus.com/amenities",
+   "floorplans": "https://www.eastvillagecolumbus.com/pricing",
+   "floorplans2": "https://www.eastvillagecolumbus.com/pricing",
+   "gallery": "https://www.eastvillagecolumbus.com/photos",
+   "gallery2": "https://www.eastvillagecolumbus.com/photos",
+   "alt1": "https://brownma.com/property/east-village/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "the-point-on-lane",
+  "name": "The Point On Lane",
+  "website": "http://www.thepointonlane.com/",
+  "platforms": [],
+  "pages": {
+   "home": "http://www.thepointonlane.com/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "station-324-apartments",
+  "name": "Station 324 Apartments",
+  "website": "https://www.station324.com/?utm_medium=organic&utm_source=google&utm_campaign=gbp-website-button",
+  "platforms": [
+   "leaseleads",
+   "squarespace"
+  ],
+  "pages": {
+   "home": "https://www.station324.com/",
+   "amenities": "https://www.station324.com/apt-amenities",
+   "amenities2": "https://www.station324.com/apt-amenities",
+   "floorplans": "https://www.station324.com/all-floor-plans",
+   "gallery": "https://www.station324.com/photos",
+   "gallery2": "https://www.station324.com/photos"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "the-jeffrey",
+  "name": "The Jeffrey",
+  "website": "http://thejeffrey.com/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "http://thejeffrey.com/",
+   "amenities": "https://www.thejeffrey.com/amenities/",
+   "amenities2": "https://www.thejeffrey.com/amenities/",
+   "floorplans": "https://www.thejeffrey.com/floorplans/",
+   "floorplans2": "https://www.thejeffrey.com/floorplans/",
+   "gallery": "https://www.thejeffrey.com/gallery/",
+   "gallery2": "https://www.thejeffrey.com/contact/",
+   "fpdetail": "https://www.thejeffrey.com/floorplans/the-jeffrey-one-bedroom-units/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "ohio-stater-apartments",
+  "name": "Ohio Stater Apartments",
+  "website": "https://www.ohio-stater.com/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "https://www.ohio-stater.com/",
+   "floorplans": "https://www.ohio-stater.com/large/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "1944-iuka-avenue",
+  "name": "1944 Iuka Avenue",
+  "website": "https://pellaco.com/properties/campus-central/1944-iuka-ave",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-central/1944-iuka-ave"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "271-w-norwich-ave",
+  "name": "271 W Norwich Ave",
+  "website": "https://pellaco.com/properties/campus-northwest/271-w-norwich-ave",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-northwest/271-w-norwich-ave",
+   "alt1": "https://pellaco.com/properties/campus-northwest/235-237-w-norwich-ave",
+   "alt2": "https://pellaco.com/properties/campus-northwest/251-w-norwich-ave",
+   "alt3": "https://pellaco.com/properties/campus-northwest/253-w-norwich-ave"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "iuka-park-commons",
+  "name": "Iuka Park Commons",
+  "website": "https://www.iukaparkcommons.com/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "https://www.iukaparkcommons.com/",
+   "amenities": "https://www.iukaparkcommons.com/amenities/",
+   "floorplans": "https://www.iukaparkcommons.com/overview/",
+   "floorplans2": "https://www.iukaparkcommons.com/overview/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "104-w-lane-ave",
+  "name": "104 W Lane Ave",
+  "website": "https://pellaco.com/properties/campus-northwest/104-w-lane-ave-3br-apt-f",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-northwest/104-w-lane-ave-3br-apt-f"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "gateway-apartments-graduate-housing",
+  "name": "Gateway Apartments (Graduate Housing)",
+  "website": "https://housing.osu.edu/living-on-campus/graduate-professional-and-non-traditional-housing/",
+  "platforms": [],
+  "pages": {
+   "home": "https://housing.osu.edu/living-on-campus/graduate-professional-and-non-traditional-housing/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "the-king-luxury-apartments-columbus",
+  "name": "The King Luxury Apartments Columbus",
+  "website": "http://www.thekingapartments.com/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "http://www.thekingapartments.com/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "353-east-13th-avenue",
+  "name": "353 East 13th Avenue",
+  "website": "https://landisproperties.com/RentPayment.htm",
+  "platforms": [],
+  "pages": {
+   "home": "https://landisproperties.com/RentPayment.htm"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "aston-place",
+  "name": "Aston Place",
+  "website": "https://www.astonplace.com/",
+  "platforms": [
+   "squarespace"
+  ],
+  "pages": {
+   "home": "https://www.astonplace.com/",
+   "amenities": "https://www.astonplace.com/amenities",
+   "amenities2": "https://www.astonplace.com/amenities",
+   "floorplans": "https://www.astonplace.com/floor-plans/",
+   "floorplans2": "https://www.astonplace.com/floorplans/",
+   "gallery": "https://www.astonplace.com/photos",
+   "gallery2": "https://www.astonplace.com/photos"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "chambers",
+  "name": "Chambers",
+  "website": "https://www.thechambersapartments.com/",
+  "platforms": [
+   "squarespace"
+  ],
+  "pages": {
+   "home": "https://www.thechambersapartments.com/",
+   "amenities": "https://www.thechambersapartments.com/amenities",
+   "amenities2": "https://www.thechambersapartments.com/amenities",
+   "floorplans": "https://www.thechambersapartments.com/pricing",
+   "floorplans2": "https://www.thechambersapartments.com/pricing",
+   "gallery": "https://www.thechambersapartments.com/photos",
+   "gallery2": "https://www.thechambersapartments.com/photos"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "the-jerome",
+  "name": "The Jerome",
+  "website": "http://thejeromecolumbus.com/",
+  "platforms": [
+   "squarespace"
+  ],
+  "pages": {
+   "home": "http://thejeromecolumbus.com/",
+   "amenities": "http://thejeromecolumbus.com/amenities",
+   "amenities2": "http://thejeromecolumbus.com/apt-amenities",
+   "floorplans": "http://thejeromecolumbus.com/floor-plans/",
+   "floorplans2": "http://thejeromecolumbus.com/floorplans/",
+   "gallery": "http://thejeromecolumbus.com/photos",
+   "gallery2": "http://thejeromecolumbus.com/photos",
+   "alt1": "https://www.thejeromecolumbus.com/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "the-quinn-apartments",
+  "name": "The Quinn Apartments",
+  "website": "https://quinncolumbus.com/",
+  "platforms": [],
+  "pages": {
+   "home": "https://quinncolumbus.com/",
+   "amenities": "https://quinncolumbus.com/amenities",
+   "amenities2": "https://quinncolumbus.com/amenities",
+   "gallery": "https://quinncolumbus.com/gallery",
+   "gallery2": "https://quinncolumbus.com/gallery",
+   "alt1": "http://quinncolumbus.com"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "the-anna-apartments",
+  "name": "The Anna Apartments",
+  "website": "https://www.theanna680.com/",
+  "platforms": [
+   "duda"
+  ],
+  "pages": {
+   "home": "https://www.theanna680.com/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "the-deco",
+  "name": "The Deco",
+  "website": "https://livethedeco.com/?utm_source=google&utm_medium=gbp",
+  "platforms": [],
+  "pages": {
+   "home": "https://livethedeco.com/",
+   "alt1": "https://www.livethedeco.com/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "2386-n-high-st",
+  "name": "2386 N High St",
+  "website": "https://pellaco.com/properties/clintonville/2386-n-high-st",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/clintonville/2386-n-high-st"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "east-8th-flats",
+  "name": "East 8th Flats",
+  "website": "http://www.jiangelo.com/",
+  "platforms": [],
+  "pages": {
+   "home": "http://www.jiangelo.com/",
+   "gallery": "http://www.jiangelo.com/photos"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "2470-n-high-st",
+  "name": "2470 N High St",
+  "website": "https://pellaco.com/properties/clintonville/2470-n-high-st",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/clintonville/2470-n-high-st"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "855-chambers-rd-eff",
+  "name": "855 Chambers Rd EFF",
+  "website": "https://pellaco.com/properties/grandview/855-chambers-rd-eff",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/grandview/855-chambers-rd-eff",
+   "alt1": "https://pellaco.com/properties/grandview/855-chambers-rd-apt-17",
+   "alt2": "https://pellaco.com/properties/grandview/855-chambers-rd-apt-studio"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "chatham-village-condominium",
+  "name": "Chatham Village Condominium",
+  "website": "http://chatham-village.com/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "http://chatham-village.com/",
+   "floorplans": "http://chatham-village.com/floor-plans/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "90-east-fourteenth-avenue",
+  "name": "90 East Fourteenth Avenue",
+  "website": "https://pellaco.com/properties/campus-central/90-e-14th-ave-1br",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-central/90-e-14th-ave-1br"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "30-east-frambes-avenue",
+  "name": "30 East Frambes Avenue",
+  "website": "https://pellaco.com/properties/campus-central/30-e-frambes-ave",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-central/30-e-frambes-ave"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "112-west-lane-avenue",
+  "name": "112 West Lane Avenue",
+  "website": "https://pellaco.com/properties/campus-northwest/112-w-lane-ave-2br",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-northwest/112-w-lane-ave-2br"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "30-east-lane-avenue",
+  "name": "30 East Lane Avenue",
+  "website": "https://pellaco.com/properties/campus-northeast/30-e-lane-ave-apt-306",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-northeast/30-e-lane-ave-apt-302-renovated",
+   "alt1": "https://pellaco.com/properties/campus-northeast/30-e-lane-ave-apt-306",
+   "alt2": "https://pellaco.com/properties/campus-northeast/44-e-lane-ave"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "130-east-woodruff-avenue",
+  "name": "130 East Woodruff Avenue",
+  "website": "https://pellaco.com/properties/campus-central/130-e-woodruff-ave-2br",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-central/130-e-woodruff-ave-2br"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "198-east-16th-avenue",
+  "name": "198 East 16th Avenue",
+  "website": "https://pellaco.com/properties/campus-central/198-e-16th-ave",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-central/198-e-16th-ave"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "188-west-patterson-avenue",
+  "name": "188 West Patterson Avenue",
+  "website": "https://pellaco.com/properties/campus-northwest/180-188-w-patterson-ave-2br",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/campus-northwest/180-188-w-patterson-ave-2br"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "2596-n-high-street",
+  "name": "2596 N. High Street",
+  "website": "https://pellaco.com/properties/clintonville/2596-n-high-street",
+  "platforms": [
+   "buildium"
+  ],
+  "pages": {
+   "home": "https://pellaco.com/properties/clintonville/2596-n-high-street",
+   "alt1": "https://pellaco.com/properties/clintonville/2602-n-high-street-unit",
+   "alt2": "https://pellaco.com/properties/officecommercial/2600-n-high-street"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "colony-house",
+  "name": "Colony House",
+  "website": "http://www.colonyhousecolumbus.com/",
+  "platforms": [],
+  "pages": {
+   "home": "http://www.colonyhousecolumbus.com/",
+   "floorplans": "http://www.colonyhousecolumbus.com/apartments/",
+   "floorplans2": "http://www.colonyhousecolumbus.com/apartments.html"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "royal-neil-apartments",
+  "name": "Royal Neil Apartments",
+  "website": "https://jskilken.com/properties/royal-neil/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "https://jskilken.com/properties/royal-neil/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "battery-b",
+  "name": "Battery B",
+  "website": "http://www.livebatteryb.com/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "http://www.livebatteryb.com/",
+   "amenities": "https://www.livebatteryb.com/amenities/",
+   "amenities2": "https://www.livebatteryb.com/amenities/",
+   "floorplans": "https://www.livebatteryb.com/floorplans/",
+   "floorplans2": "https://www.livebatteryb.com/floorplans/",
+   "gallery": "https://www.livebatteryb.com/gallery/",
+   "gallery2": "https://www.livebatteryb.com/contact/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "the-dennison",
+  "name": "The Dennison",
+  "website": "http://www.woodcompanies.com/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "http://www.woodcompanies.com/",
+   "gallery": "https://woodcompanies.com/schedule-tour/",
+   "gallery2": "https://woodcompanies.com/schedule-tour/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "the-diplomat",
+  "name": "The Diplomat",
+  "website": "https://woodcompanies.com/the-diplomat/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "https://woodcompanies.com/the-diplomat/",
+   "gallery": "https://woodcompanies.com/schedule-tour/",
+   "gallery2": "https://woodcompanies.com/schedule-tour/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "valencia-on-high-apartments",
+  "name": "Valencia on High Apartments",
+  "website": "https://valenciashortnorth.com/?utm_source=Local+Listings&utm_medium=Referral&utm_campaign=30lines&y_source=1_MTA2ODY2NzkzNC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "https://valenciashortnorth.com/",
+   "amenities": "https://valenciashortnorth.com/amenities/",
+   "amenities2": "https://valenciashortnorth.com/amenities/",
+   "floorplans": "https://valenciashortnorth.com/floor-plans/",
+   "floorplans2": "https://valenciashortnorth.com/floor-plans/",
+   "gallery": "https://valenciashortnorth.com/gallery/",
+   "gallery2": "https://valenciashortnorth.com/gallery/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (r"
+ },
+ {
+  "objectID": "parkside-on-pearl",
+  "name": "Parkside On Pearl",
+  "website": "https://www.woodcompanies.com/?utm_source=Local%20Listings&utm_medium=referral&utm_campaign=Top%20Line%20Local&y_source=1_MTE2NjYxMTEtNzE1LWxvY2F0aW9uLndlYnNpdGU=",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "https://www.woodcompanies.com/",
+   "gallery": "https://woodcompanies.com/schedule-tour/",
+   "gallery2": "https://woodcompanies.com/schedule-tour/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ },
+ {
+  "objectID": "park-royal-apartments",
+  "name": "Park Royal Apartments",
+  "website": "https://jskilken.com/properties/park-royal/",
+  "platforms": [
+   "wordpress"
+  ],
+  "pages": {
+   "home": "https://jskilken.com/properties/park-royal/"
+  },
+  "detect_note": "needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a"
+ }
+]

@@ -1,0 +1,153 @@
+{
+ "_comment": "Layout-only survey (2026-12-14): buildings whose sites publish floor plans but no rents. In scope: pricing_second_pass verdict site_found_no_prices, plus buildings whose latest units rows are all unpriced and that have a website (not not_a_rental, not found_priced_source). Captured buildings use backend plan_gallery (aggregator/layout_only.py) or an existing backend with params.unpriced_label; rows carry price null and price_label 'Call for pricing' (or the site's words).",
+ "surveyed": 9,
+ "captured": 3,
+ "buildings": [
+  {
+   "slug": "golden-oaks",
+   "name": "Golden Oaks",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.goldenoaksfl.com/",
+    "https://www.goldenoaksfl.com/floorplans/3-bed-2-bath"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static Webflow cards repeating two layouts; beds/baths/sqft in the image file name (Golden Oaks_2x2_854)",
+   "named_plans": "no (rows named by beds/baths)",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "every card: 'Call for Pricing' / 'Contact for Pricing' (income-restricted)",
+   "images_removed_at_eye_check": 0,
+   "plans": 2,
+   "plans_with_image": 2,
+   "price_label": "Call for Pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.goldenoaksfl.com/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 2 layout images kept, none removed."
+  },
+  {
+   "slug": "river-park-apartments-ltd",
+   "name": "River Park Apartments, Ltd.",
+   "second_pass_verdict": "ils_only",
+   "urls_checked": [
+    "https://riverpark.info/floor-plans/",
+    "http://riverpark.info/",
+    "https://riverpark.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Friverpark.info%2Ffloor-plans%2F",
+    "https://riverpark.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Friverpark.info%2Ffloor-plans%2F&"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static WordPress <img>; alt 'Adair Floorplan: One Bedroom, One Bath, with Patio 602 sq. ft. ...' carries name, beds, baths, sqft",
+   "named_plans": "yes (Adair, Blanchard, Conway, Downey, Eola, Ivanhoe)",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "none printed; 'contact the leasing office'",
+   "images_removed_at_eye_check": 0,
+   "plans": 6,
+   "plans_with_image": 6,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://riverpark.info/floor-plans/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 6 layout images kept, none removed."
+  },
+  {
+   "slug": "the-park-apartments",
+   "name": "The Park Apartments",
+   "second_pass_verdict": "ils_only",
+   "urls_checked": [
+    "http://thepark-winterpark.com/floor-plans",
+    "http://thepark-winterpark.com/",
+    "https://thepark-winterpark.com/floor-plans/",
+    "https://thepark-winterpark.com/floor-plans/feed/",
+    "https://thepark-winterpark.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthepark-winterpark.com%2Ffloor-plans%2F",
+    "https://thepark-winterpark.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthepark-winterpark.com%2Ffloor-plans%2F&"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static WordPress <img alt='Oak Apartment Floor Plan'>, '3 Bedroom 2 Bath' under the name",
+   "named_plans": "yes (Oak, Cypress, Willow, Dogwood; Magnolia is listed without an image and is not emitted)",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "none printed",
+   "images_removed_at_eye_check": 0,
+   "plans": 4,
+   "plans_with_image": 4,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://thepark-winterpark.com/floor-plans/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 4 layout images kept, none removed."
+  },
+  {
+   "slug": "villa-valencia-apartments",
+   "name": "Villa Valencia Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.villavalenciaorlando.com/floorplans",
+    "https://www.villavalenciaorlando.com/?utm_source=gmb&utm_medium=organic",
+    "https://www.villavalenciaorlando.com/floorplans/",
+    "https://www.villavalenciaorlando.com/floorplans/1bedroom/",
+    "https://www.villavalenciaorlando.com/floorplans/2bedroom/",
+    "https://www.villavalenciaorlando.com/floorplans/3bedroom/"
+   ],
+   "outcome": "left_for_priced_reader",
+   "reason": "ZRS/Yardi page prints prices: FAQ 'one bedroom Starts at $1,419.00 ... Total Monthly Leasing Price', '1 Bedroom Flat, $1419.00+ mo'; other cards say 'Call For Pricing'. Belongs to the queued ZRS reader (QUEUED_AFTER_RUNS item 1), not layout-only.",
+   "where": "server-rendered div[data-fp] cards, plain HTTP 200",
+   "no_price_text": "'Call For Pricing' on some cards"
+  },
+  {
+   "slug": "university-apartments",
+   "name": "University Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "http://www.universityapartmentsorlando.com/",
+    "https://www.universityapartmentsorlando.com/University Apartments Rental Application Package.docx"
+   ],
+   "outcome": "no_layouts",
+   "reason": "home page plus a Word/PDF pre-qualifying questionnaire and application package; no plans online",
+   "where": "static HTML + PDF/DOCX",
+   "no_price_text": "'check current rental rates ... by clicking on the rental application link'"
+  },
+  {
+   "slug": "the-flats-at-avalon-park",
+   "name": "The Flats At Avalon Park",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.theflatsatavalonpark.com/orlando",
+    "http://www.theflatsatavalonpark.com/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "Razz site: rendered page has a FLOOR PLANS heading and '1, 2 & 3 Bedroom' text but no plan cards or images",
+   "where": "Razz (rendered)",
+   "no_price_text": "'Call us today! (407) 273-4337'"
+  },
+  {
+   "slug": "the-place-at-alafaya",
+   "name": "The Place at Alafaya",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://knockcrm.com/community/PBjdmPVGNrDRBgx8"
+   ],
+   "outcome": "no_layouts",
+   "reason": "own domain dead; Knock CRM community page has description and amenities only",
+   "where": "Knock CRM"
+  },
+  {
+   "slug": "hunters-reserve",
+   "name": "Hunters Reserve",
+   "second_pass_verdict": "ils_only",
+   "urls_checked": [],
+   "outcome": "no_layouts",
+   "reason": "no website (condo; ILS listings only)",
+   "where": ""
+  },
+  {
+   "slug": "hudson-at-east",
+   "name": "Hudson at East",
+   "second_pass_verdict": "ils_only",
+   "urls_checked": [
+    "https://hudsonateastapts.com/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "own site redirects (301) to a dead page; owner page has no plans",
+   "where": ""
+  }
+ ]
+}

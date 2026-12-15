@@ -1,0 +1,889 @@
+{
+ "_comment": "UCF identity decisions (2026-12-14). Applied by aggregator/apply_resolutions.py after select_roster. status: KEEP | KEEP_UNIT_SOURCE | ALIAS_TO | REVIEW | REJECT_PROPERTY_ROW | ADD. website_url is locked.",
+ "resolutions": [
+  {
+   "original_name": "The Aves @ Twelve 100",
+   "status": "KEEP",
+   "reason": "12100 Sterling University Ln; formerly Sterling University Apartments (county student-housing list) and The Marquee (Knight News 2014)",
+   "canonical_name": "The Aves @ Twelve 100",
+   "aliases_add": [
+    "The Marquee",
+    "Sterling University Apartments",
+    "The Aves"
+   ]
+  },
+  {
+   "original_name": "Lark Central Florida- Student Housing",
+   "status": "KEEP",
+   "reason": "3200 N Alafaya Trl = University House on the county student-housing list ('UHouse' on Reddit)",
+   "canonical_name": "Lark Central Florida",
+   "aliases_add": [
+    "University House",
+    "UHouse"
+   ]
+  },
+  {
+   "original_name": "The Verge",
+   "status": "KEEP",
+   "reason": "11841 Jefferson Commons Cir = 'The Edge' on the county student-housing list",
+   "aliases_add": [
+    "The Edge"
+   ]
+  },
+  {
+   "original_name": "Mercury 3100",
+   "status": "KEEP",
+   "reason": "3100 Alafaya Club Dr = Village at Alafaya Club (county list)",
+   "aliases_add": [
+    "Village at Alafaya Club"
+   ]
+  },
+  {
+   "original_name": "The Quad",
+   "status": "KEEP",
+   "reason": "10200 University Blvd = Gatherings Apts (county list)",
+   "aliases_add": [
+    "The Gatherings"
+   ]
+  },
+  {
+   "original_name": "Boardwalk at Alafaya Trail - 2025-2026 Leasing Term",
+   "status": "KEEP",
+   "reason": "directory ad headline; building is Boardwalk at Alafaya Trail",
+   "canonical_name": "Boardwalk at Alafaya Trail",
+   "floorplans_url": "https://boardwalkapts.net/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: home page 'Smart rates of $849.00 per room, subject to change' (4BR/4BA individually leased); one advertised_from row per bed (room). Previous pin: text_plan_live https://boardwalkapts.net/"
+  },
+  {
+   "original_name": "UCF Tower 1 (T1)",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "university_hall"
+  },
+  {
+   "original_name": "UCF Tower 4 (T4)",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "university_hall"
+  },
+  {
+   "original_name": "UCF Tower 3",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "university_hall"
+  },
+  {
+   "original_name": "Knights Plaza",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "university_hall"
+  },
+  {
+   "original_name": "Ferrell Commons",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "university_hall"
+  },
+  {
+   "original_name": "Nike Comm",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "university_hall"
+  },
+  {
+   "original_name": "Hercules Comm",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "university_hall"
+  },
+  {
+   "original_name": "Neptune Comm",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "university_hall"
+  },
+  {
+   "original_name": "Lake Claire",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "university_hall"
+  },
+  {
+   "original_name": "UCF Student Union",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+   "drop_reason": "non_residential"
+  },
+  {
+   "original_name": "Chi Omega",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Greek Park sorority house"
+  },
+  {
+   "original_name": "Natalie house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "Aunt Carol's House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "Hayden & Logan’s House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "mateo’s house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "Van’s house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "Arjuns’ house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "Anticlancaria House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "Casa",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "13927 Countryplace Dr, Orlando, FL",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "Avalon Park Townhome",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or single unit, not a community"
+  },
+  {
+   "original_name": "Apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)"
+  },
+  {
+   "original_name": "12014 Pasteur Dr Apartment 305",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)"
+  },
+  {
+   "original_name": "Taylor's",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)"
+  },
+  {
+   "original_name": "Sibling apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)"
+  },
+  {
+   "original_name": "737 Crest Pines Drive",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)"
+  },
+  {
+   "original_name": "Thousand Cleaning fl",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "cleaning company"
+  },
+  {
+   "original_name": "Jenelle Ferrer with Waypointe Group",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "realtor"
+  },
+  {
+   "original_name": "Z House Realty Group",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "realtor"
+  },
+  {
+   "original_name": "Global Title",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "title company"
+  },
+  {
+   "original_name": "Remi Emerson Residential",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property-management office suite (650 N Alafaya Trail Ste 111-A)"
+  },
+  {
+   "original_name": "roomsnow4u.com",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "room-rental service"
+  },
+  {
+   "original_name": "University Commons",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "shopping centre (smdproperty commercial)"
+  },
+  {
+   "original_name": "University Plaza",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "shopping centre (NADG commercial)"
+  },
+  {
+   "original_name": "Reedy Plaza",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial plaza on E Colonial Dr, no housing found"
+  },
+  {
+   "original_name": "Sternon Plaza",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "site is an 'Apartment Postcards' contact page, no community at 1073 Willa Springs Dr"
+  },
+  {
+   "original_name": "Park Apartments Maintenance",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "maintenance shop pin of The Park Apartments"
+  },
+  {
+   "original_name": "Pine Harbor Apartments Office",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "leasing office pin of Pine Harbour Apartments"
+  },
+  {
+   "original_name": "Building C",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "building pin of Lancelot Condominiums (owners' association, no leasing)"
+  },
+  {
+   "original_name": "Lancelot Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo owners' association, no leasing source"
+  },
+  {
+   "original_name": "The Bridge at Orlando",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior living: not student-rentable"
+  },
+  {
+   "original_name": "St. Joseph Garden Courts",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior affordable housing (Catholic Charities): not student-rentable"
+  },
+  {
+   "original_name": "Quest Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "disability-services housing: not student-rentable"
+  },
+  {
+   "original_name": "Encore at Avalon Park Assisted Living and Memory Care",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "assisted living: not student-rentable"
+  },
+  {
+   "original_name": "Palm Valley",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "55+ manufactured-home community: not student-rentable"
+  },
+  {
+   "original_name": "Tuscany at Aloma",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Winter Park Housing Authority public housing: not student-rentable"
+  },
+  {
+   "original_name": "Ansley Court & Cottage Oviedo",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior care: not student-rentable"
+  },
+  {
+   "original_name": "Oviedo Park Terrace by Pulte Homes",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "home builder's for-sale subdivision"
+  },
+  {
+   "original_name": "Beazer Homes Aulin Square",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "home builder's for-sale subdivision"
+  },
+  {
+   "original_name": "Coronado Townhomes by Metropolis Homes",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "home builder's for-sale subdivision"
+  },
+  {
+   "original_name": "Tanner Crossings",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "townhome HOA (cmsorlando.com association manager)"
+  },
+  {
+   "original_name": "Hawthorne Glen",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "townhome HOA portal"
+  },
+  {
+   "original_name": "Winter Park Villas",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo HOA portal"
+  },
+  {
+   "original_name": "Hidden Oaks Condominium Associates",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo owners' association"
+  },
+  {
+   "original_name": "Wedgewood Tennis Villas",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "HOA clubhouse site"
+  },
+  {
+   "original_name": "Winter Park Woods Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo association site"
+  },
+  {
+   "original_name": "Casa Park Villas",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "townhome owners' community, no leasing"
+  },
+  {
+   "original_name": "Heritage Commons",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo pin with no site or source"
+  },
+  {
+   "original_name": "Lakewood Park Condominums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo pin with no site or source"
+  },
+  {
+   "original_name": "Oakwood Village Lake Nan",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo association pin (amber-lakes.com), no leasing"
+  },
+  {
+   "original_name": "City Place Townhomes - Oviedo, FL",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "for-sale townhome subdivision"
+  },
+  {
+   "original_name": "Hamptons Townhomes",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "townhome subdivision pin, no leasing source"
+  },
+  {
+   "original_name": "Cypress Lakes II",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "pin with no address/site"
+  },
+  {
+   "original_name": "Innovation Way Apartment Complex",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "unnamed pin, no address/site (East at Innovation area)"
+  },
+  {
+   "original_name": "Oviedo Commons",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "pin with no address/site"
+  },
+  {
+   "original_name": "Society Orlando",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "UnionWest",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "Venetian Place 4504-1823 - Venetian Place 4504-1823",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "Gables Baldwin Park",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "VM-524",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "The Copley Residence Modern Townhome with Private Rooms",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "The CenterPointe",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "Inscribe Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "Move-In Ready Furnished 1-Bedroom in Storey Park – Near UCF, Medical City & MCO",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "Beautiful 3/2 Condo for Rent",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "Pegasus Landing",
+   "status": "ALIAS_TO",
+   "reason": "Orange County student-housing list gives Knights Circle at 12101 Knights Krossing Cir, the Pegasus Landing pin; Reddit 'Pegasus Landing'/'Peg Landing' = old name",
+   "alias_to": "Knights Circle"
+  },
+  {
+   "original_name": "Riverwind",
+   "status": "ALIAS_TO",
+   "reason": "same site riverwindapts.net (100 Riverwind Way)",
+   "alias_to": "Riverwind At Alafaya Trail"
+  },
+  {
+   "original_name": "Caroline Waterford Lakes",
+   "status": "ALIAS_TO",
+   "reason": "its website is madisonwaterfordlakes.com, title Madison Waterford Lakes (12000 Bryonia Rd): rebrand",
+   "alias_to": "Madison Waterford Lakes"
+  },
+  {
+   "original_name": "Eight at East",
+   "status": "ALIAS_TO",
+   "reason": "its website is eastatinnovation.com",
+   "alias_to": "East at Innovation Apartments"
+  },
+  {
+   "original_name": "Mirabella at Waterford Lakes",
+   "status": "ALIAS_TO",
+   "reason": "same address 12101 Fountainbrook Blvd",
+   "alias_to": "The Monaco at Waterford Lakes"
+  },
+  {
+   "original_name": "Dean Road Apartments",
+   "status": "ALIAS_TO",
+   "reason": "same Staniel Cay Loop complex (3727 vs 3751), Makara is the current name",
+   "alias_to": "Makara Orlando"
+  },
+  {
+   "original_name": "12012 Ashton Manor Way",
+   "status": "ALIAS_TO",
+   "reason": "unit address inside Ashton at Waterford Lakes",
+   "alias_to": "Ashton at Waterford Lakes"
+  },
+  {
+   "original_name": "Hidden Oaks",
+   "status": "ALIAS_TO",
+   "reason": "same address 7701 Acorn Woods Cir",
+   "alias_to": "Golden Oaks"
+  },
+  {
+   "original_name": "Knights Circle",
+   "status": "KEEP",
+   "reason": "UCF-affiliated (UCF Foundation) student community; county student-housing list 12101 Knights Krossing Cir; own site",
+   "website_url": "https://www.liveatknightscircle.com/",
+   "aliases_add": [
+    "Pegasus Landing",
+    "Peg Landing"
+   ],
+   "source_type": "official_property"
+  },
+  {
+   "original_name": "Sterling Quadrangle",
+   "status": "KEEP",
+   "reason": "own site gives 4650 N Alafaya Trail; directory row 3833 Quadrangle Blvd is the same community",
+   "website_url": "https://sterlingquadrangle.com/",
+   "property_address": "4650 N Alafaya Trail, Orlando, FL",
+   "source_type": "official_property"
+  },
+  {
+   "original_name": "The 9 Central Florida",
+   "status": "KEEP",
+   "reason": "UCF shuttle list 'Nine at Central'; Reddit 'The Nine'",
+   "aliases_add": [
+    "Nine at Central",
+    "The Nine"
+   ]
+  },
+  {
+   "original_name": "Waterford Landing Condominium",
+   "status": "KEEP",
+   "reason": "condo community at 2550 N Alafaya Trail; Reddit 'Waterford Landings'; units leased individually",
+   "aliases_add": [
+    "Waterford Landings"
+   ],
+   "floorplans_url": "https://floridahomegrouprealty.com/en/mls-properties/property/2550-n-alafaya-trail-unit-10202-o6444515/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: realtor_unit_pages (local_realtor_listing). Second pass 2026-12-14: Florida Home Group Realty MLS page for ONE unit (2550 N Alafaya Trail Unit 10202, $1,295/mo); listed_unit. When it leases the row becomes '(no active listings)'; add a new unit page to params.urls by hand. Previous pin: no_public_pricing"
+  },
+  {
+   "original_name": "Aperture",
+   "status": "KEEP",
+   "reason": "new (2025) 204-unit student community at 12727 E Colonial Dr (Florida YIMBY); leasing on Entrata ProspectPortal",
+   "website_url": "https://apertureorlando.prospectportal.com/orlando/aperture/",
+   "source_type": "portal",
+   "building_type": "student_housing"
+  },
+  {
+   "original_name": "Windmill Point Apartments",
+   "status": "KEEP",
+   "reason": "136-unit 1973 condo complex 2501-2541 N Alafaya Trail; units leased individually (realtor/owner listings only)",
+   "canonical_name": "Windmill Point",
+   "entity_type": "condo",
+   "floorplans_url": "https://floridahomegrouprealty.com/en/mls-properties/property/2541-n-alafaya-trail-unit-79-o6458042/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: realtor_unit_pages (local_realtor_listing). Second pass 2026-12-14: Florida Home Group Realty MLS page for ONE unit (2541 N Alafaya Trail Unit 79, $1,245/mo; 2541 is inside 2501-2541); listed_unit. When it leases the row becomes '(no active listings)'. Previous pin: no_public_pricing"
+  },
+  {
+   "original_name": "Rio Pinar Plaza",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "shopping plaza"
+  },
+  {
+   "original_name": "Sandpiper Glen 62+ Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "62+ senior community: not student-rentable"
+  },
+  {
+   "original_name": "Spring Isle Comm",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subdivision HOA pin"
+  },
+  {
+   "original_name": "Mattamy Homes - Chickasaw Villas",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "home builder's for-sale subdivision"
+  },
+  {
+   "original_name": "Emi house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or unit"
+  },
+  {
+   "original_name": "Ryders house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or unit"
+  },
+  {
+   "original_name": "Guests entry Condo",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or unit"
+  },
+  {
+   "original_name": "Empty House USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or unit"
+  },
+  {
+   "original_name": "Ricky's house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal map pin / single house or unit"
+  },
+  {
+   "original_name": "Golden Point Apartments",
+   "status": "ALIAS_TO",
+   "reason": "same address 7325 Goldenpointe Blvd as Bellancia Apartments (rename)",
+   "alias_to": "Bellancia Apartments"
+  },
+  {
+   "original_name": "Chickasaw Crossing",
+   "status": "ALIAS_TO",
+   "reason": "same address 7960 Pine Crossing(s) Cir as Lakes at 408 (rename)",
+   "alias_to": "Lakes at 408"
+  },
+  {
+   "original_name": "Promenade at Aloma Apartments",
+   "status": "KEEP",
+   "reason": "operator page (Live BH) names 2785 Chaddsford Cir",
+   "website_url": "https://livebh.com/apartments/promenade-at-aloma/",
+   "source_type": "operator_page"
+  },
+  {
+   "original_name": "Trails at Loma",
+   "status": "KEEP",
+   "reason": "own domain trailsatloma.com (Cloudflare to scripts); directory row 5200 Loma Vista Cir",
+   "website_url": "https://www.trailsatloma.com/",
+   "source_type": "official_property"
+  },
+  {
+   "original_name": "Valencia Isle",
+   "status": "KEEP",
+   "reason": "own site names 898 Valencia Isle Dr",
+   "website_url": "https://valenciaisle.com/",
+   "source_type": "official_property"
+  },
+  {
+   "original_name": "Sumerset Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no source for a community at 11599 E Colonial Dr; sumersetapartments.com is a different property at 1051 Lee Rd",
+   "drop_reason": "no_address_no_source"
+  },
+  {
+   "original_name": "Cardinal Pointe Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Google pin only; cardinalpointeapartments.com is Cardinal Pointe at The Highlands, address not confirmed",
+   "drop_reason": "no_address_no_source"
+  },
+  {
+   "original_name": "Knightsbridge at Stoneybrook",
+   "status": "KEEP",
+   "reason": "own site liveatknightsbridge.com; directory row 2802 Cheval St",
+   "website_url": "https://www.liveatknightsbridge.com/",
+   "source_type": "official_property"
+  },
+  {
+   "original_name": "Vale East Student Living",
+   "status": "KEEP",
+   "reason": "own site valeeast.com; 456-bed student community near Valencia East (Campus Advantage)",
+   "website_url": "https://www.valeeast.com/",
+   "source_type": "official_property",
+   "building_type": "student_housing"
+  },
+  {
+   "original_name": "Suncrest Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Suncrest Village = retail center 10021-10115 University Blvd (Colliers flyer), not housing"
+  },
+  {
+   "original_name": "MAA Parkside",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown Orlando (431 E Central Blvd, ~18 km): UCF Downtown campus area, not main campus",
+   "drop_reason": "out_of_range"
+  },
+  {
+   "original_name": "Hub On Campus Orlando",
+   "status": "KEEP",
+   "reason": "Reddit 'The Hub' (5 threads) = Hub On Campus Orlando",
+   "aliases_add": [
+    "The Hub"
+   ],
+   "aliases_remove": [
+    "Nico's place"
+   ]
+  },
+  {
+   "original_name": "Village at Science Drive",
+   "status": "KEEP",
+   "reason": "Reddit 'The Villages' (4 threads, 'same company as Plaza' = American Campus) = Village at Science Drive (ACC)",
+   "aliases_add": [
+    "The Villages"
+   ]
+  },
+  {
+   "original_name": "Ashton at Waterford Lakes",
+   "status": "KEEP",
+   "reason": "alias cleanup: street-address aliases from directory rows",
+   "aliases_remove": [
+    "12012 Ashton Manor Way"
+   ],
+   "floorplans_url": "https://www.udr.com/orlando-apartments/waterford-lakes/ashton-at-waterford-lakes/floor-plans/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: udr_floorplans (first_party). Second pass 2026-12-14: UDR floor-plans page, inline floorPlans JSON; one row per available unit at its lowest term rent."
+  },
+  {
+   "original_name": "East at Innovation Apartments",
+   "status": "KEEP",
+   "reason": "alias cleanup: street-address aliases from directory rows",
+   "aliases_remove": [
+    "12524 Innovation East Drive"
+   ]
+  },
+  {
+   "original_name": "Academy Place Villas",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Seminole County Housing Authority public housing (HUD, 30 units): not open-market student rental",
+   "drop_reason": "restricted"
+  },
+  {
+   "original_name": "West Village at Avalon Park Orlando",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Avex Homes for-sale townhome subdivision; 3505 Tracy Vickers Alley is one owner's home",
+   "drop_reason": "not_a_rental_community"
+  },
+  {
+   "original_name": "Park manor",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "964 Scandia Ln is a single-family house in Park Manor Estates subdivision",
+   "drop_reason": "single_house"
+  },
+  {
+   "original_name": "Collegiate Village inn",
+   "status": "ALIAS_TO",
+   "alias_to": "The Accolade Collegiate Village West",
+   "reason": "county student-housing list 'Collegiate Village Inn' 11850 University Blvd; own site cvi-ucf.com dead; Google place matched at 54 m is The Accolade Collegiate Village West (same 4.6/425 reviews) - old name of the same site (judgment call)"
+  },
+  {
+   "original_name": "The Accolade Collegiate Village East",
+   "status": "KEEP",
+   "reason": "own site theaccoladecve.com (12180 Collegiate Way); crawl had picked the West site's contact page (building_named_url rule): pin the East site",
+   "website_url": "https://www.theaccoladecve.com/orlando/the-accolade-collegiate-village-east/student/",
+   "source_type": "official_property"
+  },
+  {
+   "original_name": "Golden Oaks",
+   "status": "KEEP",
+   "reason": "entry added only to carry listing_note (layout-only reader, 2026-12-14)",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.goldenoaksfl.com/ -> 2 plans, 2 with layout images, price_label 'Call for Pricing'. Webflow cards repeat two layouts (2x2 854 sf, 3x2 1050 sf, beds/baths/sqft in the file name); every card says 'Call for Pricing' (income-restricted)."
+  },
+  {
+   "original_name": "River Park Apartments, Ltd.",
+   "status": "KEEP",
+   "reason": "entry added only to carry listing_note (layout-only reader, 2026-12-14)",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://riverpark.info/floor-plans/ -> 6 plans, 6 with layout images, price_label 'Call for pricing'. WordPress: image alt 'Adair Floorplan: One Bedroom, One Bath, with Patio 602 sq. ft. ...' carries name, beds, baths, sqft. No prices on the site."
+  },
+  {
+   "original_name": "The Park Apartments",
+   "status": "KEEP",
+   "reason": "entry added only to carry listing_note (layout-only reader, 2026-12-14)",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://thepark-winterpark.com/floor-plans/ -> 4 plans, 4 with layout images, price_label 'Call for pricing'. WordPress: image alt 'Oak Apartment Floor Plan'; '3 Bedroom 2 Bath' under the plan name. Magnolia has no image on the page. No prices."
+  },
+  {
+   "original_name": "Arden Villas",
+   "status": "KEEP",
+   "floorplans_url": "https://www.ardenvillasorlando.com/floor-plans",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: Webflow site /floor-plans cards 'Rates as low as: $X' for 8 plans (per bed, student housing). The Entrata portal shows no rent. Replaces entrata_pp (16 rows, 0 priced). Previous pin: entrata_pp https://ardenvillasapts.prospectportal.com/orlando/arden-villas/student/",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Riverwind At Alafaya Trail",
+   "status": "KEEP",
+   "floorplans_url": "https://www.407apartments.com/riverwind-apartments",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (local_apartment_locator). LOCATOR SOURCE: 407apartments.com is a local Orlando apartment locator, not the property's site (riverwindapts.net shows no rent). Pull this pin if locators are ruled out. Plan cards '4BD / 4BA ... $799/rm' (Fall 2027) and $749/rm (Spring 2027), per room (bed). Previous pin: no_public_pricing https://riverwindapts.net/",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "The Phoenix Orlando",
+   "status": "KEEP",
+   "floorplans_url": "https://www.livephoenixorlando.com/orlando/the-phoenix-orlando/conventional/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: entrata_fp_cards (first_party). Second pass 2026-12-14: Entrata fee-transparency card template; entrata_fp_cards (OSU backend) reads it (rendered page, plain HTTP 403). Rents look whole-unit (conventional path, 1BR $1,414+) although the roster type is student_housing. Previous pin: entrata_pp https://www.livephoenixorlando.com/orlando/the-phoenix-orlando/conventional/",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "NorthView",
+   "status": "KEEP",
+   "floorplans_url": "https://www.housing.ucf.edu/rates/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: rates_table_rows (university). Second pass 2026-12-14: UCF Housing rates page (housing.ucf.edu/rates/), NorthView rows of the Fall-Spring-Summer table. Rates are PER PERSON PER SEMESTER (price_basis per_semester), not converted to a month.",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Advenir at Polos East",
+   "status": "KEEP",
+   "floorplans_url": "https://www.advenirliving.com/poloseast/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: home-page plan cards 'Beds / Baths: 1 / 1  Square footage: 640  rent: $1,363/month' (Entrata site, 403 to plain HTTP, read rendered). /floorplans redirects to the home page.",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Alafaya Woods",
+   "status": "KEEP",
+   "floorplans_url": "https://www.udr.com/orlando-apartments/oviedo/alafaya-woods/floor-plans/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: udr_floorplans (first_party). Second pass 2026-12-14: UDR floor-plans page, inline floorPlans JSON; one row per available unit at its lowest term rent.",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Royal Vista Townhomes",
+   "status": "KEEP",
+   "floorplans_url": "https://houseswithhart.net/home-search/listings/7930420519217415846-2018-ROYAL-VISTA-CT",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: realtor_unit_pages (local_realtor_listing). Second pass 2026-12-14: Houses with Hart IDX page for ONE townhome (2018 Royal Vista Ct, 5BR/3.5BA, $2,650/mo, courtesy Atlis Realty); listed_unit, whole-unit rent. When it leases the row becomes '(no active listings)'. Previous pin: no_public_pricing",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "The Vista at Winter Park",
+   "status": "KEEP",
+   "floorplans_url": "https://sns.myresman.com/Portal/Applicants/Availability?a=1550&p=a24caa6f-cad9-40a7-97b3-9a0f7b06c1cf",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: resman_portal (first_party). Second pass 2026-12-14: ResMan applicant portal (rent printed without '$'); one row per available unit at its lowest lease-term rent. The Wix site has no prices. Previous pin: text_plan_live https://sns.myresman.com/Portal/Applicants/Availability?a=1550&p=a24caa6f-cad9-40a7-97b3-9a0f7b06c1cf",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Indigo Winter Park Apartments",
+   "status": "KEEP",
+   "floorplans_url": "https://www.mckinley.com/apartments/florida/winter-park/indigo/floorplans/all/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: McKinley floor-plans page, rendered (plans load client-side through a hashed _serverFn call that changes with each deploy). Card prints the struck old price then the current one ($1,519 -> $1,299); the current one is kept. Cross-sell cards of other McKinley communities are excluded by the link path.",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Liv at Winter Park Apartment Homes",
+   "status": "KEEP",
+   "floorplans_url": "https://www.livatwinterpark.com/orlando/liv-at-winter-park/conventional/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: entrata_fp_cards (first_party). Second pass 2026-12-14: Entrata fee-transparency cards 'Starting from $X per month'; entrata_fp_cards (OSU backend) reads them (rendered page, 403 to plain HTTP). Previous pin: entrata_pp https://www.livatwinterpark.com/orlando/liv-at-winter-park/conventional/",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Summerlin at Winter Park",
+   "status": "KEEP",
+   "floorplans_url": "https://summerlinatwinterpark.securecafe.com/onlineleasing/summerlin-at-winter-park-apartments/floorplans.aspx",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: rentcafe_fp_detail (first_party). Second pass 2026-12-14: SecureCafe floorplans.aspx (403 to plain HTTP); rentcafe_fp_detail (OSU backend) reads the rendered FP_Detail panes. Page shows 'Rent $1,279 - to $2,115'; the low end is kept.",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "The Blake",
+   "status": "KEEP",
+   "floorplans_url": "https://www.livetheblakeapts.com/residences.html",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: AIR Communities residences.html cards 'Design 1A / Starting at $1,612 / 698 Sq. Ft.'; beds and baths joined from the page's JSON-LD FloorPlan by name. Replaces jsonld_floorplans (6 plans, 0 priced). Previous pin: jsonld_floorplans https://www.livetheblakeapts.com/residences.html",
+   "reason": "second-pass priced source (2026-12-14)"
+  },
+  {
+   "original_name": "Villa Valencia Apartments",
+   "status": "KEEP",
+   "floorplans_url": "https://www.villavalenciaorlando.com/floorplans/",
+   "listing_note": "Priced source found 2026-12-14 (after the second pass): zrs_fp_cards (first_party). Added after the second pass (layout agent found rents; second pass said site_found_no_prices). ZRS / Yardi CMS zrs2019 cards article[data-fp]: base rent + $20 mandatory fees = 'Total Monthly Leasing Price' (1 Bedroom Flat $1,399 base / $1,419 total, matches the home-page FAQ 'one bedroom Starts at $1,419'). /floorplans/ shows one bedroom tab; the 1bedroom/2bedroom/3bedroom tabs are read too. Call-for-pricing plans kept unpriced. Promo on site: 2 months free through 12/31/2026.",
+   "reason": "priced source found 2026-12-14 (ZRS cards)"
+  },
+  {
+   "original_name": "Hudson at East",
+   "status": "KEEP",
+   "reason": "realtor pass 2026-12-14: listing source added (no prior resolution row)",
+   "floorplans_url": "https://eastatinnovation.com/floorplans/",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: sightmap (property_site). Realtor pass 2026-12-14: Hudson at East is now East at Innovation (eastatinnovation.com, Jonah Digital site); SightMap embed 8xvr5mkmwjk -> unit API sightmaps/108400 (units, base rent + total monthly). Listings say 12530 Innovation East Dr; roster address 12518 (unchanged); identity approved by Elijah 2026-12-14. Previous pin: no_public_pricing (hudsonateastapts.com redirects to spam)."
+  },
+  {
+   "original_name": "University Apartments",
+   "status": "KEEP",
+   "reason": "third pass 2026-12-14: listing source added (no prior resolution row)",
+   "floorplans_url": "https://www.universityapartmentsorlando.com/",
+   "listing_note": "Source found on the 2026-12-14 third pass: text_rows (first_party). Third pass 2026-12-14: self-managed; the home page says to check current rates in the rental application. text_rows follows the home page's 'Application Package (PDF)' link each run (not a hard-coded file name) and reads the PDF's text layer: 1BR 650 sf from $1,449 standard / $1,499 upgraded, 2BR 900 sf from $1,549 / $1,599. Undated PDF (Last-Modified 2025-05-07): price freshness unknown."
+  },
+  {
+   "original_name": "Arbor Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "old community being replaced by a new student project (July 2026 news) (third pass 2026-12-14; drop approved by Elijah 2026-12-15)"
+  },
+  {
+   "original_name": "Jefferson Arbour Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "old community being replaced by a new student project (July 2026 news) (third pass 2026-12-14; drop approved by Elijah 2026-12-15)"
+  },
+  {
+   "original_name": "The Place at Alafaya",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "old community being replaced by a new student project (July 2026 news) (third pass 2026-12-14; drop approved by Elijah 2026-12-15)"
+  },
+  {
+   "original_name": "Hunters Reserve",
+   "status": "KEEP",
+   "reason": "real building kept in the roster; nothing publishable yet",
+   "publish_hold": "Not displayed yet: individually owned condos with no building manager: rent only on owners' listing-site posts (searched 2026-12-14) (First Service Residential is the HOA, not a leasing manager). Held 2026-12-15 (Elijah: leave off, deal later)."
+  }
+ ]
+}

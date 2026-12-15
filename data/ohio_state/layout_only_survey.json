@@ -1,0 +1,364 @@
+{
+ "_comment": "Layout-only survey (2026-12-14): buildings whose sites publish floor plans but no rents. In scope: pricing_second_pass verdict site_found_no_prices, plus buildings whose latest units rows are all unpriced and that have a website (not not_a_rental, not found_priced_source). Captured buildings use backend plan_gallery (aggregator/layout_only.py) or an existing backend with params.unpriced_label; rows carry price null and price_label 'Call for pricing' (or the site's words).",
+ "surveyed": 17,
+ "captured": 10,
+ "buildings": [
+  {
+   "slug": "wilson-place",
+   "name": "Wilson Place",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.wilsonplaceapartments.com/",
+    "http://www.wilsonplaceapartments.com/",
+    "https://www.wilsonplaceapartments.com/xmlrpc.php",
+    "https://www.wilsonplaceapartments.com/feed/",
+    "https://www.wilsonplaceapartments.com/comments/feed/",
+    "https://www.wilsonplaceapartments.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.wilsonplaceapartments.com%2F"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static <img> in a TheGem WordPress gallery under bed/bath tabs (#2BED2BATH, #3BED2BATH, #3BED3BATH); name in the file name WP-floor-plans_<name>_72; full size = parent link -thegem-gallery-fullwidth",
+   "named_plans": "yes (12: Adams, Lincoln, Madison, Monroe, Pierce, Washington, Washington ADA, Buchanan, Wilson, Kennedy, Roosevelt, Taft)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "none printed; contact-driven",
+   "images_removed_at_eye_check": 0,
+   "plans": 12,
+   "plans_with_image": 12,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.wilsonplaceapartments.com/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 12 layout images kept, none removed."
+  },
+  {
+   "slug": "ravine-flats-at-iuka",
+   "name": "Ravine Flats at Iuka",
+   "second_pass_verdict": "ils_only",
+   "urls_checked": [
+    "https://ravineflats.com/",
+    "http://ravineflats.com/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "same TheGem template (Schiff Properties): caption after each image is the plan name, beds/baths from the tab",
+   "named_plans": "yes (Iuka C; Iuka G & J; Iuka D, H, & L; Iuka B, F, & J; Iuka A, E, & I)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "none printed; waitlist",
+   "images_removed_at_eye_check": 0,
+   "plans": 5,
+   "plans_with_image": 5,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://ravineflats.com/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 5 layout images kept, none removed."
+  },
+  {
+   "slug": "statehouse-norwich",
+   "name": "Statehouse Norwich",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://statehousecolumbus.com/properties/statehouse-norwich/norwich-floor-plans/",
+    "https://statehousecolumbus.com/properties/statehouse-norwich/",
+    "https://statehousecolumbus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstatehousecolumbus.com%2Fproperties%2Fstatehouse-norwich%2Fnorwich-floor-plans%2F",
+    "https://statehousecolumbus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstatehousecolumbus.com%2Fproperties%2Fstatehouse-norwich%2Fnorwich-floor-plans%2F&",
+    "https://statehousecolumbus.com/floor-plans/",
+    "https://statehousecolumbus.com/properties/statehouse-varsity/varsity-floor-plans/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "JetEngine portfolio cards: plan number in the image alt (StateHouse Norwich 1.1 3D Furnished-web), '1 Bed 1 Bath / 603 SQFT' after",
+   "named_plans": "plan numbers only (1.1 ... 4.3), shown as 'Norwich 1.1'",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "none printed",
+   "images_removed_at_eye_check": 0,
+   "note": "building had no listing_config entry; added",
+   "plans": 10,
+   "plans_with_image": 10,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://statehousecolumbus.com/properties/statehouse-norwich/norwich-floor-plans/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 10 layout images kept, none removed."
+  },
+  {
+   "slug": "statehouse-highline",
+   "name": "Statehouse Highline",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://statehousecolumbus.com/properties/statehouse-highline/highline-floor-plans/",
+    "https://statehousecolumbus.com/properties/statehouse-highline/?switch_cls[id]=65688&utm_source=a53_gbp_website&utm_medium=organic",
+    "https://statehousecolumbus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstatehousecolumbus.com%2Fproperties%2Fstatehouse-highline%2Fhighline-floor-plans%2F",
+    "https://statehousecolumbus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstatehousecolumbus.com%2Fproperties%2Fstatehouse-highline%2Fhighline-floor-plans%2F&",
+    "https://statehousecolumbus.com/floor-plans/",
+    "https://statehousecolumbus.com/properties/statehouse-varsity/varsity-floor-plans/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "same StateHouse template",
+   "named_plans": "plan numbers (Highline 1.1 ... 4.3)",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "none printed",
+   "images_removed_at_eye_check": 0,
+   "note": "building had no listing_config entry; added. Highline 1.1 and 1.2 are byte-identical images on the site (643 vs 624 sf): kept as published",
+   "plans": 10,
+   "plans_with_image": 10,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://statehousecolumbus.com/properties/statehouse-highline/highline-floor-plans/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 10 layout images kept, none removed."
+  },
+  {
+   "slug": "statehouse-lane",
+   "name": "Statehouse Lane",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://statehousecolumbus.com/properties/statehouse-lane/lane-floor-plans/",
+    "https://statehousecolumbus.com/properties/statehouse-lane/?switch_cls[id]=65688&utm_source=a53_gbp_website&utm_medium=organic",
+    "https://statehousecolumbus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstatehousecolumbus.com%2Fproperties%2Fstatehouse-lane%2Flane-floor-plans%2F",
+    "https://statehousecolumbus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstatehousecolumbus.com%2Fproperties%2Fstatehouse-lane%2Flane-floor-plans%2F&",
+    "https://statehousecolumbus.com/floor-plans/",
+    "https://statehousecolumbus.com/properties/statehouse-varsity/varsity-floor-plans/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "same StateHouse template; plan 2.5 alt is 'Doric-on-Lane_2.5_Furnished'",
+   "named_plans": "plan numbers (Lane 1.1 ... 4.3)",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "none printed",
+   "images_removed_at_eye_check": 0,
+   "note": "building had no listing_config entry; added",
+   "plans": 14,
+   "plans_with_image": 14,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://statehousecolumbus.com/properties/statehouse-lane/lane-floor-plans/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 14 layout images kept, none removed."
+  },
+  {
+   "slug": "the-jeffrey",
+   "name": "The Jeffrey",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.thejeffrey.com/floorplans/",
+    "http://thejeffrey.com/",
+    "https://www.thejeffrey.com/floorplans/the-jeffrey-one-bedroom-units/",
+    "https://www.thejeffrey.com/floorplans/the-jeffrey-two-bedroom-units/",
+    "https://www.thejeffrey.com/floorplans/metal-works-one-bedroom-units/",
+    "https://www.thejeffrey.com/floorplans/metal-works-two-bedroom-units/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "WordPress plan pages per bed count; plan name only in the image file name (aero-flat.jpg), '1 Bedroom / 1 Bath Flat / 683 sq. ft.' after each image",
+   "named_plans": "yes (11 flats/lofts)",
+   "beds_baths": true,
+   "sqft": true,
+   "no_price_text": "contact form only",
+   "images_removed_at_eye_check": 0,
+   "note": "building had no listing_config entry; added. The site's Metal Works pages (a sister building not in the roster) are left out",
+   "plans": 11,
+   "plans_with_image": 11,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.thejeffrey.com/floorplans/the-jeffrey-one-bedroom-units/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 11 layout images kept, none removed."
+  },
+  {
+   "slug": "the-king-luxury-apartments-columbus",
+   "name": "The King Luxury Apartments Columbus",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.thekingapartments.com/",
+    "http://www.thekingapartments.com/",
+    "https://www.thekingapartments.com",
+    "https://www.thekingapartments.com/feed/",
+    "https://www.thekingapartments.com/comments/feed/",
+    "https://www.thekingapartments.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.6"
+   ],
+   "outcome": "layouts_captured",
+   "where": "'Our Floor Plans' gallery on the one-page site: arrowslit.jpg, bailey.jpg; '4 BEDROOM 4 BATH TOWNHOME' printed only inside the images (read by eye -> params.plan_facts)",
+   "named_plans": "yes (Arrowslit, Bailey)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "contact form only",
+   "images_removed_at_eye_check": 0,
+   "note": "building had no listing_config entry; added",
+   "plans": 2,
+   "plans_with_image": 2,
+   "price_label": "Call for pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.thekingapartments.com/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 2 layout images kept, none removed."
+  },
+  {
+   "slug": "the-view-on-high",
+   "name": "The View on High",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://theviewonhigh.com/availability",
+    "https://entrata.theviewonhigh.com/columbus/the-view-on-high/student/",
+    "https://theviewonhigh.com/",
+    "https://entrata.theviewonhigh.com/Apartments/module/application_authentication/popup/false/kill_session/1/property%5Bid%5D/1126410/",
+    "https://entrata.theviewonhigh.com/columbus/the-view-on-high/floorplans/1x1-1224278/fp_name/occupancy_type/student/lease_start_window[id]/63569/lease_term[id]/15753/space_configuration_id/2/",
+    "https://entrata.theviewonhigh.com/columbus/the-view-on-high/floorplans/2x2-1224274/fp_name/occupancy_type/student/lease_start_window[id]/63569/lease_term[id]/15753/space_configuration_id/2/"
+   ],
+   "outcome": "existing_backend_labelled",
+   "where": "Entrata student portal (entrata.theviewonhigh.com) read by entrata_pp: named plans with images, no rents",
+   "named_plans": "yes (17)",
+   "no_price_text": "none; availability page iframe renders blank",
+   "change": "params.unpriced_label 'Call for pricing'",
+   "plans": 17,
+   "plans_with_image": 17,
+   "price_label": "Call for pricing",
+   "backend": "entrata_pp",
+   "source_url": "https://entrata.theviewonhigh.com/columbus/the-view-on-high/student/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 11 layout images kept, none removed."
+  },
+  {
+   "slug": "the-view-on-pavey-square",
+   "name": "The View on Pavey Square",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://theviewonpaveysquare.com/availability",
+    "https://entrata.theviewonpaveysquare.com/columbus/the-view-on-pavey-square/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=0&",
+    "https://www.theviewonpaveysquare.com/?utm_perq=gbp",
+    "https://entrata.theviewonpaveysquare.com/Apartments/module/property_info/property%5Bid%5D/1122820/10/",
+    "https://entrata.theviewonpaveysquare.com/Apartments/module/property_floorplans/property%5Bid%5D/1122820/property_floorplan[id]/1222676/is_premium_view/1/is_responsive_snippet/1/locale_code/en_US/occupancy_type/student/lease_start_window[id]/63592/lease_term[id]/15519/space_configuration_id/2/",
+    "https://entrata.theviewonpaveysquare.com/Apartments/module/property_floorplans/property%5Bid%5D/1122820/property_floorplan[id]/1222675/is_premium_view/1/is_responsive_snippet/1/locale_code/en_US/occupancy_type/student/lease_start_window[id]/63592/lease_term[id]/15519/space_configuration_id/2/"
+   ],
+   "outcome": "existing_backend_labelled",
+   "where": "Entrata portal read by entrata_pp: named plans with images, no rents",
+   "named_plans": "yes (20)",
+   "no_price_text": "none",
+   "change": "params.unpriced_label 'Call for pricing'",
+   "plans": 20,
+   "plans_with_image": 20,
+   "price_label": "Call for pricing",
+   "backend": "entrata_pp",
+   "source_url": "https://entrata.theviewonpaveysquare.com/columbus/the-view-on-pavey-square/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=0&",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 19 layout images kept, none removed."
+  },
+  {
+   "slug": "blume-on-16th",
+   "name": "Blume On 16th",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.blumeon16th.com/floor-plans/",
+    "https://www.blumeon16th.com/?utm_source=GoogleMyBusiness&utm_medium=organic&utm_campaign=GMB",
+    "https://www.blumeon16th.com/_nuxt/ThemeFloorPlanArchive.BykeZxDw.css",
+    "https://www.blumeon16th.com/floor-plans/_payload.json?_b=fdbec21a-dd4b-4b4c-8716-43537f3634c5",
+    "https://www.blumeon16th.com/floor-plans/4x3/",
+    "https://www.blumeon16th.com/floor-plans/4x4-flat/"
+   ],
+   "outcome": "layouts_captured",
+   "where": "static cards on /floor-plans/: <img alt='4x3 floor plan'>, name and '4 Bed | 3 Bath' after it",
+   "named_plans": "yes (4x3, 4x4 Flat, 4x4 A, 4x4 D, 6x6, 6x6 C)",
+   "beds_baths": true,
+   "sqft": false,
+   "no_price_text": "every card: 'Call for Pricing'",
+   "images_removed_at_eye_check": 1,
+   "removed_note": "old pairing gave 6x6 C the 6x6 A image; the new reader takes each card's own image (6x6 C -> Blume-on-16th-floorplan-6x6-C-F9.webp)",
+   "note": "was text_plan_live with images attached from the saved page",
+   "plans": 6,
+   "plans_with_image": 6,
+   "price_label": "Call for Pricing",
+   "backend": "plan_gallery",
+   "source_url": "https://www.blumeon16th.com/floor-plans/",
+   "eye_check": "2026-12-14 eye check: every layout image downloaded and viewed on a labelled contact sheet (aggregator/plan_images.image_gate run on each). 6 layout images kept, 1 removed."
+  },
+  {
+   "slug": "station-324-apartments",
+   "name": "Station 324 Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.station324.com/all-floor-plans",
+    "https://www.station324.com/?utm_medium=organic&utm_source=google&utm_campaign=gbp-website-button",
+    "https://www.station324.com/italian-village-apartments"
+   ],
+   "outcome": "no_layouts",
+   "reason": "Coastal Ridge Squarespace site: no floor-plan page (/all-floor-plans, /floorplans, /floor-plans all 404); contact form and resident portal only",
+   "where": "Squarespace",
+   "no_price_text": "'CONTACT US'"
+  },
+  {
+   "slug": "aston-place",
+   "name": "Aston Place",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.astonplace.com/",
+    "https://www.astonplace.com/apartments-in-victoria-village"
+   ],
+   "outcome": "no_layouts",
+   "reason": "same Coastal Ridge template: no floor-plan page (404), contact form only",
+   "where": "Squarespace",
+   "no_price_text": "'CONTACT US'"
+  },
+  {
+   "slug": "the-jerome",
+   "name": "The Jerome",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://www.thejeromecolumbus.com/",
+    "http://thejeromecolumbus.com/",
+    "https://www.thejeromecolumbus.com/victorian-village-apartments"
+   ],
+   "outcome": "no_layouts",
+   "reason": "same Coastal Ridge template: promo banner, no floor-plan page (404)",
+   "where": "Squarespace",
+   "no_price_text": "'Contact Us'"
+  },
+  {
+   "slug": "royal-neil-apartments",
+   "name": "Royal Neil Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://jskilken.com/properties/royal-neil/",
+    "https://jskilken.com/properties/apartments/",
+    "https://jskilken.com/properties/apartments/columbus-ohio/",
+    "https://jskilken.com/properties/apartments/findlay-ohio/",
+    "https://jskilken.com/properties/apartments/fostoria-ohio/",
+    "https://jskilken.com/properties/apartments/lima-ohio/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "plans exist only as PDFs (Neil-A.pdf ... Neil-D.pdf); a layout image would need PDF render + upload (playbook D5), not done here",
+   "where": "WordPress + PDF",
+   "no_price_text": "'Call leasing 614-221-4547'"
+  },
+  {
+   "slug": "park-royal-apartments",
+   "name": "Park Royal Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://jskilken.com/properties/park-royal/",
+    "https://jskilken.com/properties/apartments/",
+    "https://jskilken.com/properties/apartments/columbus-ohio/",
+    "https://jskilken.com/properties/apartments/findlay-ohio/",
+    "https://jskilken.com/properties/apartments/fostoria-ohio/",
+    "https://jskilken.com/properties/apartments/lima-ohio/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "plans exist only as PDFs (Park-1.pdf ... Park-3.pdf)",
+   "where": "WordPress + PDF"
+  },
+  {
+   "slug": "clintonville-apartments",
+   "name": "Clintonville Apartments",
+   "second_pass_verdict": "site_found_no_prices",
+   "urls_checked": [
+    "https://clintonvilleapartments.com/availability",
+    "http://clintonvilleapartments.com/availability",
+    "http://clintonvilleapartments.com/"
+   ],
+   "outcome": "no_layouts",
+   "reason": "AppFolio availability widget, 'Showing 0 of 0 results'; no plans. duda_appfolio_feed config stays",
+   "where": "AppFolio website"
+  },
+  {
+   "slug": "park-place-apartments-weinland-park",
+   "name": "Park Place Apartments - Weinland Park",
+   "second_pass_verdict": "ils_only",
+   "urls_checked": [
+    "https://www.7rent.com/90e8thave"
+   ],
+   "outcome": "no_layouts",
+   "reason": "config URL 7rent.com/90e8thave is a different building (90 E 8th Ave); no site found for 354 E 11th Ave (Grant Commons). Left as is",
+   "where": "Wix"
+  }
+ ]
+}

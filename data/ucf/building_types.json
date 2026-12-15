@@ -1,0 +1,52 @@
+{
+ "_comment": "campus-local building_type overrides applied by fix_types.py after apply_resolutions (apply_resolutions ignores building_type). student_housing = purpose-built/marketed student communities per own sites, UCF shuttle list, county student-housing list ; address = campus-local address overrides (directory rows gave a unit address)",
+ "types": {
+  "student_housing": [
+   "The Accolade Collegiate Village East",
+   "Plaza on University",
+   "Crest on University",
+   "Sterling Quadrangle",
+   "The Aves @ Twelve 100",
+   "Tivoli Apartments of Orlando",
+   "Collegiate Village inn",
+   "The Accolade Collegiate Village West",
+   "Knights Circle",
+   "Northgate Lakes",
+   "Vibe Orlando",
+   "Current Orlando",
+   "NorthView",
+   "Boardwalk at Alafaya Trail",
+   "The Verge",
+   "Lark Central Florida",
+   "VERVE Orlando",
+   "Arden Villas",
+   "The 9 Central Florida",
+   "Knights Landing Apartments",
+   "Campus Crossings on Alafaya",
+   "Mercury 3100",
+   "College Station",
+   "Pointe at Central",
+   "The Phoenix Orlando",
+   "The Lofts",
+   "Orion on Orpington",
+   "Hub On Campus Orlando",
+   "The Rook Orlando",
+   "The Quad",
+   "Aperture",
+   "Vale East Student Living",
+   "Village at Science Drive",
+   "The Station Alafaya",
+   "The Retreat East",
+   "The Retreat West"
+  ],
+  "condo": [
+   "Hunters Reserve",
+   "Waterford Landing Condominium",
+   "Windmill Point"
+  ]
+ },
+ "address": {
+  "The Place at Alafaya": "11600 MacKay Blvd, Orlando, FL 32826",
+  "Sterling Quadrangle": "4650 N Alafaya Trail, Orlando, FL 32826"
+ }
+}

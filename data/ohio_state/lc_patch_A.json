@@ -1,0 +1,643 @@
+[
+ {
+  "objectID": "the-urban",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-urban",
+   "property_name": "The Urban",
+   "address": "200 W Norwich Ave, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_018ae73f",
+   "backend": "data_plan_cards",
+   "extractor_type": "http",
+   "url": "https://www.theurbanohio.com/floor-plans",
+   "params": {},
+   "locked": true,
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 4,
+  "priced": 4,
+  "evidence": "custom static site, li[data-plan-id][data-price] cards; 4 studios Queen $1,099, Lofted $1,089, Full $1,089, ADA $1,069 = page text | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "uncommon-columbus",
+  "outcome": "config",
+  "config": {
+   "objectID": "uncommon-columbus",
+   "property_name": "Uncommon Columbus",
+   "address": "1396 N High St, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_128abbb2",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entrata.uncommoncolumbus.com/columbus/uncommon-columbus/student/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 19,
+   "detected_priced": 19,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 19,
+  "priced": 19,
+  "evidence": "Entrata 'fp-row' list template; entrata_pp gave blank plan names and false Sold Out; new entrata_fp_cards reads name link (Sx1 Terrace..4x4 Premium) + room-type rows; prices match page ($1,459/$1,499/$1,524 Sx1 Terrace) | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "peer-on-7th",
+  "outcome": "config",
+  "config": {
+   "objectID": "peer-on-7th",
+   "property_name": "Peer on 7th",
+   "address": "50 E 7th Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_9d75a7ed",
+   "backend": "entrata_pp",
+   "extractor_type": "dom",
+   "url": "https://entratasnipit.peeron7th.com/columbus/peer-on-7th/student/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 16,
+   "detected_priced": 15,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 16,
+  "priced": 15,
+  "evidence": "Entrata snippet portal (plain HTTP 200); 16 cards S1..C1 incl. Private/Entire Unit options, prices match page text ($1,690 S1 ... $2,860 B1 entire); C1 has no price on page | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "statehouse-varsity",
+  "outcome": "config",
+  "config": {
+   "objectID": "statehouse-varsity",
+   "property_name": "StateHouse Varsity",
+   "address": "11 E 17th Ave., Columbus, OH 43210",
+   "building_type": "apartment",
+   "source_id": "src_cce3db5a",
+   "backend": "entrata_pp",
+   "extractor_type": "dom",
+   "url": "https://entrata.statehousecolumbus.com/columbus/statehouse-varsity/student/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 13,
+  "priced": 13,
+  "evidence": "StateHouse shared Entrata host, own portal slug; 13 plans Studio S.1..4BR 4.1B, prices match portal text ($2,449 S.1, $2,650 1.1, $1,400 4.1B) | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "the-aubrey",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-aubrey",
+   "property_name": "The Aubrey",
+   "address": "114 E 5th Ave, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_d051ecca",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://www.livetheaubrey.com/columbus/the-aubrey/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 27,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 27,
+  "priced": 2,
+  "evidence": "Entrata-hosted site, 403 to plain HTTP -> rendered page (shared Chrome); 27 named plans; only The Julie $1,275 and The Sharon $1,495 priced, rest 'Waitlist Available' with no price (matches rendered page); entrata_pp got names only | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "statehouse-norwich",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "Entrata portal lists 10 plans (1BR 1.1 .. 4BR 4.3) but every one says 'Call for Pricing' (some sold-out banners); entrata_pp returns the 10 plans unpriced",
+  "suggested_unpriced_config": {
+   "backend": "entrata_pp",
+   "extractor_type": "dom",
+   "url": "https://entrata.statehousecolumbus.com/columbus/statehouse-norwich/student/",
+   "params": {},
+   "note": "optional: live adapter returns the plans unpriced; would pick up prices if the site starts printing them"
+  }
+ },
+ {
+  "objectID": "statehouse-highline",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "Entrata portal statehouse-highline/student says 'No lease terms available for this property'; marketing highline-floor-plans page lists bed/bath cards with no prices ('View Similar Floor Plans'). Note: StateHouse Highline on 9th (41 E 9th Ave) is a different property with its own portal"
+ },
+ {
+  "objectID": "the-ave",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-ave",
+   "property_name": "The Ave",
+   "address": "3688 Brinell Street West, Columbus, OH 43214",
+   "building_type": "apartment",
+   "source_id": "src_7053f1d8",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://www.theaveapartments.com/columbus-columbus-apartments/the-ave-apartments-for-rent-in-clintonville-columbus,-oh/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 10,
+   "detected_priced": 10,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 10,
+  "priced": 10,
+  "evidence": "Entrata-hosted site, 403 plain HTTP -> rendered; 10 plans Studio 101..Flat 301 all priced ($1,245..$2,025); entrata_pp got names only | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "langham",
+  "outcome": "config",
+  "config": {
+   "objectID": "langham",
+   "property_name": "Langham",
+   "address": "1124 Chambers Road, Columbus, OH 43212",
+   "building_type": "apartment",
+   "source_id": "src_3cf0c86f",
+   "backend": "rentpress_json",
+   "extractor_type": "http",
+   "url": "https://thegrandviewcollection.com/floorplans/",
+   "params": {
+    "property_name": "Langham"
+   },
+   "locked": true,
+   "detected_rows": 10,
+   "detected_priced": 7,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 10,
+  "priced": 7,
+  "evidence": "Grandview Collection RentPress JSON (data-floorplans on /floorplans/, 26 plans for 3 communities) filtered by floorplan_parent_property_name; price = floorplan_rent_best only when units available, waitlist plans unpriced (rendered page shows waitlist cards with no price; available cards lazy-load) | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "steel-house",
+  "outcome": "config",
+  "config": {
+   "objectID": "steel-house",
+   "property_name": "Steel House",
+   "address": "1211 Chambers Rd, Columbus, OH 43212",
+   "building_type": "apartment",
+   "source_id": "src_30dde032",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.steelhousecolumbus.com/columbus/steel-house/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 8,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 8,
+  "priced": 4,
+  "evidence": "Entrata snippet portal 2026 fp-card template (entrata_pp: no beds/prices); 8 plans; matches page ('C with Balcony' 721 sf $1,583, D 687 sf $1,518, A 1,099 sf $1,925); waitlist plans unpriced | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "lane-lofts",
+  "outcome": "config",
+  "config": {
+   "objectID": "lane-lofts",
+   "property_name": "Lane Lofts",
+   "address": "1399 W Lane Ave, Columbus, OH 43221",
+   "building_type": "apartment",
+   "source_id": "src_ab13aed1",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.livelanelofts.com/columbus/lane-lofts/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 20,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 20,
+  "priced": 11,
+  "evidence": "Entrata snippet portal fp-card template; 20 plans, 11 priced, waitlist plans unpriced | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "grandview-apartments",
+  "outcome": "config",
+  "config": {
+   "objectID": "grandview-apartments",
+   "property_name": "Grandview Apartments",
+   "address": "1717 Canvasback Lane, Columbus, OH 43215",
+   "building_type": "apartment",
+   "source_id": "src_d81d479b",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.columbusgrandviewapts.com/columbus/grandview-apartments/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 6,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 6,
+  "priced": 4,
+  "evidence": "Entrata snippet portal fp-card template; 6 plans A1R..DR, 4 priced | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "statehouse-lane",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "Entrata portal lists 14 plans, all 'Call for Pricing' (sold-out banners on 2.6 and 4.3); entrata_pp returns the 14 plans unpriced",
+  "suggested_unpriced_config": {
+   "backend": "entrata_pp",
+   "extractor_type": "dom",
+   "url": "https://entrata.statehousecolumbus.com/columbus/statehouse-lane/student/",
+   "params": {},
+   "note": "optional: live adapter returns the plans unpriced; would pick up prices if the site starts printing them"
+  }
+ },
+ {
+  "objectID": "trotter-s-park",
+  "outcome": "config",
+  "config": {
+   "objectID": "trotter-s-park",
+   "property_name": "Trotter's Park",
+   "address": "720 Michigan Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_918a4426",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.trotterspark.com/columbus/trotters-park/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 3,
+  "priced": 3,
+  "evidence": "Entrata snippet portal fp-card; 3 plans match page text (647 sf $1,213; 761 sf $1,298; 1,098 sf $1,787) | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "grant-commons",
+  "outcome": "config",
+  "config": {
+   "objectID": "grant-commons",
+   "property_name": "Grant Commons",
+   "address": "354 E 11th Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_31a61295",
+   "backend": "thrive_unit_cards",
+   "extractor_type": "http",
+   "url": "https://thrivecos.com/communities/oh/columbus/weinland-park/grant-commons/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 7,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 7,
+  "priced": 6,
+  "evidence": "thrivecos.com server-rendered unit-card (no SightMap on this page); 7 plans, 6 priced = page text (1-Bed Flat $1,251, 2-Bed TH_875 $1,453, 4-Bed TH $2,488); 2-Bed Flat shows no price | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "fairfax-apartments",
+  "outcome": "config",
+  "config": {
+   "objectID": "fairfax-apartments",
+   "property_name": "Fairfax Apartments",
+   "address": "1550 Kenny Rd, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_6d5ce2c3",
+   "backend": "rentpress_json",
+   "extractor_type": "http",
+   "url": "https://thegrandviewcollection.com/floorplans/",
+   "params": {
+    "property_name": "Fairfax"
+   },
+   "locked": true,
+   "detected_rows": 9,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 9,
+  "priced": 3,
+  "evidence": "same RentPress JSON as Langham/Essex, property_name Fairfax | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "green-house",
+  "outcome": "config",
+  "config": {
+   "objectID": "green-house",
+   "property_name": "Green|House",
+   "address": "21 W 2nd Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_cba61a9d",
+   "backend": "g5_graphql_floorplans",
+   "extractor_type": "http",
+   "url": "https://www.greenhouseshortnorth.com/apartments/oh/columbus/floor-plans",
+   "params": {
+    "location_urn": "g5-cl-1qrjqeg7gp-crawford-communities-llc-columbus-oh"
+   },
+   "locked": true,
+   "detected_rows": 25,
+   "detected_priced": 16,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 25,
+  "priced": 16,
+  "evidence": "liveatgreenhouse.com redirects to greenhouseshortnorth.com (G5); plans from inventory.g5marketingcloud.com/graphql (plain HTTP POST, off-domain); g5_sniff returns units with no price (priceType 'rate' not 'min_rent'); 25 plans, 16 priced, matches rendered page (Aloe From $1,240, Aurora $1,239, Dream $1,725) | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "stella-apartments-in-italian-village",
+  "outcome": "config",
+  "config": {
+   "objectID": "stella-apartments-in-italian-village",
+   "property_name": "Stella Apartments in Italian Village",
+   "address": "1055 Lusso Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_e8ccfeba",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://stellaapartments.prospectportal.com/columbus/stella/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 11,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 11,
+  "priced": 11,
+  "evidence": "ProspectPortal 403 plain HTTP -> rendered; 11 plans Ara..Bello all priced, matches rendered text (Ara $1,015/month, Como $1,650, Lunalux $2,199) | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "the-thurber-apartments",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-thurber-apartments",
+   "property_name": "The Thurber Apartments",
+   "address": "684 Thurber Dr W, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_b201850a",
+   "backend": "rentcafe_fp_detail",
+   "extractor_type": "http",
+   "url": "https://www.thurberliving.com/apartments/oh/columbus/thurber-gate-apartments/default.aspx",
+   "params": {
+    "extra_urls": [
+     "https://www.thurberliving.com/apartments/oh/columbus/thurber-gate-apartments0/default.aspx"
+    ]
+   },
+   "locked": true,
+   "detected_rows": 4,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 4,
+  "priced": 3,
+  "evidence": "thurberliving.com RentCafe corporate site (403 plain HTTP) has two RentCafe properties at 684 Thurber Dr W: 'Thurber Square' (1BR 740 sf $1,100) and 'Thurber Gate' (2BR 940 sf $1,300, 3BR 1,200 sf $1,500, studio placeholder 'Contact for Availability'); rendered FP_Detail tabs; rentcafe_ysi/rentcafe_cards return 0. Render of the 2nd page failed once in 3 runs (render.js 3.5 s wait) | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "600-goodale",
+  "outcome": "config",
+  "config": {
+   "objectID": "600-goodale",
+   "property_name": "600 Goodale",
+   "address": "600 W Goodale St, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_c39f4863",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.600goodale.com/columbus/600-goodale/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 24,
+   "detected_priced": 7,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 24,
+  "priced": 7,
+  "evidence": "Entrata snippet portal fp-card; 24 plans, 7 priced (rest waitlist) | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "apartments-on-edgehill",
+  "outcome": "config",
+  "config": {
+   "objectID": "apartments-on-edgehill",
+   "property_name": "Apartments on Edgehill",
+   "address": "1295 Edgehill Rd #10, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_b5188bc8",
+   "backend": "name_stack_cards",
+   "extractor_type": "http",
+   "url": "https://www.edgehillapartment.com/all-floor-plans",
+   "params": {},
+   "locked": true,
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 5,
+  "priced": 5,
+  "evidence": "Duda site table one fact per line; 5 plans Ashland 610 sf $1425, Glenn $1525, Burr $1545, Palmer $1695, Inglis 2BR $2045 = page text; bullet_cards got names but no prices ('$1425 / mo'), stacked_plan_lines misaligned prices; AppFolio plas portal only 3 vacancies | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "the-view-on-fifth",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "theviewonfifth.com units pages (Fifth / Holly) carry a units[] JS map with suite/sqft/beds/baths but no rent anywhere; manager AppFolio portal ht.appfolio.com has no Holly Ave / W Fifth listing today (appfolio_smart 0 rows)"
+ },
+ {
+  "objectID": "essex-apartments",
+  "outcome": "config",
+  "config": {
+   "objectID": "essex-apartments",
+   "property_name": "Essex Apartments",
+   "address": "1145 Chambers Rd, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_642d6788",
+   "backend": "rentpress_json",
+   "extractor_type": "http",
+   "url": "https://thegrandviewcollection.com/floorplans/",
+   "params": {
+    "property_name": "Essex"
+   },
+   "locked": true,
+   "detected_rows": 7,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 7,
+  "priced": 3,
+  "evidence": "same RentPress JSON as Langham/Fairfax, property_name Essex | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "the-canterbury",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-canterbury",
+   "property_name": "The Canterbury",
+   "address": "3440 Olentangy River Rd, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_a5971fb2",
+   "backend": "jsonld_floorplan_offers",
+   "extractor_type": "http",
+   "url": "https://www.harborgroupmanagement.com/apartments/oh/columbus/the-canterbury/floor-plans",
+   "params": {},
+   "locked": true,
+   "detected_rows": 6,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 6,
+  "priced": 3,
+  "evidence": "Harbor Group page JSON-LD FloorPlan objects with offers.price; 6 plans, 3 priced = page ('Starting at $1,010 2 beds 1060', $890 760 sf, $980 435 sf); jsonld_floorplans drops prices | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "1460-grant-apartments",
+  "outcome": "config",
+  "config": {
+   "objectID": "1460-grant-apartments",
+   "property_name": "1460 Grant Apartments",
+   "address": "1460 N Grant Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_7531aa49",
+   "backend": "thrive_unit_cards",
+   "extractor_type": "http",
+   "url": "https://thrivecos.com/communities/oh/columbus/weinland-park/1460-grant/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 1,
+  "priced": 1,
+  "evidence": "thrivecos unit-card; 1 plan 1460 Grant-1A 574 sf $1,125 = page text | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "peake-apartments",
+  "outcome": "site_down",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "metropolitanholdings.com/peake/ is 404 (also in the saved crawl); /models has an empty $inventory store; Metropolitan Holdings' /properties no longer lists Peake / Concord Square / Parkview (Columbus Grandview). Web search found only ILS pages (no first-party site)"
+ },
+ {
+  "objectID": "concord-square-apartments",
+  "outcome": "site_down",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "metropolitanholdings.com/concord-square/ 404; Metropolitan /properties no longer lists it; no first-party site found"
+ },
+ {
+  "objectID": "truberry-on-summit",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "borror.com has Truberry on Summit only as a development/construction project page (condo, 12 units); not among Borror's rental properties (Jerome, Prescott, 40 West, 985 High, Beeker); no rents"
+ },
+ {
+  "objectID": "kingsbury-plaza",
+  "outcome": "config",
+  "config": {
+   "objectID": "kingsbury-plaza",
+   "property_name": "Kingsbury Plaza",
+   "address": "1312 King Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_dcc407e3",
+   "backend": "jsonld_floorplan_offers",
+   "extractor_type": "http",
+   "url": "https://www.harborgroupmanagement.com/apartments/oh/columbus/kingsbury-plaza/floor-plans",
+   "params": {},
+   "locked": true,
+   "detected_rows": 3,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 3,
+  "priced": 2,
+  "evidence": "Harbor Group JSON-LD FloorPlan offers; 3 plans, 2 priced = page ($915 520 sf, $965 632 sf; 584 sf 'Starting at $' empty) | locked_scrape run 12-14: status ok"
+ },
+ {
+  "objectID": "parkview-apartments",
+  "outcome": "site_down",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "metropolitanholdings.com/parkview/ 404; Metropolitan /properties lists only an unrelated 'Parkview Spring Hill' (Green, OH); no first-party site found"
+ },
+ {
+  "objectID": "riverview-plaza",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "bakerrentalcompany.com/property.php?id=11 states only '1 & 2 bedroom flat apartments starting at $665.00/month' (no plans); its 'Click For Details' goes to the rentcafe.com marketplace page (reviews, 'apartments under $X' links, no prices) - not used. advertised_range would fit but only reads saved HTML (refresh bans it)"
+ },
+ {
+  "objectID": "8th-and-high-apartments",
+  "outcome": "config",
+  "config": {
+   "objectID": "8th-and-high-apartments",
+   "property_name": "8th and High Apartments",
+   "address": "1455 N High St, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_218e1774",
+   "backend": "entrata_fp_cards",
+   "extractor_type": "http",
+   "url": "https://entratasnipit.8thandhighapartments.com/columbus/8th-and-high/conventional/",
+   "params": {},
+   "locked": true,
+   "detected_rows": 7,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 7,
+  "priced": 6,
+  "evidence": "Entrata snippet portal fp-card; 7 plans, 6 priced; sqft only where the card prints one size | locked_scrape run 12-14: status ok"
+ }
+]

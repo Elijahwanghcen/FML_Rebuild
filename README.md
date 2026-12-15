@@ -8,6 +8,7 @@ needed to run it.
 
 | Task | Doc |
 |---|---|
+| Collect one or several new campuses (data only, the prompt to paste) | [docs/NEW_CAMPUS_COLLECT_PROMPT.md](docs/NEW_CAMPUS_COLLECT_PROMPT.md) |
 | Bring a new university onto Rate My Rent, start to finish | [docs/NEW_CAMPUS_RUNBOOK.md](docs/NEW_CAMPUS_RUNBOOK.md) |
 | Weekly refresh, add a building, propose site updates | [docs/GROKBOT_HANDBOOK.md](docs/GROKBOT_HANDBOOK.md) |
 | Discovery rules / enrichment rules | [docs/PLAYBOOK_1_DISCOVERY.md](docs/PLAYBOOK_1_DISCOVERY.md), [docs/PLAYBOOK_2_ENRICHMENT.md](docs/PLAYBOOK_2_ENRICHMENT.md) |

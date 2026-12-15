@@ -1,0 +1,782 @@
+[
+ {
+  "slug": "tempe-horizons",
+  "name": "Tempe Horizons",
+  "verdict": "found_local_source",
+  "url": "https://gerson.appfolio.com/listings",
+  "site_name": "Gerson Realty & Management Company (Tempe)",
+  "page_kind": "manager_listings",
+  "identity_match": true,
+  "how_shown": "AppFolio public listings page (text cards: rent, sqft, bd/ba, address, availability); also Gerson site gersonrealty.com/tempe-homes-for-rent embeds the same listings. Same units mirrored as IDX unit pages on kennethjamesrealty.com (listing office Gerson Realty Co.)",
+  "platform": "AppFolio",
+  "price_samples": [
+   {
+    "unit": "1117 E. 8th St. #B2005",
+    "beds": 2,
+    "baths": 2,
+    "price": 1425,
+    "date": "2026-12-14 (available NOW; 1,024 sf; 1st full month free)"
+   },
+   {
+    "unit": "1117 E. 8th St. #A2001",
+    "beds": 2,
+    "baths": 2,
+    "price": 1425,
+    "date": "2026-12-14 (available NOW)"
+   },
+   {
+    "unit": "1117 E. 8th St. #A1003",
+    "beds": 2,
+    "baths": 2,
+    "price": 1425,
+    "date": "2026-12-14 (Gerson AppFolio, third unit in current feed of 28 cards)"
+   }
+  ],
+  "other_candidates": [
+   {
+    "url": "https://www.kennethjamesrealty.com/property-search/detail/107/7078547/1117-e-8th-st-tempe-az-85281/",
+    "note": "KJR IDX unit #2001 $1,425, available 2026-09-10, updated 2026-12-02, listing courtesy Gerson Realty Co."
+   },
+   {
+    "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/?pg=11",
+    "note": "KJR also lists #1003 at $1,425"
+   }
+  ],
+  "notes": "Gerson is the PM (matches input notes). Address matches exactly. Water+trash included, no pets per KJR text. Listings page is a rolling feed; read by filtering cards whose address contains '1117 E. 8th St'. Full Gerson feed (28 cards) scanned 2026-12-14: only 1117 E 8th (3 units) and 510 W University (Hermosa) match our 37."
+ },
+ {
+  "slug": "hermosa-place-condominiums",
+  "name": "Hermosa Place Condominiums",
+  "verdict": "found_local_source",
+  "url": "https://gerson.appfolio.com/listings",
+  "site_name": "Gerson Realty & Management Company (Tempe)",
+  "page_kind": "manager_listings",
+  "identity_match": true,
+  "how_shown": "AppFolio public listings card; also KJR IDX condo-rental card (subdivision 'Hermosa Place Condominiums')",
+  "platform": "AppFolio",
+  "price_samples": [
+   {
+    "unit": "510 W. University Dr. #110",
+    "beds": 2,
+    "baths": 2,
+    "price": 1495,
+    "date": "2026-12-14 (available NOW; 864 sf)"
+   },
+   {
+    "unit": "510 W University Dr #210 (KJR IDX)",
+    "beds": 2,
+    "baths": 2,
+    "price": 1395,
+    "date": "2026-12-14 (active, 19 days on site)"
+   }
+  ],
+  "other_candidates": [
+   {
+    "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/?pg=4",
+    "note": "KJR IDX card"
+   }
+  ],
+  "notes": "Address 510 W University Dr matches. Full Gerson feed scanned: only #110 for Hermosa."
+ },
+ {
+  "slug": "greenhouse-apartments",
+  "name": "Greenhouse Apartments",
+  "verdict": "found_local_source",
+  "url": "https://www.kennethjamesrealty.com/property-search/detail/107/7113989/950-s-terrace-rd-tempe-az-85281/",
+  "site_name": "Kenneth James Realty (Phoenix; Sierra Interactive IDX)",
+  "page_kind": "unit_listing",
+  "identity_match": true,
+  "how_shown": "IDX listing cards on /tempe-condos-for-rent/ (rent, address, bd/ba, sqft, MLS#); unit detail pages have full text, 'Last Updated', 'Date Available'",
+  "platform": "Sierra Interactive IDX (MLS feed)",
+  "price_samples": [
+   {
+    "unit": "950 S Terrace Rd #325",
+    "beds": 1,
+    "baths": 1,
+    "price": 1050,
+    "date": "2026-12-14 active (MLS 7113989; 698 sf)"
+   },
+   {
+    "unit": "950 S Terrace Rd #246",
+    "beds": 2,
+    "baths": 2,
+    "price": 1275,
+    "date": "2026-12-14 active (MLS 7109437; 898 sf)"
+   },
+   {
+    "unit": "950 S Terrace Rd #170",
+    "beds": 1,
+    "baths": 1,
+    "price": 1145,
+    "date": "2026-12-14 active (MLS 7109433; 698 sf)"
+   }
+  ],
+  "other_candidates": [
+   {
+    "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+    "note": "list page, ?pg=1..17"
+   }
+  ],
+  "notes": "Unit-owner rentals (condo-style units), not the property's own leasing office; Trifecta PM named in first pass 404 now. Address matches. KJR is a multi-state brokerage IDX site (borderline vs 'local agent site' but it is a Phoenix brokerage's own site, not a national franchise portal)."
+ },
+ {
+  "slug": "the-vale-condos",
+  "name": "The Vale Condos",
+  "verdict": "found_local_source",
+  "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/?pg=6",
+  "site_name": "Kenneth James Realty (Phoenix; Sierra Interactive IDX)",
+  "page_kind": "unit_listing",
+  "identity_match": true,
+  "how_shown": "IDX condo-rental cards (subdivision 'Vale Condominiums'); detail pages at /property-search/detail/107/<MLS#>/1111-w-university-dr-tempe-az-85281/",
+  "platform": "Sierra Interactive IDX (MLS feed)",
+  "price_samples": [
+   {
+    "unit": "1111 W University Dr #1010",
+    "beds": 2,
+    "baths": 2,
+    "price": 1600,
+    "date": "2026-12-14 active (MLS 7100538; 1,137 sf)"
+   },
+   {
+    "unit": "1111 W University Dr #2011",
+    "beds": 2,
+    "baths": 2,
+    "price": 1750,
+    "date": "2026-12-14 active (MLS 7100925; 1,160 sf)"
+   },
+   {
+    "unit": "1111 W University Dr #2008",
+    "beds": 2,
+    "baths": 2,
+    "price": 5500,
+    "date": "2026-12-14 active (MLS 7080185) - likely outlier/typo or furnished, ignore"
+   },
+   {
+    "unit": "1111 W University Dr Unit 3014 (Nexus Property Management, Tempe office)",
+    "beds": 3,
+    "baths": 2.5,
+    "price": 2910,
+    "date": "2026-12-14 (Available; 2,257 sf)"
+   }
+  ],
+  "other_candidates": [
+   {
+    "url": "https://www.nexuspropertymanagement.com/arizona/tempe/vacancies",
+    "note": "Nexus (franchise, Tempe office page) vacancy list shows Vale Unit 3014 $2,910 3bd/2.5ba; platform Propertyware"
+   },
+   {
+    "url": "https://padlab.co/tempe/the-vale/",
+    "note": "opened: 'No homes listed right now' (Padlab, ex East Valley Urban); sale/rent condo site for The Vale"
+   },
+   {
+    "url": "http://www.urbanrealtyaz.com",
+    "note": "does not load (cert/empty), not bypassed"
+   }
+  ],
+  "notes": "Address 1111 W University Dr matches."
+ },
+ {
+  "slug": "worthington-place",
+  "name": "Worthington Place",
+  "verdict": "found_local_source",
+  "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/?pg=5",
+  "site_name": "Kenneth James Realty (Phoenix; Sierra Interactive IDX)",
+  "page_kind": "unit_listing",
+  "identity_match": true,
+  "how_shown": "IDX condo-rental cards (subdivision 'Worthington Place Condos Unit 101-148 201-248')",
+  "platform": "Sierra Interactive IDX (MLS feed)",
+  "price_samples": [
+   {
+    "unit": "616 S Hardy Dr #118",
+    "beds": 2,
+    "baths": 2,
+    "price": 1425,
+    "date": "2026-12-14 active (MLS 7101732; 779 sf)"
+   },
+   {
+    "unit": "616 S Hardy Dr #214",
+    "beds": 2,
+    "baths": 2,
+    "price": 1388,
+    "date": "2026-12-14 active (MLS 7110481; 779 sf)"
+   }
+  ],
+  "other_candidates": [],
+  "notes": "Same page also has Worthington units for SALE ($225k-260k) - filter on '/ month'."
+ },
+ {
+  "slug": "chesapeake-condominiums",
+  "name": "Chesapeake Condominiums",
+  "verdict": "found_local_source",
+  "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/?pg=6",
+  "site_name": "Kenneth James Realty (Phoenix; Sierra Interactive IDX)",
+  "page_kind": "unit_listing",
+  "identity_match": true,
+  "how_shown": "IDX condo-rental cards (subdivision 'Chesapeake Condominium')",
+  "platform": "Sierra Interactive IDX (MLS feed)",
+  "price_samples": [
+   {
+    "unit": "200 E Southern Ave #157",
+    "beds": 2,
+    "baths": 2,
+    "price": 1695,
+    "date": "2026-12-14 active (MLS 7098642; 941 sf)"
+   },
+   {
+    "unit": "200 E Southern Ave #376",
+    "beds": 1,
+    "baths": 1,
+    "price": 1195,
+    "date": "2026-12-14 active (MLS 7093665; 693 sf)"
+   },
+   {
+    "unit": "200 E Southern Ave #142",
+    "beds": 2,
+    "baths": 2,
+    "price": 1600,
+    "date": "2026-12-14 active (MLS 7087112; 941 sf)"
+   }
+  ],
+  "other_candidates": [],
+  "notes": "First pass said KJR had only sale units; rentals exist now."
+ },
+ {
+  "slug": "rialto-apartments",
+  "name": "Rialto Apartments",
+  "verdict": "found_local_source",
+  "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/?pg=9",
+  "site_name": "Kenneth James Realty (Phoenix; Sierra Interactive IDX)",
+  "page_kind": "unit_listing",
+  "identity_match": true,
+  "how_shown": "IDX condo-rental card (subdivision shown as 'Tempe')",
+  "platform": "Sierra Interactive IDX (MLS feed)",
+  "price_samples": [
+   {
+    "unit": "1125 E Broadway Rd #206",
+    "beds": 1,
+    "baths": 1,
+    "price": 1300,
+    "date": "2026-12-14 active (MLS 7083953; 617 sf)"
+   }
+  ],
+  "other_candidates": [],
+  "notes": "Address 1125 E Broadway Rd matches ours; building name not on the card, matched by address only. One unit-owner listing."
+ },
+ {
+  "slug": "silverwood-apartments",
+  "name": "Silverwood Apartments",
+  "verdict": "local_source_no_current_listing",
+  "url": "https://www.sundialaz.com/",
+  "site_name": "Sundial Real Estate (Tempe-area PM)",
+  "page_kind": "manager_listings",
+  "identity_match": true,
+  "how_shown": "sundialaz.com homepage renders AppFolio listing cards (address, rent, bd/ba, sqft, availability); older listing detail /listings/detail/1370-s-price-rd-114 now 404 (site /listings path dead)",
+  "platform": "AppFolio (embedded on site)",
+  "price_samples": [],
+  "other_candidates": [
+   {
+    "url": "https://www.sundialaz.com/",
+    "note": "no 1370 S Price unit in current cards (checked 2026-12-14); Bing snippet showed Sundial listing for #114 earlier, and an ILS listing #112 $995"
+   }
+  ],
+  "notes": "Sundial manages Silverwood; recheck when a unit is listed. Pattern: filter cards on '1370 S. Price'. Sundial feed rescanned (24 cards, one Tempe: 720 S Roosevelt): still no 1370 S Price."
+ },
+ {
+  "slug": "roosevelt-place-apartments",
+  "name": "Roosevelt Place Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": "Arizona Investment & Management (AIM)",
+  "page_kind": null,
+  "identity_match": true,
+  "how_shown": "aimreservices.com/property-management/604-roosevelt-place exists (page) but is behind a bot-verification interstitial; not solved",
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [
+   {
+    "url": "https://aimreservices.com/property-management/604-roosevelt-place/",
+    "note": "blocked by bot check, can't read; AIM is the manager. Marcus & Millichap sale page also exists (not a rent source)"
+   }
+  ],
+  "notes": "Sundial's current feed has 720 S Roosevelt (different building). Treat as blocked rather than absent."
+ },
+ {
+  "slug": "bryn-mawr-condos",
+  "name": "Bryn Mawr Condos",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "Not in Kenneth James condo-rental feed (all 17 pages checked for 2725 S Rural) nor Gerson AppFolio. Search shows only unit sale pages (Zillow, EXIT, Century 21). Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "joshua-square-condominiums",
+  "name": "Joshua Square Condominiums",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "Not in KJR rental feed (2052 S Rural) nor Gerson. Only sale pages (Realtor, Zillow, Redfin, Long Realty). Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "el-adobe-condominiums",
+  "name": "El Adobe Condominiums",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "Apartments.com/ForRent/ApartmentFinder only; not in KJR rental feed (1005 E 8th) or Gerson AppFolio. Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "tides-at-south",
+  "name": "Tides at South",
+  "verdict": "found_local_source",
+  "url": "https://www.sonotempe.com/floorplans",
+  "site_name": "Sono Tempe (property's own site)",
+  "page_kind": "community_page",
+  "identity_match": true,
+  "how_shown": "Floor plan cards with 'Available' counts and rent min to max range per plan, via embedded Yardi RentCafe widget; address on page 4130 South Mill Avenue, Tempe AZ 85282",
+  "platform": "Yardi RentCafe widget (G5 site)",
+  "price_samples": [
+   {
+    "unit": "Studio 1ba 416 sf (Olsen)",
+    "beds": 0,
+    "baths": 1,
+    "price": "985-1604",
+    "date": "2026-12-14 (3 available)"
+   },
+   {
+    "unit": "1bd/1ba",
+    "beds": 1,
+    "baths": 1,
+    "price": "982-1712",
+    "date": "2026-12-14 (6 available)"
+   },
+   {
+    "unit": "2bd/1ba",
+    "beds": 2,
+    "baths": 1,
+    "price": "995-1813",
+    "date": "2026-12-14 (9 available)"
+   },
+   {
+    "unit": "2bd/2ba",
+    "beds": 2,
+    "baths": 2,
+    "price": "1045-1925",
+    "date": "2026-12-14 (22 available)"
+   }
+  ],
+  "other_candidates": [],
+  "notes": "Tides at South is the old name; building is Sono Tempe. Prices are per-plan ranges (varying by move-in date), not single rents; not a local realtor but the property's own priced page. Page text did not give clearer per-plan sf for every card."
+ },
+ {
+  "slug": "sakara-villas-at-tempe",
+  "name": "Sakara Villas at Tempe",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "ILS only (Rent.com, HomeFinder, Redfin, Rentable). 910 E Lemon St also seen as 'The Brentwood' on Rentable. HomeFinder lists 2bd/2ba 977-992 sf from $1,445 (ILS, not usable). Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "camden-hayden-apartments",
+  "name": "Camden Hayden Apartments",
+  "verdict": "found_local_source",
+  "url": "https://www.camdenliving.com/apartments/tempe-az/camden-tempe",
+  "site_name": "Camden Living (owner site, Camden Tempe)",
+  "page_kind": "community_page",
+  "identity_match": "uncertain: Camden page says 600 E Curry Rd Tempe 85288 (East/West finishes); ours is 800 E Curry Rd. ILS sites map Camden Tempe to 800 E Curry",
+  "how_shown": "Page text: floor plan cards with beds/baths/sqft/availability date/Starting Price",
+  "platform": "Camden own site",
+  "price_samples": [
+   {
+    "unit": "A1 East",
+    "beds": 1,
+    "baths": 1,
+    "price": 1489,
+    "date": "2026-12-14 (696 sf, avail 12/16/2026)"
+   },
+   {
+    "unit": "A2 East",
+    "beds": 1,
+    "baths": 1,
+    "price": 1519,
+    "date": "2026-12-14 (849 sf)"
+   },
+   {
+    "unit": "A3 East",
+    "beds": 1,
+    "baths": 1,
+    "price": 1519,
+    "date": "2026-12-14 (843 sf)"
+   },
+   {
+    "unit": "A5.2 West",
+    "beds": 1,
+    "baths": 1,
+    "price": 1709,
+    "date": "2026-12-14 (880 sf)"
+   }
+  ],
+  "other_candidates": [],
+  "notes": "Not a local realtor: it is the owner's own priced page, which may be the right source if Camden Hayden was merged into Camden Tempe (East/West). Only 4 of the plans parsed; page lists more (header 'Starting at $1,489', 1-3 bd). Confirm identity before use."
+ },
+ {
+  "slug": "121-townhomes",
+  "name": "121 Townhomes",
+  "verdict": "not_found",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "Only Zillow (units APT 223, 2 units) and ForRent. No local source."
+ },
+ {
+  "slug": "element-at-tempe-north-apartments",
+  "name": "Element at Tempe North Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "1855 E Don Carlos: ForRent, Avail (landlord listing tool, treated as ILS), Movoto, Zumper, ApartmentFinder. Unit-level $955-$1,500 on ForRent. No local brokerage. Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "landmark-apartments",
+  "name": "Landmark Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "ILS only; a ByOwner.com unit (#110) also seen (listing site, rejected). Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "the-rockford",
+  "name": "The Rockford",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "Zillow/Trulia/Apartments.com/Movoto only (2 bd from $1,315). Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "del-sol-apartments",
+  "name": "Del Sol Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "1200 E Spence Ave: only Zillow/Trulia/Apartments.com unit #10 ($1,350, Jun 2026). Scottsdale delsolapartments.com not a match (kept rejected)."
+ },
+ {
+  "slug": "decco-121",
+  "name": "Decco 121",
+  "verdict": "not_found",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "121 E Broadway Rd: only Zillow unit pages (APT 14/17) and a 2017 sale article. No local rental source."
+ },
+ {
+  "slug": "el-diablo-apartments",
+  "name": "El Diablo Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "Apartments.com, ForRent, ApartmentHomeLiving, affordablehousing.com only. Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "copper-rock-apartments",
+  "name": "Copper Rock Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "7110 E Continental Dr, Scottsdale: ApartmentFinder from $1,395, Zumper. Scottsdale, probably not ASU-adjacent; ILS only."
+ },
+ {
+  "slug": "alegra",
+  "name": "Alegra",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "1827 E Lemon St is Alegre Park / LGL Capital on Lemon (Apartments.com, Zillow). A Matthews (national CRE broker) offering memo exists, a sale doc not a rent source. Searched Alegre Park / Alegre Apartments: Apartments.com, ForRent, ApartmentFinder, Matthews OM, LoopNet (no longer advertised). No own site."
+ },
+ {
+  "slug": "lyndon-lane-apartments",
+  "name": "Lyndon Lane Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "RentCafe (Yardi portal), Realtor.com, Zumper, HomeFinder (2bd/1ba 900 sf from $1,495). RentCafe is a portal, rejected; no own site. Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "the-atrium",
+  "name": "The Atrium",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "No address in input; searches for Atrium Tempe condo return only national portals; KJR rental feed has no 'Atrium' (checked all 17 pages). Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "the-residences-on-ash",
+  "name": "The Residences on Ash",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "1209 S Ash Ave: Zillow/Apartments.com/Zumper/Trulia/HomeFinder only. Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "the-ivy-apartments",
+  "name": "The Ivy Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "1116 E Lemon: Realtor.com (1bd 450 sf from $1,195), ApartmentFinder, Apartments.com only. Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "melrose-gardens-apartments",
+  "name": "Melrose Gardens Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "1320 S Hardy Dr: Zumper, RentalSource, Movoto, Rent.com, ShowMeTheRent ($1,095, 1bd 635 sf); all rejected aggregators. Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "hayden-crossing-apartments",
+  "name": "Hayden Crossing Apartments",
+  "verdict": "found_local_source",
+  "url": "https://www.nexuspropertymanagement.com/arizona/tempe/vacancies",
+  "site_name": "Nexus Property Management, Tempe office (franchise; local office vacancy page)",
+  "page_kind": "manager_listings",
+  "identity_match": "probable: listings are 1923/1925 E Hayden Ln; ours is 1921 E Hayden Ln (ForRent/RentHop describe Hayden Crossing as 13 units at 1921/1923 E Hayden Ln)",
+  "how_shown": "Nexus vacancy list page text cards (rent, bd/ba, sqft, address, availability); backend Propertyware",
+  "platform": "Propertyware (Nexus portal)",
+  "price_samples": [
+   {
+    "unit": "1925 E Hayden Ln Apt 104",
+    "beds": 2,
+    "baths": 1,
+    "price": 1123.98,
+    "date": "2026-12-14 (800 sf)"
+   },
+   {
+    "unit": "1925 E Hayden Ln Apt 113",
+    "beds": 2,
+    "baths": 1,
+    "price": 1123.98,
+    "date": "2026-12-14"
+   },
+   {
+    "unit": "1923 E Hayden Ln Apt 201",
+    "beds": 2,
+    "baths": 1,
+    "price": 1123.98,
+    "date": "2026-12-14"
+   },
+   {
+    "unit": "1925 E Hayden Ln Apt 213",
+    "beds": 2,
+    "baths": 1,
+    "price": 919.98,
+    "date": "2026-12-14"
+   }
+  ],
+  "other_candidates": [],
+  "notes": "Hayden Crossing: Nexus is the manager. Address differs by number (1921 vs 1923/1925); needs a human call on identity before use. Nexus is a national franchise but this is the Tempe office page, not a national portal."
+ },
+ {
+  "slug": "rothko-apartments",
+  "name": "Rothko Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "2108 S Rural Rd: ShowMeTheRent, Movoto, ApartmentFinder, RentalSource, Homes.com ($1,095-); rejected aggregators. Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "mckemy-place-apartments",
+  "name": "McKemy Place Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "112 S McKemy St also listed as The Malibu / Malibu Riverside (Zumper, Rentable, Rent.com). ILS only. Searched new name The Malibu (112 S McKemy, also 112-124): only Apartments.com/ApartmentFinder/Zumper/Rentable ($1,149+). Property Plus USA has 1228 S McKemy (different address). No own site."
+ },
+ {
+  "slug": "urbana-at-broadway",
+  "name": "Urbana At Broadway",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "2026 S Hammond Dr appears as Urbana at Broadway / Campus Court (Zumper URL) / Great Community by ASU (Apartments.com); Zillow units say W/S/T included. ILS only. Searched Campus Court: only ontempe.com directory, whereorg, liveherehousing (2010 stale page), amberstudent. No own site or manager."
+ },
+ {
+  "slug": "kenneth-place-townhomes",
+  "name": "Kenneth Place Townhomes",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "1419 S Kenneth Pl: Zillow/Realtor.com/HomeFinder/Apartments.com units ($2,495-2,595, 3bd/2.5ba, 1,478 sf). Not in KJR condo feed; Gerson has a different Kenneth Pl address (1445 S Kenneth Pl #H, not ours). First-pass azarchitecture.com agent page not opened. Rechecked 2026-12-14: Kenneth James condo-rent feed (all 17 pages, 149 rental cards) has no match by address or name; not in Gerson (28 cards), Sundial (24 cards), Property Plus USA, or Nexus Tempe vacancy list."
+ },
+ {
+  "slug": "parque-villa-apartments",
+  "name": "Parque Villa Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "36 E El Parque Dr is Tempe 85282 on ILS (ApartmentFinder from $1,589, ForRent, ApartmentHomeLiving); input says Scottsdale. ILS only."
+ },
+ {
+  "slug": "amerine-family-apartments",
+  "name": "Amerine Family Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "1103 S Farmer Ave: nothing relevant (Hudson on Farmer / Farmer Ave Lofts are other buildings)."
+ },
+ {
+  "slug": "tempe-arizona-apartments",
+  "name": "Tempe Arizona Apartments",
+  "verdict": "still_ils_only",
+  "url": null,
+  "site_name": null,
+  "page_kind": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "other_candidates": [],
+  "notes": "1461 E Apache Blvd: ApartmentFinder, ForRent, Apartments.com only."
+ }
+]

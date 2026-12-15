@@ -1,0 +1,3516 @@
+{
+ "_comment": "written by enrich_listings.py; locked pins are kept verbatim",
+ "properties": [
+  {
+   "objectID": "canvas-tempe",
+   "property_name": "Canvas Tempe",
+   "address": "1028 E Orange St., Tempe, AZ 85281,",
+   "building_type": "student_housing",
+   "source_id": "src_fa9c55fc",
+   "backend": "text_plan_live",
+   "url": "https://www.canvastempe.com/floor-plans/",
+   "params": {},
+   "detected_rows": 28,
+   "detected_priced": 21,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "union-tempe",
+   "property_name": "Union Tempe",
+   "address": "712 S. Forest Avenue, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_c6a3ee2d",
+   "backend": "sightmap",
+   "url": "https://www.uniontempe.com/tempe/union-tempe/student/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/m9pz4g84vk1/sightmaps/115367"
+   },
+   "detected_rows": 95,
+   "detected_priced": 92,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-carmin",
+   "property_name": "The Carmin",
+   "address": "1000 E Apache Blvd, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_b58a71e3",
+   "backend": "entrata_pp",
+   "url": "https://thecarmin.prospectportal.com/tempe/the-carmin/student/",
+   "params": {},
+   "detected_rows": 8,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "own-site floor-plans page has no prices; portal lists every room type"
+  },
+  {
+   "objectID": "rambler",
+   "property_name": "Rambler",
+   "address": "1020 E Apache Blvd, Tempe, AZ 85281,",
+   "building_type": "student_housing",
+   "source_id": "src_5c9b51f4",
+   "backend": "lv_fp_ajax",
+   "url": "https://www.ramblertempe.com/floorplans/",
+   "params": {},
+   "detected_rows": 35,
+   "detected_priced": 35,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "paseo-on-university",
+   "property_name": "Paseo on University",
+   "address": "1255 E University Dr, Tempe, AZ 85281",
+   "building_type": "student_housing",
+   "source_id": "src_cfaa2d54",
+   "backend": "rentcafe_cards",
+   "url": "https://www.paseoonuniversity.com/floorplans",
+   "params": {},
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "flare",
+   "property_name": "Flare",
+   "address": "1201 Apache Boulevard, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_15605376",
+   "backend": "entrata_pp",
+   "url": "https://flaretempe.prospectportal.com/tempe/flare/student/",
+   "params": {},
+   "detected_rows": 25,
+   "detected_priced": 25,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "was text_plan_live (page drawn by script, no rows live)"
+  },
+  {
+   "objectID": "nexa",
+   "property_name": "Nexa",
+   "address": "1221 E Apache Blvd, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_315dcc1e",
+   "backend": "sightmap",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/nexa/floor-plans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/1ywy8km0vq0/sightmaps/112008"
+   },
+   "detected_rows": 43,
+   "detected_priced": 43,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "atmosphere-tempe",
+   "property_name": "Atmosphere Tempe",
+   "address": "707 South Forest Avenue, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_9b9a14eb",
+   "backend": "text_plan_live",
+   "url": "https://www.atmospheretempe.com/floor-plans/",
+   "params": {
+    "render": true
+   },
+   "detected_rows": 10,
+   "detected_priced": 10,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "cards drawn by script"
+  },
+  {
+   "objectID": "university-house-tempe",
+   "property_name": "University House Tempe",
+   "address": "323 E Veterans Way Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_6b631632",
+   "backend": "ion_wp",
+   "url": "https://uhtempe.com/rates-floorplans",
+   "params": {},
+   "detected_rows": 12,
+   "detected_priced": 12,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "vertex-apartments",
+   "property_name": "Vertex Apartments",
+   "address": "1050 S Terrace Road, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_e13f354b",
+   "backend": "wp_entrata_json",
+   "url": "https://www.vertexapts.com/",
+   "params": {
+    "api_url": "https://www.vertexapts.com/wp-json/theme/entrata/v1/floor-plans"
+   },
+   "detected_rows": 18,
+   "detected_priced": 18,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-district-on-apache",
+   "property_name": "The District on Apache",
+   "address": "977 East Apache Boulevard, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_2c00a291",
+   "backend": "text_plan_live",
+   "url": "https://www.thedistrictonapache.com/floor-plans/",
+   "params": {},
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "west-6th",
+   "property_name": "West 6th",
+   "address": "115 W 6th St, Tempe, AZ 85281",
+   "building_type": "condo",
+   "source_id": "src_a84b0b72",
+   "backend": "stacked_plan_lines",
+   "url": "http://www.west6th.com/floor-plans/",
+   "params": {},
+   "detected_rows": 19,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "prices filled by script; rendered cards. Entrata portal gave no_rows"
+  },
+  {
+   "objectID": "the-apollo",
+   "property_name": "The Apollo",
+   "address": "1100 E Apache Blvd, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_b1abc11a",
+   "backend": "text_plan_live",
+   "url": "https://www.apollotempe.com/floor-plans/",
+   "params": {},
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "yugo-tempe-villas",
+   "property_name": "Yugo Tempe Villas",
+   "address": "1111 East Apache Boulevard, Tempe, AZ 85281",
+   "building_type": "condo",
+   "source_id": "src_67db6dfe",
+   "backend": "yugo_rsc",
+   "url": "https://yugo.com/en-us/global/united-states-of-america/tempe-az/yugo-tempe-villas-/rooms",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "was text_plan_live (3 rows); yugo_rsc reads the plan JSON"
+  },
+  {
+   "objectID": "salt",
+   "property_name": "SALT",
+   "address": "260 East Rio Salado Pkwy, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_f41e6a00",
+   "backend": "sightmap",
+   "url": "http://www.salt-tempe.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/9zw4z4g9v87/sightmaps/111457"
+   },
+   "detected_rows": 34,
+   "detected_priced": 27,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "samuel",
+   "property_name": "Samuel",
+   "address": "712 S College Ave, Tempe, AZ 85281",
+   "building_type": "student_housing",
+   "source_id": "src_100d706d",
+   "backend": "entrata_pp",
+   "url": "https://mysamuel.prospectportal.com/tempe/samuel/student/",
+   "params": {},
+   "detected_rows": 30,
+   "detected_priced": 30,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "astria-tempe",
+   "property_name": "Astria Tempe",
+   "address": "211 East 7th Street, Tempe, AZ 85281",
+   "building_type": "condo",
+   "source_id": "src_c2727c22",
+   "backend": "text_plan_live",
+   "url": "https://astriatempe.com/floor-plans/",
+   "params": {},
+   "detected_rows": 17,
+   "detected_priced": 17,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "nine20-tempe",
+   "property_name": "Nine20 Tempe",
+   "address": "920 S Terrace Rd., Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_bf44fdd8",
+   "backend": "entrata_pp",
+   "url": "https://nine20tempe.prospectportal.com/tempe/nine20-tempe/student/",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "pricing page embeds an Entrata snippet iframe"
+  },
+  {
+   "objectID": "verve-tempe",
+   "property_name": "VERVE Tempe",
+   "address": "1047 S Terrace Rd, Tempe, AZ 85281",
+   "building_type": "student_housing",
+   "source_id": "src_aedeb6a8",
+   "backend": "fp_units_modal_v2",
+   "url": "https://vervetempe.com/floor-plans",
+   "params": {},
+   "detected_rows": 25,
+   "detected_priced": 25,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "vela-at-tempe-town-lake",
+   "property_name": "Vela at Tempe Town Lake",
+   "address": "555 North College Avenue, Tempe, AZ 85288",
+   "building_type": "apartment",
+   "source_id": "src_fd12bd00",
+   "backend": "sightmap",
+   "url": "https://www.velaapartments.com/floor-plans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/x1p8d28kvd6/sightmaps/89212"
+   },
+   "detected_rows": 37,
+   "detected_priced": 31,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "gateway-at-tempe",
+   "property_name": "Gateway at Tempe",
+   "address": "1655 E University Dr, Tempe, AZ 85288",
+   "building_type": "apartment",
+   "source_id": "src_b53cf4ab",
+   "backend": "sightmap",
+   "url": "https://gatewayattempeapts.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/m9pz4692vk1/sightmaps/130319"
+   },
+   "detected_rows": 45,
+   "detected_priced": 44,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "sol-tempe-apartments",
+   "property_name": "SoL Tempe Apartments",
+   "address": "1949 E. University Dr., Tempe, AZ 85288",
+   "building_type": "condo",
+   "source_id": "src_faff90c7",
+   "backend": "cg_synergy",
+   "url": "http://livesolasu.com/floor-plans/",
+   "params": {
+    "domain": "livesolasu.com"
+   },
+   "detected_rows": 10,
+   "detected_priced": 10,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "vero",
+   "property_name": "Vero",
+   "address": "651 E 6th St, Tempe, AZ 85281, United States",
+   "building_type": "apartment",
+   "source_id": "src_1159bc5d",
+   "backend": "sightmap",
+   "url": "https://verotempe.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/n9w60qjmw71/sightmaps/67560"
+   },
+   "detected_rows": 36,
+   "detected_priced": 17,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "murietta-at-asu",
+   "property_name": "Murietta at ASU",
+   "address": "1717 S Dorsey Ln, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_41216dcc",
+   "backend": "rentcafe_cards",
+   "url": "https://www.muriettaapartments.com/floorplans",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "rentcafe_ysi gave no_rows 2026-12-14; oculus cards work"
+  },
+  {
+   "objectID": "alight-tempe",
+   "property_name": "Alight Tempe",
+   "address": "1900 E Apache Blvd, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_5528536d",
+   "backend": "text_plan_live",
+   "url": "https://alight-tempe.com/rates-floorplans",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "oliv-tempe",
+   "property_name": "ōLiv Tempe",
+   "address": "704 S. Myrtle Ave, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_15435559",
+   "backend": "wp_entrata_json",
+   "url": "https://olivtempe.com/floor-plans/",
+   "params": {
+    "api_url": "https://olivtempe.com/wp-json/theme/entrata/v1/floor-plans"
+   },
+   "detected_rows": 68,
+   "detected_priced": 68,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "mira-in-tempe",
+   "property_name": "Mira in Tempe",
+   "address": "925 E 6th St, Tempe, AZ 85288,",
+   "building_type": "apartment",
+   "source_id": "src_ae4e7024",
+   "backend": "sightmap",
+   "url": "https://liveatmira.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/8ywkl90gvlx/sightmaps/94785"
+   },
+   "detected_rows": 85,
+   "detected_priced": 40,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "westmount-at-downtown-tempe-apartments",
+   "property_name": "Westmount at Downtown Tempe Apartments",
+   "address": "615 S Hardy Dr, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_781b1f7e",
+   "backend": "text_plan_live",
+   "url": "https://livebh.com/apartments/westmount-at-downtown-tempe/floor-plans/sunrise/",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "redpoint-tempe",
+   "property_name": "Redpoint Tempe",
+   "address": "708 S Lindon Ln, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_eae3b755",
+   "backend": "ion_wp",
+   "url": "https://redpoint-tempe.com/rates-floorplans",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-bradford",
+   "property_name": "The Bradford",
+   "address": "1037 S Farmer Ave, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_a52d8408",
+   "backend": "appfolio_smart",
+   "url": "http://thebradford.info/",
+   "params": {
+    "portal": "https://fultongraceaz.appfolio.com",
+    "names": [
+     "The Bradford"
+    ],
+    "lat": 33.417631,
+    "lng": -111.943778,
+    "street": [
+     1037,
+     "farmer"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "site links its AppFolio listing; per-room listings"
+  },
+  {
+   "objectID": "university-valley-apartments",
+   "property_name": "University Valley Apartments",
+   "address": "1115 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_b47bcb1c",
+   "backend": "entrata_pp",
+   "url": "https://www.universityvalley.com/tempe/university-valley/student/",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "thrive-tempe-apartments",
+   "property_name": "Thrive Tempe Apartments",
+   "address": "1137 E Orange St., Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_9b4b46e4",
+   "backend": "inventory_models",
+   "url": "https://www.thrivetempeapts.com/models",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "norte-town-lake-apartments",
+   "property_name": "Norte Town Lake Apartments",
+   "address": "909 E Playa Del Norte Dr, Tempe, AZ 85288, USA",
+   "building_type": "condo",
+   "source_id": "src_f493d903",
+   "backend": "sightmap",
+   "url": "https://www.nortetownlakeapartments.com/az/tempe/floorplans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/yzvgdg56vln/sightmaps/21979"
+   },
+   "detected_rows": 35,
+   "detected_priced": 9,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-alyssa",
+   "property_name": "The Alyssa",
+   "address": "98 S River Dr, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_e3144b37",
+   "backend": "sightmap",
+   "url": "https://thealyssatempe.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/r5v5rgjjpny/sightmaps/66344"
+   },
+   "detected_rows": 44,
+   "detected_priced": 41,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "metro-101",
+   "property_name": "Metro 101",
+   "address": "2157 East Apache Boulevard, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_2f923c7f",
+   "backend": "sightmap",
+   "url": "https://www.livemetro101.com/tempe/metro-101/conventional/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/nrkwnrr5vd2/sightmaps/2478"
+   },
+   "detected_rows": 19,
+   "detected_priced": 15,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-piedmont",
+   "property_name": "The Piedmont",
+   "address": "707 E 6th St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_ee8951cd",
+   "backend": "ion_wp",
+   "url": "https://piedmont-tempe.com/rates-floorplans",
+   "params": {},
+   "detected_rows": 11,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "university-park",
+   "property_name": "University Park",
+   "address": "1015 E University Dr, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_43c50ae7",
+   "backend": "rentcafe_cards",
+   "url": "https://www.universityparkapartments.net/floorplans",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "rise-at-the-retreat",
+   "property_name": "Rise at the Retreat",
+   "address": "1025 E Orange St., Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_5705d442",
+   "backend": "text_plan_live",
+   "url": "https://rise48communities.com/az/tempe/rise-at-the-retreat/floor-plans",
+   "params": {},
+   "detected_rows": 7,
+   "detected_priced": 7,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "agave",
+   "property_name": "Agave",
+   "address": "1718 S Jentilly Ln, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_224541b1",
+   "backend": "rentcafe_ysi",
+   "url": "https://www.agaveapt.com/floorplans",
+   "params": {},
+   "detected_rows": 8,
+   "detected_priced": 8,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "cape-cod-apartments",
+   "property_name": "Cape Cod Apartments",
+   "address": "910 S. Gary Dr., Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_faf60bbf",
+   "backend": "appfolio_smart",
+   "url": "http://www.capecodapartmentstempe.com/",
+   "params": {
+    "portal": "https://sanjosemanor.appfolio.com",
+    "names": [
+     "Cape Cod Apartments"
+    ],
+    "lat": 33.419057,
+    "lng": -111.91538,
+    "street": [
+     910,
+     "gary"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "parq-on-5th-apartments",
+   "property_name": "Parq on 5th Apartments",
+   "address": "805 W Brown St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_4f1a300f",
+   "backend": "text_plan_live",
+   "url": "https://livebh.com/apartments/parq-on-5th/floor-plans/b2-11/",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "skywater-at-tempe-town-lake",
+   "property_name": "Skywater at Tempe Town Lake",
+   "address": "601 W Rio Salado Pkwy, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_3581746a",
+   "backend": "repli360_feed",
+   "url": "https://www.skywaterapartments.com/floor-plans",
+   "params": {
+    "script_url": "https://app.repli360.com/admin/rrac-website-script/eyJpdiI6IjRiVk4reGFlclE0MVlabmJtcVFpeUE9PSIsInZhbHVlIjoiNG9QT0VWQjhIQmJhV2NwZ3VldUtsdz09IiwibWFjIjoiZTY5M2U3MDczZjQ1MWQ4Njk4ZTZlYTYzYjU4YWI0YTBkMzJiYjExZDc2MmU3NmRiNTQzYWNiYTIyNzI3M2ZjZSJ9"
+   },
+   "detected_rows": 19,
+   "detected_priced": 9,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "dolce-villagio-townhomes",
+   "property_name": "Dolce Villagio Townhomes",
+   "address": "202 S Hardy Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_9cf89294",
+   "backend": "rentcafe_cards",
+   "url": "https://www.dolcevillagio.com/floorplans",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "rentcafe_ysi gave no_rows 2026-12-14"
+  },
+  {
+   "objectID": "emerson-park-apartment-homes",
+   "property_name": "Emerson Park Apartment Homes",
+   "address": "1701 E Don Carlos Ave, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_6b386bb6",
+   "backend": "field_plan_cards",
+   "url": "https://www.emersonparkapartmenthomes.com/floorplans",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "marketapts template; entrata_pp rows had no prices"
+  },
+  {
+   "objectID": "emerson-square-apartments",
+   "property_name": "Emerson Square Apartments",
+   "address": "1701 E 8th St, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_cc972b29",
+   "backend": "field_plan_cards",
+   "url": "https://www.liveatemersonsquare.com/floorplans",
+   "params": {},
+   "detected_rows": 4,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "marketapts template; entrata_pp rows had no prices"
+  },
+  {
+   "objectID": "modera-rio-salado",
+   "property_name": "Modera Rio Salado",
+   "address": "835 W Rio Salado Pkwy, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_41519982",
+   "backend": "entrata_unit_cards",
+   "url": "https://www.moderariosalado.com/tempe/modera-rio-salado/conventional/",
+   "params": {},
+   "detected_rows": 21,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Entrata 2026 theme; unit cards with Rent at $X"
+  },
+  {
+   "objectID": "blue-eastline",
+   "property_name": "Blue Eastline",
+   "address": "2058 E Apache Blvd, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_91297e7f",
+   "backend": "swifty_fp_ajax",
+   "url": "https://www.blueeastline.com/floorplans/",
+   "params": {},
+   "detected_rows": 10,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "smith-rio",
+   "property_name": "Smith & Rio",
+   "address": "1979 E Rio Salado Pkwy, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_1da7ad39",
+   "backend": "sightmap",
+   "url": "https://www.smithandrio.com/floor-plans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/9zw4njq0v87/sightmaps/89337"
+   },
+   "detected_rows": 52,
+   "detected_priced": 36,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "hidden-glen-apartments",
+   "property_name": "Hidden Glen Apartments",
+   "address": "818 W 3rd St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_21729887",
+   "backend": "appfolio_smart",
+   "url": "http://hiddenglenapts.com/floorplans/",
+   "params": {
+    "portal": "https://chamberlin.appfolio.com",
+    "names": [
+     "Hidden Glen Apartments"
+    ],
+    "lat": 33.42734,
+    "lng": -111.95013,
+    "street": [
+     818,
+     "3rd"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "onnix",
+   "property_name": "Onnix",
+   "address": "1500 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_37df8d8f",
+   "backend": "g5_sniff",
+   "url": "https://www.westernwealthcommunities.com/apartments/az/tempe/e-broadway-rd/floor-plans",
+   "params": {},
+   "detected_rows": 95,
+   "detected_priced": 95,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "solaris-on-university",
+   "property_name": "Solaris on University",
+   "address": "1314 W University Dr, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_8ecad5ed",
+   "backend": "text_plan_live",
+   "url": "https://www.solarisonuniversity.com/tempe/solaris-on-university/",
+   "params": {
+    "render": true
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "plain HTTP 403; entrata_pp no_rows; rendered cards give price per plan (labels are generic)"
+  },
+  {
+   "objectID": "rise-on-mcclintock",
+   "property_name": "Rise on McClintock",
+   "address": "2045 S McClintock Dr, Tempe, AZ 85282, USA",
+   "building_type": "condo",
+   "source_id": "src_4452df19",
+   "backend": "text_plan_live",
+   "url": "https://rise48communities.com/az/tempe/rise-on-mcclintock/floor-plans",
+   "params": {},
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "asteria-apartments",
+   "property_name": "Asteria Apartments",
+   "address": "1975 E University Dr, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_eb18568e",
+   "backend": "g5_sniff",
+   "url": "https://www.westernwealthcommunities.com/apartments/az/tempe/e-university-dr/floor-plans",
+   "params": {},
+   "detected_rows": 21,
+   "detected_priced": 21,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-rev",
+   "property_name": "The Rev",
+   "address": "3409 S Rural Rd apt 141, Tempe, AZ 85282, USA",
+   "building_type": "condo",
+   "source_id": "src_d0540380",
+   "backend": "g5_sniff",
+   "url": "https://www.westernwealthcommunities.com/apartments/az/tempe/s-rural-rd/floor-plans",
+   "params": {},
+   "detected_rows": 12,
+   "detected_priced": 12,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "scottsdale-gateway",
+   "property_name": "Scottsdale Gateway",
+   "address": "2100 N Scottsdale Rd, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_5c013136",
+   "backend": "sightmap",
+   "url": "https://www.scottsdalegateway.com/floor-plans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/60p7xlmev7n/sightmaps/89026"
+   },
+   "detected_rows": 45,
+   "detected_priced": 44,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "avana-tempe-apartments",
+   "property_name": "Avana Tempe Apartments",
+   "address": "30 W Carter Dr, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_de1dc658",
+   "backend": "sightmap",
+   "url": "https://www.avanatempe.com/tempe/avana-tempe/conventional/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/rxwjjzrzw1e/sightmaps/84921"
+   },
+   "detected_rows": 29,
+   "detected_priced": 25,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "aster-on-university",
+   "property_name": "Aster on University",
+   "address": "2240 W University Dr, Mesa, AZ 85201, USA",
+   "building_type": "apartment",
+   "source_id": "src_618d2a63",
+   "backend": "appfolio_smart",
+   "url": "https://www.asteronuniversity.com/floorplans/",
+   "params": {
+    "portal": "https://chamberlin.appfolio.com",
+    "names": [
+     "Aster on University",
+     "Tides on University"
+    ],
+    "lat": 33.422979,
+    "lng": -111.877962,
+    "street": [
+     2240,
+     "university"
+    ]
+   },
+   "detected_rows": 7,
+   "detected_priced": 7,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "valor-on-eighth",
+   "property_name": "Valor on Eighth",
+   "address": "1001 E 8th St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_cb8d11ac",
+   "backend": "realpage_cms_proxy",
+   "url": "https://www.valoroneighth.com/Floor-plans.aspx",
+   "params": {},
+   "detected_rows": 49,
+   "detected_priced": 34,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "hayden-square-condos",
+   "property_name": "Hayden Square Condos",
+   "address": "154 W 5th St, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_6da1fc7a",
+   "backend": "sierra_idx_listings",
+   "url": "https://www.kennethjamesrealty.com/hayden-square-for-rent/",
+   "params": {
+    "address_match": [
+     "154 W 5th St"
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "local_realtor_listing",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: Kenneth James Realty (Tempe brokerage) saved search for Hayden Square; owner-rented condos, one row per MLS unit listed today (listed_unit). Units come and go; none listed -> '(no active listings)' row. Previous pin: no_public_pricing https://www.google.com/maps/search/?api=1&query=154+W+5th+St+Tempe+AZ"
+  },
+  {
+   "objectID": "aura-watermark",
+   "property_name": "Aura Watermark",
+   "address": "420 N Scottsdale Rd, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_aa940eca",
+   "backend": "sightmap",
+   "url": "https://www.aurawatermarktempe.com/floorplans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/5evejq0xwqo/sightmaps/73075"
+   },
+   "detected_rows": 50,
+   "detected_priced": 39,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "volta-on-broadway",
+   "property_name": "Volta on Broadway",
+   "address": "1221 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_97b3289c",
+   "backend": "sightmap",
+   "url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/floor-plans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/r5v52mjmvny/sightmaps/25233"
+   },
+   "detected_rows": 14,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "studio-710-apartments",
+   "property_name": "Studio 710 Apartments",
+   "address": "710 S Hardy Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_fac92ba1",
+   "backend": "appfolio_smart",
+   "url": "https://www.studio710apartments.com/floorplans/",
+   "params": {
+    "portal": "https://chamberlin.appfolio.com",
+    "names": [
+     "Studio 710 Apartments",
+     "Studio 710"
+    ],
+    "lat": 33.423051,
+    "lng": -111.953118,
+    "street": [
+     710,
+     "hardy"
+    ]
+   },
+   "detected_rows": 8,
+   "detected_priced": 8,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "trovita-rio",
+   "property_name": "Trovita Rio",
+   "address": "701 W Rio Salado Pkwy, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_c7d6145e",
+   "backend": "rentcafe_ysi",
+   "url": "https://www.trovitario.com/floorplans",
+   "params": {},
+   "detected_rows": 15,
+   "detected_priced": 14,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "novo-broadway-apartments",
+   "property_name": "NOVO Broadway Apartments",
+   "address": "711 W Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_8c98813d",
+   "backend": "rentcafe_cards",
+   "url": "https://www.novobroadway.com/floorplans",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "grandes-cortes-apartments",
+   "property_name": "Grandes Cortes Apartments",
+   "address": "1150 W University Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_572c9990",
+   "backend": "text_rows",
+   "url": "https://www.grandescortesapts.com/",
+   "params": {
+    "fetch": "auto",
+    "need": "as low as",
+    "price_basis": "advertised_from",
+    "note": "home-page special: lowest rate for the bed type, utilities included; the plan list says Call for Details",
+    "patterns": [
+     {
+      "pattern": "Studios as low as \\$(?P<price>[\\d,]+)",
+      "name": "Studio (as low as)",
+      "beds": "0"
+     },
+     {
+      "pattern": "One Bedrooms as low as \\$(?P<price>[\\d,]+)",
+      "name": "1 Bedroom (as low as)",
+      "beds": "1"
+     }
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: RentCafe plan list says Call for Details; the home page (403 to plain HTTP, read rendered) says 'Studios as low as $899 / One Bedrooms as low as $1139, utilities included'. Two advertised_from rows. Previous pin: no_public_pricing http://www.grandescortesapts.com/floorplans.aspx"
+  },
+  {
+   "objectID": "the-access",
+   "property_name": "The Access",
+   "address": "1811 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_cb58e2df",
+   "backend": "repli360_feed",
+   "url": "https://www.liveattheaccess.com/floor-plans",
+   "params": {
+    "script_url": "https://app.repli360.com/admin/rrac-website-script/eyJpdiI6Imp2YzVZelpjd2NLbVZYVGJuWmtDNGc9PSIsInZhbHVlIjoic1lnMUsrZmI2NDl1UEpEYWk0S29Zdz09IiwibWFjIjoiM2U2YjEzZDU0M2RkMzdiMDllMTdiZmY3N2U4M2IzNjJmYmEzZmQ3YzI4NDgyZTBiMzY2N2IxNDNhM2VjOWU2YiJ9"
+   },
+   "detected_rows": 21,
+   "detected_priced": 20,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "skye-at-mcclintock-station",
+   "property_name": "Skye at McClintock Station",
+   "address": "1831 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_e42fd807",
+   "backend": "field_plan_cards",
+   "url": "https://www.skyeatmcclintockstation.com/floorplans",
+   "params": {},
+   "detected_rows": 10,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "marketapts template; entrata_pp rows had no prices"
+  },
+  {
+   "objectID": "camden-sotelo-apartments",
+   "property_name": "Camden Sotelo Apartments",
+   "address": "615 E Weber Dr, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_a8cad47d",
+   "backend": "text_plan_live",
+   "url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo/available-apartments",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "sentry-tempe-apartments",
+   "property_name": "Sentry Tempe Apartments",
+   "address": "3730 S Mill Ave, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_2c8b716e",
+   "backend": "rentcafe_cards",
+   "url": "https://www.sentrytempe.com/floorplans",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "rentcafe_ysi gave no_rows 2026-12-14"
+  },
+  {
+   "objectID": "broadstone-tempe-station",
+   "property_name": "Broadstone Tempe Station",
+   "address": "2323 E Apache Blvd, Tempe, AZ 85288, USA",
+   "building_type": "condo",
+   "source_id": "src_c926661c",
+   "backend": "sightmap",
+   "url": "https://www.livebroadstonetempestation.com/Floor-plans.aspx",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/x1p8dqmkvd6/sightmaps/97171"
+   },
+   "detected_rows": 31,
+   "detected_priced": 31,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "harper",
+   "property_name": "Harper",
+   "address": "4690 S Lakeshore Dr, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_76436d90",
+   "backend": "rentcafe_cards",
+   "url": "https://www.liveatharper.com/floorplans",
+   "params": {},
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "residences-on-farmer",
+   "property_name": "Residences on Farmer",
+   "address": "615 S Farmer Ave, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_a5445191",
+   "backend": "appfolio_smart",
+   "url": "https://www.residencesonfarmerapt.com/availability",
+   "params": {
+    "portal": "https://valleyincomeprop.appfolio.com",
+    "names": [
+     "Residences on Farmer"
+    ],
+    "lat": 33.42338,
+    "lng": -111.94394,
+    "street": [
+     615,
+     "farmer"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-heights-on-lemon-apartments",
+   "property_name": "The Heights on Lemon Apartments",
+   "address": "1224 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_74b4e8c8",
+   "backend": "rentcafe_ysi",
+   "url": "http://www.heightsonlemon.com/floorplans",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "decco-109",
+   "property_name": "Decco 109",
+   "address": "109 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_518bfa2a",
+   "backend": "appfolio_smart",
+   "url": "https://www.decco109.com/availabililty",
+   "params": {
+    "portal": "https://quartrliving.appfolio.com",
+    "names": [
+     "Decco 109"
+    ],
+    "lat": 33.406906,
+    "lng": -111.937794,
+    "street": [
+     109,
+     "broadway"
+    ]
+   },
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "butterfield",
+   "property_name": "Butterfield",
+   "address": "1219 S Dorsey Ln, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_7eceb9fb",
+   "backend": "rentcafe_cards",
+   "url": "https://www.butterfieldparkapts.com/floorplans",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "ascent-on-spence",
+   "property_name": "Ascent on Spence",
+   "address": "1249 E Spence Ave, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_b32cbfff",
+   "backend": "rentcafe_ysi",
+   "url": "https://www.ascentonspence.com/floorplans",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "imt-desert-palm-village",
+   "property_name": "IMT Desert Palm Village",
+   "address": "1215 E Vista Del Cerro Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_72629982",
+   "backend": "sightmap",
+   "url": "https://www.imtresidential.com/properties/imt-desert-palm-village/floor-plans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/k9zw40o6p87/sightmaps/12475"
+   },
+   "detected_rows": 37,
+   "detected_priced": 34,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "gracie-s-village",
+   "property_name": "Gracie's Village",
+   "address": "1540 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_8acd6054",
+   "backend": "realpage_cms_proxy",
+   "url": "https://www.graciesvillage.com/Floor-plans.aspx",
+   "params": {},
+   "detected_rows": 50,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "salado-springs-apartments",
+   "property_name": "Salado Springs Apartments",
+   "address": "242 S Beck Ave, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_d0043a69",
+   "backend": "rentcafe_ysi",
+   "url": "https://www.saladosprings-apts.com/floorplans",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "willow-creek-apartments",
+   "property_name": "Willow Creek Apartments",
+   "address": "2020 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_04b3f90d",
+   "backend": "field_plan_cards",
+   "url": "https://www.willowcreekapartmentstempe.com/floorplans",
+   "params": {},
+   "detected_rows": 6,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "marketapts template; entrata_pp rows had no prices"
+  },
+  {
+   "objectID": "solaire-on-scottsdale",
+   "property_name": "Solaire on Scottsdale",
+   "address": "801 E McKellips Rd, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_345a2cd3",
+   "backend": "entrata_unit_cards",
+   "url": "https://www.solaireonscottsdale.com/tempe/solaire-on-scottsdale/conventional/",
+   "params": {},
+   "detected_rows": 6,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "only plans with units free now show a price"
+  },
+  {
+   "objectID": "tempe-villa-apartments",
+   "property_name": "Tempe Villa Apartments",
+   "address": "3425 S Priest Dr, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_7ac69549",
+   "backend": "rentcafe_cards",
+   "url": "https://www.tempevillaapts.com/floorplans",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "station-21",
+   "property_name": "Station 21",
+   "address": "2121 W Main St, Mesa, AZ 85202, USA",
+   "building_type": "apartment",
+   "source_id": "src_e1411c6b",
+   "backend": "sightmap",
+   "url": "https://www.liveatstation21.com/floorplans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/jlw0q29gp2y/sightmaps/101197"
+   },
+   "detected_rows": 34,
+   "detected_priced": 34,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "san-jose-manor",
+   "property_name": "San Jose Manor",
+   "address": "1112 South San Jose, Mesa, AZ 85202,",
+   "building_type": "apartment",
+   "source_id": "src_0886e4ed",
+   "backend": "appfolio_smart",
+   "url": "https://www.sanjosemanormesa.com/floor-plans",
+   "params": {
+    "portal": "https://sanjosemanor.appfolio.com",
+    "names": [
+     "San Jose Manor"
+    ],
+    "lat": 33.394691,
+    "lng": -111.879044,
+    "street": [
+     1112,
+     "san"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "brix-apartments",
+   "property_name": "Brix Apartments",
+   "address": "1424 S Jentilly Ln, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_31a1681c",
+   "backend": "rentcafe_cards",
+   "url": "https://www.brixapthomes.com/floorplans",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "venture-on-wilson",
+   "property_name": "Venture on Wilson",
+   "address": "626 S Wilson St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_be549b5c",
+   "backend": "appfolio_smart",
+   "url": "https://ventureresidences.com/availability",
+   "params": {
+    "portal": "https://neighborhoodmgmt.appfolio.com",
+    "names": [
+     "Venture on Wilson"
+    ],
+    "lat": 33.423302,
+    "lng": -111.945834,
+    "street": [
+     626,
+     "wilson"
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "manager-wide AppFolio feed; 0 Tempe vacancies listed 2026-12-14"
+  },
+  {
+   "objectID": "roosevelt-luxury-townhomes",
+   "property_name": "Roosevelt Luxury Townhomes",
+   "address": "233 S Roosevelt St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_7880d037",
+   "backend": "rentcafe_cards",
+   "url": "https://www.rooseveltluxurytownhomes.com/floorplans",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "axio-apartments",
+   "property_name": "Axio Apartments",
+   "address": "740 W University Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_756a36a3",
+   "backend": "text_plan_live",
+   "url": "https://neiders.com/properties/axio-apartments/",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "shorehaven",
+   "property_name": "Shorehaven",
+   "address": "1306 Vista Del Lago Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_58ae9f31",
+   "backend": "sightmap",
+   "url": "https://liveshorehaven.com/availability/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/40vl5qg7wle/sightmaps/115594"
+   },
+   "detected_rows": 187,
+   "detected_priced": 154,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "aces-on-apache",
+   "property_name": "Aces on Apache",
+   "address": "1620 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_c895d4bf",
+   "backend": "appfolio_smart",
+   "url": "https://www.acesapache.com/floorplans",
+   "params": {
+    "portal": "https://nhprimeaz.appfolio.com",
+    "names": [
+     "Aces on Apache"
+    ],
+    "lat": 33.415459,
+    "lng": -111.910913,
+    "street": [
+     1620,
+     "apache"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "tempe-la-mirage-apartments",
+   "property_name": "Tempe La Mirage Apartments",
+   "address": "610 E Gilbert Dr, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_4a9f3da2",
+   "backend": "appfolio_smart",
+   "url": "https://www.lamirageapartments.com/availability.html",
+   "params": {
+    "portal": "https://lamirage.appfolio.com",
+    "names": [
+     "Tempe La Mirage Apartments"
+    ],
+    "lat": 33.437436,
+    "lng": -111.928063,
+    "street": [
+     610,
+     "gilbert"
+    ]
+   },
+   "detected_rows": 8,
+   "detected_priced": 8,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "novaire-tempe",
+   "property_name": "Novaire Tempe",
+   "address": "1830 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_0934373a",
+   "backend": "rentcafe_ysi",
+   "url": "https://www.novairetempe.com/floorplans",
+   "params": {},
+   "detected_rows": 26,
+   "detected_priced": 26,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "aqua-apartments",
+   "property_name": "Aqua Apartments",
+   "address": "1532 S Price Rd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_68ba9c65",
+   "backend": "appfolio_smart",
+   "url": "https://www.aquaapartmentstempe.com/floorplans/",
+   "params": {
+    "portal": "https://chamberlin.appfolio.com",
+    "names": [
+     "Aqua Apartments"
+    ],
+    "lat": 33.40988,
+    "lng": -111.8927,
+    "street": [
+     1532,
+     "price"
+    ]
+   },
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "ovation-at-tempe",
+   "property_name": "Ovation at Tempe",
+   "address": "4505 S Hardy Dr, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_06ff00df",
+   "backend": "rentcafe_cards",
+   "url": "https://www.ovationattempe.com/floorplans",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "rentcafe_ysi gave no_rows 2026-12-14"
+  },
+  {
+   "objectID": "galleria-palms-apartments",
+   "property_name": "Galleria Palms Apartments",
+   "address": "1600 La Jolla Dr, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_7046ab58",
+   "backend": "text_plan_live",
+   "url": "https://www.livegalleriapalms.com/apartments/az/tempe/floor-plans",
+   "params": {
+    "render": true
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "cityscape-at-lakeshore",
+   "property_name": "CityScape at Lakeshore",
+   "address": "4630 S Lakeshore Dr, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_f94d6a05",
+   "backend": "sightmap",
+   "url": "https://www.cityscape-apts.com/floorplans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/1ywykdj0vq0/sightmaps/88342"
+   },
+   "detected_rows": 29,
+   "detected_priced": 15,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "sofia-apartments",
+   "property_name": "Sofia Apartments",
+   "address": "208 E Baseline Rd, Tempe, AZ 85283, USA",
+   "building_type": "apartment",
+   "source_id": "src_a7d27eb1",
+   "backend": "rentcafe_cards",
+   "url": "https://www.sofiatempe.com/floorplans",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-remy",
+   "property_name": "The Remy",
+   "address": "2354 W University Dr, Mesa, AZ 85201, USA",
+   "building_type": "apartment",
+   "source_id": "src_149bd992",
+   "backend": "sightmap",
+   "url": "https://www.remymesa.com/floor-plans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/r5v56e0jpny/sightmaps/126845"
+   },
+   "detected_rows": 32,
+   "detected_priced": 31,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "broadway-vista-apartments",
+   "property_name": "Broadway Vista Apartments",
+   "address": "2107 W Broadway Rd, Mesa, AZ 85202, USA",
+   "building_type": "apartment",
+   "source_id": "src_941000d3",
+   "backend": "rentcafe_cards",
+   "url": "https://www.broadwayvistaapartments.com/floorplans",
+   "params": {},
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "tempe-cottages",
+   "property_name": "Tempe Cottages",
+   "address": "2309 S College Ave, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_58b0a7d1",
+   "backend": "stacked_plan_lines",
+   "url": "https://www.wemanagemultifamily.com/tempe-cottages",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "manager page; 1-bed priced (& up), 2-bed unpriced"
+  },
+  {
+   "objectID": "corsican-apartments",
+   "property_name": "Corsican Apartments",
+   "address": "1312 S Hardy Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_6e590859",
+   "backend": "rentcafe_cards",
+   "url": "https://www.corsicanapts.com/floorplans",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-hardy-tempe-townhomes",
+   "property_name": "The Hardy Tempe Townhomes",
+   "address": "909 W 2nd St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_ac1ae641",
+   "backend": "entrata_pp",
+   "url": "https://www.thehardytempetownhomes.com/tempe/the-hardy-tempe-townhomes/conventional/",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "northbend-apartments",
+   "property_name": "Northbend Apartments",
+   "address": "906 N Miller Rd, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_52c5d760",
+   "backend": "sightmap",
+   "url": "https://northbendtempe.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/gow3m5kqv2m/sightmaps/61594"
+   },
+   "detected_rows": 44,
+   "detected_priced": 20,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "camden-tempe-apartments",
+   "property_name": "Camden Tempe Apartments",
+   "address": "600 E Curry Rd, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_48202fc4",
+   "backend": "sightmap",
+   "url": "https://www.camdenliving.com/apartments/tempe-az/camden-tempe/available-apartments",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/d7p1q5r8wkx/sightmaps/83750"
+   },
+   "detected_rows": 56,
+   "detected_priced": 38,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "southern-manor-apartments",
+   "property_name": "Southern Manor Apartments",
+   "address": "525 W Southern Ave, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_0bae27bd",
+   "backend": "rentcafe_cards",
+   "url": "https://www.southernmanorapartments.com/floorplans",
+   "params": {},
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "meridian-at-101",
+   "property_name": "Meridian At 101",
+   "address": "2148 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_4a6d8ec6",
+   "backend": "field_plan_cards",
+   "url": "https://www.kaykayrealty.com/meridian101-apartments/property-51/",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "manager page (Kay Kay Realty) prints Bed/Bath/SqFt/Rent range per type"
+  },
+  {
+   "objectID": "villatree-apartments",
+   "property_name": "Villatree Apartments",
+   "address": "1750 S Price Rd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_8cee6e01",
+   "backend": "sightmap",
+   "url": "https://www.villatreeapartments.com/floorplans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/rxwjjzzdw1e/sightmaps/85443"
+   },
+   "detected_rows": 11,
+   "detected_priced": 10,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-retreat-at-rio-salado",
+   "property_name": "The Retreat at Rio Salado",
+   "address": "2325 E Rio Salado Pkwy, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_f6e6a412",
+   "backend": "sightmap",
+   "url": "https://www.decron.com/apartments/az/tempe/the-retreat-at-rio-salado/floor-plans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/yzvgd13ovln/sightmaps/25349"
+   },
+   "detected_rows": 41,
+   "detected_priced": 37,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "aria-on-mill",
+   "property_name": "Aria On Mill",
+   "address": "2430 S Mill Ave, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_83b3d201",
+   "backend": "sightmap",
+   "url": "https://www.liveatariaonmill.com/floor-plans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/zlpor694pg4/sightmaps/113336"
+   },
+   "detected_rows": 3,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-howe-apartments",
+   "property_name": "The Howe Apartments",
+   "address": "2185 E Howe Ave A1001, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_60a83f00",
+   "backend": "text_plan_live",
+   "url": "http://www.thehoweapartments.com/floorplans",
+   "params": {},
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "san-marquis",
+   "property_name": "San Marquis",
+   "address": "577 E Baseline Rd, Tempe, AZ 85283, USA",
+   "building_type": "apartment",
+   "source_id": "src_3a67d3d7",
+   "backend": "text_plan_live",
+   "url": "https://www.sanmarquisapts.com/apartments/az/tempe/floor-plans",
+   "params": {
+    "render": true
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-bower-rio-salado",
+   "property_name": "The Bower Rio Salado",
+   "address": "2428 E Modesto Lane, Tempe, AZ 85288, USA",
+   "building_type": "condo",
+   "source_id": "src_fb2a26a9",
+   "backend": "appfolio_smart",
+   "url": "https://www.thebowerriosalado.com/availability",
+   "params": {
+    "portal": "https://areg.appfolio.com",
+    "names": [
+     "The Bower Rio Salado"
+    ],
+    "lat": 33.42934,
+    "lng": -111.883128,
+    "street": [
+     2428,
+     "modesto"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "west-fifth-apartments",
+   "property_name": "West Fifth Apartments",
+   "address": "601 W 5th St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_b3d4be65",
+   "backend": "appfolio_smart",
+   "url": "https://west5thapartments.com/floor-plans/",
+   "params": {
+    "portal": "https://west5thapartments.appfolio.com",
+    "names": [
+     "West Fifth Apartments"
+    ],
+    "lat": 33.425007,
+    "lng": -111.947942,
+    "street": [
+     601,
+     "5th"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "apache-rock-apartments",
+   "property_name": "Apache Rock Apartments",
+   "address": "1935 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_aa940bbf",
+   "backend": "hyphen_plan_lines",
+   "url": "http://www.apacherock.com/floor-plans",
+   "params": {},
+   "detected_rows": 4,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-harlow-apartments",
+   "property_name": "The Harlow Apartments",
+   "address": "1917 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_c7e4ef5a",
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.bohoarizona.com/availability",
+   "params": {
+    "feed_url": "https://www.bohoarizona.com/rts/collections/public/861e3eeb/runtime/collection/appfolio-listings/query-data?pageSize=100",
+    "address_match": [
+     "The Harlow Apartments",
+     "1917 Broadway Rd",
+     "1917 E Broadway Rd"
+    ]
+   },
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "nollie-apartments",
+   "property_name": "Nollie Apartments",
+   "address": "2125 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_c888211a",
+   "backend": "sightmap",
+   "url": "https://nollietempe.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/n9w60n5jw71/sightmaps/70933"
+   },
+   "detected_rows": 219,
+   "detected_priced": 219,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "tempe-park-place-apartments",
+   "property_name": "Tempe Park Place Apartments",
+   "address": "4540 S Rural Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_4d74e45c",
+   "backend": "rentcafe_cards",
+   "url": "http://www.tempeparkplaceapts.com/floorplans",
+   "params": {},
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "mercury-on-mill-apartments",
+   "property_name": "Mercury on Mill Apartments",
+   "address": "5101 S Mill Ave, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_a0e8b5a8",
+   "backend": "appfolio_smart",
+   "url": "https://www.mercuryonmillapts.com/floorplans/",
+   "params": {
+    "portal": "https://chamberlin.appfolio.com",
+    "names": [
+     "Mercury on Mill Apartments"
+    ],
+    "lat": 33.37972,
+    "lng": -111.938291,
+    "street": [
+     5101,
+     "mill"
+    ]
+   },
+   "detected_rows": 11,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "chesapeake-condominiums",
+   "property_name": "Chesapeake Condominiums",
+   "address": "200 E Southern Ave Unit 224, Tempe, AZ 85282, USA",
+   "building_type": "condo",
+   "source_id": "src_1816d631",
+   "backend": "sierra_idx_feed",
+   "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "params": {
+    "address_match": [
+     "200 E Southern Ave"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "local_realtor",
+   "locked": true,
+   "locked_from": "arizona_state_realtor_pass_verified_2026-12-14",
+   "note": "Realtor pass 2026-12-14: Kenneth James Realty Tempe condos-for-rent feed, rent cards at 200 E Southern Ave (roster 200 E Southern Ave Unit 224); sale cards skipped. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row. Previous pin: no_public_pricing (Google Maps search)"
+  },
+  {
+   "objectID": "polanco",
+   "property_name": "Polanco",
+   "address": "7220 E McKellips Rd, Scottsdale, AZ 85257, USA",
+   "building_type": "apartment",
+   "source_id": "src_e3b705be",
+   "backend": "rentcafe_cards",
+   "url": "https://www.polancoscottsdale.com/floorplans",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "pala-mesa",
+   "property_name": "Pala Mesa",
+   "address": "2433 W Main St, Mesa, AZ 85201, USA",
+   "building_type": "apartment",
+   "source_id": "src_b40a5931",
+   "backend": "repli360_feed",
+   "url": "https://www.palamesaapartments.com/floor-plans",
+   "params": {
+    "script_url": "https://app.repli360.com/admin/rrac-website-script/eyJpdiI6IjdhZ1pGUTRmVi9EMGMxQm9xZzJTRmc9PSIsInZhbHVlIjoiMTUvM05qZisyVnBNQTZyeWlkUGdZZz09IiwibWFjIjoiMjIzZjVjNzg2ZWEyMzUxODg2ZmMzM2E4ZjFlNmVkMzViYzJiZDkyNzMwODE2ZTQ3MDU5NzIwNTJiOTM2N2Y4MCJ9"
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "imt-riverview",
+   "property_name": "IMT Riverview",
+   "address": "711 N Evergreen Rd, Mesa, AZ 85201, USA",
+   "building_type": "apartment",
+   "source_id": "src_0e8fd4bb",
+   "backend": "sightmap",
+   "url": "https://www.imtresidential.com/properties/imt-riverview/floor-plans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/dzlpodj4wg4/sightmaps/12441"
+   },
+   "detected_rows": 17,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "the-morrison-apartments",
+   "property_name": "The Morrison Apartments",
+   "address": "2343 W Main St, Mesa, AZ 85201, USA",
+   "building_type": "apartment",
+   "source_id": "src_b75a2e05",
+   "backend": "appfolio_smart",
+   "url": "https://www.morrisonapts.com/floorplans/",
+   "params": {
+    "portal": "https://chamberlin.appfolio.com",
+    "names": [
+     "The Morrison Apartments"
+    ],
+    "lat": 33.412793,
+    "lng": -111.882315,
+    "street": [
+     2343,
+     "main"
+    ]
+   },
+   "detected_rows": 11,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "central-on-broadway",
+   "property_name": "Central on Broadway",
+   "address": "2145 W Broadway Rd, Mesa, AZ 85202, USA",
+   "building_type": "apartment",
+   "source_id": "src_88568521",
+   "backend": "rentcafe_ysi",
+   "url": "https://www.centralonbroadway.com/floorplans",
+   "params": {},
+   "detected_rows": 12,
+   "detected_priced": 12,
+   "detected_at": "2026-12-14"
+  },
+  {
+   "objectID": "ten01",
+   "property_name": "Ten01",
+   "address": "1001 E Playa Del Norte Dr, Tempe, AZ 85288, USA",
+   "building_type": "condo",
+   "source_id": "src_d96d6cc8",
+   "backend": "union_crm_fp",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/ten01/floor-plans/",
+   "params": {
+    "property_id": 467,
+    "x_domain": "mark-taylor.com"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Mark-Taylor page; plans + min_rent from the Union CRM JSON the page itself loads (my.gounion.com)"
+  },
+  {
+   "objectID": "emerson-mill-avenue",
+   "property_name": "Emerson Mill Avenue",
+   "address": "101 W 5th St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_a824ce86",
+   "backend": "union_crm_fp",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/emerson-mill-avenue/floor-plans/",
+   "params": {
+    "property_id": 220,
+    "x_domain": "mark-taylor.com"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Mark-Taylor page; plans + min_rent from the Union CRM JSON the page itself loads (my.gounion.com)"
+  },
+  {
+   "objectID": "the-hyve",
+   "property_name": "The Hyve",
+   "address": "1260 E University Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_fbb8d8ff",
+   "backend": "union_crm_fp",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/the-hyve/floor-plans/",
+   "params": {
+    "property_id": 282,
+    "x_domain": "mark-taylor.com"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Mark-Taylor page; plans + min_rent from the Union CRM JSON the page itself loads (my.gounion.com)"
+  },
+  {
+   "objectID": "the-local-apartments",
+   "property_name": "The Local Apartments",
+   "address": "750 S Ash Ave, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_366f3371",
+   "backend": "union_crm_fp",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/the-local/floor-plans/",
+   "params": {
+    "property_id": 287,
+    "x_domain": "mark-taylor.com"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Mark-Taylor page; plans + min_rent from the Union CRM JSON the page itself loads (my.gounion.com)"
+  },
+  {
+   "objectID": "hudson-on-farmer",
+   "property_name": "Hudson on Farmer",
+   "address": "707 S Farmer Ave, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_72e1877c",
+   "backend": "union_crm_fp",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/hudson-on-farmer/floor-plans/",
+   "params": {
+    "property_id": 297,
+    "x_domain": "mark-taylor.com"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Mark-Taylor page; plans + min_rent from the Union CRM JSON the page itself loads (my.gounion.com)"
+  },
+  {
+   "objectID": "lakeside-drive-apartments",
+   "property_name": "Lakeside Drive Apartments",
+   "address": "500 W 1st St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_91e9d8c5",
+   "backend": "union_crm_fp",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/lakeside-drive/floor-plans/",
+   "params": {
+    "property_id": 271,
+    "x_domain": "mark-taylor.com"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Mark-Taylor page; plans + min_rent from the Union CRM JSON the page itself loads (my.gounion.com)"
+  },
+  {
+   "objectID": "san-marbeya",
+   "property_name": "San Marbeya",
+   "address": "1720 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "condo",
+   "source_id": "src_ce00a82c",
+   "backend": "union_crm_fp",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/san-marbeya/floor-plans/",
+   "params": {
+    "property_id": 231,
+    "x_domain": "mark-taylor.com"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Mark-Taylor page; plans + min_rent from the Union CRM JSON the page itself loads (my.gounion.com)"
+  },
+  {
+   "objectID": "the-palms-on-scottsdale-apartments",
+   "property_name": "The Palms on Scottsdale Apartments",
+   "address": "1535 N Scottsdale Rd, Tempe, AZ 85288, USA",
+   "building_type": "apartment",
+   "source_id": "src_a65c5354",
+   "backend": "union_crm_fp",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/the-palms-on-scottsdale/floor-plans/",
+   "params": {
+    "property_id": 292,
+    "x_domain": "mark-taylor.com"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Mark-Taylor page; plans + min_rent from the Union CRM JSON the page itself loads (my.gounion.com)"
+  },
+  {
+   "objectID": "dwell-5th-and-farmer",
+   "property_name": "Dwell @ 5th and Farmer",
+   "address": "426 W 5th St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_0d54da2e",
+   "backend": "union_crm_fp",
+   "url": "https://www.mark-taylor.com/apartments/az/tempe/dwell-at-5th-and-farmer/floor-plans/",
+   "params": {
+    "property_id": 961,
+    "x_domain": "mark-taylor.com"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "Mark-Taylor page; plans + min_rent from the Union CRM JSON the page itself loads (my.gounion.com)"
+  },
+  {
+   "objectID": "the-cleo-tempe",
+   "property_name": "The Cleo Tempe",
+   "address": "1275 East University Drive, Tempe, AZ 85288",
+   "building_type": "dorm",
+   "source_id": "src_58eb6fa7",
+   "backend": "text_rows",
+   "url": "https://www.thecleotempe.com/floor-plans",
+   "params": {
+    "note": "per bed space (site: pricing is per person, per bedroom)",
+    "urls": [
+     "https://www.thecleotempe.com/floor-plan-cards/aura",
+     "https://www.thecleotempe.com/floor-plan-cards/vista",
+     "https://www.thecleotempe.com/floor-plan-cards/foundry",
+     "https://www.thecleotempe.com/floor-plan-cards/horizon",
+     "https://www.thecleotempe.com/floor-plan-cards/oasis"
+    ],
+    "patterns": [
+     {
+      "pattern": "Back to Floor Plans (?P<name>[A-Z][a-z]+) (?P<term>[^$]*?) Standard: (?:\\$(?P<price>[\\d,]+)|Call for Pricing|Sold Out) (?:Upgrade|Plus): .*? (?P<sqft>[\\d,]+) Square Foot (?P<beds>\\d) Bedroom (?P<baths>\\d) Bath",
+      "label": "{name} (Standard)"
+     },
+     {
+      "pattern": "Back to Floor Plans (?P<name>[A-Z][a-z]+) (?P<term>[^$]*?) Standard: .*? (?P<tier>Upgrade|Plus): (?:\\$(?P<price>[\\d,]+)|Call for Pricing|Sold Out) (?P<sqft>[\\d,]+) Square Foot (?P<beds>\\d) Bedroom (?P<baths>\\d) Bath",
+      "label": "{name} ({tier})"
+     },
+     {
+      "pattern": "Back to Floor Plans (?P<name>[A-Z][a-z]+) [^$]*? SOLD OUT (?P<sqft>[\\d,]+) Square Foot (?P<beds>\\d) Bedroom (?P<baths>\\d) Bath",
+      "label": "{name} (sold out)",
+      "note": "sold out"
+     }
+    ]
+   },
+   "detected_rows": 8,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: property site thecleotempe.com (Webflow, Asset Living). Prices are on each plan's detail page ('Standard: Call for Pricing  Upgrade: $769'), per bed space; most tiers say Call for Pricing or Sold Out. Replaces the Mark-Taylor union_crm_fp pin, which returned 2 unpriced plans. Previous pin: union_crm_fp https://www.mark-taylor.com/apartments/az/tempe/the-cleo/floor-plans/"
+  },
+  {
+   "objectID": "the-regency",
+   "property_name": "The Regency",
+   "address": "1100 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_70f21010",
+   "backend": "jsonld_offers",
+   "url": "https://www.dwellatregency.com/floorplans/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "JSON-LD offers on the live page"
+  },
+  {
+   "objectID": "azara-tempe",
+   "property_name": "Azara Tempe",
+   "address": "1850 E Hayden Ln, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_6383eb37",
+   "backend": "jsonld_offers",
+   "url": "https://www.azaratempe.com/floorplans/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "JSON-LD offers on the live page"
+  },
+  {
+   "objectID": "twentyone41-apartments",
+   "property_name": "TwentyOne41 Apartments",
+   "address": "2141 E University Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_6aee8381",
+   "backend": "jsonld_offers",
+   "url": "https://www.twentyone41.com/floorplans/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "JSON-LD offers on the live page"
+  },
+  {
+   "objectID": "hayden-lane-apartments",
+   "property_name": "Hayden Lane Apartments",
+   "address": "1896 E Hayden Ln, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_9d2a3863",
+   "backend": "jsonld_offers",
+   "url": "http://haydenlaneapts.com/floorplans/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "JSON-LD offers on the live page"
+  },
+  {
+   "objectID": "yugo-tempe-terrace",
+   "property_name": "Yugo Tempe Terrace",
+   "address": "1111 E Apache Blvd, Tempe, AZ 85281",
+   "building_type": "student_housing",
+   "source_id": "src_87e1d3aa",
+   "backend": "yugo_rsc",
+   "url": "https://yugo.com/en-us/global/united-states-of-america/tempe-az/yugo-tempe-terrace-/rooms",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "tempe-vista",
+   "property_name": "Tempe Vista",
+   "address": "2045 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_323557aa",
+   "backend": "sightmap",
+   "url": "https://avantiresidential.com/property/tempe-vista/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/dqw97z70vo9/sightmaps/95211"
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "detection matched the literal sightmap.com/embed/api first; real embed dqw97y7zvo9"
+  },
+  {
+   "objectID": "v-on-broadway-apartments",
+   "property_name": "V on Broadway Apartments",
+   "address": "1890 S. Country Club Way, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_b821713d",
+   "backend": "rentcafe_cards",
+   "url": "https://www.vonbroadway.com/floorplans",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "bare vonbroadway.com/floorplans is 404; www works"
+  },
+  {
+   "objectID": "vue-nineteen-01",
+   "property_name": "Vue Nineteen 01",
+   "address": "1901 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_f228ee9c",
+   "backend": "plan_gallery",
+   "url": "https://www.vuenineteen01.com/floorplans.aspx",
+   "params": {
+    "render": true,
+    "img_regex": "FloorPlan\\.jpg$",
+    "name_from": "text_after",
+    "price_label": "Call for Details"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "RentCafe page shows Rent: Call for Details on every plan (checked 2026-12-14)",
+   "lock_note": "RentCafe site (403 to plain HTTP, rendered): one plan 'One Bedroom One Bath Exclusive', 'Rent: Call for Details'."
+  },
+  {
+   "objectID": "luna-bear-1133-west-fifth",
+   "property_name": "Luna Bear 1133 West Fifth",
+   "address": "1133 W 5th St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_0061f807",
+   "backend": "stacked_plan_lines",
+   "url": "https://www.liveat1133.com/floor-plans",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "parkside-apartments",
+   "property_name": "Parkside Apartments",
+   "address": "825 S River Dr, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_8b703406",
+   "backend": "entrata_pp",
+   "url": "https://myparkside.prospectportal.com/tempe/parkside/conventional/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "own site blocked headless; Entrata portal answers"
+  },
+  {
+   "objectID": "the-madery-apartments",
+   "property_name": "The MadEry Apartments",
+   "address": "1865 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_db1e43b3",
+   "backend": "entrata_unit_cards",
+   "url": "https://www.themaderyphx.com/tempe/madery-apartments/conventional/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-warhol",
+   "property_name": "The Warhol",
+   "address": "1415 East Apache Boulevard, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_7d61977b",
+   "backend": "entrata_unit_cards",
+   "url": "https://www.warholapartments.com/tempe/the-warhol/conventional/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14"
+  },
+  {
+   "objectID": "the-marshall-tempe",
+   "property_name": "The Marshall Tempe",
+   "address": "1057 E Apache Blvd, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_6a74f00e",
+   "backend": "entrata_pp",
+   "url": "https://livemarshalltempe.prospectportal.com/tempe/the-marshall-tempe/student/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "own site cards drawn by script; Entrata portal answers"
+  },
+  {
+   "objectID": "tremezzo-on-the-lake",
+   "property_name": "Tremezzo on the Lake",
+   "address": "1007 W 1st St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_35dba384",
+   "backend": "plan_gallery",
+   "url": "https://www.tremezzoonthelake.com/floor-plans",
+   "params": {
+    "alt_regex": "^(?P<name>[A-Z]\\d[A-Z]?) layout$"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "plan cards print beds/baths/sqft but no price; Entrata portal lists no plans (checked 2026-12-14)",
+   "lock_note": "Webflow cards: image alt 'A1 layout', bullets 1 Bedroom / 1 Bathroom / 588 sqft; the price slot is empty (Elise AI widget). No rent in the DOM."
+  },
+  {
+   "objectID": "red-sea-grove-apartments",
+   "property_name": "Red Sea Grove Apartments",
+   "address": "1835 E Don Carlos, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_dc435fa0",
+   "backend": "stacked_plan_lines",
+   "url": "http://www.redseagrove.com/availability/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "own site (Buildium-backed); 2-bed shown as unavailable"
+  },
+  {
+   "objectID": "suncadia-apartments",
+   "property_name": "Suncadia Apartments",
+   "address": "505 W Baseline Rd, Tempe, AZ 85283, USA",
+   "building_type": "apartment",
+   "source_id": "src_0e44cf21",
+   "backend": "stacked_plan_lines",
+   "url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/floor-plans",
+   "params": {
+    "price_before": true
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "now marketed as 505 West (Harbor Group)"
+  },
+  {
+   "objectID": "university-pointe",
+   "property_name": "University Pointe",
+   "address": "919 E Lemon St, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_2a54f5da",
+   "backend": "plan_gallery",
+   "url": "https://www.universitypointe.com/university-pointe-floorplans",
+   "params": {
+    "img_regex": "\\b3d\\b",
+    "name_from": "beds",
+    "facts_from": [
+     "file"
+    ],
+    "dedupe": "image"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "University Pointe (8 small buildings, one leasing office): site prints plans and specials but no rents; applications via Rent Manager login (checked 2026-12-14)",
+   "lock_note": "Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "objectID": "university-square",
+   "property_name": "University Square",
+   "address": "919 E Lemon StTempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_75755e78",
+   "backend": "plan_gallery",
+   "url": "https://www.universitypointe.com/university-square-floorplans",
+   "params": {
+    "img_regex": "\\b3d\\b",
+    "name_from": "beds",
+    "facts_from": [
+     "file"
+    ],
+    "dedupe": "image"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "University Pointe (8 small buildings, one leasing office): site prints plans and specials but no rents; applications via Rent Manager login (checked 2026-12-14)",
+   "lock_note": "Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "objectID": "lemon-grove",
+   "property_name": "Lemon Grove",
+   "address": "1236 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_6f099e38",
+   "backend": "plan_gallery",
+   "url": "https://www.universitypointe.com/lemon-grove-floorplans",
+   "params": {
+    "img_regex": "\\b3d\\b",
+    "name_from": "beds",
+    "facts_from": [
+     "file"
+    ],
+    "dedupe": "image"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "University Pointe (8 small buildings, one leasing office): site prints plans and specials but no rents; applications via Rent Manager login (checked 2026-12-14)",
+   "lock_note": "Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "objectID": "university-gardens",
+   "property_name": "University Gardens",
+   "address": "1019 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_7f4b5d8a",
+   "backend": "plan_gallery",
+   "url": "https://www.universitypointe.com/university-gardens-floorplans",
+   "params": {
+    "img_regex": "\\b3d\\b",
+    "name_from": "beds",
+    "facts_from": [
+     "file"
+    ],
+    "dedupe": "image"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "University Pointe (8 small buildings, one leasing office): site prints plans and specials but no rents; applications via Rent Manager login (checked 2026-12-14)",
+   "lock_note": "Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "objectID": "cortez-palms",
+   "property_name": "Cortez Palms",
+   "address": "1031 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_52bd1e25",
+   "backend": "plan_gallery",
+   "url": "https://www.universitypointe.com/cortez-palms-floorplans",
+   "params": {
+    "img_regex": "\\b3d\\b",
+    "exclude_regex": "^UP Studio",
+    "name_from": "beds",
+    "facts_from": [
+     "file"
+    ],
+    "dedupe": "image"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "University Pointe (8 small buildings, one leasing office): site prints plans and specials but no rents; applications via Rent Manager login (checked 2026-12-14)",
+   "lock_note": "Same University Pointe family template. The page's Two Bedroom section shows University Pointe's own studio render ('UP Studio 3d HD', alt names University Pointe): excluded at the 2026-12-14 eye check; the Cortez 2x1 render sits under the Studio heading but its file name and drawing are 2 bed / 1 bath."
+  },
+  {
+   "objectID": "george-ann",
+   "property_name": "George Ann",
+   "address": "1122 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_436fa47a",
+   "backend": "plan_gallery",
+   "url": "https://www.universitypointe.com/george-ann-floorplans",
+   "params": {
+    "img_regex": "\\b3d\\b",
+    "name_from": "beds",
+    "facts_from": [
+     "file"
+    ],
+    "dedupe": "image"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "University Pointe (8 small buildings, one leasing office): site prints plans and specials but no rents; applications via Rent Manager login (checked 2026-12-14)",
+   "lock_note": "Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "objectID": "suite-16",
+   "property_name": "Suite 16",
+   "address": "1402 S Terrace Rd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_bf130eaa",
+   "backend": "no_public_pricing",
+   "url": "https://www.universitypointe.com/suite-16",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": null,
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "University Pointe (8 small buildings, one leasing office): site prints plans and specials but no rents; applications via Rent Manager login (checked 2026-12-14)"
+  },
+  {
+   "objectID": "riviera-palms",
+   "property_name": "Riviera Palms",
+   "address": "914 E Lemon St, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_f6e9647f",
+   "backend": "plan_gallery",
+   "url": "https://www.universitypointe.com/riviera-palms-floorplans",
+   "params": {
+    "img_regex": "\\b3d\\b",
+    "name_from": "beds",
+    "facts_from": [
+     "file"
+    ],
+    "dedupe": "image"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "University Pointe (8 small buildings, one leasing office): site prints plans and specials but no rents; applications via Rent Manager login (checked 2026-12-14)",
+   "lock_note": "Squarespace family site: 3D floor plans per bed type, beds/baths in the file name (UP 1x1 3d HD.jpg, '2 bed 2 bath 3d floorplan'). No prices; apply via Rent Manager account portal."
+  },
+  {
+   "objectID": "the-place-on-jentilly-townhome-apartments",
+   "property_name": "The Place On Jentilly Townhome Apartments",
+   "address": "1717 S Jentilly Ln, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_54f8ae14",
+   "backend": "jsonld_offers",
+   "url": "https://www.theplaceonjentilly.com/floorplans/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "JSON-LD offers on the live floor-plans page"
+  },
+  {
+   "objectID": "lofts-on-8th",
+   "property_name": "Lofts on 8th",
+   "address": "957 S Gary Drive, Tempe, AZ 85281",
+   "building_type": "apartment",
+   "source_id": "src_640d74e7",
+   "backend": "entrata_pp",
+   "url": "https://prospect.loftson8th.com/tempe/lofts-on-8th/student/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "dom",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "own site blocked headless; Entrata portal answers (per bed)"
+  },
+  {
+   "objectID": "farmer-avenue-lofts",
+   "property_name": "Farmer Avenue Lofts",
+   "address": "352-398 S Farmer Ave, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_9f72a224",
+   "backend": "no_public_pricing",
+   "url": "https://the-farmeravelofts.com/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": null,
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "12 townhomes; site lists details and contact only (checked 2026-12-14)"
+  },
+  {
+   "objectID": "regatta-pointe",
+   "property_name": "Regatta Pointe",
+   "address": "420 W 1st St, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_34b880f1",
+   "backend": "plan_gallery",
+   "url": "https://regattapointecondos.com/floorplans/",
+   "params": {
+    "render": true,
+    "url_regex": "apts247\\.info/.*/floorplans/",
+    "name_from": "text_before",
+    "text_lines": 14,
+    "price_label": "Call For Details"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "note": "Picerne apts247 page: Rent Call For Details on every plan (checked 2026-12-14)",
+   "lock_note": "apts247 fancyFloorplans (script-drawn, render): plan name before the image, Beds/Baths/SQFT header row then values; Rent says 'Call For Details'."
+  },
+  {
+   "objectID": "culdesac-tempe-apartments-retail",
+   "property_name": "Culdesac Tempe Apartments & Retail",
+   "address": "2025 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_2ceae406",
+   "backend": "entrata_unit_cards",
+   "url": "https://prospectportal.culdesac.com/tempe/culdesac-tempe/conventional/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "unit-selection page embeds this Entrata portal (found in Chrome network panel); entrata_pp reads names only"
+  },
+  {
+   "objectID": "la-paloma-apartments",
+   "property_name": "La Paloma Apartments",
+   "address": "1975 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_14666850",
+   "backend": "entrata_unit_cards",
+   "url": "https://prospectportal.lapalomatempe.com/tempe/la-paloma-apartments/conventional/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "now run by Culdesac (culdesac.com/tempe/la-paloma); portal iframe found in Chrome"
+  },
+  {
+   "objectID": "riverside",
+   "property_name": "Riverside",
+   "address": "625 W 1st St, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_9878f9c6",
+   "backend": "text_plan_live",
+   "url": "https://www.riversideluxuryliving.com/apartments/az/tempe/floor-plans",
+   "params": {
+    "render": true,
+    "studio_lines": true
+   },
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "G5 widget; rendered page; studio_lines reads the Studio card"
+  },
+  {
+   "objectID": "the-commons-on-lemon",
+   "property_name": "The Commons On Lemon",
+   "address": "1215 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_283c1eb8",
+   "backend": "weichert_listings",
+   "url": "https://www.weichert.com/AZ/Maricopa/Tempe/Commons_On_Lemon/for-rent/",
+   "params": {
+    "address_match": [
+     "1215 E Lemon"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "local_realtor_listing",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: Weichert (Courtney Valleywide) Commons On Lemon for-rent page; one row per MLS unit at 1215 E Lemon (listed_unit). commonsonlemon.com is dead. None listed -> '(no active listings)' row. Previous pin: no_public_pricing http://www.commonsonlemon.com/"
+  },
+  {
+   "objectID": "the-vale-condos",
+   "property_name": "The Vale Condos",
+   "address": "1111 W University Dr #1016, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_2f69f5b5",
+   "backend": "combined_listings",
+   "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "params": {
+    "sources": [
+     {
+      "backend": "sierra_idx_feed",
+      "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+      "params": {
+       "address_match": [
+        "1111 W University Dr"
+       ],
+       "max_rent": 4000
+      }
+     },
+     {
+      "backend": "propertyware_listings",
+      "url": "https://www.nexuspropertymanagement.com/arizona/tempe/vacancies",
+      "params": {
+       "address_match": [
+        "1111 W University Dr"
+       ]
+      }
+     }
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "local_realtor",
+   "locked": true,
+   "locked_from": "arizona_state_realtor_pass_verified_2026-12-14",
+   "note": "Realtor pass 2026-12-14: owner-rented condos at 1111 W University Dr: Kenneth James Realty Tempe condos-for-rent feed (rent cards) + Nexus Property Management Tempe vacancies (Propertyware widget JSON; Unit 3014 $2,910 3/2.5), deduped by unit. max_rent 4000 drops #2008 '$5,500 / month' (MLS 7080185): a furnished short-stay rental, 'not available for 12 month lease', seasonal Jan-Apr $5,500 / May-Sep $2,600 / Oct-Dec $3,200 - not a sale price or typo. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row. Previous pin: no_public_pricing valecondos.com"
+  },
+  {
+   "objectID": "525-town-lake",
+   "property_name": "525 Town Lake",
+   "address": "525 W Lakeside Dr, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_fcb076fb",
+   "backend": "text_rows",
+   "url": "https://www.525townlake.com/lease/",
+   "params": {
+    "price_basis": "advertised_range",
+    "note": "broker lease page states one range for owner-rented 2-bed townhome lofts; not a specific unit",
+    "btype": "condo",
+    "patterns": [
+     {
+      "pattern": "Rentals can range from around \\$(?P<price>[\\d,]+) per month to \\$(?P<price_hi>[\\d,]+) per month",
+      "name": "2 bed / 2.5 bath townhome loft (rent range)",
+      "beds": "2",
+      "baths": "2.5"
+     }
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "local_broker_site",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: Downtown Tempe Lofts broker lease page: 'Rentals can range from around $1,800 per month to $2,500 per month' (2BR/2.5BA townhome lofts). One advertised-range row, not a unit. Previous pin: no_public_pricing https://www.525townlake.com/lease/"
+  },
+  {
+   "objectID": "papago-park-village",
+   "property_name": "Papago Park Village",
+   "address": "925 N College Ave, Tempe, AZ 85288, USA",
+   "building_type": "condo",
+   "source_id": "src_60dfd1f8",
+   "backend": "no_public_pricing",
+   "url": "http://papagoparkvillagetempe.com/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": null,
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "condo; owners set rents (site says roughly 1,000-1,500 by size); no listing (checked 2026-12-14)"
+  },
+  {
+   "objectID": "tempe-palms-apartments",
+   "property_name": "Tempe Palms Apartments",
+   "address": "1026 E Spence Ave, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_7578400b",
+   "backend": "text_rows",
+   "url": "https://www.tempepalmsaz.com/items",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "\\b(?P<name>(?:One|Two|Three) Bedroom|Studio) (?P<price>\\d{3,5}) (?:\\[)?Read More",
+      "label": "{name}"
+     }
+    ],
+    "note": "per unit; the site states ALL utilities included",
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_third_pass_verified_2026-12-14",
+   "note": "Third pass 2026-12-14: own Wix site (self-managed, Tempe Palms LLC) Properties page /items: One Bedroom 1300, Two Bedroom 1650 (printed without $). Per unit, all utilities included (home page: 'one and two bedroom apartments with ALL utilities included'). No plan images (the item images are photos). (Replaces the no_public_pricing pin on http://tempepalmsaz.com/: 'small site: call for info, no rents (checked 2026-12-14)'.)",
+   "detected_at": "2026-12-14",
+   "detected_rows": 2,
+   "detected_priced": 2
+  },
+  {
+   "objectID": "willowbrook-apartments",
+   "property_name": "Willowbrook Apartments",
+   "address": "905 S Dorsey Ln, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_adf20cd9",
+   "backend": "no_public_pricing",
+   "url": "http://www.willowbrookapartmentstempe.com/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": null,
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "small site: layouts and photos, no rents (checked 2026-12-14)"
+  },
+  {
+   "objectID": "roosevelt-park-apartments",
+   "property_name": "Roosevelt Park Apartments",
+   "address": "210 S Roosevelt St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_ce566699",
+   "backend": "mri_prospectconnect",
+   "url": "https://clerelpm.mriprospectconnect.com/Search/Index/210",
+   "params": {
+    "sqft_by_beds": {
+     "1": 487,
+     "2": 860
+    }
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "arizona_state_third_pass_verified_2026-12-14",
+   "note": "Third pass 2026-12-14: Clerel Property Management MRI ProspectConnect search (community 210, 210 S Roosevelt St = roster address). The search result shows 4 unit types (1BR/1BA 1st + 2nd floor, 2BR/2BA 1st + 2nd floor) with monthly rent ranges and plan images; all 'Join Waitlist' today (no unit open), so the rents are offers for a waitlist move-in. The third-pass note said no rent: the rent only appears after the search POST. Sqft (1BR 487, 2BR 860) is printed only in the plan images, read by eye 2026-12-14 (params.sqft_by_beds). (Replaces the no_public_pricing pin on https://clerelpropertymanagement.com/communities-/roosevelt-park/: 'manager page, no rents (checked 2026-12-14)'.)",
+   "detected_at": "2026-12-14",
+   "detected_rows": 4,
+   "detected_priced": 4
+  },
+  {
+   "objectID": "del-toro-apartments",
+   "property_name": "Del Toro Apartments",
+   "address": "909 S Priest Dr, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_f0473ddb",
+   "backend": "text_rows",
+   "url": "https://www.goldenresourcesgroup.com/id1.html",
+   "params": {
+    "section": [
+     "Del Toro Apts",
+     "Malibu Apartments"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d) bedrooms?/(?P<baths>\\d(?:\\.\\d)?) bath Large (?P<sqft>\\d{3,4}) sq\\. ?ft",
+      "label": "{beds} Bed / {baths} Bath ({sqft} sq ft)"
+     }
+    ],
+    "note": "layout from the manager's Tempe page; no rent published; residents pay electricity and gas",
+    "unpriced_label": "Call for pricing",
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "arizona_state_third_pass_verified_2026-12-14",
+   "note": "Third pass 2026-12-14: Golden Resources Group (Las Vegas) Tempe rentals page lists Del Toro Apts, 909 S Priest Dr: one layout, 2 bedrooms / 1 bath, 800 sq ft, no rent ('Sorry, no vacancies in Tempe'). No plan image. Layout-only row, 'Call for pricing'. (Replaces the no_public_pricing pin on http://www.goldenresourcesgroup.com/id15.html: 'manager page, no rents (checked 2026-12-14)'.)",
+   "detected_at": "2026-12-14",
+   "detected_rows": 1,
+   "detected_priced": 0
+  },
+  {
+   "objectID": "freight-tempe",
+   "property_name": "FREIGHT Tempe",
+   "address": "1436 S Terrace Rd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_4c857752",
+   "backend": "no_public_pricing",
+   "url": "http://www.liveinfreight.com/",
+   "params": {},
+   "detected_rows": null,
+   "detected_priced": null,
+   "detected_at": "2026-12-14",
+   "extractor_type": null,
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "site says now leasing, call for info; no rents (checked 2026-12-14)"
+  },
+  {
+   "objectID": "parkview-on-5th",
+   "property_name": "Parkview on 5th",
+   "address": "704-724 W 5th St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "backend": "plan_gallery",
+   "url": "https://www.acoraam.com/parkview-on-5th",
+   "params": {
+    "img_regex": "\\bBW-[0-9a-f]{8}"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "source_id": "src_7cd36ba4",
+   "locked": true,
+   "locked_from": "arizona_state_layout_only_verified_2026-12-14",
+   "lock_note": "Acora Asset Management Duda page (own domain parkviewon5th.com dead): 4 black-and-white plans with '1 Bed | 1 Bath | 475 Sq. Ft.'; Available Units list empty, no prices."
+  },
+  {
+   "objectID": "echo-tempe",
+   "property_name": "Echo Tempe",
+   "address": "1014 S Farmer Ave, Tempe, AZ 85281,",
+   "building_type": "apartment",
+   "source_id": "src_6156af9c",
+   "backend": "text_rows",
+   "url": "https://www.zendoor.com/our-properties/echo-tempe",
+   "params": {
+    "price_basis": "advertised_range",
+    "note": "Zendoor manager page states one rent range for the property, not a specific unit",
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d)BR BEDROOm (?P<baths>\\d(?:\\.\\d)?)BA BATHROOM (?P<sqft>[\\d,]+) - [\\d,]+ SQUARE FEET.*?Rent Range \\$ ?(?P<price>[\\d,]+) - \\$ ?(?P<price_hi>[\\d,]+)",
+      "label": "{beds} bed / {baths} bath (rent range)"
+     }
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: Zendoor (manager) property page prints 'Rent Range $1395 - $1650' and 2BR/1BA 726 sf; one advertised-range row, not a unit. Its availability widget showed 0 units."
+  },
+  {
+   "objectID": "tempe-terrace-apartments",
+   "property_name": "Tempe Terrace Apartments",
+   "address": "1130 E Orange St., Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_1c8eb98f",
+   "backend": "text_rows",
+   "url": "https://tempeterrace.com/",
+   "params": {
+    "note": "plan price per unit as printed in the site's table; utilities $200 per month extra",
+    "patterns": [
+     {
+      "pattern": "RE TAX \\(W\\. 421-A\\) (?P<beds>\\d) (?P<baths>\\d(?:\\.\\d)?) [\\d, or]+? (?P<sqft>\\d{3,4}) \\d{2,3} \\$(?P<price>[\\d,]+)",
+      "label": "{beds} bed / {baths} bath ({sqft} sq ft)"
+     }
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: home-page table (BEDROOM / BATH / FLR / SF / monthly payments): 2/2 928 sf $1299, 1/1 660 sf $999; per unit; utilities $200/mo extra."
+  },
+  {
+   "objectID": "moda-tempe",
+   "property_name": "Moda Tempe",
+   "address": "534 E Huntington Dr, Tempe, AZ 85282,",
+   "building_type": "apartment",
+   "source_id": "src_b316d2c0",
+   "backend": "text_rows",
+   "url": "https://www.zendoor.com/our-properties/moda-tempe",
+   "params": {
+    "price_basis": "advertised_range",
+    "note": "Zendoor manager page states one rent range for the 1 and 2 bedroom units together (650-900 sq ft), not a specific unit",
+    "patterns": [
+     {
+      "pattern": "(?P<blo>\\d) - (?P<bhi>\\d) BEDROOm (?P<baths>\\d) - \\d BATHROOM (?P<sqft>[\\d,]+) - [\\d,]+ SQUARE FEET.*?Rent Range \\$ ?(?P<price>[\\d,]+) - \\$ ?(?P<price_hi>[\\d,]+)",
+      "label": "{blo}-{bhi} bed / {baths} bath (rent range)"
+     }
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: Zendoor property page 'Rent Range $1445 - $1845' for 1-2BR, 650-900 sf (20 units); one advertised-range row covering both bed types."
+  },
+  {
+   "objectID": "the-modern-near-asu",
+   "property_name": "The Modern Near ASU",
+   "address": "1206 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_dc63381b",
+   "backend": "text_rows",
+   "url": "https://www.zendoor.com/our-properties/the%20modern",
+   "params": {
+    "price_basis": "advertised_range",
+    "note": "Zendoor manager page states one rent range for the property (810-860 sq ft), not a specific unit",
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d)BR BEDROOm (?P<baths>\\d(?:\\.\\d)?)BA BATHROOM (?P<sqft>[\\d,]+) - [\\d,]+ SQUARE FEET.*?Rent Range \\$ ?(?P<price>[\\d,]+) - \\$ ?(?P<price_hi>[\\d,]+)",
+      "label": "{beds} bed / {baths} bath (rent range)"
+     }
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: Zendoor property page 'Rent Range $1225 - $1625', 2BR/1BA 810-860 sf; own site themoderntempe.com shows no open homes. One advertised-range row."
+  },
+  {
+   "objectID": "north-shore",
+   "property_name": "North Shore",
+   "address": "945 E Playa Del Norte Dr, Tempe, AZ 85288, USA",
+   "building_type": "condo",
+   "source_id": "src_cc36c549",
+   "backend": "sierra_idx_listings",
+   "url": "https://www.kennethjamesrealty.com/northshore-condos-for-rent/",
+   "params": {
+    "address_match": [
+     "945 E Playa Del Norte"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "local_realtor_listing",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: Kenneth James Realty Northshore condos for-rent saved search; one row per MLS unit at 945 E Playa Del Norte (listed_unit); 'Sold on' cards skipped. None listed -> '(no active listings)' row."
+  },
+  {
+   "objectID": "apache-lofts",
+   "property_name": "Apache lofts",
+   "address": "1617 E Apache Blvd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_37561730",
+   "backend": "appfolio_smart",
+   "url": "https://acora.appfolio.com/listings",
+   "params": {
+    "portal": "https://acora.appfolio.com",
+    "street": [
+     1617,
+     "apache"
+    ]
+   },
+   "detected_rows": 10,
+   "detected_priced": 10,
+   "detected_at": "2026-12-14",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "locked": true,
+   "locked_from": "arizona_state_second_pass_verified_2026-12-14",
+   "note": "Second pass 2026-12-14: Acora Asset Management (acoraam.com/apache-lofts) AppFolio portal acora.appfolio.com; markers on 1617 E Apache Blvd (street match). Per-unit rents."
+  },
+  {
+   "objectID": "tempe-horizons",
+   "property_name": "Tempe Horizons",
+   "address": "1117 E 8th St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_6e70177a",
+   "backend": "appfolio_units",
+   "url": "https://gerson.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1117 E 8th St"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "arizona_state_realtor_pass_verified_2026-12-14",
+   "note": "Realtor pass 2026-12-14: Gerson Realty & Management (Tempe) AppFolio public listings, units at 1117 E 8th St (exact roster address). Kenneth James IDX mirrors the same Gerson units, so it is not added. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 3,
+   "detected_priced": 3
+  },
+  {
+   "objectID": "hermosa-place-condominiums",
+   "property_name": "Hermosa Place Condominiums",
+   "address": "510 W University Dr, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_7e6d0e0c",
+   "backend": "combined_listings",
+   "url": "https://gerson.appfolio.com/listings",
+   "params": {
+    "sources": [
+     {
+      "backend": "appfolio_units",
+      "url": "https://gerson.appfolio.com/listings",
+      "params": {
+       "address_match": [
+        "510 W University Dr"
+       ]
+      }
+     },
+     {
+      "backend": "sierra_idx_feed",
+      "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+      "params": {
+       "address_match": [
+        "510 W University Dr"
+       ]
+      }
+     }
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "arizona_state_realtor_pass_verified_2026-12-14",
+   "note": "Realtor pass 2026-12-14: owner-rented condos at 510 W University Dr (exact roster address) from two sources, deduped by unit: Gerson AppFolio listings + Kenneth James Realty Tempe condos-for-rent feed (rent cards only). One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 2,
+   "detected_priced": 2
+  },
+  {
+   "objectID": "greenhouse-apartments",
+   "property_name": "Greenhouse Apartments",
+   "address": "950 S Terrace Rd, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_be66a85c",
+   "backend": "sierra_idx_feed",
+   "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "params": {
+    "address_match": [
+     "950 S Terrace Rd"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "local_realtor",
+   "locked": true,
+   "locked_from": "arizona_state_realtor_pass_verified_2026-12-14",
+   "note": "Realtor pass 2026-12-14: Kenneth James Realty Tempe condos-for-rent feed (Sierra IDX, ~17 pages, sale + rent cards; one shared scan per run), rent cards at 950 S Terrace Rd (exact roster address); unit-owner rentals. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 3,
+   "detected_priced": 3
+  },
+  {
+   "objectID": "worthington-place",
+   "property_name": "Worthington Place",
+   "address": "616 S Hardy Dr, Tempe, AZ 85281, USA",
+   "building_type": "condo",
+   "source_id": "src_4d2de8b5",
+   "backend": "sierra_idx_feed",
+   "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "params": {
+    "address_match": [
+     "616 S Hardy Dr"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "local_realtor",
+   "locked": true,
+   "locked_from": "arizona_state_realtor_pass_verified_2026-12-14",
+   "note": "Realtor pass 2026-12-14: Kenneth James Realty Tempe condos-for-rent feed, rent cards at 616 S Hardy Dr (exact roster address); the feed also has Worthington units for sale, which are skipped (only '$X / month' cards). One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 2,
+   "detected_priced": 2
+  },
+  {
+   "objectID": "rialto-apartments",
+   "property_name": "Rialto Apartments",
+   "address": "1125 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "source_id": "src_ad2a62c9",
+   "backend": "sierra_idx_feed",
+   "url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
+   "params": {
+    "address_match": [
+     "1125 E Broadway Rd"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "local_realtor",
+   "locked": true,
+   "locked_from": "arizona_state_realtor_pass_verified_2026-12-14",
+   "note": "Realtor pass 2026-12-14: Kenneth James Realty Tempe condos-for-rent feed, rent cards at 1125 E Broadway Rd (exact roster address; the card names no building, matched by address only). One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 1,
+   "detected_priced": 1
+  },
+  {
+   "objectID": "tides-at-south",
+   "property_name": "Tides at South",
+   "address": "4130 S Mill Ave, Tempe, AZ 85282, USA",
+   "building_type": "condo",
+   "source_id": "src_c1779866",
+   "backend": "text_rows",
+   "url": "https://www.sonotempe.com/floorplans",
+   "params": {
+    "fetch": "auto",
+    "need": "Sq. Ft.",
+    "price_basis": "advertised_range",
+    "note": "Sono Tempe (formerly Tides at South) own site, RentCafe floor-plan widget; range over units and move-in dates",
+    "patterns": [
+     {
+      "pattern": "(?P<name>[A-Z][A-Za-z]+) (?:\\d+ Available|Contact for Availability) Bed: (?P<beds>Studio|\\d+)(?: Beds?)? \\| Bath: (?P<baths>\\d+(?:\\.\\d)?) Baths? \\| Sq\\. Ft\\.: (?P<sqft>[\\d,]+) Sq\\. Ft\\. (?:\\d+ Available|Contact for Availability) Rent: \\$(?P<price>[\\d,]+) to -?\\$(?P<price_hi>[\\d,]+)"
+     }
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "property_site",
+   "locked": true,
+   "locked_from": "arizona_state_realtor_pass_verified_2026-12-14",
+   "note": "Realtor pass 2026-12-14: Tides at South is now Sono Tempe (sonotempe.com, G5/RentCafe site, Cushman & Wakefield), 4130 South Mill Avenue = roster address. One advertised_range row per plan ('Rent: $985 to -$1,604'). RentCafe 403s plain HTTP after a few requests: fetch auto falls back to the shared browser.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 6,
+   "detected_priced": 6
+  },
+  {
+   "objectID": "hayden-crossing-apartments",
+   "property_name": "Hayden Crossing Apartments",
+   "address": "1921 E Hayden Ln, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_d3bdcfed",
+   "backend": "propertyware_listings",
+   "url": "https://www.nexuspropertymanagement.com/arizona/tempe/vacancies",
+   "params": {
+    "address_match": [
+     "1921 E Hayden Ln",
+     "1923 E Hayden Ln",
+     "1925 E Hayden Ln"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "arizona_state_realtor_pass_verified_2026-12-14",
+   "note": "Realtor pass 2026-12-14: Nexus Property Management Tempe office vacancies (Propertyware widget JSON). Units listed at 1923 / 1925 E Hayden Ln; roster address 1921 E Hayden Ln (unchanged); treated as one complex, identity approved by Elijah 2026-12-14. Nexus markets two of them as 'Hayden Terrace 1925 - <unit>'. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row.",
+   "detected_at": "2026-12-14",
+   "detected_rows": 4,
+   "detected_priced": 4
+  },
+  {
+   "objectID": "the-ivy-apartments",
+   "property_name": "The Ivy Apartments",
+   "address": "1116 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "source_id": "src_39e3cd7e",
+   "backend": "appfolio_units",
+   "url": "https://sundial.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1116 E Lemon St"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "arizona_state_third_pass_verified_2026-12-14",
+   "note": "Third pass 2026-12-14: Sundial Real Estate AppFolio public listings, units at 1116 E Lemon St (exact roster address; card titles name The Ivy). One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row. Card title kept as concession when it names one ('4 Weeks Free Rent').",
+   "detected_at": "2026-12-14",
+   "detected_rows": 2,
+   "detected_priced": 2
+  },
+  {
+   "backend": "appfolio_units",
+   "url": "https://sundial.appfolio.com/listings",
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "params": {
+    "address_match": [
+     "910 E Lemon St"
+    ]
+   },
+   "source_id": "src_34e1f24f",
+   "locked": true,
+   "note": "PENDING Elijah: Sundial Real Estate AppFolio brands 910 E Lemon St as 'The Brentwood Apartments'; roster name Sakara Villas at Tempe, same address (exact match). Verified live 2026-12-14: 5 units, 2BR/2BA 977-992 sf, $1,445-$1,545, 'ALL UTILITIES INCLUDED', first month free.",
+   "objectID": "sakara-villas-at-tempe",
+   "locked_from": "arizona_state_third_pass_approved_by_Elijah_2026-12-15",
+   "property_name": "Sakara Villas at Tempe",
+   "address": "910 E Lemon St, Tempe, AZ 85281, USA",
+   "building_type": "apartment",
+   "detected_at": "2026-12-14"
+  },
+  {
+   "backend": "text_rows",
+   "url": "https://apply.tenantcloud.com/find?Bounds=-111.94211125373707,33.40457159052724,-111.93266987800482,33.40909449245687",
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "params": {
+    "fetch": "render",
+    "price_basis": "listed_unit",
+    "patterns": [
+     {
+      "pattern": "(?P<name>Broadway Residences, Unit \\S+) (?P<addr>\\d+ E Broadway Rd), Tempe[^$]{0,60}? (?P<beds>\\d) bed (?P<baths>\\d(?:\\.\\d)?) bath (?P<sqft>[\\d,]+) sqft \\$(?P<price>[\\d,]+) /mo",
+      "label": "{addr} - {name}"
+     }
+    ],
+    "note": "AZ Leasing Co TenantCloud listing; listed unit (price for this unit only)",
+    "empty_label": "AZ Leasing Co TenantCloud page loaded; no unit listed today"
+   },
+   "source_id": "src_03232512",
+   "locked": true,
+   "note": "PENDING Elijah: AZ Leasing Co (owner Broadway 121 LLC, own site broadway121.com) TenantCloud listing 'Broadway Residences, Unit 1BD' at 123 E Broadway Rd; roster address 121 E Broadway Rd (Decco 121, now Broadway 121). Rendered page (TenantCloud is a JS app). Verified live 2026-12-14: 1 unit, 1BR/1BA 650 sf $1,200. The search URL is a map-bounds query; a listing outside the box would be missed.",
+   "objectID": "decco-121",
+   "locked_from": "arizona_state_third_pass_approved_by_Elijah_2026-12-15",
+   "property_name": "Decco 121",
+   "address": "121 E Broadway Rd, Tempe, AZ 85282, USA",
+   "building_type": "apartment",
+   "detected_at": "2026-12-14"
+  }
+ ]
+}

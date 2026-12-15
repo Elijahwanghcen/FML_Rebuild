@@ -1,0 +1,214 @@
+{
+ "name": "The Ohio State University",
+ "short": [
+  "OSU",
+  "Ohio State"
+ ],
+ "city": "Columbus",
+ "neighbor_cities": [
+  "Grandview Heights",
+  "Upper Arlington",
+  "Bexley",
+  "Worthington",
+  "Marble Cliff"
+ ],
+ "state": "OH",
+ "center": [
+  40.0005,
+  -83.0125
+ ],
+ "core_radius_m": 1800,
+ "max_radius_m": 20000,
+ "pm_radius_m": 4000,
+ "neighborhoods": [
+  {
+   "name": "University District",
+   "center": [
+    40.0,
+    -83.005
+   ],
+   "radius_m": 1100
+  },
+  {
+   "name": "Old North Columbus",
+   "center": [
+    40.014,
+    -83.008
+   ],
+   "radius_m": 1000
+  },
+  {
+   "name": "Weinland Park",
+   "center": [
+    39.987,
+    -82.999
+   ],
+   "radius_m": 700
+  },
+  {
+   "name": "Short North",
+   "center": [
+    39.979,
+    -83.005
+   ],
+   "radius_m": 900
+  },
+  {
+   "name": "Victorian Village",
+   "center": [
+    39.984,
+    -83.017
+   ],
+   "radius_m": 800
+  },
+  {
+   "name": "Italian Village",
+   "center": [
+    39.98,
+    -82.995
+   ],
+   "radius_m": 600
+  },
+  {
+   "name": "Harrison West",
+   "center": [
+    39.986,
+    -83.025
+   ],
+   "radius_m": 600
+  },
+  {
+   "name": "Lane Avenue West",
+   "center": [
+    40.006,
+    -83.033
+   ],
+   "radius_m": 1000
+  },
+  {
+   "name": "Olentangy River Road North",
+   "center": [
+    40.03,
+    -83.029
+   ],
+   "radius_m": 1100
+  },
+  {
+   "name": "Clintonville",
+   "center": [
+    40.03,
+    -83.012
+   ],
+   "radius_m": 1000
+  },
+  {
+   "name": "Grandview Heights",
+   "center": [
+    39.98,
+    -83.042
+   ],
+   "radius_m": 900
+  },
+  {
+   "name": "Chambers Road",
+   "center": [
+    39.9905,
+    -83.04
+   ],
+   "radius_m": 700
+  }
+ ],
+ "subreddits": [
+  "OSU",
+  "Columbus"
+ ],
+ "city_words": [
+  "columbus",
+  "ohio",
+  "osu",
+  "buckeye",
+  "buckeyes",
+  "cbus"
+ ],
+ "ocp_base": "https://offcampus.osu.edu/myoffcampus",
+ "ils_hosts": [
+  "offcampus.osu.edu"
+ ],
+ "extra_pm_sites": [
+  "https://www.northsteppe.com/",
+  "https://northsteppe.appfolio.com/listings",
+  "https://oxrealty.appfolio.com/listings",
+  "https://krgre.com/campus-rentals/",
+  "https://www.osulive.com/",
+  "https://osulive.appfolio.com/listings",
+  "https://www.buckeyerealestate.com/",
+  "https://www.hometeamproperties.net/",
+  "https://pellaco.com/",
+  "https://www.peakpropertygroup.com/",
+  "https://peakpropertygroup.appfolio.com/listings",
+  "https://osuproperties.com/",
+  "https://osuproperties.appfolio.com/listings",
+  "https://inntownhomes.com/",
+  "https://inntownhomesapts.appfolio.com/listings",
+  "https://gasproperties.com/",
+  "https://landisproperties.com/",
+  "https://statehousecolumbus.com/",
+  "https://lykenscompanies.com/",
+  "https://cooper-properties.com/",
+  "https://cooperproperties.appfolio.com/listings",
+  "https://www.7rent.com/osucampus"
+ ],
+ "walk_target": {
+  "kind": "polygon",
+  "note": "Ohio State main campus (Columbus), east of the Olentangy River: N High St (E), W Lane Ave (N), Tuttle Park Pl + Woody Hayes Dr (NW notch: leaves out the St. John Arena / French Field House athletics block), Cannon Dr along the river (W), W 10th Ave (S). Chosen from the university's own map (maps.osu.edu) and OSM building density 2026-12-14: classroom buildings, the Oval, south-campus halls and the Wexner Medical Center form one dense block from 10th Ave to Lane Ave; the medical center sits inside that block (10th-12th Ave west of Neil), so it is not a fringe and 10th Ave is the south edge (using 12th would move the SW edge only ~120-230 m). West Campus across the river and SR-315 (ag land, Schottenstein, research), Waterman farm and Don Scott airport are not campus. Corners are OSM intersection nodes; every road stays within 77 m of its straight edge.",
+  "points": [
+   [
+    39.994076,
+    -83.006877
+   ],
+   [
+    40.006059,
+    -83.009235
+   ],
+   [
+    40.006326,
+    -83.016838
+   ],
+   [
+    40.004109,
+    -83.017425
+   ],
+   [
+    40.004203,
+    -83.021267
+   ],
+   [
+    39.994053,
+    -83.021848
+   ]
+  ],
+  "edge_names": [
+   "north_high_street",
+   "west_lane_avenue",
+   "tuttle_park_place",
+   "woody_hayes_drive",
+   "cannon_drive",
+   "west_10th_avenue"
+  ]
+ },
+ "extra_pm_sites_note": "Local University District PMs, from the OSU Off-Campus Housing Network owner list (offcampus.osu.edu/myoffcampus, 98 owners; Hometeam 176, Buckeye RE 149, Pella 115, KRG 73, Peak 67, OSU Properties 42 listed properties), the 2024 USG Renter's Guide (Northsteppe, Inn-Town, OSU Properties, Edwards) and Places real_estate_agency results near campus. Mostly houses/doubles: buildings only.",
+ "neighborhoods_sources": {
+  "University District": "offcampus.osu.edu Columbus Neighborhoods page; OSU directory sectors (Uni. District NE/NW/SE/SW/Central, 893 of 917 listings)",
+  "Old North Columbus": "OSU directory sector Uni. District Northeast/Northwest north of Lane; maps.osu.edu label 'Old North Columbus'; Wikipedia University District article",
+  "Weinland Park": "maps.osu.edu label; OSU directory owner 'Weinland Park - A Thrive Community'; Places density cell 39.99,-83.00",
+  "Short North": "offcampus.osu.edu Columbus Neighborhoods page",
+  "Victorian Village": "offcampus.osu.edu Columbus Neighborhoods page; OSU directory location 'Outside Uni. District: Victorian Village' (15 listings)",
+  "Italian Village": "offcampus.osu.edu Columbus Neighborhoods page; OSU directory location filter",
+  "Harrison West": "OSU directory owner Harrison Park Apartments; Places density 39.98,-83.02",
+  "Lane Avenue West": "Places density (Lane Ave / Kinnear / Kenny Rd across the river: Lane Lofts, Altitude, Stadium View, Lennox Flats all OSU directory or Places)",
+  "Olentangy River Road North": "Places density (University Village, The City, Riverview Dr cluster); OSU directory owner University Village Apartments",
+  "Clintonville": "offcampus.osu.edu Columbus Neighborhoods page; OSU directory location filter",
+  "Grandview Heights": "offcampus.osu.edu Columbus Neighborhoods page (Grandview); OSU directory location filter",
+  "Chambers Road": "OSU directory owners Langham, Steel House, The Griff (Chambers Rd / Steelwood Rd, outside every other area); added after the first merge"
+ }
+}

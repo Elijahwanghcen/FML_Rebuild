@@ -37,7 +37,10 @@ def to_text(h, base="", keep_links=True, limit=60000):
             t = re.sub(r"<[^>]+>", " ", m.group(2)).strip()
             if not href or href.group(1).startswith(("#", "javascript", "mailto", "tel")):
                 return t
-            return f"[{t}]({urljoin(base, href.group(1))})"
+            try:
+                return f"[{t}]({urljoin(base, href.group(1))})"
+            except ValueError:   # malformed href ("http://[name]/"): keep the text, drop the link
+                return t
         h = re.sub(r"(?is)<a\b([^>]*)>(.*?)</a>", a, h)
     h = re.sub(r'(?is)<img\b[^>]*alt=["\']([^"\']{4,})["\'][^>]*>', r" (img: \1) ", h)
     h = re.sub(r"(?i)<(br|/p|/div|/li|/h\d|/tr|/section)\b[^>]*>", "\n", h)
@@ -63,7 +66,10 @@ def links(h, base, hosts=None):
     out = []
     hosts = hosts or site_hosts(h, base)
     for m in re.finditer(r'(?is)<a\b[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', h or ""):
-        u = urljoin(base, m.group(1))
+        try:
+            u = urljoin(base, m.group(1))
+        except ValueError:      # malformed href: skip it
+            continue
         if urlparse(u).netloc.replace("www.", "") in hosts:
             out.append((u.split("#")[0], re.sub(r"<[^>]+>", " ", m.group(2)).strip()))
     return out

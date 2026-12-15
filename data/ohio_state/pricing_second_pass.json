@@ -1,0 +1,419 @@
+[
+ {
+  "slug": "wilson-place",
+  "name": "Wilson Place",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.wilsonplaceapartments.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices on home page; contact-driven",
+  "platform": "Schiff Properties (manager)",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Managed by Schiff Properties; 2 and 3 bed units. Manager site not yet checked for prices."
+ },
+ {
+  "slug": "the-view-on-pavey-square",
+  "name": "The View on Pavey Square",
+  "verdict": "site_found_no_prices",
+  "url": "https://theviewonpaveysquare.com/availability",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "availability page = lead form + blank Entrata iframe (entrata.theviewonpaveysquare.com/columbus/the-view-on-pavey-square/), renders empty with no text",
+  "platform": "Entrata (student)",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Address 10 W Northwood matches. Cloudflare turnstile form; no prices visible. Floorplans page has none."
+ },
+ {
+  "slug": "park-place-apartments-weinland-park",
+  "name": "Park Place Apartments - Weinland Park",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": false,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Config URL 7rent.com/90e8thave is a DIFFERENT building (90 E 8th Ave, 2bd/2ba townhomes, no prices). 354 E 11th Ave = Grant Commons (renovated flats/townhomes; Bing: apartments.com, Zillow, Zumper, ForRent, OSU offcampus directory). liveherehousing.com/osu/grantcommons (campus directory/marketplace, not a manager site) shows placeholder-looking $900 for all 2-3 bed. No manager own site found; rentcafe marketplace page exists for Grant Commons at 370 E 11th. Possible rename Park Place -> Grant Commons, unconfirmed."
+ },
+ {
+  "slug": "the-view-on-high",
+  "name": "The View on High",
+  "verdict": "site_found_no_prices",
+  "url": "https://theviewonhigh.com/availability",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "availability page = promo + Entrata iframe (entrata.theviewonhigh.com/columbus/the-view-on-high/), blank in headless read; home lists plans with sqft only (1BR 596 sqft ... 5BR)",
+  "platform": "Entrata student",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Same template as The View on Pavey Square. Residentportal at theviewonhigh.residentportal.com."
+ },
+ {
+  "slug": "blume-on-16th",
+  "name": "Blume On 16th",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.blumeon16th.com/floor-plans/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "plain page text cards say \"Call for Pricing\" per plan (4x3, 4x4 A...)",
+  "platform": "Entrata prospectportal (blumeon16th.prospectportal.com)",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Waitlist / last 4 spaces banner."
+ },
+ {
+  "slug": "statehouse-norwich",
+  "name": "Statehouse Norwich",
+  "verdict": "site_found_no_prices",
+  "url": "https://statehousecolumbus.com/properties/statehouse-norwich/norwich-floor-plans/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "floor plans page has no prices (Call for pricing per first pass)",
+  "platform": "Entrata (entrata.statehousecolumbus.com)",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Same site covers Norwich/Highline/Lane/Varsity/Highline on 9th."
+ },
+ {
+  "slug": "statehouse-highline",
+  "name": "Statehouse Highline",
+  "verdict": "site_found_no_prices",
+  "url": "https://statehousecolumbus.com/properties/statehouse-highline/highline-floor-plans/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices (call for pricing)",
+  "platform": "Entrata",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Shared statehousecolumbus.com site."
+ },
+ {
+  "slug": "stadium-view-apartments",
+  "name": "Stadium View Apartments",
+  "verdict": "found_priced_source",
+  "url": "https://www.thestadiumviewapartments.com/",
+  "source_type": "manager_site",
+  "identity_match": "name only; page address is 858 Kinnear Road, NOT 1821 Kenny Rd",
+  "how_shown": "plain page text on home page \"TERMS RENT $925 - $1125\" for 1 Bedroom / 2 Bedroom; AppFolio availability widgets",
+  "platform": "Duda site + AppFolio (thomasfortincollc.appfolio.com)",
+  "price_samples": [
+   {
+    "plan": "1-2 Bedroom",
+    "beds": "1-2",
+    "price": "$925-$1125"
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Thomas Fortin Co sister of Kenny Road. Our input address 1821 Kenny Rd is the Kenny Road Apartments address; Stadium View is really at 858 Kinnear Rd 43212. Fix address before wiring."
+ },
+ {
+  "slug": "the-point-on-lane",
+  "name": "The Point On Lane",
+  "verdict": "not_a_rental",
+  "url": "https://housing.osu.edu/hms/roomsearch/point-on-lane",
+  "source_type": "university",
+  "identity_match": true,
+  "how_shown": "thepointonlane.com redirects to OSU Housing room-search page; rate shows n/a",
+  "platform": "OSU HMS (housing.osu.edu/hms/rates/data XHR returns HTML error)",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Now an OSU residence hall (Point on Lane), not a private rental. Standard Housing Rates page says \"Unable to load housing rates\" (rates loaded by XHR housing.osu.edu/hms/rates/data). Could be revisited as university source."
+ },
+ {
+  "slug": "station-324-apartments",
+  "name": "Station 324 Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.station324.com/all-floor-plans",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices on site; contact us; resident portal only",
+  "platform": "Coastal Ridge (manager); station324oh.residentportal.com",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Promo \"1 month free\". Coastal Ridge site is corporate only."
+ },
+ {
+  "slug": "the-jeffrey",
+  "name": "The Jeffrey",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.thejeffrey.com/floorplans/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "floorplans page images only + contact form (recaptcha)",
+  "platform": "custom WordPress",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "The Jeffrey and Metalworks, 1-2 bed."
+ },
+ {
+  "slug": "ohio-stater-apartments",
+  "name": "Ohio Stater Apartments",
+  "verdict": "not_a_rental",
+  "url": "https://www.ohio-stater.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "home page notice",
+  "platform": "InnTownhomes",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Closing Oct 2026 for redevelopment; no availability for 2026-27."
+ },
+ {
+  "slug": "statehouse-lane",
+  "name": "Statehouse Lane",
+  "verdict": "site_found_no_prices",
+  "url": "https://statehousecolumbus.com/properties/statehouse-lane/lane-floor-plans/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices (call for pricing)",
+  "platform": "Entrata",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Shared statehousecolumbus.com site."
+ },
+ {
+  "slug": "colony-club-apartments",
+  "name": "Colony Club Apartments",
+  "verdict": "found_priced_source",
+  "url": "https://irp.cdn-website.com/359d2136/files/uploaded/2026+Colony+Club+Brochure.pdf",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "PDF brochure page 2 \"Floorplans & Pricing\" (image-ish text, gets no get_page_text; use pdf text extraction/OCR); home page also shows RENT RANGE $940 - $1395; /availability is AppFolio listings widget (0 results now)",
+  "platform": "Duda site + AppFolio (greercommunities.appfolio.com)",
+  "price_samples": [
+   {
+    "plan": "One Bedroom",
+    "beds": 1,
+    "price": "$940-$1225"
+   },
+   {
+    "plan": "Two Bedroom Breakfast Bar",
+    "beds": 2,
+    "price": "$1085-$1395"
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Greer Communities LLC; 1190 Chambers Rd matches. Home page /: \"RENT RANGE | $940 - $1395\"."
+ },
+ {
+  "slug": "the-king-luxury-apartments-columbus",
+  "name": "The King Luxury Apartments Columbus",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.thekingapartments.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices; floor plans images + contact form (recaptcha); phones for leasing",
+  "platform": "custom (same template as The Jeffrey)",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Furnished 2 and 4 bedroom units; contact for rates."
+ },
+ {
+  "slug": "aston-place",
+  "name": "Aston Place",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.astonplace.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "no prices on site; contact us",
+  "platform": "Coastal Ridge; astonplacesn.residentportal.com",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Same Coastal Ridge template as Station 324 / The Jerome."
+ },
+ {
+  "slug": "the-jerome",
+  "name": "The Jerome",
+  "verdict": "site_found_no_prices",
+  "url": "https://www.thejeromecolumbus.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "home page promo only ($500 off 1BR / 1 month free 2BR), no rents",
+  "platform": "Coastal Ridge; thejerome.residentportal.com",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": ""
+ },
+ {
+  "slug": "the-deco",
+  "name": "The Deco",
+  "verdict": "ils_only",
+  "url": null,
+  "source_type": null,
+  "identity_match": null,
+  "how_shown": null,
+  "platform": null,
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "livethedeco.com has CAPTCHA (not touched). Bing shows only Apartments.com (12 units available), Zillow, ApartmentList, ForRent. No manager site found. 3450 Indianola Ave."
+ },
+ {
+  "slug": "ravine-flats-at-iuka",
+  "name": "Ravine Flats at Iuka",
+  "verdict": "ils_only",
+  "url": "https://ravineflats.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "own site has plan names only (1 BED 1 BATH, 2 BED 1 BATH) + waitlist; no prices",
+  "platform": "AppFolio tenant portal (passport.appf.io)",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Managed by Schiff Properties (Schiff Real Estate Co, schiffre.com has no rents). Apartments.com/ApartmentFinder show units from $1700 only (ILS, not usable)."
+ },
+ {
+  "slug": "the-view-on-fifth",
+  "name": "The View on Fifth",
+  "verdict": "ils_only",
+  "url": "https://www.theviewonfifth.com/units-holly.php",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "own site units page lists plans and sq ft only (1BR 744, 1BR loft 881, 2BR 1075, 2BR loft 1212), no prices",
+  "platform": "static PHP site; ht.appfolio.com link",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Managed by Worth Capital (worthcapital.com is parked/for sale). Realtor.com shows 1BR 881sqft from $1495/mo (ILS only, not usable). Two buildings: 1401 Holly Ave and 1005 W Fifth Ave."
+ },
+ {
+  "slug": "chatham-village-condominium",
+  "name": "Chatham Village Condominium",
+  "verdict": "not_a_rental",
+  "url": "https://chatham-village.com/rental-information/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "HOA site: \"business office does not manage the rentals\"; individually owned condos advertised on ILS",
+  "platform": "WordPress",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "HOA-only, owners lease individually."
+ },
+ {
+  "slug": "royal-neil-apartments",
+  "name": "Royal Neil Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "https://jskilken.com/properties/royal-neil/",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "description + floor plan PDFs (Neil-A.pdf, Neil-B.pdf) without rent; no price",
+  "platform": "WordPress (Joseph Skilken & Co)",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "1BR up to 720 sq ft. Call leasing 614-221-4547. Rental Application PDF only."
+ },
+ {
+  "slug": "kenny-road-apartments",
+  "name": "Kenny Road Apartments",
+  "verdict": "found_priced_source",
+  "url": "https://www.kennyroadapartments.com/",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "plain page text on home page: \"1 BEDROOM TERMS RENT $879 - $915 DEPOSIT $500\"; /availability and /availability-by-floor-plan are AppFolio listing widgets (empty now, 0 units)",
+  "platform": "Duda site + AppFolio (thomasfortincollc.appfolio.com)",
+  "price_samples": [
+   {
+    "plan": "1 Bedroom",
+    "beds": 1,
+    "price": "$879-$915"
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Thomas Fortin Co. 1821 Kenny Road, Columbus 43212 matches. Rent is a range only; no live units."
+ },
+ {
+  "slug": "battery-b",
+  "name": "Battery B",
+  "verdict": "ils_only",
+  "url": "https://www.livebatteryb.com/floorplans/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "own floorplans page: Pullman 1BR 645 sqft and L-Shape 1BR 655 sqft, no prices; contact form",
+  "platform": "custom WordPress; Propertyware app/pay portal",
+  "price_samples": [],
+  "ils_only_seen": true,
+  "notes": "Managed by JDS Companies (same template as The Jeffrey and The King). Zillow/Rentable/Trulia show ~$1,125-$1,145 1BR (ILS only)."
+ },
+ {
+  "slug": "sonnenblick-apartments",
+  "name": "Sonnenblick Apartments",
+  "verdict": "found_priced_source",
+  "url": "https://krgre.com/community-details/?propid=885",
+  "source_type": "manager_site",
+  "identity_match": "partial: listing cards use 722/726 Thurber Drive West; our address 730 Thurber Dr W is same complex",
+  "how_shown": "plain page text: availability cards in \"Availability\" section (unit address, promo, price \"$1,490\", beds/baths, Rent/Mo.); no XHR seen",
+  "platform": "Kohr Royer Griffith Inc (krgre.com) WordPress",
+  "price_samples": [
+   {
+    "plan": "722 Thurber Dr W C, 1 Bedroom 1st Floor Flat",
+    "beds": 1,
+    "price": "$1,490"
+   },
+   {
+    "plan": "722 Thurber Dr W D",
+    "beds": 1,
+    "price": "$1,490"
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Page cards say \"2 Beds 1 Bath\" next to \"1 Bedroom 1st Floor Flat\" title (conflict, verify). Promo: 1st month free with 13 mo lease. First pass said no rental page; the ?propid=885 community page does list units. Prices appear only when units are available."
+ },
+ {
+  "slug": "the-flats-at-kramer-place",
+  "name": "The Flats at Kramer Place",
+  "verdict": "not_a_rental",
+  "url": "http://www.kramerplacesn.com/",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "site lists units 201.. each marked SOLD",
+  "platform": "static",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "Condo units for sale, all sold."
+ },
+ {
+  "slug": "park-royal-apartments",
+  "name": "Park Royal Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "https://jskilken.com/properties/park-royal/",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "description only, no rent",
+  "platform": "WordPress (Joseph Skilken & Co)",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "1BR up to 565 sq ft."
+ },
+ {
+  "slug": "riverview-plaza",
+  "name": "Riverview Plaza",
+  "verdict": "found_priced_source",
+  "url": "https://www.bakerrentalcompany.com/property.php?id=11",
+  "source_type": "manager_site",
+  "identity_match": true,
+  "how_shown": "plain page text in property description: \"1 & 2 bedroom flat apartments starting at $665.00/month\"",
+  "platform": "custom PHP (property.php?id=11)",
+  "price_samples": [
+   {
+    "plan": "1 & 2 bedroom flat",
+    "beds": "1-2",
+    "price": "from $665/mo"
+   }
+  ],
+  "ils_only_seen": false,
+  "notes": "Baker Rental Company (local manager, mgr Lance Harris 614-268-7232). 750 Riverview Drive matches. Only a from-price, no per-plan prices."
+ },
+ {
+  "slug": "clintonville-apartments",
+  "name": "Clintonville Apartments",
+  "verdict": "site_found_no_prices",
+  "url": "https://clintonvilleapartments.com/availability",
+  "source_type": "property_site",
+  "identity_match": true,
+  "how_shown": "AppFolio website availability widget, \"Showing 0 of 0 results\" now",
+  "platform": "AppFolio website (clintonvilleapartments.appfolio.com)",
+  "price_samples": [],
+  "ils_only_seen": false,
+  "notes": "3478 N High St matches. Would show rent cards when listings exist; check again later. Also lists homes in Grandview and Upper Arlington."
+ }
+]

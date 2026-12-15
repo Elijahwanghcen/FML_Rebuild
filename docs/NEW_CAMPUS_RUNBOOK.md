@@ -46,24 +46,58 @@ UT is the one exception: its plans live in the Find My Lease listing catalog, so
   the hand-built corners, and UT's FML_Data box (MLK, San Jacinto, Dean Keeton, Guadalupe) within 40 m.
 - Budget the hand steps: the campus directory and Reddit are collected in Elijah's Chrome, and about 40% of A&M's
   buildings needed a look at their site in Chrome before their listing source was right.
+- **Two long-lived browsers, never one per page** (2026-12-14). Both are plain Chrome windows that stay open between
+  runs and agents; never kill them and never clear their profiles:
+
+  | Browser | Port / profile | Used by |
+  |---|---|---|
+  | Scrape Chrome | CDP 9335, `~/.fml_scrape_profile` | every Playwright route (`render.js`, `fingerprint.js`, `dom_*.js`) through `aggregator/shared_browser.js`, loaded by `common.py` via `NODE_OPTIONS`; started on first use (spawn lock), `FML_SHARED_BROWSER=0` turns it off |
+  | Reddit Chrome | CDP 9333, `~/.fml_reddit_profile` | `reddit_fetch.js` only; Elijah logs in once; one run at a time (lock `~/.fml_reddit_profile.lock`) |
+
+  A fresh Chromium per site looked like a bot and lost every cookie and Cloudflare clearance. The scrape Chrome also
+  passes DataDome interstitials on its own (The Deco's RealPage page, OSU): a site is "blocked" only after it fails
+  there too.
+- **Several campuses at once** (ASU, UCF and OSU ran in parallel, 2026-12-14):
+  - one agent per campus; Reddit for all of them through ONE serial queue (`data/_reddit_queue/run.sh`), never in
+    parallel: parallel runs got every account 429'd for four hours;
+  - every write to a shared file (`aggregator/listing_adapters*.py`, `layout_only.py`, `refresh_listings.py`,
+    `data/*/listing_config.json`, `data/*/resolutions.json`) under the lock:
+    `until mkdir ~/FML_rebuild/.cfg_edit.lock 2>/dev/null; do sleep 5; done` … `rmdir ~/FML_rebuild/.cfg_edit.lock`,
+    re-reading the file after taking it. New backends are opt-in by pin; `detect()` changes only with a UT + A&M
+    row check (3 locked buildings each give identical rows);
+  - models: the orchestrator and builders (new readers, locking, identity calls) on Opus; search and recording passes
+    (Stage 2b) on Sonnet, read-only, writing one JSON + one `.md` per campus. Claude in Chrome agents share the
+    window: each opens and closes only its own tabs.
 
 ## Stage 1. Discovery (PLAYBOOK_1)
 
 1. Write `campuses/<slug>.json` (PLAYBOOK_1 §1). Include `neighbor_cities` (Bryan for College Station).
 2. Collect the hand sources (PLAYBOOK_1 §2: campus directory through Chrome → `recv_local.py`; Reddit with
    `reddit_fetch.js`). Directories and listing sites are lead lists only: never a source of rent, photos, amenities
-   or the website (`common.is_ils`).
+   or the website (`common.is_ils`). Reddit is slow on purpose (varied 6-40 s pauses, rests, 429 backoff; PLAYBOOK_1
+   Source 5): the 3-campus queue (OSU, ASU, UCF: ~400 threads) took about 2 h 20 min, after a 4 h 429 cooldown caused by parallel runs. Start it early and let the rest of Stage 1 run beside it.
 3. `aggregator/run_campus.sh <slug> [topN]` runs discovery → merge → roster → resolutions → enrichment → listings →
-   `build_json`. Every response is cached, so a re-run after a usage-limit stop costs nothing.
+   `build_json`. Every response is cached, so a re-run after a usage-limit stop costs nothing. **Write the topN you
+   used into `campuses/<slug>.json` as `"roster_top_n"`**: without it a later roster re-run can pull in buildings that
+   were cut (ASU and UCF, 2026-12-15, had to be patched by hand; see "Changing the roster after the build").
 4. Check (PLAYBOOK_1 §5): identities verified, rebrands merged, offices and locators dropped, no hijacked domains,
    the reference list compared (`campus_completeness.py`). Fix by editing `data/<slug>/resolutions.json` and re-running.
+5. **Not-a-rental and too-small checks, before any pricing work** (PLAYBOOK_1 §5a-3). 16 of ~505 ASU/UCF/OSU buildings
+   were priced for nothing and dropped later: HOA-only condo sites, for-sale towers, closures, a university-hall
+   conversion, subsidized housing, a manager's office, a building outside the area, an address with no parcel,
+   townhomes or condos with no manager, plexes under ~5 units. Each goes to `REJECT_PROPERTY_ROW` with its reason.
 
 Exit check: `data/<slug>/out/buildings.json` holds only `publish` buildings you would defend one by one.
 
 ## Stage 2. Listing sources (PLAYBOOK_2 §4)
 
 `enrich_listings.py` already tried every adapter and froze the winner per building in
-`data/<slug>/listing_config.json`. Now make each one production-safe:
+`data/<slug>/listing_config.json`. Since 2026-12-15 it also does, by itself, for every building still unpriced after
+the adapters (PLAYBOOK_2 §4r): follows one link to Apply / Availability / portal hosts / brochure PDFs and runs
+detection there, reads a stated range or "from" rent off the building's own pages (`range_fallback`), records evidence
+for `no_public_pricing` (a quoted phrase and no portal link), flags layout pages whose rows have no plan names, and
+crawls the building's own domain before a corporate parent page. Read `coverage_flags` (`layout_qc:*`) and the tried
+list's `no_public_pricing_check` (valid / unverified) in `listings.json`. Now make each one production-safe:
 
 1. **No saved pages.** A config whose backend is `text_plan_list` or that has `params.html_files` is refused by the
    refresh (`saved_html_banned`). Move it to a live adapter. `detect()` spots these site types on its own:
@@ -94,9 +128,93 @@ Exit check: `data/<slug>/out/buildings.json` holds only `publish` buildings you 
    than 14 days under "Frozen rescues"; that list should be empty.
 4. **Lock** each building you checked by hand: `"locked": true`, `extractor_type`, `source_type`,
    `locked_from: "<slug>_live_verified_<date>"`. Locked buildings also produce the 20-column FML sheet.
+   `listing_config.json` `properties` is a **list**. A pin written by hand needs every field the refresh reads:
+   `objectID`, `property_name`, `address`, `building_type`, `backend`, `url`, `params`, `extractor_type`, and
+   `source_id` = `"src_" + sha1(json.dumps([backend, url, params minus location_filter], sort_keys=True))[:8]`
+   (`enrich_listings.py`). Without them `refresh_listings --only` stops with a KeyError. Verify a pin live with
+   `locked_scrape.scrape_property`, then merge it into the day's files with `--only <ids> --patch`.
+5. **Layouts even without rents.** A site that shows named plans ends with named rows, image and "Call for pricing"
+   (`plan_gallery`, or the backend with `params.unpriced_label`). `no_public_pricing` is only for a site with no
+   layouts at all, with the quote that says so.
+6. **Images next to price cards can be photos.** On Wix-style price cards the refresh's saved-page image step picked a
+   bathroom photo as a 2BR plan (Tempe Palms). Look at every plan image; set `params.no_page_images` on pins whose page
+   has no plan drawings.
 
 Exit check: `python3 -u refresh_listings.py <slug>` ends with no `WARNING ... skipped` line, and every failed building
 in `out/refresh_<date>.md` has a reason you accept (site down, no public pricing, condo with no plans).
+
+## Stage 2b. Unpriced passes (find rent the adapters missed)
+
+Stage 2's automatic hop and range fallback would have priced 16 of the 33 buildings these passes found on ASU/UCF/OSU
+(measured 2026-12-15, POSTMORTEM_PRICING_2026-12-14 "Measured"). The passes still run, on whatever is left unpriced:
+manager portfolios, local realtors, renamed buildings and sites with no link to their portal are not automatic.
+
+After Stage 2, ASU/UCF/OSU still had 127 buildings with no rent. Three search passes plus builds took them to 30, all
+of which are real but have nothing to show (2026-12-14/15). Run them in this order, each on what the previous one left.
+Every pass is **read-only research** by a Sonnet agent with Claude in Chrome, in its own tabs. It writes
+`data/<slug>/<pass>.json` (one object per building: verdict, url, how the page shows prices, platform, price samples,
+notes) plus a short `.md`. An Opus builder then turns the finds into locked pins (reusing the catalog in PLAYBOOK_2
+§4) and patches them in with `--only --patch`.
+
+| Pass | Input | What it searches | ASU/UCF/OSU yield |
+|---|---|---|---|
+| 1. Second pass (`pricing_second_pass.json`) | every building with no priced row | Bing `"<name>" <college>`, `"<name>" <city> apartments`; the building's own site, a renamed site, its portal (securecafe, rentcafe, entrata, appfolio, sightmap, ...), the manager's portfolio page, the university's page | 127 searched → 32 priced sources, 40 "site, no prices" (24 of them got layouts), 35 listing-site-only, 11 not found, 9 not rentals |
+| 2. Local realtor pass (`realtor_pass.json`) | listing-site-only + not found | Local brokerages with a page per building or community (like uptownrealtyaustin.com/communities/...), their IDX rent feeds, small local managers' own listings (AppFolio, Buildium, Propertyware, Rentvine, Wix landlord pages). Rename leads too | 46 searched → 12 priced (Kenneth James Realty feed, Gerson AppFolio, Nexus Propertyware, 7rent, Sono Tempe, Camden Tempe, East at Innovation's SightMap) |
+| 3. Manager-first pass (`third_pass.json`) | everything still empty | Who manages it: site footer, resident-portal host, "managed by" on listing sites (as a lead only), the **county assessor / auditor parcel record** (owner LLC, mailing address, unit count; Maricopa's public ArcGIS parcel layer works when the assessor site is behind Cloudflare). Then that manager's own listings. Also: real unit count, in the area or not, market-rate or not | 47 searched → 6 priced, 5 layouts, 7 drop candidates |
+
+Rules for every pass:
+- Search with **Bing first**; Google flagged "unusual traffic" after ~30 searches. Pause 5-10 s between searches.
+  Never solve a CAPTCHA, never log in, never submit a form.
+- A source must pass `common.is_ils(url) == False` and must not be a listing site that `is_ils` misses: national
+  portals (Realtor.com, Redfin, Trulia, HotPads, Rent.com, Apartment List, Zumper, Craigslist, Facebook, Dwellsy,
+  RentalSource), national franchise portals (a local office's own page can count; say it is borderline). A local
+  apartment locator is allowed only as the last fallback, when the building has no site, manager page or portal of
+  its own (`source_type: "locator"`; Elijah, 2026-12-15).
+- **Identity:** the address on the source must match ours. A near miss (1921 vs 1923/1925 E Hayden Ln, 600 vs 800 E
+  Curry, 12518 vs 12530 Innovation East Dr, 121 vs 123 E Broadway, a different name at the same address) goes to
+  Elijah. Once approved, the pin note and `resolutions.json` `listing_note` say "identity approved by Elijah <date>"
+  and the roster address stays unchanged.
+- A renamed building is found by its **address**, then searched under the new name (Hudson at East = East at
+  Innovation, Tides at South = Sono Tempe, Camden Hayden folded into Camden Tempe).
+- Unit listings from realtors and managers are `listed_unit` rows; an empty feed gives one "(no active listings)" row,
+  so the building picks up rent by itself when a unit lists. A feed shared by many buildings (Kenneth James' 17 pages)
+  is read once per refresh and split by street address (`sierra_idx_feed`).
+- Outliers are checked, not averaged: a $5,500 condo card was a furnished seasonal rental, dropped by `max_rent`.
+- Hand the agent the earlier passes' notes; the first pass's "listing sites only" often meant "never followed the
+  Apply / Floor plans link" (Razz, SightMap, RealPage OLL, MRI ProspectConnect embeds).
+
+What is left after pass 3 is held, not dropped: see "Hold, don't drop" below.
+
+## Hold, don't drop (real buildings with nothing to show yet)
+
+A real building with no rent and no layouts after Stage 2b stays in the data with a reason and is **not published**:
+`"publish_hold": "<why>"` on its row in `resolutions.json` (any KEEP / REVIEW / ADD row). `apply_resolutions` and
+`include_pinned` carry it into the roster, `build_json` writes it into `buildings.json` and counts it in
+`qc_report.md`, and `tools/rmr-building-publisher` skips held buildings in `map` and `plan` (listed in review.md).
+The refresh keeps scraping them, so a manager feed that lists a unit shows up in the next run. Remove the field to
+publish the building.
+
+Typical holds (30 at ASU/UCF/OSU, 2026-12-15): individually owned condos with no manager (rent only on owners'
+listing-site posts), a known manager with nothing listed today, small buildings where only the owner LLC is known,
+a manager whose site shows no rent and only a resident login (Coastal Ridge), a sold building whose old site is
+gone. Put the fixes you would make later in the note (a rename, a missing address, a wrong city).
+
+## Changing the roster after the build (drops, holds, renames)
+
+Edit `resolutions.json` under the config lock, then, without re-running discovery:
+
+```bash
+cd aggregator
+python3 apply_resolutions.py <slug> roster_enrich.json     # REJECT / ALIAS_TO / KEEP fields / publish_hold
+python3 build_json.py <slug> roster_enrich.json            # offline: no network, no Google
+```
+
+Then diff `out/buildings.json` against a copy taken first: only the intended objectIDs should leave, and
+`verifiedAt` should be set back (build_json stamps today although nothing was re-verified). Remove dropped
+buildings' pins from `listing_config.json` and their rows from the day's `units_<date>.json`, or the refresh keeps
+scraping them. `ADD` rows are inserted by `include_pinned`, not by `apply_resolutions`: a dropped building that came
+from an `ADD` row needs its `ADD` row changed too. Matching is by `original_name` = the roster's canonical name; a
+building with several resolution rows uses the last one.
 
 ## Stage 3. Photos (PLAYBOOK_2 §5)
 
@@ -109,6 +227,11 @@ drops logos and plan drawings by name and by `plan_images.image_gate` (a flat bo
 or larger, and picks up to 5 with an exterior as the cover. **Then look at every photo** (`reference/photo_pass/sheet.py`
 makes contact sheets): stock people, other properties, the campus or a logo over the building are removed by hand
 from `photos.json`. A building with fewer than 3 gets a reason (PLAYBOOK_2 §5e).
+
+Buildings still short after the automatic run follow the PLAYBOOK_2 §5b ladder: live re-read, headless render, then
+**Claude in Chrome as the last fallback** for sites that block every headless route (`reference/photo_pass/
+browser_collect_images.js` + `recv_window_name.py`: Chrome collects the image URLs only; the image hosts download by
+script).
 
 ## Stage 4. Refresh twice
 
@@ -188,7 +311,9 @@ Stage 2.
 
 ## Done checklist (report these numbers)
 
-- [ ] Buildings: discovered / published / held / dropped (with reasons)
+- [ ] Buildings: discovered / published / held (`publish_hold`, with reasons) / dropped (with reasons)
+- [ ] Stage 2b passes run on every unpriced building; each pass's JSON and `.md` saved; identity near-misses
+      approved by Elijah before locking
 - [ ] Listing sources: live / locked / rescue (frozen) / no public pricing / failed; zero saved-page configs; no
       frozen rescue older than 14 days
 - [ ] Rows: total, priced, with plan image; two refreshes agree

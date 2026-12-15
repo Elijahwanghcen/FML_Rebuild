@@ -18,7 +18,7 @@ conventional sites price PER UNIT. Words like person / bed / installment force p
 """
 import json, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
-from common import campus, norm_name, name_sim
+from common import campus, norm_name, name_sim, is_locator
 from enrich_site import slugify
 from webtext import to_text
 from llm import ask_json, NotCached
@@ -121,10 +121,17 @@ def write_listing_config(cfg, roster, res):
             continue
         key = json.dumps([sc["backend"], sc["url"], {k: v for k, v in sc["params"].items() if k != "location_filter"}], sort_keys=True)
         sid = sources.setdefault(key, "src_" + hashlib.sha1(key.encode()).hexdigest()[:8])
-        props.append({"objectID": r["slug"], "property_name": b["canonical_name"], "address": b.get("address"),
-                      "building_type": b["building_type"], "source_id": sid, "backend": sc["backend"], "url": sc["url"],
-                      "params": sc["params"], "detected_rows": len(r["listings"]),
-                      "detected_priced": priced(r["listings"]), "detected_at": time.strftime("%Y-%m-%d")})
+        pin = {"objectID": r["slug"], "property_name": b["canonical_name"], "address": b.get("address"),
+               "building_type": b["building_type"], "source_id": sid, "backend": sc["backend"], "url": sc["url"],
+               "params": sc["params"], "detected_rows": len(r["listings"]),
+               "detected_priced": priced(r["listings"]), "detected_at": time.strftime("%Y-%m-%d")}
+        if is_locator(sc.get("url")):
+            # locator policy (Elijah 2026-12-15): only reached when the building has no site of its own (extract skips
+            # locator candidates otherwise); say so on the pin
+            pin["source_type"] = "locator"
+            pin["note"] = ("LOCATOR SOURCE: a local apartment locator, used because the building has no website, manager page "
+                           "or portal of its own. Replace it when one turns up.")
+        props.append(pin)
     p = cfg["dir"] / "listing_config.json"
     existing = json.loads(p.read_text()).get("properties", []) if p.exists() else []
     merged = merge_detected(existing, props)
@@ -206,10 +213,17 @@ def main(slug, roster_file="roster_final.json", refresh=False, use_llm=False):
                     flags_extra.append(f"plan_images_check_by_eye:{LA.weak_images(rows)}")
             except Exception as e:
                 flags_extra.append(f"plan_images_error:{str(e)[:60]}")
+        # fix 7 (postmortem 2026-12-14): layouts on the page but no plan names / no rows; report only
+        import price_fallback as PF
+        flags_extra += PF.layout_qc(rows, htmls)
         res = {"slug": s, "extractor_version": LA.VERSION, "listings": rows, "source": src, "adapter": adapter,
                "source_config": ({k: chosen[k] for k in ("backend", "url", "params")} if chosen else None),
                "adapters_tried": tried, "coverage_flags": LA.coverage_flags(rows, adapter if adapter not in ("llm_page_read",) else None, htmls, text_blob, tried) + flags_extra,
                "price_status": "listed" if priced(rows) else "not_publicly_listed"}
+        ev = next((t.get("evidence") for t in tried if t.get("backend") == "no_public_pricing_check"), None)
+        if ev and not priced(rows):
+            # fix 3: a no_public_pricing pin for this building is valid only when ev["valid"] (quote + no portal link)
+            res["no_public_pricing_evidence"] = ev
         rd.mkdir(parents=True, exist_ok=True)
         if not (meta.get("pages") and failed):
             if old and not old.get("extractor_version") and not (rd / "listings.v1.json").exists():

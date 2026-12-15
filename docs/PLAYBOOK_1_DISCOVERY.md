@@ -228,6 +228,21 @@ in two or more threads). UT: 120 threads, 187 distinct names, 88 in two or more 
 
 Thread counts are the best available stand-in for "students live here". They feed the ranking.
 
+**Running it without getting blocked (ASU / UCF / OSU, 2026-12-14).** Parallel runs from three agents got the account
+HTTP 429 for about four hours. What works:
+- One plain Chrome (CDP 9333, `~/.fml_reddit_profile`) that stays open. `reddit_fetch.js` attaches to it (or starts
+  it detached), works in its own tab and closes only that tab. Elijah logs in there once. The Claude in Chrome
+  extension cannot open reddit.com at all.
+- One run at a time: a lock (`mkdir ~/.fml_reddit_profile.lock`) and a serial queue for several campuses
+  (`data/_reddit_queue/run.sh`: campus after campus with a 60-180 s gap). The queue ran OSU (24 queries, 140
+  threads), ASU r/ASU + r/phoenix, then UCF r/orlando in about 2 h 20 min with no 429.
+- Varied pauses, not a fixed delay: search pages 8-15 s, threads 6-14 s with one in six 20-40 s, a 30-60 s pause when
+  switching subreddit or page kind, and a 45-90 s rest every 15-25 loads.
+- A 429 does not come back as a response: Chrome shows its own error page (`chrome-error://chromewebdata/`, body
+  "HTTP ERROR 429", `goto` returns null). The script checks for that, backs off 60/120/240/480 s, slows every pause
+  by 1.5x (up to 3x), and after that saves the corpus and exits 5. A thread that loaded with no comments while the
+  listing showed some is retried.
+
 <!-- VERBAL NUANCE: -->
 
 ### Sources tested and rejected
@@ -389,6 +404,9 @@ written to `cand_rejected.json` with a positive reason. Nothing is dropped silen
 - `ALIAS_TO`: the row is another roster building. Its names and URLs merge into that
   building.
 - `REVIEW`: plausible but not verified. Never auto-merged. Not published until reviewed.
+- Any KEEP / REVIEW / ADD row may also carry `"publish_hold": "<why>"`: a real building kept in the data and
+  refreshed, but not published until there is something to show (no rent and no layouts after every pass).
+  NEW_CAMPUS_RUNBOOK "Hold, don't drop".
 - `REJECT_PROPERTY_ROW`: not a rentable community. Needs a reason.
 
 A `website_url` set here is **locked**. The crawler will not swap it for another URL that
@@ -441,6 +459,30 @@ a discovery clue, never the stored source.
   floor-plans/availability/rates now ranks above a loose text match, and the usual paths
   are probed directly.
 - **Dead or parked seed.** Every other known URL is tried before marking `no_website`.
+
+### 5a-3. Not a rental, too small, or out of area (ASU / UCF / OSU, 2026-12-14/15)
+
+Check these at the roster stage, before anyone prices the building. All 16 of these were found only after three
+pricing passes had been spent on them:
+
+| Signal | Examples | Decision |
+|---|---|---|
+| Condo HOA site only: owner sign-in, board, dues, documents; no leasing | Villagio at Tempe, Scene One, University Shadows, Chatham Village | REJECT (owners lease one by one) |
+| Units for sale, sold out, a for-sale tower | 250 Rio, The Flats at Kramer Place | REJECT. Not a whole-building investment sale: Decco 121's units were still rentals |
+| Closing or demolished, or replaced by a new project | Ohio Stater (closing for redevelopment), The Place at Alafaya | REJECT |
+| Now a university hall | The Point on Lane (OSU) | REJECT |
+| Subsidized, income-restricted or special-population housing | Broadway Apartments (Tempe, mobility-impaired adults) | REJECT |
+| A manager's office, not a building | Clintonville Apartments (3478 N High St) | REJECT |
+| Outside the student area on the parcel record | Copper Rock (Scottsdale, 4-5 mi) | REJECT |
+| Address with no parcel | 121 Townhomes | REJECT |
+| Individually owned townhomes or condos with no manager, small | Kenneth Place (9), Joshua Square (24) | REJECT; large ones (Papago Park Village, 216) are held instead |
+| Plex under ~5 units | Amerine | REJECT (OSU's discovery already rejects "house-scale" rows) |
+
+**Unit counts and managers from parcel records.** The county assessor or auditor record gives the owner (often an LLC
+"c/o" a manager), the mailing address, the use code and the unit count. Maricopa's assessor site is behind
+Cloudflare, but the county's public ArcGIS parcel layer answers plain HTTP. Franklin County (OSU) has no parcel for
+some addresses. When the owner is a person, record "individual owner" only, never the name or mailing address.
+`units_est` from the footprint is rough (121 Townhomes showed 1,516): don't drop on it alone.
 
 ### 5b. Coverage checks
 

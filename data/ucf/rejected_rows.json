@@ -1,0 +1,1050 @@
+[
+ {
+  "name": "Society Orlando",
+  "address": "410 N Orange Ave, Orlando, FL",
+  "original_name": "Society Orlando",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Sterling Quadrangle",
+  "address": "3833 Quadrangle Blvd, Orlando, FL",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Sterling Quadrangle",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Knights Plaza",
+  "address": "12777 Gemini Blvd N, Orlando, FL 32816, USA",
+  "original_name": "Knights Plaza",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "university_hall",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Knights Circle",
+  "address": "12440 Golden Knight Cir, Orlando, FL 32817, USA",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Knights Circle",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "UCF Tower 1 (T1)",
+  "address": "4274 W Plaza Dr, Orlando, FL 32816, USA",
+  "original_name": "UCF Tower 1 (T1)",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "university_hall",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Vale East Student Living",
+  "address": "9010 Running Bull Rd, Orlando, FL 32825, USA",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Vale East Student Living",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "University Plaza",
+  "address": "4000 N Goldenrod Rd, Winter Park, FL 32792, USA",
+  "original_name": "University Plaza",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "shopping centre (NADG commercial)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Ferrell Commons",
+  "address": "4115 Pyxis Ln, Orlando, FL 32816, USA",
+  "original_name": "Ferrell Commons",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "university_hall",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "UCF Tower 4 (T4)",
+  "address": "4291 Mensa Ln, Orlando, FL 32816, USA",
+  "original_name": "UCF Tower 4 (T4)",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "university_hall",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "UCF Tower 3",
+  "address": "3 E Plaza Dr, Oviedo, FL 32765, USA",
+  "original_name": "UCF Tower 3",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "university_hall",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Collegiate Village inn",
+  "address": "11850 University Blvd",
+  "original_name": "Collegiate Village inn",
+  "status": "ALIAS_TO",
+  "alias_to": "The Accolade Collegiate Village West",
+  "reason": "county student-housing list 'Collegiate Village Inn' 11850 University Blvd; own site cvi-ucf.com dead; Google place matched at 54 m is The Accolade Collegiate Village West (same 4.6/425 reviews) - old name of the same site (judgment call)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Riverwind",
+  "address": "165 Riverbridge Cir, Oviedo, FL 32765, USA",
+  "original_name": "Riverwind",
+  "status": "ALIAS_TO",
+  "reason": "same site riverwindapts.net (100 Riverwind Way)",
+  "alias_to": "Riverwind At Alafaya Trail",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Sternon Plaza",
+  "address": "1073 Willa Springs Dr, Winter Springs, FL 32708, USA",
+  "original_name": "Sternon Plaza",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "site is an 'Apartment Postcards' contact page, no community at 1073 Willa Springs Dr",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "12012 Ashton Manor Way",
+  "address": "12012 Ashton Manor Way Apt 110, Orlando, FL 32828, USA",
+  "original_name": "12012 Ashton Manor Way",
+  "status": "ALIAS_TO",
+  "reason": "unit address inside Ashton at Waterford Lakes",
+  "alias_to": "Ashton at Waterford Lakes",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Reedy Plaza",
+  "address": "10376 E Colonial Dr, Orlando, FL 32817, USA",
+  "original_name": "Reedy Plaza",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "commercial plaza on E Colonial Dr, no housing found",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Avalon Park Townhome",
+  "address": "819 Pine Pointe Lane, Orlando, FL",
+  "original_name": "Avalon Park Townhome",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Rio Pinar Plaza",
+  "address": "409 S Chickasaw Trail, Orlando, FL 32825, USA",
+  "original_name": "Rio Pinar Plaza",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "shopping plaza",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Venetian Place 4504-1823 - Venetian Place 4504-1823",
+  "address": "4504 Commander Dr, Orlando, FL",
+  "original_name": "Venetian Place 4504-1823 - Venetian Place 4504-1823",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "UnionWest",
+  "address": "601 W Livingston St, Orlando, FL",
+  "original_name": "UnionWest",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "UCF Student Union",
+  "address": "12715 Pegasus Dr, Orlando, FL 32816, USA",
+  "original_name": "UCF Student Union",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "non_residential",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Sandpiper Glen 62+ Apartments",
+  "address": "8890 Donnybrook Dr, Orlando, FL 32825, USA",
+  "original_name": "Sandpiper Glen 62+ Apartments",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "62+ senior community: not student-rentable",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Pegasus Landing",
+  "address": "12101 Knights Krossing Cir, Orlando, FL 32817, USA",
+  "original_name": "Pegasus Landing",
+  "status": "ALIAS_TO",
+  "reason": "Orange County student-housing list gives Knights Circle at 12101 Knights Krossing Cir, the Pegasus Landing pin; Reddit 'Pegasus Landing'/'Peg Landing' = old name",
+  "alias_to": "Knights Circle",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Gables Baldwin Park",
+  "address": "2050 Jake St, Orlando, FL",
+  "original_name": "Gables Baldwin Park",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Beautiful 3/2 Condo for Rent",
+  "address": "2025F Dixie Belle Drive, Orlando, FL",
+  "original_name": "Beautiful 3/2 Condo for Rent",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "VM-524",
+  "address": "4752 Distribution Ct, Orlando, FL",
+  "original_name": "VM-524",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Copley Residence Modern Townhome with Private Rooms",
+  "address": null,
+  "original_name": "The Copley Residence Modern Townhome with Private Rooms",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The CenterPointe",
+  "address": "425 Centerpointe Cir, Altamonte Springs, FL",
+  "original_name": "The CenterPointe",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Inscribe Apartments",
+  "address": "110 Zora Pl, Orlando, FL",
+  "original_name": "Inscribe Apartments",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Move-In Ready Furnished 1-Bedroom in Storey Park \u2013 Near UCF, Medical City & MCO",
+  "address": "11256 History Avenue, Orlando, FL",
+  "original_name": "Move-In Ready Furnished 1-Bedroom in Storey Park \u2013 Near UCF, Medical City & MCO",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "directory row far from the Orlando main campus (downtown / Altamonte / Baldwin Park / Lake Bryan); out of scope for the main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Nike Comm",
+  "address": null,
+  "original_name": "Nike Comm",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "university_hall",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hawthorne Glen",
+  "address": "3300 Caruso Pl, Oviedo, FL 32765, USA",
+  "original_name": "Hawthorne Glen",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "townhome HOA portal",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Tanner Crossings",
+  "address": "14437 Kristenright Ln, Orlando, FL 32826, USA",
+  "original_name": "Tanner Crossings",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "townhome HOA (cmsorlando.com association manager)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Remi Emerson Residential",
+  "address": "650 N Alafaya Trail Ste 111-A, Orlando, FL 32828, USA",
+  "original_name": "Remi Emerson Residential",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "property-management office suite (650 N Alafaya Trail Ste 111-A)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Encore at Avalon Park Assisted Living and Memory Care",
+  "address": "13798 Cygnus Drive Orlando, FL 32828",
+  "original_name": "Encore at Avalon Park Assisted Living and Memory Care",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "assisted living: not student-rentable",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Eight at East",
+  "address": "12596 Innovation Falls Dr #308, Orlando, FL 32828, USA",
+  "original_name": "Eight at East",
+  "status": "ALIAS_TO",
+  "reason": "its website is eastatinnovation.com",
+  "alias_to": "East at Innovation Apartments",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "MAA Parkside",
+  "address": "431 E Central Blvd, Orlando, FL 32801, USA",
+  "original_name": "MAA Parkside",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "downtown Orlando (431 E Central Blvd, ~18 km): UCF Downtown campus area, not main campus",
+  "drop_reason": "out_of_range",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Lake Claire",
+  "address": null,
+  "original_name": "Lake Claire",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "university_hall",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Chi Omega",
+  "address": "4144 Greek Park Dr, Orlando, FL 32816, USA",
+  "original_name": "Chi Omega",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "Greek Park sorority house",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "12014 Pasteur Dr Apartment 305",
+  "address": "12014 Pasteur Dr Apartment 305, Orlando, FL 32826, USA",
+  "original_name": "12014 Pasteur Dr Apartment 305",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Natalie house",
+  "address": "12053 Socrates Dr, Orlando, FL 32826, USA",
+  "original_name": "Natalie house",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Apartment",
+  "address": "4266 Spoleto Cir, Oviedo, FL 32765, USA",
+  "original_name": "Apartment",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Apartment",
+  "address": "12136 Knights Krossing Cir, Union Park, FL 32817, USA",
+  "original_name": "Apartment",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Taylor's",
+  "address": "3200 N Alafaya Trail #3233, Orlando, FL 32826, USA",
+  "original_name": "Taylor's",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Oviedo Commons",
+  "address": null,
+  "original_name": "Oviedo Commons",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "pin with no address/site",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Pine Harbor Apartments Office",
+  "address": null,
+  "original_name": "Pine Harbor Apartments Office",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "leasing office pin of Pine Harbour Apartments",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hercules Comm",
+  "address": null,
+  "original_name": "Hercules Comm",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "university_hall",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "University Commons",
+  "address": null,
+  "original_name": "University Commons",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "shopping centre (smdproperty commercial)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "The Bridge at Orlando",
+  "address": "3201 Rouse Rd, Orlando, FL 32817, USA",
+  "original_name": "The Bridge at Orlando",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior living: not student-rentable",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "St. Joseph Garden Courts",
+  "address": "1515 N Alafaya Trail, Orlando, FL 32828, USA",
+  "original_name": "St. Joseph Garden Courts",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior affordable housing (Catholic Charities): not student-rentable",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Caroline Waterford Lakes",
+  "address": "1140 Constance Rd, Orlando, FL 32826, USA",
+  "original_name": "Caroline Waterford Lakes",
+  "status": "ALIAS_TO",
+  "reason": "its website is madisonwaterfordlakes.com, title Madison Waterford Lakes (12000 Bryonia Rd): rebrand",
+  "alias_to": "Madison Waterford Lakes",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Camden Waterford Lakes Apartments",
+  "address": "1301 Waterford Oak Dr",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Camden Waterford Lakes Apartments",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Quest Village",
+  "address": "12799 Robin Cherney Way, Orlando, FL 32828, USA",
+  "original_name": "Quest Village",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "disability-services housing: not student-rentable",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Ansley Court & Cottage Oviedo",
+  "address": "395 Alafaya Woods Blvd, Oviedo, FL 32765, USA",
+  "original_name": "Ansley Court & Cottage Oviedo",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior care: not student-rentable",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Thousand Cleaning fl",
+  "address": "12974 Mallory Cir, Orlando, FL 32828, USA",
+  "original_name": "Thousand Cleaning fl",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "cleaning company",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Jenelle Ferrer with Waypointe Group",
+  "address": "800 Westwood Square Hwy 426, Oviedo, FL 32765, USA",
+  "original_name": "Jenelle Ferrer with Waypointe Group",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "realtor",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Tuscany at Aloma",
+  "address": "6999 Aloma Ave, Winter Park, FL 32792, USA",
+  "original_name": "Tuscany at Aloma",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "Winter Park Housing Authority public housing: not student-rentable",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Knightsbridge at Stoneybrook",
+  "address": "2802 Cheval St, Orlando, FL 32828, USA",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Knightsbridge at Stoneybrook",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Wedgewood Tennis Villas",
+  "address": "1401 Forest Hills Dr, Winter Springs, FL 32708, USA",
+  "original_name": "Wedgewood Tennis Villas",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "HOA clubhouse site",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Winter Park Woods Condominiums",
+  "address": "349 Scottsdale Square, Winter Park, FL 32792, USA",
+  "original_name": "Winter Park Woods Condominiums",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condo association site",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Z House Realty Group",
+  "address": "3801 Avalon Park E Blvd Ste 200, Orlando, FL 32828, USA",
+  "original_name": "Z House Realty Group",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "realtor",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Neptune Comm",
+  "address": "3700 Libra Dr, Orlando, FL 32816, USA",
+  "original_name": "Neptune Comm",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university-run residence hall / facility on the main campus, not an off-campus listing",
+  "drop_reason": "university_hall",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Apartment",
+  "address": "3626 Alafaya Commons Cir, Orlando, FL 32826, USA",
+  "original_name": "Apartment",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Aunt Carol's House",
+  "address": "3876 Sabal Dr, Oviedo, FL 32765, USA",
+  "original_name": "Aunt Carol's House",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Jefferson Arbour Apartments",
+  "address": "11600 Mackay Blvd",
+  "original_name": "Jefferson Arbour Apartments",
+  "status": "ALIAS_TO",
+  "alias_to": "The Place at Alafaya",
+  "reason": "The Place at Alafaya's listed address is 11600 MacKay Blvd, this row's address (former Jefferson Arbour)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hayden & Logan\u2019s House",
+  "address": "4549 Saddleworth Cir, Orlando, FL 32826, USA",
+  "original_name": "Hayden & Logan\u2019s House",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "house",
+  "address": "630 Carrigan Woods Trail, Oviedo, FL 32765, USA",
+  "original_name": "house",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Dean Road Apartments",
+  "address": "3727 Staniel Cay Loop, Orlando, FL 32817, USA",
+  "original_name": "Dean Road Apartments",
+  "status": "ALIAS_TO",
+  "reason": "same Staniel Cay Loop complex (3727 vs 3751), Makara is the current name",
+  "alias_to": "Makara Orlando",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Suncrest Village",
+  "address": "10021-10115 University Blvd, Orlando, FL 32817, USA",
+  "original_name": "Suncrest Village",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "Suncrest Village = retail center 10021-10115 University Blvd (Colliers flyer), not housing",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "City Place Townhomes - Oviedo, FL",
+  "address": "798 TETBURY Lp, Oviedo, FL 32765, USA",
+  "original_name": "City Place Townhomes - Oviedo, FL",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "for-sale townhome subdivision",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Oviedo Grove Apartments",
+  "address": "1628 Oviedo Grove Cir, Oviedo, FL 32765, USA",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Oviedo Grove Apartments",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Academy Place Villas",
+  "address": "251 Academy Ave, Oviedo, FL 32765, USA",
+  "original_name": "Academy Place Villas",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "Seminole County Housing Authority public housing (HUD, 30 units): not open-market student rental",
+  "drop_reason": "restricted",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Building C",
+  "address": "3651 N Goldenrod Rd, Winter Park, FL 32792, USA",
+  "original_name": "Building C",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "building pin of Lancelot Condominiums (owners' association, no leasing)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hidden Oaks Condominium Associates",
+  "address": "7435 Pleasant Grove Dr, Winter Park, FL 32792, USA",
+  "original_name": "Hidden Oaks Condominium Associates",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condo owners' association",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Heritage Commons",
+  "address": null,
+  "original_name": "Heritage Commons",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condo pin with no site or source",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Emi house",
+  "address": "2260 Saw Palmetto Ln, Orlando, FL 32828, USA",
+  "original_name": "Emi house",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or unit",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "West Village at Avalon Park Orlando",
+  "address": "3517 Tracy Vickers Alley, Orlando, FL 32828, USA",
+  "original_name": "West Village at Avalon Park Orlando",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "Avex Homes for-sale townhome subdivision; 3505 Tracy Vickers Alley is one owner's home",
+  "drop_reason": "not_a_rental_community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "737 Crest Pines Drive",
+  "address": "737 Crest Pines Drive",
+  "original_name": "737 Crest Pines Drive",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Mirabella at Waterford Lakes",
+  "address": "12101 Fountainbrook Blvd",
+  "original_name": "Mirabella at Waterford Lakes",
+  "status": "ALIAS_TO",
+  "reason": "same address 12101 Fountainbrook Blvd",
+  "alias_to": "The Monaco at Waterford Lakes",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Oviedo Park Terrace by Pulte Homes",
+  "address": "541 Piazza Point, Oviedo, FL 32765, USA",
+  "original_name": "Oviedo Park Terrace by Pulte Homes",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "home builder's for-sale subdivision",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Beazer Homes Aulin Square",
+  "address": "175 Aulin Ave, Oviedo, FL 32765, USA",
+  "original_name": "Beazer Homes Aulin Square",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "home builder's for-sale subdivision",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Oakwood Village Lake Nan",
+  "address": "4755 N Goldenrod Rd",
+  "original_name": "Oakwood Village Lake Nan",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condo association pin (amber-lakes.com), no leasing",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Coronado Townhomes by Metropolis Homes",
+  "address": "7905 Bates Rd, Orlando, FL 32807, USA",
+  "original_name": "Coronado Townhomes by Metropolis Homes",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "home builder's for-sale subdivision",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Global Title",
+  "address": "1056 Willa Springs Dr",
+  "original_name": "Global Title",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "title company",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Valencia Park Apartments",
+  "address": "532 Park Tree Ter",
+  "status": "DUPLICATE_ROW",
+  "alias_to": "Valencia Park Apartments",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hidden Oaks",
+  "address": "7701 Acorn Woods Cr",
+  "original_name": "Hidden Oaks",
+  "status": "ALIAS_TO",
+  "reason": "same address 7701 Acorn Woods Cir",
+  "alias_to": "Golden Oaks",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Chickasaw Crossing",
+  "address": "7960 Pine Crossings Cir",
+  "original_name": "Chickasaw Crossing",
+  "status": "ALIAS_TO",
+  "reason": "same address 7960 Pine Crossing(s) Cir as Lakes at 408 (rename)",
+  "alias_to": "Lakes at 408",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Winter Park Villas",
+  "address": "657 St John's Ct, 676 Grenadine Ct, Winter Park, FL 32792, USA",
+  "original_name": "Winter Park Villas",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condo HOA portal",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Casa Park Villas",
+  "address": "1479 Casa Park Cir, Winter Springs, FL 32708, USA",
+  "original_name": "Casa Park Villas",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "townhome owners' community, no leasing",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Sumerset Apartments",
+  "address": "11599 E Colonial Dr, Orlando, FL 32817, USA",
+  "original_name": "Sumerset Apartments",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no source for a community at 11599 E Colonial Dr; sumersetapartments.com is a different property at 1051 Lee Rd",
+  "drop_reason": "no_address_no_source",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Sibling apartment",
+  "address": "1700 Woodbury Road, Orlando, FL 32828, USA",
+  "original_name": "Sibling apartment",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "single unit pin inside another roster community (University Apartments / Lark / Advenir at Polos East / Knights Circle)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "mateo\u2019s house",
+  "address": "176 Angel Trumpet Way, Oviedo, FL 32765, USA",
+  "original_name": "mateo\u2019s house",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Park manor",
+  "address": "964 Scandia Ln, Orlando, FL 32825, USA",
+  "original_name": "Park manor",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "964 Scandia Ln is a single-family house in Park Manor Estates subdivision",
+  "drop_reason": "single_house",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Cypress Lakes II",
+  "address": null,
+  "original_name": "Cypress Lakes II",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "pin with no address/site",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Hamptons Townhomes",
+  "address": "48-78 Boardwalk Ave, Oviedo, FL 32765, USA",
+  "original_name": "Hamptons Townhomes",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "townhome subdivision pin, no leasing source",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Ryders house",
+  "address": "1025 Chatham Break St, Orlando, FL 32828, USA",
+  "original_name": "Ryders house",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or unit",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Casa",
+  "address": "7621 Park Promenade Dr, Winter Park, FL 32792, USA",
+  "original_name": "Casa",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Park Apartments Maintenance",
+  "address": "3748 Far View Cir, Winter Park, FL 32792, USA",
+  "original_name": "Park Apartments Maintenance",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "maintenance shop pin of The Park Apartments",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Lancelot Condominiums",
+  "address": "3651 N Goldenrod Rd, Winter Park, FL 32792, USA",
+  "original_name": "Lancelot Condominiums",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condo owners' association, no leasing source",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Guests entry Condo",
+  "address": "13848 Dove Wing Ct, Orlando, FL 32828, USA",
+  "original_name": "Guests entry Condo",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or unit",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Empty House USA",
+  "address": "167 Underhill Loop Dr, Orlando, FL 32825, USA",
+  "original_name": "Empty House USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or unit",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Lakewood Park Condominums",
+  "address": null,
+  "original_name": "Lakewood Park Condominums",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condo pin with no site or source",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Golden Point Apartments",
+  "address": "7325 Goldenpointe Blvd, Orlando, FL 32807, USA",
+  "original_name": "Golden Point Apartments",
+  "status": "ALIAS_TO",
+  "reason": "same address 7325 Goldenpointe Blvd as Bellancia Apartments (rename)",
+  "alias_to": "Bellancia Apartments",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Arjuns\u2019 house",
+  "address": "14819 Hawksmoor Run Cir, Orlando, FL 32828, USA",
+  "original_name": "Arjuns\u2019 house",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Cardinal Pointe Apartments",
+  "address": "7550 Snyder Dr, Orlando, FL 32822, USA",
+  "original_name": "Cardinal Pointe Apartments",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "Google pin only; cardinalpointeapartments.com is Cardinal Pointe at The Highlands, address not confirmed",
+  "drop_reason": "no_address_no_source",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Innovation Way Apartment Complex",
+  "address": null,
+  "original_name": "Innovation Way Apartment Complex",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "unnamed pin, no address/site (East at Innovation area)",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Anticlancaria House",
+  "address": "14050 Bradbury Rd, Orlando, FL 32828, USA",
+  "original_name": "Anticlancaria House",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "13927 Countryplace Dr, Orlando, FL",
+  "address": null,
+  "original_name": "13927 Countryplace Dr, Orlando, FL",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "roomsnow4u.com",
+  "address": "14726 Kristenright Ln, Orlando, FL 32826, USA",
+  "original_name": "roomsnow4u.com",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "room-rental service",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Van\u2019s house",
+  "address": "3561 Stonefield Dr, Orlando, FL 32826, USA",
+  "original_name": "Van\u2019s house",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or single unit, not a community",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Palm Valley",
+  "address": "3700 Palm Valley Cir, Oviedo, FL 32765, USA",
+  "original_name": "Palm Valley",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "55+ manufactured-home community: not student-rentable",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Spring Isle Comm",
+  "address": "15205 Windmill Harbor Ct, Orlando, FL 32828, USA",
+  "original_name": "Spring Isle Comm",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "subdivision HOA pin",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Ricky's house",
+  "address": "1382 Running Trail, Orlando, FL 32825, USA",
+  "original_name": "Ricky's house",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "personal map pin / single house or unit",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ },
+ {
+  "name": "Mattamy Homes - Chickasaw Villas",
+  "address": "8082 Drift Dr, Orlando, FL 32825, USA",
+  "original_name": "Mattamy Homes - Chickasaw Villas",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "home builder's for-sale subdivision",
+  "file": "roster_final.json",
+  "applied": "2026-12-14"
+ }
+]

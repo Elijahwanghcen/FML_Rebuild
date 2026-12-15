@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "park-place-apartments-weinland-park",
+    "name": "Park Place Apartments - Weinland Park",
+    "verdict": "found_local_source",
+    "url": "https://www.7rent.com/90e8thave",
+    "site_name": "7rent.com, Ltd. (local private landlord/manager, est. 1999, 334 W 3rd Ave Columbus)",
+    "page_kind": "community_page",
+    "identity_match": true,
+    "how_shown": "Community page lists units #1-#10 (2bd/2ba townhomes, finished basement, 950-1450 sqft) without rent on the list. Unit pages show rent, e.g. /90-e-8th-ave-5 shows $1,845/mo, deposit $1,845, 1 yr lease, status Leased, available Aug 1 2027.",
+    "platform": "custom (7rent in-house site)",
+    "price_samples": [
+      {
+        "unit": "90 E 8th Ave #1",
+        "beds": 2,
+        "baths": 2,
+        "price": null,
+        "date": "status Showing; available 2026-11-18; 1186 sqft incl basement"
+      },
+      {
+        "unit": "90 E 8th Ave #2",
+        "beds": 2,
+        "baths": 2,
+        "price": 1675,
+        "date": "status Leased; available 2028-06-01; 1084 sqft incl basement"
+      },
+      {
+        "unit": "90 E 8th Ave #3",
+        "beds": 2,
+        "baths": 2,
+        "price": 1775,
+        "date": "status Leased; available 2027-06-01; 1452 sqft incl basement"
+      },
+      {
+        "unit": "90 E 8th Ave #4",
+        "beds": 2,
+        "baths": 2,
+        "price": 1945,
+        "date": "status Leased; available 2027-06-01; 1150 sqft incl basement"
+      },
+      {
+        "unit": "90 E 8th Ave #5",
+        "beds": 2,
+        "baths": 2,
+        "price": 1845,
+        "date": "status Leased; available 2027-08-01; 1472 sqft incl basement"
+      },
+      {
+        "unit": "90 E 8th Ave #6",
+        "beds": 2,
+        "baths": 2,
+        "price": 1975,
+        "date": "status Leased; available 2027-07-01; 1362 sqft incl basement"
+      },
+      {
+        "unit": "90 E 8th Ave #7",
+        "beds": 2,
+        "baths": 2,
+        "price": 1975,
+        "date": "status Leased; available 2027-07-01; 1436 sqft incl basement"
+      },
+      {
+        "unit": "90 E 8th Ave #8",
+        "beds": 2,
+        "baths": 2,
+        "price": 1945,
+        "date": "status Leased; available 2027-08-01; 1250 sqft incl basement"
+      },
+      {
+        "unit": "90 E 8th Ave #9",
+        "beds": 2,
+        "baths": 2,
+        "price": 1995,
+        "date": "status Leased; available 2027-08-01; 1382 sqft incl basement"
+      },
+      {
+        "unit": "90 E 8th Ave #10",
+        "beds": 2,
+        "baths": 2,
+        "price": 1895,
+        "date": "status Leased; available reserved for long term tenant; 1450 sqft incl basement"
+      }
+    ],
+    "other_candidates": [
+      {
+        "url": "https://www.7rent.com/90-e-8th-ave-5",
+        "note": "unit_listing, priced"
+      }
+    ],
+    "notes": "Real address is 90 E 8th Ave, 43201 (our 354 E 11th Ave is Grant Commons, a different building: Zumper/apartments.com list it under that name). Fix address. Community page has no prices; need to open each unit page /90-e-8th-ave-N. Only #5 read. 7rent is a reusable OSU-area source. Realtor.com also lists 90 E 8th Ave Apt 2 at $1,575 (ILS, not used). All 10 unit pages /90-e-8th-ave-1..10 read: #1 no price shown (status Showing, avail 2026-11-18); #2-#10 priced $1,675-$1,995, all Leased for future dates (2027-2028 leases)."
+  },
+  {
+    "slug": "the-deco",
+    "name": "The Deco",
+    "verdict": "still_ils_only",
+    "url": null,
+    "site_name": null,
+    "page_kind": null,
+    "identity_match": false,
+    "how_shown": "Bing for 3450 Indianola Ave: Apartments.com, Zillow, Rent.com, Trulia, Apartment Finder only. Own site not touched (CAPTCHA).",
+    "platform": "",
+    "price_samples": [],
+    "other_candidates": [],
+    "notes": "No local manager page found. Not found on Buckeye, Northsteppe, Hometeam, Pella listings."
+  },
+  {
+    "slug": "ravine-flats-at-iuka",
+    "name": "Ravine Flats at Iuka",
+    "verdict": "still_ils_only",
+    "url": null,
+    "site_name": null,
+    "page_kind": null,
+    "identity_match": false,
+    "how_shown": "Own site ravineflats.com (says 'Now Managed By' logo, phone 614-591-7009, VIP waitlist; no rent). schiffre.com/properties lists Ravine Flats but only as a portfolio tile. Rent only on Trulia, HotPads, Apartments.com, Apartment Finder, ForRent, Zumper.",
+    "platform": "",
+    "price_samples": [],
+    "other_candidates": [
+      {
+        "url": "https://schiffre.com/properties/",
+        "note": "Schiff portfolio page, no rent"
+      }
+    ],
+    "notes": "Schiff site has no availability. Nearby unrelated: Hometeam lists 1978 Iuka Ave. schiffre.com has only /properties portfolio; /properties/ravine-flats/ is 404; no availability page. ravineflats.com 'Now Managed By' is an image; contact 614-591-7009."
+  },
+  {
+    "slug": "the-view-on-fifth",
+    "name": "The View on Fifth",
+    "verdict": "still_ils_only",
+    "url": null,
+    "site_name": null,
+    "page_kind": null,
+    "identity_match": false,
+    "how_shown": "theviewonfifth.com is live (PHP site). units-fifth.php lists units (e.g. 201 1bd/1ba 1028sf) and units-holly.php floor plans, with beds/baths/sqft only, no rent anywhere. Management: Worth Capital, office 1401 Holly Ave 614-674-6350, contact manager 1005 W Fifth Ave; pay rent via ht.appfolio.com/connect (AppFolio portal, not listings). Rent only on Realtor.com/Trulia/Zillow/Redfin/Rent.com.",
+    "platform": "",
+    "price_samples": [],
+    "other_candidates": [
+      {
+        "url": "https://theviewonfifth.com",
+        "note": "Own site, live again, features/gallery pages; floor plan page not checked for prices"
+      }
+    ],
+    "notes": "Not parked any more but no rent on own site. Did not find a worth capital appfolio listings URL (guess worthcapital.appfolio.com/listings 404)."
+  },
+  {
+    "slug": "battery-b",
+    "name": "Battery B",
+    "verdict": "still_ils_only",
+    "url": null,
+    "site_name": null,
+    "page_kind": null,
+    "identity_match": false,
+    "how_shown": "livebatteryb.com/floorplans (JDS Companies WordPress site) is static: Pullman 1bd/1ba 645sf and L Shape 1bd/1ba 655sf, no rent, no availability widget. Resident portal is Propertyware (app.propertyware.com ... /cityspace), tenant login/application only. jdscompanies.com/real-estate/ has no listings.",
+    "platform": "Propertyware (portal only)",
+    "price_samples": [],
+    "other_candidates": [],
+    "notes": "Management address 447 E Main St Suite 200, 614-827-1000. Rent only on Trulia/Rentable/HotPads/Zumper. No local listing page."
+  }
+]

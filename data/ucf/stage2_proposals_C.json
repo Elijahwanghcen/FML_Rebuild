@@ -1,0 +1,242 @@
+[
+ {
+  "objectID": "verve-orlando",
+  "backend": "entrata_pp",
+  "url": "https://verve-orlando.prospectportal.com/orlando/verve-orlando/student/",
+  "params": {},
+  "rows": 39,
+  "priced": 39,
+  "status": "ok",
+  "note": "Own site (verve-orlando.com, fp_units_modal_v2) sets hidePrice:true / 'Call For Pricing'. Its own Entrata portal (slug from the site's prospectportal links) prices every plan per bed per option, lease 08/18/2027-07/28/2028. 14 plans, 39 option rows."
+ },
+ {
+  "objectID": "hub-on-campus-orlando",
+  "backend": "text_plan_live",
+  "url": "https://huboncampus.com/orlando/floor-plans/",
+  "params": {
+   "render": true
+  },
+  "rows": 9,
+  "priced": 9,
+  "status": "ok",
+  "note": "Sightmap API carries no prices (745 bed rows, base_rent null). Rendered floor-plans page prints 'Starting at $X (plus fees)' per bed for all 9 plans (2x2..4x4 VIP). Labels come out letter-spaced ('2 x 2 B a l c o n y') because the site prints the name one letter per element; prices/beds/baths/sqft correct."
+ },
+ {
+  "objectID": "the-phoenix-orlando",
+  "backend": "entrata_pp",
+  "url": "https://www.livephoenixorlando.com/orlando/the-phoenix-orlando/conventional/",
+  "params": {},
+  "rows": 4,
+  "priced": 0,
+  "status": "unpriced_adapter_gap",
+  "note": "Site DOES show prices ($1,414-$1,699 'Starting from', 4 plans). ADAPTER MISSING: new Entrata card variant (.fp-card > .fp-details + .fee-transparency-wrapper .fee-transparency-text '$1,631/month', no .fp-options-table) \u2014 dom_extract.js entrata_pp variant A only reads rent inside .fp-options-table. Same page's JSON-LD ApartmentComplex.accommodationFloorPlan has name/beds/sqft + additionalProperty 'Monthly Rent' minValue/maxValue, but jsonld_floorplans ignores additionalProperty and plain HTTP is 403. text_plan_live render = no_rows (beds/baths on separate lines). Keep entrata_pp unpriced until entrata_pp reads .fee-transparency-text outside the options table."
+ },
+ {
+  "objectID": "the-rook-orlando",
+  "backend": "text_plan_live",
+  "url": "https://www.livetherook.com/floor-plans/",
+  "params": {
+   "render": true
+  },
+  "rows": 16,
+  "priced": 16,
+  "status": "ok",
+  "note": "Plain HTTP page has no prices (script-drawn); params.render=true prices all 16 plans."
+ },
+ {
+  "objectID": "solis-at-winter-park-apartments",
+  "backend": "text_plan_live",
+  "url": "https://www.soliswinterparkflorida.com/apartments/fl/winter-park/floor-plans",
+  "params": {
+   "render": true
+  },
+  "rows": 3,
+  "priced": 3,
+  "status": "ok_partial",
+  "note": "Sightmap API unpriced; g5_sniff 53 units unpriced. Rendered: A1 $1,490 total ($1,349 base), A2 $1,429 ($1,288), B1 $1,592 ($1,451); B2 (4th plan) not rendered. G5 site. text_plan_live render reads only the cards drawn in the floor-plan carousel (first 3 here) and takes the first $ on the card, which on G5 'Total Monthly Leasing Price / Base Rent' cards is the TOTAL. Better fix (shared code, not edited): g5_sniff sees every plan via inventory.g5marketingcloud.com/graphql but looks for prices[].priceType=='min_rent'; G5 now sends priceType 'rate' (base) and 'total_rent', plus floorplan-level startingRate/totalRentStarting in the ApartmentComplex query. With that one-line change g5_sniff would price all plans."
+ },
+ {
+  "objectID": "valencia-park-apartments",
+  "backend": "text_plan_live",
+  "url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/floor-plans",
+  "params": {
+   "render": true
+  },
+  "rows": 4,
+  "priced": 4,
+  "status": "ok_partial",
+  "note": "2 real plans (2/2 981sf 'Starting at $1,445', 3/2 1,149sf $1,676); adapter emits each twice (one copy labelled 'add' / '3 bed / 2 bath', no sqft) \u2014 dedupe on beds+price or prefer g5_sniff once fixed. G5 site. text_plan_live render reads only the cards drawn in the floor-plan carousel (first 3 here) and takes the first $ on the card, which on G5 'Total Monthly Leasing Price / Base Rent' cards is the TOTAL. Better fix (shared code, not edited): g5_sniff sees every plan via inventory.g5marketingcloud.com/graphql but looks for prices[].priceType=='min_rent'; G5 now sends priceType 'rate' (base) and 'total_rent', plus floorplan-level startingRate/totalRentStarting in the ApartmentComplex query. With that one-line change g5_sniff would price all plans."
+ },
+ {
+  "objectID": "retreat-at-valencia-apartment-homes",
+  "backend": "rentcafe_cards",
+  "url": "https://www.retreatatvalencia.com/floorplans",
+  "params": {},
+  "rows": 5,
+  "priced": 5,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced. Market + Affordable plans $1,199-$1,799; concession '$1000 OFF SELECT UNITS'. 1BR/2BR Market cards show 'call for details' and are dropped."
+ },
+ {
+  "objectID": "highpoint-club",
+  "backend": "text_plan_live",
+  "url": "https://www.highpointclub.com/apartments/fl/orlando/floor-plans",
+  "params": {
+   "render": true
+  },
+  "rows": 3,
+  "priced": 3,
+  "status": "ok_partial",
+  "note": "Plain HTTP no_rows; render prices A1T/A1L/A1R ($1,334-$1,435). g5_sniff lists 6 plans (B1L/B1P/B1T missing from render). G5 site. text_plan_live render reads only the cards drawn in the floor-plan carousel (first 3 here) and takes the first $ on the card, which on G5 'Total Monthly Leasing Price / Base Rent' cards is the TOTAL. Better fix (shared code, not edited): g5_sniff sees every plan via inventory.g5marketingcloud.com/graphql but looks for prices[].priceType=='min_rent'; G5 now sends priceType 'rate' (base) and 'total_rent', plus floorplan-level startingRate/totalRentStarting in the ApartmentComplex query. With that one-line change g5_sniff would price all plans."
+ },
+ {
+  "objectID": "goldenrod-pointe-apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.goldenrodpointeapts.com/floorplans",
+  "params": {},
+  "rows": 2,
+  "priced": 2,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced."
+ },
+ {
+  "objectID": "waterford-east-apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.waterfordeast.com/floorplans",
+  "params": {},
+  "rows": 6,
+  "priced": 6,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced."
+ },
+ {
+  "objectID": "oviedo-town-centre-apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.oviedotowncentre.com/floorplans",
+  "params": {},
+  "rows": 3,
+  "priced": 3,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced."
+ },
+ {
+  "objectID": "academy-on-eastern-lake",
+  "backend": "rentcafe_cards",
+  "url": "https://www.academyoneasternlake.com/floorplans",
+  "params": {},
+  "rows": 6,
+  "priced": 6,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced."
+ },
+ {
+  "objectID": "central-place-at-winter-park",
+  "backend": "text_plan_live",
+  "url": "https://www.robbinspropertyllc.com/apartments/fl/winter-park/central-place-winter-park/floor-plans",
+  "params": {
+   "render": true
+  },
+  "rows": 5,
+  "priced": 5,
+  "status": "ok",
+  "note": "Plain HTTP no_rows; render prices all 5 plans (A1,A2,B1,B2,C1 = g5_sniff plan list). G5 site: price may be total-with-fees if the card shows both. G5 site. text_plan_live render reads only the cards drawn in the floor-plan carousel (first 3 here) and takes the first $ on the card, which on G5 'Total Monthly Leasing Price / Base Rent' cards is the TOTAL. Better fix (shared code, not edited): g5_sniff sees every plan via inventory.g5marketingcloud.com/graphql but looks for prices[].priceType=='min_rent'; G5 now sends priceType 'rate' (base) and 'total_rent', plus floorplan-level startingRate/totalRentStarting in the ApartmentComplex query. With that one-line change g5_sniff would price all plans."
+ },
+ {
+  "objectID": "the-strand",
+  "backend": "rentcafe_cards",
+  "url": "https://www.liveatthestrand.com/floorplans",
+  "params": {},
+  "rows": 12,
+  "priced": 12,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced."
+ },
+ {
+  "objectID": "the-palmer-apartments",
+  "backend": "text_plan_live",
+  "url": "https://www.thepalmerluxuryliving.com/apartments/fl/orlando/floor-plans",
+  "params": {
+   "render": true
+  },
+  "rows": 3,
+  "priced": 2,
+  "status": "ok_partial",
+  "note": "Render: A1 unpriced, A2 $1,750, A3 $1,785; g5_sniff lists 7 plans (A2,A3,B1-B4,C1). G5 site. text_plan_live render reads only the cards drawn in the floor-plan carousel (first 3 here) and takes the first $ on the card, which on G5 'Total Monthly Leasing Price / Base Rent' cards is the TOTAL. Better fix (shared code, not edited): g5_sniff sees every plan via inventory.g5marketingcloud.com/graphql but looks for prices[].priceType=='min_rent'; G5 now sends priceType 'rate' (base) and 'total_rent', plus floorplan-level startingRate/totalRentStarting in the ApartmentComplex query. With that one-line change g5_sniff would price all plans."
+ },
+ {
+  "objectID": "enclave-at-alafaya-apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.enclaveatalafaya.com/floorplans",
+  "params": {},
+  "rows": 4,
+  "priced": 4,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced."
+ },
+ {
+  "objectID": "tuskawilla-at-winter-springs",
+  "backend": "text_plan_live",
+  "url": "https://www.tuskawillaatwintersprings.com/apartments/fl/winter-springs/floor-plans",
+  "params": {
+   "render": true
+  },
+  "rows": 3,
+  "priced": 3,
+  "status": "ok_partial",
+  "note": "Render prices Azalea/Gardenia/Camelia ($1,434-$1,602); g5_sniff lists 7 plans (Hibiscus, Lily, Magnolia, Orchid missing). G5 site. text_plan_live render reads only the cards drawn in the floor-plan carousel (first 3 here) and takes the first $ on the card, which on G5 'Total Monthly Leasing Price / Base Rent' cards is the TOTAL. Better fix (shared code, not edited): g5_sniff sees every plan via inventory.g5marketingcloud.com/graphql but looks for prices[].priceType=='min_rent'; G5 now sends priceType 'rate' (base) and 'total_rent', plus floorplan-level startingRate/totalRentStarting in the ApartmentComplex query. With that one-line change g5_sniff would price all plans."
+ },
+ {
+  "objectID": "atlas-at-winter-park",
+  "backend": "text_plan_live",
+  "url": "https://www.liveatlasatwinterpark.com/apartments/fl/winter-park/floor-plans",
+  "params": {
+   "render": true
+  },
+  "rows": 3,
+  "priced": 3,
+  "status": "ok_partial",
+  "note": "Render prices Palm/Beechnut/Camelia ($1,209-$1,364); g5_sniff lists 6 plans (Aspen, Cypress, Willow missing). G5 site. text_plan_live render reads only the cards drawn in the floor-plan carousel (first 3 here) and takes the first $ on the card, which on G5 'Total Monthly Leasing Price / Base Rent' cards is the TOTAL. Better fix (shared code, not edited): g5_sniff sees every plan via inventory.g5marketingcloud.com/graphql but looks for prices[].priceType=='min_rent'; G5 now sends priceType 'rate' (base) and 'total_rent', plus floorplan-level startingRate/totalRentStarting in the ApartmentComplex query. With that one-line change g5_sniff would price all plans."
+ },
+ {
+  "objectID": "calibre-bend-apartments",
+  "backend": "text_plan_live",
+  "url": "https://www.calibrebendfl.com/winter-park/calibre-bend-apartments/",
+  "params": {
+   "render": true
+  },
+  "rows": 10,
+  "priced": 8,
+  "status": "ok",
+  "note": "Plain HTTP 403 (Entrata) -> render fixes it. 8 plans priced ($1,614-$1,933 'From'), but labels come out 'Beds / Baths' and no sqft, plus 2 unpriced filler rows ('1 bed / 1 bath', '2 bed / 2 bath'). Same Entrata fee-transparency card variant as the-phoenix-orlando (entrata_pp on .../conventional/ = no_rows); JSON-LD has the clean list (Shore/Breaker/Cove/Dunes Up/Downstairs, sqft 773-1198, rent min/max). Fixing entrata_pp for that variant would give clean names."
+ },
+ {
+  "objectID": "vista-pines-apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.vistapinesapartments.com/floorplans",
+  "params": {},
+  "rows": 4,
+  "priced": 4,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced."
+ },
+ {
+  "objectID": "oak-reserve-at-winter-park",
+  "backend": "rentcafe_cards",
+  "url": "https://www.oakreserveapts.com/floorplans",
+  "params": {},
+  "rows": 1,
+  "priced": 1,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced. Only 'The Charleston' ($1,325) shows a price today; the other plans show no price and are dropped."
+ },
+ {
+  "objectID": "chapel-trace-apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.chapel-trace-apts.com/floorplans",
+  "params": {},
+  "rows": 2,
+  "priced": 2,
+  "status": "ok",
+  "note": "rentcafe_ysi returns no_rows live; rentcafe_cards (dom_rentcafe_cards.js) reads the cards. Raw rows carry base_rent (not price_min); convert() maps base_rent -> price_min, so they ARE priced."
+ }
+]

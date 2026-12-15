@@ -19,7 +19,7 @@ one manager's website go in HOST_ADAPTERS or the campus config key "listing_adap
 import json, os, re, subprocess, sys
 from pathlib import Path
 from urllib.parse import urlparse
-from common import ROOT, norm_name, is_ils
+from common import ROOT, norm_name, is_ils, is_locator
 
 LEGACY = ROOT / "reference" / "legacy_ut_scraper" / "extractors"
 sys.path.insert(0, str(LEGACY))
@@ -28,8 +28,9 @@ from common import UA as _UA  # noqa: E402
 HX.UA = _UA   # http_extractors.py is a byte copy with a Chrome/126 UA that SiteGround now refuses (common.UA)
 
 DOM_JS = LEGACY / "dom_extract.js"
-VERSION = 10         # bump when detection/adapters change: cached listings.json with a lower version is redone
+VERSION = 11         # bump when detection/adapters change: cached listings.json with a lower version is redone
                      # 10 (11-24): plan-image post-pass (plan_images.py), jsonld_floorplans, elementor_fp_posts
+                     # 11 (12-15): post_fallbacks (price_fallback.py): one hop, range fallback, no_public_pricing evidence
 
 # Leasing platforms that publish a machine-readable feed. If one is fingerprinted and no adapter returned rows,
 # the building is flagged in the QC report (a parser is missing or the markers changed).
@@ -67,7 +68,8 @@ HOST_ADAPTERS = {
 }
 DOM_BACKENDS = {"rentcafe_cards", "entrata_pp", "landmark", "rambler_lvbode", "sinclair_wp", "repli360", "jonah_fp", "yugo", "ion_wp",
                 "rentcafe_ysi", "rise_units", "villas_wp", "gogetter_wc_floorplans", "g5_sniff", "realpage_sniff"}
-UNIT_PRICED = {"buildium_search", "appfolio_listings", "duda_appfolio_feed", "uptown_realty"}
+UNIT_PRICED = {"rentpress_embed", "buildium_search", "appfolio_listings", "duda_appfolio_feed", "uptown_realty", "pella_search",
+               "rentengine_rendered"}
 _acc_cache = {}      # list_id -> API json (shared by sister buildings on one ACC page)
 
 
@@ -1002,6 +1004,289 @@ def jsonld_floorplans(url, params):
 HX.EXTRACTORS["jsonld_floorplans"] = jsonld_floorplans
 
 
+def union_crm_fp(url, params):
+    """Union CRM ('gounion') sites, e.g. every Mark-Taylor community page (ASU 2026-12-14). The floor-plans page is
+    an empty React shell; the browser GETs https://my.gounion.com/api/v1/corporate/property/<id>/floor_plans/ with
+    an X-Domain header naming the site (mark-taylor.com). No login, plain JSON: one object per plan with min_rent,
+    available (units free now), bedrooms, bathrooms, square_footage, images. params: property_id (the "property"
+    number beside "seo_url" in the page data), x_domain (default mark-taylor.com). Only configs that name this
+    extractor use it; detection does not pick it."""
+    import urllib.request
+    pid = params["property_id"]
+    req = urllib.request.Request(f"https://my.gounion.com/api/v1/corporate/property/{pid}/floor_plans/", headers={
+        "User-Agent": HX.UA, "Accept": "application/json", "X-Domain": params.get("x_domain") or "mark-taylor.com",
+        "Referer": url})
+    with urllib.request.urlopen(req, timeout=45) as r:
+        plans = json.loads(r.read().decode("utf-8", errors="replace"))
+    out = []
+    for p in plans if isinstance(plans, list) else []:
+        units = [u for u in p.get("units") or [] if isinstance(u, dict)]
+        hidden = any((u.get("owning_property") or {}).get("hide_pricing_on_sites") not in (None, "NO_HIDING") for u in units[:1])
+        avail = int(p.get("available") or 0)
+        price = HX._num(p.get("min_rent")) if (p.get("min_rent") and avail > 0 and not hidden) else ""
+        beds = p.get("bedrooms"); baths = p.get("bathrooms")
+        img = (p.get("images") or [""])[0]
+        out.append(HX._row(unit_or_floorplan_label=p.get("display_name") or p.get("plan") or "",
+                           beds="" if beds is None else str(int(beds)), baths="" if baths is None else f"{baths:g}",
+                           sqft=str(p.get("square_footage") or ""), base_rent=price,
+                           price_basis="base" if price != "" else "",
+                           availability=(f"{avail} available, starting at" if avail > 0 else "no units available now"),
+                           layout_image_url=img,
+                           price_status="listed" if price != "" else "not_publicly_listed"))
+    return out
+
+
+HX.EXTRACTORS["union_crm_fp"] = union_crm_fp
+
+
+def hyphen_plan_lines(url, params):
+    """Small static sites that print each plan as a heading line '<Spacious> 1-Bedroom, 1-Bath | ...' followed within
+    three lines by '$1,455 / month' (Apache Rock Apartments, ASU 2026-12-14). text_plan_live misses the hyphenated
+    '1-Bedroom' form. Opt-in by config only; detection does not pick it."""
+    from webtext import to_text
+    h = HX.fetch(url) or ""
+    if params.get("render") or len(h) < 5000:          # script shell: read the rendered page
+        h = _rendered(url)
+    lines = [l.strip() for l in to_text(h).split("\n") if l.strip()]
+    out, seen = [], set()
+    for i, l in enumerate(lines):
+        m = re.search(r"\b(studio|\d)[-\s]bed(?:room)?s?\b[,/|\s]*(?:(\d(?:\.\d)?)[-\s]bath(?:room)?s?)?", l, re.I)
+        if not m or len(l) > 120:
+            continue
+        price = ""
+        for nxt in lines[i + 1:i + 4]:
+            pm = re.match(r"^\$\s?([\d,]{3,6})(?:\.\d\d)?\s*(?:/\s*(?:month|mo))?", nxt, re.I)
+            if pm:
+                price = HX._num(pm.group(1)); break
+        if price == "" or price < HX.MIN_PLAUSIBLE_RENT:
+            continue
+        label = l.split("|")[0].strip()
+        if label in seen:
+            continue
+        seen.add(label)
+        beds = "0" if m.group(1).lower() == "studio" else m.group(1)
+        out.append(HX._row(unit_or_floorplan_label=label, beds=beds, baths=m.group(2) or "", base_rent=price,
+                           price_basis="base", availability="price as printed on the floor-plans page",
+                           price_status="listed"))
+    return out
+
+
+HX.EXTRACTORS["hyphen_plan_lines"] = hyphen_plan_lines
+
+
+def field_plan_cards(url, params):
+    """Plan cards that print labelled fields one per line (ASU 2026-12-14): the marketapts.com template
+    (Willow Creek, Emerson Park, Emerson Square: 'STDO-405 / Sq Feet: 405 / Bedrooms: 1 / Bathrooms: 0 / Deposit: /
+    $200.00 / $ 1079.00 / per month / Starting at') and manager pages like kaykayrealty.com ('Bed(s): 1 / Bath(s): 1 /
+    SqFt: 658-663 / Rent: $1051 - $1262 / Deposit: ...'). Deposit amounts are skipped. Plain HTTP, rendered page when
+    the fields are drawn by script. Opt-in by config only; detection does not pick it."""
+    from webtext import to_text
+    def lines_of(h):
+        return [l.strip() for l in to_text(h or "").split("\n") if l.strip()]
+    BED = re.compile(r"^(?:Bedrooms|Bed\(s\)|Beds)\s*:\s*(studio|\d+)", re.I)
+    lines = lines_of(HX.fetch(url))
+    if not any(BED.match(l) for l in lines):
+        lines = lines_of(_rendered(url))
+    out, seen = [], set()
+    for i, l in enumerate(lines):
+        m = BED.match(l)
+        if not m:
+            continue
+        beds = "0" if m.group(1).lower() == "studio" else m.group(1)
+        win = lines[i + 1:i + 10]
+        baths = sqft = price = hi = ""
+        for j, w in enumerate(win):
+            if BED.match(w):
+                break
+            if (b := re.match(r"^Bath(?:room)?s?(?:\(s\))?\s*:\s*([\d.]+)", w, re.I)) and baths == "":
+                baths = b.group(1)
+            if (q := re.match(r"^(?:Sq\.?\s*F(?:ee)?t|SqFt)\s*:\s*([\d,]+)", w, re.I)) and sqft == "":
+                sqft = q.group(1).replace(",", "")
+            if (r := re.match(r"^Rent\s*:\s*\$\s?([\d,]+(?:\.\d\d)?)(?:\s*-\s*\$\s?([\d,]+(?:\.\d\d)?))?", w, re.I)) and price == "":
+                price = HX._num(r.group(1)); hi = HX._num(r.group(2)) if r.group(2) else ""
+            pm = re.match(r"^\$\s?([\d,]+(?:\.\d\d)?)$", w)
+            if pm and price == "" and not (j and re.match(r"^Deposit", win[j - 1], re.I)) and \
+                    j + 1 < len(win) and re.search(r"per month|/\s*mo", win[j + 1], re.I):
+                price = HX._num(pm.group(1))
+        name = ""
+        back = lines[max(0, i - 3):i]
+        for k in range(len(back) - 1, -1, -1):
+            if re.match(r"^(?:Sq\.?\s*F|SqFt|Bath|Deposit|Rent|Bed|\$|\[|\(img|per month|Starting)", back[k], re.I):
+                continue
+            if len(back[k]) <= 40:
+                name = back[k]
+            break
+        if not sqft:
+            q = next((re.match(r"^(?:Sq\.?\s*F(?:ee)?t|SqFt)\s*:\s*([\d,]+)", b, re.I) for b in back if re.match(r"^(?:Sq\.?\s*F(?:ee)?t|SqFt)\s*:", b, re.I)), None)
+            sqft = q.group(1).replace(",", "") if q else ""
+        label = name or f"{beds} bed / {baths or '?'} bath"
+        if price != "" and price < HX.MIN_PLAUSIBLE_RENT:
+            price = ""
+        key = (label, beds, baths, sqft, price)
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(HX._row(unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=price,
+                           price_basis="base" if price != "" else "",
+                           availability=(f"advertised range ${int(price)}-${int(hi)}" if price != "" and hi else
+                                         ("starting at" if price != "" else "plan listed with no price")),
+                           price_status="listed" if price != "" else "not_publicly_listed"))
+    return out if len(out) <= 60 else []
+
+
+HX.EXTRACTORS["field_plan_cards"] = field_plan_cards
+
+
+def stacked_plan_lines(url, params):
+    """Site-builder plan cards that stack each fact on its own line (ASU 2026-12-14): '2 Bed / | / 2 Bath / | /
+    950 Sq. Ft. / $500 / Starting at / $1,299' (1133 West Fifth) or label-then-value 'Price / $1100 & up / Sq Ft / 642 /
+    Beds / 1 / Baths / 1' (Tempe Cottages). A price right after 'Starting at' or 'Price' wins; a bare $ line counts only
+    when no such label is in the card. Plain HTTP, rendered page as fallback. Opt-in by config only."""
+    from webtext import to_text
+    def lines_of(h):
+        return [l.strip() for l in to_text(h or "").split("\n") if l.strip() and l.strip() not in ("|", "·")]
+    BED = re.compile(r"^(?:(studio)|(\d)\s*(?:bed(?:room)?s?|br))$", re.I)
+    def is_bed(ls, i):
+        if (bm := BED.match(ls[i])):
+            return bm.group(1) or bm.group(2)
+        if ls[i].lower() == "beds" and i + 1 < len(ls) and re.fullmatch(r"\d", ls[i + 1]):
+            return ls[i + 1]
+        return None
+    def parse(ls):
+        return _stacked_parse(ls, is_bed, BED, bool(params.get("price_before")))
+    def priced(rows):
+        return sum(1 for r in rows if r["base_rent"] != "")
+    rows = parse(lines_of(HX.fetch(url)))
+    if params.get("render") or not priced(rows):     # prices filled by script ('Starting at $-->'): rendered page
+        r2 = parse(lines_of(_rendered(url)))
+        if (priced(r2), len(r2)) > (priced(rows), len(rows)):
+            rows = r2
+    if priced(rows):           # an unpriced copy of a priced card (desktop + mobile) is noise
+        rows = [r for r in rows if r["base_rent"] != "" or not any(
+            o["base_rent"] != "" and ((o["beds"], o["sqft"]) == (r["beds"], r["sqft"]) or
+                                      o["unit_or_floorplan_label"] == r["unit_or_floorplan_label"]) for o in rows)]
+    return rows if len(rows) <= 60 else []
+
+
+def _stacked_parse(lines, is_bed, BED, price_before=False):
+    out, seen = [], {}
+    def bath_near(i):
+        return any(re.match(r"^(\d(?:\.\d)?\s*(?:bath|ba\b)|baths?$)", w, re.I) for w in lines[i + 1:i + 3])
+    beds_at = [i for i in range(len(lines)) if is_bed(lines, i) is not None and bath_near(i)
+               and not (i and is_bed(lines, i - 1) is not None)]      # 'Studio / Studio / 1.0 BA': one card
+    for n, i in enumerate(beds_at):
+        b = is_bed(lines, i)
+        lo = max(0, i - 8, (beds_at[n - 1] + 2) if n else 0)
+        hi = min(len(lines), i + 9, beds_at[n + 1] if n + 1 < len(beds_at) else len(lines))
+        win = lines[lo:hi]
+        price = ""
+        if price_before:         # params.price_before: '[Starting at $1,040 / Rillito / 1 bed / 1 bath' (505 West)
+            for w in reversed(lines[lo:i]):
+                if (sm := re.match(r"^\[?(?:starting at|from)\s*\$\s?([\d,]{3,6})", w, re.I)):
+                    price = HX._num(sm.group(1)); break
+        for j, w in enumerate([] if price_before else win):
+            if (sm := re.match(r"^(?:starting at|from)\s*\$\s?([\d,]{3,6})", w, re.I)) and j > i - lo:
+                price = HX._num(sm.group(1)); break
+            if re.match(r"^(starting at|price)$", w, re.I) and j + 1 < len(win):
+                pm = re.match(r"^\$\s?([\d,]{3,6})", win[j + 1])
+                if pm:
+                    price = HX._num(pm.group(1)); break
+        if price == "" and not price_before:          # no 'Starting at' / 'Price' label: a '$1,199 / mo' line after the bed line
+            for w in lines[i + 1:hi]:
+                if (pm := re.match(r"^\$\s?([\d,]{3,6})\s*/\s*(?:mo|month)\b", w, re.I)):
+                    price = HX._num(pm.group(1)); break
+        baths = sqft = ""
+        for j, w in enumerate(win):
+            if (m := re.match(r"^(\d(?:\.\d)?)\s*(?:bath|ba\b)", w, re.I)) and not baths:
+                baths = m.group(1)
+            if w.lower() == "baths" and j + 1 < len(win) and re.fullmatch(r"\d(?:\.\d)?", win[j + 1]) and not baths:
+                baths = win[j + 1]
+            if (m := re.match(r"^([\d,]{3,5})\s*sq\.?\s*ft", w, re.I)) and not sqft:
+                sqft = m.group(1).replace(",", "")
+            if w.lower() in ("sq ft", "sq. ft.", "sqft") and j + 1 < len(win) and re.fullmatch(r"[\d,]{3,5}", win[j + 1]) and not sqft:
+                sqft = win[j + 1].replace(",", "")
+        name = next((w for w in reversed(lines[max(0, i - 3):i]) if re.fullmatch(r"[A-Z]{1,3}\d{0,2}[A-Z]?|Floorplan \w+", w)), "") or \
+            next((w for w in reversed(lines[max(0, i - 2):i]) if not BED.match(w) and len(w) <= 30 and re.search(r"[A-Za-z]\d|\d[A-Za-z]", w)
+                  and not w.startswith(("[", "(", "$"))), "")
+        if price_before and not name and i and len(lines[i - 1]) <= 40 and not re.match(r"^[\[($]", lines[i - 1]):
+            name = lines[i - 1]
+        if price != "" and price < HX.MIN_PLAUSIBLE_RENT:
+            price = ""
+        bd = "0" if b.lower() == "studio" else b
+        label = name or f"{bd} bed / {baths or '?'} bath"
+        key = (bd, baths, sqft, price)
+        if key in seen:              # the same card printed twice (desktop + mobile): keep the named copy
+            if name and not re.search(r"bed / ", out[seen[key]]["unit_or_floorplan_label"]) is None:
+                out[seen[key]]["unit_or_floorplan_label"] = label
+            continue
+        seen[key] = len(out)
+        out.append(HX._row(unit_or_floorplan_label=label, beds=bd, baths=baths, sqft=sqft, base_rent=price,
+                           price_basis="base" if price != "" else "",
+                           availability="starting at" if price != "" else "plan listed with no price",
+                           price_status="listed" if price != "" else "not_publicly_listed"))
+    return out
+
+
+HX.EXTRACTORS["stacked_plan_lines"] = stacked_plan_lines
+
+
+def entrata_unit_cards(url, params):
+    """Entrata's 2026 property-site theme, read from the rendered page (ASU 2026-12-14: Modera Rio Salado, The Warhol,
+    The Madery, Solaire on Scottsdale). Unit cards print '# / 2021 / 1 Bed, 1 Bath / 638 SqFt / A02 / Rent at $1,750';
+    plan cards print 'Manhattan Special / 2 Bed, 1 Bath, 837 SqFt 4 Available / Starting from $1,299/month'.
+    entrata_pp reads these pages' names but not their prices. Opt-in by config only; detection does not pick it."""
+    from webtext import to_text
+    raw = [l.strip() for l in to_text(_rendered(url)).split("\n") if l.strip()]
+    lines = []
+    for l in raw:            # third layout (The Warhol, The Madery): 'S1P / Studio / / 1 Bath / — / 600 sq. ft / $927 – $1,030/month'
+        if lines and l.startswith("/ ") and re.fullmatch(r"(?:studio|\d+\s*Bed)", lines[-1], re.I):
+            lines[-1] = lines[-1] + " " + l
+        else:
+            lines.append(l)
+    BB = re.compile(r"^(studio|\d+)\s*(?:Bed)?\s*[,/]\s*([\d.]+)\s*Bath(?:,\s*([\d,]+)\s*SqFt)?", re.I)
+    PR = re.compile(r"(?:Rent at|Starting from|Starting at|From)?\s*\$\s?([\d,]{3,6})(?:\s*/\s*month)?", re.I)
+    out, seen = [], set()
+    for i, l in enumerate(lines):
+        m = BB.match(l)
+        if not m:
+            continue
+        beds = "0" if m.group(1).lower() == "studio" else m.group(1)
+        sqft = (m.group(3) or "").replace(",", "")
+        unit = lines[i - 1] if i and re.fullmatch(r"[A-Z]?\d{2,5}[A-Z]?", lines[i - 1]) and i > 1 and lines[i - 2] == "#" else ""
+        nxt = lines[i + 1:i + 6]
+        plan = ""
+        if not sqft:
+            q = next((re.match(r"^([\d,]{3,5})\s*sq\.?\s*ft", w, re.I) for w in nxt[:3] if re.match(r"^[\d,]{3,5}\s*sq\.?\s*ft", w, re.I)), None)
+            sqft = q.group(1).replace(",", "") if q else ""
+        if unit:
+            if nxt and (q := re.match(r"^([\d,]{3,5})\s*SqFt$", nxt[0], re.I)):
+                sqft = q.group(1).replace(",", ""); plan = nxt[1] if len(nxt) > 1 else ""
+        else:
+            plan = lines[i - 1] if i and len(lines[i - 1]) <= 60 and not lines[i - 1].startswith(("[", "(img")) else ""
+        price = ""
+        for w in nxt:
+            if BB.match(w) or w == "#":
+                break
+            pm = PR.search(w) if re.search(r"\$", w) and not re.search(r"deposit|fee|app", w, re.I) else None
+            if pm:
+                price = HX._num(pm.group(1)); break
+        if price != "" and price < HX.MIN_PLAUSIBLE_RENT:
+            price = ""
+        label = f"{plan} — {unit}" if unit and plan else (plan or unit or f"{beds} bed / {m.group(2)} bath")
+        key = (label, price)
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(HX._row(unit_or_floorplan_label=label, beds=beds, baths=m.group(2), sqft=sqft, base_rent=price,
+                           price_basis="base" if price != "" else "",
+                           availability=("available unit" if unit else "starting at") if price != "" else "no price shown (none available)",
+                           price_status="listed" if price != "" else "not_publicly_listed"))
+    return out
+
+
+HX.EXTRACTORS["entrata_unit_cards"] = entrata_unit_cards
+
+
 def elementor_fp_posts(url, params):
     """WordPress + Elementor 'Posts' widget over a floor_plans post type: <article class="... type-floor_plans">
     with a thumbnail <img>, <h3 class="elementor-post__title"> and an excerpt '1 bed | 1 bath | 408sqft'.
@@ -1061,6 +1346,10 @@ PLAN_LINE = re.compile(
     r"(?P<beds>studio|efficiency|\d)\s*(?:bed(?:room)?s?|br|bd)\b[^\n$]{0,12}?(?P<baths>\d(?:\.\d)?)\s*(?:bath(?:room)?s?|bth|ba)\b"
     r"(?:[^\n$]{0,16}?(?P<sqft>[\d,]{3,5})\s*(?:sq\.?\s*ft|sqft|square feet|sf)\b)?", re.I)
 PRICE = re.compile(r"\$\s?([\d,]{3,6})(?:\.\d\d)?")
+# params.studio_lines (opt-in, Ohio State 2026-12-14, Makley Place): 'Studio | 1 Bath | 489 Sq. Ft.' has no 'bed' word
+PLAN_LINE_STUDIO = re.compile(
+    r"(?P<beds>studio|efficiency|\d)\s*(?:(?<=studio)|(?<=efficiency)|bed(?:room)?s?|br|bd)\b[^\n$]{0,12}?(?P<baths>\d(?:\.\d)?)\s*(?:bath(?:room)?s?|bth|ba)\b"
+    r"(?:[^\n$]{0,16}?(?P<sqft>[\d,]{3,5})\s*(?:sq\.?\s*ft|sqft|square feet|sf)\b)?", re.I)
 
 
 def text_plan_list(url, params):
@@ -1076,9 +1365,10 @@ def text_plan_list(url, params):
     return _text_plan_rows(pages)
 
 
-def _text_plan_rows(pages):
+def _text_plan_rows(pages, plan_line=None):
     """Plan lines from page HTML; the first page that yields rows wins (shared by text_plan_list and text_plan_live)."""
     from webtext import to_text
+    PLAN_LINE = plan_line or globals()["PLAN_LINE"]
     out, seen = [], set()
     for html in pages:
         if not html:
@@ -1130,8 +1420,10 @@ def text_plan_live(url, params):
     """text_plan_list on the LIVE page: fetch params.urls (or url) with the pipeline's HTTP client and read printed plan
     lines. Production-safe replacement for text_plan_list, which reads saved HTML and is refused in refresh runs.
     Added 2026-11-25: 19 A&M sites gave the same rows live as from their saved copies."""
-    pages = (HX.fetch(u) for u in (params.get("urls") or [url]) if u)
-    return _text_plan_rows(pages)
+    # params.render (opt-in, ASU 2026-12-14): the plan cards are drawn by script, so read the headless-rendered page.
+    get = _rendered if params.get("render") else HX.fetch
+    pages = (get(u) for u in (params.get("urls") or [url]) if u)
+    return _text_plan_rows(pages, PLAN_LINE_STUDIO if params.get("studio_lines") else None)
 
 
 HX.EXTRACTORS["text_plan_live"] = text_plan_live
@@ -1319,11 +1611,18 @@ def inventory_models(url, params):
         return []
     models, _ = json.JSONDecoder().raw_decode(h[i + len('"models":'):])
     out = []
+    # params.tag (opt-in, Ohio State 2026-12-14): a manager's /models page lists several communities, each model
+    # tagged with its community ("tags": ["Grandview Village"]); keep only that tag. Rent -1 / 0 means no price.
+    tag = (params or {}).get("tag")
     for m in models:
         if not isinstance(m, dict) or m.get("disabled") is True:
             continue
+        if tag and (tag not in (m.get("tags") or []) or not m.get("label")):
+            continue
         rent, sq = m.get("rent") or {}, m.get("sqft") or {}
         lo, hi = rent.get("min"), rent.get("max")
+        if isinstance(lo, (int, float)) and lo <= 0:
+            lo = hi = None
         img = next((f"https://ucarecdn.com/{x['uuid']}/" for x in m.get("images") or []
                     if isinstance(x, dict) and x.get("uuid")), "")
         label = " ".join(x for x in [str(m.get("id") or ""), f"({m['label']})" if m.get("label") else ""] if x)
@@ -1419,6 +1718,400 @@ def cg_synergy(url, params):
 HX.EXTRACTORS["cg_synergy"] = cg_synergy
 
 
+def pella_search(url, params):
+    """Pella Company (pellaco.com, Drupal; Ohio State 2026-12-14). Every rentable unit is its own node; the site search
+    /property-search?keys=<words> lists them as teasers: title (address + apt), '<N> Bedroom(s)' / 'Efficiency',
+    '$X /month', 'Available <date>' or class not-available (leased; the teaser still shows its rent). The unfiltered
+    list hides some units, so search by keyword. params.keys = search words (street number + name),
+    params.address_match = title prefixes to keep (normalised: lower case, no dots), so '30 e lane' does not take
+    '130 E Woodruff'. One row per unit, whole-unit rent. Plain HTTP; teasers carry no baths or sqft."""
+    import html as _h
+    from urllib.parse import quote_plus
+    origin = re.match(r"(https?://[^/]+)", url).group(1)
+    norm = lambda s: " ".join(re.sub(r"[.,]", " ", s or "").lower().split())
+    match = [norm(m) for m in params.get("address_match") or []]
+    rows, seen = [], set()
+    for page in range(0, 12):
+        h = HX.fetch(f"{origin}/property-search?keys={quote_plus(params['keys'])}&page={page}")
+        cards = re.findall(r'<a href="(/properties/[^"]+)" class="property-teaser([^"]*)">(.*?)</a>', h or "", re.S)
+        new = [c for c in cards if c[0] not in seen]
+        if not new:
+            break                       # past the last page Drupal repeats the last one
+        for href, cls, body in new:
+            seen.add(href)
+            t = re.search(r"<h2><span>(.*?)</span>", body, re.S)
+            title = " ".join(_h.unescape(re.sub(r"<[^>]+>", " ", t.group(1))).split()) if t else ""
+            if match and not any(norm(title).startswith(m) for m in match):
+                continue
+            kind = re.search(r"<strong>(.*?)</strong>", body, re.S)
+            kind = " ".join(re.sub(r"<[^>]+>", " ", kind.group(1)).split()) if kind else ""
+            bm = re.match(r"(\d+)", kind)
+            beds = bm.group(1) if bm else ("0" if re.search(r"efficiency|studio", kind, re.I) else "")
+            pm = re.search(r"\$\s?([\d,]+(?:\.\d\d)?)\s*/\s*month", body)
+            rent = HX._num(pm.group(1)) if pm else ""
+            av = re.search(r'available-date">(.*?)<', body)
+            avail = av.group(1).strip() if av else ("not available (leased); rent as listed" if "not-available" in cls else "")
+            rows.append(HX._row(unit_or_floorplan_label=title, beds=beds, base_rent=rent,
+                                price_basis="base" if rent != "" else "",
+                                availability=avail + (f" [{kind}]" if kind and not bm else ""),
+                                price_status="listed" if rent != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["pella_search"] = pella_search
+
+RE_CARD = re.compile(r"\$([\d,]{3,6})(?:\.\d\d)?\s+(?:Apartment|House|Townhouse|Townhome|Condo|Duplex|Single[- ]Family|Room)?\s*"
+                     r"([^$]{5,120}?)\s+(Studio|\d+)\s*bed\s+(\d+(?:\.\d+)?)\s*bath", re.I)
+
+
+def rentengine_rendered(url, params):
+    """RentEngine listing embed (rentengine.io/c/<account>?multifamilyPropertyIds=<uuid>; Peak Property Group sites
+    Chambers and East Village, Ohio State 2026-12-14). rentengine.io answers plain HTTP with a Vercel checkpoint (429),
+    so the embed is read headless (shared browser). Each card prints one line:
+    '[special] [Available: 3/18/2027] $1,090 Apartment 980 King Ave #103 Columbus, Ohio 43212 1 bed 1 bath'.
+    One row per listed unit (whole-unit rent); the multifamilyPropertyIds filter in the URL keeps one building."""
+    from webtext import to_text
+    rows = []
+    for line in to_text(_rendered(url) or "", limit=300000).split("\n"):   # a card is one <a>: one line
+        line = " ".join(line.split())
+        m = RE_CARD.search(line)
+        if not m:
+            continue
+        av = re.search(r"Available:\s*(\S+)", line)
+        sp = line[:line.find("$" + m.group(1))].replace(av.group(0) if av else "", "").strip() if line.find("$" + m.group(1)) > 0 else ""
+        rent = HX._num(m.group(1))
+        rows.append(HX._row(unit_or_floorplan_label=m.group(2).strip(), beds="0" if m.group(3).lower() == "studio" else m.group(3),
+                            baths=m.group(4), base_rent=rent, price_basis="base",
+                            concessions_raw=sp, availability=("available " + av.group(1)) if av else "available now",
+                            price_status="listed"))
+    return rows
+
+
+HX.EXTRACTORS["rentengine_rendered"] = rentengine_rendered
+
+
+def text_regex(url, params):
+    """Small first-party sites that print plans as prose or 'Label: value' cards no other parser reads (Ohio State
+    2026-12-14: Valencia on High 'Bedrooms: 1 Bathroom: 1 Square Feet: 538 $1,320 - $1,400', Landis Properties
+    '2-Bedroom Flat Rent $900', OSU Gateway rate table). The config carries the pattern: params.patterns is a list of
+    {pattern, name?, beds?, baths?, note?}; each pattern is a regex with optional named groups name / beds / baths /
+    sqft / price / price_hi, run over the live page text (whitespace collapsed to single spaces) of params.urls or url.
+    params.section = [start, end] substrings cut a multi-building page to one building. Fixed name/beds/baths in a
+    pattern entry fill what the regex does not capture. A layout change gives 0 rows (the refresh flags it)."""
+    from webtext import to_text
+    rows = []
+    for u in params.get("urls") or [url]:
+        t = " ".join(to_text(HX.fetch(u) or "", keep_links=False, limit=300000).split())
+        sec = params.get("section")
+        if sec:
+            i = t.find(sec[0])
+            if i < 0:
+                continue
+            j = t.find(sec[1], i + len(sec[0])) if len(sec) > 1 and sec[1] else -1
+            t = t[i:j] if j > 0 else t[i:]
+        for p in params["patterns"]:
+            for m in re.finditer(p["pattern"], t, re.I):
+                g = {k: (v or "").strip() for k, v in m.groupdict().items()}
+                beds = g.get("beds") or str(p.get("beds", ""))
+                beds = "0" if beds.lower() in ("studio", "efficiency") else beds
+                lo, hi = HX._num(g.get("price")), HX._num(g.get("price_hi"))
+                if lo != "" and lo < HX.MIN_PLAUSIBLE_RENT:
+                    lo = ""
+                rng = lo != "" and hi != "" and hi > lo
+                rows.append(HX._row(unit_or_floorplan_label=g.get("name") or p.get("name") or f"{beds} bed",
+                                    beds=beds, baths=g.get("baths") or str(p.get("baths", "")),
+                                    sqft=(g.get("sqft") or "").replace(",", ""), base_rent=lo,
+                                    price_basis="base" if lo != "" else "",
+                                    availability="; ".join(x for x in [f"advertised range ${int(lo)}-${int(hi)}" if rng else "",
+                                                                      p.get("note", "")] if x)
+                                    or ("price as printed on the page" if lo != "" else "page lists the plan with no price"),
+                                    price_status="listed" if lo != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["text_regex"] = text_regex
+
+
+def webflow_unit_listings(url, params):
+    """Webflow CMS unit list with Finsweet filter fields (fs-cmsfilter-field="name|address|rent-fall|rent-fall-btb|
+    available"), paged with ?<id>_page=N. A realtor's list covers many buildings: keep items whose address field equals
+    one of params.address_match (exact, case and punctuation ignored). By-the-bed units (is-btb true) carry the per-bed
+    price; others the whole-unit rent. available=false is kept, marked leased. Added 2026-12-14 for Ohio State
+    (hometeamproperties.net, six buildings on one list)."""
+    import html as _h, time
+    norm = lambda s: re.sub(r"[^a-z0-9 ]", "", re.sub(r"\bavenue\b", "ave", re.sub(r"\bstreet\b", "st", (s or "").lower()))).split()
+    want = [norm(a) for a in params.get("address_match") or []]
+    rows, page_url, seen_pages = [], url, set()
+    for _ in range(int(params.get("max_pages", 12))):
+        if page_url in seen_pages:
+            break
+        seen_pages.add(page_url)
+        h = HX.fetch(page_url)
+        for part in re.split(r'(?=<div role="listitem" class="[^"]*w-dyn-item)', h)[1:]:
+            f = lambda k: (lambda m: _h.unescape(m.group(1)).strip() if m else "")(re.search(r'fs-cmsfilter-field="%s"[^>]*>([^<]*)<' % k, part))
+            c = lambda k: (lambda m: _h.unescape(m.group(1)).strip() if m else "")(re.search(r'class="%s"[^>]*>([^<]*)<' % k, part))
+            name, addr = f("name"), f("address")
+            if not name or (want and norm(addr) not in want):
+                continue
+            btb = c("is-btb w-embed").lower() == "true"
+            rent = HX._num(f("rent-fall-btb") if btb else f("rent-fall"))
+            avail = f("available").lower()
+            rows.append(HX._row(unit_or_floorplan_label=name, beds=c("bedroom-count"), baths=c("bathroom-count"),
+                                base_rent=rent, price_basis="base" if rent != "" else "",
+                                availability="; ".join(x for x in ["per bed, per month" if btb else "per unit, per month",
+                                                                   "fall: available" if avail == "true" else "fall: leased (shown with 'Show Unavailable Units')" if avail == "false" else ""] if x),
+                                price_status="listed" if rent != "" else "not_publicly_listed"))
+        nxt = re.search(r'<a[^>]+href="(\?[a-z0-9]+_page=\d+)"[^>]*class="[^"]*w-pagination-next', h) or \
+            re.search(r'class="[^"]*w-pagination-next[^"]*"[^>]*href="(\?[a-z0-9]+_page=\d+)"', h)
+        if not nxt:
+            break
+        page_url = url.split("?")[0] + _h.unescape(nxt.group(1))
+        time.sleep(2)
+    return rows
+
+
+HX.EXTRACTORS["webflow_unit_listings"] = webflow_unit_listings
+
+
+def realpage_cms_site(url, params):
+    """RealPage CMS (.aspx) site, as realpage_cms_proxy, but the way the site's own floorplan-2.js asks: GetUnits with
+    available=true (the legacy call also returns every LEASED unit with its rent: 200+ rows for a building with 10
+    vacancies), and for a multi-community site (`#fp2-phase-select`, Grandview Yard 2026-12-14) one community's
+    SiteId: GetFloorPlans&mppropertyid=<site_id>, GetUnits&siteid=<site_id>. Without params.site_id the site's
+    default community is read. Plans with no available unit stay as unpriced "[floorplan]" rows."""
+    base = re.match(r"(https://[^/]+)", _https(url)).group(1)
+    sid = str(params.get("site_id") or "")
+
+    def get(act):
+        body = HX.fetch(f"{base}/CmsSiteManager/callback.aspx?act=Proxy/{act}")
+        body = re.sub(r"^[\w\$\.]+\(", "", body.strip())
+        return json.loads(re.sub(r"\)\s*;?\s*$", "", body))
+    fps = get("GetFloorPlans" + (f"&mppropertyid={sid}" if sid else ""))
+    plans = {str(p["id"]): p for p in fps.get("floorplans", [])}
+
+    def plan_img(p):
+        ims = sorted(p.get("floorPlanImages") or [], key=lambda i: (0 if re.search(r"2D|Diagram", str(i.get("tag")), re.I) else 1,
+                                                                    i.get("displaySequence") or 0))
+        if not ims:
+            return ""
+        src = ims[0].get("httpsSrc") or ims[0].get("src") or ""
+        return src.replace("%s", f"{ims[0].get('maxWidth') or 700}x{ims[0].get('maxHeight') or 700}") if "%s" in src else src
+    try:
+        units = get("GetUnits&available=true&honordisplayorder=true" + (f"&siteid={sid}" if sid else "")).get("units", [])
+    except Exception:  # noqa: BLE001
+        units = []
+    rows, covered = [], set()
+    for u in units:
+        if u.get("displayed") is False or u.get("active") is False or (sid and str(u.get("propertyId")) != sid):
+            continue
+        rent = u.get("rent")
+        val = float(rent) if rent not in (None, "", 0) else ""
+        p = plans.get(str(u.get("floorplanId")), {})
+        covered.add(str(u.get("floorplanId")))
+        rows.append(HX._row(
+            unit_or_floorplan_label=f"{p.get('name') or u.get('floorplanName') or 'Floorplan'} — Unit {u.get('unitNumber') or u.get('name', '')}",
+            beds=u.get("numberOfBeds", p.get("bedRooms", "")), baths=u.get("numberOfBaths", p.get("bathRooms", "")),
+            sqft=u.get("squareFeet", ""), base_rent=val, price_basis="base" if val != "" else "",
+            availability=" — ".join(x for x in [u.get("leaseStatus", ""), ("vacant " + str(u.get("vacantDate"))[:10]) if u.get("vacantDate") else ""] if x),
+            layout_image_url=plan_img(p), price_status="listed" if val != "" else "not_publicly_listed"))
+    for pid, p in plans.items():
+        if pid in covered:
+            continue
+        rent = p.get("rentMin") or p.get("rent")
+        val = float(rent) if rent not in (None, "", 0) else ""
+        rows.append(HX._row(unit_or_floorplan_label=(p.get("name") or "") + " [floorplan]", beds=p.get("bedRooms", ""),
+                            baths=p.get("bathRooms", ""), sqft=p.get("squareFeet", "") or p.get("minSquareFeet", ""),
+                            base_rent=val, price_basis="base" if val != "" else "", availability="no available units listed",
+                            layout_image_url=plan_img(p), price_status="listed" if val != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["realpage_cms_site"] = realpage_cms_site
+
+
+def entrata_bb_cards(url, params):
+    """Entrata ProspectPortal 'conventional' plan cards, read from the rendered page (plain HTTP gets the Cloudflare
+    403; entrata_pp finds no rows). Ohio State 2026-12-14 (Homestead sites King Avenue, Village West):
+        <plan name> / Beds / Baths 1 bd / 1 ba / Rent / [From] / $960/month / [12mo lease] / Deposit / from / $300 /
+        Sq. Ft 450 [+] / ... / '2 Available Details' | 'Get Notified Details' | 'Wait List Details'
+    Deposits are skipped (the price is the first $ after 'Rent' and before 'Deposit'). Opt-in by config only."""
+    from webtext import to_text
+    lines = [l.strip() for l in to_text(_rendered(url), keep_links=False, limit=400000).split("\n") if l.strip()]
+    BB = re.compile(r"^Beds\s*/\s*Baths\s+(studio|\d+)\s*(?:bd)?\s*/\s*([\d.]+)\s*ba", re.I)
+    out, seen = [], set()
+    for i, l in enumerate(lines):
+        m = BB.match(l)
+        if not m:
+            continue
+        j = i - 1
+        while j >= 0 and lines[j].startswith("(img"):
+            j -= 1
+        name = lines[j] if j >= 0 and len(lines[j]) <= 80 else ""
+        price, sqft, avail, in_rent = "", "", "", False
+        for w in lines[i + 1:i + 25]:
+            if BB.match(w):
+                break
+            if re.fullmatch(r"Rent", w, re.I):
+                in_rent = True
+            elif re.match(r"Deposit", w, re.I):
+                in_rent = False
+            elif in_rent and price == "" and (pm := re.search(r"\$\s?([\d,]{3,6})", w)):
+                price = HX._num(pm.group(1))
+            elif (sm := re.match(r"Sq\.?\s*Ft\.?\s*([\d,]{3,5})", w, re.I)):
+                sqft = sm.group(1).replace(",", "")
+            elif re.search(r"Details$", w) and not avail:
+                avail = re.sub(r"\s*Details$", "", w).strip()
+                break
+        if price != "" and price < HX.MIN_PLAUSIBLE_RENT:
+            price = ""
+        key = (name, price, sqft)
+        if not name or key in seen:
+            continue
+        seen.add(key)
+        out.append(HX._row(unit_or_floorplan_label=name, beds="0" if m.group(1).lower() == "studio" else m.group(1),
+                           baths=m.group(2), sqft=sqft, base_rent=price, price_basis="base" if price != "" else "",
+                           availability=avail, price_status="listed" if price != "" else "not_publicly_listed"))
+    return out
+
+
+HX.EXTRACTORS["entrata_bb_cards"] = entrata_bb_cards
+
+
+def floorplan_tiles(url, params):
+    """Server-rendered '<div class="floorplan-tile" data-name data-beds data-baths data-rent-min data-rent-max
+    data-size>' cards (apollostore.blob.core.windows.net sites; Grant Park, Ohio State 2026-12-14). rent-min 0 means
+    'Inquire' (no price). Plain HTTP. Opt-in by config only."""
+    import html as _h
+    h = HX.fetch(url)
+    rows, seen = [], set()
+    for m in re.finditer(r'<div class="floorplan-tile[^"]*"([^>]*)>', h):
+        a = dict(re.findall(r'data-([a-z-]+)="([^"]*)"', m.group(1)))
+        name = _h.unescape(a.get("name", "")).strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        body = h[m.end():m.end() + 4000]
+        av = re.search(r'class="availability">\s*(?:<h4[^>]*>[^<]*</h4>)?\s*([^<]+?)\s*<', body)
+        img = re.search(r'<img[^>]+src="([^"]+)"', body)
+        lo, hi = HX._num(a.get("rent-min")), HX._num(a.get("rent-max"))
+        lo = lo if lo not in ("", 0, 0.0) else ""
+        rows.append(HX._row(unit_or_floorplan_label=name, beds=a.get("beds", ""), baths=a.get("baths", ""),
+                            sqft=a.get("size", ""), base_rent=lo, price_basis="base" if lo != "" else "",
+                            availability="; ".join(x for x in [av.group(1).strip() if av else "",
+                                                               f"up to ${int(hi)}" if lo != "" and hi not in ("", 0) and hi > lo else ""] if x),
+                            layout_image_url=img.group(1) if img else "",
+                            price_status="listed" if lo != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["floorplan_tiles"] = floorplan_tiles
+
+
+def unit_price_lines(url, params):
+    """Small landlord pages that list one unit per block with a monthly price line (Ohio State 2026-12-14):
+    gasproperties.com ('Available Aug 2027 220 E. Lane Ave. Apt #3L' / '$1,240 /month - 2 Bedrooms, Flat' / ... /
+    '821 sq ft 2 Bedrooms 1 Bathroom'; the page's own '... From $1,195 /month' summary is used only when no unit line
+    exists) and 7rent.com ('65 Smith Place #4' / '$1,645.00 per month' / 'Deposit: ...' / '1 bedroom'). Lines that
+    name a deposit, fee, utility or per-person charge are never a rent. More than params.max_rows (30) price lines
+    means a portfolio page: no rows. params.bare_price: a line that is only '$1,250' is a unit price too (Riverwatch
+    Tower: 'Unit 224 - Scioto' / '$1,250' / 'Unit 224' / '560 SF 1 Bed 1 Bath'). params.render: read the headless-
+    rendered page (site 403s plain HTTP). Plain HTTP by default. Opt-in by config only."""
+    from webtext import to_text
+    page = _rendered(url) if params.get("render") else HX.fetch(url)
+    lines = [l.strip() for l in to_text(page, keep_links=False, limit=400000).split("\n") if l.strip()]
+    PRICE = re.compile(r"(?:(from)\s+)?\$\s?([\d,]{3,6})(?:\.\d\d)?\s*(?:/\s*month|per\s+month|/\s*mo\b)"
+                       + (r"|^()\$\s?([\d,]{3,6})(?:\.\d\d)?\s*$" if params.get("bare_price") else ""), re.I)
+    BEDS = re.compile(r"\b(\d+)\s*bed(?:room)?s?\b|\b(studios?)\b", re.I)
+    BATHS = re.compile(r"\b(\d(?:\.\d)?)\s*bath(?:room)?s?\b", re.I)
+    SQFT = re.compile(r"\b([\d,]{3,5})\s*(?:sq\.?\s*ft|SF)\b", re.I)
+    found = []
+    for i, l in enumerate(lines):
+        m = PRICE.search(l)
+        if not m or re.search(r"deposit|fee\b|fees\b|utilit|per\s+person|/\s*person", l, re.I):
+            continue
+        head = re.sub(r"^(?:\(img[^)]*\)\s*)+|\bAvailable\s+(?:now|[A-Z][a-z]{2,8}\.?\s+\d{4})\b|\bfrom\s*$", "", l[:m.start()], flags=re.I).strip(" -|,")
+        if len(head) >= 4:
+            label = head
+        else:
+            j = i - 1
+            while j >= 0 and (lines[j].startswith("(img") or len(lines[j]) < 3 or
+                              re.search(r"appointment|schedule|apply|contact|call us|tour", lines[j], re.I)):
+                j -= 1
+            label = re.sub(r"\bAvailable\s+(?:now|[A-Z][a-z]{2,8}\.?\s+\d{4})\b", "", lines[j], flags=re.I).strip(" -|,") if j >= 0 else ""
+        window = [l[m.end():]] + [w for w in lines[i + 1:i + 6] if not PRICE.search(w)]
+        beds = baths = sqft = ""
+        for w in window:
+            if beds == "" and (b := BEDS.search(w)):
+                beds = "0" if b.group(2) else b.group(1)
+            if baths == "" and (b := BATHS.search(w)):
+                baths = b.group(1)
+            if sqft == "" and (s := SQFT.search(w)):
+                sqft = s.group(1).replace(",", "")
+        found.append((bool(m.group(1)), label[:80], HX._num(m.group(2) or (m.group(4) if m.lastindex and m.lastindex >= 4 else "")), beds, baths, sqft))
+    if len({(f[1], f[2]) for f in found}) > int(params.get("max_rows", 30)):
+        return []
+    units = [f for f in found if not f[0]] or found
+    rows, seen = [], set()
+    for is_from, label, price, beds, baths, sqft in units:
+        if not label or (label, price) in seen or price == "" or price < HX.MIN_PLAUSIBLE_RENT:
+            continue
+        seen.add((label, price))
+        rows.append(HX._row(unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=price,
+                            price_basis="base", availability="advertised 'from' price" if is_from else "listed unit",
+                            price_status="listed"))
+    return rows
+
+
+HX.EXTRACTORS["unit_price_lines"] = unit_price_lines
+
+
+def ion_wp_rates(url, params):
+    """Lark / Ion student WordPress theme read over plain HTTP (Lark Columbus, Ohio State 2026-12-14). Each plan is
+    <div id="floorplan-N" class="floorplan"> with <h2>5 Bedroom<br>5 Bath*</h2> and either <h4 class="rate"> or, when
+    the plan has options (Standard / XL), one .fp-option + .fp-option-rates per option. A struck price
+    (<del class="rate-strikethrough">) is the old rate: the row takes the special (current) rate and keeps the old one
+    in concessions_raw. The DOM ion_wp parser reads only plans with options and takes the struck price. Per bed."""
+    import html as _h
+    h = HX.fetch(url)
+    clean = lambda s: re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+    def rate_of(block):
+        old = re.search(r'<del[^>]*rate-strikethrough[^>]*>(.*?)</del>', block, re.S)
+        new = re.search(r'class="special-rates[^"]*"[^>]*>(.*?)</span>\s*(?:<span class="tier|</h4>|</div>|$)', block, re.S)
+        if new:
+            return HX._num(clean(new.group(1))), HX._num(clean(old.group(1))) if old else ""
+        return HX._num(clean(re.sub(r'<span class="tier-contracts.*', "", block, flags=re.S))), ""
+    rows = []
+    parts = re.split(r'(?=<div id="floorplan-\d+" class="floorplan[ "])', h)
+    for part in parts[1:]:
+        part = part[:12000]
+        nm = re.search(r"<h2>(.*?)</h2>", part, re.S)
+        if not nm:
+            continue
+        name = clean(nm.group(1).replace("<br>", " ").replace("<br/>", " ").replace("<br />", " ")).rstrip("*").strip()
+        bb = re.search(r"(\d+)\s*Bed", name, re.I)
+        beds = "0" if re.search(r"studio", name, re.I) else (bb.group(1) if bb else "")
+        ba = re.search(r"([\d.]+)\s*Bath", name, re.I)
+        img = re.search(r'<img src="([^"]+)"[^>]*>', part[part.find("floorplan-images"):] if "floorplan-images" in part else "")
+        opts = re.findall(r'<div class="fp-option">(.*?)</div>\s*<div class="fp-option-rates">(.*?)</div>\s*</div>', part, re.S)
+        status = re.search(r'tier-contracts[^"]*">([^<]*)<', part)
+        items = [(f"{name} ({clean(o)})", r) for o, r in opts] or [(name, (re.search(r'<h4 class="rate">(.*?)</h4>', part, re.S) or [None, ""])[1])]
+        for label, block in items:
+            cur, was = rate_of(block)
+            st = re.search(r'tier-contracts[^"]*">([^<]*)<', block) or status
+            rows.append(HX._row(unit_or_floorplan_label=label, beds=beds, baths=ba.group(1) if ba else "",
+                                base_rent=cur, price_basis="base" if cur != "" else "",
+                                concessions_raw=f"was ${int(was)} (struck through on the page)" if was != "" and cur != "" and was > cur else "",
+                                concessions_type="other" if was != "" and cur != "" and was > cur else "",
+                                availability="; ".join(x for x in [clean(st.group(1)) if st else "", "per bed"] if x),
+                                layout_image_url=img.group(1) if img else "",
+                                price_status="listed" if cur != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["ion_wp_rates"] = ion_wp_rates
+
+
 # Network fingerprint fallback (legacy scripts/fingerprint.js): XHR URL pattern -> adapter
 NET_RULES = [
     (r"sightmap\.com/app/api/v1/[a-z0-9]+/sightmaps/\d+", "sightmap", lambda m, u: {"api_url": m.group(0)}),
@@ -1496,6 +2189,15 @@ def convert(r, cand, basis_fn, btype):
     """Legacy scraper row -> rebuild units row."""
     r = unglue(r)
     label = r.get("unit_or_floorplan_label") or ""
+    if label.startswith("{"):
+        # SightMap (2026-12) sends floor_plan "name" as {"name": "A1", "provider_id": "..."}; the byte-copied legacy
+        # extractor writes that object into the label ('{"name":"A1",...} — APT 1005'). Keep its name, drop the JSON.
+        try:
+            obj, end = json.JSONDecoder().raw_decode(label)
+            if isinstance(obj, dict) and obj.get("name"):
+                label = str(obj["name"]) + label[end:]
+        except ValueError:
+            pass
     avail = r.get("availability") or None
     pmin = _n(r.get("base_rent"))
     if pmin is None:
@@ -1507,7 +2209,10 @@ def convert(r, cand, basis_fn, btype):
     total = _n(r.get("total_price_with_mandatory_fees"))
     return {"name": label, "beds": _n(r.get("beds")), "baths": _n(r.get("baths")), "sqft": _n(r.get("sqft")) or (r.get("sqft") or None),
             "price_min": pmin, "price_max": _n(rng.group(2)) if rng else pmin,
-            "price_label": (f"${pmin}" + (f" (${total} with mandatory fees)" if total and total != pmin else "")) if pmin else None,
+            # unpriced: the row's own label if the adapter or pin set one ("Call for pricing": layout_only.plan_gallery,
+            # params.unpriced_label); no adapter set price_label before 2026-12-14, so other rows stay None
+            "price_label": (f"${pmin}" + (f" (${total} with mandatory fees)" if total and total != pmin else "")) if pmin
+            else (r.get("price_label") or None),
             # whole-unit rental portals (AppFolio, Buildium) price the unit, whatever the building type says
             "rent_basis": basis_fn(label + " " + (avail or ""), btype, "unit" if cand["backend"] in UNIT_PRICED else None),
             "availability": avail, "concession": r.get("concessions_raw") or None,
@@ -1532,6 +2237,10 @@ def extract(b, meta, html_by_kind, cfg, basis_fn, log=None):
         for cand in cands:
             if is_ils(cand.get("url"), cfg):          # aggregators / campus directories are never a rent source
                 tried.append({"backend": cand["backend"], "why": cand["why"], "status": "skipped_ils", "rows": 0, "priced": 0})
+                continue
+            if is_locator(cand.get("url")) and has_own_site(b, meta):
+                # locator policy (Elijah 2026-12-15): a local locator only when the building has no site of its own
+                tried.append({"backend": cand["backend"], "why": cand["why"], "status": "skipped_locator_has_own_site", "rows": 0, "priced": 0})
                 continue
             is_dom = cand["backend"] in DOM_BACKENDS
             if is_dom and (got_dom or (best and best[0][0] > 0)):
@@ -1562,9 +2271,76 @@ def extract(b, meta, html_by_kind, cfg, basis_fn, log=None):
     if resc.exists():               # local file, free: let it compete on priced rows with whatever the live run got
         run_list([{"backend": "headed_rescue", "url": json.loads(resc.read_text()).get("source_url") or fpu or "",
                    "params": {"file": repo_rel(resc)}, "why": "hand-saved rescue file"}])
+    # postmortem 2026-12-14 fixes 2, 1, 3: one hop, then the range fallback, then no_public_pricing evidence
+    best = post_fallbacks(b, meta, html_by_kind, cfg, basis_fn, best, tried)
     if log:
         log(b["canonical_name"], tried)
     return (best[1], best[2], tried, best[3]) if best else ([], None, tried, None)
+
+
+def has_own_site(b, meta=None):
+    """The building has a site that is not a locator (own domain, manager page, portal): locator sources are skipped."""
+    urls = [b.get("website"), (meta or {}).get("seed")] + list(((meta or {}).get("pages") or {}).values())
+    return any(u and not is_locator(u) and not is_ils(u) for u in urls)
+
+
+_UNFREEZABLE = ("text_plan_list", "headed_rescue", "llm_page_read", "range_fallback")
+
+
+def post_fallbacks(b, meta, html_by_kind, cfg, basis_fn, best, tried):
+    """Runs after every adapter in extract(), like attach_images, when no adapter gave a priced row:
+      2. one hop (price_fallback.hop): portal hosts routed to their backends, Apply / Availability / Floor plans /
+         Lease pages through the same detect(), brochure / rate PDFs; at most price_fallback.HOP_MAX, never is_ils or a
+         locator. The winner is frozen like any adapter (write_listing_config); refresh keeps reading it.
+      1. range fallback (price_fallback.rows_from_texts) over the saved home / floor-plans pages plus the hop pages:
+         advertised_range / advertised_from rows per bed type. Frozen as backend `range_fallback` (live pages at
+         refresh), with the adapter that found unpriced plans as params.base.
+      3. evidence: still unpriced -> a tried[] entry `no_public_pricing_check` with {quote, url, checked_at,
+         portal_links, valid} (enrich_listings stores it in listings.json)."""
+    import price_fallback as PF
+    if not meta.get("slug") or (best and best[0][0] > 0):
+        return best
+    h = PF.hop(b, meta, html_by_kind, cfg, detect, DOM_BACKENDS)
+    for cand in h["cands"]:
+        if is_ils(cand.get("url"), cfg) or is_locator(cand.get("url")):
+            continue
+        raw, status = _run(cand)
+        raw = [r for r in raw if _keep_discovered_row(r)]
+        rows = [convert(r, cand, basis_fn, b["building_type"]) for r in raw]
+        tried.append({"backend": cand["backend"], "why": cand["why"], "status": status, "rows": len(rows),
+                      "priced": sum(1 for r in rows if r["price_min"]), "hop_url": cand["url"]})
+        if rows:
+            score = (sum(1 for r in rows if r["price_min"]), len(rows))
+            if best is None or score > best[0]:
+                best = (score, rows, cand["backend"], cand)
+    if not best or best[0][0] == 0:
+        texts = PF.saved_texts(html_by_kind, meta) + h["texts"]
+        raw = PF.rows_from_texts(texts)
+        if raw:
+            hit_urls = [u for t, u in texts if u and PF.scan_text(t)]
+            pdfs = [u for u in hit_urls if u in h["pdf_urls"]]
+            pages_meta = meta.get("pages") or {}
+            url0 = pages_meta.get("home") or meta.get("seed") or b.get("website") or (hit_urls[0] if hit_urls else "")
+            params = {"urls": [u for u in dict.fromkeys(hit_urls) if u not in pdfs] or [url0]}
+            if pdfs:
+                params["pdf_urls"] = pdfs
+            base = best[3] if best else None
+            if base and base["backend"] not in _UNFREEZABLE and not (base.get("params") or {}).get("html_files"):
+                params["base"] = {k: base[k] for k in ("backend", "url", "params")}
+            cand = {"backend": "range_fallback", "url": url0, "params": params,
+                    "why": "range fallback: stated rent on the building's own pages" + (" (after a hop)" if set(hit_urls) - {u for _t, u in PF.saved_texts(html_by_kind, meta)} else "")}
+            conv = [convert(r, cand, basis_fn, b["building_type"]) for r in raw]
+            keep = [r for r in (best[1] if best else []) if not str(r.get("name") or "").startswith("(")]
+            rows = keep + conv
+            tried.append({"backend": "range_fallback", "why": cand["why"], "status": "ok", "rows": len(conv),
+                          "priced": sum(1 for r in conv if r["price_min"])})
+            best = ((sum(1 for r in rows if r["price_min"]), len(rows)), rows, "range_fallback", cand)
+    if not best or best[0][0] == 0:
+        ev = PF.evidence(PF.saved_texts(html_by_kind, meta), h["portal_links"])
+        tried.append({"backend": "no_public_pricing_check", "why": ev["why"], "status": "valid" if ev["valid"] else "unverified",
+                      "rows": 0, "priced": 0, "evidence": {k: ev[k] for k in ("quote", "url", "checked_at", "portal_links", "valid")},
+                      "hop_visited": h["visited"]})
+    return best
 
 
 def sister_feed(b, basis_fn):
@@ -1611,3 +2387,12 @@ def coverage_flags(rows, adapter, html_by_kind, text_blob, tried=None):
     if adapter and rows and not any(r["price_min"] for r in rows) and prices:
         flags.append("adapter_rows_unpriced_but_page_shows_prices")
     return flags
+
+
+# More opt-in backends (Ohio State 2026-12-14, new names only): entrata_fp_cards, thrive_unit_cards, rentpress_json,
+# g5_graphql_floorplans, data_plan_cards, rentcafe_fp_detail, jsonld_floorplan_offers, name_stack_cards
+import listing_adapters_extra  # noqa: E402,F401  (registers into HX.EXTRACTORS)
+# Layout-only reader (2026-12-14, new name only): plan_gallery, plans published without prices -> "Call for pricing"
+import layout_only  # noqa: E402,F401  (registers into HX.EXTRACTORS)
+# Postmortem fixes (2026-12-15, new name only): range_fallback (stated rent on the building's own pages, live)
+import price_fallback  # noqa: E402,F401  (registers into HX.EXTRACTORS)

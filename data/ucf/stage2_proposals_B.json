@@ -1,0 +1,202 @@
+[
+ {
+  "objectID": "ashton-at-waterford-lakes",
+  "backend": "adapter_missing",
+  "url": "https://www.udr.com/orlando-apartments/waterford-lakes/ashton-at-waterford-lakes/apartments-pricing/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "adapter_missing",
+  "note": "UDR: plain HTTP 200. Prices are in the page twice: (1) inline JSON \"floorPlans\":[{Name,bedRooms,bathRooms,sqFtMin,rentMin,rentMax,units:[{marketingName,sqFt,lowestRent.baseRent,AvailableDateLabel,...}]}]; (2) JSON-LD ItemList of Apartment/Product items, each with offers.price. There are 20 units. jsonld_offers finds no rows because it expects Offer.itemOffered and UDR nests it the other way round. A new udr_inline adapter (or a Product.offers branch in jsonld_offers) would cover every UDR site."
+ },
+ {
+  "objectID": "alafaya-woods",
+  "backend": "adapter_missing",
+  "url": "https://www.udr.com/orlando-apartments/oviedo/alafaya-woods/apartments-pricing/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "adapter_missing",
+  "note": "UDR, same template as ashton-at-waterford-lakes: plain HTTP 200, inline \"floorPlans\" JSON with units[].lowestRent, plus 9 JSON-LD Product.offers.price. No adapter reads the UDR shape (see the ashton note)."
+ },
+ {
+  "objectID": "the-flats-at-avalon-park",
+  "backend": "no_public_pricing",
+  "url": "https://www.theflatsatavalonpark.com/orlando",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "no_public_pricing",
+  "note": "The own site (Razz, last updated around 2020) has no plans or prices, only '1, 2 & 3 Bedroom' text. The roster alias 'Parkside at Avalon Park' (parksideatavalonpark.com, Greystar, 13300 Tanja King Blvd, new build) looks like a separate property, not a rename: the addresses differ and ILS sites list both. If the coordinator decides they are the same, or Parkside gets its own row, a working live config is sightmap url=https://www.parksideatavalonpark.com/floorplans params={\"api_url\":\"https://sightmap.com/app/api/v1/9zw4n00zv87/sightmaps/97104\"} (16 rows, 12 priced; labels come out JSON-ish) or jonah_detail_json on the same url (12 plans, 8 priced, total monthly price)."
+ },
+ {
+  "objectID": "villa-valencia-apartments",
+  "backend": "adapter_missing",
+  "url": "https://www.villavalenciaorlando.com/floorplans/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "adapter_missing",
+  "note": "ZRS (Yardi-based CMS, sxxweb8cdn zrs2019 template), plain HTTP 200. Plan cards are div[data-fp][data-name][data-min-price][data-max-price][data-base-price][data-fee-total][data-min-sqft][data-units-available], beds from '.floorplans__floorplan-type'. The home page and /floorplans/ also carry `const _fpunitavailability=[{FloorplanID,ApartmentNumber,MinPrice,MaxPrice,SqFt,FloorPlanType,DateAvailable}]`. These returned no rows: rentcafe_inline, text_plan_live, bullet_cards ('2 BED \u2022' and prices without '$'), and headless rentcafe_ysi/rentcafe_cards. There is no Knock id on the page. Sibling 1020-at-winter-springs uses the same CMS."
+ },
+ {
+  "objectID": "summerlin-at-winter-park",
+  "backend": "adapter_missing",
+  "url": "https://summerlinatwinterpark.securecafe.com/onlineleasing/summerlin-at-winter-park-apartments/floorplans.aspx",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "adapter_missing",
+  "note": "The own WordPress site (JUMPEM) has no prices and links 'See Available Units' to the property's SecureCafe onlineleasing floorplans.aspx. That page is 403 to plain HTTP but renders headless (render.js). It shows a table per plan: data-selenium-id FloorPlanName / Bed_n / Bath_n / Sqft_n / Rent_n ('$1,279 - $2,115'). Today: Aqua 1/1 732 $1,279-$2,115; Gardenia 2/2 980 $1,399-$2,348; Sunshine 3/2 1,232 $1,929-$3,071. rentcafe_ysi on this URL gives no_rows because the page has no ysi JSON and no fee buttons. A DOM parser for the securecafe onlineleasing floorplans.aspx layout is needed."
+ },
+ {
+  "objectID": "the-avery",
+  "backend": "sightmap",
+  "url": "https://avantiresidential.com/property/the-avery/apartments/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/zlpo6qzjpg4/sightmaps/94900"
+  },
+  "rows": 25,
+  "priced": 25,
+  "status": "ok",
+  "note": "Same SightMap API that detect() found earlier. The earlier error was only the missing https:// prefix on api_url. Unit rows include base and total-with-fees."
+ },
+ {
+  "objectID": "windrift-apartments",
+  "backend": "knock_doorway",
+  "url": "https://www.livewindrift.com/floorplans",
+  "params": {
+   "property_id": 2020559
+  },
+  "rows": 54,
+  "priced": 52,
+  "status": "ok",
+  "note": "knockDoorway.init community id 2c11ee88eaebc253 maps to numeric Knock property 2020559 (GET doorway-api.knockrentals.com/v1/property/community/<id> -> property.id). detect() had passed the hex community id, which returned no rows."
+ },
+ {
+  "objectID": "venue-at-winter-park-apartments",
+  "backend": "knock_doorway",
+  "url": "https://www.venueatwinterpark.com/floorplans",
+  "params": {
+   "property_id": 2019570
+  },
+  "rows": 73,
+  "priced": 73,
+  "status": "ok",
+  "note": "Knock community 74633961cde11eed maps to property 2019570 (same lookup as windrift)."
+ },
+ {
+  "objectID": "branchwood",
+  "backend": "knock_doorway",
+  "url": "https://www.harborgroupmanagement.com/apartments/fl/winter-park/branchwood/floor-plans",
+  "params": {
+   "property_id": 2012720
+  },
+  "rows": 7,
+  "priced": 6,
+  "status": "ok",
+  "note": "Harbor Group page: Knock dniId a8df19d0279111ec (in the perq_lazy_loader config) maps to property 2012720, '(BWD) Branchwood'. The page's JSON-LD FloorPlan.offers.price agrees within about $25. The other Harbor Group sites should work the same way: dniId -> /v1/property/community/<dniId>."
+ },
+ {
+  "objectID": "adele-place",
+  "backend": "bullet_cards",
+  "url": "https://www.aspensquare.com/apartments/florida/orlando/adele-place",
+  "params": {},
+  "rows": 6,
+  "priced": 5,
+  "status": "ok",
+  "note": "Aspen Square (Next.js). The cards print name / '1 bed' / '1 bath' / '550 sq ft' / 'Starting at $1,358'. The Carolina is 'Call For Pricing'. The RSC payload also has a per-unit rentMatrixData (onesiteId 3320429) if unit level is ever wanted."
+ },
+ {
+  "objectID": "indigo-winter-park-apartments",
+  "backend": "adapter_missing",
+  "url": "https://www.mckinley.com/apartments/florida/winter-park/indigo/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "adapter_missing",
+  "note": "McKinley (Gatsby + TanStack server function). The plans come client-side from GET https://www.mckinley.com/_serverFn/ecd9a8959d6d650616ee0807fe8adbd0039d8ed767cf5a5d0a2166c4a30e28f8?payload={\"t\":{\"t\":10,\"i\":0,\"p\":{\"k\":[\"data\"],\"v\":[{\"t\":1,\"s\":\"indigo\"}]},\"o\":0},\"f\":127,\"m\":[]}, seroval-encoded floorplans. It is 403 to plain curl and only works in the browser. The Gatsby page-data has the plan (Harmony 1/1 501 sqft) with priceRange null. Headless with an 8 s wait shows 'Harmony 1 bed 1 bath 501 sqft $1,519 (struck) $1,299/mo'. bullet_cards gives no_rows because render.js waits only 3.5 s, and the card also lists a 'Nearby Community' (Sapphire), which a generic parser would pick up by mistake. Needs a McKinley adapter: headless, read the serverFn response."
+ },
+ {
+  "objectID": "valencia-trace",
+  "backend": "sightmap",
+  "url": "https://www.valenciatraceapts.com/floor-plans",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/40vl58nnwle/sightmaps/127562"
+  },
+  "rows": 72,
+  "priced": 66,
+  "status": "ok",
+  "note": "The Webflow propsync cards say 'Call For Details $0'. The live page embeds sightmap.com/embed/8ywk52y4wlx, wrapped in an avanan.click link, so detect() missed it. The Knock community a03e783011ee4732 -> property 2021370 has layouts but no units."
+ },
+ {
+  "objectID": "liv-at-winter-park-apartment-homes",
+  "backend": "entrata_pp",
+  "url": "https://www.livatwinterpark.com/orlando/liv-at-winter-park/conventional/",
+  "params": {},
+  "rows": 6,
+  "priced": 0,
+  "status": "live_unpriced_adapter_gap",
+  "note": "Entrata, behind Cloudflare: plain HTTP is 403, including the prospectportal and view_beans_map URLs. entrata_pp headless returns all 6 plans but no prices. The cards are variant A .fp-card with no .fp-options-table, and the price sits in '.fp-details li.fee-transparency-wrapper .fee-transparency-text' ('Starting from $1,116 per month'). The JSON-LD Offer->FloorPlan link uses @id references. dom_extract.js is a byte copy, so the fix is an aggregator-side DOM parser or a post-pass that reads .fee-transparency-text on .fp-card. The SightMap api.js is loaded on the fp-detail pages, but no embed id was found."
+ },
+ {
+  "objectID": "the-blake",
+  "backend": "jsonld_floorplans",
+  "url": "https://www.livetheblakeapts.com/residences.html",
+  "params": {},
+  "rows": 6,
+  "priced": 0,
+  "status": "live_unpriced_adapter_gap",
+  "note": "AIR Communities static site, plain HTTP 200. residences.html has JSON-LD FloorPlan with name, beds, baths and sqft for all 6 plans (live, no html_files), and the cards print 'Design 1A / Starting at $1,612 / 698 Sq. Ft.' with no bed line, so text_plan_live and bullet_cards miss them. Per-unit prices are on /floor-plan/<n>-bedroom/design-xx.html ('Unit #1501-317 Starting at $1,612'). Needs a small adapter that joins 'Starting at' to the JSON-LD plans by name. AIR sister sites likely share the template."
+ },
+ {
+  "objectID": "river-park-apartments-ltd",
+  "backend": "no_public_pricing",
+  "url": "https://riverpark.info/floor-plans/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "no_public_pricing",
+  "note": "WordPress site with plans only (2/2, 3/2) and no prices or availability. RealPage OneSite is used only for resident login (siteId 2105434). The current text_plan_live config still gives 2 unpriced plan rows, so keep it if unpriced plans are wanted."
+ },
+ {
+  "objectID": "the-vista-at-winter-park",
+  "backend": "text_plan_live",
+  "url": "https://sns.myresman.com/Portal/Applicants/Availability?a=1550&p=a24caa6f-cad9-40a7-97b3-9a0f7b06c1cf",
+  "params": {},
+  "rows": 4,
+  "priced": 0,
+  "status": "live_unpriced_adapter_gap",
+  "note": "The Wix site has no prices. Its 'Check Availability' link goes to the property's ResMan applicant portal, which is public with plain HTTP 200. Each plan block shows 'Rent 1,579.00 - 1,649.00' and each unit shows '12 Month 1,649.00', but with no '$' sign, so text_plan_live gets the 4 plans unpriced (it would also wrongly read 'Starting Deposit $499'). Needs a resman_availability adapter that reads the plan 'Rent' block and the unit lease-term rent."
+ },
+ {
+  "objectID": "the-park-apartments",
+  "backend": "no_public_pricing",
+  "url": "http://thepark-winterpark.com/floor-plans",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "no_public_pricing",
+  "note": "WordPress site listing 5 plans (Oak, Magnolia, Cypress, Willow, Dogwood) with no price on the list or detail pages. No portal or leasing widget. The existing text_plan_live gives 5 unpriced rows."
+ },
+ {
+  "objectID": "dwell-oviedo",
+  "backend": "text_plan_live",
+  "url": "https://dwelloviedo.com/availability/",
+  "params": {},
+  "rows": 47,
+  "priced": 47,
+  "status": "ok",
+  "note": "Changed the URL from /floorplans/ (no prices) to /availability/. That page prints each plan ('Bronze 1 bed \u00b7 1 bath \u00b7 681 sq ft / From $1,720') and then each unit with price and date. The 47 rows are 7 plan 'From' rows plus 40 units, so drop the plan-level rows if unit-only is wanted. There is also a Pynwheel map, propertyId 1785."
+ },
+ {
+  "objectID": "golden-oaks",
+  "backend": "no_public_pricing",
+  "url": "https://www.goldenoaksfl.com/",
+  "params": {},
+  "rows": 0,
+  "priced": 0,
+  "status": "no_public_pricing",
+  "note": "Income-restricted community. Every plan card says 'Call for Pricing' or 'Contact for Pricing'. RealPage OneSite (siteId 5349968) is only for service requests. The existing text_plan_live on /floorplans/3-bed-2-bath gives 1 unpriced row."
+ }
+]

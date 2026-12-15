@@ -106,13 +106,40 @@ def strip_banner_heads(rows):
     return out
 
 
+# Some SightMap feeds name a floor plan with a JSON blob: '{"name":"Park Row 1","provider_id":"1047528"} — UNIT 204'
+# (Ohio State 2026-12-14: Tribeca, The Sutton, One at the Peninsula). Opt-in per pin: params.unwrap_json_labels.
+JSON_LABEL_RE = re.compile(r'^\{"name":"((?:[^"\\]|\\.)*)"[^{}]*\}')
+
+
+def unwrap_json_labels(rows):
+    out = []
+    for r in rows:
+        raw = r.get("unit_or_floorplan_label") or ""
+        m = JSON_LABEL_RE.match(raw)
+        out.append(dict(r, unit_or_floorplan_label=(m.group(1).replace('\\"', '"') + raw[m.end():]).strip()) if m else r)
+    return out
+
+
 def apply_row_policy(rows, params, status="ok"):
-    """offer ribbons off plan names, clean_labels, then the same failure stub run.py writes."""
+    """offer ribbons off plan names, clean_labels, then the same failure stub run.py writes.
+    Opt-in per pin (no effect unless the pin sets them): params.unwrap_json_labels; params.unpriced_label; params.label_keep, a regex a row's
+    label must match (a community feed that lists every sister building's plans: Jeffrey Park, GVX SightMaps)."""
     params = params or {}
+    if rows and params.get("unwrap_json_labels"):
+        rows = unwrap_json_labels(rows)
+    if rows and params.get("label_keep"):
+        rows = [r for r in rows if re.search(params["label_keep"], r.get("unit_or_floorplan_label") or "", re.I)]
     if rows and any(BANNER_HEAD_RE.match(r.get("unit_or_floorplan_label") or "") for r in rows):
         rows = strip_banner_heads(rows)
     if rows and params.get("clean_labels"):
         rows = clean_dedupe_rows(rows)
+    if rows and params.get("unpriced_label"):
+        # opt-in (2026-12-14): a site that publishes plans but no rents ("Call for pricing"); rows with no base or total
+        # rent carry the pin's words as price_label, which convert() keeps. Placeholder labels "(...)" are left alone.
+        rows = [dict(r, price_label=params["unpriced_label"])
+                if r.get("base_rent") in (None, "") and r.get("total_price_with_mandatory_fees") in (None, "")
+                and not (r.get("unit_or_floorplan_label") or "").startswith("(") and not r.get("price_label") else r
+                for r in rows]
     if status != "ok" or not rows:
         return [failure_stub(status if status != "ok" else "no rows")], False
     return rows, True

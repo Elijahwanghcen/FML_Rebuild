@@ -1,0 +1,2168 @@
+{
+ "_comment": "Hand review of every ranked OSU row, 2026-12-14 (gen_resolutions.py). KEEP / ALIAS_TO / REJECT_PROPERTY_ROW with reasons. Residence halls, Greek and scholarship houses, PM offices, brokerage sale listings, house-scale plexes and non-residential pins are dropped.",
+ "resolutions": [
+  {
+   "original_name": "Lumen on Ninth",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Urban",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Luxe Belle",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Uncommon Columbus",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Altitude Columbus",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Wilson Place",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.wilsonplaceapartments.com/ -> 12 plans, 12 with layout images, price_label 'Call for pricing'. TheGem WordPress gallery under bed/bath tabs (#2BED2BATH...): plan name in the image file name WP-floor-plans_<name>_72, beds/baths from the tab; full size = parent link -thegem-gallery-fullwidth. No prices on the site."
+  },
+  {
+   "original_name": "The View on Pavey Square",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "listing_note": "2026-12-14 layout-only: entrata_pp https://entrata.theviewonpaveysquare.com/columbus/the-view-on-pavey-square/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=0& -> 20 plans, 20 with layout images, price_label 'Call for pricing'. Same as The View on High: Entrata portal plans with images, no rents; params.unpriced_label."
+  },
+  {
+   "original_name": "Peer on 7th",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Lark Columbus",
+   "status": "KEEP",
+   "reason": "own site; vervecolumbus.com now redirects to larkcolumbus.com (rebrand)",
+   "aliases_add": [
+    "Verve Columbus",
+    "Verve Columbus By Asset Living"
+   ]
+  },
+  {
+   "original_name": "Tribeca Columbus",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Griff",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "StateHouse Varsity",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Intro Columbus",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Weinland Park Apartments",
+   "status": "KEEP",
+   "reason": "row merged the OSU-directory owner 'Weinland Park - A Thrive Community' (354 E 11th = Grant Commons, its own row) with Park Place at 90 E 8th Ave (7rent page); kept as Park Place, pin moved (coord_overrides)",
+   "canonical_name": "Park Place Apartments - Weinland Park",
+   "aliases_remove": [
+    "Weinland Park Apartments"
+   ],
+   "property_address": "90 E 8th Ave, Columbus, OH 43201",
+   "website_url": "https://www.7rent.com/90e8thave",
+   "floorplans_url": "https://www.7rent.com/90e8thave",
+   "listing_note": "Priced source found on the 2026-12-14 realtor pass: sevenrent_units (manager_site). Realtor pass 2026-12-14: 7rent.com (local Columbus landlord) community page 90 E 8th Ave links unit pages #1-#10 (2bd/2ba townhomes, sqft incl. finished basement); one listed_unit row per priced unit, kept when Leased, with status and next available date in availability. Real address 90 E 8th Ave; the roster row says 354 E 11th Ave, which is Grant Commons (roster address left unchanged). Previous pin: text_plan_live (no rents on the community page)."
+  },
+  {
+   "original_name": "Makley Place",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Aubrey",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "University Village Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The View on High",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "listing_note": "2026-12-14 layout-only: entrata_pp https://entrata.theviewonhigh.com/columbus/the-view-on-high/student/ -> 17 plans, 17 with layout images, price_label 'Call for pricing'. Entrata student portal lists named plans with images and no rents; entrata_pp kept, params.unpriced_label marks them Call for pricing."
+  },
+  {
+   "original_name": "Blume On 16th",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.blumeon16th.com/floor-plans/ -> 6 plans, 6 with layout images, price_label 'Call for Pricing'. Was text_plan_live (names, images attached from the saved page: 6x6 C got the 6x6 A image). Each card has its own '<plan> floor plan' image, the name and '4 Bed | 3 Bath' after it, and 'Call for Pricing'."
+  },
+  {
+   "original_name": "Rambler Columbus Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Statehouse Norwich",
+   "status": "KEEP",
+   "reason": "operator page (tracking query string made the crawl return empty)",
+   "website_url": "https://statehousecolumbus.com/properties/statehouse-norwich/",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://statehousecolumbus.com/properties/statehouse-norwich/norwich-floor-plans/ -> 10 plans, 10 with layout images, price_label 'Call for pricing'. JetEngine portfolio cards: plan number in the image alt (StateHouse Norwich 1.1 ...), '1 Bed 1 Bath / 603 SQFT' printed after. No prices on the site."
+  },
+  {
+   "original_name": "Riverwatch Tower",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Statehouse Highline",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://statehousecolumbus.com/properties/statehouse-highline/highline-floor-plans/ -> 10 plans, 10 with layout images, price_label 'Call for pricing'. Same StateHouse template as Norwich. No prices."
+  },
+  {
+   "original_name": "East Village",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Founders Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Harrison Park Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Ave",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Stadium View Apartments",
+   "status": "KEEP",
+   "reason": "own site; Google 858 Kinnear Rd; 1821 Kenny Rd is its office (OSU directory) and Kenny Road Apartments' address",
+   "property_address": "858 Kinnear Rd, Columbus, OH 43212",
+   "floorplans_url": "https://www.thestadiumviewapartments.com/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party_site). Second pass 2026-12-14: the site's real address is 858 Kinnear Rd, Columbus 43212 (the roster's 1821 Kenny Road is Kenny Road Apartments; roster address NOT changed). Home page 'Terms Rent $925 - $1125' for 1 and 2 bedroom: one advertised-range row. Prefers the site's AppFolio feed (Duda collection) when it lists priced units (empty today)."
+  },
+  {
+   "original_name": "The Blakely",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Langham",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Steel House",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Lane Lofts",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "220 East Lane Avenue",
+   "status": "KEEP",
+   "reason": "small apartment building (~43 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "214 East Norwich Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (6 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "Station 324 Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "publish_hold": "Not displayed yet: Coastal Ridge: site shows no rent, plans or listings, only a resident login (checked 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "The Jeffrey",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.thejeffrey.com/floorplans/the-jeffrey-one-bedroom-units/ -> 11 plans, 11 with layout images, price_label 'Call for pricing'. WordPress plan pages per bed count; plan name only in the image file name (aero-flat.jpg -> Aero Flat), '1 Bedroom / 1 Bath Flat / 683 sq. ft.' after each image. Metal Works pages (sister building, not in roster) left out. Contact form only, no prices."
+  },
+  {
+   "original_name": "Hubbard Park Place",
+   "status": "KEEP",
+   "reason": "Wood Companies building page",
+   "website_url": "https://woodcompanies.com/hubbard-park-place-apartments/"
+  },
+  {
+   "original_name": "Jeffrey Park",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "leasing centre / umbrella page of the Jeffrey Park buildings (Legacy, Patent, Sage, Iron Works kept as their own rows); 'Foundry' alias has no own row: name-only"
+  },
+  {
+   "original_name": "Legacy at Jeffrey Park",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Patent at Jeffrey Park",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Sage at Jeffrey Park",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Grandview Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Blackburn House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Nosker House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Morrison Tower",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Busch House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Houston House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Bowen House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Torres House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "1944 Iuka Avenue",
+   "status": "KEEP",
+   "reason": "small apartment building (~32 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "Statehouse Lane",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://statehousecolumbus.com/properties/statehouse-lane/lane-floor-plans/ -> 14 plans, 14 with layout images, price_label 'Call for pricing'. Same StateHouse template; plan 2.5 alt is 'Doric-on-Lane_2.5_Furnished'. No prices."
+  },
+  {
+   "original_name": "The Residences on Tenth",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "192 W Norwich Ave",
+   "status": "KEEP",
+   "reason": "small apartment building (~8 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "Morrill Tower",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "271 W Norwich Ave",
+   "status": "KEEP",
+   "reason": "Pella page 271 W Norwich (address recovery had 237); ~8 units by footprint",
+   "property_address": "271 W Norwich Ave, Columbus, OH 43201"
+  },
+  {
+   "original_name": "Lincoln Tower",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "1437 Hunter Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (6 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "The Longaberger Alumni House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "non_residential: OSU alumni association building"
+  },
+  {
+   "original_name": "Iuka Park Commons",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Beeker",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Meridian at Grandview",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "BORROR",
+   "status": "KEEP",
+   "reason": "Google name is the developer (Borror); building is 985 High, own site",
+   "canonical_name": "985 High",
+   "website_url": "https://www.985highcolumbus.com/"
+  },
+  {
+   "original_name": "Colony Club Apartments﻿",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "floorplans_url": "https://irp.cdn-website.com/359d2136/files/uploaded/2026+Colony+Club+Brochure.pdf",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party_site). Second pass 2026-12-14: brochure PDF page 2 'Floorplans & Pricing' has no text layer; read by OCR (pdftoppm + tesseract, installed via Homebrew): One Bedroom $940-$1225, Two Bedroom $1085-$1395. Prefers the AppFolio feed when it lists priced units; falls back to the home page 'RENT RANGE | $940 - $1395' when OCR is unavailable."
+  },
+  {
+   "original_name": "Iron Works at Jeffrey Park",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Trotter's Park",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Arena Crossing Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Village Idiot",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "non_residential: bar (personal 'apartment' pin)"
+  },
+  {
+   "original_name": "Houck House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "94 E 18th Ave",
+   "status": "KEEP",
+   "reason": "small apartment building (~10 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "30 E Frambes Ave",
+   "status": "ALIAS_TO",
+   "alias_to": "30 East Frambes Avenue",
+   "reason": "duplicate row of the same building (same address / operator page)"
+  },
+  {
+   "original_name": "104 W Lane Ave",
+   "status": "KEEP",
+   "reason": "small apartment building (~9 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "96 E Woodruff Ave",
+   "status": "KEEP",
+   "reason": "small apartment building (~9 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "Scholars House West",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "30 E. Lane Ave Apt 106A ~ Efficiency",
+   "status": "ALIAS_TO",
+   "alias_to": "30 East Lane Avenue",
+   "reason": "duplicate row of the same building (same address / operator page)"
+  },
+  {
+   "original_name": "101 E Lane Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "Gateway Apartments (Graduate Housing)",
+   "status": "KEEP",
+   "reason": "OSU-run graduate apartments (like UT Gateway / A&M Gardens), not a residence hall",
+   "source_type": "official_org_page"
+  },
+  {
+   "original_name": "77 W. Northwood Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "1540 Neil Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (6 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "1534 1/2 Neil Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "2280-2296 Neil Ave, OSU",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (8 est. units, 917 m): house-scale, not a community"
+  },
+  {
+   "original_name": "230 E 15th Ave 6+BR",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (6 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "102 W. 8th Ave.",
+   "status": "KEEP",
+   "reason": "small apartment building (~8 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "53 W 8th Ave",
+   "status": "KEEP",
+   "reason": "small apartment building (~8 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "293 E 15th Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only sources are a Hometeam home page and a 2017 brownma sale listing for 299 E 15th; no rental source for this address"
+  },
+  {
+   "original_name": "315 E. 19th Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Lantern Square Apartments",
+   "status": "KEEP",
+   "reason": "Google listing 1444 N High St; Hometeam (OSU in-network) manages"
+  },
+  {
+   "original_name": "House of flies",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal pin; 40 McMillen Ave is a brokerage sale listing only"
+  },
+  {
+   "original_name": "The King Luxury Apartments Columbus",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://www.thekingapartments.com/ -> 2 plans, 2 with layout images, price_label 'Call for pricing'. 'Our Floor Plans' gallery: arrowslit.jpg, bailey.jpg; beds/baths printed only inside the images (4 BEDROOM 4 BATH TOWNHOME, read by eye 2026-12-14) -> params.plan_facts. Contact form only."
+  },
+  {
+   "original_name": "OSU Off-Campus Student Housing Portfolio",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "brokerage sale portfolio, not a building"
+  },
+  {
+   "original_name": "2425 North High Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (7 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "353 East 13th Avenue",
+   "status": "KEEP",
+   "reason": "small apartment building (~14 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "Huckleberry House, Inc",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "non_residential: youth crisis shelter"
+  },
+  {
+   "original_name": "Grant Commons",
+   "status": "KEEP",
+   "reason": "Thrive Weinland Park leasing address 354 E 11th Ave; OSU in-network owner",
+   "aliases_add": [
+    "Weinland Park - A Thrive Community",
+    "Weinland Park Apartments"
+   ]
+  },
+  {
+   "original_name": "4th & 5th",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Grant Park Apartments",
+   "status": "KEEP",
+   "reason": "own site (renders in a browser), 1298 N Grant Ave",
+   "website_url": "http://www.grantparkohio.com/"
+  },
+  {
+   "original_name": "Aston Place",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "publish_hold": "Not displayed yet: Coastal Ridge: site shows no rent, plans or listings, only a resident login (checked 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Chambers",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Jerome",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "publish_hold": "Not displayed yet: Coastal Ridge: site shows no rent, plans or listings, only a resident login (checked 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "The Edge",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Fairfax Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Lusso Apartments in Italian Village",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Green|House",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "New Village and Whitney Young Townhomes",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted family townhomes, not student-relevant"
+  },
+  {
+   "original_name": "Stella Apartments in Italian Village",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Quinn Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Residences at the Sutton",
+   "status": "KEEP",
+   "reason": "own site thesuttoncolumbus.com, 30 W 1st Ave"
+  },
+  {
+   "original_name": "Village West Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The City Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "River House Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Thurber Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Fifth x Northwest",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "600 Goodale",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Grandview Village Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Two Twenty Vine Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Anna Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Deco",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "floorplans_url": "https://oll-leasing.loftliving.com/oll/?siteId=4021219#!/oll/search-floorplan",
+   "listing_note": "Rents and plan images from the RealPage OLL page (realpage_oll), pointed out by Elijah 2026-12-14; own site has a CAPTCHA."
+  },
+  {
+   "original_name": "The Thomas at GVX",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Summit Chase Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo owners' association site, 4.05 km: outside the student area"
+  },
+  {
+   "original_name": "Gravity Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (4), 4375 m out: not a student-area building"
+  },
+  {
+   "original_name": "One at the Peninsula",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Highpoint on Columbus Commons",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 4809 m out: not a student-area building"
+  },
+  {
+   "original_name": "River & Rich",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (4), 4937 m out: not a student-area building"
+  },
+  {
+   "original_name": "Washington Place Apartments - The District at Parkside",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (3), 4974 m out: not a student-area building"
+  },
+  {
+   "original_name": "The Quarry Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (3), 5525 m out: not a student-area building"
+  },
+  {
+   "original_name": "The Arbor",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (6), 6014 m out: not a student-area building"
+  },
+  {
+   "original_name": "Marble Cliff Commons",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (4), 6099 m out: not a student-area building"
+  },
+  {
+   "original_name": "Belmont House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (3), 6146 m out: not a student-area building"
+  },
+  {
+   "original_name": "The Commons at Olentangy",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (9), 6784 m out: not a student-area building"
+  },
+  {
+   "original_name": "Governours Square",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (5), 6826 m out: not a student-area building"
+  },
+  {
+   "original_name": "Georgetown Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (5), 7266 m out: not a student-area building"
+  },
+  {
+   "original_name": "Water's Edge Luxury Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (3), 10759 m out: not a student-area building"
+  },
+  {
+   "original_name": "Sawmill Crossing",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (3), 11987 m out: not a student-area building"
+  },
+  {
+   "original_name": "The Ridge at Chestnut Hill",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (4), 14406 m out: not a student-area building"
+  },
+  {
+   "original_name": "285 East 14th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Terrace Place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Victorian Heritage",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (subsidised family/senior) building, not student-relevant; no own site"
+  },
+  {
+   "original_name": "Tompkins Studio",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Haverfield House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Halloran House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "best osu location",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no building: empty landing page, no address-verified source"
+  },
+  {
+   "original_name": "Barrett House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Norton House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Archer House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "33 E. 13th Avenue",
+   "status": "KEEP",
+   "reason": "small apartment building (~8 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "Evans Scholars",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "scholarship house (group living like a Greek house), not a rentable community"
+  },
+  {
+   "original_name": "Creative Living Two",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "disability housing (creative-living.org), not open to student renters"
+  },
+  {
+   "original_name": "2201 N High St",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (6 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "The Wex Columbus, OH",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "COhatch The Gateway",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "non_residential: coworking space"
+  },
+  {
+   "original_name": "The Hub Columbus, OH",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Studio Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit page (one studio), not a building"
+  },
+  {
+   "original_name": "Student Housing",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Ravine Flats at Iuka",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "listing_note": "2026-12-14 layout-only: plan_gallery https://ravineflats.com/ -> 5 plans, 5 with layout images, price_label 'Call for pricing'. Schiff Properties TheGem gallery (same template as Wilson Place): caption after each image is the plan name (Iuka C, Iuka G & J ...), beds/baths from the tab. No prices."
+  },
+  {
+   "original_name": "Gateway - University District",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "non_residential: South Campus Gateway retail centre"
+  },
+  {
+   "original_name": "The Summit",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "1907 Summit St",
+   "status": "KEEP",
+   "reason": "small apartment building (~11 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "Danbury Meadows Apartments Galloway, OH",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "brokerage sale listing for a Galloway property (wrong town)"
+  },
+  {
+   "original_name": "1706 Summit Street Columbus, Ohio",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Here and There OSU",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property_manager (Whitehall office), not a building"
+  },
+  {
+   "original_name": "Apartment Archives",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "brokerage archive page"
+  },
+  {
+   "original_name": "1662 Summit Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "258 E. 13th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Creative Living One",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "disability housing (creative-living.org), not open to student renters"
+  },
+  {
+   "original_name": "40 McMillen Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "2386 N High St",
+   "status": "KEEP",
+   "reason": "small apartment building (~9 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "East 8th Flats",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "the only website is a home builder's portfolio (jiangelo.com), not the building; no own site or manager page"
+  },
+  {
+   "original_name": "1350 Highland St.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (7 est. units, 1250 m): house-scale, not a community"
+  },
+  {
+   "original_name": "Speakeasy Lofts",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Greenwood Colony Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "2470 N High St",
+   "status": "KEEP",
+   "reason": "small apartment building (~9 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "65 Smith Pl",
+   "status": "KEEP",
+   "reason": "small apartment building (~8 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "855 Chambers Rd EFF",
+   "status": "KEEP",
+   "reason": "small apartment building (~19 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "Fisher Commons",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Luxe 23",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Crossline",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Fireproof Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Lykens Companies Short North",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property_manager office, not a building"
+  },
+  {
+   "original_name": "Apartments on Edgehill",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Wood Companies",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property_manager office, not a building"
+  },
+  {
+   "original_name": "Brunner Building",
+   "status": "KEEP",
+   "reason": "Wood Companies building page (/brunner-building/ redirects to the home page)",
+   "website_url": "https://woodcompanies.com/brunner-building-apartments"
+  },
+  {
+   "original_name": "The View on Fifth",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "publish_hold": "Not displayed yet: Home Team Properties: plans without rent on its site, no unit in Home Team's listings (checked 2026-12-14). Held 2026-12-15 (Elijah: leave off, deal later)."
+  },
+  {
+   "original_name": "Essex Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Commons at Third",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "National Church Residences income-restricted community, not student-relevant"
+  },
+  {
+   "original_name": "Epicurean Furnished Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "corporate furnished-stay operator office, not a building"
+  },
+  {
+   "original_name": "The Hub",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Park Monroe",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Morrison Building",
+   "status": "KEEP",
+   "reason": "Grandview Yard building, 822 Williams Ave, operator page"
+  },
+  {
+   "original_name": "The Broadview",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Flats II",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "The Canterbury",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Clintonville Commons Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 4921 m out: not a student-area building"
+  },
+  {
+   "original_name": "250 High",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 4964 m out: not a student-area building"
+  },
+  {
+   "original_name": "The Julian Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 5023 m out: not a student-area building"
+  },
+  {
+   "original_name": "Runaway Bay Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 5410 m out: not a student-area building"
+  },
+  {
+   "original_name": "Fox and Hounds Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 6896 m out: not a student-area building"
+  },
+  {
+   "original_name": "Island Club Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 9184 m out: not a student-area building"
+  },
+  {
+   "original_name": "Copley Park Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 13046 m out: not a student-area building"
+  },
+  {
+   "original_name": "Stratford Chase Townhomes",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 15092 m out: not a student-area building"
+  },
+  {
+   "original_name": "Mirada Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 15877 m out: not a student-area building"
+  },
+  {
+   "original_name": "Sugar Run at New Albany",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 19677 m out: not a student-area building"
+  },
+  {
+   "original_name": "90 East Fourteenth Avenue",
+   "status": "KEEP_UNIT_SOURCE",
+   "reason": "small building; only source is the manager's (Pella, OSU in-network) unit pages for this address",
+   "website_url": "https://pellaco.com/properties/campus-central/90-e-14th-ave-1br",
+   "manager": "Pella Company"
+  },
+  {
+   "original_name": "30 East Frambes Avenue",
+   "status": "KEEP_UNIT_SOURCE",
+   "reason": "small building; only source is the manager's (Pella, OSU in-network) unit pages for this address",
+   "website_url": "https://pellaco.com/properties/campus-central/30-e-frambes-ave",
+   "manager": "Pella Company"
+  },
+  {
+   "original_name": "112 West Lane Avenue",
+   "status": "KEEP_UNIT_SOURCE",
+   "reason": "small building; only source is the manager's (Pella, OSU in-network) unit pages for this address",
+   "website_url": "https://pellaco.com/properties/campus-northwest/112-w-lane-ave-2br",
+   "manager": "Pella Company"
+  },
+  {
+   "original_name": "Tau Epsilon Phi Fraternity",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Greek house (dropped by rule)"
+  },
+  {
+   "original_name": "1919 Indianola Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "30 East Lane Avenue",
+   "status": "KEEP_UNIT_SOURCE",
+   "reason": "small building; only source is the manager's (Pella, OSU in-network) unit pages for this address",
+   "website_url": "https://pellaco.com/properties/campus-northeast/30-e-lane-ave-apt-306",
+   "manager": "Pella Company"
+  },
+  {
+   "original_name": "130 East Woodruff Avenue",
+   "status": "KEEP_UNIT_SOURCE",
+   "reason": "small building; only source is the manager's (Pella, OSU in-network) unit pages for this address",
+   "website_url": "https://pellaco.com/properties/campus-central/130-e-woodruff-ave-2br",
+   "manager": "Pella Company"
+  },
+  {
+   "original_name": "120 East 13TH Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "University Manors Ltd",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "133 East Lane Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "198 East 16th Avenue",
+   "status": "KEEP_UNIT_SOURCE",
+   "reason": "small building; only source is the manager's (Pella, OSU in-network) unit pages for this address",
+   "website_url": "https://pellaco.com/properties/campus-central/198-e-16th-ave",
+   "manager": "Pella Company"
+  },
+  {
+   "original_name": "1546 Neil Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "191 West 9th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (7 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "Northwood Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "100 Chittenden Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "60 E Norwhich Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "44 West 9th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "1986 Indianola Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "119 Chittenden Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "21 West 9th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (7 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "253 East 19th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "164 West Oakland Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Ravine Ridge Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "149 East 11th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (6 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "188 West Patterson Avenue",
+   "status": "KEEP_UNIT_SOURCE",
+   "reason": "small building; only source is the manager's (Pella, OSU in-network) unit pages for this address",
+   "website_url": "https://pellaco.com/properties/campus-northwest/180-188-w-patterson-ave-2br",
+   "manager": "Pella Company"
+  },
+  {
+   "original_name": "1827 North 4th Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (7 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "250 Chittenden Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "130 West Maynard Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "1345 Neil Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (6 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "The University Commons",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "350 East 12th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "365 West 6th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "The York on High Loft and Brownstone Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Greystone Court Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Heritage Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Wonder Bread Lofts",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Star King Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small building, no site, 3.1 km"
+  },
+  {
+   "original_name": "Southpark Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 6392 m out: not a student-area building"
+  },
+  {
+   "original_name": "Wedgewood Village Apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 10026 m out: not a student-area building"
+  },
+  {
+   "original_name": "Wellington Way Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "named only in city-wide r/Columbus threads (2), 11573 m out: not a student-area building"
+  },
+  {
+   "original_name": "Oxford Rentals Co.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property_manager office (OSU in-network owner), not a building"
+  },
+  {
+   "original_name": "Worthington Building",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "106 W. Norwich Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "66 E. Norwich Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "OSU Live",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property_manager office (Locations Ltd), not a building"
+  },
+  {
+   "original_name": "1871 N. Fourth Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "2596 N. High Street",
+   "status": "KEEP",
+   "reason": "small apartment building (~10 units from the footprint) leased by a University District PM / OSU directory"
+  },
+  {
+   "original_name": "1460 Grant Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Homes By Thrive - Founders",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "for-sale homes, not rentals"
+  },
+  {
+   "original_name": "Colony House",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Royal Neil Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "floorplans_url": "https://jskilken.com/properties/royal-neil/",
+   "listing_note": "Source found on the 2026-12-14 third pass: pdf_plan_links (manager_site). Third pass 2026-12-14: Joseph Skilken & Company property page: 4 floor-plan PDFs (Neil-A..D, 'One Bedroom'), no rent, contact form only. Beds/baths/sqft OCR'd from each PDF (515/545/565/620 sf). No plan image file online: the PDF URL is in availability (render + upload is a person's step, PLAYBOOK_2 §4x D5). 'Call for pricing'."
+  },
+  {
+   "original_name": "40 West",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "The Guild",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Kenny Road Apartments",
+   "status": "KEEP",
+   "reason": "own site kennyroadapartments.com, 1821 Kenny Rd; sister of Stadium View (shared office), not the same building",
+   "floorplans_url": "https://www.kennyroadapartments.com/",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party_site). Second pass 2026-12-14: home page '1 BEDROOM Terms Rent $879 - $915': one advertised-range row. Prefers the site's AppFolio feed when it lists priced units (empty today)."
+  },
+  {
+   "original_name": "Fourth Street Residential",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property_manager (fourthstreetresidential.com 'property management'), not a building"
+  },
+  {
+   "original_name": "The Sutton",
+   "status": "ALIAS_TO",
+   "alias_to": "The Residences at the Sutton",
+   "reason": "duplicate row of the same building (same address / operator page)"
+  },
+  {
+   "original_name": "Manche",
+   "status": "ALIAS_TO",
+   "alias_to": "Manchester Building",
+   "reason": "duplicate row of the same building (same address / operator page)"
+  },
+  {
+   "original_name": "Manchester Building",
+   "status": "KEEP",
+   "reason": "Grandview Yard building, 825 Junction Way, operator page"
+  },
+  {
+   "original_name": "Olentangy Village",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Battery B",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "floorplans_url": "https://www.livebatteryb.com/floorplans/",
+   "listing_note": "Source found on the 2026-12-14 third pass: plan_gallery (first_party). Third pass 2026-12-14: own site (JDS Companies) floorplans page: 2 one-bedroom plans with images, The Pullman 645 sq ft and L Shape 655 sq ft, no rent (Apply goes to a Propertyware application). Layout-only rows, 'Call for pricing'."
+  },
+  {
+   "original_name": "The Dakota Condominium",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo building known only from a for-sale realtor site"
+  },
+  {
+   "original_name": "70 W Hubbard Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2491 m out (outside the University District)"
+  },
+  {
+   "original_name": "The Dennison",
+   "status": "KEEP",
+   "reason": "Wood Companies building page (789 Dennison)",
+   "website_url": "https://woodcompanies.com/apartments/789res/"
+  },
+  {
+   "original_name": "Apartments at the Yard",
+   "status": "KEEP",
+   "reason": "Grandview Yard building Devon, 875 W 1st Ave",
+   "canonical_name": "Devon at the Yard",
+   "website_url": "https://www.apartmentsattheyard.com/devon"
+  },
+  {
+   "original_name": "1st Place Realty",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property_manager office (1st Place Realty), not a building"
+  },
+  {
+   "original_name": "New Yorker Townhouses",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Peake Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "manager pages (metropolitanholdings.com) are 404 and the property list no longer names it; only ILS rows left: no first-party site"
+  },
+  {
+   "original_name": "737 Dennison Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2649 m out (outside the University District)"
+  },
+  {
+   "original_name": "Brugge Property Rentals",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property_manager, not a building"
+  },
+  {
+   "original_name": "The Diplomat",
+   "status": "KEEP",
+   "reason": "Wood Companies building page (Elijah 12-14; /apartments/the-diplomat-apartments/ 301s here)",
+   "website_url": "https://woodcompanies.com/the-diplomat-apartments/"
+  },
+  {
+   "original_name": "Sonnenblick Apartments",
+   "status": "KEEP",
+   "reason": "KRG (OSU in-network owner) community page",
+   "floorplans_url": "https://krgre.com/community-details/?propid=885",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: krg_units (first_party_site). Second pass 2026-12-14: KRG community page (propid 885, titled Sonnenblick) lists units at 722, 726 and 738 Thurber Dr W; the roster's 730 sits inside that span, so it is the same complex (identity checked). Card titles say '1 Bedroom' where the beds field and the unit-details page say 2 bedrooms: the beds field is used. One listed_unit row per unit; none -> '(no active listings)'."
+  },
+  {
+   "original_name": "Metropolitan Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Thurber Towers",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior living (Ohio Living Westminster-Thurber)"
+  },
+  {
+   "original_name": "The Rise",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "King Avenue Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "1408-1420 W. 3rd Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (7 est. units, 3151 m): house-scale, not a community"
+  },
+  {
+   "original_name": "The Windsor",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "1373 Grandview Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (12 est. units, 3209 m): house-scale, not a community"
+  },
+  {
+   "original_name": "1365-1372 Grandview Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (12 est. units, 3245 m): house-scale, not a community"
+  },
+  {
+   "original_name": "Riverview Place Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "1300-1302 Grandview Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (6 est. units, 3288 m): house-scale, not a community"
+  },
+  {
+   "original_name": "office space Archives",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial listing (wagsrealestate office space)"
+  },
+  {
+   "original_name": "1255-1293 Grandview Ave. The Bank Block",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (14 est. units, 3324 m): house-scale, not a community"
+  },
+  {
+   "original_name": "1289 Grandview Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (14 est. units, 3325 m): house-scale, not a community"
+  },
+  {
+   "original_name": "1629 W 5th Ave ~ Remodeled unit",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 3445 m out (outside the University District)"
+  },
+  {
+   "original_name": "828 at the Yard Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 3514 m out (outside the University District)"
+  },
+  {
+   "original_name": "The Ohio State University Off-Campus Housing Network",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university office, not a building"
+  },
+  {
+   "original_name": "Trolley Park Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Galion Flats",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "34 E. 13th Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (6 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "88 E Frambes Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (3 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "Castle Flats",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "2243-2245 Neil Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "130 W. 9th Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "97-111 W Northwood Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "56 W Northwood Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "159 E Lane Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "95 Chittenden Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "315 W 8th Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (3 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "The Ohio State University– University Housing",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "The Willows Apartments Grove City, Ohio",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "brokerage sale listing for a Grove City property (wrong town)"
+  },
+  {
+   "original_name": "168 E. Northwood Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "118 King Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (3 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "404 King Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (3 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "18 E Maynard Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (3 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "2465 Neil Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "364 E. Northwood Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Lennox Flats",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Valencia on High Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Fourth Crossing",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "180 Detroit",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "Concord Square Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "manager pages (metropolitanholdings.com) are 404 and the property list no longer names it; only ILS rows left: no first-party site"
+  },
+  {
+   "original_name": "Truberry on Summit",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo construction page on the developer's home site (borror.com) only: no pricing, no building photos, no own site"
+  },
+  {
+   "original_name": "65 Wilber Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2448 m out (outside the University District)"
+  },
+  {
+   "original_name": "825 Park Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2452 m out (outside the University District)"
+  },
+  {
+   "original_name": "815 Park St",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2474 m out (outside the University District)"
+  },
+  {
+   "original_name": "2988 N. High Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2518 m out (outside the University District)"
+  },
+  {
+   "original_name": "Parkside On Pearl",
+   "status": "KEEP",
+   "reason": "Wood Companies building page",
+   "website_url": "https://woodcompanies.com/parkside-on-pearl/"
+  },
+  {
+   "original_name": "Kingsbury Plaza",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "687 N High St",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2784 m out (outside the University District)"
+  },
+  {
+   "original_name": "The Woodford Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "1815-C Northwest Blvd, Columbus, 43212",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (7 est. units, 2873 m): house-scale, not a community"
+  },
+  {
+   "original_name": "1089-1101 W First Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (7 est. units, 2934 m): house-scale, not a community"
+  },
+  {
+   "original_name": "Apartments at the Yard: Devon",
+   "status": "ALIAS_TO",
+   "alias_to": "Apartments at the Yard",
+   "reason": "duplicate row of the same building (same address / operator page)"
+  },
+  {
+   "original_name": "Park Royal Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "floorplans_url": "https://jskilken.com/properties/park-royal/",
+   "listing_note": "Source found on the 2026-12-14 third pass: pdf_plan_links (manager_site). Third pass 2026-12-14: Joseph Skilken & Company property page: 3 floor-plan PDFs (Park-1..3, 'One Bedroom'), no rent. Beds/baths OCR'd from each PDF; the PDFs print no sqft (page states 465-565 sq ft for the building). No plan image file online: the PDF URL is in availability. 'Call for pricing'."
+  },
+  {
+   "original_name": "1800/1806 North Star Road",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (33 est. units, 3101 m): house-scale, not a community"
+  },
+  {
+   "original_name": "Parkview Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "manager pages (metropolitanholdings.com) are 404 and the property list no longer names it; only ILS rows left: no first-party site"
+  },
+  {
+   "original_name": "The Windsor Retail",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial listing"
+  },
+  {
+   "original_name": "Riverview Plaza",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address",
+   "floorplans_url": "https://www.bakerrentalcompany.com/property.php?id=11",
+   "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party_site). Second pass 2026-12-14: Baker Rental Company property page '1 & 2 bedroom flat apartments starting at $665.00/month': one advertised_from row."
+  },
+  {
+   "original_name": "1621-1629 W. 5th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 3419 m out (outside the University District)"
+  },
+  {
+   "original_name": "8 on the Park at GVX",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 3932 m out (outside the University District)"
+  },
+  {
+   "original_name": "The Grandview Heights Comm",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "city government page, not a building"
+  },
+  {
+   "original_name": "Prescott",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Overture name only, no site, 2.4 km"
+  },
+  {
+   "original_name": "Charwalde",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "pin with no site, 1 review; 2.5 km"
+  },
+  {
+   "original_name": "Metal Works",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Olentangy Village Maintenance",
+   "status": "ALIAS_TO",
+   "alias_to": "Olentangy Village",
+   "reason": "duplicate row of the same building (same address / operator page)"
+  },
+  {
+   "original_name": "Victorian Manor Condo Associates",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "condo owners' association, no rental source"
+  },
+  {
+   "original_name": "Vetro Lofts Condominium",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "Riverview Square Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "no own site and no manager page after the ladder (resolve_website probes, PM-site crawl, one web search: only ILS / OSU-directory rows, which are lead lists): identity real but nothing publishable"
+  },
+  {
+   "original_name": "1770 North Star Rd Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small building, no site, 3.2 km"
+  },
+  {
+   "original_name": "Yankee on High",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "pin with 1 review, no site; 3.3 km"
+  },
+  {
+   "original_name": "OSU Hanley House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall (assigned on-campus housing, not rented off campus)"
+  },
+  {
+   "original_name": "Single Home",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single-family house listing"
+  },
+  {
+   "original_name": "2291-2293 Neil Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "1777 Summit Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Slate Ridge &amp; Stoney Ridge Court",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "1937 Summit Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "OSU Medical Center Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "7rent generic 'OSU campus' page: no building identity"
+  },
+  {
+   "original_name": "1938 &amp; 1940 Summit Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Studio Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single unit page (one studio), not a building"
+  },
+  {
+   "original_name": "Ohio State University Five-Property Portfolio",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "brokerage sale portfolio, not a building"
+  },
+  {
+   "original_name": "Town Home",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single townhouse listing"
+  },
+  {
+   "original_name": "133 W. Blake",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "2444-2446 Deming Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (5 est. units, 1601 m): house-scale, not a community"
+  },
+  {
+   "original_name": "chathamandpark",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "property_manager (Chatham & Park), not a building"
+  },
+  {
+   "original_name": "German House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "language/cultural house pin with no rental source"
+  },
+  {
+   "original_name": "75 East 14th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "25 West 10th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (5 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "55 West 9th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "100 West Oakland Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "42 West 8th Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (3 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "1466 Michigan Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "354 King Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "Tejas place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal pin, no source"
+  },
+  {
+   "original_name": "123 King Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "2135 Iuka Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (3 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "Tarek house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal pin, no source"
+  },
+  {
+   "original_name": "Uptown Village Inc Ltd",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "owner entity pin with no building source"
+  },
+  {
+   "original_name": "Alexandria Colony",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "pin with no site or listing; 2.7 km, not student-relevant"
+  },
+  {
+   "original_name": "1230 Highland St.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (3 est. units, 1529 m): house-scale, not a community"
+  },
+  {
+   "original_name": "1375-1381 N 5th St",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (3 est. units, 1582 m): house-scale, not a community"
+  },
+  {
+   "original_name": "12 on Grant",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (3 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "84 W Dodridge St",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (2 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "2709 Neil Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "house-scale (4 est. units from the footprint): single home / double, not a building community"
+  },
+  {
+   "original_name": "2661 Medary Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (4 est. units, 1936 m): house-scale, not a community"
+  },
+  {
+   "original_name": "65 W Starr Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2033 m out (outside the University District)"
+  },
+  {
+   "original_name": "255 W. Hubbard Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (5 est. units, 2470 m): house-scale, not a community"
+  },
+  {
+   "original_name": "Rowe House Rentals",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "short-term rental operator"
+  },
+  {
+   "original_name": "679 Dennison Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2783 m out (outside the University District)"
+  },
+  {
+   "original_name": "Sharon Woods Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Jungle House - Luxury Stays",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "short-term rental operator"
+  },
+  {
+   "original_name": "Tivoli Apartments",
+   "status": "KEEP",
+   "reason": "named community: own site or Google listing with this address"
+  },
+  {
+   "original_name": "1449-1455 West 6th Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (4 est. units, 3062 m): house-scale, not a community"
+  },
+  {
+   "original_name": "1421-1433 W. Third Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (2 est. units, 3160 m): house-scale, not a community"
+  },
+  {
+   "original_name": "1504-1518 W 6th Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 3168 m out (outside the University District)"
+  },
+  {
+   "original_name": "1446-1448 Ashland Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 3559 m out (outside the University District)"
+  },
+  {
+   "original_name": "1339-1341 Oakland Ave.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (2 est. units, 3589 m): house-scale, not a community"
+  },
+  {
+   "original_name": "Taylor's house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "personal pin, no source"
+  },
+  {
+   "original_name": "EcoKnox Exteriors",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "non_residential (Knoxville contractor)"
+  },
+  {
+   "original_name": "Italian Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "area name, not a building"
+  },
+  {
+   "original_name": "The Christopher",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "3021 N. High Street",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "Greenfield Meadows",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "764 Neil Avenue",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2602 m out (outside the University District)"
+  },
+  {
+   "original_name": "1164 Northwest Blvd. Apts A-D",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (4 est. units, 2748 m): house-scale, not a community"
+  },
+  {
+   "original_name": "1253-1259 Thornwood Place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "1798 Northwest Boulevard",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "only source is a commercial brokerage sale listing (brownma.com); no leasing site"
+  },
+  {
+   "original_name": "1455-1461 Northwest Blvd.",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (4 est. units, 2806 m): house-scale, not a community"
+  },
+  {
+   "original_name": "883-885 Northwest Boulevard",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small address-only building 2966 m out (outside the University District)"
+  },
+  {
+   "original_name": "1140 Mulford Rd",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (3 est. units, 3055 m): house-scale, not a community"
+  },
+  {
+   "original_name": "1359 Hollywood Place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (3 est. units, 3146 m): house-scale, not a community"
+  },
+  {
+   "original_name": "882-888 Woodhill Dr",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "small plex leased by a general broker (4 est. units, 3383 m): house-scale, not a community"
+  },
+  {
+   "original_name": "Sigma Alpha Mu - OSU",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "Greek house (dropped by rule)"
+  },
+  {
+   "original_name": "Cardington Flats",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "pin with no site, no reviews; 2.5 km"
+  },
+  {
+   "original_name": "Dorris Apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "pin with no site, no reviews; 2.9 km"
+  },
+  {
+   "original_name": "Somerset Square Apartments",
+   "status": "ADD",
+   "property_address": "1751 Kenny Road, Columbus, OH 43212",
+   "lat": 39.994949,
+   "lng": -83.035289,
+   "neighborhood": "Lane Avenue West",
+   "miss_cause": "no_coords_in_discovery",
+   "website_url": "https://www.somersetsquareapartments.com/",
+   "reason": "OSU in-network owner; directory row 22018 at 1751 Kenny Rd (marker coords); no Places/NAD hit"
+  },
+  {
+   "original_name": "8th and High Apartments",
+   "status": "ADD",
+   "property_address": "1455 N High St, Columbus, OH 43201",
+   "website_url": "https://8thandhighapartments.com/",
+   "lat": 39.992107,
+   "lng": -83.007138,
+   "neighborhood": "University District",
+   "building_type": "apartment",
+   "miss_cause": "typed_dorm_dropped_by_select_roster",
+   "aliases_add": [
+    "8th and High"
+   ],
+   "reason": "OSU in-network owner (directory row 20855, 1455 N High St); own site; 101 Google reviews; Places typed it dorm so select_roster dropped it"
+  },
+  {
+   "original_name": "The Point On Lane",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: now an OSU residence hall (university housing) (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "Ohio Stater Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: closing Oct 2026 for redevelopment, no 2026-27 leasing (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "Chatham Village Condominium",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: HOA-only, owners lease individually (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "Kramer Place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: condo units for sale, all sold (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "The Flats at Kramer Place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "not a rental: condo units for sale, all sold (second pass 2026-12-14; drop approved by Elijah)"
+  },
+  {
+   "original_name": "Clintonville Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "a property manager office (3478 N High St), not a building (third pass 2026-12-14; drop approved by Elijah 2026-12-15)"
+  }
+ ]
+}

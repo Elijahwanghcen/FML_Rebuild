@@ -1,0 +1,954 @@
+[
+ {
+  "objectID": "the-view-on-pavey-square",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-view-on-pavey-square",
+   "property_name": "The View on Pavey Square",
+   "address": "10 W Northwood Ave, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_f36b2f4a",
+   "backend": "entrata_pp",
+   "url": "https://entrata.theviewonpaveysquare.com/columbus/the-view-on-pavey-square/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=0&",
+   "params": {},
+   "detected_rows": 20,
+   "detected_priced": 0,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "entrata_pp",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 20,
+  "priced": 0,
+  "evidence": "Entrata iframe on /availability (site behind Cloudflare, portal is not): 20 plans with beds/baths/sqft, NO prices published (same as the-view-on-high) | locked refresh path: ok"
+ },
+ {
+  "objectID": "intro-columbus",
+  "outcome": "config",
+  "config": {
+   "objectID": "intro-columbus",
+   "property_name": "Intro Columbus",
+   "address": "1497 North High St, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_681491ca",
+   "backend": "entrata_pp",
+   "url": "https://applynow.introcolumbus.com/columbus/intro-columbus/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=0&is_show_map=0&",
+   "params": {},
+   "detected_rows": 18,
+   "detected_priced": 18,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "entrata_pp",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 18,
+  "priced": 18,
+  "evidence": "Entrata iframe on introcolumbus.com/floor-plans: 18 per-bed plans with prices (Annual 2027/2028), A2 sold out | locked refresh path: ok"
+ },
+ {
+  "objectID": "east-village",
+  "outcome": "config",
+  "config": {
+   "objectID": "east-village",
+   "property_name": "East Village",
+   "address": "266 Chittenden Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_9819f301",
+   "backend": "rentengine_rendered",
+   "url": "https://rentengine.io/c/ppgcolumbus?desktopViewStartAs=grid&mobileViewStartAs=grid&sortBy=id&paginate=false&defaultSortDirection=asc&multifamilyPropertyIds=4a461d95-ab92-4320-884b-f75e1e8d923d",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "rentengine_rendered",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 5,
+  "priced": 5,
+  "evidence": "RentEngine embed iframed on eastvillagecolumbus.com/pricing; property filter = East Village id; units on 250/258/262 Chittenden + 265 E 12th (manager groups them as East Village) | locked refresh path: ok"
+ },
+ {
+  "objectID": "the-point-on-lane",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "OSU master-lease hall: thepointonlane.com redirects to housing.osu.edu/hms/roomsearch/point-on-lane, 7 room types all tier 'Rate I' with 'n/a' price; standard-housing-rates page currently has no rate table"
+ },
+ {
+  "objectID": "station-324-apartments",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "Coastal Ridge Squarespace site: /all-floor-plans now 404, home/neighborhood/contact pages have no plans or prices; LeaseLeads only as tour scheduler (embed floor-plans 404); residentportal = resident login"
+ },
+ {
+  "objectID": "the-jeffrey",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "JDS Companies WordPress: /floorplans/ plan pages print beds/baths/sqft (e.g. Galion Flat 1BR 557-832 sf) but no rent; contact form only"
+ },
+ {
+  "objectID": "ohio-stater-apartments",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "InnTownHomes site: unit description pages say 'For pricing and more information please call'"
+ },
+ {
+  "objectID": "1944-iuka-avenue",
+  "outcome": "config",
+  "config": {
+   "objectID": "1944-iuka-avenue",
+   "property_name": "1944 Iuka Avenue",
+   "address": "1944 Iuka Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_a30ca93a",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "1944 Iuka",
+    "address_match": [
+     "1944 iuka"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 3,
+  "priced": 3,
+  "evidence": "pellaco.com site search keys='1944 Iuka', titles starting ['1944 iuka']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "271-w-norwich-ave",
+  "outcome": "config",
+  "config": {
+   "objectID": "271-w-norwich-ave",
+   "property_name": "271 W Norwich Ave",
+   "address": "237 W Norwich Ave",
+   "building_type": "apartment",
+   "source_id": "src_d2e1cc0a",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "271 W Norwich",
+    "address_match": [
+     "271 w norwich"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 1,
+  "priced": 1,
+  "evidence": "pellaco.com site search keys='271 W Norwich', titles starting ['271 w norwich']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "iuka-park-commons",
+  "outcome": "config",
+  "config": {
+   "objectID": "iuka-park-commons",
+   "property_name": "Iuka Park Commons",
+   "address": "442 E Northwood Ave, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_993c7709",
+   "backend": "text_regex",
+   "url": "https://www.iukaparkcommons.com/overview/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?:Unfurnished|Furnished) (?P<beds>\\d) Bedroom) [^$]{0,90}?\\$(?P<price>[\\d,]+)/month",
+      "note": "as printed: now reserving for August 2026"
+     }
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 2,
+  "priced": 2,
+  "evidence": "iukaparkcommons.com/overview: Unfurnished 2BR $995, Furnished 2BR $1055 /month (reserving Aug 2026); no baths/sqft | locked refresh path: ok"
+ },
+ {
+  "objectID": "104-w-lane-ave",
+  "outcome": "config",
+  "config": {
+   "objectID": "104-w-lane-ave",
+   "property_name": "104 W Lane Ave",
+   "address": "104 W Lane Ave, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_33d0ab2a",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "104 W Lane",
+    "address_match": [
+     "104 w lane"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 4,
+  "priced": 4,
+  "evidence": "pellaco.com site search keys='104 W Lane', titles starting ['104 w lane']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "gateway-apartments-graduate-housing",
+  "outcome": "config",
+  "config": {
+   "objectID": "gateway-apartments-graduate-housing",
+   "property_name": "Gateway Apartments (Graduate Housing)",
+   "address": "1595 N High St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_c243884b",
+   "backend": "text_regex",
+   "url": "https://housing.osu.edu/incoming-students/graduate-professional-and-non-traditional-housing",
+   "params": {
+    "section": [
+     "Gateway Apartments",
+     "Water Fee"
+    ],
+    "patterns": [
+     {
+      "pattern": "Studio(?: \\(img:[^)]*\\))* \\$(?P<price>\\d[\\d,]*)",
+      "name": "Studio (1 resident)",
+      "beds": 0,
+      "baths": 1,
+      "note": "university rate 2026-27, per month; + $10/month water fee"
+     },
+     {
+      "pattern": "1-bedroom(?: \\(img:[^)]*\\))* \\$(?P<price>\\d[\\d,]*)",
+      "name": "1-bedroom (1 resident)",
+      "beds": 1,
+      "baths": 1,
+      "note": "university rate 2026-27, per month; + $10/month water fee"
+     },
+     {
+      "pattern": "2-bedroom(?: \\(img:[^)]*\\))* \\$(?P<price>\\d[\\d,]*)",
+      "name": "2-bedroom, whole apartment (1 resident)",
+      "beds": 2,
+      "note": "university rate 2026-27, per month, whole apartment; + $10/month water fee"
+     },
+     {
+      "pattern": "2-bedroom(?: \\(img:[^)]*\\))* \\$\\d[\\d,]* \\$(?P<price>\\d[\\d,]*)",
+      "name": "2-bedroom, per person (2 residents)",
+      "beds": 2,
+      "note": "university rate 2026-27, per person per month; + $10/month water fee"
+     },
+     {
+      "pattern": "3-bedroom(?: \\(img:[^)]*\\))* n/a n/a \\$(?P<price>\\d[\\d,]*)",
+      "name": "3-bedroom, per person (3 residents)",
+      "beds": 3,
+      "baths": 3,
+      "note": "university rate 2026-27, per person per month; + $10/month water fee"
+     }
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 5,
+  "priced": 5,
+  "evidence": "OSU housing (first party) graduate page, Gateway table 2026-27 monthly rates; columns are residents per apartment (2BR $2450 one resident / $1225 each for two; 3BR $1066 each for three) | locked refresh path: ok"
+ },
+ {
+  "objectID": "the-king-luxury-apartments-columbus",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "JDS Companies WordPress single page: Matterport tours + contact form, no plans or prices"
+ },
+ {
+  "objectID": "353-east-13th-avenue",
+  "outcome": "config",
+  "config": {
+   "objectID": "353-east-13th-avenue",
+   "property_name": "353 East 13th Avenue",
+   "address": "353 East 13th Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_405386f8",
+   "backend": "text_regex",
+   "url": "https://landisproperties.com/OSUCampus.htm",
+   "params": {
+    "section": [
+     "353 E 13th Pricing",
+     "Click here to see floor plans and pictures for 353"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?P<beds>\\d)-Bedroom Flat)(?: \\([^)]*\\))? Rent \\$(?P<price>[\\d,]+)",
+      "note": "Landis OSU campus page, 353 E 13th section; lease term as printed (Aug 2027-28)"
+     }
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 1,
+  "priced": 1,
+  "evidence": "Landis Properties own OSU page, 353 E 13th section: 2-Bedroom Flat Rent $900 (Aug 2027-28 term); the roster website RentPayment.htm is the same manager | locked refresh path: ok"
+ },
+ {
+  "objectID": "aston-place",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "Coastal Ridge Squarespace site (sister of Station 324): /floor-plans and /floorplans 404, no plan/price on home/contact rendered; residentportal = resident login"
+ },
+ {
+  "objectID": "chambers",
+  "outcome": "config",
+  "config": {
+   "objectID": "chambers",
+   "property_name": "Chambers",
+   "address": "980 King Ave bldg 9apt4, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_db01248f",
+   "backend": "rentengine_rendered",
+   "url": "https://rentengine.io/c/ppgcolumbus?desktopViewStartAs=grid&mobileViewStartAs=grid&sortBy=beds&paginate=false&defaultSortDirection=asc&multifamilyPropertyIds=7fc19829-de95-4af0-9dc9-709e9d9304fd&subteamIds=c3d4d4b5-fe71-4642-9008-797d55e93520",
+   "params": {},
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "rentengine_rendered",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 3,
+  "priced": 3,
+  "evidence": "RentEngine embed iframed on thechambersapartments.com/pricing (Vercel 429 to plain HTTP; headless OK); 3 units match the XHR getListingsInView seen in the saved fingerprint (980 King #103 $1090 1bd/1ba) | locked refresh path: ok"
+ },
+ {
+  "objectID": "the-jerome",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "Coastal Ridge Squarespace site: /floor-plans 404; only a move-in special line, no plans/prices on rendered pages"
+ },
+ {
+  "objectID": "the-quinn-apartments",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-quinn-apartments",
+   "property_name": "The Quinn Apartments",
+   "address": "1341 Norton Ave, Columbus, OH 43212, USA",
+   "building_type": "apartment",
+   "source_id": "src_f819a440",
+   "backend": "text_regex",
+   "url": "https://quinncolumbus.com/",
+   "params": {
+    "urls": [
+     "https://quinncolumbus.com/floorplans_details.php?id=2",
+     "https://quinncolumbus.com/floorplans_details.php?id=1",
+     "https://quinncolumbus.com/floorplans_details.php?id=10",
+     "https://quinncolumbus.com/floorplans_details.php?id=9",
+     "https://quinncolumbus.com/floorplans_details.php?id=12",
+     "https://quinncolumbus.com/floorplans_details.php?id=13",
+     "https://quinncolumbus.com/floorplans_details.php?id=14",
+     "https://quinncolumbus.com/floorplans_details.php?id=17",
+     "https://quinncolumbus.com/floorplans_details.php?id=16",
+     "https://quinncolumbus.com/floorplans_details.php?id=15",
+     "https://quinncolumbus.com/floorplans_details.php?id=8",
+     "https://quinncolumbus.com/floorplans_details.php?id=3",
+     "https://quinncolumbus.com/floorplans_details.php?id=11"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Unit [A-Z]\\.\\d(?: Alt)?) .{0,80}?(?P<baths>\\d(?:\\.\\d)?) Bathroom.{0,40}?(?P<beds>\\d) Bedroom.{0,60}?(?P<sqft>[\\d,]{3,5}) sq ft.{0,40}?\\$(?P<price>[\\d,]+)"
+     }
+    ]
+   },
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 13,
+  "priced": 13,
+  "evidence": "13 plan pages floorplans_details.php?id=N, each 'Unit X baths beds sqft $price' matched by eye; NOTE home page still shows a 2021 move-in promo, prices may be stale | locked refresh path: ok"
+ },
+ {
+  "objectID": "the-anna-apartments",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-anna-apartments",
+   "property_name": "The Anna Apartments",
+   "address": "680 Riverview Dr, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_8f7e2052",
+   "backend": "text_plan_live",
+   "url": "https://app.doorloop.com/listings?companyId=666b6d8d3d41411b333cdd61&background=FFFFFF",
+   "params": {
+    "render": true
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_plan_live",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 2,
+  "priced": 2,
+  "evidence": "DoorLoop listings iframe on theanna680.com/listings (company feed; both listings are 680 Riverview Drive): 1bd/1ba 600 sf $900, 2bd/1ba 768 sf $1050; rendered headless | locked refresh path: ok"
+ },
+ {
+  "objectID": "the-deco",
+  "outcome": "blocked",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "livethedeco.com answers every route (plain HTTP 403, headless and real Chrome) with an interactive 'I'm not a robot' verification page; not solved, no off-domain feed visible. Not frozen (no rescue made)"
+ },
+ {
+  "objectID": "2386-n-high-st",
+  "outcome": "config",
+  "config": {
+   "objectID": "2386-n-high-st",
+   "property_name": "2386 N High St",
+   "address": "2386 N High St, Columbus, OH 43202",
+   "building_type": "apartment",
+   "source_id": "src_04984ea0",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "2386 N High",
+    "address_match": [
+     "2386 n high"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 4,
+  "priced": 4,
+  "evidence": "pellaco.com site search keys='2386 N High', titles starting ['2386 n high']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "east-8th-flats",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "Roster website jiangelo.com is a photographer's Zenfolio portfolio, not the building's site; no first-party listing found (website likely wrong, needs a roster check)"
+ },
+ {
+  "objectID": "2470-n-high-st",
+  "outcome": "config",
+  "config": {
+   "objectID": "2470-n-high-st",
+   "property_name": "2470 N High St",
+   "address": "2470 N High St, Columbus, OH 43202",
+   "building_type": "apartment",
+   "source_id": "src_220ea330",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "2470 N High",
+    "address_match": [
+     "2470 n high"
+    ]
+   },
+   "detected_rows": 8,
+   "detected_priced": 8,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 8,
+  "priced": 8,
+  "evidence": "pellaco.com site search keys='2470 N High', titles starting ['2470 n high']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "855-chambers-rd-eff",
+  "outcome": "config",
+  "config": {
+   "objectID": "855-chambers-rd-eff",
+   "property_name": "855 Chambers Rd EFF",
+   "address": "855 Chambers Rd, Columbus, OH 43212",
+   "building_type": "apartment",
+   "source_id": "src_53dd7561",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "855 Chambers",
+    "address_match": [
+     "855 chambers"
+    ]
+   },
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 13,
+  "priced": 13,
+  "evidence": "pellaco.com site search keys='855 Chambers', titles starting ['855 chambers']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "chatham-village-condominium",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "Condo association site: floor-plan gallery link, no rents/units for lease"
+ },
+ {
+  "objectID": "90-east-fourteenth-avenue",
+  "outcome": "config",
+  "config": {
+   "objectID": "90-east-fourteenth-avenue",
+   "property_name": "90 East Fourteenth Avenue",
+   "address": "90 East Fourteenth Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_226e7e96",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "90 E 14th",
+    "address_match": [
+     "90 e 14th"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 2,
+  "priced": 2,
+  "evidence": "pellaco.com site search keys='90 E 14th', titles starting ['90 e 14th']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "30-east-frambes-avenue",
+  "outcome": "config",
+  "config": {
+   "objectID": "30-east-frambes-avenue",
+   "property_name": "30 East Frambes Avenue",
+   "address": "30 East Frambes Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_90a2273f",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "30 E Frambes",
+    "address_match": [
+     "30 e frambes"
+    ]
+   },
+   "detected_rows": 8,
+   "detected_priced": 8,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 8,
+  "priced": 8,
+  "evidence": "pellaco.com site search keys='30 E Frambes', titles starting ['30 e frambes']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "112-west-lane-avenue",
+  "outcome": "config",
+  "config": {
+   "objectID": "112-west-lane-avenue",
+   "property_name": "112 West Lane Avenue",
+   "address": "112 West Lane Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_f7ff8177",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "112 W Lane",
+    "address_match": [
+     "112 w lane"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 4,
+  "priced": 4,
+  "evidence": "pellaco.com site search keys='112 W Lane', titles starting ['112 w lane']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "30-east-lane-avenue",
+  "outcome": "config",
+  "config": {
+   "objectID": "30-east-lane-avenue",
+   "property_name": "30 East Lane Avenue",
+   "address": "30 East Lane Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_db2cace0",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "30 E Lane",
+    "address_match": [
+     "30 e lane"
+    ]
+   },
+   "detected_rows": 33,
+   "detected_priced": 33,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 33,
+  "priced": 33,
+  "evidence": "pellaco.com site search keys='30 E Lane', titles starting ['30 e lane']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "130-east-woodruff-avenue",
+  "outcome": "config",
+  "config": {
+   "objectID": "130-east-woodruff-avenue",
+   "property_name": "130 East Woodruff Avenue",
+   "address": "130 East Woodruff Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_38431b51",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "130 E Woodruff",
+    "address_match": [
+     "130 e woodruff"
+    ]
+   },
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 13,
+  "priced": 13,
+  "evidence": "pellaco.com site search keys='130 E Woodruff', titles starting ['130 e woodruff']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "198-east-16th-avenue",
+  "outcome": "config",
+  "config": {
+   "objectID": "198-east-16th-avenue",
+   "property_name": "198 East 16th Avenue",
+   "address": "198 East 16th Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_4d7f226d",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "198 E 16th",
+    "address_match": [
+     "198 e 16th"
+    ]
+   },
+   "detected_rows": 11,
+   "detected_priced": 11,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 11,
+  "priced": 11,
+  "evidence": "pellaco.com site search keys='198 E 16th', titles starting ['198 e 16th']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "188-west-patterson-avenue",
+  "outcome": "config",
+  "config": {
+   "objectID": "188-west-patterson-avenue",
+   "property_name": "188 West Patterson Avenue",
+   "address": "188 West Patterson Avenue, Columbus, OH 43201",
+   "building_type": "apartment",
+   "source_id": "src_1fbc40da",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "Patterson",
+    "address_match": [
+     "180-188 w patterson",
+     "188 w patterson"
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 5,
+  "priced": 5,
+  "evidence": "pellaco.com site search keys='Patterson', titles starting ['180-188 w patterson', '188 w patterson']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "2596-n-high-street",
+  "outcome": "config",
+  "config": {
+   "objectID": "2596-n-high-street",
+   "property_name": "2596 N. High Street",
+   "address": "2596 N High St, Columbus, OH 43202",
+   "building_type": "apartment",
+   "source_id": "src_f31df28f",
+   "backend": "pella_search",
+   "url": "https://pellaco.com/property-search",
+   "params": {
+    "keys": "2596 N High",
+    "address_match": [
+     "2596 n high"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "pella_search",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 1,
+  "priced": 1,
+  "evidence": "pellaco.com site search keys='2596 N High', titles starting ['2596 n high']; one row per Pella unit page (beds, $/month, availability or leased); checked vs pellaco.com unit pages | locked refresh path: ok"
+ },
+ {
+  "objectID": "colony-house",
+  "outcome": "config",
+  "config": {
+   "objectID": "colony-house",
+   "property_name": "Colony House",
+   "address": "125 W Dodridge St, Columbus, OH 43202, USA",
+   "building_type": "apartment",
+   "source_id": "src_92d6fc8e",
+   "backend": "text_regex",
+   "url": "https://www.colonyhousecolumbus.com/apartments.html",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?P<beds>\\d)-Bedroom Apartments) (?P<sqft>[\\d,]+) square feet Range from \\$(?P<price>[\\d,]+)-\\$(?P<price_hi>[\\d,]+) per month",
+      "note": "plus electricity"
+     }
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 2,
+  "priced": 2,
+  "evidence": "colonyhousecolumbus.com/apartments.html: 1BR 600 sf $875-900, 2BR 800 sf $900-1000 (+electricity) | locked refresh path: ok"
+ },
+ {
+  "objectID": "royal-neil-apartments",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "J.S. Skilken property page: 1BR 515-620 sf, 4 plan PDFs, no rent; inquiry form only"
+ },
+ {
+  "objectID": "battery-b",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "JDS Companies WordPress (same template as The Jeffrey): /floorplans/ plans without rent"
+ },
+ {
+  "objectID": "the-dennison",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-dennison",
+   "property_name": "The Dennison",
+   "address": "789 Dennison Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_868d6a1b",
+   "backend": "appfolio_smart",
+   "url": "https://woodcompanies.com/",
+   "params": {
+    "portal": "https://woodcompanies.appfolio.com",
+    "names": [
+     "The Dennison"
+    ],
+    "lat": 39.9796661,
+    "lng": -83.0087253,
+    "radius_m": 60
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "appfolio_smart",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 2,
+  "priced": 2,
+  "evidence": "Wood Companies AppFolio feed (manager's own portal, same shape as hubbard-park-place); lat/lng = AppFolio's own pin for 789 Dennison Ave (roster pin is 220 m off), 60 m; 2 units 310/103 match portal | locked refresh path: ok"
+ },
+ {
+  "objectID": "the-diplomat",
+  "outcome": "config",
+  "config": {
+   "objectID": "the-diplomat",
+   "property_name": "The Diplomat",
+   "address": "9 Buttles Ave #124, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_26c64582",
+   "backend": "appfolio_smart",
+   "url": "https://woodcompanies.com/",
+   "params": {
+    "portal": "https://woodcompanies.appfolio.com",
+    "names": [
+     "The Diplomat"
+    ],
+    "lat": 39.977027,
+    "lng": -83.004047,
+    "radius_m": 60
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "appfolio_smart",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 1,
+  "priced": 1,
+  "evidence": "Wood Companies AppFolio feed; 60 m of roster pin picks 'The Diplomat, 9 Buttles Ave Apt. 310' only (150 m also took N High St commercial) | locked refresh path: ok"
+ },
+ {
+  "objectID": "valencia-on-high-apartments",
+  "outcome": "config",
+  "config": {
+   "objectID": "valencia-on-high-apartments",
+   "property_name": "Valencia on High Apartments",
+   "address": "1051 N High St, Columbus, OH 43201, USA",
+   "building_type": "apartment",
+   "source_id": "src_5e0604e5",
+   "backend": "text_regex",
+   "url": "https://valenciashortnorth.com/floor-plans/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>[A-Za-z]+) Bedrooms: (?P<beds>\\d) Bathrooms?: (?P<baths>\\d(?:\\.\\d)?) Square Feet: (?P<sqft>[\\d,]+) \\$(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?"
+     }
+    ]
+   },
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "text_regex",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 6,
+  "priced": 6,
+  "evidence": "valenciashortnorth.com/floor-plans: 6 plans 'Bedrooms/Bathroom/Square Feet/$lo - $hi' all matched by eye | locked refresh path: ok"
+ },
+ {
+  "objectID": "parkside-on-pearl",
+  "outcome": "config",
+  "config": {
+   "objectID": "parkside-on-pearl",
+   "property_name": "Parkside On Pearl",
+   "address": "35 E Hubbard Ave, Columbus, OH 43215, USA",
+   "building_type": "apartment",
+   "source_id": "src_a981f310",
+   "backend": "appfolio_smart",
+   "url": "https://woodcompanies.com/",
+   "params": {
+    "portal": "https://woodcompanies.appfolio.com",
+    "names": [
+     "Parkside on Pearl"
+    ],
+    "lat": 39.978848,
+    "lng": -83.002945,
+    "radius_m": 60
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-14",
+   "locked": true,
+   "extractor_type": "appfolio_smart",
+   "source_type": "first_party_site",
+   "locked_from": "ohio_state_live_verified_2026-12-14"
+  },
+  "rows": 2,
+  "priced": 2,
+  "evidence": "Wood Companies AppFolio feed; 60 m of 35 E Hubbard Ave picks Apt 506/601 only (150 m also took N High St commercial) | locked refresh path: ok"
+ },
+ {
+  "objectID": "park-royal-apartments",
+  "outcome": "no_public_pricing",
+  "rows": 0,
+  "priced": 0,
+  "evidence": "J.S. Skilken property page: plan PDFs, no rent; inquiry form only"
+ }
+]

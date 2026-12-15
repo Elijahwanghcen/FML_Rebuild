@@ -33,6 +33,8 @@ def main():
     ids_f = cfg["dir"] / "publish" / "rmr_ids.json"
     by_site = {v: k for k, v in json.loads(ids_f.read_text()).items()} if ids_f.exists() else {}
     by_oid = {r["objectID"]: r for r in roster}
+    pf = cfg["dir"] / "private" / "place_ids.json"          # Google place ids, gitignored (build_json writes it)
+    pids = json.loads(pf.read_text()) if pf.exists() else {}
     out_f = cfg["dir"] / "private" / "site_buildings.json"
     keep = {x["site_id"]: x for x in json.loads(out_f.read_text())} if out_f.exists() else {}
     out = []
@@ -43,7 +45,7 @@ def main():
             next((by_name[norm(n)] for n in x.get("aliases") or [] if norm(n) in by_name), None)
         rec = {"objectID": x["slug"], "site_id": x["id"], "canonical_name": x["name"],
                "address": (x.get("profile") or {}).get("address"), "_geoloc": {"lat": x["lat"], "lng": x["lng"]},
-               "place_id": (r or {}).get("google_place_id"), "roster_id": (r or {}).get("objectID")}
+               "place_id": (r or {}).get("google_place_id") or pids.get((r or {}).get("objectID")), "roster_id": (r or {}).get("objectID")}
         if keep.get(x["id"], {}).get("walk_from"):
             rec["walk_from"] = keep[x["id"]]["walk_from"]   # a hand correction survives a rebuild
         out.append(rec)

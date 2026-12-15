@@ -28,3 +28,9 @@ tools/rmr-building-publisher/runs/
 
 # Google Places / Routes results (ratings, place ids): never commit
 data/*/private/
+
+# agents' scratch folders and saved pages inside a campus
+data/*/scratch*/
+data/*/tools/
+data/*/photo_check/
+data/*/plan_check/

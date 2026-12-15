@@ -7,8 +7,12 @@ DATA = ROOT / "data"
 # One browser UA for every fetch (HTTP adapters, Playwright, curl). Keep it a CURRENT Chrome, full 4-part version:
 # 2026-12-13 SiteGround (35.209.150.94: 8 A&M + 4 UT sites) reset every request carrying Chrome/126 while Chrome/143+
 # passed; "Chrome/130.0" (2-part) got 403s before. Bump it with Chrome (navigator.userAgent in a real browser), or set FML_UA.
-UA = os.environ.get("FML_UA") or "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+UA = os.environ.get("FML_UA") or "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
 os.environ.setdefault("FML_UA", UA)   # child node scripts (render.js, dom_*.js, ua_preload.js) read it
+# One shared scrape browser for every node child (render.js, fingerprint.js, dom_*.js): see shared_browser.js
+_SB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "shared_browser.js")
+if _SB not in os.environ.get("NODE_OPTIONS", ""):
+    os.environ["NODE_OPTIONS"] = (os.environ.get("NODE_OPTIONS", "") + f" --require {_SB}").strip()
 
 
 def load_env():
@@ -39,6 +43,8 @@ def is_ils(url, cfg=None):
         return False
     if ILS_HOSTS.search(h) or re.search(r"/housing/property/|/off-campus-housing/", u):
         return True
+    if h in LOCATOR_HOSTS:              # a local locator is a last-resort source, not a listing site (is_locator)
+        return False
     if cfg:
         extra = [x for k in ("rcp_urls", "ocp_base") for x in (cfg.get(k) if isinstance(cfg.get(k), list) else [cfg.get(k)]) if x]
         for x in extra + list(cfg.get("ils_hosts", [])):
@@ -46,6 +52,27 @@ def is_ils(url, cfg=None):
             if xh and (h == xh or h.endswith("." + xh)):
                 return True
     return False
+
+
+# Local apartment locators (Elijah, 2026-12-15): allowed ONLY as the last fallback, when the building has no site of its own
+# (no own website, manager page or portal). They are not listing sites (is_ils stays False), but every ranking step puts
+# them after any other source and their pins say source_type "locator". National portals stay in ILS_HOSTS.
+LOCATOR_HOSTS = {"407apartments.com"}       # curated; add a host when a pass records a new local locator
+LOCATOR_HOST_RX = re.compile(r"apartment-?locat|apt-?locat|locating\.|locators?\.|apartmentfinders|aptfinders|apartment-?hunters", re.I)
+LOCATOR_NAME_RX = re.compile(r"\b(?:apartment|apt|housing|rental)s? (?:locators?|locating|finders|hunters)\b|\blocating service\b", re.I)
+
+
+def is_locator(url, name=None):
+    """True for a local apartment locator: a curated host, a host built from locator words, or a site / page name saying
+    "apartment locator" / "apartment finders". A national listing portal is never a locator (is_ils wins)."""
+    from urllib.parse import urlparse
+    u = url or ""
+    h = urlparse(u if "://" in u else "http://" + u).netloc.lower().replace("www.", "")
+    if h and ILS_HOSTS.search(h):
+        return False
+    if h and (h in LOCATOR_HOSTS or any(h.endswith("." + x) for x in LOCATOR_HOSTS) or LOCATOR_HOST_RX.search(h)):
+        return True
+    return bool(name and LOCATOR_NAME_RX.search(name))
 
 
 def campus(slug):

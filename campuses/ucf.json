@@ -1,0 +1,243 @@
+{
+ "name": "University of Central Florida",
+ "short": [
+  "Central Florida",
+  "UCF"
+ ],
+ "city": "Orlando",
+ "neighbor_cities": [
+  "Oviedo",
+  "Winter Springs",
+  "Winter Park",
+  "Casselberry"
+ ],
+ "state": "FL",
+ "center": [
+  28.6015,
+  -81.2006
+ ],
+ "core_radius_m": 3500,
+ "max_radius_m": 20000,
+ "pm_radius_m": 8000,
+ "neighborhoods": [
+  {
+   "name": "Alafaya Trail North",
+   "center": [
+    28.6174,
+    -81.2075
+   ],
+   "radius_m": 1300
+  },
+  {
+   "name": "University Blvd Collegiate Way",
+   "center": [
+    28.5991,
+    -81.2143
+   ],
+   "radius_m": 1100
+  },
+  {
+   "name": "Alafaya Trail South Science Drive",
+   "center": [
+    28.5784,
+    -81.207
+   ],
+   "radius_m": 1200
+  },
+  {
+   "name": "Lockwood Bonneville",
+   "center": [
+    28.5893,
+    -81.1845
+   ],
+   "radius_m": 1300
+  },
+  {
+   "name": "University Blvd Dean Rd",
+   "center": [
+    28.5955,
+    -81.2428
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "Union Park East Colonial",
+   "center": [
+    28.5627,
+    -81.2339
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "Waterford Lakes",
+   "center": [
+    28.5622,
+    -81.1966
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "Oviedo",
+   "center": [
+    28.6517,
+    -81.2051
+   ],
+   "radius_m": 2200
+  },
+  {
+   "name": "Avalon Park",
+   "center": [
+    28.513,
+    -81.15
+   ],
+   "radius_m": 2000
+  },
+  {
+   "name": "Winter Springs Tuscawilla",
+   "center": [
+    28.67,
+    -81.265
+   ],
+   "radius_m": 2500
+  },
+  {
+   "name": "Goldenrod University Blvd",
+   "center": [
+    28.597,
+    -81.283
+   ],
+   "radius_m": 2000
+  },
+  {
+   "name": "Lake Underhill Rouse Rd",
+   "center": [
+    28.54,
+    -81.22
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "Valencia East Union Park West",
+   "center": [
+    28.552,
+    -81.255
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "East Colonial Goldenrod",
+   "center": [
+    28.553,
+    -81.285
+   ],
+   "radius_m": 1800
+  },
+  {
+   "name": "Stoneybrook East Curry Ford",
+   "center": [
+    28.525,
+    -81.17
+   ],
+   "radius_m": 2000
+  }
+ ],
+ "subreddits": [
+  "ucf",
+  "orlando"
+ ],
+ "city_words": [
+  "orlando",
+  "oviedo",
+  "ucf",
+  "fl"
+ ],
+ "rcp_urls": [],
+ "ocp_base": "https://ucf.offcampuspartners.com",
+ "extra_pm_sites": [],
+ "walk_target": {
+  "kind": "polygon",
+  "note": "UCF main campus academic core = inside Gemini Boulevard, the ring road the UCF campus master plans describe around the central core (classroom buildings, library, Student Union; housing, arena/stadium, garages and the arboretum sit outside it). Gemini is one ring road (OSM: Gemini Boulevard North/East/South/West), so campus_geofence.py --streets (corners at street intersections) does not fit: the 15 points are the outermost OSM Gemini Blvd nodes every 22.5 deg around the ring (2026-12-14), excluding Gemini Blvd North's west arm out to Alafaya Trail. Ring nodes stay within 97 m of the edges (inner dips). Not campus: Central Florida Research Park (south of University Blvd), Rosen, Downtown/UnionWest, Lake Nona.",
+  "points": [
+   [
+    28.603095,
+    -81.195041
+   ],
+   [
+    28.605084,
+    -81.195845
+   ],
+   [
+    28.606362,
+    -81.19781
+   ],
+   [
+    28.605926,
+    -81.200183
+   ],
+   [
+    28.606608,
+    -81.203659
+   ],
+   [
+    28.603238,
+    -81.206146
+   ],
+   [
+    28.601127,
+    -81.206417
+   ],
+   [
+    28.599751,
+    -81.206665
+   ],
+   [
+    28.59814,
+    -81.205072
+   ],
+   [
+    28.596763,
+    -81.202301
+   ],
+   [
+    28.596167,
+    -81.200836
+   ],
+   [
+    28.596356,
+    -81.198642
+   ],
+   [
+    28.598485,
+    -81.196595
+   ],
+   [
+    28.599854,
+    -81.194563
+   ],
+   [
+    28.601341,
+    -81.19435
+   ]
+  ],
+  "edge_names": [
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring",
+   "gemini_blvd_ring"
+  ]
+ },
+ "neighborhood_sources": {
+  "note": "Clusters from the UCF Off-Campus Partners directory rows (ucf.offcampuspartners.com, lead list, its own neighbourhood tags UCF Area / East Orlando / Waterford|Avalon / Oviedo), UCF Parking shuttle routes (parking.ucf.edu/transportation/off-campus: 25 complex names), 407apartments.com 'best neighborhoods near UCF' (East Orlando, Oviedo, Waterford Lakes). Centers = centroid of the directory rows in each cluster (2026-12-14)."
+ }
+}
