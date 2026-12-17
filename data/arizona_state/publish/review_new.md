@@ -1,12 +1,12 @@
 # arizona_state → asu: 185 buildings to create
 
 - with map pin 185, address 185, website 169, cover 163, gallery 163
-- amenities 140, floor plans 185 bldgs / 1484 plans, priced 173, aliases 49
+- amenities 140, floor plans 185 bldgs / 1454 plans, priced 173, aliases 49
 - held (not created): 0
 
 ## Notes
 
-- **Union Tempe** (union-tempe): CHECK: a bigger layout advertises less than a smaller one, but plans are not per person
+- **Union Tempe** (union-tempe): 3 duplicate plan(s) dropped (same plan listed twice); CHECK: a bigger layout advertises less than a smaller one, but plans are not per person
 - **The Carmin** (the-carmin): CHECK: a bigger layout advertises less than a smaller one, but plans are not per person
 - **Flare** (flare): CHECK: a bigger layout advertises less than a smaller one, but plans are not per person
 - **Atmosphere Tempe** (atmosphere-tempe): rent falls at every step up in beds: plans tagged per person
@@ -27,7 +27,7 @@
 - **University Square** (university-square): alias "Cortez Palms" is another building's name: left out; alias "Riviera Palms" is another building's name: left out; alias "Lemon Grove" is another building's name: left out
 - **Agave** (agave): CHECK: a bigger layout advertises less than a smaller one, but plans are not per person
 - **Riverside** (riverside): CHECK: a bigger layout advertises less than a smaller one, but plans are not per person
-- **Modera Rio Salado** (modera-rio-salado): 123 plans: kept the 100 priced first
+- **Modera Rio Salado** (modera-rio-salado): 50 duplicate plan(s) dropped (same plan listed twice)
 - **Parkside Apartments** (parkside-apartments): CHECK: a bigger layout advertises less than a smaller one, but plans are not per person
 - **Valor on Eighth** (valor-on-eighth): CHECK: a bigger layout advertises less than a smaller one, but plans are not per person
 - **Aura Watermark** (aura-watermark): CHECK: a bigger layout advertises less than a smaller one, but plans are not per person

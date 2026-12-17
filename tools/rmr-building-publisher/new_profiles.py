@@ -85,8 +85,28 @@ def other_names(d):
     return names
 
 
+def plan_key(p):
+    """Same plan twice: 'A1' and 'A1 — A1' (a unit-type row echoing its plan) with the same beds,
+    baths, size, rent and image."""
+    label = re.sub(r"\s*\[.*?\]", "", p.get("unit_label", "")).split(" — ")[0].strip().lower()
+    return (label, p.get("beds"), p.get("baths"), p.get("sqft"), p.get("base_rent"), p.get("layout_image_url"))
+
+
+def dedupe_plans(plans, notes=None):
+    seen, out = set(), {}
+    for k, p in plans.items():
+        key = plan_key(p)
+        if key in seen:
+            continue
+        seen.add(key)
+        out[k] = p
+    if notes is not None and len(out) < len(plans):
+        notes.append(f"{len(plans) - len(out)} duplicate plan(s) dropped (same plan listed twice)")
+    return out
+
+
 def plans_of(rows, notes):
-    plans = scraped_plans(rows)
+    plans = dedupe_plans(scraped_plans(rows), notes)
     if plans and PER_PERSON not in json.dumps(plans) and per_person_by_rents(plans):
         notes.append("rent falls at every step up in beds: plans tagged per person")
         for p in plans.values():
