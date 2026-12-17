@@ -1,0 +1,99 @@
+{
+ "The W": {
+  "lat": 40.453607,
+  "lng": -86.971793,
+  "method": "web_verified",
+  "address": "2550 Commonside Way, West Lafayette, IN 47906",
+  "why": "new 2026 build; most listings give 2550 Commonside Way (not 2500); no geocoder has the address yet, pin set on the new Commonside Way (OSM street), checked on openstreetmap.org; the old pin was in a field 650 m west. https://www.apartments.com/the-w-west-lafayette-in/ech95km/"
+ },
+ "The Landing Apartments": {
+  "lat": 40.421983,
+  "lng": -86.901524,
+  "method": "two_sources_agree",
+  "why": "google+census 26 m apart"
+ },
+ "Provenance": {
+  "lat": 40.424005,
+  "lng": -86.931983,
+  "method": "spread_complex",
+  "why": "sources 111-111 m apart: one big property"
+ },
+ "Hub Chauncey": {
+  "lat": 40.423139,
+  "lng": -86.908068,
+  "method": "spread_complex",
+  "why": "sources 76-155 m apart: one big property"
+ },
+ "Wabash Village Apartments": {
+  "lat": 40.424431,
+  "lng": -86.899733,
+  "method": "spread_complex",
+  "why": "roster and Google 69 m apart; Census off (street interpolation)"
+ },
+ "Lark West Lafayette": {
+  "lat": 40.472786,
+  "lng": -86.946991,
+  "method": "two_sources_agree",
+  "why": "google+census 55 m apart"
+ },
+ "The Lodge on the Trail": {
+  "lat": 40.45803,
+  "lng": -86.941809,
+  "method": "spread_complex",
+  "why": "roster and Google 107 m apart; Census off (street interpolation)"
+ },
+ "Riverwyn on the Wabash": {
+  "lat": 40.428368,
+  "lng": -86.899053,
+  "method": "spread_complex",
+  "why": "sources 155-155 m apart: one big property"
+ },
+ "Brampton Apartments": {
+  "lat": 40.389293,
+  "lng": -86.835975,
+  "method": "two_sources_agree",
+  "why": "cur+census 30 m apart"
+ },
+ "Beau Jardin Apartments": {
+  "lat": 40.454368,
+  "lng": -86.922032,
+  "method": "spread_complex",
+  "why": "sources 90-213 m apart: one big property"
+ },
+ "Franklin Park": {
+  "lat": 40.454328,
+  "lng": -86.930123,
+  "method": "spread_complex",
+  "why": "sources 94-295 m apart: one big property"
+ },
+ "Ashley Oaks": {
+  "lat": 40.422234,
+  "lng": -86.839964,
+  "method": "two_sources_agree",
+  "why": "cur+census 22 m apart"
+ },
+ "Reserve at Madison Flatts": {
+  "lat": 40.382396,
+  "lng": -86.893486,
+  "method": "two_sources_agree",
+  "why": "cur+census 50 m apart"
+ },
+ "District 1869": {
+  "lat": 40.454641,
+  "lng": -86.952686,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Willow Bend Townhomes": {
+  "lat": 40.473389,
+  "lng": -86.953722,
+  "method": "two_sources_agree",
+  "why": "google+census 12 m apart"
+ },
+ "Cypress Square Apartments": {
+  "lat": 40.38795,
+  "lng": -86.907476,
+  "method": "two_sources_agree",
+  "why": "cur+census 43 m apart"
+ }
+}

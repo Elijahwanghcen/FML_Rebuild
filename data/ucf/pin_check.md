@@ -1,0 +1,46 @@
+# Pin check: ucf
+
+38 pins flagged coord_review: spread_complex 13, two_sources_agree 22, web_verified 3
+
+Rules and the hand step for needs_web: `aggregator/pin_check.py` docstring, PLAYBOOK Part 1 coordinates.
+
+## Settled
+
+- Lark Central Florida: spread_complex (sources 74-150 m apart: one big property)
+- Northgate Lakes: two_sources_agree (cur+census 23 m apart)
+- Arden Villas: two_sources_agree (cur+census 49 m apart)
+- The Quad: spread_complex (sources 118-212 m apart: one big property)
+- Knights Circle: two_sources_agree (cur+census 18 m apart)
+- Riverwind At Alafaya Trail: two_sources_agree (cur+census 19 m apart)
+- ARIUM Mission Bay: two_sources_agree (cur+census 50 m apart)
+- Elmhurst Village: two_sources_agree (cur+google 0 m apart)
+- Vale East Student Living: spread_complex (sources 243-243 m apart: one big property)
+- Crest on University: two_sources_agree (google+census 6 m apart)
+- The Lofts: two_sources_agree (cur+census 18 m apart)
+- Advenir at Polos East: spread_complex (sources 67-174 m apart: one big property)
+- University Park Apartments: two_sources_agree (cur+google 0 m apart)
+- Waterford Pointe Apartments: two_sources_agree (cur+census 14 m apart)
+- Alafaya Woods: spread_complex (sources 72-291 m apart: one big property)
+- Oviedo Town Centre Apartments: two_sources_agree (cur+census 40 m apart)
+- Pointe Parc at Avalon: two_sources_agree (google+census 44 m apart)
+- Promenade at Aloma Apartments: two_sources_agree (cur+census 43 m apart)
+- EOS: two_sources_agree (cur+google 33 m apart)
+- Cricket Club Apartments: two_sources_agree (cur+census 57 m apart)
+- Academy on Eastern Lake: two_sources_agree (google+census 57 m apart)
+- Pine Harbour Apartments: spread_complex (sources 69-270 m apart: one big property)
+- Vintage Winter Park Apartments: spread_complex (sources 100-100 m apart: one big property)
+- Villa Valencia Apartments: two_sources_agree (cur+census 51 m apart)
+- Trails at Loma: web_verified (5200 Loma Vista Cir confirmed by Apartments.com/ForRent; no geocoder matches it; the roster pin sits on the Loma Vista C)
+- Valencia Isle: web_verified (898 Valencia Isle Dr is the leasing office; Apartments.com/ForRent give 946 Valencia Isles Dr for the property; the rost)
+- Knightsbridge at Stoneybrook: spread_complex (sources 191-191 m apart: one big property)
+- SunBay Apartments: spread_complex (sources 107-107 m apart: one big property)
+- Indigo Winter Park Apartments: two_sources_agree (cur+google 0 m apart)
+- Academy at Waterford Lakes: two_sources_agree (cur+census 29 m apart)
+- Tuskawilla at Winter Springs: two_sources_agree (cur+google 0 m apart)
+- Valencia Trace: two_sources_agree (cur+census 28 m apart)
+- Liv at Winter Park Apartment Homes: spread_complex (sources 73-110 m apart: one big property)
+- Avida: two_sources_agree (cur+google 0 m apart)
+- The Oasis at Crosstown: spread_complex (sources 66-66 m apart: one big property)
+- Hudson at East: web_verified (openstreetmap.org labels the Hudson at East complex off Innovation Falls Dr / Innovation Way; pin set on that label; the)
+- Aperture: spread_complex (sources 105-105 m apart: one big property)
+- Lakes at 408: spread_complex (sources 92-150 m apart: one big property)

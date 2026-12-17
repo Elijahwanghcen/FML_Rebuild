@@ -91,7 +91,14 @@ UT is the one exception: its plans live in the Find My Lease listing catalog, so
    conversion, subsidized housing, a manager's office, a building outside the area, an address with no parcel,
    townhomes or condos with no manager, plexes under ~5 units. Each goes to `REJECT_PROPERTY_ROW` with its reason.
 
-Exit check: `data/<slug>/out/buildings.json` holds only `publish` buildings you would defend one by one.
+6. **Settle every flagged pin** (PLAYBOOK Part 1, coordinates): `python3 aggregator/pin_check.py <slug> --apply`, then
+   the `needs_web` list in `data/<slug>/pin_check.md` by hand (web search the address, look at the point on
+   openstreetmap.org in Claude in Chrome, add a `web_verified` entry to `coord_overrides.json`, re-run `--apply`).
+   A flagged pin is left off the site's map, so skipping this ships buildings with no pin (245 of 2,877 on the
+   first 12 campuses).
+
+Exit check: `data/<slug>/out/buildings.json` holds only `publish` buildings you would defend one by one, and none
+of them has `coord_review: true`.
 
 ## Stage 2. Listing sources (PLAYBOOK Part 2 §4)
 

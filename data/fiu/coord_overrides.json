@@ -1,0 +1,314 @@
+{
+ "Avalon South Miami": {
+  "lat": 25.70276,
+  "lng": -80.288814,
+  "method": "web_verified",
+  "why": "7350 SW 58th Ct confirmed by AvalonBay's community page; the roster pin is on that block (SW 73rd-74th St, above The Fresh Market), checked on openstreetmap.org. https://www.avaloncommunities.com/florida/miami-apartments/avalon-south-miami/"
+ },
+ "Avalon Kendall": {
+  "lat": 25.679202,
+  "lng": -80.453127,
+  "method": "web_verified",
+  "why": "9595 SW 158th Ave confirmed by AvalonBay's community page; the roster pin is on the new-build lot at Baptist Health Way and SW 158th Ave just north of SW 96th St, checked on openstreetmap.org. https://www.avaloncommunities.com/florida/miami-apartments/avalon-kendall/"
+ },
+ "Lago Paradiso at the Hammocks": {
+  "lat": 25.667624,
+  "lng": -80.439308,
+  "method": "web_verified",
+  "why": "15000 SW 104th St per the JLL offering memo and the 2021 sale coverage; OSM/Nominatim puts that address on 'The Broadwater Apartments' south of SW 104th St (likely renamed after the 2021 sale), so the pin moves there from the road. https://profilemiamire.com/miamirealestate/2021/10/13/american-landmark-apartments-sells-lago-paradiso-at-the-hammocks-multifamily-for-99-million"
+ },
+ "4th Street Commons": {
+  "lat": 25.765265,
+  "lng": -80.372321,
+  "method": "two_sources_agree",
+  "why": "cur+google 51 m apart"
+ },
+ "Fontainebleau Milton Apartments": {
+  "lat": 25.776006,
+  "lng": -80.349504,
+  "method": "spread_complex",
+  "why": "roster and Google 172 m apart; Census off (street interpolation)"
+ },
+ "Advenir at University Park": {
+  "lat": 25.754691,
+  "lng": -80.365742,
+  "method": "two_sources_agree",
+  "why": "cur+census 24 m apart"
+ },
+ "Vista Del Lago IV": {
+  "lat": 25.754022,
+  "lng": -80.391911,
+  "method": "two_sources_agree",
+  "why": "google+census 17 m apart"
+ },
+ "Green Briar West Apartments": {
+  "lat": 25.74921,
+  "lng": -80.34996,
+  "method": "spread_complex",
+  "why": "sources 104-220 m apart: one big property"
+ },
+ "International Club Apartments": {
+  "lat": 25.751189,
+  "lng": -80.391205,
+  "method": "spread_complex",
+  "why": "sources 80-139 m apart: one big property"
+ },
+ "Lago Club": {
+  "lat": 25.753879,
+  "lng": -80.393636,
+  "method": "spread_complex",
+  "why": "sources 95-170 m apart: one big property"
+ },
+ "Legacy Palm Isle": {
+  "lat": 25.775726,
+  "lng": -80.37928,
+  "method": "spread_complex",
+  "why": "sources 69-229 m apart: one big property"
+ },
+ "Upland Park": {
+  "lat": 25.786492,
+  "lng": -80.39039,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Palmera Apartments": {
+  "lat": 25.849947,
+  "lng": -80.363181,
+  "method": "spread_complex",
+  "why": "roster and Google 80 m apart; Census off (street interpolation)"
+ },
+ "The Birchwoods": {
+  "lat": 25.779644,
+  "lng": -80.339893,
+  "method": "spread_complex",
+  "why": "sources 103-295 m apart: one big property"
+ },
+ "Doral View": {
+  "lat": 25.778718,
+  "lng": -80.35087,
+  "method": "spread_complex",
+  "why": "roster and Google 96 m apart; Census off (street interpolation)"
+ },
+ "Windsor at Doral": {
+  "lat": 25.813646,
+  "lng": -80.336942,
+  "method": "two_sources_agree",
+  "why": "cur+google 37 m apart"
+ },
+ "Palma Downtown Doral": {
+  "lat": 25.819035,
+  "lng": -80.335153,
+  "method": "two_sources_agree",
+  "why": "cur+census 58 m apart"
+ },
+ "Cordoba": {
+  "lat": 25.82155,
+  "lng": -80.32872,
+  "method": "two_sources_agree",
+  "why": "google+census 54 m apart"
+ },
+ "The Palmer Dadeland Apartments": {
+  "lat": 25.693857,
+  "lng": -80.309262,
+  "method": "two_sources_agree",
+  "why": "cur+census 12 m apart"
+ },
+ "Palmetto Place": {
+  "lat": 25.676548,
+  "lng": -80.420208,
+  "method": "spread_complex",
+  "why": "sources 84-172 m apart: one big property"
+ },
+ "Gables Grand Plaza Apartments": {
+  "lat": 25.750612,
+  "lng": -80.261665,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Sofia Coral Gables Apartments": {
+  "lat": 25.753957,
+  "lng": -80.261383,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "The Residences at Merrick Park Luxury Apartments": {
+  "lat": 25.732513,
+  "lng": -80.25973,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Berkshire Coral Gables Apartments": {
+  "lat": 25.734767,
+  "lng": -80.257525,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "The Mile at Coral Gables": {
+  "lat": 25.749595,
+  "lng": -80.252649,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "MB Station": {
+  "lat": 25.749962,
+  "lng": -80.245011,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Alture Westland": {
+  "lat": 25.865581,
+  "lng": -80.321883,
+  "method": "two_sources_agree",
+  "why": "cur+google 56 m apart"
+ },
+ "11491 NW 2nd St": {
+  "lat": 25.770407,
+  "lng": -80.382216,
+  "method": "two_sources_agree",
+  "why": "cur+census 35 m apart"
+ },
+ "Westbrooke Gardens": {
+  "lat": 25.74759,
+  "lng": -80.353293,
+  "method": "two_sources_agree",
+  "why": "cur+census 54 m apart"
+ },
+ "Midway Point Apartments": {
+  "lat": 25.774992,
+  "lng": -80.330576,
+  "method": "spread_complex",
+  "why": "sources 91-184 m apart: one big property"
+ },
+ "Club Prado": {
+  "lat": 25.761838,
+  "lng": -80.287853,
+  "method": "two_sources_agree",
+  "why": "google+census 18 m apart"
+ },
+ "The Cloisters Miami": {
+  "lat": 25.716469,
+  "lng": -80.286498,
+  "method": "spread_complex",
+  "why": "sources 61-61 m apart: one big property"
+ },
+ "800 Capri": {
+  "lat": 25.763895,
+  "lng": -80.275092,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Alexan Roxy": {
+  "lat": 25.744322,
+  "lng": -80.261576,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "The Henry": {
+  "lat": 25.733615,
+  "lng": -80.261087,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "The Reserve at The Plaza": {
+  "lat": 25.746156,
+  "lng": -80.257191,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "1700 Building": {
+  "lat": 25.756563,
+  "lng": -80.255123,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Gables 37 Grand": {
+  "lat": 25.762269,
+  "lng": -80.254842,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Blume Coral Gables": {
+  "lat": 25.757446,
+  "lng": -80.254406,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "The Point at Coral Gables": {
+  "lat": 25.74864,
+  "lng": -80.25406,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Modera Douglas Station": {
+  "lat": 25.734878,
+  "lng": -80.255746,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Cascade Link at Douglas": {
+  "lat": 25.733478,
+  "lng": -80.254501,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Platform 3750": {
+  "lat": 25.731268,
+  "lng": -80.254348,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Legacy Las Palmas": {
+  "lat": 25.853771,
+  "lng": -80.301957,
+  "method": "two_sources_agree",
+  "why": "cur+census 55 m apart"
+ },
+ "Zoi House Grove": {
+  "lat": 25.739484,
+  "lng": -80.24053,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Grove Central Residences": {
+  "lat": 25.740206,
+  "lng": -80.23928,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Legacy Villa Vicenza": {
+  "lat": 25.881933,
+  "lng": -80.351008,
+  "method": "spread_complex",
+  "why": "sources 85-203 m apart: one big property"
+ },
+ "Art 88": {
+  "lat": 25.773366,
+  "lng": -80.340018,
+  "method": "two_sources_agree",
+  "why": "cur+census 55 m apart"
+ },
+ "Gables Galiano": {
+  "lat": 25.762015,
+  "lng": -80.256851,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Casa Azzura": {
+  "lat": 25.732058,
+  "lng": -80.252063,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Residences at Grove Station": {
+  "lat": 25.743583,
+  "lng": -80.238252,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "The Dori Apartments": {
+  "lat": 25.816569,
+  "lng": -80.335954,
+  "method": "spread_complex",
+  "why": "sources 96-173 m apart: one big property"
+ }
+}

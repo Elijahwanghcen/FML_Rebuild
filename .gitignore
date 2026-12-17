@@ -46,3 +46,6 @@ data/_orchestration/photo_wide/
 
 # photos downloaded from off-limits sites (Elijah, 2026-12-16): local only, never commit
 data/*/local_photos/
+
+# new_profiles.json carries Google pins: never in the public repo
+data/*/publish/new_profiles.json

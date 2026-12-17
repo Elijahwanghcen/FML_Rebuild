@@ -689,9 +689,60 @@ five or more decimals.
 3. If the address is not in NAD, use the Google pin only to pick the outline and still store
    the outline's center. `coord_method = places_pin+footprint_centroid`.
 4. Set `coord_review = true` when the NAD point and the Google pin disagree by more than
-   60 m, or no outline is found. Those get the manual right-click, recorded in
-   `coord_overrides.json` as `manual_rightclick`.
+   60 m, or no outline is found. Settle them with `aggregator/pin_check.py` (below), never by
+   leaving the building without a pin or shipping it as is.
 5. Never ship `pin_unverified` as final.
+
+**Settling `coord_review` pins (`aggregator/pin_check.py`, 2026-12-17).** The first 12 new
+campuses had 245 flagged pins (ASU 65, UF 65, FIU 43, UCF 38, Purdue 16, MSU 10, OSU 7, NYU 1).
+They were almost never a wrong building; they were one of:
+
+- **A big complex.** The address point is the entrance or the leasing office and the buildings
+  sit a block deep, so NAD, Google and Census land 60-300 m apart on the same property
+  (most of Gainesville and suburban Orlando).
+- **A wrong street address in our data.** The leasing office's address, a sister building's, or
+  an old number: Flats II (OSU) had 250 Vine St, the Flats on Vine office, for 250 Brodbelt Ln;
+  Hudson at East (UCF) 12518 for 12530 Innovation East Dr; The W (Purdue) 2500 for 2550
+  Commonside Way; Valencia Isle (UCF) the 898 leasing office for the 946 property address.
+- **A geocoder hit on the wrong place.** Census put 7000 SW 91st St, Gainesville in a 2200-block
+  subdivision 4.8 km north; a new street (Commonside Way, Innovation East Dr) is in no geocoder
+  yet and the pin fell in a field 650 m away.
+
+`python3 aggregator/pin_check.py <slug>` gathers, for each flagged building, the roster pin, the
+Google pin (vote only, never stored), the US Census geocoder point and an OpenStreetMap feature
+carrying the building's name (bulk Overpass query in 3x3 tiles; one big query or one query per
+building gets 502/504s). Rules, first match wins:
+
+1. `two_sources_agree`: two of roster/Google/Census within 60 m. Store the public-domain point of
+   the pair. Census is used only here, confirmed by a second source: on its own it interpolates
+   along the street (see below).
+2. `osm_named_building`: an OSM building or residential area with the name; store the public
+   source within 60 m of it, else the OSM point (ODbL, attribution on the map).
+3. `spread_complex`: every source within 300 m of the others, or the roster pin and Google
+   within 200 m of each other with Census far off: keep the roster pin, it is on the property.
+   A lone far Census point is Census interpolating (1600 E La Jolla for 1600 W, Tempe, 4.7 km);
+   this second test settled 18 of the 27 left on 12-17.
+4. `needs_web`: anything else, listed in `data/<slug>/pin_check.md`. Search the web for the
+   property's address (listing sites disagree: prefer the one most sites give, and tell the
+   leasing office from the property), geocode the corrected address, and look at the point on
+   openstreetmap.org in Claude in Chrome (`?mlat=..&mlon=..#map=17/..`): it must sit on the
+   buildings or, for a new build, on the new street. Add it to `coord_overrides.json` by hand:
+   `{"lat", "lng", "method": "web_verified", "address": "<if corrected>", "why": "<what was wrong, source URL>"}`.
+   Things the map shows that geocoders miss: house numbers on every building of a complex
+   (Bivens Cove, Gainesville: all "3301" while Census/OSM put the address on the 13th St
+   frontage, another complex); a property renamed since our source (15000 SW 104th St, Miami is
+   "The Broadwater" on OSM, sold as Lago Paradiso in 2021). Several entries: screenshot each
+   point with `browser_batch` (navigate + wait + screenshot), one call for four of them.
+
+`--reuse` decides again from the last `private/pin_check.json` with no network (after editing
+rules or adding hand entries). Run campuses in parallel (one process each): they share no
+files, and a campus with nothing flagged exits at once. An OSM tile that fails on every endpoint
+is logged and skipped; the other votes still run.
+
+`--apply` writes rules 1-3 into `coord_overrides.json` (with `method` and `why`) and patches
+`out/buildings.json`; `select_roster` keeps every override on a rebuild, with its own `method`
+and, when given, its corrected `address`. Hand entries are never overwritten. Census and OSM
+answers are cached in `data/<slug>/cache/`; the Google pins stay in `private/pin_check.json`.
 
 Why this is also the right legal choice: Google's Places terms allow storing `place_id`
 forever, lat/lng for 30 days, and nothing else. Outline centers and NAD points are openly
@@ -701,8 +752,8 @@ Address normalization that mattered: "West 28th Street" = "W 28 St"; "22 1/2" an
 Half" are the same; a trailing "Austin TX 78705" without a comma must be cut at the street
 type; unit numbers are dropped.
 
-Do not use the US Census geocoder. It interpolates along the street and reproduces the
-original problem.
+Do not use the US Census geocoder on its own. It interpolates along the street and reproduces
+the original problem. `pin_check.py` uses it only as a vote that a second source must confirm.
 
 Multi-building complexes: pin each residential building, not the leasing office. When one
 Google listing covers several buildings, take each building's own address from the

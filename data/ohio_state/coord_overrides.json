@@ -13,5 +13,54 @@
   "lat": 40.007298,
   "lng": -83.017164,
   "note": "Pella page is 271 W Norwich; resolve_addresses picked 237 W Norwich"
+ },
+ "Flats II": {
+  "lat": 39.969329,
+  "lng": -83.008791,
+  "method": "web_verified",
+  "address": "250 Brodbelt Ln, Columbus, OH 43215",
+  "why": "data had 250 Vine St (the Flats on Vine leasing office at 205 Vine is shared); most listings and the Arena District site give 250 Brodbelt Ln; Census and OSM points agree within 12 m. https://www.forrent.com/oh/columbus/flats-ii/qhprwbx"
+ },
+ "Altitude Columbus": {
+  "lat": 39.998393,
+  "lng": -83.039137,
+  "method": "two_sources_agree",
+  "why": "cur+census 33 m apart"
+ },
+ "Intro Columbus": {
+  "lat": 39.992657,
+  "lng": -83.00699,
+  "method": "two_sources_agree",
+  "why": "cur+census 33 m apart"
+ },
+ "Founders Apartments": {
+  "lat": 39.987586,
+  "lng": -83.020263,
+  "method": "two_sources_agree",
+  "why": "google+census 27 m apart"
+ },
+ "Station 324 Apartments": {
+  "lat": 39.982799,
+  "lng": -82.99618,
+  "method": "two_sources_agree",
+  "why": "cur+google 44 m apart"
+ },
+ "River House Apartments": {
+  "lat": 39.978678,
+  "lng": -83.019695,
+  "method": "spread_complex",
+  "why": "sources 63-138 m apart: one big property"
+ },
+ "One at the Peninsula": {
+  "lat": 39.958683,
+  "lng": -83.009038,
+  "method": "spread_complex",
+  "why": "sources 123-123 m apart: one big property"
+ },
+ "Morrison Building": {
+  "lat": 39.979119,
+  "lng": -83.026143,
+  "method": "two_sources_agree",
+  "why": "google+census 18 m apart"
  }
 }

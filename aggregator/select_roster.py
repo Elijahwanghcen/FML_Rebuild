@@ -4,7 +4,8 @@ Coordinates (never trust a site's or geocoder's street-centroid pin):
   1. NAD address point for the street address (rooftop-accurate, public domain)        -> pick the footprint it sits in
   2. else the Google pin is used ONLY to pick the Overture footprint; the stored value is the footprint centroid
   3. if (1) and the Google pin disagree by > 60 m, or no footprint is found            -> coord_review = True
-     (resolve by right-clicking the building in Google Maps and copying >= 5 decimals into coord_overrides.json)
+     (settle them with aggregator/pin_check.py <slug> --apply, then the needs_web rest by hand: PLAYBOOK Part 1
+     coordinates. Each settled pin is a coord_overrides.json entry {lat, lng, method, why[, address]})
 Rank = evidence that students actually rent there, not just that the building exists.
 """
 import csv, json, sys
@@ -36,7 +37,9 @@ def main(slug, min_n=150):
         fp = geo.footprint(cfg, *(nad or pin))
         if b["canonical_name"] in overrides:
             o = overrides[b["canonical_name"]]
-            b["lat"], b["lng"], b["coord_method"], review = o["lat"], o["lng"], "manual_rightclick", False
+            b["lat"], b["lng"], b["coord_method"], review = o["lat"], o["lng"], o.get("method", "manual_rightclick"), False
+            if o.get("address"):          # the data had the leasing office's or a sister building's address
+                b["address"] = o["address"]
         elif fp:
             b["lat"], b["lng"] = fp["lat"], fp["lng"]
             b["coord_method"] = ("nad_address" if nad else "places_pin") + "+footprint_centroid"

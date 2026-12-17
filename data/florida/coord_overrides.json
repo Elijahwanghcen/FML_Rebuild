@@ -3,5 +3,419 @@
   "lat": 29.676143,
   "lng": -82.445467,
   "why": "parcel 23 WEST PARTNERS LLC, 2499 NW 97th Dr; the Google pin sat 3.5 km east"
+ },
+ "The Collective at Archer": {
+  "lat": 29.588204,
+  "lng": -82.439621,
+  "method": "web_verified",
+  "why": "7000 SW 91st St confirmed by ApartmentList/RentCafe; the roster pin sits at SW 91st St and Archer Rd, south of SW 73rd Ave, on a new-build lot (checked on openstreetmap.org); the Census hit was a 2200-block subdivision 4.8 km north. https://www.rentcafe.com/apartments/fl/gainesville/the-collective-at-archer/default.aspx"
+ },
+ "Noble on Newberry": {
+  "lat": 29.658479,
+  "lng": -82.4696,
+  "method": "web_verified",
+  "why": "658 NW 120th Ter confirmed by listings; openstreetmap.org labels the Noble on Newberry buildings at the roster pin. https://willowbridgepc.com/properties/noble-on-newberry-gainesville-fl"
+ },
+ "Legacy at Fort Clarke": {
+  "lat": 29.669687,
+  "lng": -82.432493,
+  "method": "web_verified",
+  "why": "1505 Fort Clarke Blvd confirmed; openstreetmap.org labels Legacy at Fort Clarke at the roster pin; Census/Google sit on the Fort Clarke Blvd frontage. https://housing.offcampus.ufl.edu/housing/property/legacy-at-fort-clarke/3rlwrnf"
+ },
+ "Bivens Cove": {
+  "lat": 29.621945,
+  "lng": -82.336411,
+  "method": "web_verified",
+  "why": "3301 SW 13th St confirmed; every building in the cluster at the roster pin is numbered 3301 on openstreetmap.org; the geocoders put the address on the SW 13th St frontage (Tanglewood Village). https://www.zillow.com/apartments/gainesville-fl/bivens-cove/5XhwXK"
+ },
+ "The Polos of Gainesville": {
+  "lat": 29.615978,
+  "lng": -82.358097,
+  "method": "web_verified",
+  "why": "2330 SW Williston Rd confirmed; openstreetmap.org labels The Polos Apartments at the roster pin; Census/Nominatim interpolate along Williston Rd. https://www.forrent.com/fl/gainesville/the-polos/s6pxrv5"
+ },
+ "The Enclave": {
+  "lat": 29.623606,
+  "lng": -82.367607,
+  "method": "spread_complex",
+  "why": "roster and Google 188 m apart; Census off (street interpolation)"
+ },
+ "The Standard at Gainesville": {
+  "lat": 29.652116,
+  "lng": -82.339899,
+  "method": "two_sources_agree",
+  "why": "google+census 13 m apart"
+ },
+ "Oakbrook Walk Condominiums": {
+  "lat": 29.638111,
+  "lng": -82.33926,
+  "method": "spread_complex",
+  "why": "sources 147-222 m apart: one big property"
+ },
+ "Sweetwater Gainesville": {
+  "lat": 29.65179,
+  "lng": -82.337766,
+  "method": "two_sources_agree",
+  "why": "cur+census 24 m apart"
+ },
+ "The Wynwood": {
+  "lat": 29.648645,
+  "lng": -82.374311,
+  "method": "spread_complex",
+  "why": "roster and Google 171 m apart; Census off (street interpolation)"
+ },
+ "Hideaway Gainesville": {
+  "lat": 29.610749,
+  "lng": -82.364274,
+  "method": "spread_complex",
+  "why": "sources 144-259 m apart: one big property"
+ },
+ "University Commons": {
+  "lat": 29.630037,
+  "lng": -82.362543,
+  "method": "spread_complex",
+  "why": "roster and Google 75 m apart; Census off (street interpolation)"
+ },
+ "Countryside at the University Condominiums": {
+  "lat": 29.6166,
+  "lng": -82.355763,
+  "method": "spread_complex",
+  "why": "roster and Google 132 m apart; Census off (street interpolation)"
+ },
+ "Windsor Park Condominiums": {
+  "lat": 29.617421,
+  "lng": -82.36095,
+  "method": "spread_complex",
+  "why": "sources 74-167 m apart: one big property"
+ },
+ "Spyglass Apartments": {
+  "lat": 29.646419,
+  "lng": -82.398832,
+  "method": "spread_complex",
+  "why": "roster and Google 125 m apart; Census off (street interpolation)"
+ },
+ "The Hammocks Off Newberry": {
+  "lat": 29.651807,
+  "lng": -82.419732,
+  "method": "spread_complex",
+  "why": "sources 67-259 m apart: one big property"
+ },
+ "Aqua at Windmeadows": {
+  "lat": 29.627682,
+  "lng": -82.379288,
+  "method": "spread_complex",
+  "why": "sources 89-176 m apart: one big property"
+ },
+ "Canopy Apartments": {
+  "lat": 29.638415,
+  "lng": -82.388236,
+  "method": "spread_complex",
+  "why": "sources 94-275 m apart: one big property"
+ },
+ "Diamond Village": {
+  "lat": 29.64225,
+  "lng": -82.341986,
+  "method": "spread_complex",
+  "why": "sources 149-149 m apart: one big property"
+ },
+ "Oxford Terrace Condominiums": {
+  "lat": 29.643611,
+  "lng": -82.333445,
+  "method": "two_sources_agree",
+  "why": "cur+census 14 m apart"
+ },
+ "The Craftsman": {
+  "lat": 29.65501,
+  "lng": -82.347745,
+  "method": "two_sources_agree",
+  "why": "google+census 26 m apart"
+ },
+ "The Bartram Apartments": {
+  "lat": 29.633257,
+  "lng": -82.357025,
+  "method": "spread_complex",
+  "why": "sources 88-142 m apart: one big property"
+ },
+ "Treehouse Village Condominiums": {
+  "lat": 29.630984,
+  "lng": -82.326091,
+  "method": "spread_complex",
+  "why": "sources 66-276 m apart: one big property"
+ },
+ "Tanglewood Village": {
+  "lat": 29.62383,
+  "lng": -82.338182,
+  "method": "spread_complex",
+  "why": "sources 76-108 m apart: one big property"
+ },
+ "Arbor Apartments": {
+  "lat": 29.619103,
+  "lng": -82.358868,
+  "method": "two_sources_agree",
+  "why": "cur+google 44 m apart"
+ },
+ "Treebecka Park Apartments": {
+  "lat": 29.640468,
+  "lng": -82.411358,
+  "method": "spread_complex",
+  "why": "sources 107-107 m apart: one big property"
+ },
+ "Mount Vernon Apartments": {
+  "lat": 29.63477,
+  "lng": -82.35813,
+  "method": "spread_complex",
+  "why": "roster and Google 75 m apart; Census off (street interpolation)"
+ },
+ "Hidden Village": {
+  "lat": 29.625387,
+  "lng": -82.363083,
+  "method": "two_sources_agree",
+  "why": "cur+google 58 m apart"
+ },
+ "Bridgelight Apartments": {
+  "lat": 29.622868,
+  "lng": -82.357243,
+  "method": "spread_complex",
+  "why": "roster and Google 97 m apart; Census off (street interpolation)"
+ },
+ "Casablanca East Condominiums": {
+  "lat": 29.61896,
+  "lng": -82.361415,
+  "method": "spread_complex",
+  "why": "sources 81-109 m apart: one big property"
+ },
+ "Eagle Trace Townhomes": {
+  "lat": 29.680281,
+  "lng": -82.346059,
+  "method": "spread_complex",
+  "why": "roster and Google 137 m apart; Census off (street interpolation)"
+ },
+ "Chase Hollow Condominiums": {
+  "lat": 29.621102,
+  "lng": -82.365746,
+  "method": "spread_complex",
+  "why": "sources 61-119 m apart: one big property"
+ },
+ "Casablanca West": {
+  "lat": 29.618783,
+  "lng": -82.364222,
+  "method": "spread_complex",
+  "why": "sources 77-77 m apart: one big property"
+ },
+ "Kensington North Condominiums": {
+  "lat": 29.634042,
+  "lng": -82.382137,
+  "method": "two_sources_agree",
+  "why": "google+census 29 m apart"
+ },
+ "Hunter's Run Apartments": {
+  "lat": 29.612358,
+  "lng": -82.36087,
+  "method": "spread_complex",
+  "why": "sources 83-165 m apart: one big property"
+ },
+ "Stoneridge Apartments": {
+  "lat": 29.619692,
+  "lng": -82.375309,
+  "method": "spread_complex",
+  "why": "roster and Google 76 m apart; Census off (street interpolation)"
+ },
+ "Centric on 34th": {
+  "lat": 29.616721,
+  "lng": -82.373256,
+  "method": "spread_complex",
+  "why": "sources 75-211 m apart: one big property"
+ },
+ "Greenwich Green": {
+  "lat": 29.61638,
+  "lng": -82.375463,
+  "method": "spread_complex",
+  "why": "sources 85-260 m apart: one big property"
+ },
+ "Uptown Village Apartments": {
+  "lat": 29.687375,
+  "lng": -82.358128,
+  "method": "two_sources_agree",
+  "why": "cur+census 12 m apart"
+ },
+ "The Laurels": {
+  "lat": 29.61058,
+  "lng": -82.369779,
+  "method": "spread_complex",
+  "why": "roster and Google 96 m apart; Census off (street interpolation)"
+ },
+ "Forest View": {
+  "lat": 29.641692,
+  "lng": -82.400404,
+  "method": "two_sources_agree",
+  "why": "cur+google 57 m apart"
+ },
+ "Silver Creek Apartments": {
+  "lat": 29.627708,
+  "lng": -82.367679,
+  "method": "spread_complex",
+  "why": "sources 96-169 m apart: one big property"
+ },
+ "The Carson Apartments": {
+  "lat": 29.622045,
+  "lng": -82.35741,
+  "method": "spread_complex",
+  "why": "sources 73-150 m apart: one big property"
+ },
+ "Grantwood Condominiums": {
+  "lat": 29.620839,
+  "lng": -82.3594,
+  "method": "spread_complex",
+  "why": "sources 63-144 m apart: one big property"
+ },
+ "Hickory Place Apartments": {
+  "lat": 29.618229,
+  "lng": -82.356989,
+  "method": "spread_complex",
+  "why": "sources 74-211 m apart: one big property"
+ },
+ "Foxmoor Condominiums": {
+  "lat": 29.635262,
+  "lng": -82.375876,
+  "method": "two_sources_agree",
+  "why": "google+census 18 m apart"
+ },
+ "Arbor East Apartments": {
+  "lat": 29.619311,
+  "lng": -82.358043,
+  "method": "spread_complex",
+  "why": "sources 64-64 m apart: one big property"
+ },
+ "Pointe 23": {
+  "lat": 29.674657,
+  "lng": -82.317469,
+  "method": "spread_complex",
+  "why": "sources 83-169 m apart: one big property"
+ },
+ "Aspen Ridge Apartments": {
+  "lat": 29.617914,
+  "lng": -82.37093,
+  "method": "spread_complex",
+  "why": "sources 70-173 m apart: one big property"
+ },
+ "Mill Run Condominiums": {
+  "lat": 29.63225,
+  "lng": -82.38286,
+  "method": "spread_complex",
+  "why": "sources 153-244 m apart: one big property"
+ },
+ "Addison Lane Apartments": {
+  "lat": 29.632187,
+  "lng": -82.386436,
+  "method": "spread_complex",
+  "why": "sources 84-277 m apart: one big property"
+ },
+ "Marchwood Condominiums": {
+  "lat": 29.631962,
+  "lng": -82.391062,
+  "method": "spread_complex",
+  "why": "sources 74-149 m apart: one big property"
+ },
+ "Whisperwood Apartments": {
+  "lat": 29.680297,
+  "lng": -82.386597,
+  "method": "spread_complex",
+  "why": "sources 87-124 m apart: one big property"
+ },
+ "Reserve At Kanapaha": {
+  "lat": 29.619579,
+  "lng": -82.391714,
+  "method": "two_sources_agree",
+  "why": "cur+google 49 m apart"
+ },
+ "Lakewood Villas Apartments": {
+  "lat": 29.645641,
+  "lng": -82.402462,
+  "method": "spread_complex",
+  "why": "sources 111-149 m apart: one big property"
+ },
+ "Pinewood I": {
+  "lat": 29.689571,
+  "lng": -82.390866,
+  "method": "spread_complex",
+  "why": "sources 96-115 m apart: one big property"
+ },
+ "Lake Crossing Apartments": {
+  "lat": 29.691285,
+  "lng": -82.398554,
+  "method": "spread_complex",
+  "why": "sources 129-151 m apart: one big property"
+ },
+ "North Pointe Villas": {
+  "lat": 29.715026,
+  "lng": -82.359845,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Bellamay Grand Apartments": {
+  "lat": 29.627963,
+  "lng": -82.422406,
+  "method": "two_sources_agree",
+  "why": "google+census 29 m apart"
+ },
+ "MAA Steeplegate": {
+  "lat": 29.663686,
+  "lng": -82.431638,
+  "method": "spread_complex",
+  "why": "roster and Google 180 m apart; Census off (street interpolation)"
+ },
+ "Brookwood Terrace Apartments": {
+  "lat": 29.67693,
+  "lng": -82.348244,
+  "method": "two_sources_agree",
+  "why": "google+census 41 m apart"
+ },
+ "Woodland Villas": {
+  "lat": 29.641062,
+  "lng": -82.406417,
+  "method": "spread_complex",
+  "why": "sources 63-130 m apart: one big property"
+ },
+ "Natura by Murbeck": {
+  "lat": 29.640848,
+  "lng": -82.409512,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Pinewood II": {
+  "lat": 29.691062,
+  "lng": -82.388942,
+  "method": "two_sources_agree",
+  "why": "google+census 50 m apart"
+ },
+ "Residences at Markets West": {
+  "lat": 29.640184,
+  "lng": -82.421041,
+  "method": "spread_complex",
+  "why": "roster and Google 77 m apart; Census off (street interpolation)"
+ },
+ "Creeks Edge Condominiums": {
+  "lat": 29.675388,
+  "lng": -82.345668,
+  "method": "spread_complex",
+  "why": "sources 119-230 m apart: one big property"
+ },
+ "Oak Gate Condominiums": {
+  "lat": 29.678924,
+  "lng": -82.331911,
+  "method": "two_sources_agree",
+  "why": "cur+census 11 m apart"
+ },
+ "Madison Cove": {
+  "lat": 29.610018,
+  "lng": -82.402043,
+  "method": "spread_complex",
+  "why": "sources 129-129 m apart: one big property"
+ },
+ "Lockwood Villas": {
+  "lat": 29.64396,
+  "lng": -82.399994,
+  "method": "spread_complex",
+  "why": "roster and Google 144 m apart; Census off (street interpolation)"
  }
 }

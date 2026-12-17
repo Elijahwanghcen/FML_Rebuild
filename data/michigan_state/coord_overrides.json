@@ -1,0 +1,68 @@
+{
+ "Gateway Lofts": {
+  "lat": 42.733312,
+  "lng": -84.506766,
+  "method": "two_sources_agree",
+  "why": "google+census 24 m apart"
+ },
+ "University Terrace": {
+  "lat": 42.73478,
+  "lng": -84.489256,
+  "method": "two_sources_agree",
+  "why": "google+census 43 m apart"
+ },
+ "Woodbrook Village": {
+  "lat": 42.752679,
+  "lng": -84.503559,
+  "method": "two_sources_agree",
+  "why": "google+census 20 m apart"
+ },
+ "Campus Hill Apartments": {
+  "lat": 42.72618,
+  "lng": -84.440239,
+  "method": "osm_named_building",
+  "why": "OSM 'Campus Hill Apartments' 43 m from cur"
+ },
+ "Carriage Hill East": {
+  "lat": 42.757466,
+  "lng": -84.461412,
+  "method": "two_sources_agree",
+  "why": "cur+census 44 m apart"
+ },
+ "Towne Square Apartments": {
+  "lat": 42.685325,
+  "lng": -84.508477,
+  "method": "osm_named_building",
+  "why": "OSM 'Towne Square Apartments & Townhomes' (ODbL); nearest source 88 m"
+ },
+ "Coolidge Place": {
+  "lat": 42.750163,
+  "lng": -84.505202,
+  "method": "spread_complex",
+  "why": "sources 135-154 m apart: one big property"
+ },
+ "Newton Place Apartments": {
+  "lat": 42.763945,
+  "lng": -84.431444,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Arbor Glen Apartments": {
+  "lat": 42.76054,
+  "lng": -84.486075,
+  "method": "osm_named_building",
+  "why": "OSM 'Arbor Glen Apartments' 15 m from cur"
+ },
+ "Authentix Okemos": {
+  "lat": 42.726312,
+  "lng": -84.409901,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "Blue Spruce Apartments": {
+  "lat": 42.75796,
+  "lng": -84.52576,
+  "method": "two_sources_agree",
+  "why": "google+census 45 m apart"
+ }
+}

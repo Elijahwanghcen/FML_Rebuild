@@ -1,0 +1,405 @@
+{
+ "Galleria Palms Apartments": {
+  "lat": 33.389627,
+  "lng": -111.964247,
+  "method": "web_verified",
+  "address": "1600 W La Jolla Dr, Tempe, AZ 85282",
+  "why": "Greystar (manager) gives 1600 W. La Jolla Dr; OSM/Nominatim puts 1600 West La Jolla Drive on Galleria Palms, matching the roster pin; the Census hit was 1600 E La Jolla, 4.7 km east. https://www.greystar.com/galleria-palms-apartments-tempe-az/p_15431"
+ },
+ "Canvas Tempe": {
+  "lat": 33.417998,
+  "lng": -111.922771,
+  "method": "two_sources_agree",
+  "why": "google+census 54 m apart"
+ },
+ "Union Tempe": {
+  "lat": 33.422597,
+  "lng": -111.937347,
+  "method": "two_sources_agree",
+  "why": "cur+google 39 m apart"
+ },
+ "Paseo on University": {
+  "lat": 33.42103,
+  "lng": -111.920963,
+  "method": "spread_complex",
+  "why": "sources 130-148 m apart: one big property"
+ },
+ "Nexa": {
+  "lat": 33.414047,
+  "lng": -111.918512,
+  "method": "spread_complex",
+  "why": "sources 65-201 m apart: one big property"
+ },
+ "Vertex Apartments": {
+  "lat": 33.417292,
+  "lng": -111.923366,
+  "method": "two_sources_agree",
+  "why": "cur+census 52 m apart"
+ },
+ "Vela at Tempe Town Lake": {
+  "lat": 33.434451,
+  "lng": -111.930572,
+  "method": "two_sources_agree",
+  "why": "google+census 46 m apart"
+ },
+ "Gateway at Tempe": {
+  "lat": 33.420568,
+  "lng": -111.912284,
+  "method": "spread_complex",
+  "why": "sources 85-157 m apart: one big property"
+ },
+ "Alight Tempe": {
+  "lat": 33.414833,
+  "lng": -111.904767,
+  "method": "two_sources_agree",
+  "why": "google+census 53 m apart"
+ },
+ "Emerson Mill Avenue": {
+  "lat": 33.424927,
+  "lng": -111.941883,
+  "method": "spread_complex",
+  "why": "sources 62-140 m apart: one big property"
+ },
+ "Westmount at Downtown Tempe Apartments": {
+  "lat": 33.423644,
+  "lng": -111.949185,
+  "method": "spread_complex",
+  "why": "sources 74-288 m apart: one big property"
+ },
+ "Redpoint Tempe": {
+  "lat": 33.423994,
+  "lng": -111.965729,
+  "method": "spread_complex",
+  "why": "sources 79-208 m apart: one big property"
+ },
+ "Lakeside Drive Apartments": {
+  "lat": 33.429176,
+  "lng": -111.945835,
+  "method": "two_sources_agree",
+  "why": "google+census 19 m apart"
+ },
+ "Ten01": {
+  "lat": 33.433967,
+  "lng": -111.923097,
+  "method": "spread_complex",
+  "why": "sources 62-172 m apart: one big property"
+ },
+ "The Alyssa": {
+  "lat": 33.430606,
+  "lng": -111.895538,
+  "method": "spread_complex",
+  "why": "sources 65-65 m apart: one big property"
+ },
+ "Greenhouse Apartments": {
+  "lat": 33.418069,
+  "lng": -111.923775,
+  "method": "two_sources_agree",
+  "why": "google+census 13 m apart"
+ },
+ "Skywater at Tempe Town Lake": {
+  "lat": 33.429778,
+  "lng": -111.948048,
+  "method": "spread_complex",
+  "why": "sources 65-221 m apart: one big property"
+ },
+ "Emerson Square Apartments": {
+  "lat": 33.418987,
+  "lng": -111.910603,
+  "method": "spread_complex",
+  "why": "sources 71-179 m apart: one big property"
+ },
+ "Modera Rio Salado": {
+  "lat": 33.430623,
+  "lng": -111.95204,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "San Marbeya": {
+  "lat": 33.409939,
+  "lng": -111.910454,
+  "method": "two_sources_agree",
+  "why": "cur+google 51 m apart"
+ },
+ "Blue Eastline": {
+  "lat": 33.415129,
+  "lng": -111.899868,
+  "method": "two_sources_agree",
+  "why": "cur+google 42 m apart"
+ },
+ "Smith & Rio": {
+  "lat": 33.428798,
+  "lng": -111.90123,
+  "method": "two_sources_agree",
+  "why": "cur+census 47 m apart"
+ },
+ "Parkside Apartments": {
+  "lat": 33.420975,
+  "lng": -111.895561,
+  "method": "spread_complex",
+  "why": "sources 78-121 m apart: one big property"
+ },
+ "Onnix": {
+  "lat": 33.40902,
+  "lng": -111.912279,
+  "method": "spread_complex",
+  "why": "sources 100-239 m apart: one big property"
+ },
+ "Culdesac Tempe Apartments & Retail": {
+  "lat": 33.414723,
+  "lng": -111.900187,
+  "method": "two_sources_agree",
+  "why": "google+census 31 m apart"
+ },
+ "Scottsdale Gateway": {
+  "lat": 33.452206,
+  "lng": -111.927055,
+  "method": "spread_complex",
+  "why": "sources 93-93 m apart: one big property"
+ },
+ "Valor on Eighth": {
+  "lat": 33.420089,
+  "lng": -111.923573,
+  "method": "two_sources_agree",
+  "why": "cur+google 36 m apart"
+ },
+ "Hayden Square Condos": {
+  "lat": 33.425566,
+  "lng": -111.94186,
+  "method": "two_sources_agree",
+  "why": "google+census 38 m apart"
+ },
+ "Aura Watermark": {
+  "lat": 33.434185,
+  "lng": -111.927147,
+  "method": "spread_complex",
+  "why": "sources 82-233 m apart: one big property"
+ },
+ "Volta on Broadway": {
+  "lat": 33.407454,
+  "lng": -111.919636,
+  "method": "two_sources_agree",
+  "why": "google+census 17 m apart"
+ },
+ "Studio 710 Apartments": {
+  "lat": 33.423051,
+  "lng": -111.953118,
+  "method": "two_sources_agree",
+  "why": "cur+google 37 m apart"
+ },
+ "Skye at McClintock Station": {
+  "lat": 33.414719,
+  "lng": -111.906443,
+  "method": "two_sources_agree",
+  "why": "google+census 43 m apart"
+ },
+ "Sentry Tempe Apartments": {
+  "lat": 33.389648,
+  "lng": -111.940824,
+  "method": "two_sources_agree",
+  "why": "cur+google 59 m apart"
+ },
+ "Broadstone Tempe Station": {
+  "lat": 33.413079,
+  "lng": -111.888173,
+  "method": "spread_complex",
+  "why": "sources 68-185 m apart: one big property"
+ },
+ "Harper": {
+  "lat": 33.379598,
+  "lng": -111.92314,
+  "method": "spread_complex",
+  "why": "sources 71-184 m apart: one big property"
+ },
+ "Suncadia Apartments": {
+  "lat": 33.378151,
+  "lng": -111.948897,
+  "method": "two_sources_agree",
+  "why": "google+census 59 m apart"
+ },
+ "Ascent on Spence": {
+  "lat": 33.412818,
+  "lng": -111.918155,
+  "method": "two_sources_agree",
+  "why": "google+census 51 m apart"
+ },
+ "Salado Springs Apartments": {
+  "lat": 33.428299,
+  "lng": -111.957696,
+  "method": "spread_complex",
+  "why": "sources 68-120 m apart: one big property"
+ },
+ "Solaire on Scottsdale": {
+  "lat": 33.45029,
+  "lng": -111.927616,
+  "method": "spread_complex",
+  "why": "sources 87-186 m apart: one big property"
+ },
+ "Tempe Villa Apartments": {
+  "lat": 33.391161,
+  "lng": -111.96026,
+  "method": "spread_complex",
+  "why": "sources 83-83 m apart: one big property"
+ },
+ "Station 21": {
+  "lat": 33.413109,
+  "lng": -111.877756,
+  "method": "spread_complex",
+  "why": "sources 85-192 m apart: one big property"
+ },
+ "San Jose Manor": {
+  "lat": 33.394691,
+  "lng": -111.879044,
+  "method": "spread_complex",
+  "why": "sources 100-100 m apart: one big property"
+ },
+ "George Ann": {
+  "lat": 33.417034,
+  "lng": -111.92096,
+  "method": "two_sources_agree",
+  "why": "cur+census 40 m apart"
+ },
+ "Shorehaven": {
+  "lat": 33.431335,
+  "lng": -111.917723,
+  "method": "two_sources_agree",
+  "why": "cur+google 0 m apart"
+ },
+ "The Vale Condos": {
+  "lat": 33.421876,
+  "lng": -111.954876,
+  "method": "two_sources_agree",
+  "why": "google+census 60 m apart"
+ },
+ "Luna Bear 1133 West Fifth": {
+  "lat": 33.425009,
+  "lng": -111.956234,
+  "method": "two_sources_agree",
+  "why": "cur+census 50 m apart"
+ },
+ "Vue Nineteen 01": {
+  "lat": 33.413197,
+  "lng": -111.904551,
+  "method": "two_sources_agree",
+  "why": "cur+google 43 m apart"
+ },
+ "Tempe Vista": {
+  "lat": 33.406773,
+  "lng": -111.899248,
+  "method": "spread_complex",
+  "why": "sources 74-155 m apart: one big property"
+ },
+ "TwentyOne41 Apartments": {
+  "lat": 33.422013,
+  "lng": -111.894287,
+  "method": "two_sources_agree",
+  "why": "google+census 45 m apart"
+ },
+ "Aqua Apartments": {
+  "lat": 33.40988,
+  "lng": -111.8927,
+  "method": "spread_complex",
+  "why": "sources 63-111 m apart: one big property"
+ },
+ "Sofia Apartments": {
+  "lat": 33.379382,
+  "lng": -111.936273,
+  "method": "spread_complex",
+  "why": "sources 97-137 m apart: one big property"
+ },
+ "The Remy": {
+  "lat": 33.423353,
+  "lng": -111.882211,
+  "method": "spread_complex",
+  "why": "sources 69-133 m apart: one big property"
+ },
+ "Northbend Apartments": {
+  "lat": 33.438616,
+  "lng": -111.918573,
+  "method": "two_sources_agree",
+  "why": "cur+google 42 m apart"
+ },
+ "Lyndon Lane Apartments": {
+  "lat": 33.42201,
+  "lng": -111.963959,
+  "method": "two_sources_agree",
+  "why": "google+census 58 m apart"
+ },
+ "Villatree Apartments": {
+  "lat": 33.409469,
+  "lng": -111.892053,
+  "method": "two_sources_agree",
+  "why": "google+census 31 m apart"
+ },
+ "The MadEry Apartments": {
+  "lat": 33.406727,
+  "lng": -111.905797,
+  "method": "two_sources_agree",
+  "why": "cur+google 60 m apart"
+ },
+ "Tempe Park Place Apartments": {
+  "lat": 33.382077,
+  "lng": -111.927972,
+  "method": "spread_complex",
+  "why": "sources 79-123 m apart: one big property"
+ },
+ "Mercury on Mill Apartments": {
+  "lat": 33.37972,
+  "lng": -111.938291,
+  "method": "spread_complex",
+  "why": "sources 105-128 m apart: one big property"
+ },
+ "Pala Mesa": {
+  "lat": 33.413391,
+  "lng": -111.884723,
+  "method": "spread_complex",
+  "why": "sources 72-200 m apart: one big property"
+ },
+ "IMT Riverview": {
+  "lat": 33.428158,
+  "lng": -111.881474,
+  "method": "spread_complex",
+  "why": "sources 74-292 m apart: one big property"
+ },
+ "The Morrison Apartments": {
+  "lat": 33.412793,
+  "lng": -111.882315,
+  "method": "spread_complex",
+  "why": "sources 66-220 m apart: one big property"
+ },
+ "Central on Broadway": {
+  "lat": 33.406272,
+  "lng": -111.879375,
+  "method": "spread_complex",
+  "why": "sources 118-236 m apart: one big property"
+ },
+ "Rialto Apartments": {
+  "lat": 33.407454,
+  "lng": -111.921952,
+  "method": "two_sources_agree",
+  "why": "google+census 37 m apart"
+ },
+ "Worthington Place": {
+  "lat": 33.424323,
+  "lng": -111.952312,
+  "method": "two_sources_agree",
+  "why": "google+census 24 m apart"
+ },
+ "Parque Villa Apartments": {
+  "lat": 33.406236,
+  "lng": -111.938833,
+  "method": "spread_complex",
+  "why": "sources 62-62 m apart: one big property"
+ },
+ "Riviera Palms": {
+  "lat": 33.417272,
+  "lng": -111.924833,
+  "method": "two_sources_agree",
+  "why": "cur+census 49 m apart"
+ },
+ "Yugo Tempe Terrace": {
+  "lat": 33.413995,
+  "lng": -111.922374,
+  "method": "spread_complex",
+  "why": "sources 83-83 m apart: one big property"
+ }
+}
