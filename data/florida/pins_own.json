@@ -1,0 +1,205 @@
+[
+ {
+  "name": "The Ridge on 34th Avenue Apartments",
+  "backend": "text_rows",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?:right now|Available now|, \\d{4}|Floor plans at [\\w ]{0,50}?(?:Apartments|The Trails))\\s+(?P<name>[^\u00b7$]{2,28}?) (?P<beds>Studio|\\d) ?(?:Bedrooms?)? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+)(?:-[\\d,]+)? sq ft \u00b7 (?:Starting at )?\\$(?P<price>[\\d,]+)/month \u00b7 (?=Available)"
+    },
+    {
+     "pattern": "(?:right now|Available now|, \\d{4}|Floor plans at [\\w ]{0,50}?(?:Apartments|The Trails))\\s+(?P<name>[^\u00b7$]{2,28}?) (?P<beds>Studio|\\d) ?(?:Bedrooms?)? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+)(?:-[\\d,]+)? sq ft \u00b7 (?:Starting at )?\\$(?P<price>[\\d,]+)/month \u00b7 (?=No units)",
+     "note": "no units available right now"
+    },
+    {
+     "pattern": "(?:right now|Available now|, \\d{4}|Floor plans at [\\w ]{0,50}?(?:Apartments|The Trails))\\s+(?P<name>[^\u00b7$]{2,28}?) (?P<beds>Studio|\\d) ?(?:Bedrooms?)? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+)(?:-[\\d,]+)? sq ft \u00b7 (?=No units)",
+     "note": "no units available right now"
+    }
+   ]
+  },
+  "url": "https://www.ridgeon34th.com/floorplans/"
+ },
+ {
+  "name": "Gardenview Apartments",
+  "backend": "text_rows",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?:right now|Available now|, \\d{4}|Floor plans at [\\w ]{0,50}?(?:Apartments|The Trails))\\s+(?P<name>[^\u00b7$]{2,28}?) (?P<beds>Studio|\\d) ?(?:Bedrooms?)? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+)(?:-[\\d,]+)? sq ft \u00b7 (?:Starting at )?\\$(?P<price>[\\d,]+)/month \u00b7 (?=Available)"
+    },
+    {
+     "pattern": "(?:right now|Available now|, \\d{4}|Floor plans at [\\w ]{0,50}?(?:Apartments|The Trails))\\s+(?P<name>[^\u00b7$]{2,28}?) (?P<beds>Studio|\\d) ?(?:Bedrooms?)? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+)(?:-[\\d,]+)? sq ft \u00b7 (?:Starting at )?\\$(?P<price>[\\d,]+)/month \u00b7 (?=No units)",
+     "note": "no units available right now"
+    },
+    {
+     "pattern": "(?:right now|Available now|, \\d{4}|Floor plans at [\\w ]{0,50}?(?:Apartments|The Trails))\\s+(?P<name>[^\u00b7$]{2,28}?) (?P<beds>Studio|\\d) ?(?:Bedrooms?)? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+)(?:-[\\d,]+)? sq ft \u00b7 (?=No units)",
+     "note": "no units available right now"
+    }
+   ]
+  },
+  "url": "https://www.gardenviewapthomes.com/floorplans/"
+ },
+ {
+  "name": "The Trails",
+  "backend": "text_rows",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?:right now|Available now|, \\d{4}|Floor plans at [\\w ]{0,50}?(?:Apartments|The Trails))\\s+(?P<name>[^\u00b7$]{2,28}?) (?P<beds>Studio|\\d) ?(?:Bedrooms?)? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+)(?:-[\\d,]+)? sq ft \u00b7 (?:Starting at )?\\$(?P<price>[\\d,]+)/month \u00b7 (?=Available)"
+    },
+    {
+     "pattern": "(?:right now|Available now|, \\d{4}|Floor plans at [\\w ]{0,50}?(?:Apartments|The Trails))\\s+(?P<name>[^\u00b7$]{2,28}?) (?P<beds>Studio|\\d) ?(?:Bedrooms?)? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+)(?:-[\\d,]+)? sq ft \u00b7 (?:Starting at )?\\$(?P<price>[\\d,]+)/month \u00b7 (?=No units)",
+     "note": "no units available right now"
+    },
+    {
+     "pattern": "(?:right now|Available now|, \\d{4}|Floor plans at [\\w ]{0,50}?(?:Apartments|The Trails))\\s+(?P<name>[^\u00b7$]{2,28}?) (?P<beds>Studio|\\d) ?(?:Bedrooms?)? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+)(?:-[\\d,]+)? sq ft \u00b7 (?=No units)",
+     "note": "no units available right now"
+    }
+   ]
+  },
+  "url": "https://www.thetrailsapartmentsgainesville.com/floorplans/"
+ },
+ {
+  "name": "Hamlet Cove Apartments",
+  "backend": "text_rows",
+  "url": "https://hamletcoveapartments.com/floorplans/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) Bedrooms?, (?P<baths>\\d) Bathrooms?.{0,160}?(?P<sqft>\\d{3,4}) sq ft.{0,200}?CLASSIC UNITS: Rent today \u2013 \\$(?P<price>[\\d,]+)",
+     "label": "{beds} Bed {baths} Bath - Classic"
+    },
+    {
+     "pattern": "(?P<beds>\\d) Bedrooms?, (?P<baths>\\d) Bathrooms?.{0,160}?(?P<sqft>\\d{3,4}) sq ft.{0,200}?CLASSIC UNITS.{0,160}?Rent today \u2013 \\$[\\d,]+ UPDATED UNITS.{0,140}?Rent today \u2013 \\$(?P<price>[\\d,]+)",
+     "label": "{beds} Bed {baths} Bath - Updated"
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Collective at Archer",
+  "backend": "text_rows",
+  "url": "https://www.thecollectiveatarcher.com/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "Floor Plan\\) (?P<name>[\\w ]{3,28}?) Beds (?P<beds>\\d|Studio) Baths (?P<baths>[\\d.]+) Size (?P<sqft>[\\d,]+) sq ft Starting at (?:\\$(?P<price>[\\d,]+)/mo|Call)"
+    }
+   ]
+  }
+ },
+ {
+  "name": "City Place at Celebration Pointe Apartments",
+  "backend": "text_rows",
+  "url": "https://www.cityplacegainesville.com/floorplans/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<name>[A-Z]\\w+) (?P<beds>\\d) beds? (?P<baths>[\\d.]+) baths? (?P<sqft>[\\d,]+) sq\\. ft\\. Starting at \\$(?P<price>[\\d,]+)"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Hideaway Gainesville",
+  "backend": "entrata_pp",
+  "url": "https://entratasnipit.hideawaygainesville.com/Apartments/module/student_property_info/property%5Bid%5D/1166616/student/",
+  "params": {}
+ },
+ {
+  "name": "The Row on 3rd",
+  "backend": "entrata_pp",
+  "url": "https://entrata.therowuf.com/Apartments/module/student_property_info/property%5Bid%5D/100171541/student/",
+  "params": {}
+ },
+ {
+  "name": "The Row",
+  "backend": "entrata_pp",
+  "url": "https://entrata.therowgainesville.net/gainesville/the-row/student/",
+  "params": {}
+ },
+ {
+  "name": "The Row on 5th",
+  "backend": "filtered_source",
+  "url": "https://entrata.therowuf.net/gainesville/the-row-on-5th-7th/student/",
+  "params": {
+   "backend": "entrata_pp",
+   "label_match": "^R5-"
+  }
+ },
+ {
+  "name": "The Row on 7th",
+  "backend": "filtered_source",
+  "url": "https://entrata.therowuf.net/gainesville/the-row-on-5th-7th/student/",
+  "params": {
+   "backend": "entrata_pp",
+   "label_match": "^R7-"
+  }
+ },
+ {
+  "name": "Aqua at Windmeadows",
+  "backend": "g5_graphql_floorplans",
+  "url": "https://goaquaapartments.com/",
+  "params": {
+   "location_urn": "g5-cl-1o9zp51ohq-goldoller-management-services-llc-gainesville-fl"
+  }
+ },
+ {
+  "name": "Hunter's Run Apartments",
+  "backend": "g5_graphql_floorplans",
+  "url": "https://huntersrungainesville.com/",
+  "params": {
+   "location_urn": "g5-cl-1qf6a4bs6a-royal-american-management-gainesville-fl"
+  }
+ },
+ {
+  "name": "Reserve At Kanapaha",
+  "backend": "g5_graphql_floorplans",
+  "url": "https://thereserveatkanapaha.com/",
+  "params": {
+   "location_urn": "g5-cl-1qf6a45cow-royal-american-management-gainesville-fl"
+  }
+ },
+ {
+  "name": "Hub University",
+  "backend": "text_rows",
+  "url": "https://huboncampus.com/gainesville-university/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "\\(img: (?P<name>[^)]{2,40})\\) .{0,110}?(?P<beds>Studio|\\d Bed)(?:room)?s?,? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) SF (?:Starting at \\$(?P<price>[\\d,]+)|Call for)"
+    },
+    {
+     "pattern": "\\(img: (?P<name>[^)]{2,40})\\) .{0,110}?Murphy(?:room)?s?,? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) SF (?:Starting at \\$(?P<price>[\\d,]+)|Call for)",
+     "beds": "0",
+     "note": "studio with a Murphy bed"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Hub 3rd Ave.",
+  "backend": "text_rows",
+  "url": "https://huboncampus.com/gainesville-third-ave/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "\\(img: (?P<name>[^)]{2,40})\\) .{0,110}?(?P<beds>Studio|\\d Bed)(?:room)?s?,? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) SF (?:Starting at \\$(?P<price>[\\d,]+)|Call for)"
+    },
+    {
+     "pattern": "\\(img: (?P<name>[^)]{2,40})\\) .{0,110}?Murphy(?:room)?s?,? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) SF (?:Starting at \\$(?P<price>[\\d,]+)|Call for)",
+     "beds": "0",
+     "note": "studio with a Murphy bed"
+    }
+   ]
+  }
+ }
+]

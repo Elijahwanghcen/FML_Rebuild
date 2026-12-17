@@ -1,0 +1,414 @@
+# University of Washington - QC report (2026-12-16)
+
+- buildings: **383**  by type: {'student_housing': 24, 'apartment': 353, 'townhome': 3, 'condo': 2, 'co_op': 1}
+- by area: {'University District': 253, 'U Village': 45, 'Other': 2, 'Roosevelt': 46, 'Eastlake': 4, 'Capitol Hill': 13, 'Northgate': 16, 'Wallingford': 2, 'Ravenna': 2}
+- coord methods: {'registration_or_google_point+footprint_centroid': 383}
+- with amenities: 283  (median 7)
+- price status: {'not_publicly_listed': 166, 'listed': 150, 'not_scraped': 67}  unit rows: 1912
+- with aliases: 127
+- held back from publishing (publish_hold): 148
+
+## Coordinates needing a manual right-click check
+
+
+## Listings likely undercounted (feed platform with no adapter rows, or page shows more prices than rows)
+
+listing source per building: {'none': 212, 'appfolio_smart': 58, 'range_fallback': 31, 'duda_appfolio_feed': 27, 'text_plan_list': 26, 'sightmap': 13, 'jonah_detail_json': 4, 'acc_lightning': 3, 'jsonld_floorplans': 2, 'jsonld_offers': 2, 'sinclair_wp': 1, 'landmark': 1, 'entrata_pp': 1, 'wp_entrata_json': 1, 'rentcafe_inline': 1}
+
+- Kelsey Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- Yugo Seattle Wilsonian - 5 rows via text_plan_list - plan_images_missing:3/5; plan_images_check_by_eye:1 - tried: entrata_pp=0, text_plan_list=5
+- Trailside - 6 rows via range_fallback - page_shows_135_distinct_prices_vs_6_rows; plan_images_missing:5/6; layout_qc:page_shows_43_plan_images_rows_have_no_plan_names - tried: entrata_pp=0, text_plan_list=0, range_fallback=6
+- Pacific Sunrise - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- Yugo Seattle Lothlorien - 4 rows via text_plan_list - plan_images_missing:1/4 - tried: entrata_pp=0, text_plan_list=4
+- Westwood Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Ainsley Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- Apex Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- University Heights Apartments (2211 NE 50th ST) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Standard at Seattle - 64 rows via landmark - page_shows_167_distinct_prices_vs_64_rows - tried: landmark=64
+- Tamarac Apartments - 3 rows via appfolio_smart - page_shows_20_distinct_prices_vs_3_rows; plan_images_missing:3/3 - tried: duda_appfolio_feed=1, appfolio_smart=3
+- University Manor Apartments - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3, jsonld_offers=0
+- Shannon 2 Apartments - 7 rows via appfolio_smart - page_shows_20_distinct_prices_vs_7_rows; plan_images_missing:7/7 - tried: duda_appfolio_feed=2, appfolio_smart=7
+- Bayview Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1
+- Kelly Anne Apartments - 12 rows via appfolio_smart - plan_images_missing:12/12 - tried: duda_appfolio_feed=2, appfolio_smart=12
+- Wingate Apartments - 3 rows via appfolio_smart - page_shows_20_distinct_prices_vs_3_rows; plan_images_missing:3/3 - tried: duda_appfolio_feed=1, appfolio_smart=3
+- Maplewood Apartments - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Helix-Ellipse Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Adams Court - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Upstairs Downstairs - 2 rows via appfolio_smart - page_shows_9_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: appfolio_smart=2
+- Willow Bay Apartments - 2 rows via duda_appfolio_feed - page_shows_20_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: duda_appfolio_feed=2, appfolio_smart=2
+- Juno Studios - 6 rows via appfolio_smart - plan_images_missing:6/6 - tried: duda_appfolio_feed=1, appfolio_smart=6
+- Patricia Place - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Arista Residences - 52 rows via sightmap - plan_images_check_by_eye:1 - tried: sightmap=52, jonah_detail_json=18
+- University West (710 NE 42nd ST) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Washington Square Apartments - 7 rows via text_plan_list - plan_images_missing:7/7 - tried: text_plan_list=7
+- Allegro Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Morino aPodments - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: text_plan_list=3
+- U20 Apartments - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Campus Heights Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Cedar Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Kennedy Building - 6 rows via range_fallback - plan_images_missing:6/6 - tried: jsonld_offers=0, realpage_sniff=0, text_plan_list=3, range_fallback=3
+- Venetia aPodments - 2 rows via appfolio_smart - page_shows_34_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: appfolio_smart=2
+- Verve Flats - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Trovere aPodments - 1 rows via appfolio_smart - page_shows_34_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=1
+- Lightbox - 9 rows via range_fallback - plan_images_missing:9/9 - tried: jsonld_offers=0, realpage_sniff=0, text_plan_list=5, range_fallback=4
+- Strada aPodments - 1 rows via appfolio_smart - page_shows_34_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=1
+- Cielo aPodments - 6 rows via appfolio_smart - page_shows_34_distinct_prices_vs_6_rows; plan_images_missing:6/6 - tried: appfolio_smart=6
+- U Place Urban Apartments By Sweetome - 1 rows via range_fallback - plan_images_check_by_eye:1 - tried: text_plan_list=0, range_fallback=1
+- Hive - 3 rows via duda_appfolio_feed - plan_images_missing:3/3 - tried: duda_appfolio_feed=3, appfolio_smart=3
+- University Heights Apartments (5200 University Way NE) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Commodore Duchess Apartments - 2 rows via range_fallback - plan_images_missing:2/2 - tried: text_plan_list=0, range_fallback=2
+- Russell Hall Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:knock; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Del Capri - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Campus Apartments (4210 Brooklyn Ave NE) - 6 rows via appfolio_smart - page_shows_68_distinct_prices_vs_6_rows; plan_images_missing:6/6 - tried: appfolio_smart=6, jsonld_offers=0
+- Live Brooklyn Apartments - 1 rows via range_fallback - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=0, appfolio_smart=0, text_plan_list=0, appfolio_smart=0, appfolio_smart=0, range_fallback=1
+- College Place Apartments - 20 rows via text_plan_list - plan_images_missing:20/20 - tried: buildium_search=0, realpage_sniff=0, text_plan_list=20
+- Augusta Apartments - 59 rows via sightmap - plan_images_missing:4/59 - tried: text_plan_list=0, sightmap=59
+- Trinity 43rd Apartments - 2 rows via duda_appfolio_feed - page_shows_12_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: duda_appfolio_feed=2, appfolio_smart=2
+- Gilman Apartments (U-District Student Housing Lakeview) - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- Viola Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Clara Apartments - 0 rows via None - page_shows_28_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Acacia Court Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Stax - 0 rows via None - page_shows_43_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Cosmopolitan Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Ori on the Ave - 12 rows via appfolio_smart - plan_images_missing:12/12 - tried: appfolio_smart=12
+- Palermo aPodments - 1 rows via appfolio_smart - page_shows_34_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=1
+- Coronado and Valencia - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- Vida Apartments - 35 rows via sightmap - plan_images_missing:4/35 - tried: sightmap=35, jonah_detail_json=27, jsonld_floorplans=27
+- UPlace Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Brooklyn Plaza Apartments - 7 rows via text_plan_list - plan_images_missing:7/7 - tried: text_plan_list=7
+- Coho Apartments - 5 rows via appfolio_smart - plan_images_missing:5/5 - tried: appfolio_smart=5
+- The Maverick (Building B) - 1 rows via range_fallback - page_shows_12_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Wellesley Apartments - 1 rows via duda_appfolio_feed - page_shows_12_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- Echo Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Goss Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- DXU Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:knock; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:named_plans_on_page_25_rows_0 - tried: knock_doorway=0, text_plan_list=0, buildium_search=0, no_public_pricing_check=0
+- La Mirada Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2, jsonld_offers=0
+- Radian Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- University Regency - 1 rows via range_fallback - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Lavita Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Sora Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Fifty Two Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Shannon Apartments 7th Ave - 2 rows via range_fallback - page_shows_12_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: duda_appfolio_feed=1, appfolio_smart=0, text_plan_list=4, appfolio_smart=0, duda_appfolio_feed=1, duda_appfolio_feed=1, duda_appfolio_feed=1, range_fallback=2
+- Barclay Apartments - 2 rows via appfolio_smart - page_shows_12_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: duda_appfolio_feed=1, appfolio_smart=2
+- Royal Manor Apartments - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Montclair Apartments - 0 rows via None - page_shows_29_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Plaza 45 - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Lee Plaza - 13 rows via text_plan_list - plan_images_missing:13/13 - tried: text_plan_list=13
+- Prexy Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, buildium_search=0, no_public_pricing_check=0
+- 50th & Roosevelt - 3 rows via range_fallback - plan_images_missing:2/3; plan_images_check_by_eye:1 - tried: text_plan_list=0, buildium_search=0, range_fallback=3
+- 47+7 Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:realpage; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: realpage_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- Brooklyn Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1
+- Muriel's Landing - 14 rows via range_fallback - plan_images_check_by_eye:1 - tried: knock_doorway=0, jonah_detail_json=1, jsonld_floorplans=13, entrata_pp=0, realpage_sniff=0, text_plan_list=2, range_fallback=1
+- Burke and Union Apartments - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: duda_appfolio_feed=1, appfolio_smart=4
+- Spur Apartments - 4 rows via duda_appfolio_feed - plan_images_missing:4/4 - tried: duda_appfolio_feed=4, appfolio_smart=4
+- Square One Apartments - 10 rows via text_plan_list - plan_images_missing:10/10 - tried: text_plan_list=10, no_public_pricing_check=0
+- MIO - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- Centerline - 98 rows via sightmap - plan_images_missing:4/98 - tried: sightmap=98, jonah_detail_json=91, jsonld_floorplans=91
+- Rooster Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:sightmap; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Bell View Apartments - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Centro aPodments - 2 rows via appfolio_smart - page_shows_34_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: appfolio_smart=2
+- Cortena aPodments - 1 rows via appfolio_smart - page_shows_34_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=1
+- Husky Court - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The D.D. Culp Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Varsity Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Maverick - 13 rows via text_plan_list - plan_images_missing:13/13 - tried: text_plan_list=13
+- Sun Property Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, buildium_search=0, no_public_pricing_check=0
+- Villa Camini - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- Campus Apartments (4139 12th Ave NE) - 2 rows via duda_appfolio_feed - plan_images_missing:2/2 - tried: duda_appfolio_feed=2
+- Clifton Apartments - 8 rows via text_plan_list - plan_images_missing:8/8 - tried: buildium_search=0, realpage_sniff=0, text_plan_list=8
+- Silver Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Forde Apartments - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Escolier - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- Noble Plaza Apartments - 1 rows via range_fallback - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Roberta Carol Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- M and J Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2, jsonld_offers=0
+- Francis Court - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Bayview West - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- Alder Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Apodment Suites at Avenida - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: text_plan_list=1
+- The Courtyard - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Badger Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Caprice Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Blue Lake Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Huang Apartments - 7 rows via appfolio_smart - plan_images_missing:7/7 - tried: appfolio_smart=7, jsonld_offers=0
+- Dry Creek Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Aubrey Studios - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: duda_appfolio_feed=2, appfolio_smart=4
+- Alta studios - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: duda_appfolio_feed=1, appfolio_smart=4
+- Sophie Studios - 1 rows via range_fallback - page_shows_43_distinct_prices_vs_1_rows; plan_images_check_by_eye:1 - tried: text_plan_list=0, range_fallback=1
+- Cantor Studios - 2 rows via duda_appfolio_feed - page_shows_10_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: duda_appfolio_feed=2, appfolio_smart=2
+- Ravenna Woods Apartment - 1 rows via range_fallback - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Ace Apartments - 0 rows via None - page_shows_30_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Mondrian Apartments - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1, jsonld_offers=0
+- Village Vista - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- L and P Apartments - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4, jsonld_offers=0
+- The Den - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1
+- STB Apartments - 1 rows via range_fallback - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, text_plan_list=0, appfolio_smart=0, appfolio_smart=0, range_fallback=1
+- Terry Anne Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- University Court - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Adria Northstar Apartments - 2 rows via range_fallback - page_shows_12_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: duda_appfolio_feed=1, appfolio_smart=0, text_plan_list=4, appfolio_smart=0, duda_appfolio_feed=1, duda_appfolio_feed=1, duda_appfolio_feed=1, range_fallback=2
+- IRO Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: duda_appfolio_feed=1, appfolio_smart=2
+- Devoe Apartments - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: text_plan_list=0, appfolio_smart=1
+- Benton Court Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hoven Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- Barbi Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- Twin Cedars Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- Blakeley Commons - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Roost on Roosevelt - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, no_public_pricing_check=0
+- Novo Seattle - 3 rows via duda_appfolio_feed - plan_images_missing:3/3 - tried: duda_appfolio_feed=3, appfolio_smart=3
+- Brooklyn 65 - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- St. Theodore on Roosevelt Apartments - 2 rows via duda_appfolio_feed - page_shows_20_distinct_prices_vs_2_rows; plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: duda_appfolio_feed=2, appfolio_smart=2
+- Lakeview Seattle Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- Track 66 - 5 rows via appfolio_smart - plan_images_missing:5/5 - tried: appfolio_smart=5
+- Rise - 0 rows via None - feed_platform_but_no_adapter_rows:knock,rentcafe; page_shows_6_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_9_plan_images_rows_0 - tried: knock_doorway=0, knock_doorway=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Fireside Flats - 19 rows via sightmap - plan_images_missing:1/19 - tried: sightmap=19, jonah_detail_json=21
+- Roosevelt Station Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Felix Flats - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- Collins on Pine Apartments - 16 rows via range_fallback - plan_images_missing:2/16; plan_images_check_by_eye:3 - tried: jsonld_floorplans=11, jsonld_offers=0, rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=5
+- The Galleria - 15 rows via appfolio_smart - plan_images_missing:15/15 - tried: appfolio_smart=15
+- La Paz Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Tyee Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Casa Del Rey Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Buccaneer Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Normandy Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Adelaide - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Collegiate Court (4245 8th Ave NE) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Graceland Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Metro 5000 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 5221 Ravenna Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University View Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Spring Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Vista Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- St. Moritz Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2, jsonld_offers=0
+- The Hiatt - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- 4222 Apartments - 9 rows via appfolio_smart - plan_images_missing:9/9 - tried: appfolio_smart=9, jsonld_offers=0
+- Iris Apartments - 1 rows via text_plan_list - page_shows_27_distinct_prices_vs_1_rows; adapter_rows_unpriced_but_page_shows_prices; plan_images_check_by_eye:1 - tried: text_plan_list=1, no_public_pricing_check=0
+- The Olympic House - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Penrith Apartments - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- 4736 18th Ave NE - 0 rows via None - page_shows_17_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Sherwood Cooperative - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Savanna Apartments - 4 rows via range_fallback - plan_images_missing:3/4; plan_images_check_by_eye:1 - tried: text_plan_list=0, range_fallback=4
+- 4718 Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- Artisan Studios - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Bravo Studios - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Ravenview Apartments - 12 rows via text_plan_list - plan_images_missing:12/12 - tried: text_plan_list=12
+- Norman Arms Apartments - 8 rows via text_plan_list - plan_images_missing:8/8 - tried: buildium_search=0, realpage_sniff=0, text_plan_list=8
+- JoAnn Apartments - 1 rows via appfolio_smart - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=1, appfolio_smart=0, appfolio_smart=0
+- Noble House - 1 rows via range_fallback - page_shows_18_distinct_prices_vs_1_rows - tried: text_plan_list=0, range_fallback=1
+- 5036 22nd Ave NE - 1 rows via range_fallback - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Court Lee - 13 rows via text_plan_list - plan_images_missing:13/13 - tried: text_plan_list=13
+- Koru Court Apartments - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4, jsonld_offers=0
+- University Plaza - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1
+- 5241 15th Ave Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Ravenna Park Vista Apartments - 1 rows via range_fallback - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, text_plan_list=0, appfolio_smart=0, appfolio_smart=0, range_fallback=1
+- University Flats - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- HST University Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Thirty One Apartments - 0 rows via None - page_shows_29_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Remi Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Roost on 57th - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, no_public_pricing_check=0
+- Ravenna Park Place Apartments - 1 rows via duda_appfolio_feed - page_shows_12_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- 6404 Roosevelt Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- Maude - 0 rows via None - feed_platform_but_no_adapter_rows:sightmap,knock; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: knock_doorway=0, sightmap=0, knock_doorway=0, text_plan_list=0, no_public_pricing_check=0
+- Eleanor - 44 rows via sightmap - plan_images_missing:1/44 - tried: sightmap=44, jonah_detail_json=37, jsonld_floorplans=36
+- Vivid Roosevelt apartments - 9 rows via appfolio_smart - plan_images_missing:9/9 - tried: appfolio_smart=9
+- Lane Apartments - 13 rows via text_plan_list - plan_images_missing:13/13 - tried: text_plan_list=13, no_public_pricing_check=0
+- Lago - 2 rows via appfolio_smart - page_shows_34_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: appfolio_smart=2
+- OWL - 61 rows via sightmap - plan_images_missing:3/61 - tried: sightmap=61, jonah_detail_json=42, jsonld_floorplans=42
+- Bucklin Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Levere Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Catherine Court - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- West Campus Place Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 4541 Brooklyn Ave NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Share House - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Husky Villas - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Avalon Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Row Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Narvik Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 4749 16th Ave NE Townhomes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 4315 Lofts - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Greta Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Varsity Treehouse Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University Way Apartments (4750 University Way NE) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Trailwood Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 1415 NE 52nd St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Camden Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- UW Pacific Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Sagamore Building - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University Park Apartments on 15th - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- LynMar Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Shuksan Apartment - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University View Apartments (5236 22nd Ave NE) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Twin Oaks Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Cowen Park Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Vista 7011 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 1113 NE 42nd St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Avenue Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2, jsonld_offers=0
+- Lavender Apartments - 9 rows via text_plan_list - plan_images_check_by_eye:9 - tried: text_plan_list=9, no_public_pricing_check=0
+- University Townhomes - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Valhalla Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Ivy House Apartments - 6 rows via text_plan_list - plan_images_check_by_eye:6 - tried: text_plan_list=6, no_public_pricing_check=0
+- Husky Urban Living - 1 rows via range_fallback - page_shows_43_distinct_prices_vs_1_rows; plan_images_check_by_eye:1 - tried: text_plan_list=0, range_fallback=1
+- Davidson Apartments - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4, jsonld_offers=0
+- Laurel Apartments - 1 rows via appfolio_smart - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=1, appfolio_smart=0, appfolio_smart=0
+- 2814 Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- Lee Ann Apartments - 1 rows via appfolio_smart - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=1, appfolio_smart=0, appfolio_smart=0
+- Ravenna Court - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- Saxe Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- North Towne Manor - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- Enve on Eastlake Apartments - 5 rows via range_fallback - plan_images_check_by_eye:1 - tried: jsonld_floorplans=4, text_plan_list=0, range_fallback=1
+- Luna - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Matterhorn Apartments - 1 rows via range_fallback - page_shows_18_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Oswego Arms Apartments - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Helene Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- Thomas Street Lofts - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Oslo Apartments - 5 rows via range_fallback - plan_images_missing:1/5; plan_images_check_by_eye:1 - tried: jsonld_floorplans=3, text_plan_list=0, range_fallback=2
+- Meridian Terrace Apartments - 2 rows via range_fallback - page_shows_12_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: duda_appfolio_feed=1, appfolio_smart=0, text_plan_list=4, appfolio_smart=0, duda_appfolio_feed=1, duda_appfolio_feed=1, duda_appfolio_feed=1, range_fallback=2
+- 4234 University Way NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 4046 8th Ave NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 2221 NE 46th St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 4059 8th Ave NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Willet Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Montlake House Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Penthouse Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 4731 12th Ave NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 4523 8th Ave NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Monarch Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Zodiac Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Village Green Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Totem Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Jackson Building - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Sandsprings - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University Court Apartments on 15th - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 5307 Ravenna Pl NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Ravenna Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Kennedy Manor - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Ponderay - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Nick's Court - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Wallingford Garden Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_29_plan_images_rows_0 - tried: appfolio_smart=0, jsonld_offers=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- Acton Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, jsonld_offers=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- Kale Studios - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, buildium_search=0, no_public_pricing_check=0
+- The Chesapeake Apartments at Greenlake - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Thornton Creek Apartments - 1 rows via duda_appfolio_feed - page_shows_12_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- 2907 NE 52nd St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Robertson Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hearthstone Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 5608 University Way NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 5612 University Way NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 1009 NE 56th St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University Way Apartments (5620 University Way NE) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Weedin Place Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hilltop Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Capitola Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Canopy Apartments - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- 5037 Brooklyn Ave NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Collegiate Court (5256 11th Ave NE) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 7101 Roosevelt Way NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Bradford House - 1 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Ravenna Cottages - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Galbraith Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 5235 17th Ave NE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fairlane Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Heatherfield Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+
+## No amenity data (site missing / blocked / condo without a page)
+
+- Campus View Apartments - no_website - https://www.housingforhuskies.com/
+- Sundodger Apartments - no_website - https://www.sundodgerseattle.com/
+- Husky Place - no_website - https://huskyplace.prospectportal.com/
+- TraVigne on Eleventh Avenue - no_website - https://www.travigneapartments.com/
+- Malloy Apartment Homes - no_website - https://www.malloyapts.com/
+- Acacia Court Apartments - ok - http://acaciaseattle.com/
+- The Corydon - no_website - https://www.thecorydon.com/
+- Nors - no_website - https://www.redsidepartners.com/property/nors/
+- Kulle Urban Living - no_website - https://kulle.prospectportal.com/
+- Corner 63 - no_website - https://www.corner63apartments.com/
+- Identity Seattle Building D - not_crawled - None
+- Husky Court - no_website - None
+- Clifton Apartments - ok - https://collegeplaceapartments.managebuilding.com/Resident/public/home
+- Silver Apartments - no_website - https://silver-apartments.com/
+- Roberta Carol Apartments - no_website - https://www.peaklivingps.com/roberta-carol
+- Huang Apartments - ok - https://www.cornellandassociates.com/university/huang-apartments
+- Circa Green Lake Apartments - no_website - https://www.circagreenlake.com/
+- Soleil Apartments - no_website - https://soleil.prospectportal.com/
+- La Paz Apartments - no_website - None
+- Casa Del Rey Apartments - no_website - None
+- Normandy Apartments - no_website - None
+- University View Apartments - no_website - None
+- Vista Apartments - no_website - None
+- Canterbury Court - no_website - https://canterburyct.prospectportal.com/
+- Sherwood Cooperative - ok - http://sherwoodcooperative.org/
+- Artisan Studios - ok - https://artisanstudios.homes/
+- Bravo Studios - ok - https://bravostudios.homes/
+- Norman Arms Apartments - ok - https://collegeplaceapartments.managebuilding.com/Resident/PublicPages/Home.aspx
+- Court Lee - blocked_or_empty - https://www.leeandassociatespm.com/property?id=13322
+- 5241 15th Ave Apartments - no_website - https://www.northwestapartments.com/5241
+- REO Flats - no_website - https://www.reoflats.com/
+- Copperleaf Northgate - no_website - https://www.copperleafnorthgate.com/
+- Luxe at Meridian - no_website - https://www.luxeatmeridian.com/
+- Prism - no_website - https://www.liveatprism.com/
+- Bucklin Apartments - no_website - None
+- Levere Apartments - no_website - None
+- Catherine Court - no_website - None
+- 4541 Brooklyn Ave NE - no_website - None
+- Avalon Apartments - no_website - None
+- Varsity Treehouse Apartments - no_website - None
+- University Way Apartments (4750 University Way NE) - no_website - None
+- Trailwood Apartments - no_website - None
+- Camden Apartments - no_website - None
+- Sagamore Building - no_website - None
+- University Park Apartments on 15th - no_website - None
+- Shuksan Apartment - no_website - None
+- University View Apartments (5236 22nd Ave NE) - no_website - None
+- Twin Oaks Apartments - no_website - None
+- Coda Apartments - not_crawled - None
+- 1113 NE 42nd St - no_website - https://www.42streetapartment.com/
+- The U Building - no_website - https://www.theubuilding.com/
+- Strada 67 Apartments - no_website - http://www.westseattleapts.com/Strada.htm
+- Modera Northgate - no_website - https://www.moderanorthgateseattle.com/
+- 4234 University Way NE - no_website - None
+- 4046 8th Ave NE - no_website - None
+- 2221 NE 46th St - no_website - None
+- 4059 8th Ave NE - no_website - None
+- Willet Apartments - no_website - None
+- Montlake House Apartments - no_website - None
+- Penthouse Apartments - no_website - None
+- 4731 12th Ave NE - no_website - None
+- 4523 8th Ave NE - no_website - None
+- Monarch Apartments - no_website - None
+- Zodiac Apartments - no_website - None
+- Village Green Apartments - no_website - None
+- Totem Apartments - no_website - None
+- Jackson Building - no_website - None
+- Sandsprings - no_website - None
+- University Court Apartments on 15th - no_website - None
+- 5307 Ravenna Pl NE - no_website - None
+- Ravenna Place - no_website - None
+- Kennedy Manor - no_website - None
+- Ponderay - no_website - None
+- White House Apartments - ok - https://www.casalproperties.com/white-house.php
+- Kale Studios - ok - https://kaleroosevelt.com/
+- The Ryder - no_website - https://www.theryderseattle.com/
+- Greenlake Park Place Apartments - no_website - https://www.greenlakeparkplace.com/
+- The Eddy - no_website - https://liveattheeddy.com/
+- Violett Apartments on Melrose - no_website - http://www.violettonmelrose.com/
+- 2907 NE 52nd St - no_website - None
+- Robertson Apartments - no_website - None
+- Hearthstone Apartments - no_website - None
+- 5608 University Way NE - no_website - None
+- 5612 University Way NE - no_website - None
+- 1009 NE 56th St - no_website - None
+- University Way Apartments (5620 University Way NE) - no_website - None
+- Weedin Place Apartments - no_website - None
+- Hilltop Apartments - no_website - None
+- Pinetree Apartments - ok - https://www.casalproperties.com/pine-tree.php
+- Meridian Place Apartments - no_website - https://meridianplaceapartments.prospectportal.com/
+- 5037 Brooklyn Ave NE - no_website - None
+- Collegiate Court (5256 11th Ave NE) - no_website - None
+- 7101 Roosevelt Way NE - no_website - None
+- U-710 Apartments - no_website - http://www.nwrenting.com/u-710apt/
+- 52nd Street Apartments - not_crawled - https://pacificcrestre.com/properties/52nd-street-52nd-street-apartments/
+- Ravenna Cottages - no_website - None
+- Galbraith Apartments - no_website - None
+- 5235 17th Ave NE - no_website - None
+- Fairlane Apartments - no_website - None
+- Heatherfield Apartments - no_website - http://www.roofield.com/heatherfield

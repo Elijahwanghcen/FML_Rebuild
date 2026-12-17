@@ -1,0 +1,16 @@
+[
+ {
+  "name": "Cabana Beach",
+  "backend": "text_rows",
+  "url": "https://www.cbgainesville.com/floor-plans/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<name>\\d\u00d7\\d [A-Z][\\w ]{2,28}?) (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) Sq\\. Ft\\. Starting at (?:\\$[\\d,]+ )?\\$(?P<price>[\\d,]+)"
+    }
+   ],
+   "note": "current price; the crossed-out price is higher"
+  }
+ }
+]

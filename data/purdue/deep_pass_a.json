@@ -1,0 +1,606 @@
+[
+ {
+  "objectID": "crosspoint-apartments",
+  "name": "Crosspoint Apartments",
+  "verdict": "identity_question",
+  "url": "https://sorola.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "3951-3959 Amelia Ave., Lafayette, IN 47905",
+  "price_samples": [
+   "2 bd / 1 ba flat, $1,120, 949 sq ft, available now",
+   "2 bd / 1.5 ba townhouse, $1,175, 994 sq ft, available now",
+   "3 bd / 1.5 ba townhouse, $1,200, 1,094 sq ft, available now"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "Sorola Properties",
+  "new_name": null,
+  "how_to_read": "GET https://sorola.appfolio.com/listings (static HTML, curl works); keep listing items whose address starts with \"3951-3959 Amelia\"; rent in \"RENT $n\", beds/baths and sq ft in the card; detail pages at /listings/detail/<uuid>. Fetched 2026-12-15, 3 units live.",
+  "searched": [
+   "\"Crosspoint Apartments\" Amelia Lafayette rent",
+   "sorola.appfolio.com/listings (full read)",
+   "county parcel layer maps.tippecanoe.in.gov Parcels_FeatureService"
+  ],
+  "notes": "Identity near miss: ours is 3974 Amelia Ave, source is 3951-3959 Amelia Ave. The listing text says \"Crosspoint Apartments is located on Amelia Ave ... off Creasy Ln, behind Unity Health Care\", and earlier photo check showed a Crosspoint entrance sign. BUT county parcels show different owners: 3951 and 3959 = Best Properties Inc (Brea CA; 3950 and 3958 = R & B Investments, same Brea address); 3974 and 3966 = AMELIA3966 LLC (12 Win Hentschel Blvd Ste 1300, West Lafayette); 3967/3975 = G & D Equities LLC; 3982 = JGJ Investments LLC. All class 4-19 family apartments. So Crosspoint may be a marketing name over several owners, or 3974 may be a neighbour with its own manager. Elijah decides whether the Sorola rents may be shown for the 3974 pin. Third-party sites (not used for rent) put Crosspoint at 3950-3982 Amelia with an office at 1901 Kossuth St; Sorola lists 1901 Kossuth St as a General Application."
+ },
+ {
+  "objectID": "brampton-apartments",
+  "name": "Brampton Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 62,
+  "manager": "Responsive Asset Management, LLC (named on listing sites; not on its own site today)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "\"3600 Brampton\" Lafayette leasing",
+   "Responsive Asset Management searches",
+   "responsiveam.com /properties-we-manage, /availability, /about (curl)",
+   "showmetherent.com company page for Responsive Asset Management",
+   "county parcel layer (Brampton)",
+   "local manager AppFolio portals scan (tvpm, evergreen, sorola, accurate, cvapt, fairlawn, bk, titan, abbott, weida, mgmtadvantage, core, granite, thieme, mirus, thewinds, james, dts, muinzer, bwparks, morris)"
+  ],
+  "notes": "County: parcel 1830 Brampton Ln, owner LAFAYETTE PORTFOLIO PARTNERS LLC, mail PO Box 620364 Las Vegas NV, 4.858 ac, class 40+ family apartments (same owner as Emerald Pines and Windemere). responsiveam.com (AppFolio-powered site) lists only Kokomo, Terre Haute, Vincennes, Aurora, Charleston, Olney etc. today; no Lafayette property, and its /availability search shows 0 results. So the listing-site manager credit looks stale, or the buildings changed manager. Only listing sites and Rentler (a landlord listing marketplace, treated as a lead) show rents ($650-$975, dated unclear). No first-party rent."
+ },
+ {
+  "objectID": "emerald-pines",
+  "name": "Emerald Pines",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 48,
+  "manager": "Responsive Asset Management, LLC (listing sites); owner Lafayette Portfolio Partners LLC",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "\"Emerald Pines\" Lafayette leasing office management",
+   "responsiveam.com pages",
+   "county parcel layer",
+   "all local AppFolio portals scanned for \"Emerald Pines\""
+  ],
+  "notes": "County: 10 Emerald Pines Ct, owner LAFAYETTE PORTFOLIO PARTNERS LLC (PO Box 620364, Las Vegas NV), 1.714 ac, class 4-19 family apartments. Listing sites say the leasing office is at 3600 Brampton Dr. Rentler listings (lead only) show 1 bd $955 and 2 bd $1,100-1,290, dates 2025-2026 unclear. Not on responsiveam.com today. No first-party rent."
+ },
+ {
+  "objectID": "windemere-apartments",
+  "name": "Windemere Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 18,
+  "manager": "Responsive Asset Management, LLC (PadMapper credit); owner Lafayette Portfolio Partners LLC",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "\"Windemere Apartments\" \"1900 Windemere\" property manager",
+   "responsiveam.com",
+   "county parcel layer",
+   "local portals scan"
+  ],
+  "notes": "County: 1900 Windemere Dr, owner LAFAYETTE PORTFOLIO PARTNERS LLC (Las Vegas), 1.37 ac, class 4-19 family apartments; built 1991, 18 units per listing sites. Same owner as Brampton (1830 Brampton Ln) and Emerald Pines. Not on responsiveam.com. No first-party rent."
+ },
+ {
+  "objectID": "hub-state-street",
+  "name": "Hub State Street",
+  "verdict": "priced_source",
+  "url": "https://huboncampus.com/west-lafayette-state-street/floor-plans/",
+  "source_type": "own_site",
+  "platform": "Hub on Campus site (sightmap-style plan cards, JS rendered)",
+  "address_on_source": "111 S Salisbury St, West Lafayette (site: West Lafayette - State Street)",
+  "price_samples": [
+   "STUDIO SHARED, 1 Bed 1 Bath 544 SF: Starting at $1449(plus fees)",
+   "2X1, 2 Bed 1 Bath 623 SF: Starting at $1354(plus fees)",
+   "2X2 FLEX BALCONY, 2 Bed 2 Bath 847 SF: Starting at $1224(plus fees)",
+   "3X2 BALCONY, 3 Bed 2 Bath 853 SF: Starting at $1334(plus fees)",
+   "4X2 SUITE, 4 Bed 2 Bath 976 SF: Starting at $1175(plus fees)",
+   "4X3 BALCONY, 4 Bed 3 Bath 1180 SF: Starting at $1174(plus fees)",
+   "MURPHY, 1 Bed 1 Bath 329 SF: Starting at $1829(plus fees)"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Hub on Campus (Core Spaces)",
+  "new_name": null,
+  "how_to_read": "Plain curl returns no prices (cards are JS rendered, no price in the static HTML). Load the floor-plans page in a real browser, wait, take page text; each card = name, \"N Bed M Bath S SF\", \"Starting at $X(plus fees)\" or \"Call for availability\". 2026-12-15: 55 plans, most priced. Hub is by-the-bed leasing (4-bed from about $1,175, 2-bed from about $1,354), so per-person is likely, but the page does not say; leave per as not stated.",
+  "searched": [
+   "huboncampus.com floor-plans page read in Chrome 2026-12-15"
+  ],
+  "notes": "Earlier pass said first-party source publishes no rent; it does, once rendered. Site banner: Leasing for Fall 2027."
+ },
+ {
+  "objectID": "richfield-of-west-lafayette",
+  "name": "Richfield of West Lafayette",
+  "verdict": "layouts_only",
+  "url": "https://www.richfieldwestlafayette.com/floorplans",
+  "source_type": "own_site",
+  "platform": "RentCafe-style site (Cloudflare, loads in a real browser only)",
+  "address_on_source": null,
+  "price_samples": [
+   "One Bedroom Apartment 1 bed 1 bath 795 sq ft: Call for pricing",
+   "Two Bedroom Apartment 2 bed 1 bath 900 sq ft: Call for pricing",
+   "Three Bedroom Townhome 3 bed 1.5 bath 1,218 sq ft: Call for pricing"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "floorplans page in Chrome 2026-12-15 (curl is blocked by a bot check; Chrome loaded it with no challenge)"
+  ],
+  "notes": "Three plans, all \"Call for pricing / Inquire for details\". No rent. Not retried with other sources."
+ },
+ {
+  "objectID": "the-standard-at-west-lafayette",
+  "name": "The Standard at West Lafayette",
+  "verdict": "layouts_only",
+  "url": "https://www.thestandardwestlafayette.com/floorplans/",
+  "source_type": "own_site",
+  "platform": "Landmark / Standard site",
+  "address_on_source": null,
+  "price_samples": [
+   "all 28 plans: Call For Pricing (per person/per bed note), price filter bands $1,000-$2,999 exist but no plan shows a price"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "floorplans page in Chrome 2026-12-15"
+  ],
+  "notes": "Page says prices are per person/per bed and based on an 11.5-month lease, but every plan shows \"Call For Pricing\". A Price Calculator link exists (interactive, not read)."
+ },
+ {
+  "objectID": "the-fairway-apartments",
+  "name": "The Fairway Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.fairway-apartments.com/floor-plans",
+  "source_type": "own_site",
+  "platform": "AppFolio website + fairlawn.appfolio.com/listings",
+  "address_on_source": "1304 Palmer Dr, West Lafayette, IN 47906",
+  "price_samples": [
+   "fairlawn.appfolio.com lists one 1 bd at 1304 Palmer Dr with \"RENT $0\", \"Priced per person\", \"Up to 2 MONTHS Free\" (not a rent)",
+   "specials page: monthly savings per plan $50-$160"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": "Fairlawn (Fairlawn Management)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "fairway-apartments.com home, floor-plans, availability, specials, faq",
+   "fairlawn.appfolio.com/listings",
+   "parcel 1304 Palmer Dr class 403"
+  ],
+  "notes": "Leases are by the bed. 17 plans (1 to 3 bd, 650-1,468 sq ft) have no rent; availability widget shows 0 results; the portal unit shows $0. FAQ: $50/month utility fee per bedroom. No rent."
+ },
+ {
+  "objectID": "the-gibson",
+  "name": "The Gibson",
+  "verdict": "layouts_only",
+  "url": "https://www.thegibsononmain.com/contact-us",
+  "source_type": "own_site",
+  "platform": "Squarespace",
+  "address_on_source": "530 Main Street, Lafayette IN 47901",
+  "price_samples": [
+   "Residence 3E - $2,600/month (High-End Airbnb Located Near Purdue)",
+   "Residence 2A - $2,500/month (Modern Amenities with Indiana Charm)"
+  ],
+  "per": "unit",
+  "unit_count": 11,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "thegibsononmain.com home, residences, contact-us",
+   "county parcel 530 Main St"
+  ],
+  "notes": "Two \"$X/month\" figures sit in text blocks that talk about Airbnb / short-term stays, with no lease term, so they are not clearly a lease rent. 11 residences (642-1,413 sq ft, studio to 2 bd); site shows 2C available Jan 2027, 3E Aug 1. County: 530 Main St owner THE CINCINNATI GROUP LLC (61 Gibson Ct, Rossville IN). Phone (765) 491-4721. Elijah decides if the two figures are usable."
+ },
+ {
+  "objectID": "andrew-place-commons",
+  "name": "Andrew Place Commons",
+  "verdict": "manager_known_no_rent",
+  "url": "https://fratelloproperties.org/floor-plans",
+  "source_type": "manager",
+  "platform": "GoDaddy site",
+  "address_on_source": "132 Andrew Pl (site header also 110 Andrew Pl)",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Fratello Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "fratelloproperties.org home and /floor-plans"
+  ],
+  "notes": "Own site has no price text; applications go through an apartments.com page (listing site, not used). Studios, free parking, fiber internet included. Banner: studios full until Jan 2027."
+ },
+ {
+  "objectID": "state-street-commons",
+  "name": "State Street Commons",
+  "verdict": "manager_known_no_rent",
+  "url": "https://fratelloproperties.org/floor-plans",
+  "source_type": "manager",
+  "platform": "GoDaddy site",
+  "address_on_source": "110 Andrew Pl (site header); ours 120 Andrew Pl",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Fratello Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "fratelloproperties.org"
+  ],
+  "notes": "Site header address 110 Andrew Pl vs ours 120 Andrew Pl: small address near miss (same complex name). 2 bd 2 ba, parking included. No price on own site."
+ },
+ {
+  "objectID": "the-manhattan",
+  "name": "The Manhattan",
+  "verdict": "priced_source",
+  "url": "https://titanpropertymanagement.co/properties/the-manhattan/",
+  "source_type": "manager",
+  "platform": "Titan site embedding AppFolio feed (titanmanagementgroup.appfolio.com)",
+  "address_on_source": "1422 Main Street, Unit #03, Lafayette, IN 47901",
+  "price_samples": [
+   "$875 Rent, 1422 Main Street Unit #03, 2 bd / 1 ba, 780 sq ft, available 11/6/26 (\"1 home available ... listed as of 2 November 2026\")"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "Titan Management Group",
+  "new_name": null,
+  "how_to_read": "The Titan building page shows the AppFolio feed with a \"listed as of <date>\" stamp. The live feed https://titanmanagementgroup.appfolio.com/listings is empty for 1422 Main on 2026-12-15 (unit presumably leased); the existing appfolio_units pin will pick up new rows. The $875 figure is dated 2 Nov 2026 (6 weeks old, inside 12 months).",
+  "searched": [
+   "titanpropertymanagement.co building page",
+   "titanmanagementgroup.appfolio.com/listings",
+   "parcel 1422 Main St class 402"
+  ],
+  "notes": "Only a stale single unit; the same source stays the one to watch."
+ },
+ {
+  "objectID": "cityview-apartments",
+  "name": "Cityview Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": "https://titanpropertymanagement.co/properties/cityview-apartments/",
+  "source_type": "manager",
+  "platform": "Titan site + AppFolio",
+  "address_on_source": "518 Jefferson St",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Titan Management Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Titan building page",
+   "titanmanagementgroup.appfolio.com/listings"
+  ],
+  "notes": "Titan page: \"Fully leased right now\". No rent shown on any page. Parcel 518 Jefferson St class 401."
+ },
+ {
+  "objectID": "fulton-place",
+  "name": "Fulton Place",
+  "verdict": "manager_known_no_rent",
+  "url": "https://titanpropertymanagement.co/properties/fulton-place/",
+  "source_type": "manager",
+  "platform": "Titan site + AppFolio",
+  "address_on_source": "1510 North 10th St, Lafayette, Indiana",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Titan Management Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Titan building page",
+   "titanmanagementgroup.appfolio.com/listings"
+  ],
+  "notes": "Titan page: \"Fully leased right now\". No rent shown. Parcel 1510 N 10th St class 402."
+ },
+ {
+  "price_samples": [
+   "2339 Yeager Rd - 4: RENT $879, 640 sq ft, 1 bd / 1 ba, available 2/10/27",
+   "2345 Yeager Rd - 2: RENT $879, 725 sq ft, 1 bd / 1 ba, available 8/16/27",
+   "2353 Yeager Rd - 1: RENT $950, 978 sq ft, 2 bd / 1 ba, available 7/26/27 (newly renovated)"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "Accurate Property Management",
+  "new_name": null,
+  "how_to_read": "Already the source of Yeager Road Apartments: accuratepm.appfolio.com/listings, filter address starting 2339/2345/2353 Yeager Rd (2349 never appears).",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "2339 / 2345 / 2353 Yeager Rd (Accurate Property Management)",
+  "objectID": "highland-court-apartments",
+  "name": "Highland Court Apartments",
+  "verdict": "duplicate_of",
+  "duplicate_of": "yeager-road-apartments",
+  "searched": [
+   "\"2349 Yeager\" West Lafayette apartments",
+   "Bing \"Windsor West\" Yeager Accurate",
+   "accuratepm.appfolio.com full read for 2349, Highland",
+   "county parcel layer maps.tippecanoe.in.gov (23xx Yeager)"
+  ],
+  "notes": "Evidence for Elijah: (1) County parcels: only one apartment parcel exists in the 2339-2353 block, 2339 Yeager Rd, 1.807 ac, owner WINDSOR WEST APARTMENTS LLC (1801 Main St, Lafayette). There is NO separate parcel for 2349; 2345 and 2353 are small City of West Lafayette slivers; 2367 is a different owner (Sunshine Residency LLC). So 2349 sits inside or beside the 2339 parcel. (2) Accurate lists units at 2339, 2345 and 2353 on both sides of 2349 and never uses a Highland name. (3) Third-party snippets (not used for rent): Rentler lists \"2349 Yeager Road\" as 978 sq ft 2 bd 1 ba, the same 978 sq ft 2 bd 1 ba plan Accurate lists as 2353 Yeager Rd - 1; a Facebook Marketplace snippet pairs \"Windsor West Apartments\" with \"Highland ...\". PadMapper: 45 units, built 1935. Conclusion: same complex or same landlord group; recommend merge into yeager-road-apartments with aliases Highland Court / Highland Apartments / The High Land. Elijah decides."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 15,
+  "manager": "unknown (Muinzer former, unconfirmed; owner Wood & Pierce LLC)",
+  "new_name": "The Parker",
+  "how_to_read": null,
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": "261 W Wood St, West Lafayette, IN 47906 (same as ours; the name differs)",
+  "objectID": "ironwood-apartments",
+  "name": "Ironwood Apartments",
+  "verdict": "identity_question",
+  "searched": [
+   "\"Ironwood Apartments\" OR \"The Parker\" \"261 W Wood\"",
+   "\"The Parker\" 261 W Wood St rent 2 bed",
+   "Bing \"Wood & Pierce\" / \"The Parker\" 261 W Wood",
+   "muinzer.appfolio.com/listings full read (22 listings, none at 261 W Wood)",
+   "muinzer.com home and portfolio",
+   "county parcel layer (W Wood St)"
+  ],
+  "notes": "Name question settled as far as evidence goes: 261 W Wood St is called The Parker (LoopNet sale page, 15 units, southeast side of campus, built 1990) and Ironwood Apartments (listing-site and Purdue directory name) at the same address and parcel (class 4-19 family apartments, owner WOOD & PIERCE LLC, 6815 Foxtail Palmway Unit 314, Bradenton FL, 2 bd 2 ba, 750-850 sq ft). A listing-site page also shows \"The Parker - 2 Bed 2 Bath 261 W. Wood St, available 8/13/26\" at $1,049 (listing site, not a rent source). Muinzer feed and muinzer.com portfolio do not list it today. Not Ironwood Court (Lafayette, BK). Recommendation: rename to The Parker with Ironwood as alias, still no first-party rent. Verdict identity_question because the name evidence is all third-party."
+ },
+ {
+  "price_samples": [
+   "search-engine excerpts of the building portal, not read live: A2 Core 1 bed $2,050.00 - $2,150.00; B4 Reserve 2 bed 2 bath ~1,105 sq ft from $2,350; B1 Iron from $2,400.00"
+  ],
+  "per": "unit",
+  "unit_count": 157,
+  "manager": "Barrett & Stokely, Inc. (owner/developer with Third Street Ventures LLC; B&S lists the building on its own site)",
+  "new_name": null,
+  "how_to_read": "Manager page https://barrettandstokely.com/apartments/john-purdue-block shows plans S1 Anchor (studio 515 sq ft), A1 Civic (1 bd 850), B1 Iron (2 bd 2 ba 1156) with \"units available\" counts but no rent (read 2026-12-15). Rents live on johnpurdueblock.prospectportal.com/floorplans/... (403 Cloudflare bot check to curl and WebFetch; not tried in Chrome, not bypassed) and on the building site johnpurdueblock.com, blocked by the network filter (not bypassed).",
+  "url": "https://www.barrettandstokely.com/apartments/john-purdue-block",
+  "source_type": "manager",
+  "platform": "Entrata ProspectPortal (johnpurdueblock.prospectportal.com, Cloudflare bot check) + own site (network filter)",
+  "address_on_source": "14 N. 2nd Street, Lafayette, IN 47901 (ours 22 N 2nd St; listing sites also use 48 N 2nd)",
+  "objectID": "john-purdue-block",
+  "name": "John Purdue Block",
+  "verdict": "blocked",
+  "searched": [
+   "\"John Purdue Block\" apartments for rent 22 N 2nd St",
+   "Bing: JPB managed by / property management",
+   "Bing: JPB Third Street Ventures / Barrett & Stokely",
+   "barrettandstokely.com development, home and building page",
+   "county parcel lookup (22/14/48 N 2nd: no parcel row matched)"
+  ],
+  "notes": "Manager found without touching the blocked site: Barrett & Stokely (Indianapolis, 317-845-4171), building phone (765) 246-7803. Opened Nov 2025 (City of Lafayette), 157 units + historic building. Elijah can try the prospectportal URLs from another network or in his own browser. Address variants 14/22/48 N 2nd St are the same block."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Sunshine Residency LLC (county owner, PO Box 5096, Lafayette IN); no manager site found",
+  "new_name": null,
+  "how_to_read": null,
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": "2367 Yeager Rd",
+  "objectID": "pine-manor",
+  "name": "Pine Manor",
+  "verdict": "manager_known_no_rent",
+  "searched": [
+   "Bing \"Pine Manor\" \"2367 Yeager\" West Lafayette",
+   "\"Sunshine Residency\" LLC Lafayette apartments/rentals",
+   "accurate, evergreen, bk, weida, sorola, muinzer, titan, core, granite, mgmtadvantage portals scanned for 2367 Yeager / Pine Manor",
+   "county parcel layer"
+  ],
+  "notes": "County: 2367 Yeager Rd, 0.786 ac, class 20-39 family apartments, owner SUNSHINE RESIDENCY LLC. Search results are only listing sites plus a local directory (boilerapartments.com / UDigs \"Pine Manor at 2367 Yeager Road - 2 Bedroom\", dated Apr 23 2026; a directory, listing page URL not opened, last-resort locator candidate only). Own site: none. Elijah may allow the locator page as source_type locator."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Presidential Villa LLC (owner-run; on-site apartment 31 is its principal office)",
+  "new_name": null,
+  "how_to_read": null,
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": "3507 Cortez Dr",
+  "objectID": "presidential-villa",
+  "name": "Presidential Villa",
+  "verdict": "manager_known_no_rent",
+  "searched": [
+   "Bing \"Presidential Villa\" \"3507 Cortez\" West Lafayette",
+   "county parcel layer",
+   "all local AppFolio portals scanned for Cortez"
+  ],
+  "notes": "County: 3507 Cortez Dr, 3.737 ac, class 40+ family apartments, owner NELBIZ CORADO (mail 3507 Cortez Dr Apt 31). State registry: PRESIDENTIAL VILLA, LLC (West Lafayette, registered 2008). No website of its own; only listing sites (ForRent \"starting at $650\", not used)."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Morris Rentals LLC",
+  "new_name": null,
+  "how_to_read": null,
+  "url": "https://www.morrisrentals.com/properties",
+  "source_type": "manager",
+  "platform": "Joomla / IProperty (morrisrentals.com)",
+  "address_on_source": "419 Vine St (county: MORRIS RENTALS LLC, 4-19 family apartments)",
+  "objectID": "419-vine-morris-rentals",
+  "name": "419 Vine (Morris Rentals)",
+  "verdict": "manager_known_no_rent",
+  "searched": [
+   "morrisrentals.com home, /properties, /bedrooms-2 (zero records)",
+   "\"419 Vine\" West Lafayette Morris Rentals rent",
+   "county parcel layer"
+  ],
+  "notes": "Site banner: \"We have a few apartments for rent and are creating a waitlist for 2028-29\"; property search returns \"no records\". Listing sites show 419 Vine unit prices ($1,650 4 bd house, $2,295+ 3 bd 3 ba) with no dates or per-person info; not used."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Raymer Historic Apartments (owners David B and Lynda J Raymer per county)",
+  "new_name": null,
+  "how_to_read": null,
+  "url": "https://raymerhistoricapartments.com/upcoming-availables",
+  "source_type": "own_site",
+  "platform": "GoDaddy site",
+  "address_on_source": "1115 Brown Street (also 401 N 9th Street)",
+  "objectID": "raymer-historic-1115-brown",
+  "name": "Raymer Historic - 1115 Brown",
+  "verdict": "manager_known_no_rent",
+  "searched": [
+   "raymerhistoricapartments.com /our-buildings and /upcoming-availables",
+   "county parcel layer"
+  ],
+  "notes": "Own page: \"All of our apartments are rented. Please check back early 2027.\" No rent anywhere on the site. Web search for it not run (search budget ended before this one)."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "B.W. Parks Property Management",
+  "new_name": null,
+  "how_to_read": null,
+  "url": "https://bwparks.com/property/",
+  "source_type": "manager",
+  "platform": "WordPress + AppFolio (bwparks.appfolio.com)",
+  "address_on_source": "1123 Main St (county owner PARKS BRENT W, 1123 Main St Ste E = B.W. Parks office)",
+  "objectID": "historic-downtown-apartments-ii",
+  "name": "Historic Downtown Apartments II",
+  "verdict": "manager_known_no_rent",
+  "searched": [
+   "bwparks.com/property (16 listings, none at 1123 Main)",
+   "bwparks.appfolio.com/listings",
+   "county parcel layer"
+  ],
+  "notes": "Nothing at 1123 Main listed on 2026-12-15. B.W. Parks lists nearby downtown units at 835 Main St (1 bd $1,300-$1,400, utilities and wifi included) which is a different address; not carried over."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "BK Management (pin note) ; county owner SUTTER R GREGG (308 Main St Ste 1, Lafayette)",
+  "new_name": null,
+  "how_to_read": null,
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "none: BK lists 221 W Wood St studios ($649 to $1,049) and 353 Vine St; nothing at 227",
+  "objectID": "227-w-wood",
+  "name": "227 W Wood",
+  "verdict": "manager_known_no_rent",
+  "searched": [
+   "bkmgmt.appfolio.com/listings full read",
+   "bk-management.com /purdue /west-lafayette /vacancies",
+   "\"227 W Wood\" West Lafayette apartments rent",
+   "county parcel layer"
+  ],
+  "notes": "County: 227 W Wood St is its own parcel (4-19 family, owner Sutter R Gregg), different from 221 W Wood (La Maison Apartments LLC, 20-39 units, which BK lists). Listing sites call it \"227 On Wood\" / Wood St. Apartments. BK feed has no unit at 227 today. Identity near miss with BK 221 W Wood; do not copy 221 rents."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "BK Management (leasing office 928 Robinson St)",
+  "new_name": null,
+  "how_to_read": null,
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "422 Vine St (not in BK feed today)",
+  "objectID": "leslie-manor",
+  "name": "Leslie Manor",
+  "verdict": "manager_known_no_rent",
+  "searched": [
+   "bkmgmt.appfolio.com/listings full read (221 W Wood, 353 Vine, Ironwood Ct; no 422 Vine)",
+   "\"422 Vine\" West Lafayette Leslie apartments rent",
+   "county parcel layer"
+  ],
+  "notes": "County: 422 Vine St, owner 422 VINE LLC (Greentown IN), 4-19 family. Listing sites show $539-$633 but no date; not used. BK feed shows nothing at 422 Vine today."
+ },
+ {
+  "price_samples": [
+   "431 S River Rd Unit #1, 2 bd / 1 ba, RENT $535, available 5/24/27 (\"Leasing for 2027-2028 - 431 Unit #1 - 2 Bedroom Within Walking Distance to Purdue\")",
+   "Crestview II alias row: 242 S Salisbury Ave, 2 bd / 1 ba, 730 sq ft, $800 and $810 (same feed)"
+  ],
+  "per": "not stated",
+  "unit_count": 8,
+  "manager": "Crestview Partners LLC (county owner of 439 S River Rd, 270 Littleton St)",
+  "new_name": null,
+  "how_to_read": "GET https://cvapt.appfolio.com/listings (static HTML with JSON map data: \"address\", \"rent_range\", \"unit_specs\"); match address \"43x S River Rd\". The $535 for a 2 bd is likely per person (not stated).",
+  "url": "https://cvapt.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (cv-apt.com site)",
+  "address_on_source": "431 S River Rd (ours 439 S River Rd)",
+  "objectID": "crestview-i",
+  "name": "Crestview I",
+  "verdict": "identity_question",
+  "searched": [
+   "cv-apt.com/crestview-i (site says 439 South River Road, 8 two-bedroom single-story units)",
+   "cvapt.appfolio.com/listings full read",
+   "county parcel layer (439 S River Rd, Crestview Partners LLC)"
+  ],
+  "notes": "Near miss: site says Crestview I is 439 S River Rd but the only River Rd units in the feed are 425, 431 and 261 S River Rd. 431 S River is probably part of the Crestview group (same feed, 2 bd). Elijah to confirm 431 = Crestview I. No Crestview I row at 439 today."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Weida Apartments / Weida Management LLC",
+  "new_name": null,
+  "how_to_read": null,
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "329 W Lutz Ave (county: WEIDA HOLDINGS LLC, 302 Vine St Apt 3)",
+  "objectID": "329-w-lutz",
+  "name": "329 W Lutz",
+  "verdict": "manager_known_no_rent",
+  "searched": [
+   "weidaapartments.com /329-w-lutz-street-photos, /availability (0 results), /faqs, /documents",
+   "weidamgmt.appfolio.com/listings",
+   "329 W Lutz or 331 Northwestern Weida rent (search)",
+   "county parcel layer"
+  ],
+  "notes": "Availability page shows 0 results; no rent text on the building page. Rentler (a landlord listing platform, lead only) showed three 3 bd units $825-$900 available 8/6/26, now past. Purdue directory has a Weida listing at $1,550 total ($775 per person) for an unnamed building; not matched."
+ },
+ {
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Weida Apartments / Weida Management LLC",
+  "new_name": null,
+  "how_to_read": null,
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "331 Northwestern Ave (county: WEIDA HOLDINGS LLC)",
+  "objectID": "331-northwestern",
+  "name": "331 Northwestern",
+  "verdict": "manager_known_no_rent",
+  "searched": [
+   "weidaapartments.com /331-northwestern-ave-photos, /availability (0 results)",
+   "weidamgmt.appfolio.com/listings",
+   "search 329 W Lutz or 331 Northwestern",
+   "county parcel layer"
+  ],
+  "notes": "Same as 329 W Lutz: manager known, no rent published today. 8-unit building built 1983 per listing sites."
+ }
+]

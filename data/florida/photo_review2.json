@@ -1,0 +1,578 @@
+{
+ "keep": {
+  "monarch-gainesville": [
+   "00/2/1",
+   "00/1/4",
+   "00/1/5",
+   "00/1/3",
+   "00/2/3"
+  ],
+  "campus-view-condominiums": [
+   "00/3/1",
+   "00/3/2",
+   "00/3/4",
+   "00/4/1",
+   "00/4/3"
+  ],
+  "oxford-manor": [
+   "00/6/1",
+   "00/5/3",
+   "00/5/2",
+   "00/5/4",
+   "00/6/2"
+  ],
+  "the-wynwood": [
+   "01/1/1",
+   "01/1/4",
+   "01/1/3",
+   "01/2/2",
+   "01/2/1"
+  ],
+  "cabana-beach": [
+   "01/3/1",
+   "01/4/3",
+   "01/3/5",
+   "01/3/2",
+   "01/4/2"
+  ],
+  "haven-at-university-heights": [
+   "01/5/1",
+   "01/5/3",
+   "01/6/1",
+   "01/6/3",
+   "01/6/2"
+  ],
+  "old-row-at-ashton-lane": [
+   "02/1/1",
+   "02/1/2",
+   "02/1/4",
+   "02/2/2",
+   "02/2/3"
+  ],
+  "gainesville-place": [
+   "02/3/4",
+   "02/4/1",
+   "02/3/2",
+   "02/4/3",
+   "02/3/1"
+  ],
+  "gardenview-apartments": [
+   "02/5/4",
+   "02/5/1",
+   "02/5/3"
+  ],
+  "windsor-park-condominiums": [
+   "02/6/2",
+   "02/6/1",
+   "02/6/3",
+   "02/6/5",
+   "03/1/3"
+  ],
+  "university-terrace-west-condominiums": [],
+  "magnolia-street-residences": [
+   "03/4/1",
+   "03/3/1",
+   "03/3/3",
+   "03/3/2",
+   "03/3/4"
+  ],
+  "social-28-apartments": [],
+  "the-row-on-3rd": [
+   "04/1/1",
+   "04/1/2"
+  ],
+  "diamond-village": [
+   "04/3/1",
+   "04/3/2"
+  ],
+  "woodbury-row": [
+   "04/4/3",
+   "04/5/2"
+  ],
+  "boardwalk": [
+   "05/1/1",
+   "04/6/1",
+   "05/1/3",
+   "04/6/2",
+   "05/1/2"
+  ],
+  "university-terrace-condominiums": [
+   "05/2/1",
+   "05/2/2",
+   "05/3/3",
+   "05/2/3",
+   "05/3/1"
+  ],
+  "cooperative-living-organization": [],
+  "centro": [
+   "05/6/1",
+   "05/6/3",
+   "05/6/2",
+   "05/6/4"
+  ],
+  "the-viceroy-college-park-at-midtown": [
+   "06/2/1",
+   "06/2/3",
+   "06/2/5",
+   "06/3/3",
+   "06/3/1"
+  ],
+  "estates-at-old-row": [
+   "06/4/2",
+   "06/4/1",
+   "06/4/3",
+   "06/4/4",
+   "06/5/2"
+  ],
+  "old-row-at-ivy-house": [
+   "06/6/2",
+   "07/1/3",
+   "06/6/3",
+   "06/6/4",
+   "06/6/1"
+  ],
+  "haven-at-cascades": [
+   "07/3/1",
+   "07/2/3",
+   "07/3/2",
+   "07/2/1",
+   "07/2/5"
+  ],
+  "college-view": [],
+  "haven-at-savion-park": [
+   "07/6/2",
+   "07/6/3",
+   "07/6/4",
+   "07/6/5",
+   "08/1/1"
+  ],
+  "arbor-apartments": [],
+  "treebecka-park-apartments": [
+   "08/4/2",
+   "08/4/1",
+   "08/3/5",
+   "08/3/3",
+   "08/3/4"
+  ],
+  "bentwood-apartments": [
+   "08/5/3",
+   "08/5/4",
+   "08/5/2",
+   "08/6/3",
+   "08/5/5"
+  ],
+  "roberts-stadium-club": [
+   "09/1/2",
+   "09/1/4",
+   "09/2/3",
+   "09/2/2",
+   "09/2/1"
+  ],
+  "college-studios": [],
+  "bella-vista-apartments": [
+   "09/5/1",
+   "09/5/2",
+   "09/5/4",
+   "09/6/1",
+   "09/5/5"
+  ],
+  "haven-at-camden-court": [
+   "10/1/1",
+   "10/1/2",
+   "10/1/4",
+   "10/1/3",
+   "10/2/1"
+  ],
+  "old-row-on-union-street": [
+   "10/3/1",
+   "10/3/2",
+   "10/3/4",
+   "10/3/3",
+   "10/3/5"
+  ],
+  "the-heights-college-park-at-midtown": [
+   "10/5/2",
+   "10/5/4",
+   "10/5/3",
+   "10/5/1",
+   "10/6/1"
+  ],
+  "old-row-at-royale-palms": [
+   "11/1/1",
+   "11/1/3",
+   "11/1/4",
+   "11/1/5",
+   "11/2/3"
+  ],
+  "old-row-at-archstone": [
+   "11/3/1",
+   "11/3/3",
+   "11/3/4",
+   "11/4/2",
+   "11/4/3"
+  ],
+  "old-row-at-stratford-court": [
+   "11/5/2",
+   "11/5/1",
+   "11/5/5",
+   "11/6/2",
+   "11/5/3"
+  ],
+  "haven-at-arbor-lofts": [
+   "12/1/2",
+   "12/1/1",
+   "12/1/4",
+   "12/2/1",
+   "12/2/2"
+  ],
+  "old-row-at-deco-39": [
+   "12/3/2",
+   "12/3/1",
+   "12/3/5",
+   "12/4/3",
+   "12/3/4"
+  ],
+  "old-row-at-heritage-oaks": [
+   "12/5/2",
+   "12/5/3",
+   "12/5/1",
+   "12/5/5",
+   "12/6/1"
+  ],
+  "old-row-at-greystone": [
+   "13/3/1",
+   "13/3/2",
+   "13/3/3",
+   "13/3/4",
+   "13/4/2"
+  ],
+  "parkside-apartments": [
+   "13/2/1",
+   "13/1/2",
+   "13/2/2",
+   "13/2/3",
+   "13/1/5"
+  ],
+  "st-croix-apartments": [
+   "13/5/3",
+   "13/5/2",
+   "13/5/1",
+   "13/6/1",
+   "13/5/5"
+  ],
+  "ansley-terrace-apartments": [
+   "14/1/3",
+   "14/1/1",
+   "14/1/2",
+   "14/1/4",
+   "14/1/5"
+  ],
+  "old-row-at-tuscana": [
+   "14/3/1",
+   "14/3/2",
+   "14/3/3",
+   "14/3/5",
+   "14/4/3"
+  ],
+  "the-reef": [
+   "14/5/2",
+   "14/5/3",
+   "14/5/4",
+   "14/6/1",
+   "14/5/1"
+  ],
+  "university-park-studios": [
+   "15/1/1",
+   "15/1/4",
+   "15/1/3",
+   "15/1/2",
+   "15/2/1"
+  ],
+  "mount-vernon-apartments": [
+   "15/4/1",
+   "15/3/4",
+   "15/3/5",
+   "15/4/2",
+   "15/4/3"
+  ],
+  "bridgelight-apartments": [
+   "15/5/1",
+   "15/5/3",
+   "15/5/4"
+  ],
+  "the-trails": [
+   "16/1/2",
+   "15/6/5",
+   "15/6/2",
+   "15/6/4",
+   "15/6/1"
+  ],
+  "casablanca-east-condominiums": [
+   "16/2/1",
+   "16/2/2",
+   "16/2/4",
+   "16/2/3",
+   "16/3/2"
+  ],
+  "eagle-trace-townhomes": [
+   "16/4/1",
+   "16/4/2"
+  ],
+  "victoria-station-condominiums": [
+   "16/5/1",
+   "16/5/5",
+   "16/6/2",
+   "16/5/2",
+   "16/5/4"
+  ],
+  "the-vibe-at-celebration-pointe": [
+   "17/2/3",
+   "17/1/1",
+   "17/1/4",
+   "17/1/3",
+   "17/1/2"
+  ],
+  "center-court-apartments": [
+   "17/3/2",
+   "17/3/1",
+   "17/3/3",
+   "17/3/5",
+   "17/4/1"
+  ],
+  "the-lofts": [
+   "17/6/1",
+   "17/5/1",
+   "17/5/2",
+   "17/6/3",
+   "17/6/2"
+  ],
+  "hickory-place-apartments": [],
+  "foxmoor-condominiums": [
+   "18/2/1",
+   "18/2/3",
+   "18/2/4",
+   "18/3/2",
+   "18/2/5"
+  ],
+  "isabella-park-condominiums": [
+   "18/4/1",
+   "18/4/2",
+   "18/4/3",
+   "18/5/2",
+   "18/5/3"
+  ],
+  "arbor-east-apartments": [],
+  "pinnacle-point": [
+   "19/1/5",
+   "19/1/4",
+   "19/2/1"
+  ],
+  "plaza-royale": [
+   "19/3/2",
+   "19/4/1"
+  ],
+  "pinewood-terrace": [
+   "19/5/1",
+   "19/5/3",
+   "19/5/2",
+   "19/6/1",
+   "19/6/2"
+  ],
+  "bellamay-grand-apartments": [
+   "20/1/2",
+   "20/2/1",
+   "20/1/1",
+   "20/2/2",
+   "20/1/3"
+  ],
+  "pinewood-ii": [
+   "20/3/1",
+   "20/3/2"
+  ],
+  "maa-magnolia-parke": [
+   "20/4/3",
+   "20/4/2",
+   "20/4/4",
+   "20/5/2",
+   "20/4/1"
+  ],
+  "residences-at-markets-west": [
+   "20/6/4",
+   "20/6/3",
+   "20/6/5",
+   "21/1/1",
+   "21/1/3"
+  ],
+  "tower-24-apartments": [
+   "21/2/3",
+   "21/2/2",
+   "21/2/1"
+  ],
+  "prairiewood-condominiums": [
+   "21/3/1",
+   "21/3/2",
+   "21/3/4",
+   "21/3/5",
+   "21/4/1"
+  ],
+  "southwood": [
+   "21/5/2",
+   "21/5/1",
+   "21/5/4",
+   "21/5/3",
+   "21/6/1"
+  ],
+  "old-row-at-rosemary-square": [
+   "22/1/1",
+   "22/1/2",
+   "22/1/3",
+   "22/2/3",
+   "22/2/2"
+  ],
+  "old-row-at-solaria": [
+   "22/3/1",
+   "22/3/2",
+   "22/3/3",
+   "22/3/4",
+   "22/4/2"
+  ],
+  "old-row-at-freddie-s-garden": [
+   "22/5/1",
+   "22/5/2",
+   "22/5/4",
+   "22/6/2",
+   "22/6/3"
+  ],
+  "old-row-at-carver-s-corner": [
+   "23/1/1",
+   "23/1/4",
+   "23/2/2",
+   "23/1/3",
+   "23/2/3"
+  ],
+  "old-row-at-ansley-s-way": [
+   "23/3/1",
+   "23/3/3",
+   "23/3/2",
+   "23/3/4",
+   "23/4/2"
+  ],
+  "old-row-at-eastwood": [
+   "23/5/1",
+   "23/5/2",
+   "23/5/4",
+   "23/6/2",
+   "23/6/3"
+  ],
+  "eagle-point-villas": [
+   "24/1/3",
+   "24/2/1",
+   "24/2/3"
+  ],
+  "88th-street-cottages": [
+   "24/3/3",
+   "24/3/2",
+   "24/3/4",
+   "24/3/5",
+   "24/3/1"
+  ]
+ },
+ "cover": {
+  "monarch-gainesville": "00/2/1",
+  "campus-view-condominiums": "00/3/1",
+  "oxford-manor": "00/6/1",
+  "the-wynwood": "01/1/1",
+  "cabana-beach": "01/3/1",
+  "haven-at-university-heights": "01/5/1",
+  "old-row-at-ashton-lane": "02/1/1",
+  "gainesville-place": "02/3/4",
+  "gardenview-apartments": "02/5/4",
+  "windsor-park-condominiums": "02/6/2",
+  "magnolia-street-residences": "03/4/1",
+  "the-row-on-3rd": "04/1/1",
+  "diamond-village": "04/3/1",
+  "woodbury-row": "04/4/3",
+  "boardwalk": "05/1/1",
+  "university-terrace-condominiums": "05/2/1",
+  "centro": "05/6/1",
+  "the-viceroy-college-park-at-midtown": "06/2/1",
+  "estates-at-old-row": "06/4/2",
+  "old-row-at-ivy-house": "06/6/2",
+  "haven-at-cascades": "07/3/1",
+  "haven-at-savion-park": "07/6/2",
+  "arbor-apartments": "08/2/3",
+  "treebecka-park-apartments": "08/4/2",
+  "bentwood-apartments": "08/5/3",
+  "roberts-stadium-club": "09/1/2",
+  "bella-vista-apartments": "09/5/1",
+  "haven-at-camden-court": "10/1/1",
+  "old-row-on-union-street": "10/3/1",
+  "the-heights-college-park-at-midtown": "10/5/2",
+  "old-row-at-royale-palms": "11/1/1",
+  "old-row-at-archstone": "11/3/1",
+  "old-row-at-stratford-court": "11/5/2",
+  "haven-at-arbor-lofts": "12/1/2",
+  "old-row-at-deco-39": "12/3/2",
+  "old-row-at-heritage-oaks": "12/5/2",
+  "old-row-at-greystone": "13/3/1",
+  "parkside-apartments": "13/2/1",
+  "st-croix-apartments": "13/5/3",
+  "ansley-terrace-apartments": "14/1/3",
+  "old-row-at-tuscana": "14/3/1",
+  "the-reef": "14/5/2",
+  "university-park-studios": "15/1/1",
+  "mount-vernon-apartments": "15/4/1",
+  "bridgelight-apartments": "15/5/1",
+  "the-trails": "16/1/2",
+  "casablanca-east-condominiums": "16/2/1",
+  "eagle-trace-townhomes": "16/4/1",
+  "victoria-station-condominiums": "16/5/1",
+  "the-vibe-at-celebration-pointe": "17/2/3",
+  "center-court-apartments": "17/3/2",
+  "the-lofts": "17/6/1",
+  "foxmoor-condominiums": "18/2/1",
+  "isabella-park-condominiums": "18/4/1",
+  "pinnacle-point": "19/1/5",
+  "plaza-royale": "19/3/2",
+  "pinewood-terrace": "19/5/1",
+  "bellamay-grand-apartments": "20/1/2",
+  "pinewood-ii": "20/3/1",
+  "maa-magnolia-parke": "20/4/3",
+  "residences-at-markets-west": "20/6/4",
+  "tower-24-apartments": "21/2/3",
+  "prairiewood-condominiums": "21/3/1",
+  "southwood": "21/5/2",
+  "old-row-at-rosemary-square": "22/1/1",
+  "old-row-at-solaria": "22/3/1",
+  "old-row-at-freddie-s-garden": "22/5/1",
+  "old-row-at-carver-s-corner": "23/1/1",
+  "old-row-at-ansley-s-way": "23/3/1",
+  "old-row-at-eastwood": "23/5/1",
+  "eagle-point-villas": "24/1/3",
+  "88th-street-cottages": "24/3/3"
+ },
+ "renderings": [],
+ "unsure": {
+  "03/2/1": "beacon-hill file name, other property",
+  "03/2/2": "Eagles Landing sign, other property",
+  "03/2/3": "Palmetto Creek sign, other property",
+  "03/5/1": "Social 28: CGI-looking interiors, maybe renderings; building may be built",
+  "04/1/3": "Lyncourt file names on Row on 3rd; may be old name, excluded",
+  "04/4/3": "generic studenthousing filename, no sign",
+  "05/6/5": "LGA_ file prefix on Centro, unclear",
+  "06/3/2": "green building, maybe other property (Viceroy)",
+  "07/4/1": "College View photos identical to College Studios (09/3/*), excluded for both",
+  "08/2/2": "Arbor looks virtually staged",
+  "08/3/3": "Treebecka looks AI/virtually staged",
+  "13/1/4": "Parkside living room identical to College View/College Studios photo, excluded",
+  "13/1/5": "same gallery family as College View photos, kept last",
+  "15/3/2": "Mount Vernon staged living room, maybe stock",
+  "16/2/1": "Casablanca East file name says east-and-west",
+  "18/6/2": "Arbor East staged photos identical to Arbor Apartments 08/2/*, excluded both",
+  "18/1/1": "Hickory Place only a management flyer",
+  "19/1/1": "Pinnacle Point staged rooms look AI-generated",
+  "19/3/1": "Plaza Royale staged rooms look AI-generated (dog, kids decor)",
+  "20/3/2": "Pinewood II: small corner watermark (listing site), low res; 3/1 also low quality",
+  "20/6/3": "Markets West images have AI-style captions, look like real unit photos"
+ }
+}

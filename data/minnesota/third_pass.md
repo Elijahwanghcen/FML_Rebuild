@@ -1,0 +1,80 @@
+# Third pass: manager from the city rental licence record, site footer or portal host
+
+76 buildings, {'own_site_no_rents': 15, 'manager_known_no_vacancy': 33, 'no_manager_found': 22, 'manager_known_no_listing': 6}
+
+- 924 17th Ave SE: own_site_no_rents
+- Marcy Park Student Housing Co-op: manager_known_no_vacancy
+- The Endurance: manager_known_no_vacancy
+- Van Cleve Townhomes: own_site_no_rents
+- Studio 622 4th St SE: own_site_no_rents
+- Franklin Housing Cooperative: manager_known_no_vacancy
+- Cozē Flats: own_site_no_rents
+- 525 Tenth Apartments: own_site_no_rents
+- 801 University Ave SE: manager_known_no_vacancy
+- Yale Place: manager_known_no_vacancy
+- St. Anthony Village Apartments: own_site_no_rents
+- Nordic Court: own_site_no_rents
+- Lauderdale Hollows Apartments: own_site_no_rents
+- 925 4th St SE: no_manager_found
+- Gopher Commons: own_site_no_rents
+- 519 10th Ave SE: manager_known_no_vacancy
+- 1122 Como Ave SE: own_site_no_rents
+- Bina Apartments: no_manager_found
+- 718 4th St SE: manager_known_no_vacancy
+- 401 8th Ave SE: manager_known_no_vacancy
+- 700 4th St SE: no_manager_found
+- 1010 15th Ave SE: manager_known_no_vacancy
+- 405 6th Ave SE: manager_known_no_vacancy
+- 400 14th Ave SE: no_manager_found
+- 1215 4th St SE: manager_known_no_vacancy
+- 615 Ontario St SE: manager_known_no_vacancy
+- Campus East Apartments: manager_known_no_listing
+- 11th on Campus: manager_known_no_vacancy
+- 1202 7th St SE: manager_known_no_vacancy
+- 1112 8th St SE: no_manager_found
+- 1108 8th St SE: manager_known_no_vacancy
+- The Burrow: manager_known_no_vacancy
+- 8th on Campus: manager_known_no_vacancy
+- 814 11th Ave SE: no_manager_found
+- 707 University Ave SE: no_manager_found
+- 326 6th Ave Apartments: no_manager_found
+- University Court LLC: no_manager_found
+- Five Twenty Apartments: manager_known_no_vacancy
+- Archer Apartments: own_site_no_rents
+- UofM Flats: own_site_no_rents
+- Hennepin Apartments: manager_known_no_vacancy
+- 9th Street Flats: own_site_no_rents
+- Brick and Beam Flats: manager_known_no_listing
+- 237 Cecil St SE: manager_known_no_vacancy
+- Milton Square: own_site_no_rents
+- Alden Park Apartments: manager_known_no_vacancy
+- 719 7th St SE: no_manager_found
+- Santiago Apartments: no_manager_found
+- Ashmore Apartments: no_manager_found
+- The Elmroe Apartments: manager_known_no_listing
+- 409 University Ave SE: no_manager_found
+- 301 University Ave SE: manager_known_no_vacancy
+- Priscilla Standish Apartments: own_site_no_rents
+- 514 5th St SE: manager_known_no_vacancy
+- 606 7th St SE: no_manager_found
+- 9th Street Lofts: manager_known_no_listing
+- 327 University Ave SE: manager_known_no_vacancy
+- 4th on Campus: manager_known_no_vacancy
+- 4th Street: manager_known_no_vacancy
+- 624 4th Ave SE: no_manager_found
+- Park Meadows: manager_known_no_vacancy
+- Maple Oak Apartments: manager_known_no_listing
+- 330 8th St SE: manager_known_no_vacancy
+- 310 Lofts: no_manager_found
+- 319 Saint Anthony Ave: manager_known_no_vacancy
+- 1108 4th St SE: no_manager_found
+- 1115 4th St SE: manager_known_no_vacancy
+- 315 11th Ave SE: no_manager_found
+- 616 12th Ave SE: manager_known_no_vacancy
+- 18 Arthur Ave SE: no_manager_found
+- 1016 15th Ave SE: manager_known_no_vacancy
+- 521 4th St SE: manager_known_no_listing
+- Como Apartments: manager_known_no_vacancy
+- 330 5th Ave SE: no_manager_found
+- 505 University Ave SE: no_manager_found
+- 511 University Ave SE: no_manager_found

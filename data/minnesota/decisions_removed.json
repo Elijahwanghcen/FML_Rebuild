@@ -1,0 +1,48 @@
+{
+ "925-4th-st-se": {
+  "why": "county class low income rental",
+  "record": {
+   "objectID": "925-4th-st-se",
+   "canonical_name": "925 4th St SE",
+   "aliases": [],
+   "address": "925 4th St SE, Minneapolis, MN",
+   "lat": 44.983506,
+   "lng": -93.241529,
+   "coord_method": "mpls_licence_or_google_pin+footprint_centroid",
+   "coord_review": false,
+   "property_type": "apartment",
+   "area": "Dinkytown",
+   "dist_campus_m": 1120,
+   "units_est": 24,
+   "floors_est": 3,
+   "website_url": "https://www.propertyss.com/",
+   "management_company": null,
+   "site_platform": [
+    "wordpress"
+   ],
+   "site_status": "ok",
+   "photos": [],
+   "student_score": 3.5,
+   "tier": "B",
+   "reddit_threads": 0,
+   "source_families": [
+    "manual",
+    "places"
+   ],
+   "source_urls": [
+    "https://www.propertyss.com/",
+    "https://www.propertyss.com/"
+   ],
+   "n_amenities": 0,
+   "entity_type": "community",
+   "identity_status": "KEEP",
+   "needs_review": false,
+   "website_source_type": null,
+   "property_status": "open",
+   "leasing_office_address": null,
+   "price_status": "not_scraped",
+   "publish_hold": "licence only: no public name, manager page or rent found",
+   "verifiedAt": "2026-12-16"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+[
+ {
+  "host": "universityrents.com",
+  "why": "403 Forbidden to plain HTTP and the clean renderer (2026-12-16)",
+  "opens_normally_in_browser": "not tried",
+  "rents_visible": "unknown",
+  "buildings_covered": 1,
+  "other_source": "none found"
+ },
+ {
+  "host": "amymelesky.jlarealty.com",
+  "why": "Cloudflare 'Just a moment' bot check (403); robots.txt disallows all for some agents",
+  "opens_normally_in_browser": "not tried (bot check, not passed)",
+  "rents_visible": "unknown",
+  "buildings_covered": 1,
+  "other_source": "none found"
+ }
+]

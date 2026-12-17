@@ -69,7 +69,7 @@ const PLATFORM_MARKERS = {
   try {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
     await page.waitForTimeout(6000);
-    if (/just a moment|attention required/i.test(await page.title())) await page.waitForTimeout(12000);
+    if (process.env.FML_STOP_AT_CHALLENGE !== '1' && /just a moment|attention required/i.test(await page.title())) await page.waitForTimeout(12000);
     result.final_url = page.url();
     result.title = await page.title();
     const html = await page.content();

@@ -1,0 +1,1208 @@
+[
+ {
+  "objectID": "san-remo",
+  "name": "San Remo",
+  "verdict": "layouts_only",
+  "url": "https://burlingtonventures.com/availability/san-remo-apartments",
+  "source_type": "manager",
+  "platform": "Burlington Ventures own site",
+  "address_on_source": "Austin, TX (2204 San Gabriel St per other sources)",
+  "price_samples": [
+   "San Remo Apartments, Austin, TX Starting at $1,450, 1-3 Bed 1-2 Bath 600-1200 Sq Ft"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Burlington Ventures, (512) 476-0111",
+  "new_name": null,
+  "how_to_read": "LEAD ONLY: the \"Starting at\" line is undated and no unit rows are shown.",
+  "steps_done": [
+   1
+  ],
+  "searches": [
+   "\"San Remo\" apartments \"2204 San Gabriel\" Austin TX West Campus"
+  ],
+  "notes": "Found the manager page through search; price not dated, so not a priced source.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "gateway-8",
+  "name": "Gateway 8",
+  "verdict": "layouts_only",
+  "url": "https://fiveonetwore.appfolio.com/listings/detail/9e60d130-951a-4585-b56e-c943f4104e7e",
+  "source_type": "manager",
+  "platform": "AppFolio (512 Living)",
+  "address_on_source": "3004 Speedway #8, Austin, TX 78705",
+  "price_samples": [
+   "Gateway #8: 3 bd / 2 ba, 918 sq ft, Available 8/13/27, RENT $0 (placeholder, no rent shown)"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "512 Living / Metro 512 Realty",
+  "new_name": null,
+  "how_to_read": "fiveonetwore.appfolio.com/listings, address 3004 Speedway; the rent field shows $0 for unit 8 today. Other 3004 Speedway units were on Keyrenter and brokerage pages.",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Gateway 8\" apartments \"3004 Speedway\" Austin 512 Realty University of Texas",
+   "\"Gateway 8\" condos Austin TX West Campus rent",
+   "\"3004 Speedway\" Austin TX 78705 apartments for rent"
+  ],
+  "notes": "Listing exists, rent not published today."
+ },
+ {
+  "objectID": "the-34-at-helms",
+  "name": "The 34 at Helms",
+  "verdict": "priced_source",
+  "url": "https://fiveonetwore.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (512 Living / fiveonetwore)",
+  "address_on_source": "3405 Helms St Apt 101-209, Austin, TX 78705-1530",
+  "price_samples": [
+   "Apt 101 $1,025, 1 bd / 1 ba",
+   "Apt 102 $1,300, 1 bd / 1 ba",
+   "Apt 103 $1,000",
+   "Apt 201 $1,175",
+   "Apt 209 $1,125 (18 listed units)"
+  ],
+  "per": "unit",
+  "unit_count": 18,
+  "manager": "512 Living (512 Realty), (512) 322-0512",
+  "new_name": null,
+  "how_to_read": "fiveonetwore.appfolio.com/listings (246 cards, server-rendered); keep js-listing-address starting 3405 Helms St.",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"The 34 at Helms\" Austin University of Texas apartments",
+   "\"34 at Helms\" OR \"The 34\" \"3405 Helms\" Austin TX 78705 rent"
+  ],
+  "notes": "Address equals the roster.",
+  "price_is_current": true
+ },
+ {
+  "objectID": "2400-nueces-apartments",
+  "name": "2400 Nueces Apartments",
+  "verdict": "priced_source",
+  "url": "https://housing.utexas.edu/housing/2400-nueces-apartments/2400-nueces-rates",
+  "source_type": "university",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Studio 2026-27 Installment Rate $1,576 (9 months), $1,495 (12 months)",
+   "2 Bedroom / 2 Bathroom 2026-27 Installment Rate $1,548 (9 months), $1,468 (12 months)",
+   "1 Bedroom / 1 Bathroom 2026-27 Installment Rate $1,789 (12 months)"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "University housing (UT Austin Housing and Dining). Official rate page, 2026-27.",
+  "price_is_current": true,
+  "university_housing": true
+ },
+ {
+  "objectID": "grayson",
+  "name": "Grayson",
+  "verdict": "priced_source",
+  "url": "https://www.quartersoncampus.com/apartments/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Grayson, Austin TX 78705: Studio,1-4 Beds | Starting at $789.00"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "San Miguel Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Quarters on Campus (San Miguel Management) Entrata property search; one card per house with its own price.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "texan-tower-condos",
+  "name": "Texan Tower Condos",
+  "verdict": "priced_source",
+  "url": "https://fiveonetwore.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "2505 San Gabriel St., #104: $1,250"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Live AppFolio feed of a local manager, matched on the roster street address 2026-12-16. ",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "the-quarters-sterling-house",
+  "name": "The Quarters Sterling House",
+  "verdict": "priced_source",
+  "url": "https://www.quartersoncampus.com/apartments/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Sterling: 1-3 Beds | Starting at $759.00"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Entrata property search card for Sterling.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "texan-26",
+  "name": "Texan 26",
+  "verdict": "layouts_only",
+  "url": "https://www.texan26.com/floor-plans",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Pick Your Perk! $600 September rent concession"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Concession banner only, no rent.",
+  "price_is_current": false,
+  "university_housing": false
+ },
+ {
+  "objectID": "venue-on-guadalupe",
+  "name": "Venue on Guadalupe",
+  "verdict": "priced_source",
+  "url": "https://www.venueonguadalupe.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "B8 2 Beds 2 Baths 1,137 sq ft, Move-in Aug 19, 2027: Total Monthly Leasing Price $1,242 /month per bed, $1,227 base rent, annual term"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": "The Preiss Company",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Floor-plan page of the building, dated move-in. Other plans sold out / call for details.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "24-longview",
+  "name": "24 Longview",
+  "verdict": "priced_source",
+  "url": "https://gordonandbilyeupm.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "2401 Longview St., 308: $2,250, 2 bd / 1 ba",
+   "2401 Longview St., 116: $1,250, 1 bd / 1 ba"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Live AppFolio feed of a local manager, matched on the roster street address 2026-12-16. Other rows at the address show $650-$1,125 for 3-4 bedroom plans (probably per bed): not copied.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "piazza-novana",
+  "name": "Piazza Novana",
+  "verdict": "priced_source",
+  "url": "https://fiveonetwore.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "711 W 26th St., #702: $2,600, 2 bd / 2 ba"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "512 Realty",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Live AppFolio feed of a local manager, matched on the roster street address 2026-12-16. ",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "the-quarters-grayson-house",
+  "name": "The Quarters Grayson House",
+  "verdict": "priced_source",
+  "url": "https://www.quartersoncampus.com/apartments/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Grayson: Studio,1-4 Beds | Starting at $789.00"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Same Entrata search card as Grayson (the roster has two rows).",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "halstead-co-op-nueces",
+  "name": "Halstead Co-op & Nueces",
+  "verdict": "priced_source",
+  "url": "https://collegehouses.org/rates",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Halstead Co-op (1905 Nueces St floors 1, 2, 4): Single w Private Bath $1175; Single w Shared Attached Bath $1085; Small Single $995; Extra Small Single $860; Double $860 (full year, average per month)",
+   "Nueces Co-op floor 3 suites: Single in Suite $905"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Rates page dated: \"Spring 2027 & Academic Year Rates ... Rates shown effective January 1 2027\"; full-year price is the monthly average of 11.5 payments, utilities, Wi-Fi, laundry and meals included (meal houses); per person. The Halstead house page shows older \"Shared $795 / Private $995\" figures: the dated rates page is used.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "sentral-east-austin",
+  "name": "Sentral East Austin",
+  "verdict": "identity_question",
+  "url": "https://www.sentraleastaustin.com/floorplans",
+  "source_type": "own_site",
+  "platform": "RentCafe/Yardi widget on own site (sentral.com/austin/east-austin redirects to sentraleastaustin.com)",
+  "address_on_source": "1630 East 6th Street, Austin, TX 78702 (roster 1614 E 6th St; a sister page sentral.com/austin/east-austin-1614/stay is a stay product)",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Sentral (888-687-8592)",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [
+   "Sentral East Austin apartments 1614 E 6th St Austin TX floor plans rent official site"
+  ],
+  "notes": "Official site address is 1630 E 6th St, not the roster's 1614. Its floor-plan page opened in Chrome after going through the menu (the direct /floor-plans path was 404) but the unit list stayed on \"Loading units\"; no rent read. The site says it takes part in the City of Austin affordable housing program (income-restricted units would be left out). Listing sites mix 1614 and 1630: Elijah decides which address is ours."
+ },
+ {
+  "objectID": "the-g",
+  "name": "The G",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"The G\" apartments \"1715 Guadalupe\" Austin TX University of Texas"
+  ],
+  "notes": "1 answered search: the leasing site named by the results (www.thegaustin.com) does not resolve (DNS error in plain HTTP and in Chrome), so step 4 could not be done. Listing sites show $760-$1,029 per room, undated."
+ },
+ {
+  "objectID": "1883-cameron-montgomery-house",
+  "name": "1883 Cameron & Montgomery House",
+  "verdict": "priced_source",
+  "url": "https://1883atx.com/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "A1 1 bd / 1 ba 529 sq ft Total Monthly Leasing Price $1,729, lease term 2027-2028 (08/21/2027 - 07/31/2028)",
+   "A2 1/1 698 sq ft $949",
+   "836 sq ft $1,325"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Floor-plan section of the building site; lease term dated 2027-28. The site covers two communities (Cameron and Montgomery House).",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "9hundred",
+  "name": "9HUNDRED",
+  "verdict": "layouts_only",
+  "url": "https://9hundred.com/floorplans/",
+  "source_type": "own_site",
+  "platform": "own WordPress site + Entrata portal",
+  "address_on_source": "900 W 23rd St",
+  "price_samples": [
+   "2x2 and 3x2 plans listed; no rent on the page"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [
+   "\"9Hundred\" apartments \"900 W 23rd St\" Austin TX rent University of Texas"
+  ],
+  "notes": "Own floor-plan page has no rent; the UT directory says Call For Price; the Entrata path /austin/9hundred/student/ gave 404 and a refusal in the reader. Leasing (512) 270-3253."
+ },
+ {
+  "objectID": "greenwood-towers-condominiums",
+  "name": "Greenwood Towers Condominiums",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"Greenwood Towers\" condominiums \"1800 Lavaca\" Austin condo for rent"
+  ],
+  "notes": "1 answered search: condo with individually listed units on brokerage pages (eXp, Compass, Coldwell Banker: not local first-party). Uptown Realty's community page (local brokerage, robots allows) shows undated per-plan prices ($1,150 1 bd, $725 shown for a 2 bd 857 sq ft) = lead, price_is_current false. 24thstreetrealty.com did not resolve. No portal read."
+ },
+ {
+  "objectID": "presidio-at-judge-s-hill",
+  "name": "Presidio At Judge's Hill",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"Presidio at Judge's Hill\" condominiums \"1812 West Ave\" Austin condo for rent"
+  ],
+  "notes": "1 answered search: brokerage pages only (RE/MAX, HAR, Go4Rent: unit 408 $2,700, #306 $3,000, #100 $1,895 undated or closed). Uptown Realty has no page for it (404). No portal read."
+ },
+ {
+  "objectID": "buena-vista-condominium",
+  "name": "Buena Vista Condominium",
+  "verdict": "priced_source",
+  "url": "https://fiveonetwore.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "1908 San Antonio St., #303: $1,875, 2 bd / 2 ba"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Live AppFolio feed of a local manager, matched on the roster street address 2026-12-16. ",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "lenox-condos",
+  "name": "Lenox Condos",
+  "verdict": "priced_source",
+  "url": "https://utpmt.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "915 West 23rd Unit 201: $2,200, 2 bd / 2 ba",
+   "915 West 23rd Unit C: $2,200, 3 bd / 1 ba"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Live AppFolio feed of a local manager, matched on the roster street address 2026-12-16. ",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "sunchase-condos",
+  "name": "Sunchase Condos",
+  "verdict": "priced_source",
+  "url": "https://fiveonetwore.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "3115 Helms #109: $1,250, 1 bd / 1 ba",
+   "3115 Helms #308: $2,400, 3 bd / 2 ba"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Live AppFolio feed of a local manager, matched on the roster street address 2026-12-16. ",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "eastgate-condo-perfect-for-house-staff-at-dell-st-david-s-limited-time-housestaff-lease-discount",
+  "name": "EASTGATE CONDO, perfect for House Staff at Dell/St. David's. Limited-Time Housestaff Lease Discount",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "Eastgate condo \"2213 Poquito St\" Austin house staff lease Prospect Real Estate"
+  ],
+  "notes": "1 answered search: marketing site eastgateaustin.com (Prospect Real Estate, developer Pearlstone) does not resolve; a UT directory listing shows $2,500 for the house-staff condo (listing site, undated). Step 4 not done."
+ },
+ {
+  "objectID": "nueces",
+  "name": "Nueces",
+  "verdict": "priced_source",
+  "url": "https://www.quartersoncampus.com/apartments/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Nueces: Studio,1-4 Beds | Starting at $759.00"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "San Miguel Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Entrata property search card for Nueces (Quarters).",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "taos-co-op",
+  "name": "Taos Co-op",
+  "verdict": "priced_source",
+  "url": "https://collegehouses.org/rates",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Taos Co-op (2612 Guadalupe St): Small Single $905 / average per month; Ground Floor Single $635; Single Room $995; Deluxe Single $1065; Shared Double $680 (full year)"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Rates page dated: \"Spring 2027 & Academic Year Rates ... Rates shown effective January 1 2027\"; full-year price is the monthly average of 11.5 payments, utilities, Wi-Fi, laundry and meals included (meal houses); per person.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "blackstone-apartments",
+  "name": "Blackstone Apartments",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2
+  ],
+  "searches": [
+   "\"Blackstone Apartments\" \"2910 Medical Arts\" Austin TX rent"
+  ],
+  "notes": "The roster website austinblackstoneapts.com is now a domain-for-sale page, so the building has no site; it needs 3 answered searches and an owner step (1 done). Listing sites show 1 bd $1,050-$1,150 (undated)."
+ },
+ {
+  "objectID": "31st-street-condominiums",
+  "name": "31st Street Condominiums",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.31ststreetcondos.com/call-support.html; https://www.31ststreetcondos.com/ | portals seen: realpage. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "the-quarters-karnes-house",
+  "name": "The Quarters Karnes House",
+  "verdict": "priced_source",
+  "url": "https://www.quartersoncampus.com/apartments/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Karnes: 2 Beds | Starting at $744.00"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Entrata property search card for Karnes.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "ut-speedway",
+  "name": "UT Speedway",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "JNJ Real Estate LLC",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://jnjrealestate.com/apt | flags: fetch:404,blocked:https://jnjrealestate.com/apt. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "pearl-street-co-op",
+  "name": "Pearl Street Co-Op",
+  "verdict": "priced_source",
+  "url": "https://collegehouses.org/rates",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Pearl Street Co-op (2000 Pearl St): Discount Single $950; Front Single $1040; Single $995; Double $680 (full year, average per month)"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Rates page dated: \"Spring 2027 & Academic Year Rates ... Rates shown effective January 1 2027\"; full-year price is the monthly average of 11.5 payments, utilities, Wi-Fi, laundry and meals included (meal houses); per person.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "wedgewood-condos",
+  "name": "Wedgewood Condos",
+  "verdict": "priced_source",
+  "url": "https://fiveonetwore.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "2802 Nueces Street #311: $1,600, 2 bd / 1 ba"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Live AppFolio feed of a local manager, matched on the roster street address 2026-12-16. ",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "rio-house-apartments",
+  "name": "Rio House Apartments",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.riohouseatx.com/; https://www.riohouseatx.com/listings/cc443adc-2adf-48e5-beff-e230be7ff787; https://www.riohouseatx.com/listings/d2349376-7ef7-4abd-ab92-671d184a8f3e; https://riohouseatx.com/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "capitol-living",
+  "name": "Capitol Living",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://thecapitolliving.com/; https://thecapitolliving.com/downtown-austin-apartments; https://thecapitolliving.com/apartments-near-ut-austin; https://thecapitolliving.com/short-term-lease-apartments-austin; https://thecapitolliving.com/apartments-for-roommates-austin | portals seen: rentcafe. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "rise-at-west-campus",
+  "name": "Rise at West Campus",
+  "verdict": "layouts_only",
+  "url": "https://riseatwestcampus.com/availability",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "all floorplans are $175 off (banner)"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Banner only.",
+  "price_is_current": false,
+  "university_housing": false
+ },
+ {
+  "objectID": "west-ridge-condos",
+  "name": "West Ridge Condos",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.realtyprosaustin.com/ut-condo-guide/westridge-condominiums/; https://www.realtyprosaustin.com/all-austin-rentals/; https://www.realtyprosaustin.com/university-texas-lease/; https://www.realtyprosaustin.com/property/5591116/; https://www.realtyprosaustin.com/property/1878075/ | flags: blocked:https://www.realtyprosaustin.com/university-texas-lease/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "21st-co-op",
+  "name": "21st Co-Op",
+  "verdict": "priced_source",
+  "url": "https://collegehouses.org/rates",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "21st Street Co-op (707 W 21st St): Loft Single $1085; Single $995; Double $725 (full year, average per month)"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Rates page dated: \"Spring 2027 & Academic Year Rates ... Rates shown effective January 1 2027\"; full-year price is the monthly average of 11.5 payments, utilities, Wi-Fi, laundry and meals included (meal houses); per person.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "fountain-terrace",
+  "name": "Fountain Terrace",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://fountainterraceaustin.com/; https://fountainterraceaustin.com/Floor-plans.aspx; https://www.realpage.com/solutions/front-office/; http://fountainterraceaustin.com/ | portals seen: onlineleasing,realpage. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "san-gabriel-square-apartments",
+  "name": "San Gabriel Square Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.liveatsangabrielsquareaustin.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "One and two bedroom plans; no rent shown"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Family site: floor-plans and plan pages show no rent; apply link goes to property.onesite.realpage.com/welcomehome (resident login). Read: home, floor-plans, apply link.",
+  "price_is_current": false,
+  "university_housing": false
+ },
+ {
+  "objectID": "sandpiper-apartments",
+  "name": "Sandpiper Apartments",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.sandpiperatx.com/ | portals seen: wixsite. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "villas-on-24th",
+  "name": "Villas on 24th",
+  "verdict": "layouts_only",
+  "url": "https://entrata.villason24th.com/austin/villas-on-24th/student/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "2x2 2 Bed 2 Bath 921 SqFt Call for pricing",
+   "3x3 3 Bed 3 Bath 1,066 SqFt Call for pricing"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Entrata student page: every plan says Call for pricing; $320-350 monthly parking is not rent.",
+  "price_is_current": false,
+  "university_housing": false
+ },
+ {
+  "objectID": "the-kingston",
+  "name": "The Kingston",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "One Life Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.thekingstonatx.com/; https://www.thekingstonatx.com/floor-plan; http://www.thekingstonatx.com/ | portals seen: wixsite. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "new-guild-co-operative",
+  "name": "New Guild Co-operative",
+  "verdict": "not_searched",
+  "url": "http://www.iccaustin.coop/houses/new-guild/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): http://www.iccaustin.coop/houses/new-guild/ | flags: fetch:404,blocked:http://www.iccaustin.coop/houses/new-guild/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done.",
+  "price_is_current": false,
+  "university_housing": false
+ },
+ {
+  "objectID": "college-houses-cooperatives",
+  "name": "College Houses Cooperatives",
+  "verdict": "priced_source",
+  "url": "https://collegehouses.org/rates",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "College Houses Cooperatives (6 houses: Taos, Pearl Street, 21st Street, Halstead, Opsis, Nueces): rooms from $635 to $1175 a month, full-year average"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Rates page dated: \"Spring 2027 & Academic Year Rates ... Rates shown effective January 1 2027\"; full-year price is the monthly average of 11.5 payments, utilities, Wi-Fi, laundry and meals included (meal houses); per person. Organization row; per-house figures are on the house rows.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "hyde-park-apartments",
+  "name": "Hyde Park Apartments",
+  "verdict": "priced_source",
+  "url": "https://utpmt.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "4410 Avenue F Unit 107B: $750, 1 bd / 1 ba",
+   "4410 Avenue F Unit 103B: $650"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Live AppFolio feed of a local manager, matched on the roster street address 2026-12-16. ",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "texan-304",
+  "name": "Texan 304",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.texanproperties.net/texan-304; https://www.texanproperties.net/availability; https://www.texanproperties.net/${t6(e)}; https://www.texanproperties.net/${e.data.database_url}listings/rental_applicatio | portals seen: appfolio. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "north-40",
+  "name": "North 40",
+  "verdict": "priced_source",
+  "url": "https://www.north40apts.com/floorplans",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "2 Bed 1 Bath 850 Sq. Ft. $899.00 to $999.00 / month (Starting at $899.00)"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "RentCafe floor-plan page read in Chrome 2026-12-16.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "house-of-commons",
+  "name": "House of Commons",
+  "verdict": "priced_source",
+  "url": "https://iccaustin.coop/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Pricing for 2027-2028 Fall and Spring Semesters: Private bedroom $1,080 per month, Shared bedroom $730 per month"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "ICC Austin organization-wide rate (see French House).",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "helios-co-op",
+  "name": "Helios Co-Op",
+  "verdict": "not_searched",
+  "url": "http://www.iccaustin.coop/houses/helios/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): http://www.iccaustin.coop/houses/helios/ | flags: fetch:404,blocked:http://www.iccaustin.coop/houses/helios/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done.",
+  "price_is_current": false,
+  "university_housing": false
+ },
+ {
+  "objectID": "shane-michael-brooks",
+  "name": "Shane Michael Brooks",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.gbatx.com/properties-managed/rio-heights; https://www.gbatx.com/availability; https://www.gbatx.com/prospective-residents; https://www.gbatx.com/prospective-residentsf8a0ac94; https://www.gbatx.com/residents; https://gbatx.com/properties-managed/rio-heights | portals seen: appfolio. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "french-house",
+  "name": "French House",
+  "verdict": "priced_source",
+  "url": "https://iccaustin.coop/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Pricing for 2027-2028 Fall and Spring Semesters: Private bedroom $1,080 per month, Shared bedroom $730 per month (utilities and internet included)"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "ICC Austin home page, dated 2027-28. It is ONE rate for the cooperative's houses, not a house-specific rate; /availability-rates/ and /about/our-communities/ show no figure.",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "monticello-studios",
+  "name": "Monticello Studios",
+  "verdict": "priced_source",
+  "url": "https://westsidegroup.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "306 W 38th St: Preleasing Fall 2027 Studio, $1,095"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "The Weststide Group, Inc.",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Live AppFolio feed of a local manager, matched on the roster street address 2026-12-16. ",
+  "price_is_current": true,
+  "university_housing": false
+ },
+ {
+  "objectID": "rio-flats",
+  "name": "Rio Flats",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): http://www.rioflatsaustin.com/ | flags: fetch:404,blocked:http://www.rioflatsaustin.com/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done."
+ },
+ {
+  "objectID": "town-lake",
+  "name": "Town Lake",
+  "verdict": "layouts_only",
+  "url": "https://www.townlakeataustin.com/floor-plans",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [
+   "Banner: RATES AS LOW AS $384/MONTH + ONE MONTH FREE!; ENTIRE 4 BEDROOM UNITS STARTING AT $1249/MONTH"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Asset Campus Housing",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Banner text repeated across the site: not this building's rent.",
+  "price_is_current": false,
+  "university_housing": false
+ }
+]

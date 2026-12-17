@@ -1,0 +1,5282 @@
+{
+ "_comment": "written by enrich_listings.py; locked pins are kept verbatim",
+ "properties": [
+  {
+   "objectID": "wahu-apartments",
+   "property_name": "WaHu Apartments",
+   "address": "1016 Washington Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_649ab1ba",
+   "backend": "entrata_pp",
+   "url": "https://wahuapts.prospectportal.com/minneapolis/wahu/student/",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "entrata_pp: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "the-station-on-washington",
+   "property_name": "The Station on Washington",
+   "address": "616 Washington Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_19744b5c",
+   "backend": "text_rows",
+   "url": "https://www.liveatthestation.com/floor-plans/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "_floor_plan\\) (?P<name>[A-Z0-9][\\w-]*) (?:(?P<beds>\\d) BED|STUDIO) / (?P<baths>[\\d.]+) BATH Private Shared Starting at \\$(?P<tot>[\\d,]+)\\* Base Rent: \\$(?P<price>[\\d,]+)",
+      "label": "{name} - Private",
+      "beds": "0"
+     },
+     {
+      "pattern": "_floor_plan\\) (?P<name>[A-Z0-9][\\w-]*) (?:(?P<beds>\\d) BED|STUDIO) / (?P<baths>[\\d.]+) BATH Private Shared Starting at \\$[\\d,]+\\* Base Rent: \\$[\\d,]+ Starting at \\$(?P<tot>[\\d,]+)\\* Base Rent: \\$(?P<price>[\\d,]+)",
+      "label": "{name} - Shared",
+      "beds": "0"
+     },
+     {
+      "pattern": "_floor_plan\\) (?P<name>[A-Z0-9][\\w-]*) (?:(?P<beds>\\d) BED|STUDIO) / (?P<baths>[\\d.]+) BATH (?:Private |Shared )?Starting at \\$(?P<tot>[\\d,]+)\\* Base Rent: \\$(?P<price>[\\d,]+)",
+      "label": "{name}",
+      "beds": "0"
+     }
+    ],
+    "note": "base rent per person, per month; page adds about $7 of fixed fees for the Total Monthly Leasing Price"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan cards with base rent"
+  },
+  {
+   "objectID": "the-700-on-washington",
+   "property_name": "The 700 on Washington",
+   "address": "716 Washington Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_b04d685e",
+   "backend": "entrata_pp",
+   "url": "https://700onwashington.prospectportal.com/minneapolis/700-on-washington/student/",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "entrata_pp: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "doyle-apartments",
+   "property_name": "Doyle Apartments",
+   "address": "1307 4th St SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_efe9c280",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1307 4th Street SE",
+     "1307 4th St SE"
+    ],
+    "split_listings": true,
+    "basis_unit_match": ".",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "venue-at-dinkytown",
+   "property_name": "Venue at Dinkytown",
+   "address": "428 13th Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_bfa8eebf",
+   "backend": "text_rows",
+   "url": "https://venueatdinkytown.com/rates-floorplans",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath \\$ ?(?P<price>[\\d,]+) per installment"
+     }
+    ],
+    "note": "per person, per installment (12 monthly installments), 2027-28 academic year"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own rates page"
+  },
+  {
+   "objectID": "floco-fusion",
+   "property_name": "FloCo Fusion",
+   "address": "1000 University Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_9a1038c5",
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1000 University Ave",
+     "1000 University Ave SE"
+    ],
+    "split_listings": true,
+    "basis_unit_match": "."
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "yugo-minneapolis-sydney-hall",
+   "property_name": "Yugo Minneapolis Sydney Hall",
+   "address": "310 15th Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_21ec36ae",
+   "backend": "yugo_rsc",
+   "url": "https://yugo.com/en-us/global/united-states-of-america/minneapolis-mn/minneapolis-the-sydney/rooms",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "yugo_rsc: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "stadium-village-flats",
+   "property_name": "Stadium Village Flats",
+   "address": "850 Washington Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_93b2a25c",
+   "backend": "text_rows",
+   "url": "https://stadiumvillageflats.com/rates-floorplans",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath \\$ ?(?P<price>[\\d,]+) per installment"
+     }
+    ],
+    "note": "per person, per installment (12 monthly installments), 2027-28 academic year"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own rates page"
+  },
+  {
+   "objectID": "the-knoll-dinkytown",
+   "property_name": "The Knoll Dinkytown",
+   "address": "1101 University Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_5d7ac90d",
+   "backend": "text_rows",
+   "url": "https://www.theknolldinkytown.com/floor-plans",
+   "params": {
+    "patterns": [
+     {
+      "pattern": " Image\\) (?P<name>[A-Z][\\w. -]{0,24}?) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\. (?:(?!View Floor Plan).)*?Total Monthly Leasing Price \\$[\\d,]+ /month (?:per bed )?\\* \\$(?P<price>[\\d,]+) base rent",
+      "beds": "0"
+     },
+     {
+      "pattern": " Image\\) (?P<name>[A-Z][\\w. -]{0,24}?) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\. (?:(?!View Floor Plan|\\$).)*?(?P<price>)(?:Join|View Floor Plan)",
+      "beds": "0"
+     }
+    ],
+    "note": "base rent per bed, annual term; page adds $50 a month of fixed fees"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan cards with base rent"
+  },
+  {
+   "objectID": "the-quad-on-delaware",
+   "property_name": "The Quad on Delaware",
+   "address": "2508 Delaware St SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_652f6caf",
+   "backend": "wp_entrata_json",
+   "url": "https://www.quadondelaware.com/",
+   "params": {
+    "api_url": "https://www.quadondelaware.com/wp-json/theme/entrata/v1/floor-plans"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "auto-detected reader, rows read against the live page 2026-12-15"
+  },
+  {
+   "objectID": "the-bridges-dinkytown",
+   "property_name": "The Bridges Dinkytown",
+   "address": "930 University Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_a6cd4d29",
+   "backend": "text_rows",
+   "url": "https://www.thebridgesdinkytown.com/floor-plans",
+   "params": {
+    "patterns": [
+     {
+      "pattern": " Image\\) (?P<name>[A-Z][\\w. -]{0,24}?) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\. (?:(?!View Floor Plan).)*?Total Monthly Leasing Price \\$[\\d,]+ /month (?:per bed )?\\* \\$(?P<price>[\\d,]+) base rent",
+      "beds": "0"
+     },
+     {
+      "pattern": " Image\\) (?P<name>[A-Z][\\w. -]{0,24}?) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\. (?:(?!View Floor Plan|\\$).)*?(?P<price>)(?:Join|View Floor Plan)",
+      "beds": "0"
+     }
+    ],
+    "note": "base rent per bed, annual term; page adds $50 a month of fixed fees"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan cards with base rent"
+  },
+  {
+   "objectID": "university-village",
+   "property_name": "University Village",
+   "address": "2515 University Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_7dcef836",
+   "backend": "realpage_cms_site",
+   "url": "https://www.umnvillage.com/Floor-Plans.aspx",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "realpage_cms_site: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "yugo-minneapolis-412-lofts",
+   "property_name": "Yugo Minneapolis 412 Lofts",
+   "address": "406 12th Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_57371d30",
+   "backend": "yugo_rsc",
+   "url": "https://yugo.com/en-us/global/united-states-of-america/minneapolis-mn/minneapolis-412-lofts/rooms",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "yugo_rsc: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "bierman-place",
+   "property_name": "Bierman Place",
+   "address": "1401 6th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_fff01f64",
+   "backend": "rentcafe_cards",
+   "url": "https://www.biermanplace.com/floorplans",
+   "params": {
+    "basis_bed_match": "."
+   },
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "grandmarc-seven-corners",
+   "property_name": "GrandMarc Seven Corners",
+   "address": "1849 Washington Ave S, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_2bf09703",
+   "backend": "acc_lightning",
+   "url": "https://www.americancampus.com/student-apartments/mn/minneapolis/grandmarc-seven-corners/floor-plans",
+   "params": {
+    "list_id": 310
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "acc_lightning: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "factory-lofts",
+   "property_name": "Factory Lofts",
+   "address": "2655 Essex St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_9faa513f",
+   "backend": "text_rows",
+   "url": "https://factoryloftsmpls.com/floor-plans/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "floor plan image\\) (?P<name>[A-Z][\\w ]*?) (?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath \\| (?P<sqft>[\\d,]+) SF Starting at \\$(?P<price>[\\d,]+) per bed"
+     }
+    ],
+    "note": "starting rent per bed"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan cards"
+  },
+  {
+   "objectID": "florence-court",
+   "property_name": "Florence Court",
+   "address": "1022 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_8a977ba6",
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1022 University Ave",
+     "1022 University Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "elmwood-apartments-817-12th-ave",
+   "property_name": "Elmwood Apartments - 817 12th Ave",
+   "address": "817 12th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_17653c33",
+   "backend": "text_rows",
+   "url": "https://www.elmwood-properties.com/buildings/817-12th-ave-se",
+   "params": {
+    "section": [
+     "Layouts at",
+     "Photos"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio|\\d Bedroom)\\s+(?:Studio layout|\\d+ beds?)\\s+\\$(?P<price>[\\d,]+)/mo"
+     }
+    ],
+    "note": "building page, rent per layout",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Elmwood building page prints one rent per layout"
+  },
+  {
+   "objectID": "campus-apartments",
+   "property_name": "Campus Apartments",
+   "address": "700 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_b6769f1c",
+   "backend": "appfolio_units",
+   "url": "https://selainvestments.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "700 University Ave SE",
+     "701 University Ave SE",
+     "708 University Ave SE",
+     "717 University Ave SE",
+     "718 University Ave SE",
+     "727 University Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "here-minneapolis",
+   "property_name": "HERE Minneapolis",
+   "address": "2813 4th St SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_fc7117e5",
+   "backend": "text_rows",
+   "url": "https://hereminneapolis.com/availability",
+   "params": {
+    "urls": [
+     "https://entrata.hereminneapolis.com/minneapolis/here-minneapolis/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=1&locale_code=en_US&is_collapsed=0&include_paragraph_content=0"
+    ],
+    "patterns": [
+     {
+      "pattern": "\\b(?P<name>(?!\\d{4} |Details)[A-Z0-9][\\w.-]*(?: (?!Details)[\\w.-]+){0,3}) Beds / Baths (?:(?P<beds>\\d) bd|Studio) / (?P<baths>[\\d.]+) ba Rent (?:Total Monthly Leasing Price )?\\$(?P<price>[\\d,]+)(?: Rate Breakdown)? Deposit \\S+ Sq\\. Ft (?P<sqft>[\\d,]+)",
+      "beds": "0"
+     }
+    ],
+    "note": "total monthly leasing price shown on the community's own availability widget",
+    "basis_unit_match": "."
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Entrata widget embedded on the community's availability page"
+  },
+  {
+   "objectID": "elmwood-apartments-1100-como",
+   "property_name": "Elmwood Apartments - 1100 Como",
+   "address": "1100 Como Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_9cf3dfdf",
+   "backend": "text_rows",
+   "url": "https://www.elmwood-properties.com/buildings/1100-como-ave-se",
+   "params": {
+    "section": [
+     "Layouts at",
+     "Photos"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio|\\d Bedroom)\\s+(?:Studio layout|\\d+ beds?)\\s+\\$(?P<price>[\\d,]+)/mo"
+     }
+    ],
+    "note": "building page, rent per layout",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Elmwood building page prints one rent per layout"
+  },
+  {
+   "objectID": "elmwood-apartments-1040-como",
+   "property_name": "Elmwood Apartments - 1040 Como",
+   "address": "1040 Como Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_9fccc378",
+   "backend": "text_rows",
+   "url": "https://www.elmwood-properties.com/buildings/1040-como-ave-se",
+   "params": {
+    "section": [
+     "Layouts at",
+     "Photos"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio|\\d Bedroom)\\s+(?:Studio layout|\\d+ beds?)\\s+\\$(?P<price>[\\d,]+)/mo"
+     }
+    ],
+    "note": "building page, rent per layout",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Elmwood building page prints one rent per layout"
+  },
+  {
+   "objectID": "the-bessemer-at-seward-commons",
+   "property_name": "The Bessemer at Seward Commons",
+   "address": "2220 Snelling Ave, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_8a1c6d77",
+   "backend": "rentcafe_cards",
+   "url": "https://www.thebessemermpls.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "hub-minneapolis",
+   "property_name": "Hub Minneapolis",
+   "address": "311 Harvard St SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_21448220",
+   "backend": "sightmap",
+   "url": "https://www.hubminneapolis.com/minneapolis/hub-minneapolis/student/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/m9pz4e74vk1/sightmaps/103804"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "auto-detected reader, rows read against the live page 2026-12-15"
+  },
+  {
+   "objectID": "dinnaken-house",
+   "property_name": "Dinnaken House",
+   "address": "900 Washington Ave SE, Minneapolis, MN 55414,",
+   "building_type": "apartment",
+   "source_id": "src_8743a8cc",
+   "backend": "text_rows",
+   "url": "https://www.dinnaken.com/rates/",
+   "params": {
+    "section": [
+     "Dinnaken House: ",
+     "Tairrie House and Fulton"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "0"
+     },
+     {
+      "pattern": "(?P<name>One ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "1"
+     },
+     {
+      "pattern": "(?P<name>Two ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "2"
+     },
+     {
+      "pattern": "(?P<name>Three ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "3"
+     },
+     {
+      "pattern": "(?P<name>Four ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "4"
+     },
+     {
+      "pattern": "Three bedroom/4 person lease \\$[\\d,]+ or 5 person lease \\$(?P<price>[\\d,]+)",
+      "name": "Three bedroom/5 person lease",
+      "beds": "3"
+     }
+    ],
+    "note": "total monthly rent of the apartment, 2027-28 lease term"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Non-profit owner's own rates page, section of this building"
+  },
+  {
+   "objectID": "tairrie-house",
+   "property_name": "Tairrie House",
+   "address": "609 Oak St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_b28bc992",
+   "backend": "text_rows",
+   "url": "https://www.dinnaken.com/rates/",
+   "params": {
+    "section": [
+     "Tairrie House: ",
+     "Fulton St. Townhomes"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "0"
+     },
+     {
+      "pattern": "(?P<name>One ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "1"
+     },
+     {
+      "pattern": "(?P<name>Two ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "2"
+     },
+     {
+      "pattern": "(?P<name>Three ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "3"
+     },
+     {
+      "pattern": "(?P<name>Four ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "4"
+     },
+     {
+      "pattern": "Three bedroom/4 person lease \\$[\\d,]+ or 5 person lease \\$(?P<price>[\\d,]+)",
+      "name": "Three bedroom/5 person lease",
+      "beds": "3"
+     }
+    ],
+    "note": "total monthly rent of the apartment, 2027-28 lease term"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Non-profit owner's own rates page, section of this building"
+  },
+  {
+   "objectID": "the-standard-at-dinkytown",
+   "property_name": "The Standard at Dinkytown",
+   "address": "521 15th Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_bef652e0",
+   "backend": "landmark",
+   "url": "https://www.thestandarddinkytown.com/floorplans/",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "landmark: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "chateau-student-housing-co-op",
+   "property_name": "Chateau Student Housing Co-op",
+   "address": "425 13th Ave SE, Minneapolis, MN",
+   "building_type": "co_op",
+   "source_id": "src_91453df7",
+   "backend": "appfolio_units",
+   "url": "https://rivertoncommunityhousing.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "425 13th Ave SE"
+    ],
+    "split_listings": true,
+    "basis_unit_match": ".",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "stadium-village-apartments",
+   "property_name": "Stadium Village Apartments",
+   "address": "1015 Essex St SE, Minneapolis, MN 55414",
+   "building_type": "apartment",
+   "source_id": "src_9f1d35b6",
+   "backend": "realpage_cms_site",
+   "url": "https://umnstadiumvillage.com/Floor-Plans.aspx",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "realpage_cms_site: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "trademark-apartments",
+   "property_name": "Trademark Apartments",
+   "address": "1119 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_80a77768",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1119 4th St SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "elmwood-apartments-823-15th-ave",
+   "property_name": "Elmwood Apartments - 823 15th Ave",
+   "address": "823 15th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ba031289",
+   "backend": "text_rows",
+   "url": "https://www.elmwood-properties.com/buildings/823-15th-ave-se",
+   "params": {
+    "section": [
+     "Layouts at",
+     "Photos"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio|\\d Bedroom)\\s+(?:Studio layout|\\d+ beds?)\\s+\\$(?P<price>[\\d,]+)/mo"
+     }
+    ],
+    "note": "building page, rent per layout",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Elmwood building page prints one rent per layout"
+  },
+  {
+   "objectID": "the-elysian",
+   "property_name": "The Elysian",
+   "address": "711 4th St SE, Minneapolis, MN 55414",
+   "building_type": "apartment",
+   "source_id": "src_dca4cf0d",
+   "backend": "text_rows",
+   "url": "https://www.elysianapt.com/floor-plans/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?:--> |View Details Contact Us --> |Decks )(?P<name>[A-Z][\\w ]{2,24}?) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: -->)* (?P<sqft>[\\d,]+) Sq"
+     }
+    ],
+    "note": "rent of the whole apartment; rooms by the bed are listed on the availability page",
+    "basis_unit_match": "."
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own floor plan table"
+  },
+  {
+   "objectID": "thomas-place",
+   "property_name": "Thomas Place",
+   "address": "624 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_cb592457",
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "624 University Ave SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "the-marshall",
+   "property_name": "The Marshall",
+   "address": "515 14th Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_6d18cef1",
+   "backend": "sightmap",
+   "url": "https://www.livethemarshall.com/minneapolis/the-marshall/student/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/10pdle37v2z/sightmaps/103474"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "auto-detected reader, rows read against the live page 2026-12-15"
+  },
+  {
+   "objectID": "eagle-crossing",
+   "property_name": "Eagle Crossing",
+   "address": "633 Ontario St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ade0b145",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "633 Ontario St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "varsity-apartments",
+   "property_name": "Varsity Apartments",
+   "address": "721 15th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_0f84781e",
+   "backend": "appfolio_units",
+   "url": "https://legionprops.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "721 15th Avenue SE",
+     "727 15th Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "studios-at-7-corners",
+   "property_name": "Studios at 7 Corners",
+   "address": "1414 3rd St S, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_183941b3",
+   "backend": "appfolio_units",
+   "url": "https://hartleyproperties.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1414 South 3rd Street"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "813-university-ave-se",
+   "property_name": "813 University Ave SE",
+   "address": "813 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_f3a979e4",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "813 University Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "redmond-apartments",
+   "property_name": "Redmond Apartments",
+   "address": "217 8th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_1c7d9584",
+   "backend": "text_rows",
+   "url": "https://www.redmondaptsmpls.com/our-properties/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "217-229 8th Ave\\. S\\.E\\..{0,400}?(?P<beds>\\d)-bedrooms \\$(?P<price>[\\d,]+)-\\$(?P<price_hi>[\\d,]+) per unit",
+      "name": "4 Bedroom - 217-229 8th Ave SE",
+      "baths": ""
+     },
+     {
+      "pattern": "613-615 University Ave S\\.E\\..{0,400}?\\$(?P<price>[\\d,]+)-\\$(?P<price_hi>[\\d,]+) per unit",
+      "name": "5 Bedroom - 613-615 University Ave SE",
+      "beds": "5",
+      "baths": "2"
+     }
+    ],
+    "price_basis": "advertised_range",
+    "note": "whole-unit range per address on the owner page"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Owner page prints a rent range per address"
+  },
+  {
+   "objectID": "marcy-park-apartments",
+   "property_name": "Marcy Park Apartments",
+   "address": "1015 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_2835ff84",
+   "backend": "rentcafe_cards",
+   "url": "https://www.marcy-park.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "cedars-94-apartments",
+   "property_name": "Cedars 94 Apartments",
+   "address": "2220 Franklin Ave E, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_514d0290",
+   "backend": "realpage_cms_site",
+   "url": "https://www.mycedars94home.com/Floor-plans.aspx",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "realpage_cms_site: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "the-hideaway-apartments",
+   "property_name": "The Hideaway Apartments",
+   "address": "860 10th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_310c7c1d",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "860 10th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "thornton-place-apartments",
+   "property_name": "Thornton Place Apartments",
+   "address": "810 Thornton St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_53baa7be",
+   "backend": "appfolio_units",
+   "url": "https://hornigcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "810 Thornton St SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "the-link-minneapolis",
+   "property_name": "The Link Minneapolis",
+   "address": "2929 University Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_c78179c7",
+   "backend": "text_rows",
+   "url": "https://www.linkliving.com/availability",
+   "params": {
+    "urls": [
+     "https://tower.linkliving.com/minneapolis/the-link-minneapolis-tower/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=1&locale_code=en_US&is_collapsed=1&include_paragraph_content=1",
+     "https://lowrise.linkliving.com/minneapolis/the-link-minneapolis-low-rise/student?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=1&include_paragraph_content=1"
+    ],
+    "basis_unit_match": "Tower",
+    "patterns": [
+     {
+      "pattern": "(?:Now|Details|Plan\\)) (?P<name>(?!Reserve|Apply)\\d?[A-Z]?x?[\\w.-]+(?: [A-Z0-9][\\w.-]*){0,3}?) (?:\\d+ Available )?Bed / Bath (?:(?P<beds>\\d) bd|Studio)(?: / (?P<baths>[\\d.]+) ba)? Rent (?:Total Monthly Leasing Price )?(?:Starting from )?\\$(?P<price>[\\d,]+) .{0,110}?Sq\\. Ft (?P<sqft>[\\d,]+)",
+      "beds": "0",
+      "label": "{name} (Tower)"
+     },
+     {
+      "pattern": "(?:Now|Details|Plan\\)) (?P<name>(?!Reserve|Apply)\\d?[A-Z]?x?[\\w.-]+(?: [A-Z0-9][\\w.-]*){0,3}?) (?:\\d+ Available )?Bed / Bath (?:(?P<beds>\\d) bd|Studio)(?: / (?P<baths>[\\d.]+) ba)? Room Type \\w+ (?:Total Monthly Leasing Price )?(?:Starting from )?\\$(?P<price>[\\d,]+) .{0,110}?Sq\\. Ft (?P<sqft>[\\d,]+)",
+      "beds": "0",
+      "label": "{name} (Low-Rise)"
+     }
+    ],
+    "note": "total monthly leasing price; tower and low-rise availability widgets",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Entrata widgets (tower, low-rise) embedded on the community's availability page"
+  },
+  {
+   "objectID": "the-mason",
+   "property_name": "The Mason",
+   "address": "2424 W. Territorial Road, St. Paul, MN 55114",
+   "building_type": "apartment",
+   "source_id": "src_3259ad17",
+   "backend": "rentcafe_cards",
+   "url": "https://www.themasonmsp.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "tyler-street-stacks",
+   "property_name": "Tyler Street Stacks",
+   "address": "1180 Tyler St NE, Minneapolis, MN 55413",
+   "building_type": "apartment",
+   "source_id": "src_e6bced89",
+   "backend": "rentcafe_cards",
+   "url": "https://www.tylerstreetstacks.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "college-park-apartments",
+   "property_name": "College Park Apartments",
+   "address": "986 15th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_5cc8e986",
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "982-986 15th Ave SE",
+     "982 15th Ave SE",
+     "986 15th Ave SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "argyle-house",
+   "property_name": "Argyle House",
+   "address": "920 Delaware St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_d48e8ce6",
+   "backend": "text_rows",
+   "url": "https://www.dinnaken.com/rates/",
+   "params": {
+    "section": [
+     "Argyle House: ",
+     "Dinnaken House: "
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "0"
+     },
+     {
+      "pattern": "(?P<name>One ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "1"
+     },
+     {
+      "pattern": "(?P<name>Two ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "2"
+     },
+     {
+      "pattern": "(?P<name>Three ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "3"
+     },
+     {
+      "pattern": "(?P<name>Four ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "4"
+     },
+     {
+      "pattern": "Three bedroom/4 person lease \\$[\\d,]+ or 5 person lease \\$(?P<price>[\\d,]+)",
+      "name": "Three bedroom/5 person lease",
+      "beds": "3"
+     }
+    ],
+    "note": "total monthly rent of the apartment, 2027-28 lease term"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Non-profit owner's own rates page, section of this building"
+  },
+  {
+   "objectID": "gould-apartments",
+   "property_name": "Gould Apartments",
+   "address": "1423 5th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_d5e0109c",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1423 5th St SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "1405-5th-st-se",
+   "property_name": "1405 5th St SE",
+   "address": "1405 5th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ddcb24c8",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1405 5th St SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "golden-lodge",
+   "property_name": "Golden Lodge",
+   "address": "621 15th Ave SE, Minneapolis, MN 55414",
+   "building_type": "apartment",
+   "source_id": "src_42f7fa2a",
+   "backend": "text_rows",
+   "url": "https://dinkytownrentals.com/properties/golden-lodge/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>[A-Z][a-z]+ [–-] \\d+ \\d+th (?:Ave|St)\\. SE(?: #\\d+)?)\\s+Bedrooms: (?P<beds>\\d+)\\s+Bathrooms: (?P<baths>[\\d.]+)\\s+Rent: \\$(?P<price>[\\d,]+)"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "note": "unit table on the property page",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Dinkytown Rentals property page: one row per apartment with whole-unit rent"
+  },
+  {
+   "objectID": "luna-apartments",
+   "property_name": "Luna Apartments",
+   "address": "2520 8th St S, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_cf77530f",
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "2520 S 8th Street"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "7west-apartments",
+   "property_name": "7West Apartments",
+   "address": "1800 Washington Ave S, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_6e1aca04",
+   "backend": "repli360_feed",
+   "url": "https://www.7westapts.com/floor-plans",
+   "params": {
+    "script_url": "https://app.repli360.com/admin/rrac-website-script/eyJpdiI6IlNBY3E3UnliQjJxbUxmaTlZWlBLUWc9PSIsInZhbHVlIjoiZ1d1MzFZTmpTYWw2dXMrcWt2MS9FQT09IiwibWFjIjoiNDdkOGJhZmQ4ZjJhOWNlYWYzNGZhNDI4MDk1NTIzNTM5ZTFkN2MzMTk2NjVlZTg3ZjE5NTBmYjhkZDcwODc0OCJ9"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "auto-detected reader, rows read against the live page 2026-12-15"
+  },
+  {
+   "objectID": "northstar-apartments-dinkytown",
+   "property_name": "NorthStar Apartments Dinkytown",
+   "address": "1611 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_59dfbdcc",
+   "backend": "text_rows",
+   "url": "https://northstardinkytown.com/floorplans/2-bedrooms",
+   "params": {
+    "urls": [
+     "https://northstardinkytown.com/floorplans/2-bedrooms",
+     "https://northstardinkytown.com/floorplans/3-bedrooms",
+     "https://northstardinkytown.com/floorplans/4-bedrooms",
+     "https://northstardinkytown.com/floorplans/5-bedrooms"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?:\\$(?P<pp>[\\d,.]+)/Private Room )?\\$(?P<price>[\\d,]+)/Apartment (?P<name>Layout (?P<beds>\\d)\\w*)"
+     }
+    ],
+    "note": "rent of the whole apartment; leased by the unit, 2027-28 plans"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan pages, whole-apartment price"
+  },
+  {
+   "objectID": "max-apartments",
+   "property_name": "Max Apartments",
+   "address": "150 26th Ave SE, Minneapolis, MN 55414, USA",
+   "building_type": "apartment",
+   "source_id": "src_beff1dd9",
+   "backend": "text_rows",
+   "url": "https://maxminneapolis.com/floor-plans/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?:image\\)|Featured|Available) (?:Featured )?(?P<name>[A-Z]+\\d*\\w{0,3}(?: Penthouse| Den)?) Starting at \\$(?P<price>[\\d,]+) /mo (?:(?P<beds>\\d) Bed(?: Den| \\+ Den)?|Studio) \\| (?P<baths>[\\d.]+) Bath \\| (?P<sqft>[\\d,]+) SF",
+      "beds": "0"
+     }
+    ],
+    "note": "starting rent of the plan"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan cards"
+  },
+  {
+   "objectID": "the-denn-apartments",
+   "property_name": "The Denn Apartments",
+   "address": "815 13th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_2ee69039",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "815 13th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "44-north-apartments",
+   "property_name": "44 North Apartments",
+   "address": "2701 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_27e54e7a",
+   "backend": "text_rows",
+   "url": "https://44northapartments.com/rates-floorplans",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath \\$ ?(?P<price>[\\d,]+) per installment"
+     }
+    ],
+    "note": "per person, per installment (12 monthly installments), 2027-28 academic year"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own rates page"
+  },
+  {
+   "objectID": "franklin-housing-cooperative",
+   "property_name": "Franklin Housing Cooperative",
+   "address": "2300 Franklin Ave E, Minneapolis, MN",
+   "building_type": "co_op",
+   "source_id": "src_3354ba49",
+   "backend": "appfolio_units",
+   "url": "https://rivertoncommunityhousing.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "2300 E Franklin Ave",
+     "2300 Franklin Ave E",
+     "2329 S 9th St",
+     "2329 9th St S"
+    ],
+    "split_listings": true,
+    "basis_unit_match": "."
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "brook-avenue-housing-co-op",
+   "property_name": "Brook Avenue Housing Co-op",
+   "address": "1220 Brook Ave SE, Minneapolis, MN 55414, USA",
+   "building_type": "co_op",
+   "source_id": "src_2a5e1eda",
+   "backend": "appfolio_units",
+   "url": "https://rivertoncommunityhousing.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1220 Brook Ave SE",
+     "1220 Brook Avenue"
+    ],
+    "split_listings": true,
+    "basis_unit_match": ".",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "stone-arch-apartments",
+   "property_name": "Stone Arch Apartments",
+   "address": "601 Main St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_1a3a0fcb",
+   "backend": "text_rows",
+   "url": "https://www.stonearchapts1.com/floorplans",
+   "params": {
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "Stone Arch Apartments (?P<name>(?:(?P<beds>\\d) Bedroom|Studio) ?(?:\\((?![^)]*%)[^)]*\\))) Minneapolis, Minnesota (?:Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?|Call for details)",
+      "beds": "0"
+     }
+    ],
+    "note": "market-rate plans; income-limited plans (50% etc.) left out"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own RentCafe plan cards"
+  },
+  {
+   "objectID": "904-21st-ave-s",
+   "property_name": "904 21st Ave S",
+   "address": "904 21st Ave S, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_15ef651e",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "904 21st Ave S"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "ox-op",
+   "property_name": "Ox-Op",
+   "address": "1111 Washington Ave S, Minneapolis, MN 55415, USA",
+   "building_type": "apartment",
+   "source_id": "src_20675e86",
+   "backend": "sightmap",
+   "url": "https://www.oxopmpls.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/gow3my4rv2m/sightmaps/66234"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "auto-detected reader, rows read against the live page 2026-12-15"
+  },
+  {
+   "objectID": "green-on-4th",
+   "property_name": "Green on 4th",
+   "address": "2949 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_d9098079",
+   "backend": "rentcafe_cards",
+   "url": "https://www.greenon4th.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "the-villa-apartments",
+   "property_name": "The Villa Apartments",
+   "address": "1111 7th Street S, Minneapolis, MN 55415,",
+   "building_type": "apartment",
+   "source_id": "src_ed5c1231",
+   "backend": "appfolio_units",
+   "url": "https://hartleyproperties.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1111 South 7th Street"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "yale-townhomes",
+   "property_name": "Yale Townhomes",
+   "address": "1217 Yale Ave SE, Minneapolis, MN 55414,",
+   "building_type": "apartment",
+   "source_id": "src_62c3f1b1",
+   "backend": "text_rows",
+   "url": "https://www.hornigcompanies.com/property/yale-houses",
+   "params": {
+    "prefer": {
+     "backend": "appfolio_units",
+     "url": "https://hornigcompanies.appfolio.com/listings",
+     "params": {
+      "address_match": [
+       "1217 Yale Ave SE",
+       "1217 Yale Place SE"
+      ],
+      "split_listings": true
+     }
+    },
+    "patterns": [
+     {
+      "pattern": "Resident Portal 2-4 BEDROO?m 1-2 BATHROOM (?P<sqft>\\d+)-[\\d,]+ sqft \\$(?P<price>[\\d,]+) RENT STARTING AT",
+      "name": "2 to 4 bedroom (advertised from)"
+     }
+    ],
+    "price_basis": "advertised_from"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager portal units first; the manager's own page states a starting rent when nothing is listed"
+  },
+  {
+   "objectID": "students-cooperative",
+   "property_name": "Students' Cooperative",
+   "address": "1721 University Ave SE, Minneapolis, MN 55414, USA",
+   "building_type": "co_op",
+   "source_id": "src_8dfb3b00",
+   "backend": "text_rows",
+   "url": "https://studentscoop.org/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "single, double and triple bedrooms ranging from \\$(?P<price>[\\d,]+) to \\$(?P<price_hi>[\\d,]+) per month",
+      "name": "Single, double or triple room",
+      "beds": "1"
+     }
+    ],
+    "price_basis": "advertised_range",
+    "note": "per person room rent; + $50/mo utilities"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Co-op home page states the monthly room-rent range per member"
+  },
+  {
+   "objectID": "fourth-street-housing-co-op",
+   "property_name": "Fourth Street Housing Co-op",
+   "address": "1227 4th St SE, Minneapolis, MN 55414, USA",
+   "building_type": "co_op",
+   "source_id": "src_8bac88af",
+   "backend": "appfolio_units",
+   "url": "https://rivertoncommunityhousing.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1227 4th St SE"
+    ],
+    "split_listings": true,
+    "basis_unit_match": ".",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "university-commons",
+   "property_name": "University Commons",
+   "address": "609 Huron Blvd SE, Minneapolis, MN 55414, USA",
+   "building_type": "student_housing",
+   "source_id": "src_8e32eb99",
+   "backend": "entrata_pp",
+   "url": "https://usmn.prospectportal.com/minneapolis/university-commons/student/",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "entrata_pp: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "801-university-ave-se",
+   "property_name": "801 University Ave SE",
+   "address": "801 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_fe5b3eb8",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "801 University Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "marcy-park-student-housing-co-op",
+   "property_name": "Marcy Park Student Housing Co-op",
+   "address": "700 10th Ave SE, Minneapolis, MN 55414, USA",
+   "building_type": "co_op",
+   "source_id": "src_e37c2b56",
+   "backend": "appfolio_units",
+   "url": "https://rivertoncommunityhousing.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "700 10th Ave SE"
+    ],
+    "split_listings": true,
+    "basis_unit_match": "."
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "yale-place",
+   "property_name": "Yale Place",
+   "address": "48 27th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_dcab51a3",
+   "backend": "appfolio_units",
+   "url": "https://hornigcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "48 27th Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "remington-campus-apartments",
+   "property_name": "Remington Campus Apartments",
+   "address": "414 7th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_3439a4ea",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "414 7th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "spectrum-apartments-townhomes",
+   "property_name": "Spectrum Apartments & Townhomes",
+   "address": "815 9th Ave SE, Minneapolis, MN 55414, USA",
+   "building_type": "apartment",
+   "source_id": "src_55b49296",
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.spectrummpls.com/availability",
+   "params": {
+    "feed_url": "https://www.spectrummpls.com/rts/collections/public/1867f74b/runtime/collection/appfolio-listings/query-data?pageSize=100",
+    "address_match": [
+     "9th ave",
+     "819 8th street se"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Site's own AppFolio listings feed (Duda collection), units at this building"
+  },
+  {
+   "objectID": "yugo-minneapolis-edge",
+   "property_name": "Yugo Minneapolis Edge",
+   "address": "313 Oak St SE, Minneapolis, MN 55414, USA",
+   "building_type": "student_housing",
+   "source_id": "src_dd4cf168",
+   "backend": "yugo_rsc",
+   "url": "https://yugo.com/en-us/global/united-states-of-america/minneapolis-mn/minneapolis-edge-/rooms",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "yugo_rsc: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "1409-5th-st-se",
+   "property_name": "1409 5th St SE",
+   "address": "1409 5th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_7c3db7f8",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1409 5th St SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "411-12th-ave-se",
+   "property_name": "411 12th Ave SE",
+   "address": "411 12th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_e08ad1b2",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "411 12th Ave SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "2618-essex-st-se",
+   "property_name": "2618 Essex St SE",
+   "address": "2618 Essex St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_912ce9de",
+   "backend": "text_rows",
+   "url": "https://gbgroupproperties.com/2618-essex-west.html",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "Studio & 2Br units Starting at \\$(?P<price>[\\d,]+)/month",
+      "name": "Studio",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "advertised_from",
+    "note": "page: Studio & 2Br units, leasing for 2027, starting price only",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's building page states one starting rent"
+  },
+  {
+   "objectID": "2630-essex-st-se",
+   "property_name": "2630 Essex St SE",
+   "address": "2630 Essex St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_181e1721",
+   "backend": "text_rows",
+   "url": "https://gbgroupproperties.com/2630-essex-east.html",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "Studio & 2Br units Starting at \\$(?P<price>[\\d,]+)/month",
+      "name": "Studio",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "advertised_from",
+    "note": "page: Studio & 2Br units, leasing for 2027, starting price only",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's building page states one starting rent"
+  },
+  {
+   "objectID": "519-10th-ave-se",
+   "property_name": "519 10th Ave SE",
+   "address": "519 10th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_111ac88a",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "519 10th Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "800-university-ave-se",
+   "property_name": "800 University Ave SE",
+   "address": "800 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ef6909f0",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "800 University Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "800-4th-st-se",
+   "property_name": "800 4th St SE",
+   "address": "800 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_9add7e15",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "800 4th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "otto-apartments-dinkytown",
+   "property_name": "OTTO Apartments Dinkytown",
+   "address": "934 15th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_cce5177b",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "934 15th Ave SE",
+     "932 15th Ave SE",
+     "938 15th Ave SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "712-4th-st-se",
+   "property_name": "712 4th St SE",
+   "address": "712 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_9de693fc",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "712 4th St SE",
+     "710 4th St SE",
+     "706 4th St SE",
+     "708 4th St SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "818-8th-st-se",
+   "property_name": "818 8th St SE",
+   "address": "818 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_18ebde62",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "818 8th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "marko-apartments",
+   "property_name": "Marko Apartments",
+   "address": "711 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_19c71450",
+   "backend": "text_rows",
+   "url": "https://markodinkytown.com/availability/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>711 8th St SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Rent (?P<price>[\\d,]+) Type (?:(?P<beds>\\d) Bed\\w*|Studio)[\\w .]*? Bathrooms (?P<baths>[\\d.]+) Square Footage (?P<sqft>[\\d,]+)",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "availability page loaded; no unit listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own availability page"
+  },
+  {
+   "objectID": "neon-flats-apartments",
+   "property_name": "Neon Flats Apartments",
+   "address": "22 University Ave NE, Minneapolis, MN 55413, USA",
+   "building_type": "apartment",
+   "source_id": "src_7060026d",
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.neonflats.com/availability",
+   "params": {
+    "feed_url": "https://www.neonflats.com/rts/collections/public/93236ae5/runtime/collection/appfolio-listings/query-data?pageSize=100",
+    "address_match": [
+     "22 university ave"
+    ],
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Site's own AppFolio listings feed (Duda collection), units at this building"
+  },
+  {
+   "objectID": "moda-on-raymond",
+   "property_name": "MODA on Raymond",
+   "address": "760 Raymond Ave, St Paul, MN 55114, USA",
+   "building_type": "apartment",
+   "source_id": "src_5d3ad901",
+   "backend": "sightmap",
+   "url": "https://getyourmodaon.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/60p7993dv7n/sightmaps/22110"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "auto-detected reader, rows read against the live page 2026-12-15"
+  },
+  {
+   "objectID": "810-8th-st-se",
+   "property_name": "810 8th St SE",
+   "address": "810 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_32f4480f",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "810 8th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "814-8th-st-se",
+   "property_name": "814 8th St SE",
+   "address": "814 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_758f06a7",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "814 8th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "3020-on-the-rail",
+   "property_name": "3020 on the Rail",
+   "address": "3020 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_613de815",
+   "backend": "text_rows",
+   "url": "https://www.inthecityapartments.com/3020-on-the-rail",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>\\d Bedrooms?[\\w /,&-]*?) \\(\\d+\\) Available(?: Now)? \\(\\d+\\) Available Soon.{0,40}? \\(img: Bed icon\\) (?P<beds>\\d)(?: \\+ Den)? \\(img: Bath icon\\) (?P<baths>[\\d.]+) \\(img: Ruler icon\\) (?P<sqft>[\\d,]+) SF.{0,30}? Starting at \\$(?P<price>[\\d,]+)/mo"
+     }
+    ],
+    "price_basis": "advertised_from",
+    "note": "starting rent per floor plan on the building page"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building page: one card per plan with a starting rent"
+  },
+  {
+   "objectID": "moerty-apartments",
+   "property_name": "Moerty Apartments",
+   "address": "821 6th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_16fe5ecd",
+   "backend": "text_rows",
+   "url": "https://moertyapts.com/floor-plans",
+   "params": {
+    "prefer": {
+     "backend": "appfolio_units",
+     "url": "https://gogopher.appfolio.com/listings",
+     "params": {
+      "address_match": [
+       "821 6th Ave SE"
+      ],
+      "split_listings": true
+     }
+    },
+    "patterns": [
+     {
+      "pattern": "\\) (?P<name>[A-Z]\\w+) (?:(?P<beds>\\d) Bedroom|Studio) \\| (?P<sqft>\\d+) Sq\\. Ft\\. View",
+      "beds": "0"
+     }
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager portal units first; the building's own plan list when nothing is listed"
+  },
+  {
+   "objectID": "rym-apartments",
+   "property_name": "Rym Apartments",
+   "address": "309 Ulysses St NE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ec8ba26c",
+   "backend": "appfolio_units",
+   "url": "https://mjfconsulting.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "309 Ulysses St NE",
+     "309 Ulysses St. NE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio portal of the manager, units at this address"
+  },
+  {
+   "objectID": "garfield-apartments",
+   "property_name": "Garfield Apartments",
+   "address": "319 Garfield St NE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_fe32178d",
+   "backend": "text_rows",
+   "url": "https://chrisprop.com/property-details/?pid=6",
+   "params": {
+    "section": [
+     "Available Units",
+     "Christopherson Properties, LLC 607"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Rent \\$(?P<price>[\\d,]+) Beds (?P<beds>\\d) Bath (?P<baths>[\\d.]+) SqFt (?P<sqft>[\\d,]+)",
+      "label": "Unit {name}"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager's property page loaded; no unit listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's page of this building, Available Units table"
+  },
+  {
+   "objectID": "the-pavilion-on-berry",
+   "property_name": "The Pavilion on Berry",
+   "address": "950 Jefferson Commons Cir, St Paul, MN 55114, USA",
+   "building_type": "student_housing",
+   "source_id": "src_b8a32eb6",
+   "backend": "text_rows",
+   "url": "https://pavilion-berry.com/rates-floorplans",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath \\$ ?(?P<price>[\\d,]+) per installment"
+     }
+    ],
+    "note": "per person, per installment (12 monthly installments), 2027-28 academic year"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own rates page"
+  },
+  {
+   "objectID": "nordhaus-apartments",
+   "property_name": "NordHaus Apartments",
+   "address": "315 1st Ave NE, Minneapolis, MN 55413, USA",
+   "building_type": "apartment",
+   "source_id": "src_f49e46b7",
+   "backend": "entrata_unit_cards",
+   "url": "https://livenordhaus.prospectportal.com/minneapolis/nordhaus-apartment-homes/conventional/",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "entrata_unit_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "city-gables",
+   "property_name": "City Gables",
+   "address": "1611 Pleasant St, Lauderdale, MN 55108, USA",
+   "building_type": "apartment",
+   "source_id": "src_521db735",
+   "backend": "appfolio_smart",
+   "url": "https://zpg.com/city-gables/",
+   "params": {
+    "portal": "https://zpgcompanies.appfolio.com",
+    "names": [
+     "City Gables"
+    ],
+    "lat": 44.991111,
+    "lng": -93.200395,
+    "street": [
+     1611,
+     "pleasant"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "auto-detected reader, rows read against the live page 2026-12-15"
+  },
+  {
+   "objectID": "fulton-townhomes",
+   "property_name": "Fulton Townhomes",
+   "address": "605 Ontario St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_8192e9da",
+   "backend": "text_rows",
+   "url": "https://www.dinnaken.com/rates/",
+   "params": {
+    "section": [
+     "Fulton St. Townhomes: ",
+     "Trash,"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "0"
+     },
+     {
+      "pattern": "(?P<name>One ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "1"
+     },
+     {
+      "pattern": "(?P<name>Two ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "2"
+     },
+     {
+      "pattern": "(?P<name>Three ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "3"
+     },
+     {
+      "pattern": "(?P<name>Four ?(?:bedroom)?(?:/\\d person lease)?) \\$(?P<price>[\\d,]+)",
+      "beds": "4"
+     },
+     {
+      "pattern": "Three bedroom/4 person lease \\$[\\d,]+ or 5 person lease \\$(?P<price>[\\d,]+)",
+      "name": "Three bedroom/5 person lease",
+      "beds": "3"
+     }
+    ],
+    "note": "total monthly rent of the apartment, 2027-28 lease term"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Non-profit owner's own rates page, section of this building"
+  },
+  {
+   "objectID": "1127-4th-st-se",
+   "property_name": "1127 4th St SE",
+   "address": "1127 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_d171b3ea",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1127 4th St SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "417-11th-ave-se",
+   "property_name": "417 11th Ave SE",
+   "address": "417 11th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_c645b8ad",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "417 11th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "812-4th-st-se",
+   "property_name": "812 4th St SE",
+   "address": "812 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ef0af3ad",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "812 4th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "616-10th-ave-se",
+   "property_name": "616 10th Ave SE",
+   "address": "616 10th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_51cc7c22",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "616 10th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "806-4th-st-se",
+   "property_name": "806 4th St SE",
+   "address": "806 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_72c3da55",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "806 4th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "1004-7th-st-se",
+   "property_name": "1004 7th St SE",
+   "address": "1004 7th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_b50e97a2",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1004 7th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "bookend-on-campus",
+   "property_name": "Bookend on Campus",
+   "address": "807 4th St SE, Minneapolis, MN 55414,",
+   "building_type": "apartment",
+   "source_id": "src_7c338aec",
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "807 4th St SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "the-burrow",
+   "property_name": "The Burrow",
+   "address": "915 6th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_bb1809cb",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "915 6th St SE",
+     "917 6th St SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "947-17th-ave-se",
+   "property_name": "947 17th Ave SE",
+   "address": "947 17th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_c6dda1e1",
+   "backend": "appfolio_units",
+   "url": "https://minnesotaapts.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "947 17th Ave SE",
+     "951 17th Ave SE",
+     "941 17th Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "bridgewater-crossing-apartments",
+   "property_name": "Bridgewater Crossing Apartments",
+   "address": "2107 21st Ave S, Minneapolis, MN 55404, USA",
+   "building_type": "apartment",
+   "source_id": "src_853a3270",
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.qt-propertymanagement.com/property-page-template/bridgewater-crossings",
+   "params": {
+    "feed_url": "https://www.qt-propertymanagement.com/rts/collections/public/55a4515c/runtime/collection/appfolio-listings/query-data?pageSize=100",
+    "address_match": [
+     "2101 21st ave",
+     "2107 21st ave",
+     "2111 21st ave",
+     "2020 22nd ave",
+     "2104 22nd ave"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Site's own AppFolio listings feed (Duda collection), units at this building"
+  },
+  {
+   "objectID": "five-twenty-apartments",
+   "property_name": "Five Twenty Apartments",
+   "address": "520 5th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_b9a780aa",
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.dennisinv.com/listings/",
+   "params": {
+    "feed_url": "https://www.dennisinv.com/rts/collections/public/b86c4662/runtime/collection/appfolio-listings/query-data?pageSize=100",
+    "address_match": [
+     "520 5th St"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's own AppFolio listings feed, units at this building"
+  },
+  {
+   "objectID": "720-6th-ave-se",
+   "property_name": "720 6th Ave SE",
+   "address": "720 6th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ef906068",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "720 6th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "501-6th-st-se",
+   "property_name": "501 6th St SE",
+   "address": "501 6th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_fc935ca4",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "501 6th St SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "418-7th-st-se",
+   "property_name": "418 7th St SE",
+   "address": "418 7th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_1dd6fb35",
+   "backend": "text_rows",
+   "url": "https://uofmrentals.com/property/418-7th-st-se-apartments/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "418 7th ST SE, Minneapolis MN \\$(?P<price>[\\d,]+) / month (?P<beds>\\d) Bedrooms? \\| (?P<baths>\\d) Bath",
+      "name": "2 bed / 1 bath"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager's page of this building loaded; no price today"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's page of this building"
+  },
+  {
+   "objectID": "1115-14th-ave-se",
+   "property_name": "1115 14th Ave SE",
+   "address": "1115 14th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_b61d14dd",
+   "backend": "text_rows",
+   "url": "https://uofmrentals.com/property/1115-14th-ave-se/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "\\$(?P<price>[\\d,]+) / mo (?:This property is Rented )?(?P<beds>\\d) Bedrooms? \\| (?P<baths>\\d) Bath",
+      "name": "1 bed / 1 bath"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "note": "page says this unit is rented; last listed price"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's page of this building"
+  },
+  {
+   "objectID": "hennepin-apartments",
+   "property_name": "Hennepin Apartments",
+   "address": "1319 Hennepin Ave E, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_7d03310a",
+   "backend": "text_rows",
+   "url": "https://chrisprop.com/property-details/?pid=7",
+   "params": {
+    "section": [
+     "Available Units",
+     "Christopherson Properties, LLC 607"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Rent \\$(?P<price>[\\d,]+) Beds (?P<beds>\\d) Bath (?P<baths>[\\d.]+) SqFt (?P<sqft>[\\d,]+)",
+      "label": "Unit {name}"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager's property page loaded; no unit listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's page of this building, Available Units table"
+  },
+  {
+   "objectID": "319-8th-st-se",
+   "property_name": "319 8th St SE",
+   "address": "319 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_53eb40f7",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "319 8th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "2700-university",
+   "property_name": "2700 University",
+   "address": "2700 University Ave W, St Paul, MN 55114, USA",
+   "building_type": "apartment",
+   "source_id": "src_6e0e5e66",
+   "backend": "jonah_detail_json",
+   "url": "https://www.2700university.com/floorplans/",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "auto-detected reader, rows read against the live page 2026-12-15"
+  },
+  {
+   "objectID": "greenway-village-apartments",
+   "property_name": "Greenway Village Apartments",
+   "address": "1570 Eustis St, Lauderdale, MN 55108, USA",
+   "building_type": "apartment",
+   "source_id": "src_12deeff7",
+   "backend": "text_rows",
+   "url": "https://www.bbhmanagementco.com/availability-at-greenway-village1.html",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?P<beds>\\d) Bedroom (?!Townhome)\\w+) Starting at \\$(?P<price>[\\d,]+)"
+     }
+    ],
+    "price_basis": "advertised_from",
+    "note": "starting rent per plan; the page marks plans 'Not Available At This Time' when full"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "BBH availability page of this community"
+  },
+  {
+   "objectID": "st-anthony-park-apartments",
+   "property_name": "St. Anthony Park Apartments",
+   "address": "2186 Scudder St, St Paul, MN 55108, USA",
+   "building_type": "apartment",
+   "source_id": "src_32b87311",
+   "backend": "text_rows",
+   "url": "https://bbhmanagementco.com/availability-at-st-anthony-park-apartments.html",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?P<beds>\\d) Bedroom ?- (?P<baths>\\d) Bath\\w*) \\| (?P<sqft>[\\d,]+) Sq\\. Ft\\. \\$(?P<price>[\\d,]+)"
+     }
+    ],
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's availability page of this building"
+  },
+  {
+   "objectID": "elmwood-apartments-rollins",
+   "property_name": "Elmwood Apartments - Rollins",
+   "address": "1420 Rollins Ave SE, Minneapolis, MN 55414, USA",
+   "building_type": "apartment",
+   "source_id": "src_25203cba",
+   "backend": "text_rows",
+   "url": "https://www.elmwood-properties.com/buildings/1410-rollins-ave-se",
+   "params": {
+    "section": [
+     "Layouts at",
+     "Photos"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio|\\d Bedroom)\\s+(?:Studio layout|\\d+ beds?)\\s+\\$(?P<price>[\\d,]+)/mo"
+     }
+    ],
+    "note": "building page, rent per layout",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Elmwood building page prints one rent per layout"
+  },
+  {
+   "objectID": "cole-townhomes-co-op",
+   "property_name": "Cole Townhomes Co-op",
+   "address": "2425-2647 Cole Ave SE, Minneapolis, MN 55414, USA",
+   "building_type": "co_op",
+   "source_id": "src_0d3e608b",
+   "backend": "appfolio_units",
+   "url": "https://rivertoncommunityhousing.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "2425 Cole Ave SE",
+     "2427 Cole Ave SE",
+     "2429 Cole Ave SE",
+     "2431 Cole Ave SE",
+     "2433 Cole Ave SE",
+     "2435 Cole Ave SE",
+     "2437 Cole Ave SE",
+     "2439 Cole Ave SE",
+     "2441 Cole Ave SE",
+     "2443 Cole Ave SE",
+     "2445 Cole Ave SE",
+     "2447 Cole Ave SE",
+     "2449 Cole Ave SE",
+     "2451 Cole Ave SE",
+     "2453 Cole Ave SE",
+     "2455 Cole Ave SE",
+     "2457 Cole Ave SE",
+     "2459 Cole Ave SE",
+     "2461 Cole Ave SE",
+     "2463 Cole Ave SE",
+     "2465 Cole Ave SE",
+     "2467 Cole Ave SE",
+     "2469 Cole Ave SE",
+     "2471 Cole Ave SE",
+     "2473 Cole Ave SE",
+     "2475 Cole Ave SE",
+     "2477 Cole Ave SE",
+     "2479 Cole Ave SE",
+     "2481 Cole Ave SE",
+     "2483 Cole Ave SE",
+     "2485 Cole Ave SE",
+     "2487 Cole Ave SE",
+     "2489 Cole Ave SE",
+     "2491 Cole Ave SE",
+     "2493 Cole Ave SE",
+     "2495 Cole Ave SE",
+     "2497 Cole Ave SE",
+     "2499 Cole Ave SE",
+     "2501 Cole Ave SE",
+     "2503 Cole Ave SE",
+     "2505 Cole Ave SE",
+     "2507 Cole Ave SE",
+     "2509 Cole Ave SE",
+     "2511 Cole Ave SE",
+     "2513 Cole Ave SE",
+     "2515 Cole Ave SE",
+     "2517 Cole Ave SE",
+     "2519 Cole Ave SE",
+     "2521 Cole Ave SE",
+     "2523 Cole Ave SE",
+     "2525 Cole Ave SE",
+     "2527 Cole Ave SE",
+     "2529 Cole Ave SE",
+     "2531 Cole Ave SE",
+     "2533 Cole Ave SE",
+     "2535 Cole Ave SE",
+     "2537 Cole Ave SE",
+     "2539 Cole Ave SE",
+     "2541 Cole Ave SE",
+     "2543 Cole Ave SE",
+     "2545 Cole Ave SE",
+     "2547 Cole Ave SE",
+     "2549 Cole Ave SE",
+     "2551 Cole Ave SE",
+     "2553 Cole Ave SE",
+     "2555 Cole Ave SE",
+     "2557 Cole Ave SE",
+     "2559 Cole Ave SE",
+     "2561 Cole Ave SE",
+     "2563 Cole Ave SE",
+     "2565 Cole Ave SE",
+     "2567 Cole Ave SE",
+     "2569 Cole Ave SE",
+     "2571 Cole Ave SE",
+     "2573 Cole Ave SE",
+     "2575 Cole Ave SE",
+     "2577 Cole Ave SE",
+     "2579 Cole Ave SE",
+     "2581 Cole Ave SE",
+     "2583 Cole Ave SE",
+     "2585 Cole Ave SE",
+     "2587 Cole Ave SE",
+     "2589 Cole Ave SE",
+     "2591 Cole Ave SE",
+     "2593 Cole Ave SE",
+     "2595 Cole Ave SE",
+     "2597 Cole Ave SE",
+     "2599 Cole Ave SE",
+     "2601 Cole Ave SE",
+     "2603 Cole Ave SE",
+     "2605 Cole Ave SE",
+     "2607 Cole Ave SE",
+     "2609 Cole Ave SE",
+     "2611 Cole Ave SE",
+     "2613 Cole Ave SE",
+     "2615 Cole Ave SE",
+     "2617 Cole Ave SE",
+     "2619 Cole Ave SE",
+     "2621 Cole Ave SE",
+     "2623 Cole Ave SE",
+     "2625 Cole Ave SE",
+     "2627 Cole Ave SE",
+     "2629 Cole Ave SE",
+     "2631 Cole Ave SE",
+     "2633 Cole Ave SE",
+     "2635 Cole Ave SE",
+     "2637 Cole Ave SE",
+     "2639 Cole Ave SE",
+     "2641 Cole Ave SE",
+     "2643 Cole Ave SE",
+     "2645 Cole Ave SE",
+     "2647 Cole Ave SE"
+    ],
+    "split_listings": true,
+    "basis_unit_match": "."
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "301-university-ave-se",
+   "property_name": "301 University Ave SE",
+   "address": "301 University Avenue SE",
+   "building_type": "apartment",
+   "source_id": "src_712c2551",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>301 University Ave(?:nue)? SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>301 University Ave(?:nue)? SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "415-4th-st-se",
+   "property_name": "415 4th St SE",
+   "address": "415 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_39ad08cf",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "415 4th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "515-5th-ave-se",
+   "property_name": "515 5th Ave SE",
+   "address": "515 5th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_7563d71c",
+   "backend": "appfolio_units",
+   "url": "https://rentalpm.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "515 5th Ave SE",
+     "521 5th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "621-5th-ave-se",
+   "property_name": "621 5th Ave SE",
+   "address": "621 5th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_f93cf9cc",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "621 5th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "4th-street",
+   "property_name": "4th Street",
+   "address": "316 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_73265cf2",
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.rightmoveprops.com/4th-street",
+   "params": {
+    "feed_url": "https://www.rightmoveprops.com/rts/collections/public/9b6dc2d4/runtime/collection/appfolio-listings/query-data?pageSize=100",
+    "address_match": [
+     "316 4th st",
+     "316 se 4th",
+     "316 southeast 4th"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Site's own AppFolio listings feed (Duda collection), units at this building"
+  },
+  {
+   "objectID": "414-7th-st-se",
+   "property_name": "414 7th St SE",
+   "address": "414 7th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_f894900b",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "414 7th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "park-meadows",
+   "property_name": "Park Meadows",
+   "address": "301 5th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_498d7d5c",
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.rightmoveprops.com/park-meadows",
+   "params": {
+    "feed_url": "https://www.rightmoveprops.com/rts/collections/public/9b6dc2d4/runtime/collection/appfolio-listings/query-data?pageSize=100",
+    "address_match": [
+     "301 5th st",
+     "301 se 5th",
+     "301 southeast 5th"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Site's own AppFolio listings feed (Duda collection), units at this building"
+  },
+  {
+   "objectID": "330-8th-st-se",
+   "property_name": "330 8th St SE",
+   "address": "330 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_9f5b08de",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "330 8th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "115-bedford-st-se",
+   "property_name": "115 Bedford St SE",
+   "address": "115 Bedford St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_5bdabb3f",
+   "backend": "appfolio_units",
+   "url": "https://matcominc.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "115 Bedford Street SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "river-terrace-apartments",
+   "property_name": "River Terrace Apartments",
+   "address": "11 River Terrace Ct, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_f613e51a",
+   "backend": "appfolio_units",
+   "url": "https://hornigcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1 River Terrace Ct",
+     "2 River Terrace Ct",
+     "11 River Terrace Ct",
+     "12 River Terrace Ct",
+     "22 River Terrace Ct",
+     "35 River Terrace Ct",
+     "2101 E River Ter",
+     "2115 E River Ter",
+     "2125 E River Ter"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "elmwood-apartments-837-15th-ave",
+   "property_name": "Elmwood Apartments - 837 15th Ave",
+   "address": "837 15th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_071ca4c6",
+   "backend": "text_rows",
+   "url": "https://www.elmwood-properties.com/buildings/837-15th-ave-se",
+   "params": {
+    "section": [
+     "Layouts at",
+     "Photos"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio|\\d Bedroom)\\s+(?:Studio layout|\\d+ beds?)\\s+\\$(?P<price>[\\d,]+)/mo"
+     }
+    ],
+    "note": "building page, rent per layout",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Elmwood building page prints one rent per layout"
+  },
+  {
+   "objectID": "1209-7th-st-se",
+   "property_name": "1209 7th St SE",
+   "address": "1209 7th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_63607723",
+   "backend": "text_rows",
+   "url": "https://dinkytownrentals.com/pricing/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>1209\\s7th\\sSt\\. SE #[\\w& #]+?)\\s+\\$(?P<price>[\\d,]+)/mo \\$[\\d,]+/mo (?P<beds>\\d+) (?P<baths>[\\d.]+) "
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager pricing table loaded; no unit of this building is listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Dinkytown Rentals pricing table, rows at this street address"
+  },
+  {
+   "objectID": "825-15th-ave-se",
+   "property_name": "825 15th Ave SE",
+   "address": "825 15th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_165c9d13",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "825 15th Ave SE",
+     "825-27 15th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "612-10th-ave-se",
+   "property_name": "612 10th Ave SE",
+   "address": "612 10th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_efaf5aba",
+   "backend": "text_rows",
+   "url": "https://dinkytownrentals.com/properties/10th-avenue-blitz/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>612 10th Ave\\. SE #\\d) Bedrooms: (?P<beds>\\d) Bathrooms: (?P<baths>[\\d.]+) Rent: \\$(?P<price>[\\d,]+)"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "note": "whole-apartment rent; the page also prints it per room"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's page of this triplex, one rent per unit"
+  },
+  {
+   "objectID": "1319-franklin-ave-se",
+   "property_name": "1319 Franklin Ave SE",
+   "address": "1319 Franklin Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_00392119",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1319 Franklin Ave SE"
+    ],
+    "split_listings": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "priscilla-street-apartments",
+   "property_name": "Priscilla Street Apartments",
+   "address": "2333 Priscilla St, St Paul, MN 55108, USA",
+   "building_type": "apartment",
+   "source_id": "src_09d9cc5d",
+   "backend": "text_rows",
+   "url": "https://www.inthecityapartments.com/priscilla-street",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>\\d Bedrooms?[\\w /,&-]*?) \\(\\d+\\) Available(?: Now)? \\(\\d+\\) Available Soon.{0,40}? \\(img: Bed icon\\) (?P<beds>\\d)(?: \\+ Den)? \\(img: Bath icon\\) (?P<baths>[\\d.]+) \\(img: Ruler icon\\) (?P<sqft>[\\d,]+) SF.{0,30}? Starting at \\$(?P<price>[\\d,]+)/mo"
+     }
+    ],
+    "price_basis": "advertised_from",
+    "note": "starting rent per floor plan on the building page",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building page: one card per plan with a starting rent"
+  },
+  {
+   "objectID": "3109-4th-st-se",
+   "property_name": "3109 4th St SE",
+   "address": "3109 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ce0181f8",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "3109 4th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true,
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "2606-hennepin-ave-e",
+   "property_name": "2606 Hennepin Ave E",
+   "address": "2606 Hennepin Ave E, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_297588eb",
+   "backend": "appfolio_units",
+   "url": "https://housinghub.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "2606 Hennepin Ave E",
+     "2606 E Hennepin Ave"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "3111-4th-st-se",
+   "property_name": "3111 4th St SE",
+   "address": "3111 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_0fb0d546",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "3111 4th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "1327-7th-st-se",
+   "property_name": "1327 7th St SE",
+   "address": "1327 7th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_d127bd87",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1327 7th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "318-8th-ave-se",
+   "property_name": "318 8th Ave SE",
+   "address": "318 8th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_18bba020",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "318 8th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "327-university-ave-se",
+   "property_name": "327 University Ave SE",
+   "address": "327 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_02f147ee",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "327 University Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "401-4th-st-se",
+   "property_name": "401 4th St SE",
+   "address": "401 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_02aadc23",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "401 4th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "401-8th-ave-se",
+   "property_name": "401 8th Ave SE",
+   "address": "401 8th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_747ca8c1",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "401 8th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "514-5th-st-se",
+   "property_name": "514 5th St SE",
+   "address": "514 5th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_d7d89574",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "514 5th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "718-4th-st-se",
+   "property_name": "718 4th St SE",
+   "address": "718 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_2a91ed0b",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "718 4th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "1016-15th-ave-se",
+   "property_name": "1016 15th Ave SE",
+   "address": "1016 15th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_b6e1e304",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1016 15th Ave SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "1202-7th-st-se",
+   "property_name": "1202 7th St SE",
+   "address": "1202 7th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_6ee93ea0",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1202 7th St SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "616-12th-ave-se",
+   "property_name": "616 12th Ave SE",
+   "address": "616 12th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_7d4e7f48",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "616 12th Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "lume-apartments",
+   "property_name": "Lume Apartments",
+   "address": "408 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_00413f34",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "408 4th St SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "the-cluster-dinkytown",
+   "property_name": "The Cluster Dinkytown",
+   "address": "1011 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_49c6079f",
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1011 4th St SE",
+     "1015 4th St SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "8th-on-campus",
+   "property_name": "8th on Campus",
+   "address": "325 8th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_66698df0",
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "325 8th Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "11th-on-campus",
+   "property_name": "11th on Campus",
+   "address": "526 11th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_3cfe18f2",
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "526 11th Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "4th-on-campus",
+   "property_name": "4th on Campus",
+   "address": "3107 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_68c7c860",
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "3107 4th St SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "615-ontario-st-se",
+   "property_name": "615 Ontario St SE",
+   "address": "615 Ontario St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_8e6963fb",
+   "backend": "appfolio_units",
+   "url": "https://matcominc.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "615 Ontario Street SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "1108-8th-st-se",
+   "property_name": "1108 8th St SE",
+   "address": "1108 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_dd706c1b",
+   "backend": "appfolio_units",
+   "url": "https://matcominc.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1108 8th Street SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "1215-4th-st-se",
+   "property_name": "1215 4th St SE",
+   "address": "1215 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_d72c0f50",
+   "backend": "appfolio_units",
+   "url": "https://matcominc.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1215 4th Street SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "319-saint-anthony-ave",
+   "property_name": "319 Saint Anthony Ave",
+   "address": "319 Saint Anthony Ave, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_9b6c8433",
+   "backend": "appfolio_units",
+   "url": "https://matcominc.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "319 Saint Anthony Ave",
+     "319 St Anthony Ave"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "oliver-wendell-apartments",
+   "property_name": "Oliver & Wendell Apartments",
+   "address": "600 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_a7f40919",
+   "backend": "appfolio_units",
+   "url": "https://rivertoncommunityhousing.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "600 University Ave SE"
+    ],
+    "split_listings": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "the-endurance",
+   "property_name": "The Endurance",
+   "address": "725 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_f3f786d4",
+   "backend": "text_rows",
+   "url": "https://dinkytownrentals.com/pricing/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>725\\s8th\\sSt\\. SE #[\\w& #]+?)\\s+\\$(?P<price>[\\d,]+)/mo \\$[\\d,]+/mo (?P<beds>\\d+) (?P<baths>[\\d.]+) "
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager pricing table loaded; no unit of this building is listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Dinkytown Rentals pricing table, rows at this street address"
+  },
+  {
+   "objectID": "19-27th-ave-se",
+   "property_name": "19 27th Ave SE",
+   "address": "19 27th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_5094932a",
+   "backend": "text_rows",
+   "url": "https://uofmapts.com/apartments-available",
+   "params": {
+    "section": [
+     "19 - 27th Avenue SE",
+     "237 Cecil"
+    ],
+    "patterns": [
+     {
+      "pattern": "STUDIO Apartment\\s+Available (?P<concession>)[A-Z][a-z]+ \\d+, 20\\d\\d-+\\$(?P<price>[\\d,]+)",
+      "name": "Studio",
+      "beds": "0"
+     },
+     {
+      "pattern": "ONE BEDROOM Apartment\\s+Available [A-Z][a-z]+ \\d+, 20\\d\\d-+\\$(?P<price>[\\d,]+)",
+      "name": "One Bedroom",
+      "beds": "1",
+      "baths": "1"
+     },
+     {
+      "pattern": "TWO BEDROOM Apartment\\s+Available [A-Z][a-z]+ \\d+, 20\\d\\d-+\\$(?P<price>[\\d,]+)",
+      "name": "Two Bedroom",
+      "beds": "2"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "note": "first available date on the manager page",
+    "empty_label": "manager availability page loaded; no apartment of this building is available today"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "uofmapts.com availability page, section of this building"
+  },
+  {
+   "objectID": "237-cecil-st-se",
+   "property_name": "237 Cecil St SE",
+   "address": "237 Cecil St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_7ad4d0a8",
+   "backend": "text_rows",
+   "url": "https://uofmapts.com/apartments-available",
+   "params": {
+    "section": [
+     "237 Cecil Street SE",
+     "11 - 27th"
+    ],
+    "patterns": [
+     {
+      "pattern": "STUDIO Apartment\\s+Available (?P<concession>)[A-Z][a-z]+ \\d+, 20\\d\\d-+\\$(?P<price>[\\d,]+)",
+      "name": "Studio",
+      "beds": "0"
+     },
+     {
+      "pattern": "ONE BEDROOM Apartment\\s+Available [A-Z][a-z]+ \\d+, 20\\d\\d-+\\$(?P<price>[\\d,]+)",
+      "name": "One Bedroom",
+      "beds": "1",
+      "baths": "1"
+     },
+     {
+      "pattern": "TWO BEDROOM Apartment\\s+Available [A-Z][a-z]+ \\d+, 20\\d\\d-+\\$(?P<price>[\\d,]+)",
+      "name": "Two Bedroom",
+      "beds": "2"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "note": "first available date on the manager page",
+    "empty_label": "manager availability page loaded; no apartment of this building is available today"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "uofmapts.com availability page, section of this building"
+  },
+  {
+   "objectID": "11-27th-ave-se",
+   "property_name": "11 27th Ave SE",
+   "address": "11 27th Ave SE, Minneapolis, MN 55414,",
+   "building_type": "apartment",
+   "source_id": "src_3a70c4e2",
+   "backend": "text_rows",
+   "url": "https://uofmapts.com/apartments-available",
+   "params": {
+    "section": [
+     "11 - 27th Avenue SE",
+     "Revised"
+    ],
+    "patterns": [
+     {
+      "pattern": "STUDIO Apartment\\s+Available (?P<concession>)[A-Z][a-z]+ \\d+, 20\\d\\d-+\\$(?P<price>[\\d,]+)",
+      "name": "Studio",
+      "beds": "0"
+     },
+     {
+      "pattern": "ONE BEDROOM Apartment\\s+Available [A-Z][a-z]+ \\d+, 20\\d\\d-+\\$(?P<price>[\\d,]+)",
+      "name": "One Bedroom",
+      "beds": "1",
+      "baths": "1"
+     },
+     {
+      "pattern": "TWO BEDROOM Apartment\\s+Available [A-Z][a-z]+ \\d+, 20\\d\\d-+\\$(?P<price>[\\d,]+)",
+      "name": "Two Bedroom",
+      "beds": "2"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "note": "first available date on the manager page",
+    "empty_label": "manager availability page loaded; no apartment of this building is available today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "uofmapts.com availability page, section of this building"
+  },
+  {
+   "objectID": "1010-15th-ave-se",
+   "property_name": "1010 15th Ave SE",
+   "address": "1010 15th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_a146d682",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>1010 15th Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>1010 15th Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "840-18th-ave-se",
+   "property_name": "840 18th Ave SE",
+   "address": "840 18th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_bda1295c",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>840 18th Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>840 18th Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "1415-5th-st-se",
+   "property_name": "1415 5th St SE",
+   "address": "1415 5th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_f0ae74ea",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>1415 5th St SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>1415 5th St SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "1503-8th-st-se",
+   "property_name": "1503 8th St SE",
+   "address": "1503 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_365ef909",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>1503 8th St SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>1503 8th St SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "400-6th-ave-se",
+   "property_name": "400 6th Ave SE",
+   "address": "400 6th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_a0b2a6c0",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>400 6th Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>400 6th Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "401-8th-st-se",
+   "property_name": "401 8th St SE",
+   "address": "401 8th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_faf2affc",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>401 8th St SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>401 8th St SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "401-9th-st-se",
+   "property_name": "401 9th St SE",
+   "address": "401 9th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_1816cde6",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>401 (?:9th|Ninth) St(?:reet)? SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>401 (?:9th|Ninth) St(?:reet)? SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "405-6th-ave-se",
+   "property_name": "405 6th Ave SE",
+   "address": "405 6th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_2b32f9e1",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>405 6th Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>405 6th Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "425-university-ave-se",
+   "property_name": "425 University Ave SE",
+   "address": "425 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_e79da58e",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>425 University Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>425 University Ave SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "427-4th-st-se",
+   "property_name": "427 4th St SE",
+   "address": "427 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_f03d1839",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>427 4th St SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>427 4th St SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "525-university-ave-se",
+   "property_name": "525 University Ave SE",
+   "address": "525 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_4b46db0e",
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "params": {
+    "urls": [
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=0&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=1&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=2&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=3&optionstype=unit-listing&optionspage=default&filters=",
+     "https://livecloseminneapolis.com/wp-admin/admin-ajax.php?action=rent_manager_listings&currentpage=4&optionstype=unit-listing&optionspage=default&filters="
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>525 University Ave(?:nue)? SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type"
+     },
+     {
+      "pattern": "(?P<name>525 University Ave(?:nue)? SE #\\w+) \\(img: Unit Image\\) Available (?:Now|[\\d/]+) Bathrooms (?P<baths>[\\d.]+) Starting Rent \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: Square Footage (?P<sqft>\\d+))? Unit Type",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "manager availability feed loaded; no unit of this building is listed today",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  {
+   "objectID": "riverside-flats",
+   "property_name": "Riverside Flats",
+   "address": "940 Franklin Terrace, Minneapolis, MN 55406, USA",
+   "building_type": "apartment",
+   "source_id": "src_c4b3e9ff",
+   "backend": "text_rows",
+   "url": "https://krcapartments.com/property-detail/riverside-flats/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>940 Franklin Ter\\., # \\w+) Available Date:[\\d/ ]*Beds: (?P<beds>\\d+) Baths: (?P<baths>[\\d.]+) Sq\\.Ft\\.: (?P<sqft>[\\d,]+) Rent: \\$(?P<price>[\\d,]+)"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "property page loaded; no unit listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "KRCA property page, unit table"
+  },
+  {
+   "objectID": "alden-park-apartments",
+   "property_name": "Alden Park Apartments",
+   "address": "2044 Brewster St, St Paul, MN 55108, USA",
+   "building_type": "apartment",
+   "source_id": "src_859ae3fd",
+   "backend": "text_rows",
+   "url": "https://krcapartments.com/property-detail/alden-park/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>\\d+ [\\w .]+?, # ?\\w+) Available Date:[\\d/ ]*Beds: (?P<beds>\\d+) Baths: (?P<baths>[\\d.]+) Sq\\.Ft\\.: (?P<sqft>[\\d,]+) Rent: \\$(?P<price>[\\d,]+)"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "property page loaded; no unit listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "KRCA property page, unit table"
+  },
+  {
+   "objectID": "como-apartments",
+   "property_name": "Como Apartments",
+   "address": "2124 Como Ave, St Paul, MN 55108, USA",
+   "building_type": "apartment",
+   "source_id": "src_07a194b9",
+   "backend": "text_rows",
+   "url": "https://krcapartments.com/property-detail/?propID=543",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>\\d+ [\\w .]+?, # ?\\w+) Available Date:[\\d/ ]*Beds: (?P<beds>\\d+) Baths: (?P<baths>[\\d.]+) Sq\\.Ft\\.: (?P<sqft>[\\d,]+) Rent: \\$(?P<price>[\\d,]+)"
+     }
+    ],
+    "price_basis": "listed_unit",
+    "empty_label": "property page loaded; no unit listed today"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "KRCA property page, unit table"
+  },
+  {
+   "objectID": "como-student-community-cooperative",
+   "property_name": "Como Student Community Cooperative",
+   "address": "1024 27th Ave SE, Minneapolis, MN 55414",
+   "building_type": "co_op",
+   "source_id": "src_0968e162",
+   "backend": "text_rows",
+   "url": "https://cscc.umn.edu/prospective-residents/floor-plans/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?P<beds>\\d) Bedroom (?:Garden Level Flat|Ground Level Flat|Townhouse)) \\$(?P<price>[\\d,]+) per month \\| (?P<sqft>[\\d,]+) square feet"
+     }
+    ],
+    "note": "co-op floor plans page, rates effective July 1, 2026; all utilities included",
+    "basis_unit_match": "."
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Co-op floor plans page: rent per apartment style"
+  },
+  {
+   "objectID": "radius-at-15th",
+   "property_name": "Radius at 15th",
+   "address": "701 15th Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_6f9ce068",
+   "backend": "text_rows",
+   "url": "https://liveradiusat15th.com/apartments",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>[A-D]\\d) (?P<beds>\\d) Beds? (?P<baths>\\d) Baths? (?P<sqft>[\\d,]+) Sqft (?:(?!Learn More).)*?(?<!Preferred )Shared \\$(?P<price>[\\d,]+)",
+      "label": "{name} - Shared"
+     },
+     {
+      "pattern": "(?P<name>[A-D]\\d) (?P<beds>\\d) Beds? (?P<baths>\\d) Baths? (?P<sqft>[\\d,]+) Sqft (?:(?!Learn More).)*?(?<!Preferred )Preferred Shared \\$(?P<price>[\\d,]+)",
+      "label": "{name} - Preferred Shared"
+     },
+     {
+      "pattern": "(?P<name>[A-D]\\d) (?P<beds>\\d) Beds? (?P<baths>\\d) Baths? (?P<sqft>[\\d,]+) Sqft (?:(?!Learn More).)*?(?<!Preferred )Private \\$(?P<price>[\\d,]+)",
+      "label": "{name} - Private"
+     },
+     {
+      "pattern": "(?P<name>[A-D]\\d) (?P<beds>\\d) Beds? (?P<baths>\\d) Baths? (?P<sqft>[\\d,]+) Sqft (?:(?!Learn More).)*?(?<!Preferred )Private Balcony \\$(?P<price>[\\d,]+)",
+      "label": "{name} - Private Balcony"
+     },
+     {
+      "pattern": "(?P<name>[A-D]\\d) (?P<beds>\\d) Beds? (?P<baths>\\d) Baths? (?P<sqft>[\\d,]+) Sqft (?:(?!Learn More).)*?(?<!Preferred )Preferred Private \\$(?P<price>[\\d,]+)",
+      "label": "{name} - Preferred Private"
+     },
+     {
+      "pattern": "(?P<name>[A-D]\\d) (?P<beds>\\d) Beds? (?P<baths>\\d) Baths? (?P<sqft>[\\d,]+) Sqft (?:(?!Learn More).)*?(?<!Preferred )Deluxe Private \\$(?P<price>[\\d,]+)",
+      "label": "{name} - Deluxe Private"
+     },
+     {
+      "pattern": "(?P<name>[A-D]\\d) (?P<beds>\\d) Beds? (?P<baths>\\d) Baths? (?P<sqft>[\\d,]+) Sqft (?:(?!Learn More|\\$).)*?(?P<price>)Sold Out Learn More",
+      "label": "{name}",
+      "note": "sold out"
+     }
+    ],
+    "note": "per person, per month (leased by the bed)",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan cards, one line per room type"
+  },
+  {
+   "objectID": "1301-university",
+   "property_name": "1301 University",
+   "address": "1301 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_8bef4582",
+   "backend": "text_rows",
+   "url": "https://www.1301university.com/floor-plans.html",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>Floor Plan \\d+)(?:(?!Floor Plan)[^$|]){0,30}?(?:(?P<beds>\\d)-?\\s?B(?:edroom|drm)s?|Studio) \\| (?P<baths>[\\d.]+)-Baths? \\| (?P<sqft>[\\d,]+) sq ft[^$]{0,70}\\$(?P<price>[\\d,]+) ?/ ?month",
+      "beds": "0"
+     }
+    ],
+    "note": "furnished; heat, internet, TV and trash included"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan page"
+  },
+  {
+   "objectID": "solhaus-apartments-tower",
+   "property_name": "Solhaus Apartments & Tower",
+   "address": "2428 Delaware St SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_af9f6384",
+   "backend": "entrata_pp",
+   "url": "https://livesolhaus.prospectportal.com/minneapolis/solhaus-apartments/student/",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "entrata_pp: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "identity-dinkytown",
+   "property_name": "Identity Dinkytown",
+   "address": "405 15th Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_fe167cab",
+   "backend": "entrata_pp",
+   "url": "https://entrata.identitydinkytown.com/minneapolis/identity-dinkytown/student/",
+   "params": {
+    "drop_rows": "Affordable"
+   },
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "entrata_pp: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "uncommon-dinkytown",
+   "property_name": "UNCOMMON Dinkytown",
+   "address": "1212 4th St SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_f97f0c7c",
+   "backend": "entrata_fp_cards",
+   "url": "https://entrata.uncommondinkytown.com/minneapolis/uncommon-dinkytown/student/",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "entrata_fp_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "accolade-minneapolis",
+   "property_name": "Accolade Minneapolis",
+   "address": "2650 University Ave SE, Minneapolis, MN",
+   "building_type": "student_housing",
+   "source_id": "src_71ebf3d4",
+   "backend": "entrata_pp",
+   "url": "https://www.accolademinneapolis.com/minneapolis/accolade-minneapolis/student/",
+   "params": {
+    "drop_rows": "Affordable"
+   },
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "entrata_pp: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "the-arrow-apartments",
+   "property_name": "The Arrow Apartments",
+   "address": "117 27th Ave SE, Minneapolis, MN 55414, USA",
+   "building_type": "student_housing",
+   "source_id": "src_ff256606",
+   "backend": "entrata_pp",
+   "url": "https://www.arrowapartments.com/minneapolis/the-arrow/student/",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "entrata_pp: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "fieldhouse-dinkytown",
+   "property_name": "Fieldhouse Dinkytown",
+   "address": "805 15th Ave SE, Minneapolis, MN 55414",
+   "building_type": "student_housing",
+   "source_id": "src_deab4d00",
+   "backend": "headed_rescue",
+   "url": "https://www.fieldhousedinkytown.com/floor-plans/",
+   "params": {
+    "file": "data/minnesota/rescues/fieldhouse-dinkytown.json"
+   },
+   "extractor_type": "http",
+   "source_type": "first_party_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Chrome capture 2026-12-16 of the own site floor-plan feed; per person; rent before incentive; no IZ plans; not refreshable"
+  },
+  {
+   "objectID": "the-station-at-malcolm-yards",
+   "property_name": "The Station at Malcolm Yards",
+   "address": "485 Malcolm Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_bed9ee2b",
+   "backend": "rentcafe_cards",
+   "url": "https://www.malcolmstationapartments.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "expo",
+   "property_name": "Expo",
+   "address": "200 University Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ac121887",
+   "backend": "rentcafe_cards",
+   "url": "https://www.expompls.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "808-berry-place-apartments",
+   "property_name": "808 Berry Place Apartments",
+   "address": "808 Berry St, St Paul, MN 55114, USA",
+   "building_type": "apartment",
+   "source_id": "src_be7ee278",
+   "backend": "rentcafe_cards",
+   "url": "https://www.808berry.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "the-m-on-hennepin",
+   "property_name": "The M on Hennepin",
+   "address": "116 Hennepin Ave E, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_a8df58b5",
+   "backend": "text_rows",
+   "url": "https://www.themonhennepin.com/floorplans",
+   "params": {
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "(?P<name>[\\w'.-]+) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\.(?: \\(img: [^)]*\\))? (?:Starting at )?\\$(?P<price>[\\d,]+)",
+      "beds": "0"
+     },
+     {
+      "pattern": "(?P<name>[\\w'.-]+) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\.(?: \\(img: [^)]*\\))? (?:(?!Sq\\. Ft|\\$\\d,?\\d{3}).){0,500}?Call for details",
+      "beds": "0"
+     }
+    ],
+    "note": "starting rent of the plan"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own RentCafe plan cards (named plans, rent where shown)"
+  },
+  {
+   "objectID": "como-court",
+   "property_name": "Como Court",
+   "address": "1005 15th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_678b4bdb",
+   "backend": "rentcafe_cards",
+   "url": "https://www.comocourt.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "brewster-place",
+   "property_name": "Brewster Place",
+   "address": "1988 Brewster St, St Paul, MN 55108, USA",
+   "building_type": "apartment",
+   "source_id": "src_b3d578e4",
+   "backend": "rentcafe_cards",
+   "url": "https://www.brewsterplaceapartments.com/floorplans",
+   "params": {},
+   "extractor_type": "browser",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentcafe_cards: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "mill-main",
+   "property_name": "Mill & Main",
+   "address": "501 Main St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_ee95f57a",
+   "backend": "rentpress_json",
+   "url": "https://millandmain.com/our-floor-plans/",
+   "params": {},
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "rentpress_json: the community's own leasing page, read live 2026-12-15"
+  },
+  {
+   "objectID": "624-huron-apartments",
+   "property_name": "624 Huron Apartments",
+   "address": "624 Huron Blvd SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_9cf0a879",
+   "backend": "text_rows",
+   "url": "http://www.huronapartments.com/floorplans",
+   "params": {
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "(?P<name>[\\w'.-]+) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\.(?: \\(img: [^)]*\\))? (?:Starting at )?\\$(?P<price>[\\d,]+)",
+      "beds": "0"
+     },
+     {
+      "pattern": "(?P<name>[\\w'.-]+) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\.(?: \\(img: [^)]*\\))? (?:(?!Sq\\. Ft|\\$\\d,?\\d{3}).){0,500}?Call for details",
+      "beds": "0"
+     }
+    ],
+    "note": "starting rent of the plan"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own RentCafe plan cards (named plans, rent where shown)"
+  },
+  {
+   "objectID": "breton-apartments",
+   "property_name": "Breton Apartments",
+   "address": "725 7th St SE, Minneapolis, MN 55414, USA",
+   "building_type": "apartment",
+   "source_id": "src_c450a151",
+   "backend": "text_rows",
+   "url": "https://www.thebretonapts.com/floorplans",
+   "params": {
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "(?P<name>[\\w'.-]+) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\.(?: \\(img: [^)]*\\))? (?:Starting at )?\\$(?P<price>[\\d,]+)",
+      "beds": "0"
+     },
+     {
+      "pattern": "(?P<name>[\\w'.-]+) (?:(?P<beds>\\d) Beds?|Studio) (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\. Ft\\.(?: \\(img: [^)]*\\))? (?:(?!Sq\\. Ft|\\$\\d,?\\d{3}).){0,500}?Call for details",
+      "beds": "0"
+     }
+    ],
+    "note": "starting rent of the plan"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own RentCafe plan cards (named plans, rent where shown)"
+  },
+  {
+   "objectID": "local15-apartments",
+   "property_name": "Local15 Apartments",
+   "address": "1501 Como Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_3fa122e9",
+   "backend": "text_rows",
+   "url": "https://local15apts.com/floor-plans",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>[A-Z]\\w+) - (?:Studio|(?:One|Two|Three|\\d)[- ]Bed\\w*) - .{0,260}?Beds:(?P<beds>\\d) Baths:(?P<baths>[\\d.]+) Balconies:\\d Square Feet:(?P<sqft>[\\d,]+)"
+     }
+    ],
+    "drop_images": [
+     "transparent_placeholder"
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan list, no rents printed"
+  },
+  {
+   "objectID": "the-telemark-apartments",
+   "property_name": "The Telemark Apartments",
+   "address": "1100 18th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_b305b245",
+   "backend": "text_rows",
+   "url": "https://livetelemark.com/",
+   "params": {
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "Studios starting at \\$(?P<price>[\\d,]+)",
+      "name": "Studio",
+      "beds": "0"
+     },
+     {
+      "pattern": "One bedrooms starting at \\$(?P<price>[\\d,]+)",
+      "name": "One bedroom",
+      "beds": "1"
+     }
+    ],
+    "price_basis": "advertised_from",
+    "drop_images": [
+     "*"
+    ],
+    "no_page_images": true
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own home page states starting rents"
+  },
+  {
+   "objectID": "the-rail-apartments",
+   "property_name": "The Rail Apartments",
+   "address": "814 13th Ave SE, Minneapolis, MN 55414",
+   "building_type": "apartment",
+   "source_id": "src_68969710",
+   "backend": "text_rows",
+   "url": "https://www.therailapts.com/floor-plans/",
+   "params": {
+    "urls": [
+     "https://www.therailapts.com/floor-plans/Caboose",
+     "https://www.therailapts.com/floor-plans/Calliope",
+     "https://www.therailapts.com/floor-plans/Centennial",
+     "https://www.therailapts.com/floor-plans/Comet",
+     "https://www.therailapts.com/floor-plans/comet-type-a",
+     "https://www.therailapts.com/floor-plans/galloper/",
+     "https://www.therailapts.com/floor-plans/Gondola",
+     "https://www.therailapts.com/floor-plans/Hopper",
+     "https://www.therailapts.com/floor-plans/Observer",
+     "https://www.therailapts.com/floor-plans/Pendolino"
+    ],
+    "patterns": [
+     {
+      "pattern": "Search (?P<name>[A-Z][\\w ()]{2,20}?) Units?:? [^S]{0,80}Square Feet: (?P<sqft>[\\d,]+)\\W+Number of Bedrooms: (?P<beds>\\d) Number of Baths: (?P<baths>[\\d.]+)"
+     }
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan pages; they say call for pricing"
+  },
+  {
+   "objectID": "park24-apartments",
+   "property_name": "Park24 Apartments",
+   "address": "2301 Como Ave, St Paul, MN 55108, USA",
+   "building_type": "apartment",
+   "source_id": "src_4d4a6ed3",
+   "backend": "text_rows",
+   "url": "https://www.park-24.com/floorplans.html",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "ONE BEDROOMS? \\| (?:ONE|TWO) BATHS? \\| (?P<sqft>\\d+) SF Units? [\\d -]+ (?P<name>[A-Z]\\d?) Floor Plan",
+      "label": "Plan {name}",
+      "beds": "1",
+      "baths": "1"
+     },
+     {
+      "pattern": "TWO BEDROOMS? \\| (?:ONE|TWO) BATHS? \\| (?P<sqft>\\d+) SF Units? [\\d -]+ (?P<name>[A-Z]\\d?) Floor Plan",
+      "label": "Plan {name}",
+      "beds": "2",
+      "baths": "2"
+     }
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan list; every unit is marked leased, no rent shown"
+  },
+  {
+   "objectID": "the-freund-haus",
+   "property_name": "The Freund Haus",
+   "address": "1015 University Ave SE, Minneapolis, MN 55414",
+   "building_type": "apartment",
+   "source_id": "src_b00699fe",
+   "backend": "text_rows",
+   "url": "https://freundhaus.com/freund-haus/",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>Prague|Berlin|Madrid|Oslo|Milan|Athens) \\S (?P<beds>\\d)BR"
+     },
+     {
+      "pattern": "occupancy starting as low as \\$(?P<price>\\d+)/person",
+      "name": "Building from-price, per person (no rent per plan)",
+      "price_basis": "advertised_from",
+      "note": "per person; as low as, depending on occupancy; the page prints no rent per plan"
+     }
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan names and bedroom counts, no rent shown"
+  },
+  {
+   "objectID": "limelight-apartments",
+   "property_name": "limeLight Apartments",
+   "address": "811 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_f59a847b",
+   "backend": "plan_gallery",
+   "url": "https://www.limelightapts.com/floor-plans/",
+   "params": {
+    "img_regex": "^(?P<name>spring|sullivan|prince|mercer|wooster|mulberry|crosby)_off",
+    "facts_from": [
+     "plan_facts"
+    ],
+    "plan_facts": {
+     "Spring": {
+      "beds": 2,
+      "baths": 1,
+      "sqft": 706
+     },
+     "Sullivan": {
+      "beds": 3,
+      "baths": 2,
+      "sqft": 868
+     },
+     "Prince": {
+      "beds": 3,
+      "baths": 2,
+      "sqft": 947
+     },
+     "Mercer": {
+      "beds": 3,
+      "baths": 2,
+      "sqft": 947
+     },
+     "Wooster": {
+      "beds": 2,
+      "baths": 2,
+      "sqft": 707
+     },
+     "Mulberry": {
+      "beds": 2,
+      "baths": 1,
+      "sqft": 733
+     },
+     "Crosby": {
+      "beds": 2,
+      "baths": 2,
+      "sqft": 786
+     }
+    },
+    "name_map": {
+     "spring": "Spring",
+     "sullivan": "Sullivan",
+     "prince": "Prince",
+     "mercer": "Mercer",
+     "wooster": "Wooster",
+     "mulberry": "Mulberry",
+     "crosby": "Crosby"
+    }
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan images, no rent shown"
+  },
+  {
+   "objectID": "22-on-the-river",
+   "property_name": "22 on the River",
+   "address": "22 27th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_73a5c13e",
+   "backend": "text_rows",
+   "url": "https://www.22ontheriver.com/apartment-with-view-minneapolis/one-bedroom-apartments-minneapolis",
+   "params": {
+    "urls": [
+     "https://www.22ontheriver.com/apartment-with-view-minneapolis/one-bedroom-apartments-minneapolis",
+     "https://www.22ontheriver.com/apartment-with-view-minneapolis/two-bedroom-apartment-minneapolis",
+     "https://www.22ontheriver.com/apartment-with-view-minneapolis/two-bedroom-townhouse-minneapolis"
+    ],
+    "drop_rows": "a-1a$|a-11b$",
+    "patterns": [
+     {
+      "pattern": "Floor Plan (?P<name>a-\\d+\\w?(?: acc)?) Learn More",
+      "label": "Plan {name}",
+      "beds": "1"
+     },
+     {
+      "pattern": "Floor Plan (?P<name>(?:b|c|th|t)-?\\d+\\w?(?: acc)?) Learn More",
+      "label": "Plan {name}",
+      "beds": "2"
+     }
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan list, no rent shown"
+  },
+  {
+   "objectID": "five15-on-the-park",
+   "property_name": "Five15 on the Park",
+   "address": "515 15th Ave S, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_30fc4790",
+   "backend": "text_rows",
+   "url": "https://www.515onthepark.com/open-floor-plan-apartments-minneapolis",
+   "params": {
+    "urls": [
+     "https://www.515onthepark.com/open-floor-plan-apartments-minneapolis/studio-apartment-minneapolis-mn",
+     "https://www.515onthepark.com/open-floor-plan-apartments-minneapolis/one-bedroom-apartment-minneapolis",
+     "https://www.515onthepark.com/open-floor-plan-apartments-minneapolis/two-bedroom-apartments-minneapolis-mn",
+     "https://www.515onthepark.com/open-floor-plan-apartments-minneapolis/three-bedroom-apartment-minneapolis"
+    ],
+    "patterns": [
+     {
+      "pattern": "Studio(?: Bedroom)? Floor Plan (?P<name>[a-d]?\\d[\\w-]*|[a-d][\\w-]{0,6}) View Floor Plan",
+      "label": "Plan {name}",
+      "beds": "0"
+     },
+     {
+      "pattern": "One(?: Bedroom)? Floor Plan (?P<name>[a-d]?\\d[\\w-]*|[a-d][\\w-]{0,6}) View Floor Plan",
+      "label": "Plan {name}",
+      "beds": "1"
+     },
+     {
+      "pattern": "Two(?: Bedroom)? Floor Plan (?P<name>[a-d]?\\d[\\w-]*|[a-d][\\w-]{0,6}) View Floor Plan",
+      "label": "Plan {name}",
+      "beds": "2"
+     },
+     {
+      "pattern": "Three(?: Bedroom)? Floor Plan (?P<name>[a-d]?\\d[\\w-]*|[a-d][\\w-]{0,6}) View Floor Plan",
+      "label": "Plan {name}",
+      "beds": "3"
+     }
+    ]
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own plan list, no rent shown"
+  },
+  {
+   "objectID": "commonwealth-terrace-cooperative",
+   "property_name": "Commonwealth Terrace Cooperative",
+   "address": "1250 Fifield St, St Paul, MN 55108,",
+   "building_type": "co_op",
+   "source_id": "src_f8c41e1a",
+   "backend": "text_rows",
+   "url": "https://housing.umn.edu/commonwealth",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>(?P<beds>\\d) Bedroom - (?:Lower Level|Upper Level|Split Level|Phase IV)) Per month - \\$ ?(?P<price>[\\d,]+)"
+     }
+    ],
+    "note": "member rate per month for the apartment; utilities, internet included; student family co-op",
+    "basis_unit_match": "."
+   },
+   "extractor_type": "http",
+   "source_type": "university_page",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "University housing page for the co-op, same member rates as the co-op's own site"
+  },
+  {
+   "objectID": "600-10th-ave-apartments",
+   "property_name": "600 10th Ave Apartments",
+   "address": "600 10th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_2f59f0b9",
+   "backend": "text_rows",
+   "url": "https://www.flatsatuofm.com/sisterpropertiesdetailedview",
+   "params": {
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "600 10th Avenue, Minneapolis.{0,60}?Beds: 0 - to 2 Sq\\. Ft\\.: (?P<sqft>\\d+) - to \\d+ .{0,120}?\\$(?P<price>[\\d,]+) to - \\$(?P<price_hi>[\\d,]+)",
+      "name": "Studio to 2 bedroom (advertised range)"
+     }
+    ],
+    "price_basis": "advertised_range"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Manager's own community list (U of M Flats, Bader Management): one range for the building"
+  },
+  {
+   "objectID": "east-river-plaza-apartments",
+   "property_name": "East River Plaza Apartments",
+   "address": "301 Saint Anthony Ave, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_c32dee26",
+   "backend": "text_rows",
+   "url": "https://www.jrapts.com/searchlisting.aspx",
+   "params": {
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "East River Plaza 301 SE St Anthony Ave\\. Minneapolis , MN 55414 \\(612\\) 688-1976 \\$ (?P<price>[\\d,]+) - to \\$ (?P<price_hi>[\\d,]+)",
+      "name": "Studio to 2 bedroom (advertised range)"
+     }
+    ],
+    "price_basis": "advertised_range"
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Owner's own property list (Johnson Realty): one range for the building"
+  },
+  {
+   "objectID": "1115-4th-st-se",
+   "property_name": "1115 4th St SE",
+   "address": "1115 4th St SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_1222a259",
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "params": {
+    "address_match": [
+     "1115 4th St SE"
+    ],
+    "split_listings": true,
+    "pages": 5,
+    "skip_stale": true
+   },
+   "extractor_type": "http",
+   "source_type": "manager_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  {
+   "objectID": "minnesota-students-cooperative",
+   "property_name": "Minnesota Students' Cooperative",
+   "address": "1469 Cleveland Ave N, St Paul, MN 55108, USA",
+   "building_type": "co_op",
+   "source_id": "src_3ed412d3",
+   "backend": "text_rows",
+   "url": "https://sites.google.com/site/mnstudentscoop/",
+   "params": {
+    "section": [
+     "Officially Vacant",
+     "This is the earliest date"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<name>[MLKCE]\\d\\d?) \\(\\$(?P<price>\\d{3})\\)",
+      "label": "Private room {name}",
+      "beds": "1"
+     }
+    ],
+    "price_basis": "advertised"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Co-op home page lists every vacant private room with its monthly rent, utilities included (r/uofmn threads gave the same range)"
+  },
+  {
+   "objectID": "seven-corners-apartments",
+   "property_name": "Seven Corners Apartments",
+   "address": "1400 2nd St S, Minneapolis, MN 55454, USA",
+   "building_type": "apartment",
+   "source_id": "src_80f853f0",
+   "backend": "text_rows",
+   "url": "https://sevencorners.trellismn.org/floorplans",
+   "params": {
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "(?P<name>Studio|\\d Bedrooms?) \\d+ Available Bed: (?:(?P<beds>\\d) Beds?|Studio) \\| Bath: (?P<baths>[\\d.]+) Baths? \\| Sq\\. Ft\\.: (?P<sqft>[\\d,]+)(?:(?!Available).){0,90}?Rent: \\$(?P<price>[\\d,]+)\\.00(?: to -?\\$(?P<price_hi>[\\d,]+))?",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "advertised",
+    "note": "mixed building: market-rate units plus some income-restricted units; page does not say which rent is which"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own RentCafe plan page, rows read as text"
+  },
+  {
+   "objectID": "karinsplass-apartments",
+   "property_name": "Karinsplass Apartments",
+   "address": "2015 Riverside Ave, Minneapolis, MN 55454, USA",
+   "building_type": "apartment",
+   "source_id": "src_7cfb956b",
+   "backend": "text_rows",
+   "url": "https://karinsplass.trellismn.org/floorplans",
+   "params": {
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "(?P<name>\\d Bedroom) \\d+ Available (?P<beds>\\d) Beds? \\| (?P<baths>[\\d.]+) Baths? \\| (?P<sqft>[\\d,]+)(?:(?!Available).){0,170}?\\$(?P<price>\\d,\\d{3})\\.00(?: to -?\\$(?P<price_hi>[\\d,]+))?",
+      "beds": "0"
+     }
+    ],
+    "price_basis": "advertised",
+    "note": "mixed building: market-rate units plus some income-restricted units; page does not say which rent is which"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own RentCafe plan page, rows read as text"
+  },
+  {
+   "objectID": "green-corner-apartments",
+   "property_name": "Green Corner Apartments",
+   "address": "1005 12th Ave SE, Minneapolis, MN",
+   "building_type": "apartment",
+   "source_id": "src_56a2e3c8",
+   "backend": "text_rows",
+   "url": "https://greencornermpls.com/leasing",
+   "params": {
+    "patterns": [
+     {
+      "pattern": "(?P<name>Garden level units?|2nd and 3rd floor units?) : \\$(?P<price>[\\d,]+)/mo"
+     }
+    ],
+    "price_basis": "advertised",
+    "note": "Sept 1, 2026 leasing rents, heat, water and trash included; bedroom count not tied to the rent on the page (complex: 22 two-bedrooms, 2 studios)"
+   },
+   "extractor_type": "http",
+   "source_type": "official_site",
+   "locked": true,
+   "locked_from": "minnesota_live_verified_2026-12-15",
+   "note": "Building's own leasing page. It prints no street address: identity rests on 2 buildings / 24 apartments = the licences of 1005 + 1015 12th Ave SE and the licence e-mail greencorner@"
+  }
+ ]
+}

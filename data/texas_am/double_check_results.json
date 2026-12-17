@@ -1,0 +1,1536 @@
+[
+ {
+  "objectID": "a-m-courtyard-apartments",
+  "name": "A&M Courtyard Apartments",
+  "verdict": "blocked",
+  "url": "https://www.amcourtyard.com/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": "104 Pleasant St, Bryan, TX (per search summaries)",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "On-Line Real Estate Services, Inc., 3706 E 29th St, Bryan (per a Railroad Commission filing named in a search summary); (979) 485-9353",
+  "new_name": null,
+  "how_to_read": "amcourtyard.com answers scripts with Mod_Security 406 and the Chrome reader with 403 (bot check): not read. Search summaries say the site lists 1 bd 550 sq ft and 2 bd 800 sq ft with \"contact us for details\".",
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"A&M Courtyard Apartments\" Texas A&M University College Station Bryan",
+   "\"A&M Courtyard Apartments\" Bryan TX apartments",
+   "\"104 Pleasant St\" Bryan TX 77801 apartments for rent"
+  ],
+  "notes": "Own website exists (the roster has none); blocked by a bot check. Manager On-Line Real Estate Services, Inc. (bcsonlinerealestate.com, (979) 268-8620) read in Chrome: /rent.html, /mgmt.html, /availeff.php, /alleff.php load (no A&M Courtyard row); /all1.php to /all4.php (1 to 4 bedroom lists) gave a bot check (blocked). Its home page carries template placeholder listings (lorem ipsum): not used."
+ },
+ {
+  "objectID": "cripple-creek-condominiums",
+  "name": "Cripple Creek Condominiums",
+  "verdict": "priced_source",
+  "url": "https://brazoscentury21.appfolio.com/listings",
+  "source_type": "realtor",
+  "platform": "AppFolio (Brazos Century 21, local brokerage)",
+  "address_on_source": "904 University Oaks Blvd #73, College Station, TX 77840-3511",
+  "price_samples": [
+   "RENT $900, 1 bd / 1 ba, 677 sq ft, Available NOW, \"College Station - Cripple Creek Condos - 1 bedroom - 1 bath - pool on site\"",
+   "904 University Oaks Blvd Apt 124 (Texas Prime Real Estate, leasetexas.com): $925/mo, 1 bd / 1 ba",
+   "Apt 80 (Texas Prime): $825/mo, 1/1",
+   "#128 (TXC Realty, txcrealty.com): $1,050/mo, 2 bd / 2 ba, 908 sq ft"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "Brazos Century 21 property management; owners also list through other brokers",
+  "new_name": null,
+  "how_to_read": "brazoscentury21.appfolio.com/listings (19 cards, server-rendered); keep js-listing-address starting 904 University Oaks Blvd.",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "searches": [
+   "\"Cripple Creek Condominiums\" Texas A&M College Station",
+   "\"Cripple Creek\" condos College Station TX apartments rent University Oaks",
+   "\"904 University Oaks Blvd\" College Station TX 77840 for rent"
+  ],
+  "notes": "Address matches the roster building (unit 19 on the roster row).",
+  "price_is_current": true
+ },
+ {
+  "objectID": "aggie-manor-apartments",
+  "name": "Aggie Manor Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Possibly Vision Quest Property Management (406 B Wellborn, (979) 696-5487; named only on a listing site); permit filer Balcones Project LLC",
+  "new_name": null,
+  "how_to_read": "No first-party rent page found. Leads, not sources: a Facebook page (979) 633-4910; a TAMU housing-directory listing at $600 per bedroom (listing site).",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "searches": [
+   "\"Aggie Manor Apartments\" Texas A&M College Station",
+   "\"Aggie Manor\" apartments College Station TX \"Balcones\"",
+   "\"903 Balcones Dr\" College Station TX 77845 for rent",
+   "\"Aggie Manor\" apartments College Station TX Texas A&M",
+   "\"Balcones Project LLC\" Texas College Station",
+   "\"Aggie Manor\" townhomes Balcones Drive College Station Vision Quest Property Management",
+   "Vision Quest Property Management College Station TX rentals listings"
+  ],
+  "notes": "Owner step: the permit record names Balcones Project LLC (searched, nothing). Vision Quest's Buildium portal is a Colorado firm of the same name. Aggieland Leasing's for-lease list has no Balcones address. Sources seen are listing sites or social pages only."
+ },
+ {
+  "objectID": "charlestone-place-apartments",
+  "name": "Charlestone Place Apartments",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"Charlestone Place Apartments\" Texas A&M College Station",
+   "\"Charlestone Place\" apartments College Station TX \"Maple\"",
+   "\"103 Maple Ave\" College Station TX 77840 apartments",
+   "\"Charlestone Place\" College Station Texas leasing office phone owner management"
+  ],
+  "notes": "4 searches found nothing under this name or address. Step 4 not done: the Brazos CAD owner search sits behind reCAPTCHA (not attempted); local managers' pages (Beal, Rentals BCS, TXC Realty, Texas Prime, At Home, Hometown) show no 103 Maple Ave unit. | Night-4: no new source; owner step still blocked (Brazos CAD reCAPTCHA, left alone); The Atrium: presidiumgroup.com does not load in the renderer."
+ },
+ {
+  "objectID": "cayman-crossing-apartments",
+  "name": "Cayman Crossing Apartments",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"Cayman Crossing Apartments\" Bryan TX Texas A&M",
+   "\"Cayman Crossing\" apartments \"2903 Silver Spur\" Bryan Texas",
+   "Cayman Crossing Apartments Bryan Texas manager owner website Silver Spur Circle leasing"
+  ],
+  "notes": "No own website; phone (979) 823-2360, caymancrossing@hotmail.com on a Facebook page; a landlord named Gary on an old review. Step 4 not done (owner record: Brazos County search is behind reCAPTCHA). | Night-4: no new source; owner step still blocked (Brazos CAD reCAPTCHA, left alone); The Atrium: presidiumgroup.com does not load in the renderer."
+ },
+ {
+  "objectID": "the-atrium",
+  "name": "The Atrium",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"The Atrium\" OR \"Pearl Apartments\" \"505 Harvey Rd\" College Station Texas A&M",
+   "\"Pearl Apartments\" College Station TX Harvey Road student housing",
+   "Presidium Group \"The Atrium\" College Station Harvey Road apartments official site"
+  ],
+  "notes": "Same place as Pearl Apartments (505 Harvey Rd). pearlapt.com is dead; presidiumgroup.com is a JavaScript site that would not load in the reader; Original Management's own site lists only 31 Thirty. Manager unconfirmed, so step 4 not done. | Night-4: no new source; owner step still blocked (Brazos CAD reCAPTCHA, left alone); The Atrium: presidiumgroup.com does not load in the renderer."
+ },
+ {
+  "objectID": "galleria-village",
+  "name": "Galleria Village",
+  "verdict": "not_a_rental",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "JA Lewis Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Galleria Village\" \"1716 Briarcrest\" Bryan TX apartments Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.galleriavillage.com/; http://www.galleriavillage.com/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Search: every result is an office/coworking/retail building (Regus on floor 3, office suites); own site galleriavillage.com says \"Office and Retail Space Rental\" (JA Lewis Management). Not housing."
+ },
+ {
+  "objectID": "hidden-bridge-condominiums",
+  "name": "Hidden Bridge Condominiums",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "BHHS Caliber Realty",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Hidden Bridge Condominiums\" \"700 University Dr\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.hiddenbridgecoa.org/; https://www.hiddenbridgecoa.org/calendar/; https://hiddenbridgecoa.org; https://www.hiddenbridgecoa.org/calendar. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. hiddenbridgecoa.org is the condo owners association site; management by BHHS Caliber Realty (700 University Dr E Ste 108). No rents. Caliber publishes a Rent List PDF (agentimagehosting, Jan/Feb 2026 editions) with no current dated Hidden Bridge row found: lead only. Brazos CAD owner search not used (reCAPTCHA)."
+ },
+ {
+  "objectID": "lark-northgate",
+  "name": "Lark Northgate",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"Lark Northgate\" \"500 Wellborn\" College Station TX apartments Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://larknorthgate.com/ | flags: fetch:err:URLError. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Search answered (Scion Group manages; Aggie Housing/Brightplace $735-$1,355 are listing sites). larknorthgate.com does not load (DNS, plain HTTP and renderer), so step 4 not done; stays not_searched. | Night-4: site retried once in Claude in Chrome (not looped): no page loads (aggievillas.net shows a browser certificate error, not bypassed; larknorthgate.com loads nothing). Step 4 still not done."
+ },
+ {
+  "objectID": "the-commons",
+  "name": "The Commons",
+  "verdict": "layouts_only",
+  "url": "https://reslife.tamu.edu/commons-hall/",
+  "source_type": "university",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "University housing (Texas A&M Residence Life, Commons Hall). Page returned 404 to scripts and a bot check to Chrome; official rate page https://reslife.tamu.edu/rates/. Not a private rental.",
+  "university_housing": true
+ },
+ {
+  "objectID": "berkeley-house",
+  "name": "Berkeley House",
+  "verdict": "priced_source",
+  "url": "https://berkeley-house.com/rates-floorplans/",
+  "source_type": "own_site",
+  "platform": "Rates page, 2027-28 lease",
+  "address_on_source": null,
+  "price_samples": [
+   "3 Bedroom, 3 Bath Starting at $ 795",
+   "4 Bed 4 Bath $ 679 per installment (2027-28)",
+   "Community Price Slider $679 - $1,365"
+  ],
+  "per": "per person (installment per bedroom; the page says per installment)",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": "Own site / portal floor-plan page; keep this building's address and unit rows.",
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Read on the building's own website in Chrome 2026-12-16 (floor-plan or availability page from the portal, per-plan prices). Address on the page not compared with the roster by hand.",
+  "price_is_current": true
+ },
+ {
+  "objectID": "academic-village",
+  "name": "Academic Village",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Bell Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Academic Village\" \"3900 Old College\" College Station TX Bell Properties Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://bellpropertiesbcs.com/properties/3900-old-college-road-21-bryan-tx-77801 | flags: fetch:404,blocked:https://bellpropertiesbcs.com/properties/3900-old-college-ro. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Bell Properties (Maurey Bell): bellpropertiesbcs.com property page for 3900 Old College Rd now 404; Rental Properties page (rendered 2026-12-16, robots allows) lists no 3900 Old College unit. Search found Bell unit pages $725-$850 dated 2025-26 and a 650 sf $475 listing: leads, not on the live page. Sale record: sold (Clark Isenhour)."
+ },
+ {
+  "objectID": "lory-of-bryan",
+  "name": "Lory of Bryan",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Asset Living",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Lory of Bryan\" \"3150 Finfeather\" Bryan TX apartments Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.loryofbryan.com/?p=1&nocache=1; https://www.loryofbryan.com/floor-plans; https://loryofbryan.securecafenet.com/residentservices/presidio-the/userlogin; https://loryofbryan.securecafe.com/onlineleasing/presidio-the/guestlogin.aspx | portals seen: onlineleasing,securecafe. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. loryofbryan.com (Asset Living; renders: Now Leasing Summer 2027, contact us) floor-plans page shows plans without rents. Aggie Housing $1,060-$1,540 is a listing site (lead). Former name The Presidio (review)."
+ },
+ {
+  "objectID": "sterling-college-station",
+  "name": "Sterling College Station",
+  "verdict": "priced_source",
+  "url": "https://sterlingcollegestation.com/floorplans/",
+  "source_type": "own_site",
+  "platform": "",
+  "address_on_source": null,
+  "price_samples": [
+   "1 bed 1 bath 588 sq. ft. Starting at $1,209",
+   "1 bed 1 bath 604 sq. ft. Starting at $1,199",
+   "1 bed 1 bath 646 sq. ft. Starting at $1,249"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": "Own site / portal floor-plan page; keep this building's address and unit rows.",
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Read on the building's own website in Chrome 2026-12-16 (floor-plan or availability page from the portal, per-plan prices). Address on the page not compared with the roster by hand.",
+  "price_is_current": true
+ },
+ {
+  "objectID": "university-rents",
+  "name": "University Rents",
+  "verdict": "blocked",
+  "url": "https://universityrents.managebuilding.com/Resident/public/rentals",
+  "source_type": "manager",
+  "platform": "Buildium public rentals page of a property manager (a portfolio, not one building); addresses are on the cards",
+  "address_on_source": null,
+  "price_samples": [
+   "$1,265 available April 28 (1906 ...)",
+   "$900 available May 1 (Newly remodeled, single-story 2 bedroom)",
+   "$3,000 available September 18",
+   "$1,000 available November 4"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "YellowBrick Property Management (University Rents)",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"University Rents\" \"707 Texas Ave\" College Station TX property management Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://universityrents.com/; https://universityrents.managebuilding.com/Resident/public/rentals; https://universityrents.com/?page_id=40; https://universityrents.managebuilding.com/Resident/rental-application/new; https://universityrents.com/?page_id=318 | portals seen: buildium,managebuilding,realpage. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. universityrents.com answers 403 Forbidden to scripts and the renderer (YellowBrick Property Management, office listed at 750 William Fitch Pkwy). Nothing taken; added to off_limits_sites.json.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "falcon-point-condos",
+  "name": "Falcon Point Condos",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Falcon Point (on-site)",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Falcon Point Condos\" \"1915 Dartmouth\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.falconpointcondo.com/; https://www.falconpointcondo.com/Floor-Plans.aspx; https://www.realpage.com/solutions/front-office/; https://www.falconpointcondo.com/Residents.aspx; https://www.realpage.com/apartment-marketing/ | portals seen: onlineleasing,realpage. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. falconpointcondo.com (RealPage CMS) floor-plans page renders the filter with no plan rows or rents. Listing sites $1,004-$1,499 (lead). Phones differ."
+ },
+ {
+  "objectID": "university-place-condominiums",
+  "name": "University Place Condominiums",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Equity Real Estate / Legacy Team BCS (leads)",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"University Place Condominiums\" \"521 Southwest Pkwy\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.equitybcs.com/; https://www.equitybcs.com/rental_property/; https://www.equitybcs.com/rental_property/; https://www.equitybcs.com/residents/; http://www.equitybcs.com; https://www.equitybcs.com/rental_property. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. equitybcs.com (Equity Real Estate property management) home page read: no rents, footer 2024. Legacy Team BCS public rentals list (legacyteambcs.managebuilding.com, robots 404/none) has no 521 Southwest Pkwy unit today (Unit 102 $500 only in search snippet). Aggie Housing $545/bedroom is a listing site."
+ },
+ {
+  "objectID": "517-southwest-parkway",
+  "name": "517 Southwest Parkway",
+  "verdict": "blocked",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"517 Southwest Parkway\" College Station TX condo for rent Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://amymelesky.jlarealty.com/ | flags: fetch:robots,noncommercial_notice. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Site on file amymelesky.jlarealty.com answers a Cloudflare \"Just a moment\" bot check (403): stopped, nothing taken; added to off_limits_sites.json. Listing sites $990-$1,475 are leads."
+ },
+ {
+  "objectID": "the-element-at-university-park",
+  "name": "The Element at University Park",
+  "verdict": "priced_source",
+  "url": "https://www.theelementuniversitypark.com/apartments/tx/bryan/floor-plans",
+  "source_type": "own_site",
+  "platform": "RealPage/SightMap",
+  "address_on_source": null,
+  "price_samples": [
+   "A1 1 Bed 1 Bath 638 Sq.Ft From $1,019",
+   "A2 1 Bed 1 Bath 683 Sq.Ft From $1,044",
+   "B2 2 Beds 2 Baths 837 Sq.Ft From $987"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": "Own site / portal floor-plan page; keep this building's address and unit rows.",
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Read on the building's own website in Chrome 2026-12-16 (floor-plan or availability page from the portal, per-plan prices). Address on the page not compared with the roster by hand.",
+  "price_is_current": true
+ },
+ {
+  "objectID": "saddlewood-club",
+  "name": "Saddlewood Club",
+  "verdict": "layouts_only",
+  "url": "https://www.saddlewoodclubapts.com/floorplans.html",
+  "source_type": "own_site",
+  "platform": "Loft Living portal",
+  "address_on_source": null,
+  "price_samples": [
+   "1 Bedroom 1 Bathroom 806 sq ft Rent $899",
+   "2 Bedrooms 2 Bathrooms 1,077 sq ft Rent $999",
+   "3 Bedrooms 2 Bathrooms 1,213 sq ft Rent $1,149"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "LEAD ONLY, price_is_current false: the page is undated static text, a price repeated on every page of a shared site, or a manager list with past move-in months. Not a priced source until a live dated page is found.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "lakeridge-townhomes",
+  "name": "Lakeridge Townhomes",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Lakeridge Townhomes\" \"1198 Jones-Butler\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://kendrahudson.com/neighborhood/lakeridge-townhomes/; https://kendrahudson.com/retirement-communities/; https://kendrahudson.com/residential-homes/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Site on file is a realtor neighborhood page (kendrahudson.com) with sale listings only ($185k-$337k): no rents. Rent listings seen only on listing sites ($1,800-$3,000, dated 2025-26): leads."
+ },
+ {
+  "objectID": "april-court-townhomes",
+  "name": "April Court Townhomes",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"April Court Townhomes\" \"Carter Creek\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.collegestationhomesource.com/search/condo_search/; https://www.collegestationhomesource.com/student-renting-vs-owning-aggieland/; https://collegestationhomesource.com/search/condo_search/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Site on file collegestationhomesource.com is a realtor search form (sales); no rent page. Listings are in Bryan, not College Station. Listing-site rents $875-$1,250 undated: leads."
+ },
+ {
+  "objectID": "fox-meadows-apartments",
+  "name": "Fox Meadows Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html",
+  "source_type": "own_site",
+  "platform": "Fox Meadows and Midtown Townhomes share one site",
+  "address_on_source": null,
+  "price_samples": [
+   "Fox Meadows 4 bed / 2 bath apartment, 1,250 sq ft Rent From $485 a bedroom"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "LEAD ONLY, price_is_current false: the page is undated static text, a price repeated on every page of a shared site, or a manager list with past move-in months. Not a priced source until a live dated page is found.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "white-creek-apartments",
+  "name": "White Creek Apartments",
+  "verdict": "layouts_only",
+  "url": "https://reslife.tamu.edu/white-creek-apartments/",
+  "source_type": "university",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "University housing (Texas A&M Residence Life). Official rate page: https://reslife.tamu.edu/rates/ (rate rows for halls were read; a White Creek row was not matched). Not a private rental.",
+  "university_housing": true
+ },
+ {
+  "objectID": "river-oaks-townhomes",
+  "name": "River Oaks Townhomes",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "BHHS Caliber Realty (HOA management)",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"River Oaks Townhomes\" \"305 Holleman\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.riveroakshoaofcollegestation.com/; https://www.riveroakshoaofcollegestation.com/sales-lease/; https://www.riveroakshoaofcollegestation.com/newsletter/; https://www.riveroakshoaofcollegestation.com/calendar/; https://www.riveroakshoaofcollegestation.com/resident-tenant/; https://www.riveroakshoaofcollegestation.com/sales-lease. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. riveroakshoaofcollegestation.com is the HOA site (management BHHS Caliber Realty); no rents. Rent listings $750-$2,600 on listing/brokerage sites, mostly 2025-26: leads."
+ },
+ {
+  "objectID": "treehouse-apartments-and-condominiums",
+  "name": "Treehouse Apartments and Condominiums",
+  "verdict": "not_a_rental",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Treehouse Apartments and Condominiums\" \"200 Marion Pugh\" College Station TX Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://treehouseapartmentscstx.com/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. treehouseapartmentscstx.com states \"Our Property is permanently closed for business\" (read 2026-12-16); search says slated for demolition. Listing sites still show $550-$745: stale."
+ },
+ {
+  "objectID": "college-main-apartments",
+  "name": "College Main Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.liveatcollegemaincollegestation.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": "RealPage CMS WordPress site (property.onesite.realpage.com welcomehome)",
+  "address_on_source": null,
+  "price_samples": [
+   "Floor-plan pages list beds, baths and sq ft only; no rent shown"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Family of liveat...collegestation.com sites. Read: home, /floor-plans/, plan pages; the only portal link is the RealPage resident welcomehome login. No public rent on the site.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "sonoma-apartments",
+  "name": "Sonoma Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Sonoma Apartments\" \"1903 Dartmouth\" College Station TX Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.sonomaapartmenthomes.com/; https://www.sonomaapartmenthomes.com/floor-plans/; https://www.sonomaapartmenthomes.com/amenities/; https://www.sonomaapartmenthomes.com/feed/; https://www.sonomaapartmenthomes.com/gallery/; http://sonomaapartmenthomes.com/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. sonomaapartmenthomes.com (own site) read: floor plans without rents; a quoted Google review mentions \"apx $800/month\" (not a rent source). No manager named in results. Listing-site $915+ leads."
+ },
+ {
+  "objectID": "huntington-apartments",
+  "name": "Huntington Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "DTI Investments, Inc.",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Huntington Apartments\" \"1907 Dartmouth\" College Station TX DTI Properties Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): http://www.dtiproperties.com/; http://www.dtiproperties.com/lease.html. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. DTI Investments (dtiproperties.com) and liveathuntingtoncollegestation.com floor-plans page read: no rents shown. Listing-site $739-$1,160 are leads."
+ },
+ {
+  "objectID": "double-tree-condos",
+  "name": "Double Tree Condos",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Double Tree Condos\" \"1901 Holleman\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.milesofgracerealty.com/condos-for-sale-in-brazos-county-tx; https://www.milesofgracerealty.com/\\/\\/storage.googleapis.com\\/idx-acnt-gs.ihous; https://milesofgracerealty.com/condos-for-sale-in-brazos-county-tx | flags: blocked:https://www.milesofgracerealty.com/\\/\\/storage.googleapis.co. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Site on file milesofgracerealty.com lists units for sale only. BHHS Caliber Rent List PDFs (Jan 2026: unit 212 $750; Feb 2026 edition) are dated but 10-11 months old and not a live page: lead only. Listing sites $575-$1,350 leads."
+ },
+ {
+  "objectID": "midtown-townhomes",
+  "name": "Midtown Townhomes",
+  "verdict": "layouts_only",
+  "url": "https://www.midtown-foxmeadows.com/campus/midtown-townhomes/index.html",
+  "source_type": "own_site",
+  "platform": "Shared site with Fox Meadows",
+  "address_on_source": null,
+  "price_samples": [
+   "Midtown Townhomes 4 bed / 3 bath 1,700 sq ft From $485 a bedroom"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "LEAD ONLY, price_is_current false: the page is undated static text, a price repeated on every page of a shared site, or a manager list with past move-in months. Not a priced source until a live dated page is found.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "cherry-hill-apartments",
+  "name": "Cherry Hill Apartments",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"Cherry Hill Apartments\" \"317 Cherry St\" College Station TX Aggie Villas Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): http://aggievillas.net/?p=95; http://aggievillas.net/property/?p=20. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Search answered: JQF Management (aggievillas.net, 979-255-5648) manages Cherry Hill and Aggie Villas. aggievillas.net does not load (renderer navigation timeout, plain HTTP earlier), so step 4 not done; stays not_searched. | Night-4: site retried once in Claude in Chrome (not looped): no page loads (aggievillas.net shows a browser certificate error, not bypassed; larknorthgate.com loads nothing). Step 4 still not done."
+ },
+ {
+  "objectID": "soho-lofts-and-apartment-homes",
+  "name": "SOHO lofts and Apartment Homes",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Oak Forest Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"SOHO lofts\" \"4004 Old College\" Bryan TX Oak Forest Management apartments Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://oakforestmanagement.com/; http://www.oakforestmanagement.com/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Oak Forest Management (oakforestmanagement.com): home page \"0 Available Now\"; its 4004 Old College Rd studios/lofts show Leased. Search showed Oak Forest listings $850/$925 (one leased): not current."
+ },
+ {
+  "objectID": "parkway-circle-apartments",
+  "name": "Parkway Circle Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.liveatparkwaycirclecollegestation.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": "RealPage CMS WordPress site (property.onesite.realpage.com welcomehome)",
+  "address_on_source": null,
+  "price_samples": [
+   "Floor-plan pages list beds, baths and sq ft only; no rent shown"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Family of liveat...collegestation.com sites. Read: home, /floor-plans/, plan pages; the only portal link is the RealPage resident welcomehome login. No public rent on the site.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "cedar-creek-apartments",
+  "name": "Cedar Creek Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Cedar Creek Apartments (own site)",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Cedar Creek Apartments\" \"1000 University Dr\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): http://cedarbcs.com/; http://cedarbcs.com/floorplans/; http://cedarbcs.com/floorplans/brook-3d-floorplan-and-virtual-tour/; http://cedarbcs.com/floorplans/riverside-3d-floorplan-and-virtual-tour/; http://cedarbcs.com/floorplans/woodland-floorplan-and-virtual-tour/; http://www.cedarbcs.com/ | portals seen: appfolio,managebuilding. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. cedarbcs.com read: \"NOW LEASING $500 Move-In Special\", floor-plan links without rents, footer 2020 (undated): not current. Listing sites $973-$1,650 leads."
+ },
+ {
+  "objectID": "oak-ridge-condos",
+  "name": "Oak Ridge Condos",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Oak Ridge Condos\" College Station TX condo for rent Texas A&M Holleman"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.collegestationhomesource.com/search/condo_search/; https://www.collegestationhomesource.com/student-renting-vs-owning-aggieland/; https://collegestationhomesource.com/search/condo_search/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Search found no complex of this name; site on file collegestationhomesource.com is a realtor search form. No address on file."
+ },
+ {
+  "objectID": "university-park-apartments",
+  "name": "University Park Apartments",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"University Park Apartments\" \"1109 Southwest Pkwy\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): http://universityparkbcs.com | flags: fetch:err:URLError. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Search answered (address 1109 vs 1101 Southwest Pkwy; listing sites stale). Site universityparkbcs.com does not load (DNS/timeout), so step 4 not done; stays not_searched. | Night-4: no new source found; site still does not load (plain HTTP and renderer). Step 4 not done."
+ },
+ {
+  "objectID": "walden-pond-apartments",
+  "name": "Walden Pond Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.liveatwaldenpondcollegestation.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": "RealPage CMS WordPress site (property.onesite.realpage.com welcomehome)",
+  "address_on_source": null,
+  "price_samples": [
+   "Floor-plan pages list beds, baths and sq ft only; no rent shown"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Family of liveat...collegestation.com sites. Read: home, /floor-plans/, plan pages; the only portal link is the RealPage resident welcomehome login. No public rent on the site.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "eastmark-apartments",
+  "name": "Eastmark Apartments",
+  "verdict": "priced_source",
+  "url": "https://entrata.eastmarkaptsbcs.com/college-station/eastmark-apartments/conventional/",
+  "source_type": "own_site",
+  "platform": "Entrata",
+  "address_on_source": null,
+  "price_samples": [
+   "A1 1 Bed / 1 Bath 533 sq. ft $850 /month 13mo lease",
+   "A1/L 1 Bed / 1 Bath 644 sq. ft $895 /month 13mo lease"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": "Own site / portal floor-plan page; keep this building's address and unit rows.",
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Read on the building's own website in Chrome 2026-12-16 (floor-plan or availability page from the portal, per-plan prices). Address on the page not compared with the roster by hand.",
+  "price_is_current": true
+ },
+ {
+  "objectID": "aggie-villas",
+  "name": "Aggie Villas",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "JQF Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"Aggie Villas\" \"4504 College Main\" Bryan TX JQF Management apartments Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): http://aggievillas.net/?cat=3; http://aggievillas.net/?p=69; http://aggievillas.net/?p=76; http://aggievillas.net/?p=89; http://aggievillas.net/?p=108. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Search answered: JQF Management (aggievillas.net) lists 4 plans (A1 760 sf, B1 1168, B2 800, C1 1460) but the site does not load now (renderer timeout), so step 4 not done; stays not_searched. Listing sites show no availability. | Night-4: site retried once in Claude in Chrome (not looped): no page loads (aggievillas.net shows a browser certificate error, not bypassed; larknorthgate.com loads nothing). Step 4 still not done."
+ },
+ {
+  "objectID": "north-ramparts",
+  "name": "North Ramparts",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "On-Line Real Estate Services, Inc.",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"North Ramparts\" \"400 Nagle\" College Station TX apartments Northgate Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.bcsonlinerealestate.com/; https://www.bcsonlinerealestate.com/rent.html. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. bcsonlinerealestate.com (On-Line Real Estate Services, property management) home page: its \"For Rent\" cards carry template placeholder text (\"Lorem ipsum\", \"$2,200/month\" for another property), no North Ramparts row. Northgate site northgatebcs.com on file now serves an unrelated gambling page (hijacked domain): nothing taken. Listing sites $525-$1,750 leads."
+ },
+ {
+  "objectID": "waterwood-townhomes",
+  "name": "Waterwood Townhomes",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Waterwood Townhomes\" \"1001 Krenek Tap\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.waterwoodtownhomes.com/; https://www.waterwoodtownhomes.com/wp-content/uploads/2026/05/HOA-UnitOwner-Resp; https://account.appfolio.com/realms/foliospace/protocol/openid-connect/auth?acti; https://www.waterwoodtownhomes.com/portal | portals seen: appfolio. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. waterwoodtownhomes.com is the HOA site (welcome, board, governing docs): no rents. Rent listings on listing/brokerage sites $1,900-$2,200 (2025-26): leads."
+ },
+ {
+  "objectID": "the-landmark-on-longmire",
+  "name": "The Landmark on Longmire",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "searches": [
+   "\"The Landmark on Longmire\" \"2306 Longmire\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://landmarkonlongmirecms.loftliving.com/ | flags: fetch:302. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Search answered. Site on file landmarkonlongmirecms.loftliving.com renders only an accessibility banner (374 characters), no pages: step 4 not done; stays not_searched. Listing sites $865-$1,100 leads. | Night-4: no new source found; site still does not load (plain HTTP and renderer). Step 4 not done."
+ },
+ {
+  "objectID": "scandia-apartments",
+  "name": "Scandia Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.liveatscandiacollegestation.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": "RealPage CMS WordPress site (property.onesite.realpage.com welcomehome)",
+  "address_on_source": null,
+  "price_samples": [
+   "Floor-plan pages list beds, baths and sq ft only; no rent shown"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Family of liveat...collegestation.com sites. Read: home, /floor-plans/, plan pages; the only portal link is the RealPage resident welcomehome login. No public rent on the site.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "country-place-apartment-homes",
+  "name": "Country Place Apartment Homes",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Original Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Country Place Apartment Homes\" \"3902 College Main\" Bryan TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.prettypinkblushboutique.com/products/cream-wavy-top; https://www.prettypinkblushboutique.com/cream-wavy-top; https://www.prettypinkblushboutique.com/products/cream-wavy-top/genre-corporate; https://www.prettypinkblushboutique.com/products/cream-wavy-topcurated-collectio; http://countryplaceapts.net/; https://www.prettypinkblushboutique.com/stores/celebrate-women | flags: blocked:https://www.prettypinkblushboutique.com/stores/celebrate-wom. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Site on file countryplaceapts.net now serves an unrelated gambling page (hijacked domain): nothing taken. Manager Original Management: originalmanagement.net/country-place (robots allows) shows \"Rent: $589-$1,699\" for studio-2 bed (212 units), undated and without plan rows: lead, price_is_current false."
+ },
+ {
+  "objectID": "arbor-square-apartments",
+  "name": "Arbor Square Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.liveatarborsquarecollegestation.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": "RealPage CMS WordPress site (property.onesite.realpage.com welcomehome)",
+  "address_on_source": null,
+  "price_samples": [
+   "Floor-plan pages list beds, baths and sq ft only; no rent shown"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Family of liveat...collegestation.com sites. Read: home, /floor-plans/, plan pages; the only portal link is the RealPage resident welcomehome login. No public rent on the site.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "northgate-villas",
+  "name": "Northgate Villas",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Maroon & White Property Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Northgate Villas\" \"4305 College Main\" Bryan TX Maroon Realty Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://rentmaroon.com/; https://rentmaroon.com/tenant-info/; https://rentmaroon.com/current-tenants/; https://rentmaroon.com/future-tenants/; https://rentmaroon.com/maintenance-request/; http://rentmaroon.com/ | portals seen: twa.rentmanager. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. rentmaroon.com (Maroon & White Property Management, copyright 2026) home read: no Northgate Villas row or rent. Listing sites $599-$700 dated to 2025: leads."
+ },
+ {
+  "objectID": "woodbrook-condos",
+  "name": "Woodbrook Condos",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Woodbrook Condos\" \"1904 Dartmouth\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.treehousere.com/results-gallery/?userID=all; https://www.treehousere.com/guides/; https://treehousere.com/results-gallery/?userID=all | flags: noncommercial_notice,noncommercial_notice,noncommercial_notice. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Site on file treehousere.com is Treehouse Real Estate (local brokerage) results gallery: no Woodbrook rent row today. Brokerage/listing rents $995-$1,500 (Aug 2026 pre-lease, aged): leads."
+ },
+ {
+  "objectID": "the-gables-apartments",
+  "name": "The Gables Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.liveatgablescollegestation.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": "RealPage CMS WordPress site (property.onesite.realpage.com welcomehome)",
+  "address_on_source": null,
+  "price_samples": [
+   "Floor-plan pages list beds, baths and sq ft only; no rent shown"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Family of liveat...collegestation.com sites. Read: home, /floor-plans/, plan pages; the only portal link is the RealPage resident welcomehome login. No public rent on the site.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "village-on-the-creek-condos",
+  "name": "Village On The Creek Condos",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Village on the Creek\" condos College Station TX Texas A&M rent Treehouse Real Estate"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.collegestationhomesource.com/search/condo_search/; https://www.collegestationhomesource.com/student-renting-vs-owning-aggieland/; https://collegestationhomesource.com/search/condo_search/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Site on file collegestationhomesource.com is a realtor search form (sales). Complex is on Old College Rd in Bryan; listing sites $850/bedroom (200 days old), $950: leads."
+ },
+ {
+  "objectID": "copper-creek-condos",
+  "name": "Copper Creek Condos",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Copper Creek Condos\" \"301 Southwest Pkwy\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://longitudebcs.com/search/listing/301-southwest-pkwy-unit-328-college-stat; https://longitudebcs.com/pricing-your-home/; https://longitudebcs.com/areas/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. longitudebcs.com listing page for unit 328 (local brokerage) opened: no dated rent shown in the page text (price filled in by script); other units $1,300-$2,200 on listing sites (leads). Unit 303 leased through July 2027."
+ },
+ {
+  "objectID": "agtech-gardens",
+  "name": "AgTech Gardens",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "AgTech Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"AgTech Gardens\" \"4110 College Main\" Bryan TX apartments Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://agtechgardens.managebuilding.com/Resident/public/home; https://agtechgardens.managebuilding.com/Resident/portal; https://agtechgardens.managebuilding.com/Resident/public/contact; https://agtechgardens.managebuilding.com/Resident/rental-application/new; https://agtechgardens.managebuilding.com/Resident/portal/login; https://agtechgardens.managebuilding.com/Resident/apps/portal | portals seen: buildium,managebuilding,realpage. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. agtechgardens.managebuilding.com (Buildium portal, AgTech Management) home and public rentals read: no rentals listed, no rents. Listing sites $650-$775 leads."
+ },
+ {
+  "objectID": "woodstock-condos",
+  "name": "Woodstock Condos",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Woodstock Condos\" \"1902 Dartmouth\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://bhhscaliber.com/; https://bhhscaliber.com/our-community/; https://bhhscaliber.com/our-community/blinn-college-bryan-campus/; https://bhhscaliber.com/our-community/brazos-county/; https://bhhscaliber.com/our-community/brazos-valley/; http://bhhscaliber.com/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Site on file bhhscaliber.com (BHHS Caliber, local brokerage) home page is a sales search; no rent page opened for 1902 Dartmouth. Brokerage/listing rents $850-$1,300 (some dated 2026) are leads; not taken (personal-use notice not read)."
+ },
+ {
+  "objectID": "979-north",
+  "name": "979 North",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"979 North\" \"507 Boyett\" College Station TX AgsHacks apartments Texas A&M Northgate"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.agshacks.com/; https://www.agshacks.com/available-rentals/; https://www.agshacks.com/property/4400-a-aspen-available-june-1-2027/; https://www.agshacks.com/property/4402-a-aspen/; https://aggieshacks.managebuilding.com/Resident/portal; http://www.agshacks.com/ | portals seen: buildium,managebuilding. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. agshacks.com (AgShacks, local rent houses) search page opened: filter form only, no 507 Boyett row. Brokerage listing 507 Boyett #B2 $1,350 is 326 days old: lead."
+ },
+ {
+  "objectID": "villa-west",
+  "name": "Villa West",
+  "verdict": "layouts_only",
+  "url": "https://www.liveatvillawestbryan.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": "RealPage CMS WordPress site (property.onesite.realpage.com welcomehome)",
+  "address_on_source": null,
+  "price_samples": [
+   "Floor-plan pages list beds, baths and sq ft only; no rent shown"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Family of liveat...collegestation.com sites. Read: home, /floor-plans/, plan pages; the only portal link is the RealPage resident welcomehome login. No public rent on the site.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "park-place-apartments",
+  "name": "Park Place Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Park Place Apartments\" \"1505 Park Pl\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.parkplacecollegestation.com/; https://www.parkplacecollegestation.com; https://www.parkplacecollegestation.com/apartments | portals seen: wixsite. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. parkplacecollegestation.com home and apartments pages read: no rents or plans with prices. Listing sites $650-$1,575 conflicting: leads."
+ },
+ {
+  "objectID": "northgate-lofts",
+  "name": "Northgate Lofts",
+  "verdict": "layouts_only",
+  "url": "https://www.bcsonlinerealestate.com/alleff.php",
+  "source_type": "manager",
+  "platform": "On-Line Real Estate Services, Inc. site",
+  "address_on_source": "Northgate Lofts, Bryan, TX (no street number)",
+  "price_samples": [
+   "Northgate Lofts Bryan, TX $750 /Month $500 Deposit Efficiency Beds 1 Baths 395 Sq Ft"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "On-Line Real Estate Services, Inc., (979) 268-8620",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "LEAD ONLY, price_is_current false: undated manager list that says units may be available; no street address; the roster website for this building is brickandparcel.com, which showed no rent.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "31thirty-apartments",
+  "name": "31Thirty Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.originalmanagement.net/31-thirty-apartments",
+  "source_type": "manager",
+  "platform": "Original Management AppFolio vacancies",
+  "address_on_source": null,
+  "price_samples": [
+   "Rent: $855 - $2200 (880 - 1290 sq. ft, starting rent price)",
+   "3902 College Main #1507 $950 / MONTH 1 bed 1 bath 652 (vacancies page)"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "Original Management",
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "LEAD ONLY, price_is_current false: the page is undated static text, a price repeated on every page of a shared site, or a manager list with past move-in months. Not a priced source until a live dated page is found.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "university-trails",
+  "name": "University Trails",
+  "verdict": "priced_source",
+  "url": "https://universitytrailsapts.prospectportal.com/college-station/university-trails/student/",
+  "source_type": "own_site",
+  "platform": "Entrata portal (prospectportal)",
+  "address_on_source": null,
+  "price_samples": [
+   "Private, Total Monthly Installment $1,212, Annual lease (08/20/2027 - 07/21/2028)",
+   "Total Monthly Installment $787 / $757 / $727 / $702, same annual term"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Read in Chrome 2026-12-16; the portal root is only an authentication page, the plans are at /college-station/university-trails/student/. Per private bedroom (installment).",
+  "price_is_current": true
+ },
+ {
+  "objectID": "redstone-apartments",
+  "name": "Redstone Apartments",
+  "verdict": "layouts_only",
+  "url": "https://www.liveatredstonecollegestation.com/floor-plans/",
+  "source_type": "own_site",
+  "platform": "RealPage CMS WordPress site (property.onesite.realpage.com welcomehome)",
+  "address_on_source": null,
+  "price_samples": [
+   "Floor-plan pages list beds, baths and sq ft only; no rent shown"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [],
+  "searches": [],
+  "notes": "Family of liveat...collegestation.com sites. Read: home, /floor-plans/, plan pages; the only portal link is the RealPage resident welcomehome login. No public rent on the site.",
+  "price_is_current": false
+ },
+ {
+  "objectID": "normandy-square",
+  "name": "Normandy Square",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Normandy Square\" \"509 Nagle\" College Station TX apartments Northgate Texas A&M"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://99rupeestore.com/; http://www.northgatebcs.com/normandy-square.html. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. Site on file northgatebcs.com now serves an unrelated gambling page (hijacked domain): nothing taken. A 2024 local blog says the apartments were boarded up. Listing sites $729-$779 stale."
+ },
+ {
+  "objectID": "fox-run-condominiums",
+  "name": "Fox Run Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Fox Run Condominiums\" \"801 Luther\" College Station TX Texas A&M rent"
+  ],
+  "notes": "Links read (plain HTTP and Chrome, 2026-12-16): https://www.foxruncondos.net/. No building-specific, dated rent found on them. Stays not_searched until its one WebSearch is done. | One answered search; step 4 = site/manager pages read 2026-12-16. foxruncondos.net is the condo association site (Association Info, board): no rents or manager page. Brokerage/listing rents $1,300-$2,025 (aged): leads."
+ },
+ {
+  "objectID": "caprock-crossing",
+  "name": "Caprock Crossing",
+  "verdict": "priced_source",
+  "url": "https://www.caprockcrossingapts.com/apartments/tx/college-station/floor-plans",
+  "source_type": "own_site",
+  "platform": "RealPage/SightMap",
+  "address_on_source": null,
+  "price_samples": [
+   "A1 1 Bed 1 Bath 713 Sq.Ft From $1,449",
+   "A2 1 Bed 1 Bath 773 Sq.Ft From $1,453",
+   "A3 1 Bed 1 Bath 901 Sq.Ft From $1,504"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": "Own site / portal floor-plan page; keep this building's address and unit rows.",
+  "steps_done": [
+   4
+  ],
+  "searches": [],
+  "notes": "Read on the building's own website in Chrome 2026-12-16 (floor-plan or availability page from the portal, per-plan prices). Address on the page not compared with the roster by hand.",
+  "price_is_current": true
+ }
+]

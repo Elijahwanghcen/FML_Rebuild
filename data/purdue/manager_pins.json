@@ -1,0 +1,5003 @@
+[
+ {
+  "objectID": "hi-vine-apartments",
+  "property_name": "Hi Vine Apartments",
+  "address": "302 Vine St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_89f4194d",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "302 Vine St",
+    "302 Vine Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "north-by-northwest",
+  "property_name": "North by Northwest",
+  "address": "225 Northwestern Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_9c1acdc2",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^north-by-northwest-",
+   "address_match": [
+    "225 Northwestern Ave"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "crestview-north",
+  "property_name": "Crestview North",
+  "address": "270 Littleton St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_f0cff6f5",
+  "backend": "appfolio_units",
+  "url": "https://cvapt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "270 Littleton St"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "weida-on-waldron",
+  "property_name": "Weida on Waldron",
+  "address": "221 Waldron St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_17ff4cbc",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "221 Waldron St",
+    "221 Waldron Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "university-terrace",
+  "property_name": "University Terrace",
+  "address": "105 E State St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_704b41d2",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "105 E State St",
+    "105 E State Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "crestview-i",
+  "property_name": "Crestview I",
+  "address": "439 S River Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_6c0af86b",
+  "backend": "appfolio_units",
+  "url": "https://cvapt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "439 S River Rd"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "southfork-apartments",
+  "property_name": "Southfork Apartments",
+  "address": "314 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_344902f4",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "314 S Chauncey Ave",
+    "314 S Chauncey"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "monterey",
+  "property_name": "Monterey",
+  "address": "214 Pierce St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_3c62d91e",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "214 Pierce St",
+    "214 Pierce Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "ananda-apartments",
+  "property_name": "Ananda Apartments",
+  "address": "1008 N Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_803b4e10",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [
+    "https://granitestudentliving.com/listings/2-bedroom-townhouse-deluxe/",
+    "https://granitestudentliving.com/listings/economy-unit-41-available-now/",
+    "https://granitestudentliving.com/listings/economy-unit-52/",
+    "https://granitestudentliving.com/listings/standard/",
+    "https://granitestudentliving.com/listings/studio-economy-spring-semester-short-term-lease-2/",
+    "https://granitestudentliving.com/listings/studio-economy/",
+    "https://granitestudentliving.com/listings/studio-standard/",
+    "https://granitestudentliving.com/listings/super-deluxe-59/",
+    "https://granitestudentliving.com/listings/th-deluxe-unit-1-2027-28-early-inquiry-list/",
+    "https://granitestudentliving.com/listings/th-deluxe-unit-12/",
+    "https://granitestudentliving.com/listings/th-deluxe-unit-2/"
+   ],
+   "slug_match": "^ananda-",
+   "address_match": [
+    "1008 N. Salisbury Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "village-center",
+  "property_name": "Village Center",
+  "address": "201 Northwestern Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_d30ceae9",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "201 Northwestern Ave",
+    "201 Northwestern Avenue"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "leslie-manor",
+  "property_name": "Leslie Manor",
+  "address": "422 Vine St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_6f569537",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "422 Vine St"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "248-s-chauncey",
+  "property_name": "248 S Chauncey",
+  "address": "248 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_e092dce5",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-office/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-office/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "cypress-apartments",
+  "property_name": "Cypress Apartments",
+  "address": "117 E Columbia St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_7a0f2748",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "117 E Columbia St",
+    "117 East Columbia"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "kylee-kove",
+  "property_name": "Kylee Kove",
+  "address": "326 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_3fa7fb30",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/kylee-kove/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/kylee-kove/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "linwood",
+  "property_name": "Linwood",
+  "address": "135 S River Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_911d3146",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "135 S River Rd",
+    "135 South River Road"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "morningside-apartments",
+  "property_name": "Morningside Apartments",
+  "address": "428 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_17483dc9",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "428 S Chauncey Ave",
+    "428-436 South Chauncey Ave",
+    "428 South Chauncey Ave"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "park-place-on-chauncey",
+  "property_name": "Park Place on Chauncey",
+  "address": "440 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_d53c7f24",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "440 S Chauncey Ave"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "nova",
+  "property_name": "NOVA",
+  "address": "200 S 4th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_a8cbc6fc",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "200 S 4th St",
+    "200 S 4th Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "4up",
+  "property_name": "4UP",
+  "address": "353 Vine St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_a73b97a4",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "353 Vine St",
+    "353 Vine"
+   ],
+   "split_listings": true,
+   "note": "rent is per bedroom (stated on 4up.bkmgmt.com/floor-plans/)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "209-north-street",
+  "property_name": "209 North Street",
+  "address": "209 North St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_927cb79a",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "209 North St",
+    "209 North Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "riverwalk",
+  "property_name": "Riverwalk",
+  "address": "225 S River Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_479cff41",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/riverwalk/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/riverwalk/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "crestview-riverbend",
+  "property_name": "Crestview Riverbend",
+  "address": "202 S River Rd, West Lafayette, IN 47906, USA",
+  "building_type": "apartment",
+  "source_id": "src_2a854692",
+  "backend": "appfolio_units",
+  "url": "https://cvapt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "202 S River Rd",
+    "202 S. River Rd."
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "odyssey-apartments",
+  "property_name": "Odyssey Apartments",
+  "address": "2561 Neil Armstrong Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_670c7b16",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [
+    "https://granitestudentliving.com/listings/conventional-1-bed-1-bath-mercury-floorplan/",
+    "https://granitestudentliving.com/listings/conventional-gemini-2-bed-2-bath/",
+    "https://granitestudentliving.com/listings/full-unit-3bed-3bath-apollo-ask-about-current-promotions/",
+    "https://granitestudentliving.com/listings/gemini-student-2-bed-2-bath-large-bedroom-leasing-fall-2027/",
+    "https://granitestudentliving.com/listings/student-3-bed-3-bath-apollo-layout/",
+    "https://granitestudentliving.com/listings/student-3-bed-3-bath-large-bed-apollo-layout/",
+    "https://granitestudentliving.com/listings/student-3-bed-3-bath-standard-bed-apollo-layout/"
+   ],
+   "slug_match": "^odyssey-",
+   "address_match": [
+    "2555-2575 Neil Armstrong Dr"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-muinzer-building",
+  "property_name": "The Muinzer Building",
+  "address": "300 W State St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_d8158c82",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-muinzer-building/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-muinzer-building/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "stratford-ii",
+  "property_name": "Stratford II",
+  "address": "305 N Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_ffba7a0a",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "305 N Salisbury St"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "evergreen-apartments",
+  "property_name": "Evergreen Apartments",
+  "address": "422 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_ded159f7",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "422 S Grant St",
+    "426 S Grant St",
+    "422 South Grant Street",
+    "426 South Grant Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-varsity",
+  "property_name": "The Varsity",
+  "address": "101 Andrew Pl, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_bb50d679",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^the-varsity-",
+   "address_match": [
+    "101 Andrew Place"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "crossing-at-chauncey-hill",
+  "property_name": "Crossing at Chauncey Hill",
+  "address": "202 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_857a08fa",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^crossing-at-chauncey-hill-",
+   "address_match": [
+    "202 S. Chauncey Avenue"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "crestview-iv",
+  "property_name": "Crestview IV",
+  "address": "337 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_cbc2f23e",
+  "backend": "appfolio_units",
+  "url": "https://cvapt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "337 S Chauncey Ave",
+    "317 S Chauncey Ave",
+    "325 S Chauncey Ave",
+    "329 S Chauncey Ave"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "salisbury-place",
+  "property_name": "Salisbury Place",
+  "address": "120 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_5bf6e8c6",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^salisbury-place-",
+   "address_match": [
+    "120 S. Salisbury Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "windridge",
+  "property_name": "Windridge",
+  "address": "345 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_07ea7088",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/windridge/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/windridge/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "conner-crossing",
+  "property_name": "Conner Crossing",
+  "address": "220 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_e081f195",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/conner-crossing/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/conner-crossing/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "318-w-lutz",
+  "property_name": "318 W Lutz",
+  "address": "318 W Lutz Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_c5bb4dd2",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "318 W Lutz Ave",
+    "318 W Lutz",
+    "318 W. Lutz"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "pierce-pines",
+  "property_name": "Pierce Pines",
+  "address": "223 Pierce St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_33cb78d6",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/pierce-pines/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+     "name": "Lowest individual lease (plans sold out)",
+     "note": "property-wide figure"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/pierce-pines/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "221-w-wood",
+  "property_name": "221 W Wood",
+  "address": "221 W Wood St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_c9e5ed89",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "221 W Wood St",
+    "221 W Wood Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-u-chauncey-pointe",
+  "property_name": "The U (Chauncey Pointe)",
+  "address": "249 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_e5565abe",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-u/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-u/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "harrison-ridge",
+  "property_name": "Harrison Ridge",
+  "address": "217 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_9f5105bc",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/harrison-ridge/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+     "name": "Lowest individual lease (plans sold out)",
+     "note": "property-wide figure"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/harrison-ridge/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "350-s-grant",
+  "property_name": "350 S Grant",
+  "address": "350 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_090fd2cf",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/350-s-grant/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+     "name": "Lowest individual lease (plans sold out)",
+     "note": "property-wide figure"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/350-s-grant/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "140-s-salisbury",
+  "property_name": "140 S Salisbury",
+  "address": "140 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_a86891f1",
+  "backend": "appfolio_units",
+  "url": "https://sorola.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "140 S Salisbury St",
+    "140 S. Salisbury St."
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "350-s-chauncey",
+  "property_name": "350 S Chauncey",
+  "address": "350 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_20c5f53f",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "350 S Chauncey Ave",
+    "350 S Chauncey",
+    "350 S. Chauncey"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "224-s-salisbury",
+  "property_name": "224 S Salisbury",
+  "address": "224 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_a6fadc07",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "224 S Salisbury St"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "state-street-towers",
+  "property_name": "State Street Towers",
+  "address": "111 S River Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_8f26c8ea",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^state-street-towers-",
+   "address_match": [
+    "111 S. River Road"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "271-s-river-road",
+  "property_name": "271 S River Road",
+  "address": "271 S River Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_8d090797",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "271 S River Rd",
+    "271 S River Road",
+    "271 S. River Road"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "nichols-apartments",
+  "property_name": "Nichols Apartments",
+  "address": "420 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_8a0cc9e4",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "420 S Chauncey Ave",
+    "420 S Chauncey Avenue"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "revive-318",
+  "property_name": "Revive 318",
+  "address": "318 N Russell St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_292e9051",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "318 N Russell St",
+    "318 Russell Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-icon",
+  "property_name": "The Icon",
+  "address": "402 Northwestern Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_954f05d6",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-icon/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-icon/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "grant-flats",
+  "property_name": "Grant Flats",
+  "address": "435 N Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_5267bb6e",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^grant-flats-",
+   "address_match": [
+    "435 N. Grant Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "217-sheetz",
+  "property_name": "217 Sheetz",
+  "address": "217 Sheetz St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_c60c4e17",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "217 Sheetz St",
+    "217 Sheetz Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "442-454-n-grant",
+  "property_name": "442-454 N Grant",
+  "address": "442 N Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_b99f973f",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "442 N Grant St",
+    "444 N Grant",
+    "454 N Grant",
+    "444 N. Grant"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "329-w-lutz",
+  "property_name": "329 W Lutz",
+  "address": "329 W Lutz Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_9b4dedaa",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "329 W Lutz Ave"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-collins",
+  "property_name": "The Collins",
+  "address": "515 N Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_24116795",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-collins/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-collins/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "ashley-manor",
+  "property_name": "Ashley Manor",
+  "address": "218 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_1e5c74b9",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "218 S Grant St",
+    "218 South Grant Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-james",
+  "property_name": "The James",
+  "address": "253 W Wood St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_c6da3467",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-james/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-james/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-vintage",
+  "property_name": "The Vintage",
+  "address": "230 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_4713ac56",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "230 S Grant St",
+    "230 S Grant Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "escher",
+  "property_name": "Escher",
+  "address": "418 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_18439c6c",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "418 Harrison St",
+    "418 Harrison Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-mason",
+  "property_name": "The Mason",
+  "address": "443 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_547dad3c",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-mason/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-mason/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "238-s-grant",
+  "property_name": "238 S Grant",
+  "address": "238 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_3dcecfe0",
+  "backend": "appfolio_units",
+  "url": "https://sorola.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "238 S Grant St",
+    "238 S. Grant St."
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "pickwick-place",
+  "property_name": "Pickwick Place",
+  "address": "231 Pierce St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_57e98fdf",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^pickwick-place-",
+   "address_match": [
+    "231 Pierce Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-landon",
+  "property_name": "The Landon",
+  "address": "419 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_973f8853",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-landon/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-landon/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "411-harrison",
+  "property_name": "411 Harrison",
+  "address": "411 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_af89c76f",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "411 Harrison St",
+    "411 Harrison"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "111-wiggins",
+  "property_name": "111 Wiggins",
+  "address": "111 Wiggins St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_4af5a2fe",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "111 Wiggins St",
+    "111 Wiggins Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "columbia-pointe",
+  "property_name": "Columbia Pointe",
+  "address": "105 E Columbia St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_cf965ba4",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "105 E Columbia St",
+    "105 East Columbia St"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-pointe",
+  "property_name": "The Pointe",
+  "address": "336 N Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_599a60b8",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-pointe/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-pointe/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "harrison-crossing",
+  "property_name": "Harrison Crossing",
+  "address": "209 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_f8e7bc11",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/harrison-crossing/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+     "name": "Lowest individual lease (plans sold out)",
+     "note": "property-wide figure"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/harrison-crossing/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "chauncey-flats",
+  "property_name": "Chauncey Flats",
+  "address": "240 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_68d4eba8",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/chauncey-flats-1/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/chauncey-flats-1/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "110-e-columbia",
+  "property_name": "110 E Columbia",
+  "address": "110 E Columbia St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_a8326d6c",
+  "backend": "appfolio_units",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "110 E Columbia St",
+    "110 Columbia",
+    "110 E Columbia Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-glenn",
+  "property_name": "The Glenn",
+  "address": "340 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_0843a87c",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-glenn/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-glenn/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "chauncey-ridge",
+  "property_name": "Chauncey Ridge",
+  "address": "260 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_a6353826",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^chauncey-ridge-",
+   "address_match": [
+    "260 S. Chauncey Ave."
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "sunrise-i",
+  "property_name": "Sunrise I",
+  "address": "221 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_1b97fe49",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/sunrise-1/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/sunrise-1/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-gayle",
+  "property_name": "The Gayle",
+  "address": "354 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_f82b9107",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-gayle/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+     "name": "Lowest individual lease (plans sold out)",
+     "note": "property-wide figure"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-gayle/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "woodbury",
+  "property_name": "Woodbury",
+  "address": "204 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_fbdb9e17",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/woodbury/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+     "name": "Lowest individual lease (plans sold out)",
+     "note": "property-wide figure"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/woodbury/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "waterford-place",
+  "property_name": "Waterford Place",
+  "address": "400 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_0fe8827e",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "400 S Grant St",
+    "400 S Grant Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "99-e-wood",
+  "property_name": "99 E Wood",
+  "address": "99 E Wood St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_6fd41c0c",
+  "backend": "appfolio_units",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "99 E Wood St",
+    "99 E wood"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "chaunbury-i",
+  "property_name": "Chaunbury I",
+  "address": "332 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_189308c9",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/chaunbury-i/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/chaunbury-i/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-granger",
+  "property_name": "The Granger",
+  "address": "401 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_389ed75e",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-granger/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-granger/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "verde-view",
+  "property_name": "Verde View",
+  "address": "266 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_aca51e53",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "266 S Salisbury St",
+    "266 South Salisbury St"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-wilbury",
+  "property_name": "The Wilbury",
+  "address": "281 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_8e198450",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-wilbury/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-wilbury/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "152-e-stadium",
+  "property_name": "152 E Stadium",
+  "address": "152 E Stadium Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_d6d73832",
+  "backend": "appfolio_units",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "152 E Stadium Ave",
+    "152 E Stadium"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "500-n-river-road",
+  "property_name": "500 N River Road",
+  "address": "500 N River Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_d74f7bf1",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "500 N River Rd",
+    "500 N River",
+    "500 N River Road",
+    "500 N. River",
+    "500 N. River Road"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "lahr-apartments",
+  "property_name": "Lahr Apartments",
+  "address": "117 N 5th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_615212e5",
+  "backend": "appfolio_units",
+  "url": "https://coreredevelopment.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "117 N 5th St"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "luna-flats",
+  "property_name": "Luna Flats",
+  "address": "615 Main St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_dfcaf34e",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^luna-flats-",
+   "address_match": [
+    "615 Main Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "fowler-pointe",
+  "property_name": "Fowler Pointe",
+  "address": "111 W Fowler Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_547689e9",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/fowler-pointe/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/fowler-pointe/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "331-northwestern",
+  "property_name": "331 Northwestern",
+  "address": "331 Northwestern Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_57f7e47c",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "331 Northwestern Ave"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "melrose-place",
+  "property_name": "Melrose Place",
+  "address": "455 N Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_133c06ab",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^melrose-place-",
+   "address_match": [
+    "455 N Grant St."
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "twin-view",
+  "property_name": "Twin View",
+  "address": "317 Vine St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_180bee21",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^twin-view-",
+   "address_match": [
+    "317 Vine Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "224-sheetz",
+  "property_name": "224 Sheetz",
+  "address": "224 Sheetz St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_c4f4adc3",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "224 Sheetz St",
+    "224 Sheetz Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "241-253-sheetz",
+  "property_name": "241-253 Sheetz",
+  "address": "241 Sheetz St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_91c846ec",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "241 Sheetz St",
+    "253 Sheetz St",
+    "245 Sheetz St",
+    "249 Sheetz St",
+    "253 Sheetz Street",
+    "241 Sheetz Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "220-south-street",
+  "property_name": "220 South Street",
+  "address": "220 South St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_1588b6a5",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "220 South St",
+    "220 South Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "towne-centre",
+  "property_name": "Towne Centre",
+  "address": "208 South St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_7c713ab8",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^towne-centre-",
+   "address_match": [
+    "208 South Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "harrison-commons",
+  "property_name": "Harrison Commons",
+  "address": "433 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_5ee5074e",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^harrison-commons-",
+   "address_match": [
+    "433 Harrison Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "lhotse",
+  "property_name": "Lhotse",
+  "address": "120 Wiggins St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_b67b974d",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^lhotse-",
+   "address_match": [
+    "120 Wiggins Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "230-harrison",
+  "property_name": "230 Harrison",
+  "address": "230 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_8b5a6b95",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "230 Harrison St",
+    "230 Harrison Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "harrison-corner",
+  "property_name": "Harrison Corner",
+  "address": "401 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_9d10a680",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^harrison-corner-",
+   "address_match": [
+    "401 Harrison Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "university-view",
+  "property_name": "University View",
+  "address": "230 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_2ab5adab",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^university-view-",
+   "address_match": [
+    "230 S. Chauncey Ave."
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "ardent-woods",
+  "property_name": "Ardent Woods",
+  "address": "112 E Wood St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_adfef51e",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^ardent-woods-",
+   "address_match": [
+    "112 E. Wood Street #5"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "stratford-i",
+  "property_name": "Stratford I",
+  "address": "122 North St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_fa27b07e",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^stratford-i-",
+   "address_match": [
+    "122 North Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "monon-place",
+  "property_name": "Monon Place",
+  "address": "510 Salem St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_ba7b04f9",
+  "backend": "appfolio_units",
+  "url": "https://sorola.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "510 Salem St",
+    "510 Salem St."
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "schultz-lofts",
+  "property_name": "Schultz Lofts",
+  "address": "216 N 4th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_f91e7702",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^schultz-lofts-",
+   "address_match": [
+    "216 North 4th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "river-cross-apartments",
+  "property_name": "River Cross Apartments",
+  "address": "915 N 6th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_d4e72540",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "915 N 6th St",
+    "915 N 6th Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "411-n-salisbury",
+  "property_name": "411 N Salisbury",
+  "address": "411 N Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_bbb1ef03",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "411 N Salisbury St",
+    "411 N Salisbury"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "uptown-west",
+  "property_name": "Uptown West",
+  "address": "705 N 5th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_c55ea88e",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^uptown-west-",
+   "address_match": [
+    "705 N. 5th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "haywood-lofts",
+  "property_name": "Haywood Lofts",
+  "address": "300 N 5th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_c887a172",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^haywood-lofts-",
+   "address_match": [
+    "300 N. 5th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "reifer",
+  "property_name": "Reifer",
+  "address": "18 S 4th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_906090ee",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^reifer-",
+   "address_match": [
+    "18 S. 4th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "ivory-peak",
+  "property_name": "Ivory Peak",
+  "address": "912 N 7th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_964e1134",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "912 N 7th St",
+    "912 North 7th Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "tippecanoe-apartments",
+  "property_name": "Tippecanoe Apartments",
+  "address": "715 Tippecanoe St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_dba5698e",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "715 Tippecanoe St",
+    "715 Tippecanoe Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-pines",
+  "property_name": "The Pines",
+  "address": "1117 Anthrop Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_c7908449",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [
+    "https://granitestudentliving.com/listings/3-bed-2-bath-2/",
+    "https://granitestudentliving.com/listings/3-bed-2-bath/",
+    "https://granitestudentliving.com/listings/4-bed-2-bath-2/",
+    "https://granitestudentliving.com/listings/4-bed-2-bath-4/",
+    "https://granitestudentliving.com/listings/4-bed-2-bath/",
+    "https://granitestudentliving.com/listings/anthrop-pointe-4-bed-2-bath-individual-lease-pricing-furnished/",
+    "https://granitestudentliving.com/listings/anthrop-pointe-4-bed-2-bath-limited-time-offer-one-months-free/"
+   ],
+   "slug_match": "^the-pines-",
+   "address_match": [
+    "1117 Anthrop Drive"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "2330-northwestern",
+  "property_name": "2330 Northwestern",
+  "address": "2330 Northwestern Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_3043afad",
+  "backend": "appfolio_units",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "2330 Northwestern Ave"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "sycamore-place",
+  "property_name": "Sycamore Place",
+  "address": "2475 Sycamore Ln, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_792d9ac9",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^sycamore-place-",
+   "address_match": [
+    "2475 Sycamore Lane"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "west-view-apartments",
+  "property_name": "West View Apartments",
+  "address": "1533 W 350 N, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_07b7db93",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "1533 W 350 N",
+    "1533 West 350 North"
+   ],
+   "split_listings": true,
+   "per_person_match": "RENT \\$[67]\\d\\d\\b(?=.*2 bd)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "scholar-place",
+  "property_name": "Scholar Place",
+  "address": "2251 Sagamore Pkwy W, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_fc30d9aa",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^scholar-place-",
+   "address_match": [
+    "2251 Sagamore Parkway West"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "shai-lynn",
+  "property_name": "Shai Lynn",
+  "address": "112 Lorene Pl, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_43286f5b",
+  "backend": "appfolio_units",
+  "url": "https://titanmanagementgroup.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "112 Lorene Pl",
+    "110 Lorene Pl",
+    "103 Lorene Pl",
+    "112 Lorene Place",
+    "110 Lorene Place"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "pearl-circle",
+  "property_name": "Pearl Circle",
+  "address": "321 Pearl St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_9e8b8383",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^pearl-circle-",
+   "address_match": [
+    "325 Pearl Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "226-s-grant",
+  "property_name": "226 S Grant",
+  "address": "226 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_5328791d",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "226 S Grant St",
+    "226 S Grant Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "302-310-n-chauncey",
+  "property_name": "302-310 N Chauncey",
+  "address": "302 N Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_f621cb76",
+  "backend": "appfolio_units",
+  "url": "https://sorola.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "302 N Chauncey Ave",
+    "306 N Chauncey Ave",
+    "310 N Chauncey Ave",
+    "302-310 N. Chauncey Ave."
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "427-n-chauncey",
+  "property_name": "427 N Chauncey",
+  "address": "427 N Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_b459e886",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "427 N Chauncey Ave",
+    "427 North Chauncey Avenue"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "418-s-grant",
+  "property_name": "418 S Grant",
+  "address": "418 S Grant St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_bda6a199",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "418 S Grant St",
+    "418 Grant Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "715-n-4th",
+  "property_name": "715 N 4th",
+  "address": "715 N 4th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_b101de0c",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "715 N 4th St",
+    "715 North 4th Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "1001-fannon",
+  "property_name": "1001 Fannon",
+  "address": "1001 Fannon Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_aad9a2c7",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "1001 Fannon Dr",
+    "1001 Fannon Drive"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-row",
+  "property_name": "The Row",
+  "address": "425 N 5th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_60ed364f",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^the-row-",
+   "address_match": [
+    "425 N. 5th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "wall-street",
+  "property_name": "Wall Street",
+  "address": "704 N 6th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_026c4961",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^wall-street-",
+   "address_match": [
+    "704 N. 6th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "centennial-vista",
+  "property_name": "Centennial Vista",
+  "address": "516 N 6th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_e3988ad9",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^centennial-vista-",
+   "address_match": [
+    "516 N. 6th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "barcelona",
+  "property_name": "Barcelona",
+  "address": "315 N 5th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_256f968a",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^barcelona-",
+   "address_match": [
+    "315-323 N. 5th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "high-point",
+  "property_name": "High Point",
+  "address": "809 N 6th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_4ed9e24d",
+  "backend": "appfolio_units",
+  "url": "https://sorola.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "809 N 6th St",
+    "809 N 6th St (High Point)"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "cincinnati-place",
+  "property_name": "Cincinnati Place",
+  "address": "514 N 7th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_27fefdce",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^cincinnati-place-",
+   "address_match": [
+    "514 N. 7th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "embassy-square",
+  "property_name": "Embassy Square",
+  "address": "905 N 7th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_ca5b4fba",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^embassy-square-",
+   "address_match": [
+    "905 N. 7th Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "slate",
+  "property_name": "Slate",
+  "address": "905 Princess Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_bdec478d",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^slate-",
+   "address_match": [
+    "905 Princess Drive"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "falley",
+  "property_name": "Falley",
+  "address": "620 South St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_92ba7088",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^falley-",
+   "address_match": [
+    "620 South Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "425-romig",
+  "property_name": "425 Romig",
+  "address": "425 Romig St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_839a0c3e",
+  "backend": "appfolio_units",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "425 Romig St",
+    "425 Romig Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "brown-street-apartments",
+  "property_name": "Brown Street Apartments",
+  "address": "805 Brown St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_d906f9da",
+  "backend": "appfolio_units",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "805 Brown St",
+    "810 Brown",
+    "812 Brown",
+    "814 Brown",
+    "812 Brown St",
+    "810 Brown St",
+    "805 Brown"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "lauffer",
+  "property_name": "Lauffer",
+  "address": "711 South St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_4a808031",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^lauffer-",
+   "address_match": [
+    "711 South Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "apple-apartments",
+  "property_name": "Apple Apartments",
+  "address": "1160 Anthrop Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_a8e6d090",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^apple-1",
+   "address_match": [
+    "1160"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "qube-apartments",
+  "property_name": "Qube Apartments",
+  "address": "2400 Northwestern Ave, West Lafayette, IN 47906, USA",
+  "building_type": "apartment",
+  "source_id": "src_b15da5ef",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [
+    "https://granitestudentliving.com/listings/studio-economy-2/",
+    "https://granitestudentliving.com/listings/studio-economy-spring-semester-short-term-lease/"
+   ],
+   "slug_match": "^qube-",
+   "address_match": [
+    "2400 Northwestern Ave"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "winfield-farms",
+  "property_name": "Winfield Farms",
+  "address": "402 Brunswick Dr, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_70f240b6",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "402 Brunswick Dr",
+    "400 Brunswick Dr",
+    "401 Brunswick Dr",
+    "403 Brunswick Dr",
+    "404 Brunswick Dr",
+    "405 Brunswick Dr",
+    "406 Brunswick Dr",
+    "408 Brunswick Dr",
+    "410 Brunswick Dr",
+    "412 Brunswick Dr"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "2911-2915-horizon",
+  "property_name": "2911-2915 Horizon",
+  "address": "2911 Horizon Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_9c63b3a2",
+  "backend": "appfolio_units",
+  "url": "https://sorola.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "2911 Horizon Dr",
+    "2912",
+    "2912 Horizon Dr",
+    "2913 Horizon Dr",
+    "2915 Horizon Dr",
+    "2911 & 2915 Horizon Dr."
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "boiler-junction-townhomes",
+  "property_name": "Boiler Junction Townhomes",
+  "address": "2929 Horizon Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_3f6cd71f",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [
+    "https://granitestudentliving.com/listings/boiler-junction-townhomes/"
+   ],
+   "address_match": [
+    "2929 Horizon Drive"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "bethel-townhomes",
+  "property_name": "Bethel Townhomes",
+  "address": "3552 Bethel Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_4a82eaed",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [
+    "https://granitestudentliving.com/listings/bethel-townhomes/"
+   ],
+   "address_match": [
+    "3552 Bethel Drive"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "wyndham-trace",
+  "property_name": "Wyndham Trace",
+  "address": "3431 Wyndham Way, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_facae0d0",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^wyndham-trace-",
+   "address_match": [
+    "3431 Wyndham Way"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "peninsula-pointe",
+  "property_name": "Peninsula Pointe",
+  "address": "3210 Peninsula Pointe Cir W, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_4c574d4a",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [
+    "https://granitestudentliving.com/listings/tha-marina/",
+    "https://granitestudentliving.com/listings/the-bay/",
+    "https://granitestudentliving.com/listings/the-beacon/",
+    "https://granitestudentliving.com/listings/the-cove/"
+   ],
+   "slug_match": "^peninsula-pointe-",
+   "address_match": [
+    "3210-3243 Peninsula Pointe Circle W"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "willow-bend-townhomes",
+  "property_name": "Willow Bend Townhomes",
+  "address": "3864 Amber Ln, West Lafayette, IN 47906, USA",
+  "building_type": "apartment",
+  "source_id": "src_4cf4bd05",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^willow-bend-",
+   "address_match": [
+    "3850 Amber Court"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "edelweiss",
+  "property_name": "Edelweiss",
+  "address": "3631 N 250 W, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_5177499e",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [
+    "https://granitestudentliving.com/listings/edelweiss/"
+   ],
+   "slug_match": "^edelweiss-",
+   "address_match": [
+    "3631 N 250 W"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "3951-3959-amelia",
+  "property_name": "3951-3959 Amelia",
+  "address": "3951 Amelia Ave, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_92fbf04a",
+  "backend": "appfolio_units",
+  "url": "https://sorola.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "3951 Amelia Ave",
+    "3955 Amelia Ave",
+    "3959 Amelia Ave",
+    "3951",
+    "3951-3959 Amelia Ave."
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "234-marsteller",
+  "property_name": "234 Marsteller",
+  "address": "234 Marsteller St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_871b3c98",
+  "backend": "appfolio_units",
+  "url": "https://sorola.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "234 Marsteller St",
+    "234 Marsteller St."
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "609-dodge",
+  "property_name": "609 Dodge",
+  "address": "609 Dodge St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_f8cbc697",
+  "backend": "appfolio_units",
+  "url": "https://mgmtadvantage.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "609 Dodge St",
+    "609 Dodge Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-josie",
+  "property_name": "The Josie",
+  "address": "427 N Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_5c2a0577",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^the-josie-",
+   "address_match": [
+    "427 N. Salisbury Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "zia-s-place",
+  "property_name": "Zia's Place",
+  "address": "108 N Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_223eb6ac",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [
+    "https://granitestudentliving.com/listings/zias-place-unit-1-and-2/",
+    "https://granitestudentliving.com/listings/zias-place-unit-3/",
+    "https://granitestudentliving.com/listings/zias-place-unit-4/",
+    "https://granitestudentliving.com/listings/zias-place-unit-5/",
+    "https://granitestudentliving.com/listings/zias-place-unit-6/",
+    "https://granitestudentliving.com/listings/zias-place-unit-7/"
+   ],
+   "address_match": [
+    "108 N. Salisbury Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "165-littleton",
+  "property_name": "165 Littleton",
+  "address": "165 Littleton St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_a51b2d08",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "165 Littleton St",
+    "165 Littleton Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "aberdeen",
+  "property_name": "Aberdeen",
+  "address": "250 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_7dbf6693",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^aberdeen-",
+   "address_match": [
+    "250 S. Salisbury Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "boniface",
+  "property_name": "Boniface",
+  "address": "817 Ferry St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_d281da40",
+  "backend": "sitemap_unit_pages",
+  "url": "https://granitestudentliving.com/listings/",
+  "params": {
+   "sitemap": "https://granitestudentliving.com/listings-sitemap.xml",
+   "urls": [],
+   "slug_match": "^boniface-",
+   "address_match": [
+    "817 Ferry Street"
+   ],
+   "per_bed": "individual lease|per bedroom|per bed\\b|^Odyssey - Student -(?!.*Mercury)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "1190-windsor",
+  "property_name": "1190 Windsor",
+  "address": "1190 Windsor Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_cf94eb0f",
+  "backend": "appfolio_units",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "1190 Windsor Dr"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "1106-brown",
+  "property_name": "1106 Brown",
+  "address": "1106 Brown St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_bc62dd8c",
+  "backend": "appfolio_units",
+  "url": "https://mgmtadvantage.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "1106 Brown St",
+    "1106 Brown Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "1302-columbia",
+  "property_name": "1302 Columbia",
+  "address": "1302 Columbia St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_14635065",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "1302 Columbia St",
+    "1302 Columbia Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-pointe-2",
+  "property_name": "The Pointe 2",
+  "address": "340 N Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_24a14fe5",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/the-pointe-2/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/the-pointe-2/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "chaunbury-ii",
+  "property_name": "Chaunbury II",
+  "address": "336 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_2a23af8d",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/chaunbury-ii/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/chaunbury-ii/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "sunrise-ii",
+  "property_name": "Sunrise II",
+  "address": "227 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_bb60efbb",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/sunrise-2/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/sunrise-2/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "sunrise-iii",
+  "property_name": "Sunrise III",
+  "address": "231 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_41a728b2",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/sunrise-3/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/sunrise-3/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "sunrise-iv",
+  "property_name": "Sunrise IV",
+  "address": "235 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_e800a6b9",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/sunrise-4/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/sunrise-4/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "sunrise-v",
+  "property_name": "Sunrise V",
+  "address": "239 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_56489faf",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/sunrise-5/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/sunrise-5/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "sunrise-vi",
+  "property_name": "Sunrise VI",
+  "address": "249 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_de0ebbd3",
+  "backend": "text_rows",
+  "url": "https://www.muinzerclosetocampus.com/properties/sunrise-6/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>0x1) Studio \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)",
+     "beds": 0,
+     "label": "Studio"
+    },
+    {
+     "pattern": "(?<!Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) (?P<name>\\d+x[\\d.]+(?: XL)?) (?P<beds>\\d+)-Bed \\| (?P<baths>[\\d.]+)-Bath(?: \\| (?P<sqft>[\\d,]+) SqFt)?",
+     "price_basis": "base",
+     "note": "sold out"
+    },
+    {
+     "pattern": "(?:Sold Out )\\(img: [^)]*floor plan\\) 0x1 Studio \\| (?P<baths>[\\d.]+)-Bath",
+     "name": "Studio",
+     "beds": 0,
+     "price_basis": "base",
+     "note": "sold out"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "note": "rent is per person (individual lease)",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.muinzerclosetocampus.com/properties/sunrise-6/",
+    "params": {
+     "patterns": [
+      {
+       "pattern": "Individual Leases Starting At: \\$(?P<price>[\\d,]+)",
+       "name": "Individual lease (lowest, all plans)",
+       "price_basis": "advertised_from"
+      }
+     ],
+     "note": "rent is per person (individual lease)"
+    }
+   }
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "122-pierce",
+  "property_name": "122 Pierce",
+  "address": "122 Pierce St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_aec1c2a8",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "122 Pierce St",
+    "122 Pierce Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "128-pierce",
+  "property_name": "128 Pierce",
+  "address": "128 Pierce St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_8eabd106",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "128 Pierce St",
+    "128 Pierce Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "231-sheetz",
+  "property_name": "231 Sheetz",
+  "address": "231 Sheetz St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_e3fe45ce",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "231 Sheetz St",
+    "231 Sheetz Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "2400-yeager",
+  "property_name": "2400 Yeager",
+  "address": "2400 Yeager Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_59b70d91",
+  "backend": "appfolio_units",
+  "url": "https://evergreenrentals.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "2400 Yeager Rd",
+    "2400 Yeager Road"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "211-wiggins",
+  "property_name": "211 Wiggins",
+  "address": "211 Wiggins St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_8ae5563f",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "211 Wiggins St",
+    "211 Wiggins Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "232-pierce",
+  "property_name": "232 Pierce",
+  "address": "232 Pierce St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_ef211e99",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "232 Pierce St",
+    "232 Pierce Street"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "351-s-chauncey",
+  "property_name": "351 S Chauncey",
+  "address": "351 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_8d6ecf4b",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "351 S Chauncey Ave",
+    "351 S Chauncey",
+    "351 S. Chauncey",
+    "351 S. Chauncey Ave."
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "518-n-river-road",
+  "property_name": "518 N River Road",
+  "address": "518 N River Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_2aff8ecb",
+  "backend": "appfolio_units",
+  "url": "https://weidamgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "518 N River Rd",
+    "518 N River Road",
+    "518 N. River Rd."
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "227-w-wood",
+  "property_name": "227 W Wood",
+  "address": "227 W Wood St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_7402ef9d",
+  "backend": "appfolio_units",
+  "url": "https://bkmgmt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "227 W Wood St"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "128-andrew-place",
+  "property_name": "128 Andrew Place",
+  "address": "128 Andrew Pl, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_01bf3b87",
+  "backend": "appfolio_units",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "128 Andrew Pl",
+    "128 Andrew Place"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "yeager-road-apartments",
+  "property_name": "Yeager Road Apartments",
+  "address": "2339 Yeager Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_c037162d",
+  "backend": "appfolio_units",
+  "url": "https://accuratepm.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "2339 Yeager Rd",
+    "2345 Yeager Rd",
+    "2353 Yeager Rd"
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "248-marsteller",
+  "property_name": "248 Marsteller",
+  "address": "248 Marsteller St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_8759f172",
+  "backend": "appfolio_units",
+  "url": "https://sorola.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "248 Marsteller St",
+    "248 Marsteller St."
+   ],
+   "split_listings": true,
+   "per_person_match": "Private Room (?:Available|in (?!1 bd))(?!.*for the entire unit)|Inside a \\d|Bed in a \\d Bed|Roommate Matching"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "crestview-ii",
+  "property_name": "Crestview II",
+  "address": "242 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_b12b0665",
+  "backend": "appfolio_units",
+  "url": "https://cvapt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "242 S Salisbury St",
+    "246 S Salisbury St",
+    "242 S Salisbury Ave"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "crestview-iii",
+  "property_name": "Crestview III",
+  "address": "427 S River Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_e18b0a03",
+  "backend": "appfolio_units",
+  "url": "https://cvapt.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "427 S River Rd",
+    "425 S River Rd"
+   ],
+   "split_listings": true,
+   "per_person_match": "(?:[2-9] bd /)|per person|/ ?person"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "manager_portal",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ }
+]

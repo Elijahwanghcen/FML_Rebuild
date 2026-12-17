@@ -1,0 +1,26 @@
+[
+ {
+  "host": "nevesgroup.com",
+  "why": "406 to scripts",
+  "opens_normally_in_browser": "not tried",
+  "rents_visible": "unknown",
+  "buildings_covered": 1,
+  "other_source": "none found"
+ },
+ {
+  "host": "champaigncountyil.gov (assessor) and champaignil.gov",
+  "why": "403 to scripts",
+  "opens_normally_in_browser": "not tried (already refused)",
+  "rents_visible": false,
+  "buildings_covered": 8,
+  "other_source": "owner lookups only; not rent"
+ },
+ {
+  "host": "baileyapartments.com",
+  "why": "403 to scripts (plain HTTP 2026-12-16)",
+  "opens_normally_in_browser": "not tried",
+  "rents_visible": "unknown (search snippets show $950-$1,095 undated)",
+  "buildings_covered": 1,
+  "other_source": "none found"
+ }
+]

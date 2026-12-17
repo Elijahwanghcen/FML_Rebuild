@@ -1,0 +1,309 @@
+{
+  "name": "New York University",
+  "short": [
+    "NYU",
+    "New York University"
+  ],
+  "city": "New York",
+  "state": "NY",
+  "center": [
+    40.7295,
+    -73.9965
+  ],
+  "core_radius_m": 1600,
+  "max_radius_m": 10500,
+  "walk_target": {
+    "kind": "polygon",
+    "note": "Washington Square core: W 8th St, Broadway, W Houston St, MacDougal St. Corners are OpenStreetMap intersection nodes (2026-12-15). Not included: Tandon in Downtown Brooklyn, NYU Langone on First Avenue.",
+    "points": [
+      [
+        40.732948,
+        -73.998002
+      ],
+      [
+        40.730601,
+        -73.992414
+      ],
+      [
+        40.725445,
+        -73.996767
+      ],
+      [
+        40.728088,
+        -74.002109
+      ]
+    ],
+    "edge_names": [
+      "west_8th_street",
+      "broadway",
+      "east_houston_street",
+      "macdougal_street"
+    ]
+  },
+  "neighborhoods": [
+    {
+      "name": "Greenwich Village",
+      "center": [
+        40.7325,
+        -73.9985
+      ],
+      "radius_m": 650,
+      "source": "campus area"
+    },
+    {
+      "name": "NoHo / NoLIta",
+      "center": [
+        40.7245,
+        -73.9945
+      ],
+      "radius_m": 450,
+      "source": "task brief"
+    },
+    {
+      "name": "SoHo / Hudson Square",
+      "center": [
+        40.7245,
+        -74.003
+      ],
+      "radius_m": 600,
+      "source": "task brief"
+    },
+    {
+      "name": "West Village",
+      "center": [
+        40.735,
+        -74.006
+      ],
+      "radius_m": 650,
+      "source": "task brief"
+    },
+    {
+      "name": "East Village",
+      "center": [
+        40.7265,
+        -73.984
+      ],
+      "radius_m": 900,
+      "source": "task brief; 54 r/nyu posts name it"
+    },
+    {
+      "name": "Union Square",
+      "center": [
+        40.7355,
+        -73.9905
+      ],
+      "radius_m": 400,
+      "source": "task brief"
+    },
+    {
+      "name": "Lower East Side",
+      "center": [
+        40.717,
+        -73.987
+      ],
+      "radius_m": 800,
+      "source": "task brief"
+    },
+    {
+      "name": "Gramercy / Flatiron",
+      "center": [
+        40.7385,
+        -73.987
+      ],
+      "radius_m": 700,
+      "source": "task brief"
+    },
+    {
+      "name": "StuyTown",
+      "center": [
+        40.7317,
+        -73.9777
+      ],
+      "radius_m": 450,
+      "source": "task brief; 36 r/nyu posts name it"
+    },
+    {
+      "name": "Chelsea",
+      "center": [
+        40.7445,
+        -74.0
+      ],
+      "radius_m": 900,
+      "source": "task brief"
+    },
+    {
+      "name": "NoMad / Kips Bay",
+      "center": [
+        40.743,
+        -73.981
+      ],
+      "radius_m": 900,
+      "source": "task brief"
+    },
+    {
+      "name": "Murray Hill",
+      "center": [
+        40.7475,
+        -73.979
+      ],
+      "radius_m": 700,
+      "source": "task brief (Kips Bay edge, up to 34th Street)"
+    },
+    {
+      "name": "Tribeca",
+      "center": [
+        40.718,
+        -74.0085
+      ],
+      "radius_m": 650,
+      "source": "direct 1/A/C/E/R trains; FiDi edge"
+    },
+    {
+      "name": "Battery Park City",
+      "center": [
+        40.7115,
+        -74.016
+      ],
+      "radius_m": 600,
+      "source": "FiDi edge"
+    },
+    {
+      "name": "Financial District",
+      "center": [
+        40.7075,
+        -74.0085
+      ],
+      "radius_m": 900,
+      "source": "task brief"
+    },
+    {
+      "name": "Hudson Yards / Midtown South",
+      "center": [
+        40.7525,
+        -73.996
+      ],
+      "radius_m": 700,
+      "source": "EHS student residences in the NYU directory"
+    },
+    {
+      "name": "Midtown East",
+      "center": [
+        40.7555,
+        -73.972
+      ],
+      "radius_m": 500,
+      "source": "FOUND student residences in the NYU directory"
+    },
+    {
+      "name": "Brooklyn Heights / DUMBO",
+      "center": [
+        40.699,
+        -73.992
+      ],
+      "radius_m": 900,
+      "source": "EHS and FOUND residences; next to Tandon"
+    },
+    {
+      "name": "Downtown Brooklyn",
+      "center": [
+        40.6905,
+        -73.983
+      ],
+      "radius_m": 1000,
+      "source": "task brief; NYU Tandon is here"
+    },
+    {
+      "name": "Fort Greene / Boerum Hill",
+      "center": [
+        40.685,
+        -73.98
+      ],
+      "radius_m": 700,
+      "source": "edge of Downtown Brooklyn, direct trains"
+    },
+    {
+      "name": "Williamsburg",
+      "center": [
+        40.715,
+        -73.957
+      ],
+      "radius_m": 1100,
+      "source": "task brief (L train)"
+    },
+    {
+      "name": "Jersey City Downtown",
+      "center": [
+        40.719,
+        -74.04
+      ],
+      "radius_m": 1100,
+      "source": "task brief (PATH)"
+    },
+    {
+      "name": "Newport",
+      "center": [
+        40.7275,
+        -74.034
+      ],
+      "radius_m": 650,
+      "source": "task brief (PATH)"
+    },
+    {
+      "name": "Journal Square",
+      "center": [
+        40.7325,
+        -74.063
+      ],
+      "radius_m": 900,
+      "source": "task brief (PATH); Journal Squared and 15 Central in the NYU directory"
+    },
+    {
+      "name": "Hoboken",
+      "center": [
+        40.7385,
+        -74.03
+      ],
+      "radius_m": 800,
+      "source": "task brief (PATH)"
+    }
+  ],
+  "neighbor_cities": [
+    "Brooklyn",
+    "Jersey City",
+    "Hoboken"
+  ],
+  "subreddits": [
+    "nyu"
+  ],
+  "city_words": [
+    "new",
+    "york",
+    "nyc",
+    "ny",
+    "nyu",
+    "manhattan",
+    "brooklyn",
+    "jersey",
+    "city",
+    "hoboken"
+  ],
+  "ils_hosts": [
+    "leasebreak.com",
+    "nakedapartments.com",
+    "offcampushousing.nyu.edu",
+    "renthop.com",
+    "streeteasy.com",
+    "transparentcity.co"
+  ],
+  "extra_pm_sites": [],
+  "roster_top_n": 400,
+  "scope_rule": "Curated list, about 150-250 published. In: a building with its own site, leasing office or manager page that is (1) a student residence open to NYU students, (2) a managed rental of about 20+ homes in the Village, East Village, NoHo, SoHo, LES, Union Square, Gramercy, Flatiron, Kips Bay / Murray Hill up to 34th Street, Chelsea, StuyTown, Tribeca / FiDi / Battery Park City, Downtown Brooklyn with Brooklyn Heights, DUMBO and the Fort Greene edge, Williamsburg, Jersey City or Hoboken, or (3) one row per building of a no-fee landlord that lists its own vacancies (in and near the Village these may be under 20 homes). More than 1.8 km from Washington Square a Manhattan building must be within 510 m of a subway station, a Brooklyn one within 500 m, a New Jersey one within 350 m of PATH, unless NYU's directory names it or it stands next to NYU Langone. Out: walk-ups known only from listing sites, condo / co-op towers without a rental office, NYU dorms, lottery and income-restricted homes, hotels, single co-living flats, Long Island City, Uptown, Midtown north of 34th Street (student residences excepted).",
+  "second_place": {
+    "name": "NYU Tandon",
+    "center": [
+      40.6943,
+      -73.9866
+    ],
+    "note": "Downtown Brooklyn (MetroTech). Noted only: walk minutes are to the Washington Square polygon."
+  }
+}

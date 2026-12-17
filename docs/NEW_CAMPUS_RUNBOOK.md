@@ -9,7 +9,7 @@ repo (`reference/legacy_ut_scraper/`, `tools/rmr-discrepancy-updater/`). Nothing
 
 ## What "fully captured" means
 
-A campus is done when, on the live site, every building that passed the publish gate (PLAYBOOK_2 §6) has:
+A campus is done when, on the live site, every building that passed the publish gate (PLAYBOOK Part 2 §6) has:
 
 | Part | Where it comes from | How it reaches the site |
 |---|---|---|
@@ -52,14 +52,18 @@ UT is the one exception: its plans live in the Find My Lease listing catalog, so
   | Browser | Port / profile | Used by |
   |---|---|---|
   | Scrape Chrome | CDP 9335, `~/.fml_scrape_profile` | every Playwright route (`render.js`, `fingerprint.js`, `dom_*.js`) through `aggregator/shared_browser.js`, loaded by `common.py` via `NODE_OPTIONS`; started on first use (spawn lock), `FML_SHARED_BROWSER=0` turns it off |
-  | Reddit Chrome | CDP 9333, `~/.fml_reddit_profile` | `reddit_fetch.js` only; Elijah logs in once; one run at a time (lock `~/.fml_reddit_profile.lock`) |
+  | Reddit Chrome | CDP 9333, `~/.fml_reddit_profile` | `reddit_fetch.js` only; Elijah logs in once; one tab per campus, all sharing Reddit's quota (PLAYBOOK Part 1 Source 5) |
+
+  Every browser read failing with "Assertion error ... service_worker" means a site's service worker outlived its tab. Don't restart
+  Chrome: `aggregator/orphan_worker.js` (loaded by `shared_browser.js` and `render_clean.js`) makes the readers ignore it. Re-read the
+  pages crawled while it failed. With several campuses at once, 4 browser workers per campus at most: each attach waits on all open tabs.
 
   A fresh Chromium per site looked like a bot and lost every cookie and Cloudflare clearance. The scrape Chrome also
   passes DataDome interstitials on its own (The Deco's RealPage page, OSU): a site is "blocked" only after it fails
   there too.
 - **Several campuses at once** (ASU, UCF and OSU ran in parallel, 2026-12-14):
-  - one agent per campus; Reddit for all of them through ONE serial queue (`data/_reddit_queue/run.sh`), never in
-    parallel: parallel runs got every account 429'd for four hours;
+  - one agent per campus; Reddit runs from the main session, one tab per campus behind the shared quota gate
+    (`data/_reddit_queue/lanes_2026-12-15.sh`, PLAYBOOK Part 1 Source 5); campus agents never start it themselves;
   - every write to a shared file (`aggregator/listing_adapters*.py`, `layout_only.py`, `refresh_listings.py`,
     `data/*/listing_config.json`, `data/*/resolutions.json`) under the lock:
     `until mkdir ~/FML_rebuild/.cfg_edit.lock 2>/dev/null; do sleep 5; done` … `rmdir ~/FML_rebuild/.cfg_edit.lock`,
@@ -69,31 +73,31 @@ UT is the one exception: its plans live in the Find My Lease listing catalog, so
     (Stage 2b) on Sonnet, read-only, writing one JSON + one `.md` per campus. Claude in Chrome agents share the
     window: each opens and closes only its own tabs.
 
-## Stage 1. Discovery (PLAYBOOK_1)
+## Stage 1. Discovery (PLAYBOOK Part 1)
 
-1. Write `campuses/<slug>.json` (PLAYBOOK_1 §1). Include `neighbor_cities` (Bryan for College Station).
-2. Collect the hand sources (PLAYBOOK_1 §2: campus directory through Chrome → `recv_local.py`; Reddit with
+1. Write `campuses/<slug>.json` (PLAYBOOK Part 1 §1). Include `neighbor_cities` (Bryan for College Station).
+2. Collect the hand sources (PLAYBOOK Part 1 §2: campus directory through Chrome → `recv_local.py`; Reddit with
    `reddit_fetch.js`). Directories and listing sites are lead lists only: never a source of rent, photos, amenities
-   or the website (`common.is_ils`). Reddit is slow on purpose (varied 6-40 s pauses, rests, 429 backoff; PLAYBOOK_1
+   or the website (`common.is_ils`). Reddit is slow on purpose (varied 6-40 s pauses, rests, 429 backoff; PLAYBOOK Part 1
    Source 5): the 3-campus queue (OSU, ASU, UCF: ~400 threads) took about 2 h 20 min, after a 4 h 429 cooldown caused by parallel runs. Start it early and let the rest of Stage 1 run beside it.
 3. `aggregator/run_campus.sh <slug> [topN]` runs discovery → merge → roster → resolutions → enrichment → listings →
    `build_json`. Every response is cached, so a re-run after a usage-limit stop costs nothing. **Write the topN you
    used into `campuses/<slug>.json` as `"roster_top_n"`**: without it a later roster re-run can pull in buildings that
    were cut (ASU and UCF, 2026-12-15, had to be patched by hand; see "Changing the roster after the build").
-4. Check (PLAYBOOK_1 §5): identities verified, rebrands merged, offices and locators dropped, no hijacked domains,
+4. Check (PLAYBOOK Part 1 §5): identities verified, rebrands merged, offices and locators dropped, no hijacked domains,
    the reference list compared (`campus_completeness.py`). Fix by editing `data/<slug>/resolutions.json` and re-running.
-5. **Not-a-rental and too-small checks, before any pricing work** (PLAYBOOK_1 §5a-3). 16 of ~505 ASU/UCF/OSU buildings
+5. **Not-a-rental and too-small checks, before any pricing work** (PLAYBOOK Part 1 §5a-3). 16 of ~505 ASU/UCF/OSU buildings
    were priced for nothing and dropped later: HOA-only condo sites, for-sale towers, closures, a university-hall
    conversion, subsidized housing, a manager's office, a building outside the area, an address with no parcel,
    townhomes or condos with no manager, plexes under ~5 units. Each goes to `REJECT_PROPERTY_ROW` with its reason.
 
 Exit check: `data/<slug>/out/buildings.json` holds only `publish` buildings you would defend one by one.
 
-## Stage 2. Listing sources (PLAYBOOK_2 §4)
+## Stage 2. Listing sources (PLAYBOOK Part 2 §4)
 
 `enrich_listings.py` already tried every adapter and froze the winner per building in
 `data/<slug>/listing_config.json`. Since 2026-12-15 it also does, by itself, for every building still unpriced after
-the adapters (PLAYBOOK_2 §4r): follows one link to Apply / Availability / portal hosts / brochure PDFs and runs
+the adapters (PLAYBOOK Part 2 §4r): follows one link to Apply / Availability / portal hosts / brochure PDFs and runs
 detection there, reads a stated range or "from" rent off the building's own pages (`range_fallback`), records evidence
 for `no_public_pricing` (a quoted phrase and no portal link), flags layout pages whose rows have no plan names, and
 crawls the building's own domain before a corporate parent page. Read `coverage_flags` (`layout_qc:*`) and the tried
@@ -153,7 +157,7 @@ After Stage 2, ASU/UCF/OSU still had 127 buildings with no rent. Three search pa
 of which are real but have nothing to show (2026-12-14/15). Run them in this order, each on what the previous one left.
 Every pass is **read-only research** by a Sonnet agent with Claude in Chrome, in its own tabs. It writes
 `data/<slug>/<pass>.json` (one object per building: verdict, url, how the page shows prices, platform, price samples,
-notes) plus a short `.md`. An Opus builder then turns the finds into locked pins (reusing the catalog in PLAYBOOK_2
+notes) plus a short `.md`. An Opus builder then turns the finds into locked pins (reusing the catalog in PLAYBOOK Part 2
 §4) and patches them in with `--only --patch`.
 
 | Pass | Input | What it searches | ASU/UCF/OSU yield |
@@ -216,7 +220,7 @@ scraping them. `ADD` rows are inserted by `include_pinned`, not by `apply_resolu
 from an `ADD` row needs its `ADD` row changed too. Matching is by `original_name` = the roster's canonical name; a
 building with several resolution rows uses the last one.
 
-## Stage 3. Photos (PLAYBOOK_2 §5)
+## Stage 3. Photos (PLAYBOOK Part 2 §5)
 
 ```bash
 cd aggregator && python3 building_photos.py <slug>        # -> data/<slug>/out/photos.json
@@ -226,12 +230,23 @@ It reads the gallery, home and amenity pages the build saved (re-reading them li
 drops logos and plan drawings by name and by `plan_images.image_gate` (a flat border means a drawing), keeps 500×300
 or larger, and picks up to 5 with an exterior as the cover. **Then look at every photo** (`reference/photo_pass/sheet.py`
 makes contact sheets): stock people, other properties, the campus or a logo over the building are removed by hand
-from `photos.json`. A building with fewer than 3 gets a reason (PLAYBOOK_2 §5e).
+from `photos.json`. A building with fewer than 3 gets a reason (PLAYBOOK Part 2 §5e).
 
-Buildings still short after the automatic run follow the PLAYBOOK_2 §5b ladder: live re-read, headless render, then
+Buildings still short after the automatic run follow the PLAYBOOK Part 2 §5b ladder: live re-read, headless render, then
 **Claude in Chrome as the last fallback** for sites that block every headless route (`reference/photo_pass/
 browser_collect_images.js` + `recv_window_name.py`: Chrome collects the image URLs only; the image hosts download by
 script).
+
+**Target 5+ non-layout photos per building, no cap** (PLAYBOOK Part 3 R2.1). Buildings still short go through the Google
+Images wide pass (PLAYBOOK Part 2 §5f; same-building rules §5g; tools and step order in `aggregator/photo_wide/README.md`):
+
+```bash
+CAMPUSES="<slug>" python3 aggregator/photo_wide/coverage.py          # under-5 queue
+# browser: aggregator/photo_wide/google_sheet_tab.js, picks by eye, export, then
+python3 aggregator/photo_wide/load_dump.py <session.jsonl> <MARKER> <END> <work>/export/<round>_rows.json
+CAMPUSES="<slug>" PHOTO_WIDE_DIR=<work> python3 aggregator/photo_wide/merge_picks.py --dry   # then without --dry
+python3 aggregator/photo_wide_apply.py apply
+```
 
 ## Stage 4. Refresh twice
 
@@ -317,6 +332,6 @@ Stage 2.
 - [ ] Listing sources: live / locked / rescue (frozen) / no public pricing / failed; zero saved-page configs; no
       frozen rescue older than 14 days
 - [ ] Rows: total, priced, with plan image; two refreshes agree
-- [ ] Photos: buildings with 3+ checked photos, with fewer plus a reason, with none
+- [ ] Photos: buildings with 5+ checked non-layout photos (share of live), 3 to 4, fewer plus a reason, with none
 - [ ] Site: buildings mapped (`rmr_ids.json`), created, merged, hidden; review.md approved and applied building by building
 - [ ] Lessons written to `docs/lessons/<date>-<slug>-*.md` and the GROKBOT_HANDBOOK troubleshooting table

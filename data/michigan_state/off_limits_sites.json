@@ -1,0 +1,401 @@
+[
+ {
+  "host": "securecafe.com (lease portals of DTN Management) and dtnmgt.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request (dtnmgt.com 2026-12-15 15:54; haslettarmsapartments.securecafe.com 2026-12-15 16:20). Neither was tried again, and no other securecafe.com address was opened.",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 42,
+  "buildings": [
+   "Haslett Arms Apartments",
+   "Campus View Apartments",
+   "Cedar Greens",
+   "Americana Apartments",
+   "West Village",
+   "North Pointe Apartments",
+   "The Lodges",
+   "The Pines",
+   "Cedar Street Apartments",
+   "Studio House Apartments",
+   "Delta Arms Apartments",
+   "University Terrace",
+   "Auburn Place",
+   "Olde Farm Apartments",
+   "Waters Edge Apartments",
+   "Woodmere Apartments",
+   "Courtyard Flatlets Apartments",
+   "East Knolls",
+   "Woodside Apartments",
+   "Beechwood Apartments",
+   "Oakridge Apartments",
+   "The Linden",
+   "Riverwalk",
+   "Eastpoint Townlets",
+   "Burnt Tree",
+   "Holiday Townhomes",
+   "Stoneridge",
+   "Eastwind",
+   "Valley Forge",
+   "300 Grand",
+   "Ambassador Apartments",
+   "Okemos Village Apartments",
+   "Beech Townhomes",
+   "The Vista at the Heights",
+   "Cambria Townhomes",
+   "Countryway East Apartments",
+   "1016 Chester",
+   "Okemos Grand Reserve",
+   "Pine Lane",
+   "Brookport Apartments",
+   "Old Canton Apartments",
+   "Albert Apartments"
+  ],
+  "other_source": "Each building's own DTN site opens normally and names its layouts; where it embeds a public SightMap with open units we already have rents (about 20 DTN buildings). DTN's 2026 living guide prints no rent.",
+  "note": "MOST IMPORTANT LINE: one yes here covers the most buildings by far."
+ },
+ {
+  "host": "huboncampus.com/east-lansing (Core Spaces)",
+  "kind": "terms",
+  "reason": "Terms: do not \"use any robot, spider, scraper or other automated means\" to \"extract data\". robots.txt is empty.",
+  "opens_normally_in_browser": "yes (2026-12-16)",
+  "rents_visibly_shown": "yes: a \"Starting at\" rent per floor plan; leases are per person (\"based on the individual, not the unit\") and the home page says now leasing for Fall 2027",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Hub on Campus East Lansing"
+  ],
+  "other_source": "its public unit map (SightMap) lists the beds without prices",
+  "data_already_in_our_files": "579 unit rows without rent, amenities and photos, read 2026-12-15 before the rule",
+  "note": "The scan saw rents; none was put in our rows. The same terms probably cover the Hub and other Core Spaces buildings of other campuses."
+ },
+ {
+  "host": "hannahloftstownhomes.prospectportal.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request 2026-12-16 (robots.txt)",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Hannah Lofts and Townhomes"
+  ],
+  "other_source": "its own site opens and prints layouts with \"call for pricing\""
+ },
+ {
+  "host": "motorwheellofts.prospectportal.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request 2026-12-16 (robots.txt)",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Motor Wheel Lofts"
+  ],
+  "other_source": "its own page prints one undated range (not used)"
+ },
+ {
+  "host": "choosefoundation.com",
+  "kind": "bot check",
+  "reason": "One ordinary page load worked on 2026-12-15; the next loads got a bot check",
+  "opens_normally_in_browser": "once on 2026-12-15, then refused",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 3,
+  "buildings": [
+   "The Tower",
+   "The Gates",
+   "The Manor"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "mrdapartments.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "MRD Apartments"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "stoddardlivingcenter.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Stoddard Student Living Center"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "liveathillcrestvillage.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Hillcrest Village"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "raleighhouseapts.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Raleigh House Apartments"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "flatzliving.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Pacific Flatz Apartments"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "homesteadel.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Homestead Apartments"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "coolidgeplacetownhomes.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Coolidge Place"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "liveatashtonlake.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Ashton Lake Apartments"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "hamiltontraceapartments.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Hamilton Trace Apartments"
+  ],
+  "other_source": "manager Monarch (monarchinvestment.com) also shows a bot check"
+ },
+ {
+  "host": "nemoketrailsapartments.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Nemoke Trails Apartments"
+  ],
+  "other_source": "manager Monarch (monarchinvestment.com) also shows a bot check"
+ },
+ {
+  "host": "hiddentreeapartments.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Hidden Tree Apartments"
+  ],
+  "other_source": "manager Monarch (monarchinvestment.com) also shows a bot check"
+ },
+ {
+  "host": "castlepointeapartments.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Castle Pointe Apartments"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "trapperscoveapts.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Trappers Cove Apartments"
+  ],
+  "other_source": "manager Edward Rose (edwardrose.com) also shows a bot check"
+ },
+ {
+  "host": "blvdwestapartments.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "BLVD West Apartments"
+  ],
+  "other_source": null
+ },
+ {
+  "host": "livecampusvillage.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Campus Village"
+  ],
+  "other_source": "Greystar's own page was read: layouts, no rent"
+ },
+ {
+  "host": "liveskyvue.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "SkyVue"
+  ],
+  "other_source": "Greystar's own page was read: layouts, no rent"
+ },
+ {
+  "host": "livebluespruceapartments.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 0,
+  "buildings": [],
+  "other_source": "Blue Spruce is priced from its manager Morleigh"
+ },
+ {
+  "host": "theviewoncollins.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 0,
+  "buildings": [],
+  "other_source": "priced from its manager Greystar"
+ },
+ {
+  "host": "stonehedgemi.prospectportal.com",
+  "kind": "bot check",
+  "reason": "HTTP 403 bot check page on one plain request",
+  "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+  "rents_visibly_shown": "not known",
+  "unpriced_buildings_covered": 0,
+  "buildings": [],
+  "other_source": "Stonehedge is priced from its own site (see below)"
+ },
+ {
+  "host": "primehousinggroup.com",
+  "kind": "robots",
+  "reason": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)",
+  "opens_normally_in_browser": "yes (2026-12-15)",
+  "rents_visibly_shown": "yes: a Fall 2027 price table",
+  "unpriced_buildings_covered": 1,
+  "buildings": [
+   "Beal Street Apartments"
+  ],
+  "other_source": null,
+  "data_already_in_our_files": "rents of 7 buildings: Lowebrook, Cedarbrook, Cedarview East, Cedarview West, Norwood, Riverside, Stoddard Apartments; layouts and amenities of all 8",
+  "note": "read 2026-12-15 before the rule; not removed. Elijah decides: keep, or take out. Do not read the site again at a refresh without his yes."
+ },
+ {
+  "host": "www.hrirentals.com (Hagan Realty)",
+  "kind": "robots",
+  "reason": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed). Its price list is a Google Sheet it publishes",
+  "opens_normally_in_browser": "yes (2026-12-15)",
+  "rents_visibly_shown": "yes, for some buildings",
+  "unpriced_buildings_covered": 5,
+  "buildings": [
+   "Albert Townhomes",
+   "Appletree Apartments",
+   "Durand Apartments",
+   "911 E Grand River",
+   "136 Durand"
+  ],
+  "other_source": null,
+  "data_already_in_our_files": "rents of 2 buildings (Dean Apartments, 125 N Hagadorn); layouts and amenities of all 7",
+  "note": "read 2026-12-15 before the rule; not removed. Elijah decides: keep, or take out. Do not read the site again at a refresh without his yes."
+ },
+ {
+  "host": "thequarterseastlansing.com",
+  "kind": "robots",
+  "reason": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)",
+  "opens_normally_in_browser": "yes (2026-12-15)",
+  "rents_visibly_shown": "no",
+  "unpriced_buildings_covered": 2,
+  "buildings": [
+   "The Quarters East Lansing",
+   "The Cottages East Lansing"
+  ],
+  "other_source": null,
+  "data_already_in_our_files": "layouts and amenities of both",
+  "note": "read 2026-12-15 before the rule; not removed. Elijah decides: keep, or take out. Do not read the site again at a refresh without his yes."
+ },
+ {
+  "host": "www.liveattimberlakeapts.com",
+  "kind": "robots",
+  "reason": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)",
+  "opens_normally_in_browser": "yes (2026-12-15)",
+  "rents_visibly_shown": "yes",
+  "unpriced_buildings_covered": 0,
+  "buildings": [],
+  "other_source": null,
+  "data_already_in_our_files": "14 priced rows of Timber Lake Apartments",
+  "note": "read 2026-12-15 before the rule; not removed. Elijah decides: keep, or take out. Do not read the site again at a refresh without his yes."
+ },
+ {
+  "host": "www.liveatstonehedgeapts.com",
+  "kind": "robots",
+  "reason": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)",
+  "opens_normally_in_browser": "yes (2026-12-15)",
+  "rents_visibly_shown": "yes",
+  "unpriced_buildings_covered": 0,
+  "buildings": [],
+  "other_source": null,
+  "data_already_in_our_files": "1 priced row of Stonehedge Apartments",
+  "note": "read 2026-12-15 before the rule; not removed. Elijah decides: keep, or take out. Do not read the site again at a refresh without his yes."
+ }
+]

@@ -1,0 +1,249 @@
+{
+ "name": "Michigan State University",
+ "short": [
+  "MSU",
+  "Michigan State"
+ ],
+ "city": "East Lansing",
+ "state": "MI",
+ "center": [
+  42.73,
+  -84.481
+ ],
+ "core_radius_m": 2200,
+ "max_radius_m": 9000,
+ "neighborhoods": [
+  {
+   "name": "Downtown East Lansing",
+   "center": [
+    42.736,
+    -84.485
+   ],
+   "radius_m": 600,
+   "source": "City of East Lansing Neighborhood Association Map (DocumentCenter/View/1917) 'Downtown'; directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.74,-84.49 (22 rows: The Abbot, Albert, Campus View)"
+  },
+  {
+   "name": "Cedar Village",
+   "center": [
+    42.7315,
+    -84.47
+   ],
+   "radius_m": 700,
+   "source": "Cedar Village Apartments, 1000 Village Dr; directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.73,-84.47 (19 rows: Cedar Greens, River Park, Eden Roc, Americana)"
+  },
+  {
+   "name": "Bailey",
+   "center": [
+    42.7385,
+    -84.476
+   ],
+   "radius_m": 700,
+   "source": "City of East Lansing Neighborhood Association Map (DocumentCenter/View/1917) 'Bailey'; directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.74,-84.48 (13 rows)"
+  },
+  {
+   "name": "Oakwood and Glencairn",
+   "center": [
+    42.744,
+    -84.489
+   ],
+   "radius_m": 900,
+   "source": "City of East Lansing Neighborhood Association Map (DocumentCenter/View/1917) 'Oakwood', 'Glencairn'; directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.74,-84.49 (Hillcrest, Evergreen, Beech)"
+  },
+  {
+   "name": "West Side Chesterfield Hills and Harrison",
+   "center": [
+    42.737,
+    -84.501
+   ],
+   "radius_m": 900,
+   "source": "City of East Lansing Neighborhood Association Map (DocumentCenter/View/1917) 'Chesterfield Hills', 'Harvard Cowley', 'Glenmoor'; directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.74,-84.50 (9 rows)"
+  },
+  {
+   "name": "Hagadorn and Haslett Road",
+   "center": [
+    42.746,
+    -84.46
+   ],
+   "radius_m": 1200,
+   "source": "City of East Lansing Neighborhood Association Map (DocumentCenter/View/1917) 'Hagadorn', 'Walnut Heights'; directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.75,-84.46 (8 rows: Hull Flats, Woodside, Stoneridge)"
+  },
+  {
+   "name": "Hannah and South Hagadorn",
+   "center": [
+    42.718,
+    -84.46
+   ],
+   "radius_m": 1300,
+   "source": "directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.71/42.72,-84.46 (Lodges of East Lansing, Hannah Lofts, Hamptons, River Glen)"
+  },
+  {
+   "name": "Trowbridge and Red Cedar",
+   "center": [
+    42.7215,
+    -84.495
+   ],
+   "radius_m": 900,
+   "source": "City of East Lansing Neighborhood Association Map (DocumentCenter/View/1917) 'Red Cedar' (neighbourhood page /206); directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.72,-84.50 / 42.73,-84.50 (Trowbridge Lofts)"
+  },
+  {
+   "name": "Frandor and East Lansing border, Michigan Ave",
+   "center": [
+    42.733,
+    -84.515
+   ],
+   "radius_m": 1000,
+   "source": "directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.73,-84.51 / 42.73,-84.52 (Skyvue, Gateway Lofts, Riverwalk, Lodges)"
+  },
+  {
+   "name": "Eastern Lansing",
+   "center": [
+    42.733,
+    -84.535
+   ],
+   "radius_m": 1200,
+   "source": "directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.73,-84.54 (Magnolia House); Michigan Ave corridor, City of Lansing"
+  },
+  {
+   "name": "Northwind and East Grand River",
+   "center": [
+    42.729,
+    -84.448
+   ],
+   "radius_m": 1200,
+   "source": "directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.73,-84.46 / 42.72,-84.45 (Red Cedar Flats, Collingwood, Foundation The Tower, Northwind Dr)"
+  },
+  {
+   "name": "Abbot and Saginaw",
+   "center": [
+    42.756,
+    -84.488
+   ],
+   "radius_m": 1400,
+   "source": "City of East Lansing Neighborhood Association Map (DocumentCenter/View/1917) 'Whitehills', 'Northern Meadows', 'Tamarisk'; directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.76,-84.48 / 42.75,-84.49 (The Pines, Abbott Pointe, 25 East)"
+  },
+  {
+   "name": "Lake Lansing Road West",
+   "center": [
+    42.756,
+    -84.509
+   ],
+   "radius_m": 1300,
+   "source": "City of East Lansing Neighborhood Association Map (DocumentCenter/View/1917) 'Harrison Meadows', 'Chartwell'; directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.75,-84.51 (Valley Forge, Woodbrook Village, Burnt Tree)"
+  },
+  {
+   "name": "Chandler Crossings",
+   "center": [
+    42.774,
+    -84.486
+   ],
+   "radius_m": 1400,
+   "source": "City of East Lansing Neighborhood Association Map (DocumentCenter/View/1917) 'Crossings', 'Hawk Nest'; directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.77,-84.49 (Club, Village and Landings at Chandler Crossings, The Rocks, Block 36)"
+  },
+  {
+   "name": "Meridian and Okemos West",
+   "center": [
+    42.719,
+    -84.433
+   ],
+   "radius_m": 2200,
+   "source": "directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.72,-84.44 / 42.71,-84.44 (Berrytree, Waterbury Place)"
+  },
+  {
+   "name": "Haslett and Lake Lansing",
+   "center": [
+    42.748,
+    -84.433
+   ],
+   "radius_m": 2200,
+   "source": "directory cell (offcampushousing.msu.edu, 147 rows, 2026-12-15) 42.77,-84.41 / 42.76,-84.46 (Carriage Hill East, Meridian Township)"
+  }
+ ],
+ "subreddits": [
+  "msu",
+  "lansing"
+ ],
+ "city_words": [
+  "east",
+  "lansing",
+  "okemos",
+  "haslett",
+  "michigan",
+  "msu",
+  "spartan",
+  "spartans",
+  "mi"
+ ],
+ "neighbor_cities": [
+  "Lansing",
+  "Okemos",
+  "Haslett",
+  "Bath",
+  "DeWitt",
+  "Meridian Township",
+  "Williamston"
+ ],
+ "rcp_urls": [
+  "https://offcampushousing.msu.edu/listing"
+ ],
+ "ils_hosts": [
+  "offcampushousing.msu.edu"
+ ],
+ "pm_radius_m": 7000,
+ "extra_pm_sites": [
+  "http://www.primehousinggroup.com/",
+  "https://victoryeastlansing.com/",
+  "https://www.cuddebackrealestate.com/",
+  "https://www.hunterlansing.com/",
+  "https://choosefoundation.com/",
+  "https://www.spartan.coop/housing/our-houses/",
+  "https://ccmleasing.com/",
+  "https://www.cronmgt.com/",
+  "https://www.mthmgt.com/",
+  "https://www.hrirentals.com/",
+  "https://hudginsrealty.com/",
+  "https://www.mrdapartments.com/",
+  "https://www.morleighinc.com/",
+  "https://www.garnorealestate.com/",
+  "https://redoakmanagement.com/",
+  "https://dpmgprime.com/",
+  "https://www.lansingrentalproperties.com/",
+  "https://www.msuhousesforrent.com/",
+  "https://www.bgcommunities.com/",
+  "https://www.mccardelmgt.com/",
+  "https://www.gillespieliving.com/"
+ ],
+ "roster_top_n": 400,
+ "walk_target": {
+  "kind": "polygon",
+  "note": "main campus edges: East Grand River Avenue, Bogue Street, Wilson Road, South Harrison Road, Michigan Avenue; corners are OpenStreetMap intersection nodes (aggregator/campus_geofence.py, 2026-12-15). Inside: the classroom core (Wells, Engineering, Business, Chemistry, Comm Arts, old campus) and Case Hall, where James Madison College teaches. Outside: Brody west of Harrison, Vet Med / farms / research south of Wilson, East neighbourhood halls east of Bogue. The west part also holds the stadium and Breslin.",
+  "points": [
+   [
+    42.735426,
+    -84.484424
+   ],
+   [
+    42.731912,
+    -84.472004
+   ],
+   [
+    42.72324,
+    -84.471897
+   ],
+   [
+    42.722312,
+    -84.493808
+   ],
+   [
+    42.733539,
+    -84.493572
+   ]
+  ],
+  "edge_names": [
+   "east_grand_river_avenue",
+   "bogue_street",
+   "wilson_road",
+   "south_harrison_road",
+   "michigan_avenue"
+  ]
+ }
+}

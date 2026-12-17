@@ -1,0 +1,214 @@
+# Completeness: University of Florida
+
+Reference buildings: 610
+Roster rows: 315
+Reference names absent from the roster: 202
+
+## Causes
+
+- **ranked_below_cut** (202): A real building can rank below the top-N cut (small condo, few reviews, no Reddit). Pinned and ADD buildings are unioned into the enrich set after the cut. campus_completeness.py reports every reference name that the cut dropped.
+
+## Missing
+
+- Old Row [n/a] cause `ranked_below_cut`
+- On20 [n/a] cause `ranked_below_cut`
+- The Crossing [n/a] cause `ranked_below_cut`
+- Lux 13 [n/a] cause `ranked_below_cut`
+- Aspen Ridge [n/a] cause `ranked_below_cut`
+- 88th Street Cottages [n/a] cause `ranked_below_cut`
+- Bridgelight Townhomes [n/a] cause `ranked_below_cut`
+- Eagle Point Villas [n/a] cause `ranked_below_cut`
+- The Courtyards Student Apartments [n/a] cause `ranked_below_cut`
+- Upper Westside Apartments [n/a] cause `ranked_below_cut`
+- Allen's Park Condominiums [n/a] cause `ranked_below_cut`
+- Archer Lane Condominiums [n/a] cause `ranked_below_cut`
+- Archer Place Condominiums [n/a] cause `ranked_below_cut`
+- Campus Station Condominiums [n/a] cause `ranked_below_cut`
+- Casablanca West Condominiums [n/a] cause `ranked_below_cut`
+- Emerson Condominiums [n/a] cause `ranked_below_cut`
+- First at Seventh Condominiums [n/a] cause `ranked_below_cut`
+- Hailey Forest Condominiums [n/a] cause `ranked_below_cut`
+- Lofts At W. University Ave Condominiums [n/a] cause `ranked_below_cut`
+- Mill Pond and Monticello Condominiums [n/a] cause `ranked_below_cut`
+- Oxford Terrace I Condominiums [n/a] cause `ranked_below_cut`
+- Oxford Terrace II Condominiums [n/a] cause `ranked_below_cut`
+- The Gables Condominiums [n/a] cause `ranked_below_cut`
+- University Commons Condominiums [n/a] cause `ranked_below_cut`
+- Lux 13 [n/a] cause `ranked_below_cut`
+- Royal Village Apartments [n/a] cause `ranked_below_cut`
+- Mirabella [n/a] cause `ranked_below_cut`
+- Townhome close to campus [n/a] cause `ranked_below_cut`
+- Countryside by the University [n/a] cause `ranked_below_cut`
+- Stylish 4/4 condo. [n/a] cause `ranked_below_cut`
+- Cabana Beach Gainesville [n/a] cause `ranked_below_cut`
+- Oakbrook Walk [n/a] cause `ranked_below_cut`
+- Wildflower Appartments [n/a] cause `ranked_below_cut`
+- The Standard Private Room [n/a] cause `ranked_below_cut`
+- Country Village Apartments [n/a] cause `ranked_below_cut`
+- Private tiny house close to campus [n/a] cause `ranked_below_cut`
+- Sublease - Midtown Apartments [n/a] cause `ranked_below_cut`
+- Monarch (close to campus) [n/a] cause `ranked_below_cut`
+- Campus View [n/a] cause `ranked_below_cut`
+- Courtyards Student Apartments [n/a] cause `ranked_below_cut`
+- Lark Gainesville 4x4 [n/a] cause `ranked_below_cut`
+- Hub Gainesville University [n/a] cause `ranked_below_cut`
+- Hub Gainesville 3rd Ave [n/a] cause `ranked_below_cut`
+- Looking Glass Apartments [n/a] cause `ranked_below_cut`
+- St. Charles Apartments [n/a] cause `ranked_below_cut`
+- Nine 31 Apartments [n/a] cause `ranked_below_cut`
+- Monarch [n/a] cause `ranked_below_cut`
+- Highbranch 3x3 Sublet [n/a] cause `ranked_below_cut`
+- Lux 13 complex [n/a] cause `ranked_below_cut`
+- The Enclave Apartments [n/a] cause `ranked_below_cut`
+- Royal Village Apartments [n/a] cause `ranked_below_cut`
+- Lyons Corner Apartments [n/a] cause `ranked_below_cut`
+- The Courtyards Apartments [n/a] cause `ranked_below_cut`
+- Cottage Grove at Gainesville 3x3 Sublet 😊 [n/a] cause `ranked_below_cut`
+- Deluxe bed/bath in 2x2 at On20! [n/a] cause `ranked_below_cut`
+- The Continuum - Studio Relet [n/a] cause `ranked_below_cut`
+- 🌴 Cabana Beach Sublease 🌴 [n/a] cause `ranked_below_cut`
+- Duplex 3 blocks from Stadium [n/a] cause `ranked_below_cut`
+- House [n/a] cause `ranked_below_cut`
+- BRAND NEW CONSTRUCTION / PLEASANT PARK [n/a] cause `ranked_below_cut`
+- Campus View South - by Sorority Row [n/a] cause `ranked_below_cut`
+- Affordable Student Housing [n/a] cause `ranked_below_cut`
+- Upstairs of duplex [n/a] cause `ranked_below_cut`
+- Sweetwater Gainesville Sublet Available [n/a] cause `ranked_below_cut`
+- Furnished Fabulous Victorian [n/a] cause `ranked_below_cut`
+- Nantucket Walk Apartments [n/a] cause `ranked_below_cut`
+- One 1/1 bedrooms in a 4/4 house [n/a] cause `ranked_below_cut`
+- Royal Village Apts [n/a] cause `ranked_below_cut`
+- Townhome close to campus [n/a] cause `ranked_below_cut`
+- Y-227 2811 S.W. Archer Rd. [n/a] cause `ranked_below_cut`
+- Lux 13 Apartments, 1.5 Miles from Campus [n/a] cause `ranked_below_cut`
+- Campus Edge Condominiums Unit 1012 [n/a] cause `ranked_below_cut`
+- University Commons - Apt 239 Building J [n/a] cause `ranked_below_cut`
+- College Manor 1-Bedroom Apartment Near UF [n/a] cause `ranked_below_cut`
+- The Enclave 3x3 Lease Takeover [n/a] cause `ranked_below_cut`
+- Close to Campus 1BR ($500 Move In Bonus) [n/a] cause `ranked_below_cut`
+- Savion Park (5 min walk to campus) [n/a] cause `ranked_below_cut`
+- The Continuum Apartments [n/a] cause `ranked_below_cut`
+- Beautiful Home on Fourth next to Campus [n/a] cause `ranked_below_cut`
+- Continuum Apartments [n/a] cause `ranked_below_cut`
+- Cascades Apt - full apt available [n/a] cause `ranked_below_cut`
+- UNIVERSITY TERRACE [n/a] cause `ranked_below_cut`
+- The Hub on University [n/a] cause `ranked_below_cut`
+- Tiger Bay Apartments [n/a] cause `ranked_below_cut`
+- The Oaks Apartments [n/a] cause `ranked_below_cut`
+- Suburban Apartments [n/a] cause `ranked_below_cut`
+- Stratford Court Apartments [n/a] cause `ranked_below_cut`
+- Southfork Oaks [n/a] cause `ranked_below_cut`
+- Solaria North Apartments [n/a] cause `ranked_below_cut`
+- Santa Fe Trace Apartments [n/a] cause `ranked_below_cut`
+- Pinnacle Point Apartments [n/a] cause `ranked_below_cut`
+- Pinewood Apartments II [n/a] cause `ranked_below_cut`
+- Pinewood Apartments I [n/a] cause `ranked_below_cut`
+- Pine Ridge Apartments [n/a] cause `ranked_below_cut`
+- Pine Meadow Apartments [n/a] cause `ranked_below_cut`
+- Parkside Apartments II [n/a] cause `ranked_below_cut`
+- Park 16th Apartments [n/a] cause `ranked_below_cut`
+- Palmetto Walk [n/a] cause `ranked_below_cut`
+- Oak Ridge Apartments [n/a] cause `ranked_below_cut`
+- Mount Vernon [n/a] cause `ranked_below_cut`
+- Mill Run Apartments [n/a] cause `ranked_below_cut`
+- McCoy Apartments [n/a] cause `ranked_below_cut`
+- Margaret Manor [n/a] cause `ranked_below_cut`
+- Majestic Oaks [n/a] cause `ranked_below_cut`
+- Madison on 20th [n/a] cause `ranked_below_cut`
+- Madison Manor [n/a] cause `ranked_below_cut`
+- Madison Cove Apartments [n/a] cause `ranked_below_cut`
+- Little Pines Apartments [n/a] cause `ranked_below_cut`
+- Lewis Place at Ironwood Apartments [n/a] cause `ranked_below_cut`
+- Kensington South Apartments [n/a] cause `ranked_below_cut`
+- Jackson Square Apartments [n/a] cause `ranked_below_cut`
+- Heritage Oaks Carriagehouses [n/a] cause `ranked_below_cut`
+- Hayes House Apartments [n/a] cause `ranked_below_cut`
+- Hampton Court Apartments [n/a] cause `ranked_below_cut`
+- Greystone apartments [n/a] cause `ranked_below_cut`
+- GreenLeaf [n/a] cause `ranked_below_cut`
+- Graduate II Apartments [n/a] cause `ranked_below_cut`
+- Gazebo Gardens [n/a] cause `ranked_below_cut`
+- Gardenia Gardens [n/a] cause `ranked_below_cut`
+- Forest Green Apartments [n/a] cause `ranked_below_cut`
+- Eden Park at Ironwood [n/a] cause `ranked_below_cut`
+- Deerwood Apartments [n/a] cause `ranked_below_cut`
+- Cricket Club II [n/a] cause `ranked_below_cut`
+- Creek Forest [n/a] cause `ranked_below_cut`
+- Cottages at Norman Apartments [n/a] cause `ranked_below_cut`
+- Center Court [n/a] cause `ranked_below_cut`
+- Carver Gardens [n/a] cause `ranked_below_cut`
+- Campus Point [n/a] cause `ranked_below_cut`
+- Camden Court Apartments [n/a] cause `ranked_below_cut`
+- Bella Vista Village [n/a] cause `ranked_below_cut`
+- Bel Air Apartments – Village West [n/a] cause `ranked_below_cut`
+- Bailey Estates [n/a] cause `ranked_below_cut`
+- Atrium at Gainesville [n/a] cause `ranked_below_cut`
+- Ashton Lane Apartments [n/a] cause `ranked_below_cut`
+- Asbury Park Apartments [n/a] cause `ranked_below_cut`
+- Archstone Apartments [n/a] cause `ranked_below_cut`
+- Archer Court [n/a] cause `ranked_below_cut`
+- Eagle Point Villas [n/a] cause `ranked_below_cut`
+- Williamsburg Village [n/a] cause `ranked_below_cut`
+- Whisperwood [n/a] cause `ranked_below_cut`
+- Village Crossing [n/a] cause `ranked_below_cut`
+- Verdant Cove [n/a] cause `ranked_below_cut`
+- Uptown Village [n/a] cause `ranked_below_cut`
+- Treehouse Village [n/a] cause `ranked_below_cut`
+- Towne Parc [n/a] cause `ranked_below_cut`
+- Tower 24 [n/a] cause `ranked_below_cut`
+- Tivoli [n/a] cause `ranked_below_cut`
+- The Palms of Archer [n/a] cause `ranked_below_cut`
+- The Grove Villas [n/a] cause `ranked_below_cut`
+- The Crossing at Santa Fe [n/a] cause `ranked_below_cut`
+- The Continuum Apartments [n/a] cause `ranked_below_cut`
+- The Bartram [n/a] cause `ranked_below_cut`
+- Sunrise Villas [n/a] cause `ranked_below_cut`
+- Stoneridge [n/a] cause `ranked_below_cut`
+- St. Croix [n/a] cause `ranked_below_cut`
+- Spyglass [n/a] cause `ranked_below_cut`
+- Social 28 [n/a] cause `ranked_below_cut`
+- Silver Creek [n/a] cause `ranked_below_cut`
+- Retreat at Magnolia Parke [n/a] cause `ranked_below_cut`
+- Phoenix Villas [n/a] cause `ranked_below_cut`
+- Park Lane [n/a] cause `ranked_below_cut`
+- Park Avenue [n/a] cause `ranked_below_cut`
+- Oakgate Apartments [n/a] cause `ranked_below_cut`
+- Oakbrook Walk [n/a] cause `ranked_below_cut`
+- Oak Glade [n/a] cause `ranked_below_cut`
+- Nantucket Walk [n/a] cause `ranked_below_cut`
+- Looking Glass Apartments [n/a] cause `ranked_below_cut`
+- Liv [n/a] cause `ranked_below_cut`
+- Lakewood Villas [n/a] cause `ranked_below_cut`
+- Lake Crossing [n/a] cause `ranked_below_cut`
+- Huntington Lakes [n/a] cause `ranked_below_cut`
+- Hunters Run [n/a] cause `ranked_below_cut`
+- Hunters Crossing [n/a] cause `ranked_below_cut`
+- Creekwood [n/a] cause `ranked_below_cut`
+- Cottage Grove [n/a] cause `ranked_below_cut`
+- Stratford Court Apartments [n/a] cause `ranked_below_cut`
+- Solaria North Apartments [n/a] cause `ranked_below_cut`
+- Madison Manor [n/a] cause `ranked_below_cut`
+- GreenLeaf [n/a] cause `ranked_below_cut`
+- Ashton Lane Apartments [n/a] cause `ranked_below_cut`
+- Eagle Point Villas [n/a] cause `ranked_below_cut`
+- Uptown Village [n/a] cause `ranked_below_cut`
+- The Crossing at Santa Fe [n/a] cause `ranked_below_cut`
+- Phoenix Villas [n/a] cause `ranked_below_cut`
+- Chelsea [n/a] cause `ranked_below_cut`
+- Williamsburg Village [n/a] cause `ranked_below_cut`
+- Verdant Cove [n/a] cause `ranked_below_cut`
+- The Continuum Apartments [n/a] cause `ranked_below_cut`
+- The Bartram [n/a] cause `ranked_below_cut`
+- Spyglass [n/a] cause `ranked_below_cut`
+- Park Lane [n/a] cause `ranked_below_cut`
+- Oak Glade [n/a] cause `ranked_below_cut`
+- Lakewood Villas [n/a] cause `ranked_below_cut`
+- Lake Crossing [n/a] cause `ranked_below_cut`
+- Huntington Lakes [n/a] cause `ranked_below_cut`
+- Hunters Run [n/a] cause `ranked_below_cut`
+- Hunters Crossing [n/a] cause `ranked_below_cut`
+- Creekwood [n/a] cause `ranked_below_cut`
+- Bridgelight [n/a] cause `ranked_below_cut`
+- Aspen Ridge [n/a] cause `ranked_below_cut`
+- Arbor [n/a] cause `ranked_below_cut`
+- Addison Lane [n/a] cause `ranked_below_cut`

@@ -198,6 +198,16 @@ def main():
                                  json.loads(mp.read_text()) if mp.exists() else {}, cfg, fetch=False)
             except Exception:
                 pass
+        # Opt-in pin flags (FIU 2026-12-15, seen by eye on the plan contact sheet): params.drop_images = substrings of
+        # image URLs that are not plans ("coming soon" cards, a listing's cover photo; "*" = all), params.drop_rows =
+        # regex of labels that are not plans (a SightMap test plan named TEMP).
+        if params.get("drop_rows"):
+            rows = [r for r in rows if not re.search(params["drop_rows"], r.get("name") or "")]
+        if params.get("drop_images"):
+            for r in rows:
+                if any(x == "*" or x in (r.get("layout_image_url") or "") for x in params["drop_images"]):
+                    r["layout_image_url"] = None
+                    r.pop("layout_image_how", None)
         # Fix 7 (postmortem 2026-12-14): layout QC on the build's saved pages; report only, rows unchanged
         rdq = cfg["dir"] / "raw" / p["objectID"]
         if rdq.exists():
@@ -208,13 +218,24 @@ def main():
                     qc_lines.append(f"- {p['objectID']} ({p['backend']}): {fl.split(':', 1)[1].replace('_', ' ')}")
             except Exception:
                 pass
-        if not rows:
+        empty_ok = bool(not rows and status == "ok" and params.get("empty_ok"))     # a brokerage list with nothing at this community today: no rows, no stub
+        kept_prev = False
+        if rows and all(r.get("name") == "(extraction failed)" for r in rows):      # locked pins arrive with the stub already made (NYU 2026-12-16: a
+            rows = []                                                               # crashed page reader wiped six priced buildings while status said ok)
+        if not rows and not empty_ok:
+            # copy-and-compare rule (2026-12-16): a failed fetch never replaces the last good rows with a stub, at every campus
+            _good = [u for u in prev_by.get(p["objectID"], []) if u.get("name") != "(extraction failed)"]
+            if _good:
+                rows = [{k: v for k, v in u.items() if k not in ("objectID", "property_objectID")} for u in _good]
+                kept_prev = True
+                qc_lines.append(f"- {p['objectID']} ({p['backend']}): refresh failed ({status[:60]}); kept {len(rows)} row(s) of the previous good run")
+        if not rows and not empty_ok:
             rows = [{"name": "(extraction failed)", "availability": f"extractor status: {status}", "price_min": None,
                      "price_status": "not_publicly_listed", "adapter": p["backend"], "source_url": p["url"]}]
         for i, r in enumerate(rows):
-            units.append({"objectID": f"{p['objectID']}__{i}", "property_objectID": p["objectID"], **r, "scraped_at": today})
-        ok = rows[0]["name"] != "(extraction failed)"
-        pm_new = median([r.get("price_min") for r in rows])
+            units.append({"objectID": f"{p['objectID']}__{i}", "property_objectID": p["objectID"], **r, "scraped_at": (r.get("scraped_at") if kept_prev else None) or today})
+        ok = empty_ok or rows[0]["name"] != "(extraction failed)"
+        pm_new = median([r.get("price_min") for r in rows]) if rows else None
         pm_old = median([u.get("price_min") for u in prev_by.get(p["objectID"], [])])
         swing = pm_new and pm_old and abs(pm_new - pm_old) / pm_old > SWING
         log.append({"objectID": p["objectID"], "backend": p["backend"], "status": status, "ok": ok, "fetch_s": round(took, 1), "rows": len(rows) if ok else 0,

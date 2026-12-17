@@ -33,7 +33,7 @@ UNIT = re.compile(r"\s*(#|unit|apt\.?|suite|ste\.?)\s*[\w-]+\s*$", re.I)
 SKIP_RCP = {"House", "Duplex", "Room", "Townhouse", "Sublet"}
 
 
-# Entity rules (A&M 2026-11-17 review, docs/PLAYBOOK_1_DISCOVERY.md 5c). A candidate is a rentable COMMUNITY only if
+# Entity rules (A&M 2026-11-17 review, docs/PLAYBOOK.md (Part 1) 5c). A candidate is a rentable COMMUNITY only if
 # it is not one of these. Each rule records a positive reason; rejected rows go to cand_rejected.json for audit.
 FACILITY = re.compile(r"community cent(er|re)|clubhouse|club house|leasing (office|center)|\bfacilit(y|ies)\b|"
                       r"student cent(er|re)|\bmsc\b|\bservices?\b|\bresources\b|\bdepartment\b|\bit sys", re.I)
@@ -205,6 +205,11 @@ def cluster(cfg, rows):
                 same_pid = a.get("place_id") and a.get("place_id") == b.get("place_id")
                 same_addr = a["_a"] and a["_a"] == b["_a"]
                 s = name_sim(a["_n"], b["_n"])
+                # opt-in (campuses/<slug>.json "address_named_stock": true): towns whose buildings are named by street
+                # address. "303 E White St" and "305 E White St" score > 90 but are two buildings.
+                if cfg.get("address_named_stock") and not same_pid and not same_addr and street_number(a["name"]) \
+                        and street_number(b["name"]) and street_number(a["name"]) != street_number(b["name"]):
+                    continue
                 # an address-as-name ("2400 Nueces") vs a real name at the same spot
                 if same_pid or same_addr or (d <= 60 and s >= 85) or s >= 92:
                     if same_addr and s < 50 and a["fam"] == b["fam"] == "places" and d > 25:

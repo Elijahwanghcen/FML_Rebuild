@@ -1,0 +1,3102 @@
+# Completeness: University of Minnesota Twin Cities
+
+Reference buildings: 3723
+Roster rows: 251
+Reference names absent from the roster: 3086
+
+## Causes
+
+- **ranked_below_cut** (3085): A real building can rank below the top-N cut (small condo, few reviews, no Reddit). Pinned and ADD buildings are unioned into the enrich set after the cut. campus_completeness.py reports every reference name that the cut dropped.
+- **name_collision** (1): Distinct buildings that share a leasing office or a brand (Quarters houses, 1883 Cameron vs Montgomery, Town Lake names, Halstead vs Nueces) stay separate pins. Do not alias them together because the street matches.
+
+## Missing
+
+- 1118 7th St SE [n/a] cause `ranked_below_cut`
+- 1120 5th St SE [n/a] cause `ranked_below_cut`
+- 115 5th St NE [n/a] cause `ranked_below_cut`
+- 1206 5th St SE [n/a] cause `ranked_below_cut`
+- 124 4th St SE [n/a] cause `ranked_below_cut`
+- 125 7th St SE [n/a] cause `ranked_below_cut`
+- 13 5th St NE [n/a] cause `ranked_below_cut`
+- 1313 Como Ave SE [n/a] cause `ranked_below_cut`
+- 135 Seymour Pl SE [n/a] cause `ranked_below_cut`
+- 1414 7th St SE [n/a] cause `ranked_below_cut`
+- 142 Emerald St [n/a] cause `ranked_below_cut`
+- 1515 4th St S [n/a] cause `ranked_below_cut`
+- 1523 Como Ave SE [n/a] cause `ranked_below_cut`
+- 1530 6th St S [n/a] cause `ranked_below_cut`
+- 1600 6th St S [n/a] cause `ranked_below_cut`
+- 1601 4th St S [n/a] cause `ranked_below_cut`
+- 1602 6th St S [n/a] cause `ranked_below_cut`
+- 1610 6th St S [n/a] cause `ranked_below_cut`
+- 1615 4th St S [n/a] cause `ranked_below_cut`
+- 1630 6th St S [n/a] cause `ranked_below_cut`
+- 1632 6th St S [n/a] cause `ranked_below_cut`
+- 1842 Franklin Ave SE [n/a] cause `ranked_below_cut`
+- 1900 22nd St E [n/a] cause `ranked_below_cut`
+- 1901 Hennepin Ave E [n/a] cause `ranked_below_cut`
+- 1920 1st St S [n/a] cause `ranked_below_cut`
+- 20 2nd St NE [n/a] cause `ranked_below_cut`
+- 20 6th St NE [n/a] cause `ranked_below_cut`
+- 2000 Sharon Ave SE [n/a] cause `ranked_below_cut`
+- 2020 22nd Ave S [n/a] cause `ranked_below_cut`
+- 208 Hennepin Ave E [n/a] cause `ranked_below_cut`
+- 2104 22nd Ave S [n/a] cause `ranked_below_cut`
+- 2121 9th St S [n/a] cause `ranked_below_cut`
+- 214 8th St SE [n/a] cause `ranked_below_cut`
+- 215 Melbourne Ave SE [n/a] cause `ranked_below_cut`
+- 221 Cedar Ave S [n/a] cause `ranked_below_cut`
+- 2214 Sharon Ave SE [n/a] cause `ranked_below_cut`
+- 24 University Ave NE [n/a] cause `ranked_below_cut`
+- 2526 8th St S [n/a] cause `ranked_below_cut`
+- 2626 Como Ave SE [n/a] cause `ranked_below_cut`
+- 2900 University Ave SE [n/a] cause `ranked_below_cut`
+- 30 Arthur Ave SE [n/a] cause `ranked_below_cut`
+- 308 2nd Ave SE [n/a] cause `ranked_below_cut`
+- 309 3rd Ave SE [n/a] cause `ranked_below_cut`
+- 315 5th St SE [n/a] cause `ranked_below_cut`
+- 315 Main St SE [n/a] cause `ranked_below_cut`
+- 320 2nd Ave SE [n/a] cause `ranked_below_cut`
+- 321 3rd Ave SE [n/a] cause `ranked_below_cut`
+- 333 8th St SE [n/a] cause `ranked_below_cut`
+- 333 Hennepin Ave E [n/a] cause `ranked_below_cut`
+- 3525 27th St E [n/a] cause `ranked_below_cut`
+- 400 2nd St SE [n/a] cause `ranked_below_cut`
+- 401 1st Ave NE [n/a] cause `ranked_below_cut`
+- 409 7th St SE [n/a] cause `ranked_below_cut`
+- 411 14th Ave SE [n/a] cause `ranked_below_cut`
+- 418 Central Ave SE [n/a] cause `ranked_below_cut`
+- 421 8th St SE [n/a] cause `ranked_below_cut`
+- 427 6th St SE [n/a] cause `ranked_below_cut`
+- 432 4th St SE [n/a] cause `ranked_below_cut`
+- 455 Central Ave SE [n/a] cause `ranked_below_cut`
+- 505 Malcolm Ave SE [n/a] cause `ranked_below_cut`
+- 507 4th St SE [n/a] cause `ranked_below_cut`
+- 515 4th St SE [n/a] cause `ranked_below_cut`
+- 515 5th St SE [n/a] cause `ranked_below_cut`
+- 517 8th St SE [n/a] cause `ranked_below_cut`
+- 520 2nd St SE [n/a] cause `ranked_below_cut`
+- 521 2nd St SE [n/a] cause `ranked_below_cut`
+- 612 University Ave SE [n/a] cause `ranked_below_cut`
+- 615 5th Ave SE [n/a] cause `ranked_below_cut`
+- 615 6th St SE [n/a] cause `ranked_below_cut`
+- 617 10th Ave SE [n/a] cause `ranked_below_cut`
+- 619 8th St SE [n/a] cause `ranked_below_cut`
+- 619 Cedar Ave S [n/a] cause `ranked_below_cut`
+- 622 5th St SE [n/a] cause `ranked_below_cut`
+- 625 10th Ave SE [n/a] cause `ranked_below_cut`
+- 630 4th Ave SE [n/a] cause `ranked_below_cut`
+- 649 Erie St SE [n/a] cause `ranked_below_cut`
+- 701 5th St SE [n/a] cause `ranked_below_cut`
+- 707 5th St SE [n/a] cause `ranked_below_cut`
+- 708 27th Ave S [n/a] cause `ranked_below_cut`
+- 715 University Ave SE [n/a] cause `ranked_below_cut`
+- 72 Melbourne Ave SE [n/a] cause `ranked_below_cut`
+- 722 27th Ave S [n/a] cause `ranked_below_cut`
+- 727 13th Ave SE [n/a] cause `ranked_below_cut`
+- 730 Stinson Blvd NE [n/a] cause `ranked_below_cut`
+- 801 9th Ave SE [n/a] cause `ranked_below_cut`
+- 807 8th St SE [n/a] cause `ranked_below_cut`
+- 808 13th Ave SE [n/a] cause `ranked_below_cut`
+- 901 27th Ave S [n/a] cause `ranked_below_cut`
+- 912 22nd Ave S [n/a] cause `ranked_below_cut`
+- 915 20th Ave S [n/a] cause `ranked_below_cut`
+- 925 30th Ave S [n/a] cause `ranked_below_cut`
+- 931 22nd Ave SE [n/a] cause `ranked_below_cut`
+- 942 15th Ave SE [n/a] cause `ranked_below_cut`
+- 951 17th Ave SE [n/a] cause `ranked_below_cut`
+- Yudof Hall [n/a] cause `ranked_below_cut`
+- Keeler Apartments [n/a] cause `ranked_below_cut`
+- The 700 on Washington Apartments [n/a] cause `ranked_below_cut`
+- East Bank Communities [n/a] cause `ranked_below_cut`
+- Riverside Homes [n/a] cause `ranked_below_cut`
+- Reid Keller [n/a] cause `ranked_below_cut`
+- Wilkins Hall [n/a] cause `ranked_below_cut`
+- Karinsplass Apartments [n/a] cause `ranked_below_cut`
+- Cedar-Riverside, Minneapolis, MN [n/a] cause `ranked_below_cut`
+- Augsburg [n/a] cause `ranked_below_cut`
+- Cedar [n/a] cause `ranked_below_cut`
+- Cedar High Apartments [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt d1005 [n/a] cause `ranked_below_cut`
+- Minnehaha 94 Apartments [n/a] cause `ranked_below_cut`
+- Commonbond Communities Kosciolek House [n/a] cause `ranked_below_cut`
+- Kosciolek House [n/a] cause `ranked_below_cut`
+- Seward Square Apartments [n/a] cause `ranked_below_cut`
+- Abeamos apartments [n/a] cause `ranked_below_cut`
+- Riverside Plaza [n/a] cause `ranked_below_cut`
+- James R. Heltzer Manor [n/a] cause `ranked_below_cut`
+- Wadaag Commons [n/a] cause `ranked_below_cut`
+- Bonnie Chammpagne [n/a] cause `ranked_below_cut`
+- Mino-Bimaadiziwin Apartments [n/a] cause `ranked_below_cut`
+- Red Lake Apartments [n/a] cause `ranked_below_cut`
+- Many Rivers [n/a] cause `ranked_below_cut`
+- Village at Franklin Station [n/a] cause `ranked_below_cut`
+- Sage Green Apartments [n/a] cause `ranked_below_cut`
+- Estefany Raices [n/a] cause `ranked_below_cut`
+- 2100 Bloomington Court [n/a] cause `ranked_below_cut`
+- Many Rivers West [n/a] cause `ranked_below_cut`
+- The Bessemer [n/a] cause `ranked_below_cut`
+- Frankiling houson [n/a] cause `ranked_below_cut`
+- Success Family Housing [n/a] cause `ranked_below_cut`
+- MetroPlace Condominiums [n/a] cause `ranked_below_cut`
+- Seward Tower West [n/a] cause `ranked_below_cut`
+- Rivkin Apartments [n/a] cause `ranked_below_cut`
+- River side plaza building [n/a] cause `ranked_below_cut`
+- Seven Corners Apartments [n/a] cause `ranked_below_cut`
+- Forte on the Park [n/a] cause `ranked_below_cut`
+- Floco [n/a] cause `ranked_below_cut`
+- University Commons building 4 [n/a] cause `ranked_below_cut`
+- apt on Essex [n/a] cause `ranked_below_cut`
+- Apt on Essex - East [n/a] cause `ranked_below_cut`
+- East River Mews Condos [n/a] cause `ranked_below_cut`
+- David [n/a] cause `ranked_below_cut`
+- Stadium Village Apartments Private Parking Lot [n/a] cause `ranked_below_cut`
+- Seward Tower East [n/a] cause `ranked_below_cut`
+- 3009 East Franklin Avenue [n/a] cause `ranked_below_cut`
+- George [n/a] cause `ranked_below_cut`
+- Apartment [n/a] cause `ranked_below_cut`
+- 30 Arthur Ave [n/a] cause `ranked_below_cut`
+- the Arrow, Unit 360 [n/a] cause `ranked_below_cut`
+- M Flats [n/a] cause `ranked_below_cut`
+- University Village Apartments [n/a] cause `ranked_below_cut`
+- Pillars Main Entrance [n/a] cause `ranked_below_cut`
+- U of M Housing [n/a] cause `ranked_below_cut`
+- The Freund Haus LLC [n/a] cause `ranked_below_cut`
+- 925 Studios [n/a] cause `ranked_below_cut`
+- Bagdad [n/a] cause `ranked_below_cut`
+- Asylum [n/a] cause `ranked_below_cut`
+- HonorPerks [n/a] cause `ranked_below_cut`
+- The 612 [n/a] cause `ranked_below_cut`
+- The Cluster [n/a] cause `ranked_below_cut`
+- Eleven on the River [n/a] cause `ranked_below_cut`
+- The Legacy Condominiums [n/a] cause `ranked_below_cut`
+- Stonebridge Lofts [n/a] cause `ranked_below_cut`
+- OpenTabsDesign [n/a] cause `ranked_below_cut`
+- Bridgewater Lofts [n/a] cause `ranked_below_cut`
+- Riverview Tower [n/a] cause `ranked_below_cut`
+- Encore Apartments [n/a] cause `ranked_below_cut`
+- Zenith Condos [n/a] cause `ranked_below_cut`
+- Green Rock Apartments [n/a] cause `ranked_below_cut`
+- Stone Arch Apartments 2 [n/a] cause `ranked_below_cut`
+- Flour Sack Flats [n/a] cause `ranked_below_cut`
+- A-Mill Artist Lofts - Warehouse [n/a] cause `ranked_below_cut`
+- Duplex Rental [n/a] cause `ranked_below_cut`
+- 615 4th St SE [n/a] cause `ranked_below_cut`
+- Dover Apartments [n/a] cause `ranked_below_cut`
+- Expo Resident Garage East [n/a] cause `ranked_below_cut`
+- Holmes Park Village Apartments [n/a] cause `ranked_below_cut`
+- A-Mill Artist Lofts [n/a] cause `ranked_below_cut`
+- Pillsbury A Mill [n/a] cause `ranked_below_cut`
+- Phoenix on the River [n/a] cause `ranked_below_cut`
+- Labor Retreat Apartments [n/a] cause `ranked_below_cut`
+- Holmes Greenway Housing [n/a] cause `ranked_below_cut`
+- Hencen Apartments [n/a] cause `ranked_below_cut`
+- Cobalt Condominiums [n/a] cause `ranked_below_cut`
+- Eva's [n/a] cause `ranked_below_cut`
+- Casita [n/a] cause `ranked_below_cut`
+- Gopher Manor [n/a] cause `ranked_below_cut`
+- Southgate Apartments [n/a] cause `ranked_below_cut`
+- Triplex [n/a] cause `ranked_below_cut`
+- South Side Properties [n/a] cause `ranked_below_cut`
+- Bierman Place Apartments [n/a] cause `ranked_below_cut`
+- Happy Rentals [n/a] cause `ranked_below_cut`
+- Elmwood Apartments 918 [n/a] cause `ranked_below_cut`
+- Happy Rentals [n/a] cause `ranked_below_cut`
+- Little Tudor on Como [n/a] cause `ranked_below_cut`
+- Go Gopher Rentals [n/a] cause `ranked_below_cut`
+- 700 Central Apartments [n/a] cause `ranked_below_cut`
+- 700 Central Flats [n/a] cause `ranked_below_cut`
+- Red 20 Apartments [n/a] cause `ranked_below_cut`
+- Gibson [n/a] cause `ranked_below_cut`
+- 424 apt [n/a] cause `ranked_below_cut`
+- La Pompadour Apartments [n/a] cause `ranked_below_cut`
+- Calumet Lofts Condominiums [n/a] cause `ranked_below_cut`
+- Winslow House [n/a] cause `ranked_below_cut`
+- Rafter [n/a] cause `ranked_below_cut`
+- Durkee Atwood Lofts [n/a] cause `ranked_below_cut`
+- 215 5th St NE of Classic City Apartments [n/a] cause `ranked_below_cut`
+- Amanda Park [n/a] cause `ranked_below_cut`
+- Odin Apartments [n/a] cause `ranked_below_cut`
+- Minneapolis Manor [n/a] cause `ranked_below_cut`
+- Brittany Winkels [n/a] cause `ranked_below_cut`
+- The Pines Northeast [n/a] cause `ranked_below_cut`
+- Long prairie [n/a] cause `ranked_below_cut`
+- Casita [n/a] cause `ranked_below_cut`
+- Home CW Lofts [n/a] cause `ranked_below_cut`
+- Pillars Parking [n/a] cause `ranked_below_cut`
+- 二十四小时无网 [n/a] cause `ranked_below_cut`
+- 物业良心被狗吃 [n/a] cause `ranked_below_cut`
+- The Louis Apartments [n/a] cause `ranked_below_cut`
+- Metro Lofts [n/a] cause `ranked_below_cut`
+- The Flats at Malcolm Yards [n/a] cause `ranked_below_cut`
+- Dale Terrace Apartments LP [n/a] cause `ranked_below_cut`
+- Emerald Gardens [n/a] cause `ranked_below_cut`
+- Accessible Space, Inc. (ASI) - Nonprofit Housing and Service Provider [n/a] cause `ranked_below_cut`
+- Millberry Apartments [n/a] cause `ranked_below_cut`
+- The Legends at Berry 62+ Apartments [n/a] cause `ranked_below_cut`
+- C&E Living [n/a] cause `ranked_below_cut`
+- The Security Building [n/a] cause `ranked_below_cut`
+- C&E Flats [n/a] cause `ranked_below_cut`
+- Berkeley Rentals in Hampden Park [n/a] cause `ranked_below_cut`
+- ShadePurple LLC [n/a] cause `ranked_below_cut`
+- Mercury's Place [n/a] cause `ranked_below_cut`
+- Luther Place Condominium Association [n/a] cause `ranked_below_cut`
+- ShadePurple LLC [n/a] cause `ranked_below_cut`
+- Linnea Gardens Condominiums [n/a] cause `ranked_below_cut`
+- 1387 Cleveland [n/a] cause `ranked_below_cut`
+- Grad Student Housing [n/a] cause `ranked_below_cut`
+- Merve [n/a] cause `ranked_below_cut`
+- Main House [n/a] cause `ranked_below_cut`
+- Catholic Charities St. Paul Residence [n/a] cause `ranked_below_cut`
+- Rosehill Apartments - Columbia Management [n/a] cause `ranked_below_cut`
+- Lauderdale Hollows [n/a] cause `ranked_below_cut`
+- East End Apartments [n/a] cause `ranked_below_cut`
+- Washburn Lofts [n/a] cause `ranked_below_cut`
+- The Vicinity Apartments [n/a] cause `ranked_below_cut`
+- Graduate by Hilton Minneapolis [n/a] cause `ranked_below_cut`
+- Best House on Campus [n/a] cause `ranked_below_cut`
+- Frontier Hall [n/a] cause `ranked_below_cut`
+- Stone Arch Lofts [n/a] cause `ranked_below_cut`
+- La Rive Condos [n/a] cause `ranked_below_cut`
+- Falls and Pinnacle Private Residences [n/a] cause `ranked_below_cut`
+- Humboldt Lofts Condominiums [n/a] cause `ranked_below_cut`
+- Village Lofts At St Anthony [n/a] cause `ranked_below_cut`
+- Whitney Lofts [n/a] cause `ranked_below_cut`
+- Riverwest Condominiums [n/a] cause `ranked_below_cut`
+- Lourdes Square Townhomes [n/a] cause `ranked_below_cut`
+- Park Avenue Lofts West Association [n/a] cause `ranked_below_cut`
+- Twin Cities Family Cooperative [n/a] cause `ranked_below_cut`
+- Ironclad Residential [n/a] cause `ranked_below_cut`
+- Northcountry Co-Op Development [n/a] cause `ranked_below_cut`
+- 17th Avenue Residence Hall [n/a] cause `ranked_below_cut`
+- Middlebrook Hall [n/a] cause `ranked_below_cut`
+- Pioneer Hall [n/a] cause `ranked_below_cut`
+- Comstock Hall [n/a] cause `ranked_below_cut`
+- Centennial Hall [n/a] cause `ranked_below_cut`
+- East Village Apartments [n/a] cause `ranked_below_cut`
+- Dinkytown Rentals LLC [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1608 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1809 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1806 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1607 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 402 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1807 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1606 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1206 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1107 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1102 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1609 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1805 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1604 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1408 [n/a] cause `ranked_below_cut`
+- 1227 4th St SE Apt 102 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1808 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1508 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1202 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1509 [n/a] cause `ranked_below_cut`
+- 425 13th Ave SE Apt 1007 [n/a] cause `ranked_below_cut`
+- Sanford Hall [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 412 [n/a] cause `ranked_below_cut`
+- Territorial Hall [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 141 [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 146 [n/a] cause `ranked_below_cut`
+- Glendale Townhomes (Main Office) [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 408 [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 510 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1021 [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 162 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1022 [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 411 [n/a] cause `ranked_below_cut`
+- Stadium Village [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 189 [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 181 [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 184 [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 199 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1011 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1017 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 2028 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1018 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1012 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 2026 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1015 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1029 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1002 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 1027 [n/a] cause `ranked_below_cut`
+- 920 Delaware St SE Apt 3011 [n/a] cause `ranked_below_cut`
+- Stadium Village Station [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 145 [n/a] cause `ranked_below_cut`
+- 313 SE Oak St Apt 600 [n/a] cause `ranked_below_cut`
+- Vancleve Townhomes [n/a] cause `ranked_below_cut`
+- Brook Commons VCWest [n/a] cause `ranked_below_cut`
+- Talmage Green [n/a] cause `ranked_below_cut`
+- The Nexton Townhomes [n/a] cause `ranked_below_cut`
+- 1313 Como Ave SE Apt 204 [n/a] cause `ranked_below_cut`
+- 1313 Como Ave SE Apt 304 [n/a] cause `ranked_below_cut`
+- 1313 Como Ave SE Apt 201 [n/a] cause `ranked_below_cut`
+- 1313 Como Ave SE Apt 104 [n/a] cause `ranked_below_cut`
+- 1313 Como Ave SE Apt 105 [n/a] cause `ranked_below_cut`
+- Project For Pride In Living [n/a] cause `ranked_below_cut`
+- Kappa Alpha Theta [n/a] cause `ranked_below_cut`
+- Wits Property Management [n/a] cause `ranked_below_cut`
+- 1313 Como Ave SE Apt 202 [n/a] cause `ranked_below_cut`
+- 1313 Como Ave SE Apt 102 [n/a] cause `ranked_below_cut`
+- 1040 Como Ave SE Apt 303 [n/a] cause `ranked_below_cut`
+- The Pillars of Prospect Park [n/a] cause `ranked_below_cut`
+- Home2 Suites by Hilton Minneapolis University Area [n/a] cause `ranked_below_cut`
+- Hampton Inn & Suites Minneapolis University Area [n/a] cause `ranked_below_cut`
+- 2900 University Ave SE Apt 411 [n/a] cause `ranked_below_cut`
+- 26 Arthur Ave SE Apt 104 [n/a] cause `ranked_below_cut`
+- 2900 University Ave SE Apt 410 [n/a] cause `ranked_below_cut`
+- 26 Arthur Ave SE Apt 102 [n/a] cause `ranked_below_cut`
+- Luxton Park [n/a] cause `ranked_below_cut`
+- 2900 University Ave SE Apt 409 [n/a] cause `ranked_below_cut`
+- 2900 University Ave SE Apt 407 [n/a] cause `ranked_below_cut`
+- 26 Arthur Ave SE Apt 103 [n/a] cause `ranked_below_cut`
+- 2900 University Ave SE Apt 408 [n/a] cause `ranked_below_cut`
+- 26 Arthur Ave SE Apt 304 [n/a] cause `ranked_below_cut`
+- 2650 University Ave SE Apt 577 [n/a] cause `ranked_below_cut`
+- 26 Arthur Ave SE Apt 302 [n/a] cause `ranked_below_cut`
+- 26 Arthur Ave SE Apt 201 [n/a] cause `ranked_below_cut`
+- 3001 4th St SE Apt 511 [n/a] cause `ranked_below_cut`
+- 26 Arthur Ave SE Apt 204 [n/a] cause `ranked_below_cut`
+- 2650 University Ave SE Apt 148 [n/a] cause `ranked_below_cut`
+- 2650 University Ave SE Apt 588 [n/a] cause `ranked_below_cut`
+- 2650 University Ave SE Apt 541 [n/a] cause `ranked_below_cut`
+- 2900 University Ave SE Apt 406 [n/a] cause `ranked_below_cut`
+- 26 Arthur Ave SE Apt 301 [n/a] cause `ranked_below_cut`
+- 26 Arthur Ave SE Apt 303 [n/a] cause `ranked_below_cut`
+- Luther Hall [n/a] cause `ranked_below_cut`
+- University of Minnesota Housing & Residential Life [n/a] cause `ranked_below_cut`
+- The Cedars [n/a] cause `ranked_below_cut`
+- West Bank Townhouses [n/a] cause `ranked_below_cut`
+- Riverside Plaza Tenant Association [n/a] cause `ranked_below_cut`
+- Hartley Properties [n/a] cause `ranked_below_cut`
+- Urness Hall [n/a] cause `ranked_below_cut`
+- Mutual Management Company [n/a] cause `ranked_below_cut`
+- Elliot Court [n/a] cause `ranked_below_cut`
+- Anderson Residence Hall [n/a] cause `ranked_below_cut`
+- Emanuel Housing [n/a] cause `ranked_below_cut`
+- Commonbond Housing [n/a] cause `ranked_below_cut`
+- Elliot Twins Apartments [n/a] cause `ranked_below_cut`
+- The Villa [n/a] cause `ranked_below_cut`
+- Coffman Memorial Union [n/a] cause `ranked_below_cut`
+- Hiawatha Towers [n/a] cause `ranked_below_cut`
+- Augsburg University [n/a] cause `ranked_below_cut`
+- Anishinabe Wakiagun [n/a] cause `ranked_below_cut`
+- Andrew Residence [n/a] cause `ranked_below_cut`
+- Augsburg University - Oren Gateway Center [n/a] cause `ranked_below_cut`
+- Courtyard by Marriott Minneapolis Downtown [n/a] cause `ranked_below_cut`
+- Riverside Plaza Resident Resources [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt 407 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D412 [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt 420 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 206 [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt 508 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 204 [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt B416 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 102 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 107 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 104 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 203 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D307 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 207 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D442 [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt 419 [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt 805 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D614 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 103 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D489 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D1648 [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt B572 [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt B518 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D587 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 201 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D437 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D1108 [n/a] cause `ranked_below_cut`
+- Cedar-Riverside [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 205 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D1704 [n/a] cause `ranked_below_cut`
+- 1819 S 5th St Apt 105 [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt B588 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D1489 [n/a] cause `ranked_below_cut`
+- 1600 S 6th St Apt B910 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D542 [n/a] cause `ranked_below_cut`
+- 1630 S 6th St Apt D1474 [n/a] cause `ranked_below_cut`
+- Rising Cedar Apartments [n/a] cause `ranked_below_cut`
+- The Cooperage [n/a] cause `ranked_below_cut`
+- Colonial Flats [n/a] cause `ranked_below_cut`
+- Seward Commons [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 847 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1858 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 404 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 875 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 844 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 852 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 942 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1471 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 413 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 950 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 537 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1821 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 897 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 411 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 205 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1502 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1012 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 980 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 101 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 305 [n/a] cause `ranked_below_cut`
+- 2417 E Franklin Ave Apt 101 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 2026 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1591 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1745 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1830 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 209 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1227 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 212 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 917 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 923 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 202 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1923 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1287 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 1410 [n/a] cause `ranked_below_cut`
+- 2910 E Franklin Ave Apt 236 [n/a] cause `ranked_below_cut`
+- 2425 E Franklin Ave Apt 208 [n/a] cause `ranked_below_cut`
+- Old Main [n/a] cause `ranked_below_cut`
+- Mortensen Hall [n/a] cause `ranked_below_cut`
+- Minnesota Graduate Club [n/a] cause `ranked_below_cut`
+- Hampden Square Apartments & Townhomes [n/a] cause `ranked_below_cut`
+- Zvago St. Anthony Park [n/a] cause `ranked_below_cut`
+- University of Minnesota Family Housing CTC Playground [n/a] cause `ranked_below_cut`
+- Coffman Condominiums [n/a] cause `ranked_below_cut`
+- Wycliff [n/a] cause `ranked_below_cut`
+- Minnesota Students Co-Op [n/a] cause `ranked_below_cut`
+- University-Minnesota Bailey [n/a] cause `ranked_below_cut`
+- Beacon Interfaith Housing Collaborative [n/a] cause `ranked_below_cut`
+- St. Paul Student Center [n/a] cause `ranked_below_cut`
+- Park Crossing [n/a] cause `ranked_below_cut`
+- Crossroads Apartments [n/a] cause `ranked_below_cut`
+- Greenway Townhomes [n/a] cause `ranked_below_cut`
+- Northwestern Hall [n/a] cause `ranked_below_cut`
+- Nora Partnership [n/a] cause `ranked_below_cut`
+- Bockman Hall [n/a] cause `ranked_below_cut`
+- Int'l Student Services / Housing / Financial Aid [n/a] cause `ranked_below_cut`
+- Greater Metropolitan Housing Corporation [n/a] cause `ranked_below_cut`
+- Saint Anthony Park [n/a] cause `ranked_below_cut`
+- College Park [n/a] cause `ranked_below_cut`
+- McCarrons Apartments [n/a] cause `ranked_below_cut`
+- 1017 Raymond Ave Apt 11 [n/a] cause `ranked_below_cut`
+- 1329 Keston St Apt UPPER [n/a] cause `ranked_below_cut`
+- 2191 Carter Ave Apt UPPER [n/a] cause `ranked_below_cut`
+- *Quaint & Cozy* State Fair, UofM, and Como! [n/a] cause `ranked_below_cut`
+- 2312 Brewster St Apt UPPER [n/a] cause `ranked_below_cut`
+- 1045 Everett Ct Apt UPPER [n/a] cause `ranked_below_cut`
+- 2317 Commonwealth Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2279 Commonwealth Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2158 Knapp St Apt MAIN [n/a] cause `ranked_below_cut`
+- 2343 Carter Ave Apt ATTIC [n/a] cause `ranked_below_cut`
+- 974 Manvel St Apt MAIN [n/a] cause `ranked_below_cut`
+- 2328 W Chilcombe Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2203 Como Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2131 Gordon Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2131 Gordon Ave Apt SECOND [n/a] cause `ranked_below_cut`
+- 2353 Doswell Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2160 Carter Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2195 Carter Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2297 W Hillside Ave Apt WEST [n/a] cause `ranked_below_cut`
+- 2269 Carter Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2191 Carter Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2267 Carter Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2301 Carter Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 1030 Manvel St Apt DOWNSTAIR [n/a] cause `ranked_below_cut`
+- 15 Langford Park Apt MAIN [n/a] cause `ranked_below_cut`
+- McNeal Hall [n/a] cause `ranked_below_cut`
+- Luther Place Condominium Association [n/a] cause `ranked_below_cut`
+- 2328 W Chilcombe Ave Apt UPSTAIR [n/a] cause `ranked_below_cut`
+- 2186 Como Ave Apt TWO [n/a] cause `ranked_below_cut`
+- 1030 Manvel St Apt UPSTAIR [n/a] cause `ranked_below_cut`
+- 1159 Raymond Ave Apt UPSTAIR [n/a] cause `ranked_below_cut`
+- 2186 Como Ave Apt REAR [n/a] cause `ranked_below_cut`
+- 973 Raymond Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 2383 Doswell Ave Apt FRONT [n/a] cause `ranked_below_cut`
+- 1386 Grantham St Apt MAIN [n/a] cause `ranked_below_cut`
+- Steve Townley [n/a] cause `ranked_below_cut`
+- 2120 Commonwealth Ave Apt MAIN [n/a] cause `ranked_below_cut`
+- 969 Raymond Ave Apt SECOND [n/a] cause `ranked_below_cut`
+- Doyle [n/a] cause `ranked_below_cut`
+- Max Minneapolis [n/a] cause `ranked_below_cut`
+- Green Oaks of Goshen [n/a] cause `ranked_below_cut`
+- Green Oaks of Park Forest [n/a] cause `ranked_below_cut`
+- Green Oaks of River Oaks [n/a] cause `ranked_below_cut`
+- Riverside Apartments [n/a] cause `ranked_below_cut`
+- Encuentro Square [n/a] cause `ranked_below_cut`
+- Green Oaks Valparaiso [n/a] cause `ranked_below_cut`
+- Phoenix Apartments [n/a] cause `ranked_below_cut`
+- Sunnydale Commons [n/a] cause `ranked_below_cut`
+- Drexel Towers [n/a] cause `ranked_below_cut`
+- 4965 Washington Street [n/a] cause `ranked_below_cut`
+- The Martha Washington Apartments [n/a] cause `ranked_below_cut`
+- 29 Mile Apartments [n/a] cause `ranked_below_cut`
+- South Shore [n/a] cause `ranked_below_cut`
+- Ridgeland &amp; Yates Apartments [n/a] cause `ranked_below_cut`
+- Anathoth Gardens [n/a] cause `ranked_below_cut`
+- Ann Rainey [n/a] cause `ranked_below_cut`
+- 6900 S. Crandon [n/a] cause `ranked_below_cut`
+- Aurora St. Charles Senior Living Apartments [n/a] cause `ranked_below_cut`
+- Beth-Anne Extended Living [n/a] cause `ranked_below_cut`
+- Beth-Anne Residences [n/a] cause `ranked_below_cut`
+- Bethel Pace Center [n/a] cause `ranked_below_cut`
+- Blooming Glen [n/a] cause `ranked_below_cut`
+- Cedar Hills Townhomes [n/a] cause `ranked_below_cut`
+- Columbine Apartments [n/a] cause `ranked_below_cut`
+- Countryside Village [n/a] cause `ranked_below_cut`
+- Ellis Lakeview Apartments [n/a] cause `ranked_below_cut`
+- Everett Apartments [n/a] cause `ranked_below_cut`
+- Fairhaven Crossing [n/a] cause `ranked_below_cut`
+- Glenn Arms [n/a] cause `ranked_below_cut`
+- Grove at Flynn&#039;s Crossing [n/a] cause `ranked_below_cut`
+- Hedin House [n/a] cause `ranked_below_cut`
+- Highland Park/ Ravinia [n/a] cause `ranked_below_cut`
+- Highland Park/Frank Peers [n/a] cause `ranked_below_cut`
+- Ike Sims Village [n/a] cause `ranked_below_cut`
+- Independence Apartments [n/a] cause `ranked_below_cut`
+- Indian Trail [n/a] cause `ranked_below_cut`
+- Legacy Lofts [n/a] cause `ranked_below_cut`
+- Massanutten Manor Apartments [n/a] cause `ranked_below_cut`
+- Northtown Apartments [n/a] cause `ranked_below_cut`
+- Oak Tree Towers [n/a] cause `ranked_below_cut`
+- Oso Apartments [n/a] cause `ranked_below_cut`
+- Ravenswood Senior Living [n/a] cause `ranked_below_cut`
+- Skyline Towers [n/a] cause `ranked_below_cut`
+- Small Farms [n/a] cause `ranked_below_cut`
+- St. Elizabeth [n/a] cause `ranked_below_cut`
+- The Bluffs at South Sheridan (formerly Barwell Manor) [n/a] cause `ranked_below_cut`
+- The Crossings at McAree (formerly Armory Terrace) [n/a] cause `ranked_below_cut`
+- Bellwood Senior Apartments [n/a] cause `ranked_below_cut`
+- Autumn Brook [n/a] cause `ranked_below_cut`
+- Rifle Apartments [n/a] cause `ranked_below_cut`
+- Town Center Apts [n/a] cause `ranked_below_cut`
+- The Ford Apartments [n/a] cause `ranked_below_cut`
+- Commonwealth Apartments [n/a] cause `ranked_below_cut`
+- Park Place Apartments [n/a] cause `ranked_below_cut`
+- Auburn Gresham [n/a] cause `ranked_below_cut`
+- Bellwood Gateway [n/a] cause `ranked_below_cut`
+- Eagle Crest [n/a] cause `ranked_below_cut`
+- Falcon Manor Apartments [n/a] cause `ranked_below_cut`
+- Golda Meir House [n/a] cause `ranked_below_cut`
+- Haven St. Charles [n/a] cause `ranked_below_cut`
+- Hawks Nest Apartments [n/a] cause `ranked_below_cut`
+- Pine Ridge Apartments [n/a] cause `ranked_below_cut`
+- Hidden Hills Apartments [n/a] cause `ranked_below_cut`
+- Big Oak Apartments [n/a] cause `ranked_below_cut`
+- Central Towers [n/a] cause `ranked_below_cut`
+- Buena Vista Townhomes [n/a] cause `ranked_below_cut`
+- Leyden Senior Apartments [n/a] cause `ranked_below_cut`
+- Aspen Crossing [n/a] cause `ranked_below_cut`
+- Oliver Crossing Apartments [n/a] cause `ranked_below_cut`
+- Lake Park Crescent [n/a] cause `ranked_below_cut`
+- Davis Apartments [n/a] cause `ranked_below_cut`
+- Grand Orchard [n/a] cause `ranked_below_cut`
+- Nebraska Apartments [n/a] cause `ranked_below_cut`
+- Thornwood House [n/a] cause `ranked_below_cut`
+- Buena Vista Apts [n/a] cause `ranked_below_cut`
+- Jefferson Square Townhomes [n/a] cause `ranked_below_cut`
+- Rivertown Commons [n/a] cause `ranked_below_cut`
+- Westwood Terrace [n/a] cause `ranked_below_cut`
+- Blue Oak Apartments [n/a] cause `ranked_below_cut`
+- Maple Pointe Apartments [n/a] cause `ranked_below_cut`
+- Palmer Gardens Apartments [n/a] cause `ranked_below_cut`
+- Walsh Park Apartments [n/a] cause `ranked_below_cut`
+- Centennial South Apartments [n/a] cause `ranked_below_cut`
+- Schiller Place Apartments [n/a] cause `ranked_below_cut`
+- Bethel Terrace [n/a] cause `ranked_below_cut`
+- Brookhaven [n/a] cause `ranked_below_cut`
+- Buena Vista Tower [n/a] cause `ranked_below_cut`
+- Century North [n/a] cause `ranked_below_cut`
+- Dr. Lucy Lang Chappell [n/a] cause `ranked_below_cut`
+- Durand Plaza [n/a] cause `ranked_below_cut`
+- Evergreen Terrace [n/a] cause `ranked_below_cut`
+- Ewing Square Townhomes [n/a] cause `ranked_below_cut`
+- Fairmarket Plaza [n/a] cause `ranked_below_cut`
+- Farwell Jarvis [n/a] cause `ranked_below_cut`
+- Garden House of Maywood [n/a] cause `ranked_below_cut`
+- Garden House of River Oaks [n/a] cause `ranked_below_cut`
+- Greenview Gardens [n/a] cause `ranked_below_cut`
+- Haven Towers [n/a] cause `ranked_below_cut`
+- Heiwa Terrace [n/a] cause `ranked_below_cut`
+- Hidden Glen Apartments [n/a] cause `ranked_below_cut`
+- Holmes Greenway Housing [n/a] cause `ranked_below_cut`
+- Homewood Village [n/a] cause `ranked_below_cut`
+- Labor Retreat [n/a] cause `ranked_below_cut`
+- Lakewood Plaza [n/a] cause `ranked_below_cut`
+- Lakewood Village [n/a] cause `ranked_below_cut`
+- Linden House of Chicago [n/a] cause `ranked_below_cut`
+- Linden House of Gary [n/a] cause `ranked_below_cut`
+- Linden House of Hobart [n/a] cause `ranked_below_cut`
+- Linden House of Mishawaka [n/a] cause `ranked_below_cut`
+- Lynnridge Apartments [n/a] cause `ranked_below_cut`
+- Lynnwood Apartments [n/a] cause `ranked_below_cut`
+- Martin Avenue Apartments [n/a] cause `ranked_below_cut`
+- Martin Luther King Jr Plaza Apts [n/a] cause `ranked_below_cut`
+- Mississippi View Apartments [n/a] cause `ranked_below_cut`
+- Neilan Park [n/a] cause `ranked_below_cut`
+- New Hampton Gardens [n/a] cause `ranked_below_cut`
+- New Vistas Apartments [n/a] cause `ranked_below_cut`
+- Oak Park Village [n/a] cause `ranked_below_cut`
+- Oak Ridge Village [n/a] cause `ranked_below_cut`
+- Ogden Manor [n/a] cause `ranked_below_cut`
+- Ottawa Cove Apartments [n/a] cause `ranked_below_cut`
+- Page Tower [n/a] cause `ranked_below_cut`
+- Park Tower [n/a] cause `ranked_below_cut`
+- Parkview Terrace [n/a] cause `ranked_below_cut`
+- Pelham Manor [n/a] cause `ranked_below_cut`
+- Petersburg East Apartments [n/a] cause `ranked_below_cut`
+- Providence Pointe Apartments [n/a] cause `ranked_below_cut`
+- Sangamon Terrace Apartments [n/a] cause `ranked_below_cut`
+- Shakopee Village Apartments [n/a] cause `ranked_below_cut`
+- Sherman Forbes Apartments [n/a] cause `ranked_below_cut`
+- St. John Homes [n/a] cause `ranked_below_cut`
+- Stuart Gardens Apartments [n/a] cause `ranked_below_cut`
+- Sunrise Apartments [n/a] cause `ranked_below_cut`
+- The Moorings Apartments [n/a] cause `ranked_below_cut`
+- University Village I &amp; II [n/a] cause `ranked_below_cut`
+- University Village III [n/a] cause `ranked_below_cut`
+- Vermilion Gardens [n/a] cause `ranked_below_cut`
+- Walnut Place [n/a] cause `ranked_below_cut`
+- Winhaven Court [n/a] cause `ranked_below_cut`
+- Winton Manor [n/a] cause `ranked_below_cut`
+- Green Oaks of Canal Winchester [n/a] cause `ranked_below_cut`
+- Green Oaks of Holland [n/a] cause `ranked_below_cut`
+- Green Oaks of Fairborn [n/a] cause `ranked_below_cut`
+- Green Oaks of Walnut Creek [n/a] cause `ranked_below_cut`
+- Lenox Place [n/a] cause `ranked_below_cut`
+- Huntington Towers [n/a] cause `ranked_below_cut`
+- Ridgewood Towers [n/a] cause `ranked_below_cut`
+- Trademark Dinkytown [n/a] cause `ranked_below_cut`
+- The Moerty Minneapolis [n/a] cause `ranked_below_cut`
+- Northstar Dinkytown [n/a] cause `ranked_below_cut`
+- OTTO [n/a] cause `ranked_below_cut`
+- 1318 7th St SE [n/a] cause `ranked_below_cut`
+- Blaise Studio Apartments [n/a] cause `ranked_below_cut`
+- 916 6th St SE (Quadplex) [n/a] cause `ranked_below_cut`
+- Cluster: 1011 & 1015 4th St SE [n/a] cause `ranked_below_cut`
+- Dinkytown Row Homes (Building 1) [n/a] cause `ranked_below_cut`
+- Dinkytown Row Homes (Building 2) [n/a] cause `ranked_below_cut`
+- Dinkytown Townhomes (6-plex) [n/a] cause `ranked_below_cut`
+- 882 20th Ave SE [n/a] cause `ranked_below_cut`
+- 935 18th Ave SE [n/a] cause `ranked_below_cut`
+- 913 22nd Ave SE [n/a] cause `ranked_below_cut`
+- 1081 18th Ave SE [n/a] cause `ranked_below_cut`
+- 1085 18th Ave SE [n/a] cause `ranked_below_cut`
+- 1042 20th Ave SE [n/a] cause `ranked_below_cut`
+- 1040 22nd Ave SE [n/a] cause `ranked_below_cut`
+- 1125 8th St SE [n/a] cause `ranked_below_cut`
+- 710 13th Ave SE [n/a] cause `ranked_below_cut`
+- 1203 Como Ave SE [n/a] cause `ranked_below_cut`
+- 1621 Taylor St NE [n/a] cause `ranked_below_cut`
+- 1221 7th St SE [n/a] cause `ranked_below_cut`
+- 1311-1313 Franklin Ave SE [n/a] cause `ranked_below_cut`
+- 6th Street Triplex [n/a] cause `ranked_below_cut`
+- 1215 8th St SE (Triplex) [n/a] cause `ranked_below_cut`
+- 1314 8th St SE (Fourplex) [n/a] cause `ranked_below_cut`
+- Quad on 8th and 14th [n/a] cause `ranked_below_cut`
+- 707, 709, 711, 713 13th Ave SE (4 Units) [n/a] cause `ranked_below_cut`
+- 710, 712, 714, 716 12th Ave SE [n/a] cause `ranked_below_cut`
+- 1316, 1318, 1320 8th St SE [n/a] cause `ranked_below_cut`
+- OTTO [n/a] cause `ranked_below_cut`
+- The Cluster [n/a] cause `ranked_below_cut`
+- Gibson [n/a] cause `ranked_below_cut`
+- Gibson Apartments [n/a] cause `ranked_below_cut`
+- La Pompadour Apartments [n/a] cause `ranked_below_cut`
+- The Flats at Malcolm Yards [n/a] cause `ranked_below_cut`
+- Flats at Malcolm Yards [n/a] cause `ranked_below_cut`
+- 1040 Como Ave SE, Minneapolis, MN [n/a] cause `ranked_below_cut`
+- 1100 Como Ave SE, Minneapolis, MN [n/a] cause `ranked_below_cut`
+- 1410 Rollins Ave SE, Minneapolis, MN [n/a] cause `ranked_below_cut`
+- 817 12th Ave SE, Minneapolis, MN [n/a] cause `ranked_below_cut`
+- 823 15th Ave SE, Minneapolis, MN [n/a] cause `ranked_below_cut`
+- Cedars 94 [n/a] cause `ranked_below_cut`
+- MAX Minneapolis Apartments [n/a] cause `ranked_below_cut`
+- MAX Minneapolis [n/a] cause `ranked_below_cut`
+- RP Management [n/a] cause `ranked_below_cut`
+- Talmage Green [n/a] cause `ranked_below_cut`
+- Minnehaha Square [n/a] cause `ranked_below_cut`
+- Stonehouse Square [n/a] cause `ranked_below_cut`
+- Holmes Greenway [n/a] cause `ranked_below_cut`
+- North Penn Village [n/a] cause `ranked_below_cut`
+- Allegro [n/a] cause `ranked_below_cut`
+- Chestnut Arms [n/a] cause `ranked_below_cut`
+- Edgerton Manor [n/a] cause `ranked_below_cut`
+- Greenfield Estates [n/a] cause `ranked_below_cut`
+- Lakeview Terrace [n/a] cause `ranked_below_cut`
+- Midland Terrace [n/a] cause `ranked_below_cut`
+- The 85 at Midland Terrace [n/a] cause `ranked_below_cut`
+- White Bear Royal [n/a] cause `ranked_below_cut`
+- Multi Unit &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Entire House &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- For Rent &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- SE Mpls &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- U of M &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- West Bank &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Walk to Campus &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Air Conditioning &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Off Street Parking &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Hardwood Floors &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Remodeled Kitchen &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Remodeled Bathroom &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Multiple Kitchens &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Laundry &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Dishwasher &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Enclosed Porch &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Affordable &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- On Busline &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Wi-Fi &#8211; Millennium Management [n/a] cause `ranked_below_cut`
+- Maximize Your Rental Income with Professional Property Management [n/a] cause `ranked_below_cut`
+- Experience The Rhome Property Management Advantage In Houston [n/a] cause `ranked_below_cut`
+- Maximize Property Potential A Comprehensive Guide To Rhome Property Management Services [n/a] cause `ranked_below_cut`
+- Build-to-Rent Strategies for Thriving Rental Communities [n/a] cause `ranked_below_cut`
+- How to Attract Quality Tenants: A Dual Approach to Property and Screening [n/a] cause `ranked_below_cut`
+- Navigating the Rental Market: Insights for Property Owners [n/a] cause `ranked_below_cut`
+- How to Maximize Your Rental Property Income [n/a] cause `ranked_below_cut`
+- Marketing Your Rental Property Effectively [n/a] cause `ranked_below_cut`
+- The Impact of Local Regulations on Rental Properties [n/a] cause `ranked_below_cut`
+- Discover The Rhome Property Management Difference [n/a] cause `ranked_below_cut`
+- Your First Rental Property: A Comprehensive Checklist for New Landlords [n/a] cause `ranked_below_cut`
+- Property Management Maintenance 101: How Professionals Reduce Costs Without Sacrificing Quality [n/a] cause `ranked_below_cut`
+- Maximizing Your Return: How Strategic Upgrades Boost Rental Property Value [n/a] cause `ranked_below_cut`
+- Transforming A Vacant Home Into A High Demand Rental Property A Step By Step Guide [n/a] cause `ranked_below_cut`
+- Second Home To Cash Flow Converting Your Vacation Property Into A Year Round Rental [n/a] cause `ranked_below_cut`
+- Transforming A Vacant Home Into A High Demand Rental Property A Step By Step Guide 2 [n/a] cause `ranked_below_cut`
+- Why Rhome Its More Than Property Management Its A Passion [n/a] cause `ranked_below_cut`
+- Rental Property Tax Deductions Every Landlord Should Know [n/a] cause `ranked_below_cut`
+- The Pros and Cons of Allowing Pets in Your Rental Property [n/a] cause `ranked_below_cut`
+- Seasonal Maintenance Checklist for Rental Properties: Protecting Your Investment Year-Round [n/a] cause `ranked_below_cut`
+- The Role of Insurance in Rental Property Protection: What Every Landlord Should Carry [n/a] cause `ranked_below_cut`
+- Is It Time to Switch Property Managers? Warning Signs Owners Shouldn’t Ignore [n/a] cause `ranked_below_cut`
+- Rent Increases Without Tenant Backlash: How to Raise Rents While Keeping Good Residents [n/a] cause `ranked_below_cut`
+- Renting in an HOA Community: Rules, Risks, and How a Property Manager Keeps You Compliant [n/a] cause `ranked_below_cut`
+- Inheriting A Property Turn A Surprise Home Into A Strategic Rental Asset [n/a] cause `ranked_below_cut`
+- Co-Owning a Rental Property: How to Avoid Conflict with Family or Partners [n/a] cause `ranked_below_cut`
+- Smart Home Technology In Rental Properties Boosting Value And Tenant Experience [n/a] cause `ranked_below_cut`
+- Preventive Maintenance Tips from SPM Residential Services’ Preferred Vendors [n/a] cause `ranked_below_cut`
+- Leveraging 1031 Exchanges for Rental Property Portfolio Growth [n/a] cause `ranked_below_cut`
+- Buying a Rental Property in Today’s Market: How SPM Helps Investors Choose the Right Fit [n/a] cause `ranked_below_cut`
+- How to Vet a Property Management Company: 10 Questions Every Landlord Should Ask [n/a] cause `ranked_below_cut`
+- Effective Landlord-Tenant Communication: Tools and Strategies for Building Strong Relationships [n/a] cause `ranked_below_cut`
+- What Happens to Your Rental Property in a Divorce or Estate Settlement? [n/a] cause `ranked_below_cut`
+- Cities Management Helps Relieve Community of Financial Distress Caused by Previous Mismanagement [n/a] cause `ranked_below_cut`
+- Cities Management, An Associa® Company Works on Community Infrastructure After Pipes Break [n/a] cause `ranked_below_cut`
+- Easy Sustainability Initiatives for Property Managers [n/a] cause `ranked_below_cut`
+- Dinnaken Properties [n/a] cause `ranked_below_cut`
+- Resident Portal [n/a] cause `ranked_below_cut`
+- Apartment Features [n/a] cause `ranked_below_cut`
+- Internet Access [n/a] cause `ranked_below_cut`
+- Parking [n/a] cause `ranked_below_cut`
+- Rules &amp; Regulations [n/a] cause `ranked_below_cut`
+- Cleaning Your Apartment [n/a] cause `ranked_below_cut`
+- Bonus Parking Spaces [n/a] cause `ranked_below_cut`
+- AH video &amp; photos [n/a] cause `ranked_below_cut`
+- Tairrie photos [n/a] cause `ranked_below_cut`
+- Fulton photos [n/a] cause `ranked_below_cut`
+- Dinnaken & Argyle [n/a] cause `ranked_below_cut`
+- Wacouta Commons [n/a] cause `ranked_below_cut`
+- New Paris Apartments [n/a] cause `ranked_below_cut`
+- Station Plaza Apartments [n/a] cause `ranked_below_cut`
+- Page not found [n/a] cause `ranked_below_cut`
+- Heritage Park [n/a] cause `ranked_below_cut`
+- Falcon Heights Senior [n/a] cause `ranked_below_cut`
+- Falcon Heights Town Square [n/a] cause `ranked_below_cut`
+- NorShor, Temple and Annex Buildings [n/a] cause `ranked_below_cut`
+- Lofts on Canal [n/a] cause `ranked_below_cut`
+- Apartments in Minneapolis, MN [n/a] cause `ranked_below_cut`
+- Solar Garden [n/a] cause `ranked_below_cut`
+- Solar Garden- Carver County [n/a] cause `ranked_below_cut`
+- Merrit School Apartments [n/a] cause `ranked_below_cut`
+- Irving School [n/a] cause `ranked_below_cut`
+- The Nexus at Gray&#039;s Landing [n/a] cause `ranked_below_cut`
+- The Paxon [n/a] cause `ranked_below_cut`
+- Beam [n/a] cause `ranked_below_cut`
+- Encore [n/a] cause `ranked_below_cut`
+- The Randolph [n/a] cause `ranked_below_cut`
+- Slate at Gray&#039;s Landing [n/a] cause `ranked_below_cut`
+- Ursa [n/a] cause `ranked_below_cut`
+- J.I. Case Building [n/a] cause `ranked_below_cut`
+- Riverdale Station [n/a] cause `ranked_below_cut`
+- The Scenic [n/a] cause `ranked_below_cut`
+- Ladder 260 [n/a] cause `ranked_below_cut`
+- O2 Luxury Tower [n/a] cause `ranked_below_cut`
+- Minneapolis Fire Station 1 [n/a] cause `ranked_below_cut`
+- Frost English Silver [n/a] cause `ranked_below_cut`
+- Verdant [n/a] cause `ranked_below_cut`
+- Groove Lofts at Northstar Center [n/a] cause `ranked_below_cut`
+- Landmark Tower [n/a] cause `ranked_below_cut`
+- The Edge at Gray&#039;s Landing [n/a] cause `ranked_below_cut`
+- The Meridian [n/a] cause `ranked_below_cut`
+- Gray&#039;s Landing Office and Retail Park [n/a] cause `ranked_below_cut`
+- J. I. Case Building [n/a] cause `ranked_below_cut`
+- 800 West Broadway Avenue [n/a] cause `ranked_below_cut`
+- Frost English Village [n/a] cause `ranked_below_cut`
+- West Side Flats [n/a] cause `ranked_below_cut`
+- Riverside Mall [n/a] cause `ranked_below_cut`
+- Zenith [n/a] cause `ranked_below_cut`
+- The Vicinity [n/a] cause `ranked_below_cut`
+- Moment [n/a] cause `ranked_below_cut`
+- Thresher Square [n/a] cause `ranked_below_cut`
+- East End [n/a] cause `ranked_below_cut`
+- Grande Market Land [n/a] cause `ranked_below_cut`
+- Hawthorn Crossings I &amp; II [n/a] cause `ranked_below_cut`
+- Syndicate Apartments [n/a] cause `ranked_below_cut`
+- Apartments in Bloomington, MN [n/a] cause `ranked_below_cut`
+- Apartments in Northeast Minneapolis, MN [n/a] cause `ranked_below_cut`
+- Lyra at Riverdale Station [n/a] cause `ranked_below_cut`
+- Aster at Riverdale Station [n/a] cause `ranked_below_cut`
+- The Oaks of Shorewood [n/a] cause `ranked_below_cut`
+- Apartments in Burnsville, MN [n/a] cause `ranked_below_cut`
+- aloft Hotel [n/a] cause `ranked_below_cut`
+- The Hotel Zamora [n/a] cause `ranked_below_cut`
+- Canopy and East End [n/a] cause `ranked_below_cut`
+- Sheraton Duluth Hotel [n/a] cause `ranked_below_cut`
+- Holiday Inn Express [n/a] cause `ranked_below_cut`
+- Apartments in Saint Paul, MN [n/a] cause `ranked_below_cut`
+- Apartments in St. Paul, MN [n/a] cause `ranked_below_cut`
+- Apartments in Des Moines, IA [n/a] cause `ranked_below_cut`
+- Apartments in Brooklyn Park, MN [n/a] cause `ranked_below_cut`
+- Rochester Civic Center North [n/a] cause `ranked_below_cut`
+- Apartments in Duluth, MN [n/a] cause `ranked_below_cut`
+- Farmington, MN Townhomes for Rent [n/a] cause `ranked_below_cut`
+- Apartments in Waterloo, IA [n/a] cause `ranked_below_cut`
+- Apartments in Denver, CO [n/a] cause `ranked_below_cut`
+- Apartments in Davenport, IA [n/a] cause `ranked_below_cut`
+- Apartments in Cedar Rapids, IA [n/a] cause `ranked_below_cut`
+- Aura [n/a] cause `ranked_below_cut`
+- Altair [n/a] cause `ranked_below_cut`
+- Apartments in Kansas City, MO [n/a] cause `ranked_below_cut`
+- Apartments in Independence, MO [n/a] cause `ranked_below_cut`
+- Apartments in Milwaukee, WI [n/a] cause `ranked_below_cut`
+- Solene [n/a] cause `ranked_below_cut`
+- Ascent Properties [n/a] cause `ranked_below_cut`
+- Aspire [n/a] cause `ranked_below_cut`
+- Beltline Station [n/a] cause `ranked_below_cut`
+- Autumn Ridge [n/a] cause `ranked_below_cut`
+- Bottineau Commons [n/a] cause `ranked_below_cut`
+- Bottineau Lofts [n/a] cause `ranked_below_cut`
+- Central Avenue Lofts [n/a] cause `ranked_below_cut`
+- Cromwell Commons [n/a] cause `ranked_below_cut`
+- East Phillips Commons [n/a] cause `ranked_below_cut`
+- Falcon Heights Town Square Senior [n/a] cause `ranked_below_cut`
+- Farmington Townhomes [n/a] cause `ranked_below_cut`
+- Grande Market Place [n/a] cause `ranked_below_cut`
+- Highland Chateau [n/a] cause `ranked_below_cut`
+- Longfellow Station [n/a] cause `ranked_below_cut`
+- Lyons Court [n/a] cause `ranked_below_cut`
+- Midtown Exchange [n/a] cause `ranked_below_cut`
+- Nova at Riverdale Station [n/a] cause `ranked_below_cut`
+- Phalen Lofts [n/a] cause `ranked_below_cut`
+- River Run Apartments [n/a] cause `ranked_below_cut`
+- Riverside Plaza [n/a] cause `ranked_below_cut`
+- Stradford Flats [n/a] cause `ranked_below_cut`
+- Straus Lofts [n/a] cause `ranked_below_cut`
+- The Crossings at Valley View [n/a] cause `ranked_below_cut`
+- The Shores Senior Apartments [n/a] cause `ranked_below_cut`
+- Ascent [n/a] cause `ranked_below_cut`
+- Lincoln Park Apartments [n/a] cause `ranked_below_cut`
+- Merritt School [n/a] cause `ranked_below_cut`
+- Station Plaza [n/a] cause `ranked_below_cut`
+- Syndicate [n/a] cause `ranked_below_cut`
+- The Roosevelt [n/a] cause `ranked_below_cut`
+- Moment [n/a] cause `ranked_below_cut`
+- Groove Lofts at Northstar Center [n/a] cause `ranked_below_cut`
+- Ladder 260 [n/a] cause `ranked_below_cut`
+- Southern Comfort [n/a] cause `ranked_below_cut`
+- It&#039;s Your Lucky Day [n/a] cause `ranked_below_cut`
+- Bass Lodge [n/a] cause `ranked_below_cut`
+- Moose Lodge [n/a] cause `ranked_below_cut`
+- Makarios Lodge [n/a] cause `ranked_below_cut`
+- Raccoon Lodge [n/a] cause `ranked_below_cut`
+- Headquarters [n/a] cause `name_collision`
+- University of Minnesota Housing Campus Collaborations [n/a] cause `ranked_below_cut`
+- Smooth Move [n/a] cause `ranked_below_cut`
+- Hats Off [n/a] cause `ranked_below_cut`
+- Blue Salute [n/a] cause `ranked_below_cut`
+- Listahus [n/a] cause `ranked_below_cut`
+- Victory Lodge [n/a] cause `ranked_below_cut`
+- Your Corner on the Avenue [n/a] cause `ranked_below_cut`
+- Glam Slam [n/a] cause `ranked_below_cut`
+- Stressless on 6th [n/a] cause `ranked_below_cut`
+- Red Door [n/a] cause `ranked_below_cut`
+- Fan Favorite [n/a] cause `ranked_below_cut`
+- Jewel Of Dinkytown [n/a] cause `ranked_below_cut`
+- Hands Down Picture Perfect [n/a] cause `ranked_below_cut`
+- Bear Lodge [n/a] cause `ranked_below_cut`
+- Competitive Advantage [n/a] cause `ranked_below_cut`
+- Timeout on 7th [n/a] cause `ranked_below_cut`
+- As Close As It Gets [n/a] cause `ranked_below_cut`
+- Absolute A+: University of Minnesota Off-Campus Housing [n/a] cause `ranked_below_cut`
+- Take a Bow [n/a] cause `ranked_below_cut`
+- The Dinkytown Lodge [n/a] cause `ranked_below_cut`
+- SummerHaus [n/a] cause `ranked_below_cut`
+- Mallard Lodge [n/a] cause `ranked_below_cut`
+- 10th Avenue Blitz: University of Minnesota Off-Campus Housing [n/a] cause `ranked_below_cut`
+- Belgium Waffle [n/a] cause `ranked_below_cut`
+- Campus Air [n/a] cause `ranked_below_cut`
+- Campus Comfortable [n/a] cause `ranked_below_cut`
+- Campus Pride [n/a] cause `ranked_below_cut`
+- Class Act [n/a] cause `ranked_below_cut`
+- Diamond in the Rough [n/a] cause `ranked_below_cut`
+- Eagle Lodge [n/a] cause `ranked_below_cut`
+- Go Gophers [n/a] cause `ranked_below_cut`
+- Gopher Lodge [n/a] cause `ranked_below_cut`
+- Immediate Answer [n/a] cause `ranked_below_cut`
+- Loon Lodge [n/a] cause `ranked_below_cut`
+- Lynx Lodge [n/a] cause `ranked_below_cut`
+- Otter Lodge [n/a] cause `ranked_below_cut`
+- Priceless Victorian [n/a] cause `ranked_below_cut`
+- What A Surprise [n/a] cause `ranked_below_cut`
+- Wolf Lodge [n/a] cause `ranked_below_cut`
+- Academic Achievers: University of Minnesota Off-Campus Housing [n/a] cause `ranked_below_cut`
+- Fox Lodge [n/a] cause `ranked_below_cut`
+- Harvest Lodge [n/a] cause `ranked_below_cut`
+- Quantum Leap [n/a] cause `ranked_below_cut`
+- Serene Green [n/a] cause `ranked_below_cut`
+- Available Archives [n/a] cause `ranked_below_cut`
+- Featured Archives [n/a] cause `ranked_below_cut`
+- Unavailable Archives [n/a] cause `ranked_below_cut`
+- Apartments Archives [n/a] cause `ranked_below_cut`
+- Duplex Archives [n/a] cause `ranked_below_cut`
+- Single Family Home [n/a] cause `ranked_below_cut`
+- Town Home [n/a] cause `ranked_below_cut`
+- Triplex Archives [n/a] cause `ranked_below_cut`
+- The Eagle Lodge [n/a] cause `ranked_below_cut`
+- Eagle Lodge [n/a] cause `ranked_below_cut`
+- 621 15th Ave. SE [n/a] cause `ranked_below_cut`
+- 625 15th Ave. SE [n/a] cause `ranked_below_cut`
+- Garage Space (1) &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Washer/Dryer &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Porch &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Deck &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Patio &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Dishwasher &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Central Air &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Bike Shed &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Off-Street Parking (2) &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Off-Street Parking (3) &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Off-Street Parking (4) &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- 2 Refrigerators &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Garage Space (2) &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- 3 Refrigerators &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Off-Street Parking (1) &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Yard service included &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- All LED Lighting &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Single Family &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Duplex &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Minneapolis &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Leased &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- Available Sept. 1, 2027 &#8211; Best House on Campus [n/a] cause `ranked_below_cut`
+- 445 Wacouta Street [n/a] cause `ranked_below_cut`
+- 7625 Edinborough Way [n/a] cause `ranked_below_cut`
+- 1941 Ford Parkway [n/a] cause `ranked_below_cut`
+- 9945 Russell Avenue N [n/a] cause `ranked_below_cut`
+- 15 Franklin Ave E [n/a] cause `ranked_below_cut`
+- 2900 University Avenue SE [n/a] cause `ranked_below_cut`
+- 4221 Nicollet Avenue [n/a] cause `ranked_below_cut`
+- 401 N 2nd St [n/a] cause `ranked_below_cut`
+- Pammel Creek Estates, Inc. [n/a] cause `ranked_below_cut`
+- Bennett Park Cooperative [n/a] cause `ranked_below_cut`
+- Madelia Mobile Village [n/a] cause `ranked_below_cut`
+- Sunrise Villa Cooperative [n/a] cause `ranked_below_cut`
+- Park Plaza Cooperative [n/a] cause `ranked_below_cut`
+- Stonegate Cooperative [n/a] cause `ranked_below_cut`
+- Prairie Lake Estates Homeowners Cooperative [n/a] cause `ranked_below_cut`
+- Five Lakes Cooperative [n/a] cause `ranked_below_cut`
+- Hillcrest Community Cooperative [n/a] cause `ranked_below_cut`
+- Zumbro Ridge Estates, Inc. [n/a] cause `ranked_below_cut`
+- Clear Lake Estates Cooperative [n/a] cause `ranked_below_cut`
+- Sungold Heights Cooperative [n/a] cause `ranked_below_cut`
+- El Nuevo Amanecer (The New Dawn) Cooperative [n/a] cause `ranked_below_cut`
+- Emerald Pines Cooperative [n/a] cause `ranked_below_cut`
+- Bois de Sioux Cooperative [n/a] cause `ranked_below_cut`
+- Raasch Ranch Cooperative [n/a] cause `ranked_below_cut`
+- Woodlawn Terrace Cooperative [n/a] cause `ranked_below_cut`
+- Lone Oak Estates Cooperative [n/a] cause `ranked_below_cut`
+- Stoneleigh [n/a] cause `ranked_below_cut`
+- 901 N 3rd [n/a] cause `ranked_below_cut`
+- 1111 West River Parkway [n/a] cause `ranked_below_cut`
+- Eleven [n/a] cause `ranked_below_cut`
+- Legacy Eleven on the River [n/a] cause `ranked_below_cut`
+- Alia Condos [n/a] cause `ranked_below_cut`
+- The Legacy Minneapolis [n/a] cause `ranked_below_cut`
+- Eleven on the River Condos [n/a] cause `ranked_below_cut`
+- The Carlyle [n/a] cause `ranked_below_cut`
+- Phoenix on the River [n/a] cause `ranked_below_cut`
+- 1111 W River Parkway [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3305 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3103 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3404 [n/a] cause `ranked_below_cut`
+- The Legacy #221 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3501 [n/a] cause `ranked_below_cut`
+- Zenith Condos #205 [n/a] cause `ranked_below_cut`
+- Zenith Condos #604 [n/a] cause `ranked_below_cut`
+- The Legacy #1029 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3304 [n/a] cause `ranked_below_cut`
+- The Carlyle #2201 [n/a] cause `ranked_below_cut`
+- The Carlyle #3301 [n/a] cause `ranked_below_cut`
+- Community Spotlight: Central Library &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Small Business Spotlight: Community Care &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Whitney Landmark Residences #201 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3201 [n/a] cause `ranked_below_cut`
+- Whitney Landmark Residences #704 [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: Stone Arch Lofts &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: Harvester Lofts &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Riverwest Condos #1301 [n/a] cause `ranked_below_cut`
+- The Legacy #820 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3504 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3405 [n/a] cause `ranked_below_cut`
+- Whitney Landmark Residences #202 [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: Washburn Lofts &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Twelve Days of Condos [n/a] cause `ranked_below_cut`
+- Whitney Landmark Residences #305 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3204 [n/a] cause `ranked_below_cut`
+- Featured Listing &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- The Legacy #1220 [n/a] cause `ranked_below_cut`
+- The Legacy #1319 [n/a] cause `ranked_below_cut`
+- Zenith Condos #508 [n/a] cause `ranked_below_cut`
+- Whitney Landmark Residences #203 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3503 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3106 [n/a] cause `ranked_below_cut`
+- The Legacy #1219 [n/a] cause `ranked_below_cut`
+- The Legacy #1428 [n/a] cause `ranked_below_cut`
+- Whitney Landmark Residences #102 [n/a] cause `ranked_below_cut`
+- The Legacy #510 [n/a] cause `ranked_below_cut`
+- NEW TO MARKET! &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- STAR TRIBUNE: FOUR SEASONS PRIVATE RESIDENCES MINNEAPOLIS &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences #3206 [n/a] cause `ranked_below_cut`
+- The IVY Residences [n/a] cause `ranked_below_cut`
+- Highest MLS Sale Price per Square Foot Downtown This Year! &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- The Legacy #933 [n/a] cause `ranked_below_cut`
+- Four Seasons Private Residences Minneapolis Tour &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- The Carlyle #2608 [n/a] cause `ranked_below_cut`
+- Loft Love: Whitney Landmark Residences &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Minneapolis Residents, We Want to Hear from You &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- The Carlyle #2104 [n/a] cause `ranked_below_cut`
+- The Carlyle #2804 [n/a] cause `ranked_below_cut`
+- Zenith Condos [n/a] cause `ranked_below_cut`
+- Whitney Landmark Residences [n/a] cause `ranked_below_cut`
+- Stonebridge Lofts [n/a] cause `ranked_below_cut`
+- Park Avenue Lofts [n/a] cause `ranked_below_cut`
+- North Star Lofts [n/a] cause `ranked_below_cut`
+- Lourdes Square [n/a] cause `ranked_below_cut`
+- La Rive Condos [n/a] cause `ranked_below_cut`
+- Twelve Days of Condos &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: North Star Lofts &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- The Carlyle #2708 [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: Park Avenue Lofts &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: Itasca Lofts &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: The Carlyle &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: Humboldt Lofts &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- The Legacy #412 [n/a] cause `ranked_below_cut`
+- The IVY Residences #2000| Downtown West [n/a] cause `ranked_below_cut`
+- Zenith Condos #509 [n/a] cause `ranked_below_cut`
+- La Rive Condos #L1003 [n/a] cause `ranked_below_cut`
+- The Legacy #428 [n/a] cause `ranked_below_cut`
+- La Rive Condos #L1605 [n/a] cause `ranked_below_cut`
+- Before and After Staging Series [n/a] cause `ranked_below_cut`
+- La Rive Condos #L2105 [n/a] cause `ranked_below_cut`
+- Zenith Condos #806| Mill District [n/a] cause `ranked_below_cut`
+- The IVY Residences #1430 [n/a] cause `ranked_below_cut`
+- Zenith Condos #501 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #1409 [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: Zenith Condos &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Skyscape Condos #1403 [n/a] cause `ranked_below_cut`
+- Zenith Condos #402 [n/a] cause `ranked_below_cut`
+- Legacy Condos #708 [n/a] cause `ranked_below_cut`
+- Legacy Condos for Sale &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Grant Park Condos #903 [n/a] cause `ranked_below_cut`
+- La Rive Condos #L2102 [n/a] cause `ranked_below_cut`
+- La Rive Condos #L2701 [n/a] cause `ranked_below_cut`
+- Itasca Condos #523 [n/a] cause `ranked_below_cut`
+- Skyscape Condos #204 [n/a] cause `ranked_below_cut`
+- Legacy Condos #531 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #402 [n/a] cause `ranked_below_cut`
+- Zenith Condos #301 [n/a] cause `ranked_below_cut`
+- Phoenix on the River: Building Spotlight &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Grant Park Condos &amp; Townhomes [n/a] cause `ranked_below_cut`
+- Skyscape Condos [n/a] cause `ranked_below_cut`
+- Grant Park Condos for Lease &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Zenith Condos #308 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #1708 [n/a] cause `ranked_below_cut`
+- The Legacy #1404 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #206 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #2101 [n/a] cause `ranked_below_cut`
+- Whitney Landmark Residences #703 [n/a] cause `ranked_below_cut`
+- Legacy Condos #719 [n/a] cause `ranked_below_cut`
+- Legacy Condos #331 [n/a] cause `ranked_below_cut`
+- The IVY Residences #2130 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #409 [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: Grant Park Condos, Cityhomes and Townhomes &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Legacy Condos #614 [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: 801 Washington Lofts &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: La Rive &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Renaissance on the River 2019 &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Skyscape Condos #2602 [n/a] cause `ranked_below_cut`
+- Zenith Condos for Sale &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Building Spotlight Series: Whitney Landmark Residences &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Grant Park Condos #1303 [n/a] cause `ranked_below_cut`
+- Our Top 12 Most Clicked Properties of 2019 &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Grant Park Condos #2501 [n/a] cause `ranked_below_cut`
+- Zenith Condos #802 [n/a] cause `ranked_below_cut`
+- Zenith Condos #902 [n/a] cause `ranked_below_cut`
+- Zenith Condos #702 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #306 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #1710 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #609 [n/a] cause `ranked_below_cut`
+- Skyscape Condos #1202 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #2210 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #1108 [n/a] cause `ranked_below_cut`
+- Grant Park Condos #1709 [n/a] cause `ranked_below_cut`
+- Zenith Condos by the Numbers 2018 Recap &mdash; Cynthia Froid Group [n/a] cause `ranked_below_cut`
+- Minneapolis Condo And Townhome Summit [n/a] cause `ranked_below_cut`
+- Grant Park Condos #2203 [n/a] cause `ranked_below_cut`
+- Washburn Lofts [n/a] cause `ranked_below_cut`
+- The Mist on Lake Minnetonka [n/a] cause `ranked_below_cut`
+- Bridgewater Lofts [n/a] cause `ranked_below_cut`
+- 607 Washington [n/a] cause `ranked_below_cut`
+- 801 Washington Lofts [n/a] cause `ranked_below_cut`
+- Stone Arch Lofts [n/a] cause `ranked_below_cut`
+- La Rive Condos [n/a] cause `ranked_below_cut`
+- Burnhill Plaza Shopping Center [n/a] cause `ranked_below_cut`
+- 610 Broadway Business Center [n/a] cause `ranked_below_cut`
+- Century Hills Shopping Center [n/a] cause `ranked_below_cut`
+- Grand Avenue [n/a] cause `ranked_below_cut`
+- Old Shakopee Rd Business Center [n/a] cause `ranked_below_cut`
+- Racine Retail Shopping Center [n/a] cause `ranked_below_cut`
+- Shops at Lyndale I [n/a] cause `ranked_below_cut`
+- Shops At Plymouth Creek [n/a] cause `ranked_below_cut`
+- Southridge Retail [n/a] cause `ranked_below_cut`
+- White Bear Parkway Business Center [n/a] cause `ranked_below_cut`
+- Woodbury Marketplace Shopping Center [n/a] cause `ranked_below_cut`
+- Milwaukee Marriott West [n/a] cause `ranked_below_cut`
+- Residence Inn by Marriott Portland South/Lake Oswego [n/a] cause `ranked_below_cut`
+- Courtyard by Marriott Portland Downtown/Convention Center [n/a] cause `ranked_below_cut`
+- Element by Marriott Seattle Redmond [n/a] cause `ranked_below_cut`
+- Courtyard by Marriott Seattle Sea-Tac Area [n/a] cause `ranked_below_cut`
+- Courtyard by Marriott Seattle North/Lynnwood Everett [n/a] cause `ranked_below_cut`
+- Aloft by Marriott Seattle Redmond [n/a] cause `ranked_below_cut`
+- Residence Inn by Marriott Milwaukee Downtown [n/a] cause `ranked_below_cut`
+- Courtyard by Marriott Bloomington by Mall of America [n/a] cause `ranked_below_cut`
+- Hilton Garden Inn Scottsdale Old Town [n/a] cause `ranked_below_cut`
+- Hilton Garden Inn Phoenix Downtown [n/a] cause `ranked_below_cut`
+- Residence Inn by Marriott Denver South/Park Meadows Mall [n/a] cause `ranked_below_cut`
+- Courtyard by Marriott Denver South/Park Meadows Mall [n/a] cause `ranked_below_cut`
+- Residence Inn by Marriott Naples [n/a] cause `ranked_below_cut`
+- Country Inn &amp; Suites Des Moines West [n/a] cause `ranked_below_cut`
+- Homewood Suites by Hilton Chicago-Lincolnshire [n/a] cause `ranked_below_cut`
+- Hilton Garden Inn Boston/Marlborough [n/a] cause `ranked_below_cut`
+- Residence Inn by Marriott Minneapolis Downtown at The Depot [n/a] cause `ranked_below_cut`
+- Courtyard by Marriott Boston Woburn/Boston North [n/a] cause `ranked_below_cut`
+- Courtyard by Marriott Boston Natick [n/a] cause `ranked_below_cut`
+- Hyatt Place Lansing [n/a] cause `ranked_below_cut`
+- TownePlace Suites by Marriott Minneapolis Downtown/North Loop [n/a] cause `ranked_below_cut`
+- Residence Inn by Marriott Minneapolis Plymouth [n/a] cause `ranked_below_cut`
+- Residence Inn by Marriott Minneapolis Eden Prairie [n/a] cause `ranked_below_cut`
+- Country Inn &amp; Suites Milwaukee West (Brookfield) [n/a] cause `ranked_below_cut`
+- Residence Inn by Marriott Bloomington by Mall of America [n/a] cause `ranked_below_cut`
+- Renaissance Minneapolis Hotel, The Depot [n/a] cause `ranked_below_cut`
+- Minneapolis Marriott West [n/a] cause `ranked_below_cut`
+- Courtyard by Marriott Minneapolis West [n/a] cause `ranked_below_cut`
+- Westwind Apartments [n/a] cause `ranked_below_cut`
+- The Pines of Burnsville [n/a] cause `ranked_below_cut`
+- Rivergreens Apartments II [n/a] cause `ranked_below_cut`
+- Rivergreens Apartments I [n/a] cause `ranked_below_cut`
+- Mountain View Apartments [n/a] cause `ranked_below_cut`
+- Minnetonka Hills Apartments [n/a] cause `ranked_below_cut`
+- Mill City Apartments [n/a] cause `ranked_below_cut`
+- Mequon Trail Townhomes [n/a] cause `ranked_below_cut`
+- Lancaster Village Apartments [n/a] cause `ranked_below_cut`
+- Fountains Apartments [n/a] cause `ranked_below_cut`
+- Creekside Apartments [n/a] cause `ranked_below_cut`
+- Country Bluff Apartments [n/a] cause `ranked_below_cut`
+- Candlewood Apartments [n/a] cause `ranked_below_cut`
+- Birch Lake Townhomes [n/a] cause `ranked_below_cut`
+- Altitude Residences [n/a] cause `ranked_below_cut`
+- Bass Lake Hills Townhomes [n/a] cause `ranked_below_cut`
+- Bonaventure Shopping Center [n/a] cause `ranked_below_cut`
+- CPC Development, LLC [n/a] cause `ranked_below_cut`
+- Depot Office Center [n/a] cause `ranked_below_cut`
+- Lexington Preserve Business Center V [n/a] cause `ranked_below_cut`
+- Long Lake Business Center [n/a] cause `ranked_below_cut`
+- Midway Corporate Center II [n/a] cause `ranked_below_cut`
+- Midway Corporate Center I [n/a] cause `ranked_below_cut`
+- Shady Oak Lake Center [n/a] cause `ranked_below_cut`
+- Plymouth Pointe Plaza Shopping Center [n/a] cause `ranked_below_cut`
+- Ridgeview Plaza Shopping Center [n/a] cause `ranked_below_cut`
+- Rochester Shopping Center [n/a] cause `ranked_below_cut`
+- Rocky Mountain Shopping Center [n/a] cause `ranked_below_cut`
+- Shops at Lyndale II [n/a] cause `ranked_below_cut`
+- St. Cloud Shopping Center [n/a] cause `ranked_below_cut`
+- Vernon Shops [n/a] cause `ranked_below_cut`
+- Westridge Market Shopping Center [n/a] cause `ranked_below_cut`
+- Industrial Archives [n/a] cause `ranked_below_cut`
+- Land Archives [n/a] cause `ranked_below_cut`
+- Office Archives [n/a] cause `ranked_below_cut`
+- Retail Archives [n/a] cause `ranked_below_cut`
+- Townhomes Archives [n/a] cause `ranked_below_cut`
+- Available Archives [n/a] cause `ranked_below_cut`
+- Fully Leased Archives [n/a] cause `ranked_below_cut`
+- Denver Metro Archives [n/a] cause `ranked_below_cut`
+- Northeast Twin Cities Archives [n/a] cause `ranked_below_cut`
+- Northwest Twin Cities Archives [n/a] cause `ranked_below_cut`
+- Rochester Archives [n/a] cause `ranked_below_cut`
+- Southeast Twin Cities Archives [n/a] cause `ranked_below_cut`
+- Southwest Twin Cities Archives [n/a] cause `ranked_below_cut`
+- Winslow House [n/a] cause `ranked_below_cut`
+- 110 Bank Street SE [n/a] cause `ranked_below_cut`
+- 45 University Ave SE [n/a] cause `ranked_below_cut`
+- 227 Bank St SE [n/a] cause `ranked_below_cut`
+- 217 SE Bank Street [n/a] cause `ranked_below_cut`
+- 222 SE 2nd Street [n/a] cause `ranked_below_cut`
+- 221 1st Avenue NE [n/a] cause `ranked_below_cut`
+- Lots and Land Archives [n/a] cause `ranked_below_cut`
+- Multi-Family Archives [n/a] cause `ranked_below_cut`
+- Residential Archives [n/a] cause `ranked_below_cut`
+- Residential Income Archives [n/a] cause `ranked_below_cut`
+- Residential Lease Archives [n/a] cause `ranked_below_cut`
+- Single-Family Archives [n/a] cause `ranked_below_cut`
+- Franklin Housing Co-op [n/a] cause `ranked_below_cut`
+- Oliver & Wendell [n/a] cause `ranked_below_cut`
+- One Ten Grant [n/a] cause `ranked_below_cut`
+- 740 River Drive [n/a] cause `ranked_below_cut`
+- Marquette Place [n/a] cause `ranked_below_cut`
+- 740 River Drive [n/a] cause `ranked_below_cut`
+- Property Types High-Rise [n/a] cause `ranked_below_cut`
+- Townhome Development [n/a] cause `ranked_below_cut`
+- Property Types Single-Family and Multiplex Homes [n/a] cause `ranked_below_cut`
+- Thomas T Feeney Manor [n/a] cause `ranked_below_cut`
+- Heritage Commons [n/a] cause `ranked_below_cut`
+- The Atrium [n/a] cause `ranked_below_cut`
+- Parker Skyview [n/a] cause `ranked_below_cut`
+- James R. Heltzer Manor [n/a] cause `ranked_below_cut`
+- Fifth Avenue Highrise [n/a] cause `ranked_below_cut`
+- Fifth Avenue Highrise [n/a] cause `ranked_below_cut`
+- Holland Highrise [n/a] cause `ranked_below_cut`
+- Hamilton Manor [n/a] cause `ranked_below_cut`
+- Charles Horn Towers [n/a] cause `ranked_below_cut`
+- Charles Horn Towers [n/a] cause `ranked_below_cut`
+- Charles Horn Towers [n/a] cause `ranked_below_cut`
+- Rainbow Terrace [n/a] cause `ranked_below_cut`
+- Spring Manor [n/a] cause `ranked_below_cut`
+- Cedar High Apartments [n/a] cause `ranked_below_cut`
+- Third Avenue Towers [n/a] cause `ranked_below_cut`
+- Lowry Towers [n/a] cause `ranked_below_cut`
+- Lyndale Manor [n/a] cause `ranked_below_cut`
+- Park Center [n/a] cause `ranked_below_cut`
+- Franklin Towers [n/a] cause `ranked_below_cut`
+- Friendly Manor [n/a] cause `ranked_below_cut`
+- The Riverside [n/a] cause `ranked_below_cut`
+- Friendly Manor [n/a] cause `ranked_below_cut`
+- Spring Manor [n/a] cause `ranked_below_cut`
+- 37th Street Manor [n/a] cause `ranked_below_cut`
+- Signe Burckhardt [n/a] cause `ranked_below_cut`
+- Lynway Manor [n/a] cause `ranked_below_cut`
+- Oliver Manor [n/a] cause `ranked_below_cut`
+- Snelling Manor [n/a] cause `ranked_below_cut`
+- St. Anthony Highrise [n/a] cause `ranked_below_cut`
+- Hiawatha Towers Apartments [n/a] cause `ranked_below_cut`
+- Dickman Park Apartments [n/a] cause `ranked_below_cut`
+- Alice M. Geronsin Apartments [n/a] cause `ranked_below_cut`
+- The Pentagon [n/a] cause `ranked_below_cut`
+- Cedar High Apartments [n/a] cause `ranked_below_cut`
+- Cedar High Apartments [n/a] cause `ranked_below_cut`
+- Cedar High Apartments [n/a] cause `ranked_below_cut`
+- Hiawatha Towers Apartments [n/a] cause `ranked_below_cut`
+- Hiawatha Towers Apartments [n/a] cause `ranked_below_cut`
+- Elliot Twins Apartments [n/a] cause `ranked_below_cut`
+- Elliot Twins Apartments [n/a] cause `ranked_below_cut`
+- Art Love Manor [n/a] cause `ranked_below_cut`
+- Glendale Townhomes [n/a] cause `ranked_below_cut`
+- Hornig Companies [n/a] cause `ranked_below_cut`
+- 1325 West 27th St [n/a] cause `ranked_below_cut`
+- 1419 West 27th St [n/a] cause `ranked_below_cut`
+- 1435 West 31st St [n/a] cause `ranked_below_cut`
+- 1910 1st Ave S [n/a] cause `ranked_below_cut`
+- Marie Antoinette [n/a] cause `ranked_below_cut`
+- 2120 Aldrich Ave S [n/a] cause `ranked_below_cut`
+- 2300 Aldrich Ave S [n/a] cause `ranked_below_cut`
+- 2321 Aldrich Ave S [n/a] cause `ranked_below_cut`
+- 3600 Aldrich Ave S [n/a] cause `ranked_below_cut`
+- 1785 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 1810 & 1812 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 2001 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 2009 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 2324 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 2600 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 3611 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 3617 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 2211 Colfax Ave S [n/a] cause `ranked_below_cut`
+- 2446 Colfax Ave S [n/a] cause `ranked_below_cut`
+- 2655 Colfax Ave S [n/a] cause `ranked_below_cut`
+- 3508 Colfax Ave S [n/a] cause `ranked_below_cut`
+- 2905 And 2915 Dean Parkway [n/a] cause `ranked_below_cut`
+- 809 Douglas Ave [n/a] cause `ranked_below_cut`
+- 1919 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 2401 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 2420 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 2434 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 2440 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 2509 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 2730 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 3500 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 3508 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 2647 Emerson Ave S [n/a] cause `ranked_below_cut`
+- 1929 Fremont Ave S [n/a] cause `ranked_below_cut`
+- 242 West Franklin Ave [n/a] cause `ranked_below_cut`
+- 2601 & 2605 Fremont Ave S [n/a] cause `ranked_below_cut`
+- 2610 & 2618 Fremont Ave S [n/a] cause `ranked_below_cut`
+- 2626 Fremont Ave S [n/a] cause `ranked_below_cut`
+- 2636 Fremont Ave S [n/a] cause `ranked_below_cut`
+- 3124 Fremont Ave S [n/a] cause `ranked_below_cut`
+- 2122 Grand Ave S [n/a] cause `ranked_below_cut`
+- 2222 Harriet Ave S [n/a] cause `ranked_below_cut`
+- 2310 Harriet Ave S [n/a] cause `ranked_below_cut`
+- 3400 Harriet Ave S [n/a] cause `ranked_below_cut`
+- 2121 Hennepin Ave S [n/a] cause `ranked_below_cut`
+- 3305 Hennepin Ave S [n/a] cause `ranked_below_cut`
+- 3411 Hennepin Ave S [n/a] cause `ranked_below_cut`
+- 3030 Irving Ave S [n/a] cause `ranked_below_cut`
+- 3033 James Ave S [n/a] cause `ranked_below_cut`
+- 900 Summit Ave S [n/a] cause `ranked_below_cut`
+- 901-909 Summit Ave S [n/a] cause `ranked_below_cut`
+- 2806 Xerxes Ave S [n/a] cause `ranked_below_cut`
+- 2817 Xerxes Ave S [n/a] cause `ranked_below_cut`
+- 1907 & 1917 Colfax [n/a] cause `ranked_below_cut`
+- 1619 Lagoon Ave S [n/a] cause `ranked_below_cut`
+- 3247 Lyndale Ave S [n/a] cause `ranked_below_cut`
+- 3500 Pleasant Ave S [n/a] cause `ranked_below_cut`
+- 3528 Pleasant Ave S [n/a] cause `ranked_below_cut`
+- 3305 Fremont Ave S [n/a] cause `ranked_below_cut`
+- 2002 Garfield Ave S [n/a] cause `ranked_below_cut`
+- 2226 Garfield Ave S [n/a] cause `ranked_below_cut`
+- 2641 Garfield Ave S [n/a] cause `ranked_below_cut`
+- 3439 Garfield Ave S [n/a] cause `ranked_below_cut`
+- 3446 Garfield Ave S [n/a] cause `ranked_below_cut`
+- 3447 Garfield Ave S [n/a] cause `ranked_below_cut`
+- 2633-2635 Girard Ave S [n/a] cause `ranked_below_cut`
+- 3117 Girard Ave S [n/a] cause `ranked_below_cut`
+- 3201 Girard Ave S [n/a] cause `ranked_below_cut`
+- 3220 Girard Ave S [n/a] cause `ranked_below_cut`
+- 3252 Girard Ave S [n/a] cause `ranked_below_cut`
+- Pleasant View Apartments [n/a] cause `ranked_below_cut`
+- Fuller Apartments [n/a] cause `ranked_below_cut`
+- 3520 Grand Ave S [n/a] cause `ranked_below_cut`
+- 3523 Grand Ave S [n/a] cause `ranked_below_cut`
+- 3609 Grand Ave S [n/a] cause `ranked_below_cut`
+- 3707 Grand Ave S [n/a] cause `ranked_below_cut`
+- 4233 Nicollet Ave S [n/a] cause `ranked_below_cut`
+- 2709 Park Ave [n/a] cause `ranked_below_cut`
+- 2712 Pillsbury Ave S [n/a] cause `ranked_below_cut`
+- 3527 Pillsbury Ave S [n/a] cause `ranked_below_cut`
+- 2600 Pleasant Ave S [n/a] cause `ranked_below_cut`
+- 4000 Aldrich Ave S [n/a] cause `ranked_below_cut`
+- 4610 Bryant Ave S [n/a] cause `ranked_below_cut`
+- Creek Terrace Apartments [n/a] cause `ranked_below_cut`
+- Xerxes Manor Apartments [n/a] cause `ranked_below_cut`
+- East River Terrace [n/a] cause `ranked_below_cut`
+- 2426 Fillmore St NE [n/a] cause `ranked_below_cut`
+- 1700 & 1710 Johnson St NE [n/a] cause `ranked_below_cut`
+- 1118 Lowry Ave NE [n/a] cause `ranked_below_cut`
+- Belmont Apartments [n/a] cause `ranked_below_cut`
+- apt on Essex micro-apartments [n/a] cause `ranked_below_cut`
+- apt on Essex [n/a] cause `ranked_below_cut`
+- 1000 18th Ave SE [n/a] cause `ranked_below_cut`
+- Studio Apartments at WaHu [n/a] cause `ranked_below_cut`
+- One-Bedroom Apartments [n/a] cause `ranked_below_cut`
+- Spacious Two-Bedroom Student Apartments at WaHu [n/a] cause `ranked_below_cut`
+- Three-Bedroom Apartments at WaHu [n/a] cause `ranked_below_cut`
+- Four-Bedroom UMN Apartments [n/a] cause `ranked_below_cut`
+- Community [n/a] cause `ranked_below_cut`
+- Apartments [n/a] cause `ranked_below_cut`
+- Tower Lofts [n/a] cause `ranked_below_cut`
+- Humboldt Lofts [n/a] cause `ranked_below_cut`
+- 730 Lofts [n/a] cause `ranked_below_cut`
+- 317 Groveland Avenue [n/a] cause `ranked_below_cut`
+- 618 Washington Avenue N [n/a] cause `ranked_below_cut`
+- 750 S 2nd Street [n/a] cause `ranked_below_cut`
+- 10 E 26th Street [n/a] cause `ranked_below_cut`
+- 100 2nd Street Se [n/a] cause `ranked_below_cut`
+- 301 Clifton Avenue [n/a] cause `ranked_below_cut`
+- 1240 S 2nd Street [n/a] cause `ranked_below_cut`
+- 215 10th Ave S [n/a] cause `ranked_below_cut`
+- 728 N 3rd Street [n/a] cause `ranked_below_cut`
+- 52 Groveland Ter [n/a] cause `ranked_below_cut`
+- 2401 Harriet Avenue S [n/a] cause `ranked_below_cut`
+- 1701 Madison St NE [n/a] cause `ranked_below_cut`
+- 929 Portland Avenue [n/a] cause `ranked_below_cut`
+- 121 Washington Ave S [n/a] cause `ranked_below_cut`
+- 201 S 11th Street [n/a] cause `ranked_below_cut`
+- 150 Second Street NE [n/a] cause `ranked_below_cut`
+- 1200 Nicollet Mall [n/a] cause `ranked_below_cut`
+- 1111 W River Parkway [n/a] cause `ranked_below_cut`
+- 730 N 4th Street [n/a] cause `ranked_below_cut`
+- 500 E Grant St [n/a] cause `ranked_below_cut`
+- 250 Park Ave [n/a] cause `ranked_below_cut`
+- 615 N 1st Street [n/a] cause `ranked_below_cut`
+- 270 Hennepin Avenue [n/a] cause `ranked_below_cut`
+- 2630 Pleasant Avenue [n/a] cause `ranked_below_cut`
+- 580 N 2nd St [n/a] cause `ranked_below_cut`
+- 2109 Blaisdell Avenue [n/a] cause `ranked_below_cut`
+- 212 N 2nd St [n/a] cause `ranked_below_cut`
+- 465 Nicollet Mall [n/a] cause `ranked_below_cut`
+- 730 Washington Ave N [n/a] cause `ranked_below_cut`
+- 811 Washington Avenue S [n/a] cause `ranked_below_cut`
+- 1010 S 7th Street [n/a] cause `ranked_below_cut`
+- 1937 Fremont Avenue S [n/a] cause `ranked_below_cut`
+- 1941 Fremont Avenue S [n/a] cause `ranked_below_cut`
+- 1369 Spruce Pl [n/a] cause `ranked_below_cut`
+- 1477 W Lake St [n/a] cause `ranked_below_cut`
+- 721-725 3rd Street N [n/a] cause `ranked_below_cut`
+- Cole Townhomes Housing Co-op [n/a] cause `ranked_below_cut`
+- Expo Apartments [n/a] cause `ranked_below_cut`
+- The Ellory [n/a] cause `ranked_below_cut`
+- The Palmer [n/a] cause `ranked_below_cut`
+- Ridgewood Arches [n/a] cause `ranked_below_cut`
+- The Whit [n/a] cause `ranked_below_cut`
+- Hencen Apartments [n/a] cause `ranked_below_cut`
+- Opportunity Crossing [n/a] cause `ranked_below_cut`
+- Elliot Apartments [n/a] cause `ranked_below_cut`
+- Southside Community Apartments [n/a] cause `ranked_below_cut`
+- Charlotte Commons [n/a] cause `ranked_below_cut`
+- Brook Commons [n/a] cause `ranked_below_cut`
+- Green Leaf [n/a] cause `ranked_below_cut`
+- EcoVillage Apartments [n/a] cause `ranked_below_cut`
+- Northside Community Apartments [n/a] cause `ranked_below_cut`
+- Double Flats (28th Street) [n/a] cause `ranked_below_cut`
+- Double Flats (Pillsbury Avenue) [n/a] cause `ranked_below_cut`
+- Joe Selvaggio Initiative [n/a] cause `ranked_below_cut`
+- PPL College House [n/a] cause `ranked_below_cut`
+- Simpson Community Shelter & Apartments [n/a] cause `ranked_below_cut`
+- 3310 Penn Ave. N. [n/a] cause `ranked_below_cut`
+- Anishinabe Bii Gii Wiin [n/a] cause `ranked_below_cut`
+- Anishinabe III [n/a] cause `ranked_below_cut`
+- Armadillo Flats [n/a] cause `ranked_below_cut`
+- Bloom Lake Flats [n/a] cause `ranked_below_cut`
+- Camden Apartments [n/a] cause `ranked_below_cut`
+- Canadian Terrace [n/a] cause `ranked_below_cut`
+- Central Neighborhood [n/a] cause `ranked_below_cut`
+- Collaborative Village Initiative (CVI) [n/a] cause `ranked_below_cut`
+- Downtown View [n/a] cause `ranked_below_cut`
+- Elliot Park Commons [n/a] cause `ranked_below_cut`
+- Fremont Flats [n/a] cause `ranked_below_cut`
+- Irving Commons [n/a] cause `ranked_below_cut`
+- Prosperity Village [n/a] cause `ranked_below_cut`
+- PPL Greenleaf [n/a] cause `ranked_below_cut`
+- Touchstone Rising Cedar Apartments [n/a] cause `ranked_below_cut`
+- Village Investments [n/a] cause `ranked_below_cut`
+- 924 17th Ave SE Apartments for Rent [n/a] cause `ranked_below_cut`
+- 924 17th Ave SE Apartment [n/a] cause `ranked_below_cut`
+- 700 Central Lofts and Flats [n/a] cause `ranked_below_cut`
+- 700 Central Historic LOFTS [n/a] cause `ranked_below_cut`
+- 700 Central FLATS [n/a] cause `ranked_below_cut`
+- Wexford Commons Apartments [n/a] cause `ranked_below_cut`
+- Oliver Apartments [n/a] cause `ranked_below_cut`
+- Aquila Court Apartments [n/a] cause `ranked_below_cut`
+- Lynwood Flats [n/a] cause `ranked_below_cut`
+- Penn Apartments [n/a] cause `ranked_below_cut`
+- Penn Apartments [n/a] cause `ranked_below_cut`
+- Pleasant Apartments [n/a] cause `ranked_below_cut`
+- Pleasant Apartments [n/a] cause `ranked_below_cut`
+- Town Terrace [n/a] cause `ranked_below_cut`
+- Town Terrace [n/a] cause `ranked_below_cut`
+- Town Terrace [n/a] cause `ranked_below_cut`
+- Town Terrace [n/a] cause `ranked_below_cut`
+- Town Terrace [n/a] cause `ranked_below_cut`
+- Town Terrace [n/a] cause `ranked_below_cut`
+- Virginia Estates [n/a] cause `ranked_below_cut`
+- Virginia Terrace Apartments [n/a] cause `ranked_below_cut`
+- Westbrooke Park [n/a] cause `ranked_below_cut`
+- Lamplighter [n/a] cause `ranked_below_cut`
+- Hub Apartments [n/a] cause `ranked_below_cut`
+- Lyndale Gardens [n/a] cause `ranked_below_cut`
+- 1510 On Main [n/a] cause `ranked_below_cut`
+- Cambridge Towers [n/a] cause `ranked_below_cut`
+- Creek Point Apartments [n/a] cause `ranked_below_cut`
+- Creek Point Apartments [n/a] cause `ranked_below_cut`
+- Parklawn Condos [n/a] cause `ranked_below_cut`
+- Creekview Apartments [n/a] cause `ranked_below_cut`
+- Danforth Apartments [n/a] cause `ranked_below_cut`
+- Gateway Apartments in Edina [n/a] cause `ranked_below_cut`
+- Greenbrier Apartments [n/a] cause `ranked_below_cut`
+- Greenway Village Townhomes [n/a] cause `ranked_below_cut`
+- McCarron's Apartments [n/a] cause `ranked_below_cut`
+- MV Apartments [n/a] cause `ranked_below_cut`
+- Phalen Apartments [n/a] cause `ranked_below_cut`
+- Pinewood Apartments [n/a] cause `ranked_below_cut`
+- Ridgewood Apartments [n/a] cause `ranked_below_cut`
+- Danforth Apartments [n/a] cause `ranked_below_cut`
+- Pinewood Apartments [n/a] cause `ranked_below_cut`
+- Creekview Apartments [n/a] cause `ranked_below_cut`
+- The Vicinity [n/a] cause `ranked_below_cut`
+- Metroplains Management Burtness Elected President To CARH National Office [n/a] cause `ranked_below_cut`
+- MetroPlains Announces Promotion of James Rokusek to Vice President [n/a] cause `ranked_below_cut`
+- Apartment Searching Tips from MetroPlains Management [n/a] cause `ranked_below_cut`
+- Homefield 3 Senior Living Apartments Are Now Leasing! [n/a] cause `ranked_below_cut`
+- METROPLAINS MANAGEMENT ANNOUNCES PROMOTION OF KARI HOLMSTROM TO VICE PRESIDENT OF OPERATIONS [n/a] cause `ranked_below_cut`
+- Water&#039;s Edge Apartments in Winona, MN Now Leasing! [n/a] cause `ranked_below_cut`
+- Metroplains Management Welcomes Two New Apartment Communities Located In Owatonna Mn To Its Portfolio [n/a] cause `ranked_below_cut`
+- Discover the comfort and community of Legacy Apartments in Jamestown, ND [n/a] cause `ranked_below_cut`
+- DISCOVER COMFORT AND CONVENIENCE AT HERITAGE SQUARE SENIOR LIVING APARTMENTS IN WEST FARGO, ND [n/a] cause `ranked_below_cut`
+- Discover Your New Home At Milton Earl Senior Living Apartments [n/a] cause `ranked_below_cut`
+- MILTON EARL APARTMENTS [n/a] cause `ranked_below_cut`
+- Welcome To The Jameshouse Senior Living Apartments [n/a] cause `ranked_below_cut`
+- MetroPlains Management Shines at Greater Red River Apartment Association Awards [n/a] cause `ranked_below_cut`
+- NEX Senior Fargo: Affordable 55+ Living Opening Soon Near West Acres [n/a] cause `ranked_below_cut`
+- MetroPlains Employees Create Tie Blankets for Kids in Need [n/a] cause `ranked_below_cut`
+- MetroPlains Management Foundation and LWO Properties Donate to Lighthouse of Southern Minnesota [n/a] cause `ranked_below_cut`
+- Alberta Heights Apartment Fire [n/a] cause `ranked_below_cut`
+- Northrup King Lofts [n/a] cause `ranked_below_cut`
+- Rosa [n/a] cause `ranked_below_cut`
+- East River Plaza [n/a] cause `ranked_below_cut`
+- 828 18th Ave SE [n/a] cause `ranked_below_cut`
+- 719 13th Ave SE [n/a] cause `ranked_below_cut`
+- 401 Ninth Street SE [n/a] cause `ranked_below_cut`
+- 1620 Marshall Street NE [n/a] cause `ranked_below_cut`
+- 2510 University Avenue NE [n/a] cause `ranked_below_cut`
+- 59 Barton Ave SE [n/a] cause `ranked_below_cut`
+- 2409-2411 29th Avenue S [n/a] cause `ranked_below_cut`
+- 2026 Dupont Avenue S [n/a] cause `ranked_below_cut`
+- 3012 Harriet Ave S [n/a] cause `ranked_below_cut`
+- The Rail [n/a] cause `ranked_below_cut`
+- 1094 26th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 853 23rd Ave SE [n/a] cause `ranked_below_cut`
+- 1100 26th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 923 26th Ave SE [n/a] cause `ranked_below_cut`
+- 835 23rd Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 842 24th Ave SE [n/a] cause `ranked_below_cut`
+- 2106 Fairmont Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 861 24TH AVE SE [n/a] cause `ranked_below_cut`
+- 1021 24th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1717 Talmage Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1045 26th [n/a] cause `ranked_below_cut`
+- 1070 26th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 2106 Fairmont Ave SE #1, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1049 23rd Ave SE, 5BR 2BA [n/a] cause `ranked_below_cut`
+- 1106 11th [n/a] cause `ranked_below_cut`
+- 1035 18th [n/a] cause `ranked_below_cut`
+- 1077 26th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1046 15th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 2524 Cole [n/a] cause `ranked_below_cut`
+- 1070 26th Ave SE [n/a] cause `ranked_below_cut`
+- 811-815 6th St SE [n/a] cause `ranked_below_cut`
+- 814 6th St SE UNIT 1, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 711 5th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 855 23rd Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1037 27th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1011 21st Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 828 22nd Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 859 24th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1085 26th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1815 Talmage Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 828 19th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 2512 Como Ave SE [n/a] cause `ranked_below_cut`
+- 816 6th St SE [n/a] cause `ranked_below_cut`
+- 2500 Edgcumbe Ave Apartments [n/a] cause `ranked_below_cut`
+- 3925 West 31st Street [n/a] cause `ranked_below_cut`
+- 4009 West 31st Street [n/a] cause `ranked_below_cut`
+- 4001 West 31st Street [n/a] cause `ranked_below_cut`
+- 3700 &amp; 3708 Lyndale Ave Apartments [n/a] cause `ranked_below_cut`
+- 2012 Aldrich Avenue [n/a] cause `ranked_below_cut`
+- 2649 Humboldt Ave Apartments [n/a] cause `ranked_below_cut`
+- 2700 Humboldt Ave Apartments [n/a] cause `ranked_below_cut`
+- 2715 Dupont Ave S Apartments [n/a] cause `ranked_below_cut`
+- 2832 Humboldt Ave Apartments [n/a] cause `ranked_below_cut`
+- 3050 Inglewood Avenue South [n/a] cause `ranked_below_cut`
+- 3100 Inglewood Ave South [n/a] cause `ranked_below_cut`
+- 3305 Bryant Avenue South [n/a] cause `ranked_below_cut`
+- 3436 Lyndale Ave Apartments [n/a] cause `ranked_below_cut`
+- 3452 Emerson Ave Apartments [n/a] cause `ranked_below_cut`
+- 3501 &amp; 3509 Emerson Ave Apartments [n/a] cause `ranked_below_cut`
+- 3551 [n/a] cause `ranked_below_cut`
+- 3701 West Lake St Apartments [n/a] cause `ranked_below_cut`
+- 3927 West Broadway Apartments [n/a] cause `ranked_below_cut`
+- 700 University Ave Apartments [n/a] cause `ranked_below_cut`
+- 701 University Ave Apartments [n/a] cause `ranked_below_cut`
+- 708 University Ave Apartments [n/a] cause `ranked_below_cut`
+- 717 University Ave Apartments [n/a] cause `ranked_below_cut`
+- 727 University Ave Apartments [n/a] cause `ranked_below_cut`
+- 718 University Ave Apartments [n/a] cause `ranked_below_cut`
+- Parkway Flats [n/a] cause `ranked_below_cut`
+- Rhode Island Chateau [n/a] cause `ranked_below_cut`
+- Robinwood Apartments [n/a] cause `ranked_below_cut`
+- South Wirth Apartments [n/a] cause `ranked_below_cut`
+- 8008 West 28th St Apartments [n/a] cause `ranked_below_cut`
+- Villa Capri [n/a] cause `ranked_below_cut`
+- Westwood Gardens [n/a] cause `ranked_below_cut`
+- Knollwood Apartments [n/a] cause `ranked_below_cut`
+- Humboldt Terrace [n/a] cause `ranked_below_cut`
+- Highland Park Apartments [n/a] cause `ranked_below_cut`
+- 8817 West 35th St Apartments [n/a] cause `ranked_below_cut`
+- Colfax Villas [n/a] cause `ranked_below_cut`
+- Cedar Ridge Apartments [n/a] cause `ranked_below_cut`
+- Belgrove Apartments [n/a] cause `ranked_below_cut`
+- 8209 West 30 1/2 St Apartments [n/a] cause `ranked_below_cut`
+- Oakridge Apartments [n/a] cause `ranked_below_cut`
+- 2012 Aldrich Ave S [n/a] cause `ranked_below_cut`
+- 3436 Lyndale Ave S [n/a] cause `ranked_below_cut`
+- 3305 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 3452 Emerson Ave S [n/a] cause `ranked_below_cut`
+- 2725 Humboldt Ave S [n/a] cause `ranked_below_cut`
+- 2715 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 2832 Humboldt Ave S [n/a] cause `ranked_below_cut`
+- 2700 Humboldt Ave S [n/a] cause `ranked_below_cut`
+- 3509 Emerson Ave S [n/a] cause `ranked_below_cut`
+- 2012 Aldrich Ave S [n/a] cause `ranked_below_cut`
+- 2649 Humboldt Ave S [n/a] cause `ranked_below_cut`
+- 2700 Humboldt Ave S [n/a] cause `ranked_below_cut`
+- 2715 Dupont Ave S [n/a] cause `ranked_below_cut`
+- 2832 Humboldt Ave S [n/a] cause `ranked_below_cut`
+- 3305 Bryant Ave S [n/a] cause `ranked_below_cut`
+- 3436 Lyndale Ave S [n/a] cause `ranked_below_cut`
+- 3452 Emerson Ave S [n/a] cause `ranked_below_cut`
+- 3509 Emerson Ave S [n/a] cause `ranked_below_cut`
+- 3708 Lyndale Ave S [n/a] cause `ranked_below_cut`
+- 3701 W Lake St [n/a] cause `ranked_below_cut`
+- Colfax Villas [n/a] cause `ranked_below_cut`
+- Humboldt Terrace [n/a] cause `ranked_below_cut`
+- South Wirth Apartments [n/a] cause `ranked_below_cut`
+- 2725 Humboldt Ave S [n/a] cause `ranked_below_cut`
+- 217-229 8th Ave. S.E. [n/a] cause `ranked_below_cut`
+- 613-615 University Ave S.E. [n/a] cause `ranked_below_cut`
+- 617-619 University Ave. S.E. [n/a] cause `ranked_below_cut`
+- 623-625 University Ave. S.E. [n/a] cause `ranked_below_cut`
+- 627-629 University Ave. S.E. [n/a] cause `ranked_below_cut`
+- Sleek Studio Apartments in Minneapolis [n/a] cause `ranked_below_cut`
+- One-Bedroom Retreats near UMN [n/a] cause `ranked_below_cut`
+- Two-Bedroom Apartments [n/a] cause `ranked_below_cut`
+- PVAMU Apartments [n/a] cause `ranked_below_cut`
+- University of New Mexico Student Housing [n/a] cause `ranked_below_cut`
+- PVAMU Student Housing [n/a] cause `ranked_below_cut`
+- UMich Off Campus Housing In Ann Arbor, MI [n/a] cause `ranked_below_cut`
+- Error [n/a] cause `ranked_below_cut`
+- Apartments near Prairie View A&amp;M [n/a] cause `ranked_below_cut`
+- Apartments near Univ. of Texas Arlington [n/a] cause `ranked_below_cut`
+- Apartments near PVAMU [n/a] cause `ranked_below_cut`
+- University of Houston Apartments [n/a] cause `ranked_below_cut`
+- UO Apartments [n/a] cause `ranked_below_cut`
+- Auburn Off Campus Housing [n/a] cause `ranked_below_cut`
+- University of Oregon Housing [n/a] cause `ranked_below_cut`
+- Student Apartments near UT Austin Texas [n/a] cause `ranked_below_cut`
+- ACC Community Assistant Spotlight: Destiny Diaz [n/a] cause `ranked_below_cut`
+- Apartments Near University of Oregon [n/a] cause `ranked_below_cut`
+- Berkeley, CA Student Housing &amp; Student Apartments [n/a] cause `ranked_below_cut`
+- test form [n/a] cause `ranked_below_cut`
+- PSU Apartments [n/a] cause `ranked_below_cut`
+- Test Form Aug 18th [n/a] cause `ranked_below_cut`
+- UW Apartments [n/a] cause `ranked_below_cut`
+- U District Apartments [n/a] cause `ranked_below_cut`
+- Apartments near Univ. of Colorado Boulder [n/a] cause `ranked_below_cut`
+- UW Off Campus Apartments [n/a] cause `ranked_below_cut`
+- Student Apartments in Buffalo, NY [n/a] cause `ranked_below_cut`
+- Apartments near UW [n/a] cause `ranked_below_cut`
+- Apartments near VCU [n/a] cause `ranked_below_cut`
+- Student Apartments in Champaign, IL near UIUC [n/a] cause `ranked_below_cut`
+- Apartments Near UNCC [n/a] cause `ranked_below_cut`
+- UNM Housing [n/a] cause `ranked_below_cut`
+- College Station [n/a] cause `ranked_below_cut`
+- American Campus Communities 2023 Year in Review: Top 10 Stories of Industry Leadership and Recognition [n/a] cause `ranked_below_cut`
+- CU Boulder Apartments [n/a] cause `ranked_below_cut`
+- American Campus Communities and Georgetown University Partnership Creates Sustainable, Inclusive Student Housing [n/a] cause `ranked_below_cut`
+- CU Boulder Student Apartments [n/a] cause `ranked_below_cut`
+- Denton Student Apartments Near UNT &amp; TWU [n/a] cause `ranked_below_cut`
+- CSU Apartments [n/a] cause `ranked_below_cut`
+- Mankato State Housing [n/a] cause `ranked_below_cut`
+- UMN Apartments [n/a] cause `ranked_below_cut`
+- Student Apartments in Flagstaff, AZ [n/a] cause `ranked_below_cut`
+- American Campus Communities Earns 2022 Great Place to Work Certification&#x2122; [n/a] cause `ranked_below_cut`
+- UF Off Campus Housing [n/a] cause `ranked_below_cut`
+- American Campus Communities Earns 2023 Great Places to Work Certification by Fortune [n/a] cause `ranked_below_cut`
+- UC Berkeley Graduate Student Housing [n/a] cause `ranked_below_cut`
+- American Campus Communities Earns Distinction With Five Innovator Awards [n/a] cause `ranked_below_cut`
+- USC HSC On Campus Student Housing [n/a] cause `ranked_below_cut`
+- American Campus Communities Honored with Multi-Housing News 2021 Excellence Awards for Best Property Management Company [n/a] cause `ranked_below_cut`
+- Temple University Housing [n/a] cause `ranked_below_cut`
+- Student Life [n/a] cause `ranked_below_cut`
+- American Campus Communities Honored with Two Innovator Awards at Annual InterFace Conference [n/a] cause `ranked_below_cut`
+- Drexel Off Campus Housing [n/a] cause `ranked_below_cut`
+- Irvine, CA Student Housing &amp; Student Apartments [n/a] cause `ranked_below_cut`
+- American Campus Communities Hosts First Women in Leadership Event [n/a] cause `ranked_below_cut`
+- Drexel University Apartments [n/a] cause `ranked_below_cut`
+- Apartments near Kennesaw State University [n/a] cause `ranked_below_cut`
+- Off Campus Drexel University Housing [n/a] cause `ranked_below_cut`
+- Apartments near University of Kentucky [n/a] cause `ranked_below_cut`
+- Apartments near Purdue University [n/a] cause `ranked_below_cut`
+- American Campus Communities Leads Student Housing Industry with Four Innovator Awards at Annual InterFace Conference [n/a] cause `ranked_below_cut`
+- Student Apartments in Lubbock, TX [n/a] cause `ranked_below_cut`
+- American Campus Communities&#x2019; LightView achieves first private student housing LEED Platinum Green Building Certification in Boston and announces renewable energy contract [n/a] cause `ranked_below_cut`
+- ACC [n/a] cause `ranked_below_cut`
+- UIUC Apartments [n/a] cause `ranked_below_cut`
+- American Campus Communities Named 2022 Property Management Firm Of The Year By The National [n/a] cause `ranked_below_cut`
+- UIUC Housing [n/a] cause `ranked_below_cut`
+- American Campus Communities Named Among Globe St.&#x2019;s 2023 Best Places to Work [n/a] cause `ranked_below_cut`
+- Apartments Near UIUC [n/a] cause `ranked_below_cut`
+- American Campus Communities Named One of America&#x27;s Most Trusted Companies by Newsweek [n/a] cause `ranked_below_cut`
+- Durham Student Housing [n/a] cause `ranked_below_cut`
+- Apartments by Univ. of Central Florida [n/a] cause `ranked_below_cut`
+- American Campus Communities Named One of Newsweek&#x2019;s Most Trustworthy Companies in America for Second Year [n/a] cause `ranked_below_cut`
+- Apartments Near Syracuse University [n/a] cause `ranked_below_cut`
+- Search for Student Apartments in Philadelphia [n/a] cause `ranked_below_cut`
+- Off Campus Housing RIT [n/a] cause `ranked_below_cut`
+- American Campus Communities Presented with Four Innovator Awards at Annual Student Housing Business Interface Conference [n/a] cause `ranked_below_cut`
+- RIT Apartments [n/a] cause `ranked_below_cut`
+- Prairie View, TX Student Housing &amp; Student Apartments [n/a] cause `ranked_below_cut`
+- American Campus Communities Presents Third Annual Hi, How Are You Day In-Person Concert and Global Live Stream to Kick Off Mental Health Awareness Month [n/a] cause `ranked_below_cut`
+- Apartments near UB [n/a] cause `ranked_below_cut`
+- Princeton, NJ Student Housing &amp; Student Apartments [n/a] cause `ranked_below_cut`
+- Binghamton Housing [n/a] cause `ranked_below_cut`
+- Student Apartments near VCU in Richmond VA [n/a] cause `ranked_below_cut`
+- American Campus Communities Promotes Kim Voss as New Chief Financial Officer [n/a] cause `ranked_below_cut`
+- UB Off Campus Housing [n/a] cause `ranked_below_cut`
+- Syracuse University Off Campus Housing [n/a] cause `ranked_below_cut`
+- Student Apartments in Rochester, NY [n/a] cause `ranked_below_cut`
+- Princeton University Faculty Housing [n/a] cause `ranked_below_cut`
+- Apartments Near UTSA [n/a] cause `ranked_below_cut`
+- American Campus Communities: The Value of Close-to-Campus Living [n/a] cause `ranked_below_cut`
+- LightView Apartments [n/a] cause `ranked_below_cut`
+- Texas A&amp;M San Antonio Housing [n/a] cause `ranked_below_cut`
+- UNC Charlotte Apartments [n/a] cause `ranked_below_cut`
+- San Diego, CA Student Housing &amp; Student Apartments [n/a] cause `ranked_below_cut`
+- American Campus Communities to Preserve Austin&#x27;s iconic Hi, How Are You Mural [n/a] cause `ranked_below_cut`
+- American Campus Communities Unveils First Look at Crest on University, Opens Leasing for New Fall 2027 Student Housing Community Near UCF [n/a] cause `ranked_below_cut`
+- Apartments Near UNC Charlotte [n/a] cause `ranked_below_cut`
+- Student Apartments in San Marcos Texas [n/a] cause `ranked_below_cut`
+- Off Campus Clemson Housing [n/a] cause `ranked_below_cut`
+- Apartments near University of Washington [n/a] cause `ranked_below_cut`
+- The Murals of LynLake [n/a] cause `ranked_below_cut`
+- The Murals of LynLake [n/a] cause `ranked_below_cut`
+- The Original at West Lake Quarter [n/a] cause `ranked_below_cut`
+- The Gateway at West Lake Quarter [n/a] cause `ranked_below_cut`
+- The Mezz at West Lake Quarter [n/a] cause `ranked_below_cut`
+- Waterbury House [n/a] cause `ranked_below_cut`
+- The Fremont [n/a] cause `ranked_below_cut`
+- 2800 Girard Apartments [n/a] cause `ranked_below_cut`
+- 2416 Blaisdell Apartments [n/a] cause `ranked_below_cut`
+- The Park Apartments [n/a] cause `ranked_below_cut`
+- Parkridge Way Apartments [n/a] cause `ranked_below_cut`
+- The Cameron North Loop [n/a] cause `ranked_below_cut`
+- Third North Apartments [n/a] cause `ranked_below_cut`
+- Viridium Apartments [n/a] cause `ranked_below_cut`
+- Lee Lofts [n/a] cause `ranked_below_cut`
+- The Redwell [n/a] cause `ranked_below_cut`
+- Peregrine [n/a] cause `ranked_below_cut`
+- Timber & Tie [n/a] cause `ranked_below_cut`
+- Radius Apartments [n/a] cause `ranked_below_cut`
+- 15 West 22nd Street [n/a] cause `ranked_below_cut`
+- 2222 Nicollet Ave [n/a] cause `ranked_below_cut`
+- 2300 Nicollet Ave [n/a] cause `ranked_below_cut`
+- 2120 Garfield Ave S [n/a] cause `ranked_below_cut`
+- 1100 W 28th Street [n/a] cause `ranked_below_cut`
+- 3419 Nicollet Ave [n/a] cause `ranked_below_cut`
+- 3016 Grand Ave S [n/a] cause `ranked_below_cut`
+- 3033 Grand Ave S [n/a] cause `ranked_below_cut`
+- 3325 Nicollet Ave [n/a] cause `ranked_below_cut`
+- 3415 Nicollet Ave [n/a] cause `ranked_below_cut`
+- 3533 2nd Ave S [n/a] cause `ranked_below_cut`
+- Yorkshire [n/a] cause `ranked_below_cut`
+- 1710 Newton Ave N [n/a] cause `ranked_below_cut`
+- 625 E 37th St [n/a] cause `ranked_below_cut`
+- 2500 Harriet Ave [n/a] cause `ranked_below_cut`
+- 3540 5th Ave S [n/a] cause `ranked_below_cut`
+- 1711 22nd Ave NE [n/a] cause `ranked_below_cut`
+- 4717 Nicollet Ave S [n/a] cause `ranked_below_cut`
+- 722 27th Ave [n/a] cause `ranked_below_cut`
+- 2300 Central Ave NE [n/a] cause `ranked_below_cut`
+- 2921 30th Ave S [n/a] cause `ranked_below_cut`
+- 3554 Emerson [n/a] cause `ranked_below_cut`
+- 3700 Grand [n/a] cause `ranked_below_cut`
+- 6 E 25th St [n/a] cause `ranked_below_cut`
+- Rise 27 Flats [n/a] cause `ranked_below_cut`
+- Rise 27 Flats 2.0 [n/a] cause `ranked_below_cut`
+- Yale Place Apartments [n/a] cause `ranked_below_cut`
+- Spruce Place Apartments [n/a] cause `ranked_below_cut`
+- Oak Grove Apartment Hotel [n/a] cause `ranked_below_cut`
+- Bracketts Place Apartments [n/a] cause `ranked_below_cut`
+- Shorewood Apartments [n/a] cause `ranked_below_cut`
+- Bonnywoode Arms Apartments [n/a] cause `ranked_below_cut`
+- Loring Manor Apartments [n/a] cause `ranked_below_cut`
+- Kensington Apartments [n/a] cause `ranked_below_cut`
+- LeSueur Apartments [n/a] cause `ranked_below_cut`
+- Yale Place Apartments [n/a] cause `ranked_below_cut`
+- Spruce Place Apartments [n/a] cause `ranked_below_cut`
+- Oak Grove Apartment Hotel [n/a] cause `ranked_below_cut`
+- Bracketts Place Apartments [n/a] cause `ranked_below_cut`
+- Loring Manor Apartments [n/a] cause `ranked_below_cut`
+- Kensington Apartments [n/a] cause `ranked_below_cut`
+- Rental Homes [n/a] cause `ranked_below_cut`
+- Twin Cities Multifamily Property Management [n/a] cause `ranked_below_cut`
+- 401 S 1st Street [n/a] cause `ranked_below_cut`
+- 500 E Grant Street [n/a] cause `ranked_below_cut`
+- 250 Park Avenue [n/a] cause `ranked_below_cut`
+- 730 Stinson Boulevard [n/a] cause `ranked_below_cut`
+- 301 Clifton Avenue [n/a] cause `ranked_below_cut`
+- 1240 S 2nd Street [n/a] cause `ranked_below_cut`
+- 1917 Emerson Avenue [n/a] cause `ranked_below_cut`
+- 1913 Emerson Avenue [n/a] cause `ranked_below_cut`
+- 2109 Blaisdell Avenue [n/a] cause `ranked_below_cut`
+- 215 10th Ave S [n/a] cause `ranked_below_cut`
+- 728 N 3rd Street [n/a] cause `ranked_below_cut`
+- 2401 Harriet Avenue S [n/a] cause `ranked_below_cut`
+- 52 Groveland Ter [n/a] cause `ranked_below_cut`
+- 1701 Madison St NE [n/a] cause `ranked_below_cut`
+- 929 Portland Avenue [n/a] cause `ranked_below_cut`
+- 212 N 2nd St [n/a] cause `ranked_below_cut`
+- 121 Washington Ave S [n/a] cause `ranked_below_cut`
+- 433 S 7th Street [n/a] cause `ranked_below_cut`
+- 465 Nicollet Mall [n/a] cause `ranked_below_cut`
+- 500 E Grant St [n/a] cause `ranked_below_cut`
+- 11 S 12th Street [n/a] cause `ranked_below_cut`
+- 2828 Aldrich Avenue S [n/a] cause `ranked_below_cut`
+- 250 Park Ave [n/a] cause `ranked_below_cut`
+- 700 N Washington Ave [n/a] cause `ranked_below_cut`
+- 740 River Drive [n/a] cause `ranked_below_cut`
+- The Monty Collective at Selby Ave [n/a] cause `ranked_below_cut`
+- The Monty Collective at Dayton Ave [n/a] cause `ranked_below_cut`
+- 501 15th Ave SE [n/a] cause `ranked_below_cut`
+- 706 4th St SE [n/a] cause `ranked_below_cut`
+- 710 4th St SE [n/a] cause `ranked_below_cut`
+- The Cluster [n/a] cause `ranked_below_cut`
+- OTTO [n/a] cause `ranked_below_cut`
+- 412 4th St SE [n/a] cause `ranked_below_cut`
+- 505 8th St SE [n/a] cause `ranked_below_cut`
+- 1109 8th St SE [n/a] cause `ranked_below_cut`
+- Customized Living at Serenity Place [n/a] cause `ranked_below_cut`
+- Customized Living at Unity Place, 55+ [n/a] cause `ranked_below_cut`
+- Customized Living at Whittier Place [n/a] cause `ranked_below_cut`
+- 4th Street Residence [n/a] cause `ranked_below_cut`
+- Bryant Residence [n/a] cause `ranked_below_cut`
+- Camden Residence [n/a] cause `ranked_below_cut`
+- Park Residence [n/a] cause `ranked_below_cut`
+- River House [n/a] cause `ranked_below_cut`
+- The Linden [n/a] cause `ranked_below_cut`
+- Marshall at Finn [n/a] cause `ranked_below_cut`
+- Park 24 [n/a] cause `ranked_below_cut`
+- Osborn 370 [n/a] cause `ranked_below_cut`
+- Stadium Village [n/a] cause `ranked_below_cut`
+- Resident App Privacy Statement [n/a] cause `ranked_below_cut`
+- Resident App Terms of Use [n/a] cause `ranked_below_cut`
+- Apartment Application Process: What to Expect When Applying [n/a] cause `ranked_below_cut`
+- Best Time To Rent an Apartment [n/a] cause `ranked_below_cut`
+- How To Schedule an Apartment Tour &amp; What To Know Before You Go [n/a] cause `ranked_below_cut`
+- 21 Questions To Ask When Touring an Apartment [n/a] cause `ranked_below_cut`
+- What Size Apartment Do I Need? [n/a] cause `ranked_below_cut`
+- Apartment Pet Policies [n/a] cause `ranked_below_cut`
+- FAQs: Property Management Company Transitioning to Greystar [n/a] cause `ranked_below_cut`
+- Moving Between Greystar Properties [n/a] cause `ranked_below_cut`
+- Best Weekend Activities Near Uptown Dallas Apartments [n/a] cause `ranked_below_cut`
+- This post is no longer available [n/a] cause `ranked_below_cut`
+- Apartment-friendly, indoor kids’ activities [n/a] cause `ranked_below_cut`
+- Five Greystar Apartment Communities in Silicon Valley [n/a] cause `ranked_below_cut`
+- Tips for Decorating a Studio Apartment [n/a] cause `ranked_below_cut`
+- How To Create An Apartment Home Office [n/a] cause `ranked_below_cut`
+- Condos vs. Apartments: Which is Right for You? [n/a] cause `ranked_below_cut`
+- Work From Home Apartment Checklist [n/a] cause `ranked_below_cut`
+- Apartment Quiet Hours: What Are They and How Can Renters Make the Most of Them? [n/a] cause `ranked_below_cut`
+- How To Make An Apartment Feel Like Home [n/a] cause `ranked_below_cut`
+- Eight Ways to Make the Most of Your Apartment&#x27;s Outdoor Space [n/a] cause `ranked_below_cut`
+- How to Beat the Summer Heat in Your Apartment Community [n/a] cause `ranked_below_cut`
+- Apartment Lighting Ideas for Every Room [n/a] cause `ranked_below_cut`
+- Apartment and Balcony Gardening for Better Meals and Community [n/a] cause `ranked_below_cut`
+- How to Compost in an Apartment: Easy Ways to Reduce Waste [n/a] cause `ranked_below_cut`
+- Which Floor of an Apartment Building Should You Live On? [n/a] cause `ranked_below_cut`
+- Baby Proofing Checklist: How to Baby Proof Your Apartment [n/a] cause `ranked_below_cut`
+- Who Can Live in a 55+ Community? [n/a] cause `ranked_below_cut`
+- How Much Does a 1-Bedroom Apartment Cost in the US? [n/a] cause `ranked_below_cut`
+- Questions to Ask When Touring an Apartment [n/a] cause `ranked_below_cut`
+- Old vs. New Apartment Buildings [n/a] cause `ranked_below_cut`
+- Buying Home Vs Renting Apartment Guide [n/a] cause `ranked_below_cut`
+- Furnishing Your First Apartment: Splurge or Save? [n/a] cause `ranked_below_cut`
+- Long-Distance Apartment Hunting Made Easy [n/a] cause `ranked_below_cut`
+- Lease Terms Guide: Residential Lease or Month-to-Month Rental Agreement [n/a] cause `ranked_below_cut`
+- Estimating Your Utilities: A Complete Guide on How to Budget for Utilities [n/a] cause `ranked_below_cut`
+- Smart Apartment Technology [n/a] cause `ranked_below_cut`
+- Senior Apartments vs. Independent Living [n/a] cause `ranked_below_cut`
+- How to Prepare Your Apartment for Vacation [n/a] cause `ranked_below_cut`
+- The Ultimate Guide to Apartment Cleaning and Maintenance [n/a] cause `ranked_below_cut`
+- Apartment Move-Out Checklist: 15 Steps for a Smooth Transition [n/a] cause `ranked_below_cut`
+- Renting Tips &amp; Apartment Living Advice [n/a] cause `ranked_below_cut`
+- 8 DIY Spa Bathroom Ideas to Turn Your Space into a Luxury Retreat [n/a] cause `ranked_below_cut`
+- Renter-Friendly Wall Decor Ideas to Add Personality to Your Space [n/a] cause `ranked_below_cut`
+- What Is the Average Cost of Electric Bills in Apartments? [n/a] cause `ranked_below_cut`
+- Austin vs. Houston: A Guide to Top-Tier Apartments Across Texas [n/a] cause `ranked_below_cut`
+- Studio vs. Efficiency Apartments: Which Is Right For You? [n/a] cause `ranked_below_cut`
+- San Antonio’s Hidden Gems: Top Locations for Your Greystar Apartment Search [n/a] cause `ranked_below_cut`
+- Your Ultimate Move-In Checklist for Your First Apartment After College [n/a] cause `ranked_below_cut`
+- Dallas Living: Exploring Luxury Apartment Options [n/a] cause `ranked_below_cut`
+- The Complete Checklist for Furnishing Your Apartment [n/a] cause `ranked_below_cut`
+- How to Pet Proof Your Apartment [n/a] cause `ranked_below_cut`
+- When to Start Looking for an Apartment [n/a] cause `ranked_below_cut`
+- The Pros and Cons of Subletting an Apartment [n/a] cause `ranked_below_cut`
+- Things Renters Forget Before Moving into a New Apartment [n/a] cause `ranked_below_cut`
+- 10 Must-Have Apartment Amenities for Residents [n/a] cause `ranked_below_cut`
+- What is a Loft? [n/a] cause `ranked_below_cut`
+- How to Decorate a Small Apartment to Make It Feel More Spacious [n/a] cause `ranked_below_cut`
+- How to Be the Best Dog Parent in an Apartment [n/a] cause `ranked_below_cut`
+- 5 Tips for Your 2024 Apartment Search [n/a] cause `ranked_below_cut`
+- How Greystar is Delivering Flexible Renting with Airbnb [n/a] cause `ranked_below_cut`
+- 3 New Greystar Perks for EU Residents [n/a] cause `ranked_below_cut`
+- 5 Apartment Pool Tips for Summer [n/a] cause `ranked_below_cut`
+- 9 Must-Haves for Your Apartment Kitchen [n/a] cause `ranked_below_cut`
+- 6 Greystar Properties with the Best Views [n/a] cause `ranked_below_cut`
+- 9 of the Coolest Greystar Apartments [n/a] cause `ranked_below_cut`
+- 3 Ways to Make Your Apartment Feel Unique [n/a] cause `ranked_below_cut`
+- 5 Pet-Friendly Greystar Communities [n/a] cause `ranked_below_cut`
+- How to Avoid Unnecessary Apartment Bills [n/a] cause `ranked_below_cut`
+- 5 Ways to Make Friends in Student Housing [n/a] cause `ranked_below_cut`
+- 7 of the Coziest Greystar Apartments [n/a] cause `ranked_below_cut`
+- 4 Last-Minute Thanksgiving Hosting Ideas [n/a] cause `ranked_below_cut`
+- How to Build a Bar Cart for Your Apartment [n/a] cause `ranked_below_cut`
+- Choosing the Perfect Apartment for You and Your Pets [n/a] cause `ranked_below_cut`
+- Summer in the City: 5 Apartments in Europe You Need to See [n/a] cause `ranked_below_cut`
+- Living in a Greystar Community [n/a] cause `ranked_below_cut`
+- Establish Credit While Renting an Apartment with These Score-Building Tips [n/a] cause `ranked_below_cut`
+- Fire Prevention Month: The Best Tips for Keeping Your Apartment Safe from Fires [n/a] cause `ranked_below_cut`
+- How to Maximize a Workout at Your Apartment Gym [n/a] cause `ranked_below_cut`
+- 8 Ways to Optimize your Outdoor Space [n/a] cause `ranked_below_cut`
+- 5 Unique Decorating Themes To Help Bring You Joy in Your Apartment [n/a] cause `ranked_below_cut`
+- The Girard Apartments in Philadelphia [n/a] cause `ranked_below_cut`
+- Come on Feel the Noise: The Most Underrated Cities To Live for Music Lovers [n/a] cause `ranked_below_cut`
+- Apartment Living: Smart Apartments at Greystar [n/a] cause `ranked_below_cut`
+- Buying Vs Renting An Apartment [n/a] cause `ranked_below_cut`
+- Five Small Kitchen Appliances for Your Apartment [n/a] cause `ranked_below_cut`
+- Taking Stress out of the Downsizing Process [n/a] cause `ranked_below_cut`
+- Apartment Composting [n/a] cause `ranked_below_cut`
+- Apartment Living Tips 9 Instrumental Guidelines Practicing Music Home [n/a] cause `ranked_below_cut`
+- Apartment Living Tips Should You Rent Apartment Or Buy Home [n/a] cause `ranked_below_cut`
+- How to Score Affordable Art for Your Picture-Perfect Place [n/a] cause `ranked_below_cut`
+- Apartment Living Tips Stay Home Date Ideas [n/a] cause `ranked_below_cut`
+- 9 Ways to Cut Your Moving Costs [n/a] cause `ranked_below_cut`
+- Estancia at City Center Apartments in Lenexa [n/a] cause `ranked_below_cut`
+- Apartment Photo Gallery [n/a] cause `ranked_below_cut`
+- Apartment Property Management Minnesota · [n/a] cause `ranked_below_cut`
+- Minneapolis Property Management [n/a] cause `ranked_below_cut`
+- Minneapolis Property Management for First-Time Landlords · [n/a] cause `ranked_below_cut`
+- Residential Property Management Company · [n/a] cause `ranked_below_cut`
+- St. Paul Property Management [n/a] cause `ranked_below_cut`
+- What Does a Minneapolis Property Management Company Actually Do? · [n/a] cause `ranked_below_cut`
+- What to Look for in the Best Minneapolis Property Management Company · [n/a] cause `ranked_below_cut`
+- Property Caretaker [n/a] cause `ranked_below_cut`
+- Kleinman Realty [n/a] cause `ranked_below_cut`
+- From 32% to 100% occupied in 18 months [n/a] cause `ranked_below_cut`
+- Minneapolis 44 Unit Multifamily [n/a] cause `ranked_below_cut`
+- Average rent up 26% in five years [n/a] cause `ranked_below_cut`
+- NOI up 79% while operating costs fell 8% [n/a] cause `ranked_below_cut`
+- NOI more than doubled since 2015 [n/a] cause `ranked_below_cut`
+- 92.8% to 99.5% occupied in eight months [n/a] cause `ranked_below_cut`
+- NOI up 70% in two years [n/a] cause `ranked_below_cut`
+- Crystal Village [n/a] cause `ranked_below_cut`
+- Lakehill [n/a] cause `ranked_below_cut`
+- Granada [n/a] cause `ranked_below_cut`
+- Birchway CC [n/a] cause `ranked_below_cut`
+- Sumter Green [n/a] cause `ranked_below_cut`
+- Central Lakes of Uptown [n/a] cause `ranked_below_cut`
+- Colfax Manor [n/a] cause `ranked_below_cut`
+- Diamond Eight Terrace [n/a] cause `ranked_below_cut`
+- Fine Living Aquila Park/Royal Park [n/a] cause `ranked_below_cut`
+- Shelard Village [n/a] cause `ranked_below_cut`
+- Colfax Manor [n/a] cause `ranked_below_cut`
+- Como Park [n/a] cause `ranked_below_cut`
+- Grand Place [n/a] cause `ranked_below_cut`
+- 2616 South 39th Avenue [n/a] cause `ranked_below_cut`
+- Community Photo Gallery [n/a] cause `ranked_below_cut`
+- Apartments Photo Gallery [n/a] cause `ranked_below_cut`
+- Low Rise Homes [n/a] cause `ranked_below_cut`
+- Tower Homes [n/a] cause `ranked_below_cut`
+- ElseWarehouse [n/a] cause `ranked_below_cut`
+- Brunsfield North Loop [n/a] cause `ranked_below_cut`
+- Neon Flats [n/a] cause `ranked_below_cut`
+- The Copham [n/a] cause `ranked_below_cut`
+- Student Apartments near UMN &mdash; University Commons [n/a] cause `ranked_below_cut`
+- 1 bedroom apartments near UMN &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- Student Apartments Near University of Minnesota &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- 2 bedroom apartments near UMN &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- apartments near the University of Minnesota &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- Furnished 1, 2, and 4-bedroom apartments &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- University Commons is a student apartment community at 609 SE Huron Blvd &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- Off-Campus Apartments Near the University of Minnesota &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- off-campus apartments near UMN &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- 4 bedroom apartments near UMN &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- furnished apartments near UMN &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- apartments near UMN with in-unit laundry &mdash; Off-Campus Living Resources &mdash; University Commons [n/a] cause `ranked_below_cut`
+- Alvera [n/a] cause `ranked_below_cut`
+- Modi [n/a] cause `ranked_below_cut`
+- MOD42 [n/a] cause `ranked_below_cut`
+- Lease vs Buy Mid-Market Commercial Office Space [n/a] cause `ranked_below_cut`
+- Why Cheap Property Management is More Expensive [n/a] cause `ranked_below_cut`
+- When &amp; Why to Hire a Commercial Property Manager [n/a] cause `ranked_below_cut`
+- Buying a Commercial Building for Your Business [n/a] cause `ranked_below_cut`
+- 7 Types of Industrial Buildings in Commercial Real Estate [n/a] cause `ranked_below_cut`
+- Why More Manufacturers Should Buy Their Buildings [n/a] cause `ranked_below_cut`
+- What Does a Commercial Property Manager Do? [n/a] cause `ranked_below_cut`
+- Property Management &mdash; Commercial Real Estate Insights &amp; Trends [n/a] cause `ranked_below_cut`
+- Commercial Property Management Company &amp; Services MN [n/a] cause `ranked_below_cut`
+- The Warren Apartments [n/a] cause `ranked_below_cut`
+- Yorktown Continental [n/a] cause `ranked_below_cut`
+- LH 44 LLC [n/a] cause `ranked_below_cut`
+- Stevens House Apartments [n/a] cause `ranked_below_cut`
+- Cecil Newman Apartments [n/a] cause `ranked_below_cut`
+- Wadaag Commons [n/a] cause `ranked_below_cut`
+- Plymouth Avenue TH & Apts [n/a] cause `ranked_below_cut`
+- PHM Supportive LLC [n/a] cause `ranked_below_cut`
+- The Boulevard Apartments [n/a] cause `ranked_below_cut`
+- Matthews Park Cooperative [n/a] cause `ranked_below_cut`
+- Milwaukee Avenue Townhomes [n/a] cause `ranked_below_cut`
+- 2M Apartments &mdash; Reacor Ltd. [n/a] cause `ranked_below_cut`
+- Eastgate Apartments &mdash; Reacor Ltd. [n/a] cause `ranked_below_cut`
+- Hearthwood Apartments &mdash; Reacor Ltd. [n/a] cause `ranked_below_cut`
+- Powers Ridge Condominiums &mdash; Reacor Ltd. [n/a] cause `ranked_below_cut`
+- Birchwood Apartments [n/a] cause `ranked_below_cut`
+- Lake Susan Apartments [n/a] cause `ranked_below_cut`
+- Spectrum [n/a] cause `ranked_below_cut`
+- The Otto [n/a] cause `ranked_below_cut`
+- 109th Place [n/a] cause `ranked_below_cut`
+- 2M Apartments [n/a] cause `ranked_below_cut`
+- Birchwood Apartments [n/a] cause `ranked_below_cut`
+- Cedar Valley [n/a] cause `ranked_below_cut`
+- Creekside Commons [n/a] cause `ranked_below_cut`
+- Eastgate Apartments [n/a] cause `ranked_below_cut`
+- Hearthwood Apartments [n/a] cause `ranked_below_cut`
+- Hillcrest Place [n/a] cause `ranked_below_cut`
+- Imperial Heights [n/a] cause `ranked_below_cut`
+- Laguna Apartments [n/a] cause `ranked_below_cut`
+- Lake Susan Apartments [n/a] cause `ranked_below_cut`
+- Lexington Hills [n/a] cause `ranked_below_cut`
+- Pineview Apartments [n/a] cause `ranked_below_cut`
+- Powers Ridge Condominiums [n/a] cause `ranked_below_cut`
+- River Ridge Apartments [n/a] cause `ranked_below_cut`
+- Robitshek Lofts [n/a] cause `ranked_below_cut`
+- Spectrum [n/a] cause `ranked_below_cut`
+- St. Croix Crossings [n/a] cause `ranked_below_cut`
+- The Blair [n/a] cause `ranked_below_cut`
+- The Otto [n/a] cause `ranked_below_cut`
+- Town Center Townhomes [n/a] cause `ranked_below_cut`
+- Village at Five Hawks [n/a] cause `ranked_below_cut`
+- Tenant Resources [n/a] cause `ranked_below_cut`
+- Rental Property Inspections [n/a] cause `ranked_below_cut`
+- Compliance Assistance for Landlords [n/a] cause `ranked_below_cut`
+- 24/7 Property Maintenance [n/a] cause `ranked_below_cut`
+- Tenant Communication Services [n/a] cause `ranked_below_cut`
+- Lease Management &amp; Enforcement [n/a] cause `ranked_below_cut`
+- Rent Collection Services [n/a] cause `ranked_below_cut`
+- Financial Reporting for Landlords [n/a] cause `ranked_below_cut`
+- Resident Responsibilities [n/a] cause `ranked_below_cut`
+- 11 Benefits of Outsourcing Property Management [n/a] cause `ranked_below_cut`
+- Things Every New Investor Should Do Before Buying a Property [n/a] cause `ranked_below_cut`
+- Investing in Your Second Property [n/a] cause `ranked_below_cut`
+- The Snowball Effect for Accumulating Rental Property [n/a] cause `ranked_below_cut`
+- Investing in Your Second Property: What You Need to Know [n/a] cause `ranked_below_cut`
+- How to Buy Rental Property With No Money [n/a] cause `ranked_below_cut`
+- Do You Need a Business Plan for Rental Property? [n/a] cause `ranked_below_cut`
+- 10 Loan Options When Purchasing an Investment Property [n/a] cause `ranked_below_cut`
+- Video: Exploring Loan Options for Investment Properties [n/a] cause `ranked_below_cut`
+- 11 Things Every First-Time Landlord Should Know Before Renting Out a Property [n/a] cause `ranked_below_cut`
+- 10 Ways to Effective Rental Property Management via ProLandlord [n/a] cause `ranked_below_cut`
+- The Secret to Rental Property Success? Hiring a Professional Landlord [n/a] cause `ranked_below_cut`
+- What a Good Property Manager Should Do for You [n/a] cause `ranked_below_cut`
+- 30 Tips for Financing Your First Investment Property [n/a] cause `ranked_below_cut`
+- How Regular Investments Compare to Owning an Income Property [n/a] cause `ranked_below_cut`
+- 4 Great Reasons to Invest in Rental Properties [n/a] cause `ranked_below_cut`
+- Buying a Multi-Unit Property to Get Your Start in Rent Estate(tm) [n/a] cause `ranked_below_cut`
+- Why You Should Hire a Property Manager [n/a] cause `ranked_below_cut`
+- Time Management Tips for Busy Property Managers [n/a] cause `ranked_below_cut`
+- 5 Tips from the Best Property Investors in the Business [n/a] cause `ranked_below_cut`
+- How to Budget Maintenance for Your Rental Property [n/a] cause `ranked_below_cut`
+- How Long Will It Take to Rent My Property? [n/a] cause `ranked_below_cut`
+- The Advantages of Hiring a Property Manager [n/a] cause `ranked_below_cut`
+- Breaking Property Management Myths [n/a] cause `ranked_below_cut`
+- Is Managing Your Own Rental Properties a Huge Mistake [n/a] cause `ranked_below_cut`
+- What Do I Do If a Tenant Ruins My Property? [n/a] cause `ranked_below_cut`
+- Guidebook: So, You Think You Want to Buy an Investment Property? [n/a] cause `ranked_below_cut`
+- Fall Maintenance to Your Rental Property [n/a] cause `ranked_below_cut`
+- Will Hiring a Property Manager Make Purchasing Out-of-Town Real Estate Easier? [n/a] cause `ranked_below_cut`
+- Play-by-Play Action Plan on How to Purchase Investment Properties [n/a] cause `ranked_below_cut`
+- Why You Should Make a Big Down Payment for Your Investment Property [n/a] cause `ranked_below_cut`
+- How Many Properties Can You Efficiently Self-Manage [n/a] cause `ranked_below_cut`
+- How to Determine If a Property Is Worth Investing In [n/a] cause `ranked_below_cut`
+- Guide: How to Find and Buy the Perfect Investment Property [n/a] cause `ranked_below_cut`
+- Rent Estate™ Podcast Episode 03 : Tips for Hands-on Property Management [n/a] cause `ranked_below_cut`
+- First-Time Income Property Investors, How to Begin [n/a] cause `ranked_below_cut`
+- Numbers You Should Be Running on Every Property [n/a] cause `ranked_below_cut`
+- How Inspections Protect You: Norfolk Property Management Weighs In [n/a] cause `ranked_below_cut`
+- 10 Costly Mistakes to Avoid When Building Your Portfolio [n/a] cause `ranked_below_cut`
+- From Construction to Owning Rental Properties [n/a] cause `ranked_below_cut`
+- Investor Stories: From Self Managing Properties to Living in the Florida Keys [n/a] cause `ranked_below_cut`
+- So You Purchased an Investment Property [n/a] cause `ranked_below_cut`
+- Don’t Let These 8 Myths About Investment Properties Scare You Away [n/a] cause `ranked_below_cut`
+- Getting Started With Rental Properties: Investing In Your Own Backyard [n/a] cause `ranked_below_cut`
+- A Guide to Managing Properties During COVID-19 [n/a] cause `ranked_below_cut`
+- Rent Estate™ Podcast Episode 11: Managing Rental Properties &amp; Challenges During COVID-19 [n/a] cause `ranked_below_cut`
+- Rent Estate™ Podcast Episode 12 : Rental Properties During COVID-19 [n/a] cause `ranked_below_cut`
+- Do You Need a Property Manager? [n/a] cause `ranked_below_cut`
+- 15 Tips to Winter-Proof Your Rental Property [n/a] cause `ranked_below_cut`
+- End of Year Taxes [n/a] cause `ranked_below_cut`
+- Questions You Should Ask Before Investing in a Rental Property [n/a] cause `ranked_below_cut`
+- How Property Investment Can Bring You Financial Freedom [n/a] cause `ranked_below_cut`
+- Property That Already Has Tenants [n/a] cause `ranked_below_cut`
+- How to Create a Stellar Lease According to Property Management Virginia Beach Professionals [n/a] cause `ranked_below_cut`
+- My Renter Damaged My Property, Now what? Renters Warehouse Hampton Roads Property Managers Answer [n/a] cause `ranked_below_cut`
+- Estimating Remodeling Costs for Potential Property Investments [n/a] cause `ranked_below_cut`
+- The Veto List [n/a] cause `ranked_below_cut`
+- 7 States With The Lowest Property Taxes [n/a] cause `ranked_below_cut`
+- Are Vacation Rental Properties Worth The Investment? [n/a] cause `ranked_below_cut`
+- How Much Cash Flow is Good for a Rental Property? [n/a] cause `ranked_below_cut`
+- Spotting a Good Investment Property [n/a] cause `ranked_below_cut`
+- 15 Questions to Ask When Choosing a Property Manager [n/a] cause `ranked_below_cut`
+- 10 Signs You Should Outsource Your Property Management [n/a] cause `ranked_below_cut`
+- How to Find Great Deals on Rental Property [n/a] cause `ranked_below_cut`
+- Guide [n/a] cause `ranked_below_cut`
+- Which Is Better [n/a] cause `ranked_below_cut`
+- Should You DIY Your Property Maintenance and Repairs? [n/a] cause `ranked_below_cut`
+- How to Generate Better Returns With Rental Properties [n/a] cause `ranked_below_cut`
+- Running an Investment Analysis on a Rental Property [n/a] cause `ranked_below_cut`
+- Comparing Every Property Investment Option [n/a] cause `ranked_below_cut`
+- Video: Exploring the Different Ways to Invest in Property [n/a] cause `ranked_below_cut`
+- How to Be a Great Resident [n/a] cause `ranked_below_cut`
+- Are Rental Properties Still a Good Investment? [n/a] cause `ranked_below_cut`
+- How to Transition Your Property Into a Long-Term Rental [n/a] cause `ranked_below_cut`
+- How to Handle Depreciation on Your Rental Property [n/a] cause `ranked_below_cut`
+- How to Evaluate Potential Rental Properties [n/a] cause `ranked_below_cut`
+- The Importance of Regular Property Inspections: Identifying and Preventing Issues [n/a] cause `ranked_below_cut`
+- VIDEO: Why Regular Property Inspections are Important [n/a] cause `ranked_below_cut`
+- Tips for Keeping Your Rental Property Occupied [n/a] cause `ranked_below_cut`
+- What to Look For When Finding a Rental Property [n/a] cause `ranked_below_cut`
+- Fall Maintenance Tips for Your Rental Property [n/a] cause `ranked_below_cut`
+- How to Start Investing in Rental Properties [n/a] cause `ranked_below_cut`
+- When Does It Make Sense to Outsource Property Management? [n/a] cause `ranked_below_cut`
+- Why Effective Communication Matters When Selecting a Property Manager [n/a] cause `ranked_below_cut`
+- How to Stage Your Rental Property [n/a] cause `ranked_below_cut`
+- How to Conduct a Market Analysis for Your Rental Property [n/a] cause `ranked_below_cut`
+- Rental Property Ownership: The Solo Investor vs. Partnerships [n/a] cause `ranked_below_cut`
+- Tips to Estimate and Budget for Your Rental Property [n/a] cause `ranked_below_cut`
+- Eco-Friendly Solutions for Your Rental Property That Can Boost Savings [n/a] cause `ranked_below_cut`
+- Guide to Buying a Fixer-Upper as an Investment Property [n/a] cause `ranked_below_cut`
+- 8 Ways to Add Value to Your Rental Property [n/a] cause `ranked_below_cut`
+- Steps You Need to Take Before Renting Out Your Property [n/a] cause `ranked_below_cut`
+- Spring Maintenance Checklist for Your Rental [n/a] cause `ranked_below_cut`
+- Which is Better? Property Manager vs. Self Management [n/a] cause `ranked_below_cut`
+- The Ultimate Guide to Finding a Good Property Manager [n/a] cause `ranked_below_cut`
+- Managing Rental Properties: A Landlord&#x27;s Guide to Success [n/a] cause `ranked_below_cut`
+- The Power of Data Analytics in Rental Property Investing [n/a] cause `ranked_below_cut`
+- Essential Tips to Succeeding as a Long-Distance Landlord [n/a] cause `ranked_below_cut`
+- How to Find the Right Property Manager for Your Rental Investment [n/a] cause `ranked_below_cut`
+- How to Find a Great Property Manager for Your Rental Property [n/a] cause `ranked_below_cut`
+- 11 Benefits of Hiring a Property Manager [n/a] cause `ranked_below_cut`
+- Single Family Rental Investment [n/a] cause `ranked_below_cut`
+- 520 Ridgewood Ave [n/a] cause `ranked_below_cut`
+- 1912 DuPont Ave S [n/a] cause `ranked_below_cut`
+- 1811 Quincy St NE [n/a] cause `ranked_below_cut`
+- 3227 Portland Ave [n/a] cause `ranked_below_cut`
+- 2417 Emerson Ave S [n/a] cause `ranked_below_cut`
+- 3224 Nicollet Ave [n/a] cause `ranked_below_cut`
+- 1611 Glenwood Ave [n/a] cause `ranked_below_cut`
+- 2540 12th Ave S [n/a] cause `ranked_below_cut`
+- 2500 36th Ave S [n/a] cause `ranked_below_cut`
+- 108 Pierce Street [n/a] cause `ranked_below_cut`
+- 1160 Grand Avenue [n/a] cause `ranked_below_cut`
+- 1811 Johnson Street NE [n/a] cause `ranked_below_cut`
+- 2003 Grand Ave [n/a] cause `ranked_below_cut`
+- 2717 Central Avenue NE [n/a] cause `ranked_below_cut`
+- 300 Snelling Avenue South [n/a] cause `ranked_below_cut`
+- 3721 Chandler Drive NE [n/a] cause `ranked_below_cut`
+- 383-389 Dayton Avenue [n/a] cause `ranked_below_cut`
+- 3940 Peter's Place [n/a] cause `ranked_below_cut`
+- 5755 W. Broadway [n/a] cause `ranked_below_cut`
+- 587 Grand Avenue [n/a] cause `ranked_below_cut`
+- 598 Lincoln Avenue [n/a] cause `ranked_below_cut`
+- 623 LOFTS [n/a] cause `ranked_below_cut`
+- 625 Cleveland Avenue S [n/a] cause `ranked_below_cut`
+- 88 Cleveland Avenue North [n/a] cause `ranked_below_cut`
+- 908 Ashland Avenue [n/a] cause `ranked_below_cut`
+- 916 Ashland Avenue [n/a] cause `ranked_below_cut`
+- 9830 Nicollet Avenue [n/a] cause `ranked_below_cut`
+- Columbia Park [n/a] cause `ranked_below_cut`
+- Essex Green Apartments [n/a] cause `ranked_below_cut`
+- Quarry on Arthur [n/a] cause `ranked_below_cut`
+- Rosetree Apartments [n/a] cause `ranked_below_cut`
+- 1811 Johnson [n/a] cause `ranked_below_cut`
+- 2717 Central Avenue [n/a] cause `ranked_below_cut`
+- Columbia Park [n/a] cause `ranked_below_cut`
+- Quarry on Arthur [n/a] cause `ranked_below_cut`
+- Lakeshore Arms [n/a] cause `ranked_below_cut`
+- Loring Terraces [n/a] cause `ranked_below_cut`
+- 2544 Harriet Avenue [n/a] cause `ranked_below_cut`
+- 2549 Harriet Avenue [n/a] cause `ranked_below_cut`
+- 2526 Garfield Avenue [n/a] cause `ranked_below_cut`
+- 2100 Bryant Avenue [n/a] cause `ranked_below_cut`
+- The Colfax Estates [n/a] cause `ranked_below_cut`
+- Park [n/a] cause `ranked_below_cut`
+- 1115 Main Street NE [n/a] cause `ranked_below_cut`
+- Town [n/a] cause `ranked_below_cut`
+- 3219 Lyndale Avenue [n/a] cause `ranked_below_cut`
+- 3514 Hennepin Avenue [n/a] cause `ranked_below_cut`
+- 3526 Grand Avenue [n/a] cause `ranked_below_cut`
+- 3534 Grand Avenue [n/a] cause `ranked_below_cut`
+- 3538 Grand Avenue [n/a] cause `ranked_below_cut`
+- 3538 Fremont Avenue [n/a] cause `ranked_below_cut`
+- Penn Avenue [n/a] cause `ranked_below_cut`
+- Lurcat [n/a] cause `ranked_below_cut`
+- The Highlander [n/a] cause `ranked_below_cut`
+- The Lupine [n/a] cause `ranked_below_cut`
+- The Finch [n/a] cause `ranked_below_cut`
+- The Sandpiper [n/a] cause `ranked_below_cut`
+- The Fred [n/a] cause `ranked_below_cut`
+- HenCen [n/a] cause `ranked_below_cut`
+- 724 Lofts [n/a] cause `ranked_below_cut`
+- Frances [n/a] cause `ranked_below_cut`
+- Lucille [n/a] cause `ranked_below_cut`
+- The Archive [n/a] cause `ranked_below_cut`
+- Gibson [n/a] cause `ranked_below_cut`
+- The Julia [n/a] cause `ranked_below_cut`
+- Tūla [n/a] cause `ranked_below_cut`
+- Borealis [n/a] cause `ranked_below_cut`
+- Lyndy [n/a] cause `ranked_below_cut`
+- Nolo Flats [n/a] cause `ranked_below_cut`
+- Solhavn [n/a] cause `ranked_below_cut`
+- 7west [n/a] cause `ranked_below_cut`
+- Soltvå [n/a] cause `ranked_below_cut`
+- Solhaus [n/a] cause `ranked_below_cut`
+- Solhem [n/a] cause `ranked_below_cut`
+- Axon Green [n/a] cause `ranked_below_cut`
+- Be @ Axon Green [n/a] cause `ranked_below_cut`
+- Beach South at the Lake [n/a] cause `ranked_below_cut`
+- Cedars Lakeside [n/a] cause `ranked_below_cut`
+- Central Park West [n/a] cause `ranked_below_cut`
+- Cityscape [n/a] cause `ranked_below_cut`
+- Eden Commons [n/a] cause `ranked_below_cut`
+- Era on Excelsior [n/a] cause `ranked_below_cut`
+- Evans Meadows [n/a] cause `ranked_below_cut`
+- Gabella at Parkside [n/a] cause `ranked_below_cut`
+- Galante at Parkside [n/a] cause `ranked_below_cut`
+- Galtier Towers [n/a] cause `ranked_below_cut`
+- Hamline Terrace [n/a] cause `ranked_below_cut`
+- Heritage Place [n/a] cause `ranked_below_cut`
+- Hidden Valley [n/a] cause `ranked_below_cut`
+- Kellogg Square [n/a] cause `ranked_below_cut`
+- Lilia [n/a] cause `ranked_below_cut`
+- Lou Park [n/a] cause `ranked_below_cut`
+- Lowertown Lofts [n/a] cause `ranked_below_cut`
+- MacLaren Hill [n/a] cause `ranked_below_cut`
+- Mallard Creek [n/a] cause `ranked_below_cut`
+- Mallard Ridge [n/a] cause `ranked_below_cut`
+- Mears Park Place [n/a] cause `ranked_below_cut`
+- Minnehaha Manor [n/a] cause `ranked_below_cut`
+- Northeast Villas [n/a] cause `ranked_below_cut`
+- Nuvelo at Parkside [n/a] cause `ranked_below_cut`
+- Oakwood Apartments [n/a] cause `ranked_below_cut`
+- Park Pointe [n/a] cause `ranked_below_cut`
+- Park Towers [n/a] cause `ranked_below_cut`
+- Pebblebrook Flats & Court [n/a] cause `ranked_below_cut`
+- Regency Hills [n/a] cause `ranked_below_cut`
+- Regency Park [n/a] cause `ranked_below_cut`
+- Regency Woods [n/a] cause `ranked_below_cut`
+- Ridgewood Arches [n/a] cause `ranked_below_cut`
+- Shadow Hills [n/a] cause `ranked_below_cut`
+- Silver Lake [n/a] cause `ranked_below_cut`
+- Silver Ridge [n/a] cause `ranked_below_cut`
+- The Ellory [n/a] cause `ranked_below_cut`
+- The Flats at West End [n/a] cause `ranked_below_cut`
+- The Gables at Park Pointe [n/a] cause `ranked_below_cut`
+- The Kendrick [n/a] cause `ranked_below_cut`
+- The Palmer [n/a] cause `ranked_below_cut`
+- The Preserve at Commerce [n/a] cause `ranked_below_cut`
+- The Riverwood [n/a] cause `ranked_below_cut`
+- The Whit [n/a] cause `ranked_below_cut`
+- Valley Pond [n/a] cause `ranked_below_cut`
+- Villages on McKnight [n/a] cause `ranked_below_cut`
+- Willow Creek [n/a] cause `ranked_below_cut`
+- Willow Pond [n/a] cause `ranked_below_cut`
+- Zelia on Seven [n/a] cause `ranked_below_cut`
+- Fountain Place Apartments [n/a] cause `ranked_below_cut`
+- Bradley House Apartments [n/a] cause `ranked_below_cut`
+- Brentwood Park Townhomes and Apartments [n/a] cause `ranked_below_cut`
+- Cherry Court Apartments [n/a] cause `ranked_below_cut`
+- Minikahda Court Apartments [n/a] cause `ranked_below_cut`
+- Pathways on the Park [n/a] cause `ranked_below_cut`
+- Royal Oaks Apartments [n/a] cause `ranked_below_cut`
+- Valley Village Apartments [n/a] cause `ranked_below_cut`
+- Willoway Apartments [n/a] cause `ranked_below_cut`
+- Windsor South Apartments [n/a] cause `ranked_below_cut`
+- Raintree Apartments [n/a] cause `ranked_below_cut`
+- The Residence at Timber Pines [n/a] cause `ranked_below_cut`
+- Grocery Building [n/a] cause `ranked_below_cut`
+- Manpower Building [n/a] cause `ranked_below_cut`
+- Skylark Center [n/a] cause `ranked_below_cut`
+- The Village Senior Residence [n/a] cause `ranked_below_cut`
+- Westchester Gardens Health &amp; Rehabilitation [n/a] cause `ranked_below_cut`
+- Autumn Glen Senior Living [n/a] cause `ranked_below_cut`
+- The Commons on Marice [n/a] cause `ranked_below_cut`
+- Gardens at Terracina Health &amp; Rehabilitation [n/a] cause `ranked_below_cut`
+- Royal Palms [n/a] cause `ranked_below_cut`
+- Sabal Palms Health &amp; Rehabilitation [n/a] cause `ranked_below_cut`
+- Imperial Palms Apartments [n/a] cause `ranked_below_cut`
+- Silver Palms Apartments [n/a] cause `ranked_below_cut`
+- Rambush Estates [n/a] cause `ranked_below_cut`
+- Parkwood Pointe Apartments [n/a] cause `ranked_below_cut`
+- Harrisburg Apartments [n/a] cause `ranked_below_cut`
+- Garden Ridge [n/a] cause `ranked_below_cut`
+- Senita Ridge [n/a] cause `ranked_below_cut`
+- Miramont Pointe [n/a] cause `ranked_below_cut`
+- West Hills Health &amp; Rehabilitation [n/a] cause `ranked_below_cut`
+- West Hills Village Senior Residence [n/a] cause `ranked_below_cut`
+- Old Main Village [n/a] cause `ranked_below_cut`
+- Aspire Transitional Care [n/a] cause `ranked_below_cut`
+- The Peaks Health &amp; Rehabilitation [n/a] cause `ranked_below_cut`
+- The Peaks, A Senior Living Community [n/a] cause `ranked_below_cut`
+- Cypress Palms [n/a] cause `ranked_below_cut`
+- Emerald Springs Senior Living [n/a] cause `ranked_below_cut`
+- Hazeltine Center [n/a] cause `ranked_below_cut`
+- Scottsdale Park Suites [n/a] cause `ranked_below_cut`
+- Rose Vista Apartments [n/a] cause `ranked_below_cut`
+- Parklawn Estates [n/a] cause `ranked_below_cut`
+- Birchwood Landing [n/a] cause `ranked_below_cut`
+- Arbor Ridge [n/a] cause `ranked_below_cut`
+- The Learning Center [n/a] cause `ranked_below_cut`
+- The Village Health &amp; Rehabilitation [n/a] cause `ranked_below_cut`
+- Riverside Health &amp; Rehabilitation [n/a] cause `ranked_below_cut`
+- Regal Palms [n/a] cause `ranked_below_cut`
+- Villa at Terracina Grand [n/a] cause `ranked_below_cut`
+- Terracina Grand [n/a] cause `ranked_below_cut`
+- The Inn on Westport [n/a] cause `ranked_below_cut`
+- Sage Grove on Aaron Apartments [n/a] cause `ranked_below_cut`
+- The Lodge [n/a] cause `ranked_below_cut`
+- Westpark Village [n/a] cause `ranked_below_cut`
+- Stonehaven Senior Living [n/a] cause `ranked_below_cut`
+- The Liberty Apartments and Townhomes [n/a] cause `ranked_below_cut`
+- Sandhill Shores [n/a] cause `ranked_below_cut`
+- Scottish Towers II Apartments [n/a] cause `ranked_below_cut`
+- Sagewynn of Sarasota [n/a] cause `ranked_below_cut`
+- Sagewynn on Lake Lorraine [n/a] cause `ranked_below_cut`
+- Riverstone of Mankato [n/a] cause `ranked_below_cut`
+- Healthcare Real Estate [n/a] cause `ranked_below_cut`
+- 9219 Viscount Row [n/a] cause `ranked_below_cut`
+- LaCenterra at Cinco Ranch [n/a] cause `ranked_below_cut`
+- 1000 Town Center [n/a] cause `ranked_below_cut`
+- Hillside Business Center [n/a] cause `ranked_below_cut`
+- 116 Bess Street [n/a] cause `ranked_below_cut`
+- 1228 Kirts Blvd [n/a] cause `ranked_below_cut`
+- 12301 Kurland Dr [n/a] cause `ranked_below_cut`
+- One Twenty Five [n/a] cause `ranked_below_cut`
+- 1282 Kirts Blvd [n/a] cause `ranked_below_cut`
+- 1310 G St NW [n/a] cause `ranked_below_cut`
+- 1330 Connecticut Ave NW [n/a] cause `ranked_below_cut`
+- 1341 Galaxy Way [n/a] cause `ranked_below_cut`
+- 1390 Piccard Dr [n/a] cause `ranked_below_cut`
+- 1707 L St NW [n/a] cause `ranked_below_cut`
+- 1800 West Loop South [n/a] cause `ranked_below_cut`
+- 1828 L St NW [n/a] cause `ranked_below_cut`
+- 1830 Mount Zion Rd [n/a] cause `ranked_below_cut`
+- 1900 West Loop South [n/a] cause `ranked_below_cut`
+- BAYVIEW HARBOR DISTRICTâ€ REDEVELOPMENT [n/a] cause `ranked_below_cut`
+- 2 Northpoint [n/a] cause `ranked_below_cut`
+- 2000 S Stemmons Freeway [n/a] cause `ranked_below_cut`
+- 2000 Town Center [n/a] cause `ranked_below_cut`
+- 206 N. WASH [n/a] cause `ranked_below_cut`
+- 21 Waterway [n/a] cause `ranked_below_cut`
+- 220 S Sylvania Ave [n/a] cause `ranked_below_cut`
+- 3000 Oak Road [n/a] cause `ranked_below_cut`
+- 3000 Town Center [n/a] cause `ranked_below_cut`
+- 3005 Center Pl [n/a] cause `ranked_below_cut`
+- 3401-3421 S Jones [n/a] cause `ranked_below_cut`
+- 3600 Hulen St [n/a] cause `ranked_below_cut`
+- 3625 E Loop 820 S [n/a] cause `ranked_below_cut`
+- 3811 Turtle Creek [n/a] cause `ranked_below_cut`
+- 4000 Town Center [n/a] cause `ranked_below_cut`
+- 401-415 E. Silver Spring Dr [n/a] cause `ranked_below_cut`
+- 4200 South Hulen [n/a] cause `ranked_below_cut`
+- 4205 Stadium Drive [n/a] cause `ranked_below_cut`
+- 4500 East West [n/a] cause `ranked_below_cut`
+- 4809 S Westmoreland Rd [n/a] cause `ranked_below_cut`
+- 4950 Terminal St [n/a] cause `ranked_below_cut`
+- 5001 North Freeway [n/a] cause `ranked_below_cut`
+- 5100 N O [n/a] cause `ranked_below_cut`
+- 545 7th St W [n/a] cause `ranked_below_cut`
+- 546 School Street [n/a] cause `ranked_below_cut`
+- 550 Bailey [n/a] cause `ranked_below_cut`
+- 5500 Greenwood [n/a] cause `ranked_below_cut`
+- 550-558 Hemphill St [n/a] cause `ranked_below_cut`
+- 5556 Tennyson Parkway [n/a] cause `ranked_below_cut`
+- 5650 General Washington Dr [n/a] cause `ranked_below_cut`
+- 602 School Street [n/a] cause `ranked_below_cut`
+- 606 School Street [n/a] cause `ranked_below_cut`
+- 733 Building at Baker Center [n/a] cause `ranked_below_cut`
+- 7619 Branford Place [n/a] cause `ranked_below_cut`
+- 777 Main Street [n/a] cause `ranked_below_cut`
+- Grand Parkway Medical Office [n/a] cause `ranked_below_cut`
+- 800 Bell [n/a] cause `ranked_below_cut`
+- 811 Barton Springs [n/a] cause `ranked_below_cut`
+- 820 Kirts Blvd [n/a] cause `ranked_below_cut`
+- 8515 Fannin Street [n/a] cause `ranked_below_cut`
+- American Chartered Bank [n/a] cause `ranked_below_cut`
+- Apple Valley Business Center [n/a] cause `ranked_below_cut`
+- Atrium Outpatient Medical [n/a] cause `ranked_below_cut`
+- Austin Surgical Plaza [n/a] cause `ranked_below_cut`
+- Bailey Square [n/a] cause `ranked_below_cut`
+- Bay Area Plaza [n/a] cause `ranked_below_cut`
+- Horizon Medical Center [n/a] cause `ranked_below_cut`
+- Bellaire Medical Plaza [n/a] cause `ranked_below_cut`
+- Beltway Distribution Center [n/a] cause `ranked_below_cut`
+- 811 Main [n/a] cause `ranked_below_cut`
+- Clay Distribution Center [n/a] cause `ranked_below_cut`
+- Prologis Park [n/a] cause `ranked_below_cut`
+- Claymoore Business Park I [n/a] cause `ranked_below_cut`
+- Claymoore Business Park III [n/a] cause `ranked_below_cut`
+- Clay Crossing Business Center [n/a] cause `ranked_below_cut`
+- Claymoore Business Park II [n/a] cause `ranked_below_cut`
+- Westport Business Park [n/a] cause `ranked_below_cut`
+- Beltway Northwest [n/a] cause `ranked_below_cut`
+- Park Place 8 [n/a] cause `ranked_below_cut`
+- One Northwind Plaza [n/a] cause `ranked_below_cut`
+- NDE Briar Hills [n/a] cause `ranked_below_cut`
+- Texas School of Business [n/a] cause `ranked_below_cut`
+- Building C [n/a] cause `ranked_below_cut`
+- Building D [n/a] cause `ranked_below_cut`
+- Building K & L-Southlands [n/a] cause `ranked_below_cut`
+- Burtonsville Office Park 1 [n/a] cause `ranked_below_cut`
+- Burtonsville Office Park 2 [n/a] cause `ranked_below_cut`
+- Burtonsville Office Park 3 [n/a] cause `ranked_below_cut`
+- Burtonsville Office Park 4 [n/a] cause `ranked_below_cut`
+- Burtonsville Office Park 5 [n/a] cause `ranked_below_cut`
+- Campus Commons [n/a] cause `ranked_below_cut`
+- 6700 Rockledge Dr [n/a] cause `ranked_below_cut`
+- Capital Gateway Bldg II A & B Wing [n/a] cause `ranked_below_cut`
+- CarMax [n/a] cause `ranked_below_cut`
+- Carmel Park [n/a] cause `ranked_below_cut`
+- One Friendship Heights [n/a] cause `ranked_below_cut`
+- 521 Charcot Avenue [n/a] cause `ranked_below_cut`
+- Conroe 500 [n/a] cause `ranked_below_cut`
+- Conroe 508 [n/a] cause `ranked_below_cut`
+- Conroe Atrium [n/a] cause `ranked_below_cut`
+- Corridors One [n/a] cause `ranked_below_cut`
+- Corridors Two [n/a] cause `ranked_below_cut`
+- Creekside Medical Building [n/a] cause `ranked_below_cut`
+- Crossroads Corporate Center XIV [n/a] cause `ranked_below_cut`
+- CSS Building [n/a] cause `ranked_below_cut`
+- Cy-Fair Medical Office Building [n/a] cause `ranked_below_cut`
+- Darien Business Center [n/a] cause `ranked_below_cut`
+- The Davis Building [n/a] cause `ranked_below_cut`
+- Deerfield Commons I [n/a] cause `ranked_below_cut`
+- 808 W University [n/a] cause `ranked_below_cut`
+- Denton Pad Sites [n/a] cause `ranked_below_cut`
+- Doctors Pavilion Outpatient Medical [n/a] cause `ranked_below_cut`
+- Dollar General [n/a] cause `ranked_below_cut`
+- Eastwood Industrial Park 3 [n/a] cause `ranked_below_cut`
+- Eastwood Industrial Park 4 [n/a] cause `ranked_below_cut`
+- Eastwood Industrial Park 1 [n/a] cause `ranked_below_cut`
+- Earle Brown Tower [n/a] cause `ranked_below_cut`
+- Westbank Pointe A [n/a] cause `ranked_below_cut`
+- Westbank Pointe B [n/a] cause `ranked_below_cut`
+- Westbank Pointe C [n/a] cause `ranked_below_cut`
+- Fairways Plaza-8260 S Colorado Blvd [n/a] cause `ranked_below_cut`
+- First Command Plaza [n/a] cause `ranked_below_cut`
+- Florida Street Offices [n/a] cause `ranked_below_cut`
+- Fountainhead Business Park I & II [n/a] cause `ranked_below_cut`
+- Fountainhead Tower [n/a] cause `ranked_below_cut`
+- Georgia-Pacific Center [n/a] cause `ranked_below_cut`
+- 5751 General Washington Dr [n/a] cause `ranked_below_cut`
+- Studio, 1, &amp; 2-Bed Luxury Apartments in Chicago [n/a] cause `ranked_below_cut`
+- Read Resident Reviews [n/a] cause `ranked_below_cut`
+- Studio, 1, 2, &amp; 3-Bed Luxury Apartments &amp; Penthouses in Minneapolis| Nordhaus Apartments, Minneapolis, MN [n/a] cause `ranked_below_cut`
+- Solhaus Apartments &amp; Tower [n/a] cause `ranked_below_cut`
+- Trinity Property Consultants [n/a] cause `ranked_below_cut`
+- 1630 Marshall Ave [n/a] cause `ranked_below_cut`
+- 917 W. Lake Street [n/a] cause `ranked_below_cut`
+- 400 Bad Request [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Cleveland, OH [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Lewis Center Ohio [n/a] cause `ranked_below_cut`
+- Demorest Townhomes [n/a] cause `ranked_below_cut`
+- Apartments in Ann Arbor, Michigan [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Franklin, IN [n/a] cause `ranked_below_cut`
+- Detroit Apartment Rentals [n/a] cause `ranked_below_cut`
+- Central Park Apartments &amp; Townhomes in Okemos, MI [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Detroit Michigan [n/a] cause `ranked_below_cut`
+- Townhomes in Dublin OH [n/a] cause `ranked_below_cut`
+- New Townhomes &amp; Apartments in Cottage Grove, WI [n/a] cause `ranked_below_cut`
+- New Townhomes for Rent in Aurora, IL [n/a] cause `ranked_below_cut`
+- Breton 44 Apartments in Grand Rapids, MI [n/a] cause `ranked_below_cut`
+- Apartments in Portage MI [n/a] cause `ranked_below_cut`
+- The Haven Single-Family Homes for Rent in Columbus, OH [n/a] cause `ranked_below_cut`
+- Detroit Apartments for Rent in Michigan [n/a] cause `ranked_below_cut`
+- Luxury Townhomes &amp; Apartments for Rent in Inver Grove Heights MN [n/a] cause `ranked_below_cut`
+- Crown Plaza Apartments in Plainfield, IN [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Grand Rapids, MI [n/a] cause `ranked_below_cut`
+- Apartments For Rent in Aurora IL [n/a] cause `ranked_below_cut`
+- Apartments For Rent in East Lansing [n/a] cause `ranked_below_cut`
+- Chicago Apartments for Rent [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Kenosha, WI [n/a] cause `ranked_below_cut`
+- Luxury Apartments for Rent in Cincinnati, Ohio [n/a] cause `ranked_below_cut`
+- Myrtle Beach Apartments [n/a] cause `ranked_below_cut`
+- The Mercer Apartments [n/a] cause `ranked_below_cut`
+- Apartments in Grove City Ohio [n/a] cause `ranked_below_cut`
+- Apartments in Chattanooga [n/a] cause `ranked_below_cut`
+- Apartments for rent in Harwood Heights, IL [n/a] cause `ranked_below_cut`
+- The Apartments at Plymouth Walk [n/a] cause `ranked_below_cut`
+- Apartments in Farmington Hills MI [n/a] cause `ranked_below_cut`
+- Luxury Apartments for Rent in McMurray, PA [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Charlestown, IN [n/a] cause `ranked_below_cut`
+- Apartments For Rent in Detroit, MI [n/a] cause `ranked_below_cut`
+- Luxury Detroit Apartments [n/a] cause `ranked_below_cut`
+- Cleveland Apartments for Rent [n/a] cause `ranked_below_cut`
+- Riverhaus Apartments [n/a] cause `ranked_below_cut`
+- Apartments in Bloomfield Hills MI [n/a] cause `ranked_below_cut`
+- Westerville, OH Apartments for Rent [n/a] cause `ranked_below_cut`
+- Pullman Yards Apartments [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Lockbourne Ohio [n/a] cause `ranked_below_cut`
+- Makley Place [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Shaker Heights, OH [n/a] cause `ranked_below_cut`
+- Luxury Apartments for Rent at Metro 19 in Roselle, IL [n/a] cause `ranked_below_cut`
+- Apartments For Rent in Columbus OH [n/a] cause `ranked_below_cut`
+- Apartments in Farmington Hills, MI [n/a] cause `ranked_below_cut`
+- Apartments in Cincinnati Ohio [n/a] cause `ranked_below_cut`
+- Apartments in Southgate MI [n/a] cause `ranked_below_cut`
+- Modern Apartments for Rent in Columbus OH [n/a] cause `ranked_below_cut`
+- Luxury Apartments for Rent in Canton, MI [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Troy MI [n/a] cause `ranked_below_cut`
+- Luxury Apartments &amp; Townhomes in West Des Moines Picket Fence Rentals [n/a] cause `ranked_below_cut`
+- Ann Arbor Apartments for Rent [n/a] cause `ranked_below_cut`
+- Apartments in Royal Oak MI [n/a] cause `ranked_below_cut`
+- Centerville, OH Apartments for Rent [n/a] cause `ranked_below_cut`
+- Lansing Apartments for Rent at Village Green of Lansing [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Sappington, MO [n/a] cause `ranked_below_cut`
+- Apartments For Rent in Mason MI [n/a] cause `ranked_below_cut`
+- Orion Charter Township Apartments For Rent [n/a] cause `ranked_below_cut`
+- Luxury Single-Story Apartments for Rent in Ankeny, Iowa [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Kalamazoo, MI [n/a] cause `ranked_below_cut`
+- Heyday Sun Prairie Homes for Rent [n/a] cause `ranked_below_cut`
+- Heyday Oak Creek Homes for Rent [n/a] cause `ranked_below_cut`
+- Thornton Hall Apartments for Rent in Reynoldsburg, OH [n/a] cause `ranked_below_cut`
+- Apartments for Rent in West Des Moines, IA [n/a] cause `ranked_below_cut`
+- Apartments in Clinton Township, Michigan [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Portage, MI [n/a] cause `ranked_below_cut`
+- Hudson Crossing [n/a] cause `ranked_below_cut`
+- Apartments in Livonia MI [n/a] cause `ranked_below_cut`
+- Aura at Innovation Square Apartments in Cleveland, OH [n/a] cause `ranked_below_cut`
+- Luxury Apartments in Elmhurst, IL [n/a] cause `ranked_below_cut`
+- Apartments for rent in Highland Heights [n/a] cause `ranked_below_cut`
+- Apartments in Troy MI [n/a] cause `ranked_below_cut`
+- Waterford Bluffs [n/a] cause `ranked_below_cut`
+- Apartments in Crestview Hills KY [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Georgetown, KY [n/a] cause `ranked_below_cut`
+- Apartments in New Hudson MI [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Racine, WI [n/a] cause `ranked_below_cut`
+- Luxury Apartments for Rent in Downtown Detroit [n/a] cause `ranked_below_cut`
+- The View at Rock Run Apartments in Joliet, IL [n/a] cause `ranked_below_cut`
+- Apartments in Texas City, TX [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Southfield, MI [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Shaker Heights OH [n/a] cause `ranked_below_cut`
+- Apartments in Columbus Ohio [n/a] cause `ranked_below_cut`
+- Box Board Lofts [n/a] cause `ranked_below_cut`
+- Apartments in Fenton MO [n/a] cause `ranked_below_cut`
+- Townhomes for Rent in Ankeny, IA [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Urbandale, IA [n/a] cause `ranked_below_cut`
+- Brixin at Magnolia Heights [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Chaska, MN [n/a] cause `ranked_below_cut`
+- Apartments in Howell Michigan [n/a] cause `ranked_below_cut`
+- Brixin at Cressmoor Estates [n/a] cause `ranked_below_cut`
+- Continental Tower Apartments in Columbus, OH [n/a] cause `ranked_below_cut`
+- Apartment Rentals in Beachwood [n/a] cause `ranked_below_cut`
+- Brand-New Apartments for Rent in Columbus OH [n/a] cause `ranked_below_cut`
+- Apartments for rent in Hobart, IN [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Kalamazoo [n/a] cause `ranked_below_cut`
+- Apartments in the Heart of Detroit [n/a] cause `ranked_below_cut`
+- Apartments for rent in Richfield, MN [n/a] cause `ranked_below_cut`
+- The Lumen Apartments [n/a] cause `ranked_below_cut`
+- Apartments in Ann Arbor [n/a] cause `ranked_below_cut`
+- Mallard Apartments in Channahon, IL [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Minneapolis, MN [n/a] cause `ranked_below_cut`
+- Strathmore Apartments Luxury Apartments for Rent in Downtown Detroit, MI [n/a] cause `ranked_below_cut`
+- Apartments for Rent in South Rockwood, MI [n/a] cause `ranked_below_cut`
+- Holland, OH Apartments for Rent [n/a] cause `ranked_below_cut`
+- Apartments in Chicago [n/a] cause `ranked_below_cut`
+- Apartments near Lake George [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Columbus, OH [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Dublin Oh [n/a] cause `ranked_below_cut`
+- Apartments for rent in Pikeville, KY [n/a] cause `ranked_below_cut`
+- Luxury Apartments for Rent in Chicago [n/a] cause `ranked_below_cut`
+- Apartments in Canal Winchester, OH [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Lansing, MI [n/a] cause `ranked_below_cut`
+- Apartments for rent in Downtown Highland Park [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Glen Ellyn, IL [n/a] cause `ranked_below_cut`
+- Mill District Apartments for Rent at Forte on the Park [n/a] cause `ranked_below_cut`
+- Apartments for Rent in Wheeling IL [n/a] cause `ranked_below_cut`
+- The Legacy of W. Dean Weidner: Founder and Chairman of Weidner Apartment Homes [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Acquires Panorama Villas Apartments in Southwest Austin, TX [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Acquires Landmark Mixed-Use Community, Via6, in Downtown Seattle [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Enters South Carolina With Acquisition of Palmetto Place Apartments [n/a] cause `ranked_below_cut`
+- Dean Weidner, Founder and Chairman of Weidner Apartment Homes, Donates $10 Million to Oklahoma State University to Expand Real Estate Education [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands Dallas/Fort Worth Presence with Acquisition of McKinney Village Apartments [n/a] cause `ranked_below_cut`
+- Weidner Cares West Texas [n/a] cause `ranked_below_cut`
+- UT Permian Basin Student Living: Is an Off-Campus Apartment for Me? [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands Northwest Arkansas Presence with Acquisition of Palisades at Pleasant Crossing Apartments [n/a] cause `ranked_below_cut`
+- The Ultimate Guide to Apartment Hunting in Juneau, AK [n/a] cause `ranked_below_cut`
+- Discover Pet-Friendly Apartments in South Minneapolis [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Austin with Acquisition of Reserve at Arboretum [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands Twin Cities Portfolio with Acquisition of The Grand Mill District Apartments in Downtown Minneapolis [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Opens Autumn Haus Apartments, Expanding Housing Options in Leavenworth [n/a] cause `ranked_below_cut`
+- Weidner Cares Washington [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Minneapolis by Acquiring the 200-Unit Mixed-Use Building, LakeHaus Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands Austin Presence with Acquisition of Canyon Vistas Apartments [n/a] cause `ranked_below_cut`
+- Weidner Cares Saskatoon [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Enters The Austin Real Estate Market with Acquisition of The Alden at Cedar Park [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands Its Dallas Portfolio with Acquisition of Skyline Farmers Market [n/a] cause `ranked_below_cut`
+- Weidner Cares Colorado [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Adds Yong Zhou to Its Executive Leadership Team [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Charlotte with Acquisition of the 484-Unit Community, CityPark View Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Adds Lonna Torchia to Its Executive Leadership Team [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Introduces The Majestic Apartments and The Revitalization of The Old Wenatchee Jailhouse [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Named Sole Owner of the Colorado Springs Switchbacks FC [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Fort Worth with Acquisition of the 550-Unit Community, Monterra Village Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Minneapolis with Acquisition of the 168-Unit Community, Maverick Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in the Dallas/Fort Worth Multifamily Market by Acquiring the 260-Unit Community, Valor at The Realm Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in the Saint Cloud Rental Market After Acquiring a 102-Unit Community, Quarry Commons Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Uptown Minneapolis with Acquisition of 3021 Holmes Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Madison, WI, with the Acquisition of the 158-Unit Community, Glacier Valley at Reston Heights Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Names Ben Katon as Chief Capital Markets Officer [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Dallas, TX, After Acquiring the 352-Unit Community, Victory Place Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Phoenix, AZ, with the Acquisition of a 497-Unit Community, Desert Club Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in the Minneapolis Rental Market With Acquisition of a Dual Community Deal, Blue and Lime Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Donates to The University of Colorado Colorado Springs, to Form a New Property Management and Real Estate Program [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Enters the Madison, WI Rental Market With Acquisition of a Dual Community Deal [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Returns to Facebook [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Sacramento After Acquiring a 264-Unit Community, Artisan 8282 Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Brings Experience at Epicenter Apartments, a New 350-Unit Mixed Development, to Downtown Colorado Springs [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Expands in Downtown Minneapolis with Acquisition of the 261-Unit Community, 4Marq Apartments [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Named 12th Largest Apartment Owner in The U.S. [n/a] cause `ranked_below_cut`
+- Weidner Apartment Homes Brings 4th and Park Apartments, a New 350-Unit Mixed Development, to Downtown Minneapolis [n/a] cause `ranked_below_cut`
+- Complex Care Shelter in Anchorage, AK, supported by Weidner Apartment Homes, outperforms Alaska’s average shelter graduation rate by 25.5% [n/a] cause `ranked_below_cut`
+- - Weidner Apartment Homes Blog [n/a] cause `ranked_below_cut`
+- Edmonton, AB Residents: 5 Signs You’ll Love Living in a Lakewood Neighborhood Apartment Community [n/a] cause `ranked_below_cut`
+- Broadstone at Dobson Ranch Press Release [n/a] cause `ranked_below_cut`
+- The Covington Apartment Homes [n/a] cause `ranked_below_cut`
+- Ernestine Apartments [n/a] cause `ranked_below_cut`
+- Willow Bridge [n/a] cause `ranked_below_cut`
+- Find Apartments For Rent Near You [n/a] cause `ranked_below_cut`
+- We're sorry, but something went wrong (500) [n/a] cause `ranked_below_cut`
+- Company: Willow Bridge [n/a] cause `ranked_below_cut`
+- The Moose Lodge [n/a] cause `ranked_below_cut`
+- The Bass Lodge [n/a] cause `ranked_below_cut`
+- The Eagle Lodge [n/a] cause `ranked_below_cut`
+- Dinkytown Rentals "The Fox Lodge" [n/a] cause `ranked_below_cut`
+- The Mallard Lodge [n/a] cause `ranked_below_cut`
+- The Wolf Lodge [n/a] cause `ranked_below_cut`
+- The Gopher Lodge [n/a] cause `ranked_below_cut`
+- The Loon and Bear Lodges [n/a] cause `ranked_below_cut`
+- 600 11th Ave SE [n/a] cause `ranked_below_cut`
+- 610 11th Ave SE [n/a] cause `ranked_below_cut`
+- 611 11th Ave SE [n/a] cause `ranked_below_cut`
+- 619 11th Ave SE [n/a] cause `ranked_below_cut`
+- 623 14th Ave SE [n/a] cause `ranked_below_cut`
+- 708 13th Ave SE [n/a] cause `ranked_below_cut`
+- 804 13th Ave SE [n/a] cause `ranked_below_cut`
+- 1042 16th Ave SE [n/a] cause `ranked_below_cut`
+- 1120 8th St SE [n/a] cause `ranked_below_cut`
+- 1212 8th St SE [n/a] cause `ranked_below_cut`
+- 1329 6th St SE, Minneapolis, MN  55414, United States [n/a] cause `ranked_below_cut`
+- 320 13th Avenue SE [n/a] cause `ranked_below_cut`
+- 604/606 11th Avenue SE [n/a] cause `ranked_below_cut`
+- 608/610 13th Avenue SE [n/a] cause `ranked_below_cut`
+- 728 13th Avenue SE [n/a] cause `ranked_below_cut`
+- The Raccoon [n/a] cause `ranked_below_cut`
+- 1015 6th Street SE [n/a] cause `ranked_below_cut`
+- 1019 6th Street SE [n/a] cause `ranked_below_cut`
+- 1038/1040 16th Ave SE [n/a] cause `ranked_below_cut`
+- 1046 16th Avenue SE [n/a] cause `ranked_below_cut`
+- 1110 6th Street SE [n/a] cause `ranked_below_cut`
+- 1201 8th Street SE [n/a] cause `ranked_below_cut`
+- 1300/1302 7th Street SE [n/a] cause `ranked_below_cut`
+- 1319/1321 7th Street SE [n/a] cause `ranked_below_cut`
+- 612 10th Avenue SE [n/a] cause `ranked_below_cut`
+- 1213 7th st SE [n/a] cause `ranked_below_cut`
+- 1112 6th St SE, Minneapolis, MN  55414, United States [n/a] cause `ranked_below_cut`
+- 1301 7th Street SE [n/a] cause `ranked_below_cut`
+- 1308 7th Street SE [n/a] cause `ranked_below_cut`
+- 1312 7th Street SE [n/a] cause `ranked_below_cut`
+- 1313 6th St SE [n/a] cause `ranked_below_cut`
+- 1315 7th Street SE [n/a] cause `ranked_below_cut`
+- 516 5th St SE [n/a] cause `ranked_below_cut`
+- 1025-12 [n/a] cause `ranked_below_cut`
+- 430-8TH [n/a] cause `ranked_below_cut`
+- 928-30 15TH [n/a] cause `ranked_below_cut`
+- 1022-15 [n/a] cause `ranked_below_cut`
+- 806-5TH [n/a] cause `ranked_below_cut`
+- 1075-24 [n/a] cause `ranked_below_cut`
+- 1309-HEN [n/a] cause `ranked_below_cut`
+- 2215-COMO [n/a] cause `ranked_below_cut`
+- 818-8TH [n/a] cause `ranked_below_cut`
+- 720-6TH [n/a] cause `ranked_below_cut`
+- ----NON-PARTYING-APARTMENTS-----GRAD-STUDENTS-----SUPER-QUIET-UNDERGRADS-----DOCS---------- [n/a] cause `ranked_below_cut`
+- 123 Bedford St SE [n/a] cause `ranked_below_cut`
+- 1 bedroom  apartment 702 4th St SE [n/a] cause `ranked_below_cut`
+- 2 bedroom apartments  707 University Ave SE [n/a] cause `ranked_below_cut`
+- 3 Bedroom  Apartment  619 4th St SE [n/a] cause `ranked_below_cut`
+- 3 Bedroom Duplex 714 4th St SE [n/a] cause `ranked_below_cut`
+- ---NON-PARTYING-BUILDING------DOCS-------QUIET-UNDER-GRADS--------GRAD-STUDENTS--------HEALTHCARE-STUDENTS------ [n/a] cause `ranked_below_cut`
+- STUDIOS -$960 ----NO-PARTYING---GRAD-STUDENTS----DOCS----POST-DOCS----HEALTHCARE-STUDENTS---Super Quiet Undergrads [n/a] cause `ranked_below_cut`
+- 701 6th St SE [n/a] cause `ranked_below_cut`
+- 1097 - 1099 25th Ave SE Minneapolis, MN, 55414 [n/a] cause `ranked_below_cut`
+- 1203 Como Ave SE [n/a] cause `ranked_below_cut`
+- 2310 Como Ave SE [n/a] cause `ranked_below_cut`
+- Recently renovated  7 bedroom house [n/a] cause `ranked_below_cut`
+- 1208 Como Ave SE [n/a] cause `ranked_below_cut`
+- Affordable 5-Bedroom House - Close to U of M Campus [n/a] cause `ranked_below_cut`
+- 5-Bedroom, 3-Bath House Close to U of M Campus [n/a] cause `ranked_below_cut`
+- 1055 13th Ave SE [n/a] cause `ranked_below_cut`
+- Affordable 6-Bedroom House Close to U of M Campus [n/a] cause `ranked_below_cut`
+- 1509 - 1511 Rollins Ave SE [n/a] cause `ranked_below_cut`
+- Affordable 6-Bedroom House close to U of M Campus [n/a] cause `ranked_below_cut`
+- 303 5th Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 629 6th St SE [n/a] cause `ranked_below_cut`
+- 1320 7th St SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1318 7th St SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1019 University Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 521 4th St SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1814 11th Ave S, Minneapolis, MN 55404 [n/a] cause `ranked_below_cut`
+- 609 15th Ave SE [n/a] cause `ranked_below_cut`
+- Dinkytown Rentals " The Belgian Waffle" [n/a] cause `ranked_below_cut`
+- The Lynx [n/a] cause `ranked_below_cut`
+- The Otter [n/a] cause `ranked_below_cut`
+- 617 14th Ave SE, Minneapolis, MN  55414, United States [n/a] cause `ranked_below_cut`
+- 3452 Emerson Ave S. [n/a] cause `ranked_below_cut`
+- 3509 Emerson Ave S. [n/a] cause `ranked_below_cut`
+- 2832 Humboldt Ave S. [n/a] cause `ranked_below_cut`
+- 2725 Humboldt Ave S (Humboldt Terrace) [n/a] cause `ranked_below_cut`
+- 2700 Humboldt Ave S. [n/a] cause `ranked_below_cut`
+- 3701 West Lake St. [n/a] cause `ranked_below_cut`
+- 808 12th Ave SE, Minneapolis, MN  55414, United States [n/a] cause `ranked_below_cut`
+- 808 Berry Place [n/a] cause `ranked_below_cut`
+- Makarios [n/a] cause `ranked_below_cut`
+- 412 4th St SE [n/a] cause `ranked_below_cut`
+- 505 8th St SE [n/a] cause `ranked_below_cut`
+- 1105 [n/a] cause `ranked_below_cut`
+- 1109 8th St SE [n/a] cause `ranked_below_cut`
+- 1051 16th Ave SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1091 26th Ave SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1131 15th Ave SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1061 23rd Ave SE, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1097 22nd Ave SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 919 21st Ave S Minneapolis, MN 55404 [n/a] cause `ranked_below_cut`
+- 1114 13th Ave SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1110 13th Ave SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 613 6th St SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1046 25th Ave SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1057 23rd Ave SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 910 21st Ave SE Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 525 Tenth Apartments Dinkytown [n/a] cause `ranked_below_cut`
+- 2622 Essex [n/a] cause `ranked_below_cut`
+- 4 Bedroom  Duplex 617 4th St SE [n/a] cause `ranked_below_cut`
+- The Freund Haus Annex [n/a] cause `ranked_below_cut`
+- 3305 Bryant Ave S. (Uptown) [n/a] cause `ranked_below_cut`
+- Studio and One Bedroom Apartment Homes at 2012 Aldrich ave S. [n/a] cause `ranked_below_cut`
+- 2 bedroom 1525 Talmage Ave  SE Como [n/a] cause `ranked_below_cut`
+- 870 23rd Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 856 S 19th Ave, Minneapolis, MN 55404, USA [n/a] cause `ranked_below_cut`
+- 1022 16th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 728 8th St. SE and 804 8th Ave SE [n/a] cause `ranked_below_cut`
+- 509 8th Ave SE [n/a] cause `ranked_below_cut`
+- 420 4th Ave SEMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 637 Ontario [n/a] cause `ranked_below_cut`
+- 1018 18th Ave SE [n/a] cause `ranked_below_cut`
+- 1081 - 1087 18th Ave SE Minneapolis, MN, 55414 [n/a] cause `ranked_below_cut`
+- 1109 17th Ave SE [n/a] cause `ranked_below_cut`
+- 1109 6th St SE
+Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 5-Bedroom House Close to U of M Campus [n/a] cause `ranked_below_cut`
+- 1410 7th St SE [n/a] cause `ranked_below_cut`
+- Dinkytown 6-Bedroom House [n/a] cause `ranked_below_cut`
+- 520 12th Ave SE [n/a] cause `ranked_below_cut`
+- New Construction 11 Bedroom house in the heart of Dinkytown [n/a] cause `ranked_below_cut`
+- 609 12th Ave SE [n/a] cause `ranked_below_cut`
+- Updated 8 Bedroom house in Dinkytown! [n/a] cause `ranked_below_cut`
+- Affordable 4 Bedroom House - Close to U of M Campus! [n/a] cause `ranked_below_cut`
+- 917/919 22nd Ave SE [n/a] cause `ranked_below_cut`
+- 934 15th Ave SE | Minneapolis, MN, 55414 [n/a] cause `ranked_below_cut`
+- 2929FILL [n/a] cause `ranked_below_cut`
+- XL Classic Studio and One Bedrooms Available for Sept 1St [n/a] cause `ranked_below_cut`
+- 810-8TH [n/a] cause `ranked_below_cut`
+- 1203-8TH [n/a] cause `ranked_below_cut`
+- 925-22ND [n/a] cause `ranked_below_cut`
+- 718-4TH [n/a] cause `ranked_below_cut`
+- 887-22ND [n/a] cause `ranked_below_cut`
+- 1107 4th St SE [n/a] cause `ranked_below_cut`
+- 416 11th Ave SE [n/a] cause `ranked_below_cut`
+- 958-15TH [n/a] cause `ranked_below_cut`
+- 821 6th St SE [n/a] cause `ranked_below_cut`
+- 815-13TH [n/a] cause `ranked_below_cut`
+- 410-5TH [n/a] cause `ranked_below_cut`
+- 628-4TH [n/a] cause `ranked_below_cut`
+- 1317 6th St SE [n/a] cause `ranked_below_cut`
+- 622-ERIE [n/a] cause `ranked_below_cut`
+- 4 bedroom 2 bath available 9/1/2023 [n/a] cause `ranked_below_cut`
+- 1231-8TH [n/a] cause `ranked_below_cut`
+- 711 4th St SE [n/a] cause `ranked_below_cut`
+- Beautiful 3 Bedroom House close by the  U of M [n/a] cause `ranked_below_cut`
+- 1100-25TH [n/a] cause `ranked_below_cut`
+- 1080-24TH [n/a] cause `ranked_below_cut`
+- 4 bedroom 2 bath available 9/1/2023 [n/a] cause `ranked_below_cut`
+- 1073-24 [n/a] cause `ranked_below_cut`
+- 2008-COMO [n/a] cause `ranked_below_cut`
+- Spacious 5-Bedroom, 2-Bath Whole House in Como – Available September 1, 2027 [n/a] cause `ranked_below_cut`
+- 5 Bedroom 2 Bath in Single Family House in DINKY! ~ WALK TO CAMPUS! U of M 2027~ [n/a] cause `ranked_below_cut`
+- 1170 14th Ave SE [n/a] cause `ranked_below_cut`
+- Beautiful 5 Bedroom Close by The U of M for Sept 2027!~ [n/a] cause `ranked_below_cut`
+- Huge 5 Bedroom Como House for Sept 2027! [n/a] cause `ranked_below_cut`
+- Beautiful 5 Bedroom In Como available September 2027 [n/a] cause `ranked_below_cut`
+- 1082-11 [n/a] cause `ranked_below_cut`
+- 804-12TH [n/a] cause `ranked_below_cut`
+- 628-11TH [n/a] cause `ranked_below_cut`
+- 620-11TH [n/a] cause `ranked_below_cut`
+- Spacious 5-Bedroom Home Near U of M – Available September 1st, 2026 [n/a] cause `ranked_below_cut`
+- 515 15th Ave SMinneapolis, MN 55454 [n/a] cause `ranked_below_cut`
+- 1724-COMO [n/a] cause `ranked_below_cut`
+- Huge House with Tons of Parking- 6 Bed 2 Bath in Como for Sept 2026 [n/a] cause `ranked_below_cut`
+- 1104-13 [n/a] cause `ranked_below_cut`
+- 6 Bedroom 4 Bathroom Como House Available September 2027 [n/a] cause `ranked_below_cut`
+- 1082-16 [n/a] cause `ranked_below_cut`
+- 6 Bdrm/2 Bath In Como w/ Off-street parking [n/a] cause `ranked_below_cut`
+- 1054-24 [n/a] cause `ranked_below_cut`
+- 6 bedroom Close to Augsburg and U of M [n/a] cause `ranked_below_cut`
+- 1057-15TH [n/a] cause `ranked_below_cut`
+- 513-8TH [n/a] cause `ranked_below_cut`
+- 2717-DEL [n/a] cause `ranked_below_cut`
+- 2108-TAL [n/a] cause `ranked_below_cut`
+- 1109-13 [n/a] cause `ranked_below_cut`
+- 1078-11 [n/a] cause `ranked_below_cut`
+- 946-15TH [n/a] cause `ranked_below_cut`
+- 809 6th St SE [n/a] cause `ranked_below_cut`
+- 1307 6th St SE [n/a] cause `ranked_below_cut`
+- 1221-8TH [n/a] cause `ranked_below_cut`
+- 825-15TH [n/a] cause `ranked_below_cut`
+- 414-8TH [n/a] cause `ranked_below_cut`
+- 1309-7TH [n/a] cause `ranked_below_cut`
+- Spacious 6-Bedroom, 2-Bath Rental – 524 8th Ave SE #2 [n/a] cause `ranked_below_cut`
+- 528 14th Ave SEMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1103-5TH [n/a] cause `ranked_below_cut`
+- 1100-5TH [n/a] cause `ranked_below_cut`
+- 616-10TH [n/a] cause `ranked_below_cut`
+- 800-UNIV [n/a] cause `ranked_below_cut`
+- 801-UNIV [n/a] cause `ranked_below_cut`
+- 904-912 [n/a] cause `ranked_below_cut`
+- 808-810 University Ave SE [n/a] cause `ranked_below_cut`
+- 1056 15th Ave SE [n/a] cause `ranked_below_cut`
+- 1046 17th Ave [n/a] cause `ranked_below_cut`
+- 1015 21st Ave SEMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 856 18th Ave SEMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1062-11 [n/a] cause `ranked_below_cut`
+- 1303-HEN [n/a] cause `ranked_below_cut`
+- 2701 Delaware St SE [n/a] cause `ranked_below_cut`
+- JUNE 1st  MOVE IN- CONCORDIA UNIVERSITY- 6 BEDROOM [n/a] cause `ranked_below_cut`
+- JUNE 2027 MOVE IN- HAMLINE UNIVERSITY - 5 BEDROOM [n/a] cause `ranked_below_cut`
+- JUNE MOVE IN- 4 bedroom house near Concordia [n/a] cause `ranked_below_cut`
+- JUNE MOVE IN- HAMLINE UNIVERSITY - 6 BEDROOM [n/a] cause `ranked_below_cut`
+- JUNE MOVE IN- HAMLINE UNIVERSITY - 5 BEDROOM [n/a] cause `ranked_below_cut`
+- JUNE MOVE IN 2025- HAMLINE UNIVERSITY - 4 BEDROOM [n/a] cause `ranked_below_cut`
+- June 1st 2027- Large 5 Bedroom Single Family Home in Saint Paul [n/a] cause `ranked_below_cut`
+- 865-SNELL [n/a] cause `ranked_below_cut`
+- 742BUCH [n/a] cause `ranked_below_cut`
+- Huge 6 bedroom 3 bathroom SFH! Available June 2027 [n/a] cause `ranked_below_cut`
+- 811-28TH [n/a] cause `ranked_below_cut`
+- 5 Bedroom Update house for Fall 2025! [n/a] cause `ranked_below_cut`
+- DINKYTOWN- Amazing Location! Affordable 6 Bedroom House for Sept Move In [n/a] cause `ranked_below_cut`
+- 1095-15 [n/a] cause `ranked_below_cut`
+- 620-BUCH [n/a] cause `ranked_below_cut`
+- 427-429 Dewey St [n/a] cause `ranked_below_cut`
+- 293 Wilder St [n/a] cause `ranked_below_cut`
+- 1099-15 [n/a] cause `ranked_below_cut`
+- 814-8TH [n/a] cause `ranked_below_cut`
+- 414-7TH [n/a] cause `ranked_below_cut`
+- JUNE MOVE IN- SAINT CATHERINES- 6 BEDROOM [n/a] cause `ranked_below_cut`
+- 8 Bedroom house w/ 3 bathrooms, 3 kitchens [n/a] cause `ranked_below_cut`
+- 319-8TH [n/a] cause `ranked_below_cut`
+- JUNE MOVE IN- HAMLINE UNIVERSITY - 6 BEDROOM [n/a] cause `ranked_below_cut`
+- 1503 SE 8th St, Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1415 5th St SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 619 SE 7th AveMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1602 Hennepin AveMinneapolis, MN 55403 [n/a] cause `ranked_below_cut`
+- 1604 Hennepin AveMinneapolis, MN 55403 [n/a] cause `ranked_below_cut`
+- 1205 Talmage Ave SEMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 2098 Como AveSt Paul, MN 55108 [n/a] cause `ranked_below_cut`
+- 864 18th Ave SE [n/a] cause `ranked_below_cut`
+- Updated Single-Family Home + 2-Car Garage [n/a] cause `ranked_below_cut`
+- 1022 4th St SEMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 404 8th St SE [n/a] cause `ranked_below_cut`
+- 514 SE 8th Ave [n/a] cause `ranked_below_cut`
+- 403 6th St SE [n/a] cause `ranked_below_cut`
+- 325 12th Ave SEMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 838 21st Ave SEMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 2003 Como Ave SE
+Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 611 6th St SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1912 Roblyn Ave [n/a] cause `ranked_below_cut`
+- Near Hamline University, 6 Bdrm/3 Bath June 2027 Move In [n/a] cause `ranked_below_cut`
+- 1517 Fairmount Ave [n/a] cause `ranked_below_cut`
+- SEPTEMBER MOVE IN~Studio, 1 Bedroom, and 2 Bedroo Apartments for Sept 2025- Close by the University of Minnesota [n/a] cause `ranked_below_cut`
+- 1649-51 Minnehaha Ave W [n/a] cause `ranked_below_cut`
+- Hamline University- Large and Spacious 6 Bedroom- June Move In [n/a] cause `ranked_below_cut`
+- Beautiful 7 Bedroom Close by St. Thomas and Several Colleges Available 6/1 [n/a] cause `ranked_below_cut`
+- Cute 6 Bedroom- SFH- Walk to St Kates University! [n/a] cause `ranked_below_cut`
+- Fulton Town Homes [n/a] cause `ranked_below_cut`
+- 1020 SE 7th StMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1915 Como Ave SE [n/a] cause `ranked_below_cut`
+- Cluster: 1011 &amp; 1015 4th St SE [n/a] cause `ranked_below_cut`
+- 606 13th Ave SEMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 4 Bedroom Apartments Dinkytown [n/a] cause `ranked_below_cut`
+- 1115 14th Ave [n/a] cause `ranked_below_cut`
+- 2023 Build Single Family close to U of M Campus! [n/a] cause `ranked_below_cut`
+- 1057 18th Ave SE #1 Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 1066 14th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 932 15th Ave SE Unit 300 [n/a] cause `ranked_below_cut`
+- 873 19th Ave NE, Minneapolis, MN 55418, USA [n/a] cause `ranked_below_cut`
+- 1008 19th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1035 14th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- Urban Canopies LLC [n/a] cause `ranked_below_cut`
+- 918 26th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1038 19th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 608 6th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1028 SE 7th StMinneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- Your Home on University Ave! [n/a] cause `ranked_below_cut`
+- Huge 6 Bedroom 3 Bathroom with 2 car garage and deck [n/a] cause `ranked_below_cut`
+- 833 22nd Ave SE
+Minneapolis, MN 55414 [n/a] cause `ranked_below_cut`
+- 877 21st Ave SE [n/a] cause `ranked_below_cut`
+- Blaise Apartments [n/a] cause `ranked_below_cut`
+- West Bank Townhouses [n/a] cause `ranked_below_cut`
+- 1 bedroom apt . 1108 4th St. SE [n/a] cause `ranked_below_cut`
+- 700 Central Historic Lofts & New Flats [n/a] cause `ranked_below_cut`
+- Listahus [n/a] cause `ranked_below_cut`
+- 1049 23rd Ave SE [n/a] cause `ranked_below_cut`
+- 1070 26th Ave SE [n/a] cause `ranked_below_cut`
+- 1085 26th Ave SE [n/a] cause `ranked_below_cut`
+- 1815 Talmage Ave SE [n/a] cause `ranked_below_cut`
+- 1014 16th Ave SE Duplex [n/a] cause `ranked_below_cut`
+- 1048 23rd Ave SE Duplex [n/a] cause `ranked_below_cut`
+- Remodeled 10 Bedroom House in Dinkytown! [n/a] cause `ranked_below_cut`
+- Fan Favorite [n/a] cause `ranked_below_cut`
+- Campus Pride (1116 7th) [n/a] cause `ranked_below_cut`
+- 3-Bed, 1-Bath Como House [n/a] cause `ranked_below_cut`
+- 710 11th Avenue SE Minneapolis MN 55414 [n/a] cause `ranked_below_cut`
+- 1041 24th Ave SE Lower Unit [n/a] cause `ranked_below_cut`
+- House 27 [n/a] cause `ranked_below_cut`
+- House 25 [n/a] cause `ranked_below_cut`
+- 1 [n/a] cause `ranked_below_cut`
+- Large 6 bedroom house near Hamline University- June 2027! Pet Friendly [n/a] cause `ranked_below_cut`
+- Large 6 Bedroom in Saint Paul- June 2027~ Close by Several Universities No Pet Rent Special! [n/a] cause `ranked_below_cut`
+- Beautiful SFH- 5 Bed 2 Bath- Fenced Yard and Garage! June 2027 Move In [n/a] cause `ranked_below_cut`
+- 1983/1985 Iglehart Avenue [n/a] cause `ranked_below_cut`
+- Stadium Village 5 Bedroom- Sept 2024! [n/a] cause `ranked_below_cut`
+- 1862 Roblyn Avenue [n/a] cause `ranked_below_cut`
+- 803 Snelling Ave N [n/a] cause `ranked_below_cut`
+- September 1st 2027 move in, newly remodeled townhome [n/a] cause `ranked_below_cut`
+- 417-11TH [n/a] cause `ranked_below_cut`
+- June 2023 ~ Cute 4 bedroom house. Spacious bedrooms. In unit laundry and dishwasher. [n/a] cause `ranked_below_cut`
+- June 1st 2027 MOVE IN- Near St. Thomas - Huge 5 Bedroom with Deck and Garage! Large Bedrooms! [n/a] cause `ranked_below_cut`
+- Charming 4 Bed unit available near Hamline University!!! [n/a] cause `ranked_below_cut`
+- June 2026 ~ Cute 4 bedroom house. Spacious bedrooms. In unit laundry and dishwasher. [n/a] cause `ranked_below_cut`
+- June 2027 ~ Cute 4 bedroom house [n/a] cause `ranked_below_cut`
+- 1146-48 [n/a] cause `ranked_below_cut`
+- U of M~ Marcy Holmes SFH ~ 6 Bedroom House ~ September 2027! [n/a] cause `ranked_below_cut`
+- 6 Bedroom June 2027 Near Macalester! [n/a] cause `ranked_below_cut`
+- 1698 Hewitt Ave [n/a] cause `ranked_below_cut`
+- June 1st 2027 Move in Beautiful 7-8 Bedroom 5 Bathroom House! Close to Campuses! [n/a] cause `ranked_below_cut`
+- 5 Bed house Near St Thomas [n/a] cause `ranked_below_cut`
+- Huge 5 Bedroom for June 1st! - Close By Hamline, St Thomas, Macalester and Concordia [n/a] cause `ranked_below_cut`
+- 2905-32ND [n/a] cause `ranked_below_cut`
+- 1555 Carroll Ave [n/a] cause `ranked_below_cut`
+- 613-615 Snelling Ave N [n/a] cause `ranked_below_cut`
+- 1823-ULY [n/a] cause `ranked_below_cut`
+- 600-02 Buchanan St NE [n/a] cause `ranked_below_cut`
+- 814 6th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 2524 Cole Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 2106 SE Fairmount St, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1319 Thomas Ave W, St Paul, MN 55104, USA [n/a] cause `ranked_below_cut`
+- 432 N Dewey St [n/a] cause `ranked_below_cut`
+- 2616-2618 Taylor St NE [n/a] cause `ranked_below_cut`
+- 1117 7th St SE [n/a] cause `ranked_below_cut`
+- 8 Bedroom 3 Bathroom House Available September 2027 - Near Concordia and Hamline [n/a] cause `ranked_below_cut`
+- 822-824-826 Aldine St [n/a] cause `ranked_below_cut`
+- 1051 20th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 869 19th Ave SE Duplex [n/a] cause `ranked_below_cut`
+- 8 Bedroom home June 2026 Move In close to several campuses! [n/a] cause `ranked_below_cut`
+- 3 Bedroom 2 Bath Close to the U of M Available September 2027 [n/a] cause `ranked_below_cut`
+- Spacious 3 Bedroom House Available September 1st of 2027 [n/a] cause `ranked_below_cut`
+- 3 Bedroom Town-home Unit Close by The U of M! Available September 2026 [n/a] cause `ranked_below_cut`
+- 4 bedroom house near Macalester - Available June 2027 [n/a] cause `ranked_below_cut`
+- Affordable large SFH 6 Bed - 2.5 Bath with a fenced in yard and garage! [n/a] cause `ranked_below_cut`
+- Huge 6 Bedroom House close By Saint Catherine’s! SFH June 2027 Move In [n/a] cause `ranked_below_cut`
+- 6 Bedroom House Available Near Concordia University! [n/a] cause `ranked_below_cut`
+- Huge updated 6 Bedroom 2 Bathroom House with Garage for June 2027 [n/a] cause `ranked_below_cut`
+- Huge 8 Bedroom Across from Macalester! June 1st Move In [n/a] cause `ranked_below_cut`
+- June 2027 ~ 4 bedroom house. Spacious bedrooms. In unit laundry and dishwasher. [n/a] cause `ranked_below_cut`
+- June Move In- 5 Bed Single Family House in Macgroveland - Newly updated basement and kitchen! Pet Friendly [n/a] cause `ranked_below_cut`
+- 6 Bedroom 3 Bathroom Dinkytown House Available September 2027 [n/a] cause `ranked_below_cut`
+- June 2023 ~ Cute 5 bedroom house. Spacious bedrooms. In unit laundry and dishwasher. [n/a] cause `ranked_below_cut`
+- Single Family 5 Bedroom House Near Concordia [n/a] cause `ranked_below_cut`
+- June 2027 ~ Cute 4 bedroom house. Spacious bedrooms. In unit laundry and dishwasher. [n/a] cause `ranked_below_cut`
+- Rare 4 Bedroom/ 2 Bathroom Single Family Home- Pet Friendly- Garage! [n/a] cause `ranked_below_cut`
+- Gorgeous 6 Bedroom in Midway- June 2027 Move In- Hamline University [n/a] cause `ranked_below_cut`
+- 1704 Ashland, St. Paul (Available June 1st)- 7 Bedroom 3 Bathroom [n/a] cause `ranked_below_cut`
+- 4 Bedroom SFH in MacGroveland! Close by Concordia and Macalester [n/a] cause `ranked_below_cut`
+- Huge 5 Bedroom House Available 6/1/2027 - Near Macalester [n/a] cause `ranked_below_cut`
+- Large 6 Bedroom close to Hamline University - June 2027! [n/a] cause `ranked_below_cut`
+- 8 Bedroom Home Across from Macalester! [n/a] cause `ranked_below_cut`
+- Main level duplex w/spacious shared basement [n/a] cause `ranked_below_cut`
+- 855 23rd Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 711 5th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1021 24th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1046 15th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1046 26th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- The NEXTON [n/a] cause `ranked_below_cut`
+- June 2027 Move In close to several campuses!! [n/a] cause `ranked_below_cut`
+- 335 Summit Ave [n/a] cause `ranked_below_cut`
+- 630 7th St SE [n/a] cause `ranked_below_cut`
+- 1009 University Ave SE [n/a] cause `ranked_below_cut`
+- 1110 5th St SE [n/a] cause `ranked_below_cut`
+- 1100 4th St SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1042 19th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1074 14th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 1041 24th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- Larpenteur Manor [n/a] cause `ranked_below_cut`
+- 2409 Cole Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 717 SE 9th Ave, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- Happy Rentals [n/a] cause `ranked_below_cut`
+- Happy Rentals [n/a] cause `ranked_below_cut`
+- Fully renovated unit [n/a] cause `ranked_below_cut`
+- 882 20th Ave SE [n/a] cause `ranked_below_cut`
+- 2 bedroom 317 6th Ave SE [n/a] cause `ranked_below_cut`
+- 1089 22nd Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 505 SE 8th Ave, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- Seward:  3 Br Spacious lower duplex [n/a] cause `ranked_below_cut`
+- 1565-1575 St Paul Ave. [n/a] cause `ranked_below_cut`
+- Walk to the U of M – On River Road + Oak Street [n/a] cause `ranked_below_cut`
+- The Nexton Townhomes [n/a] cause `ranked_below_cut`
+- 935 19th Ave S Unit 1 [n/a] cause `ranked_below_cut`
+- Corcoran Park Duplex [n/a] cause `ranked_below_cut`
+- Beautiful, Quiet Bryn Mawr Basement Suite/House Share [n/a] cause `ranked_below_cut`
+- 606 20th Ave S, Minneapolis, MN 55454 [n/a] cause `ranked_below_cut`
+- Huge 7 Bedroom Close By Hamline University Available June 2027 [n/a] cause `ranked_below_cut`
+- 1854 Portland Ave [n/a] cause `ranked_below_cut`
+- 7 bedroom House near Hamline [n/a] cause `ranked_below_cut`
+- 4 Bed unit available near University of St. Thomas!! [n/a] cause `ranked_below_cut`
+- June 2027 ~ Cute 4 bedroom main level duplex unit. Spacious bedrooms. In unit laundry and dishwasher. [n/a] cause `ranked_below_cut`
+- 1270 Seminary Ave [n/a] cause `ranked_below_cut`
+- Spacious 3 Bedroom Home on Iconic Washburn Ave N – June Move-In! [n/a] cause `ranked_below_cut`
+- June 1st MOVE IN- Close by Hamline RENTAL- Huge 6 Bedroom home! [n/a] cause `ranked_below_cut`
+- 816-818 University Ave SE [n/a] cause `ranked_below_cut`
+- 225 Wilder St N, LLC [n/a] cause `ranked_below_cut`
+- 6 Bedroom June 2026 Near Macalester! [n/a] cause `ranked_below_cut`
+- June 2027-Across the Street from Hamline~ 6 Bedroom House- 1 Kitchens- Garage and Off Street Parking!!! [n/a] cause `ranked_below_cut`
+- June 2027 ~ Cute 6 bedroom house. Spacious bedrooms. In unit laundry and dishwasher. [n/a] cause `ranked_below_cut`
+- June 2027 ~ Cute 5 bedroom house. Spacious bedrooms. In unit laundry and dishwasher. [n/a] cause `ranked_below_cut`
+- 3 Bedroom House Available June 2027 - Near Macalester [n/a] cause `ranked_below_cut`
+- JUNE MOVE IN 2027- HAMLINE UNIVERSITY - 4 BEDROOM [n/a] cause `ranked_below_cut`
+- Charming 4 Bed unit available near the University of St. Thomas!!! [n/a] cause `ranked_below_cut`
+- 1023 17th Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- -----GRAD  STUDENTS----DOCS----POST  DOCS----MEDICAL  STUDENTS------ [n/a] cause `ranked_below_cut`
+- 38 Arthur Ave SE, Minneapolis, MN 55414, USA [n/a] cause `ranked_below_cut`
+- 4109 France Ave S, Minneapolis, MN 55416, USA [n/a] cause `ranked_below_cut`
+- Spacious 6-Bedroom, 2-Bath Rental – 524 8th Ave SE [n/a] cause `ranked_below_cut`

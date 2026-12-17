@@ -140,6 +140,8 @@ def apply_row_policy(rows, params, status="ok"):
                 if r.get("base_rent") in (None, "") and r.get("total_price_with_mandatory_fees") in (None, "")
                 and not (r.get("unit_or_floorplan_label") or "").startswith("(") and not r.get("price_label") else r
                 for r in rows]
+    if not rows and status == "ok" and params.get("empty_ok"):
+        return [], True                  # a brokerage list with nothing for rent at this community today (FIU condos 2026-12-16): no rows, not a failure
     if status != "ok" or not rows:
         return [failure_stub(status if status != "ok" else "no rows")], False
     return rows, True

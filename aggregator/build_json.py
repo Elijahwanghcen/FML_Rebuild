@@ -38,7 +38,7 @@ def main(slug, roster_file="roster_final.json"):
                   "n_amenities": am.get("n", 0),
                   "entity_type": b.get("entity_type") or "community", "identity_status": (b.get("resolution") or {}).get("status", "auto"),
                   "needs_review": bool(b.get("needs_review")), "website_source_type": b.get("source_type"),
-                  "property_status": b.get("property_status", "open"), "leasing_office_address": b.get("leasing_office_address"), "price_status": li.get("price_status", "not_scraped"), "publish_hold": b.get("publish_hold"), "verifiedAt": today})
+                  "property_status": b.get("property_status", "open"), "leasing_office_address": b.get("leasing_office_address"), "price_status": li.get("price_status", "not_scraped"), "publish_hold": b.get("publish_hold"), "verifiedAt": today, **({"publish_wave": b["publish_wave"]} if "publish_wave" in b else {})})
         A.append({"objectID": s, "canonical_name": b["canonical_name"], "features": am.get("features", {}),
                   "amenities": am.get("amenities", {}), "amenity_data": "ok" if am.get("n") else "unknown"})
         adapters[li.get("adapter") or "none"] += 1
@@ -53,6 +53,10 @@ def main(slug, roster_file="roster_final.json"):
     (cfg["dir"] / "private" / "place_ids.json").write_text(json.dumps(pid, indent=1, sort_keys=True))
     for n, d in (("buildings", B), ("amenities", A), ("units", U)):
         (out / f"{n}.json").write_text(json.dumps(d, indent=1))
+    if (cfg["dir"] / "reddit_aliases.json").exists():      # opt-in: reddit_aliases.py has been run for this campus
+        import reddit_aliases
+        reddit_aliases.main(slug, fresh=True)
+        B = json.loads((out / "buildings.json").read_text())
     q = [f"# {cfg['name']} - QC report ({today})", "",
          f"- buildings: **{len(B)}**  by type: {dict(Counter(b['property_type'] for b in B))}",
          f"- by area: {dict(Counter(b['area'] for b in B))}",

@@ -1,0 +1,462 @@
+[
+ {
+  "name": "Fontainebleau Milton Apartments",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://fontainebleaumiltonapartments.prospectportal.com/",
+  "source_kind": "portal",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Own portal host blocked earlier (403), not touched. Search results: only the portal, directory pages and a Compass/MLS listing for a unit at 9501 Fontainebleau Blvd (national franchise portal, not used). Address 9501 is the parcel (owner JOSEPH MILTON TRS, trust/individual owner); directory text uses 9517.",
+  "queries": [
+   "\"9501 Fontainebleau Blvd\" Miami for rent realty",
+   "\"Fontainebleau Milton Apartments\" Miami property management OR realty OR rentals"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Identity Miami",
+  "verdict": "layouts_only",
+  "source_url": "https://www.liveatidentity.com/",
+  "source_kind": "own_site",
+  "example_rent_text": null,
+  "address_on_source": "400 SW 107th Ave, Miami, FL 33174",
+  "address_match": "exact",
+  "manager": "not named on site (footer links Article student living; Article homepage does not list this property)",
+  "note": "No local realtor page; results were own site, student-housing portals and commercial listings. Own site still has no rent text, only '2 Months Free' offer; contact form has a captcha, not touched.",
+  "queries": [
+   "\"400 SW 107th Ave\" Miami for rent realty",
+   "\"Identity Miami\" student apartments property management OR realty OR rentals Sweetwater"
+  ],
+  "pages_opened": [
+   "https://www.liveatidentity.com/"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Giovanna Apartments",
+  "verdict": "site_no_prices",
+  "source_url": "https://www.thebefelergroup.com/portfolio/giovanna-apartments",
+  "source_kind": "manager_page",
+  "example_rent_text": null,
+  "address_on_source": "8030 NW 8th St, Miami, FL 33126",
+  "address_match": "exact",
+  "manager": "The Befeler Group",
+  "note": "No local realtor page; results: campus directory (not used), manager portfolio page without dollar rents.",
+  "queries": [
+   "\"8030 NW 8th St\" Miami for rent realty",
+   "\"Giovanna Apartments\" Miami property management OR realty OR \"se renta\""
+  ],
+  "pages_opened": [
+   "https://www.thebefelergroup.com/portfolio/giovanna-apartments"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "The Flagler",
+  "verdict": "site_no_prices",
+  "source_url": "https://www.burke4rent.com/property/beekman-first-holdings-llc-260",
+  "source_kind": "manager_page",
+  "example_rent_text": null,
+  "address_on_source": "260 NW 71st Avenue, Miami, FL 33126",
+  "address_match": "exact",
+  "manager": "Burke Leighton Property Management LLC (page header also shows Beekman First Holdings; parcel owner Beekman First Holdings LLC)",
+  "note": "manager page shows $1,450-1,950 for 1-3 bedrooms but has a 2019 footer and no unit listed; treated as outdated, not used. (The 2019 footer is as reported by the coordinating session; I did not read the footer myself.)",
+  "queries": [
+   "\"260 NW 71st Ave\" Miami for rent realty",
+   "\"The Flagler\" Miami 33126 apartments property management OR realty OR rentals"
+  ],
+  "pages_opened": [
+   "https://www.burke4rent.com/property/beekman-first-holdings-llc-260"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Advenir at University Park",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://www.advenirliving.com/universitypark",
+  "source_kind": "own_site",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": "Advenir",
+  "note": "Own hosts 403, not touched. Search results: manager's own portal hosts, directories. Directories list the community at 10495 SW 14th Ter, input is 10491 SW 15th Ln (possible near_miss, only seen in search-result text; MapQuest labels 10491 SW 15th Ln 'University Fountain').",
+  "queries": [
+   "\"10491 SW 15th Ln\" Miami for rent realty",
+   "\"Advenir at University Park\" Miami property management OR realty OR rentals"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "International Club Apartments",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://internationalclubapt.prospectportal.com/",
+  "source_kind": "portal",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Own portal blocked earlier (403), not touched. A unit listed by Oceanside Realty, Inc. was seen only as a search-result summary of an aggregator page (Realmo); no brokerage page of its own found, not read. Directories use 1900 SW 122nd Ave vs input 1850.",
+  "queries": [
+   "\"1850 SW 122nd Ave\" Miami for rent realty",
+   "\"International Club Apartments\" Miami property management OR realty OR rentals",
+   "\"Oceanside Realty\" Miami rentals 1850 SW 122nd Ave International Club"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Lago Club",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://lagoclubapartments.prospectportal.com/",
+  "source_kind": "portal",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Own portal blocked earlier (403), not touched. No local realtor page. Directories list 12375 SW 18th St vs input 12245 SW 18th St (possible near_miss, search-result text only).",
+  "queries": [
+   "\"12245 SW 18th St\" Miami for rent realty",
+   "\"Lago Club\" apartments Miami property management OR realty OR rentals"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Vista Del Lago IV",
+  "verdict": "listing_site_only",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Address search ran earlier (12249 SW 14th Ln); only directories (MapQuest, superpages, property-record pages) and other house numbers on SW 14th Ln came back. No local realtor page. The separate name search was not repeated.",
+  "queries": [
+   "\"12249 SW 14th Ln\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Sweetwater House",
+  "verdict": "priced_source",
+  "source_url": "https://sweetwaterhouse.com/frequently-asked-questions/",
+  "source_kind": "own_site",
+  "example_rent_text": "At Sweetwater House, the price per bedroom is $975 per month.",
+  "address_on_source": "11137 SW 3 ST, Sweetwater, FL 33174",
+  "address_match": "exact",
+  "manager": "Sweetwater House, LLC (individual landlord)",
+  "note": "No local realtor page found. Price is on the building's own FAQ page, found via the search for the name. Same page: security deposit $650, minimum lease 12 months. Campus-directory pages show different prices ($1,090/bedroom) and were not used.",
+  "queries": [
+   "\"11137 SW 3rd St\" Sweetwater Miami for rent realty",
+   "\"Sweetwater House\" Miami FIU rentals OR \"property management\" OR realty"
+  ],
+  "pages_opened": [
+   "https://sweetwaterhouse.com/frequently-asked-questions/"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "The Trail Lofts",
+  "verdict": "site_no_prices",
+  "source_url": "https://www.thetraillofts.com/",
+  "source_kind": "own_site",
+  "example_rent_text": null,
+  "address_on_source": "1055 SW 70th Ave, Miami, FL 33144",
+  "address_match": "near_miss",
+  "manager": "Prestige Builders Partners LLC per search-result text (not on a page I read)",
+  "note": "No local realtor page; a Corcoran listing for 1010 SW 69th Ave #212 (national franchise brokerage, not used) suggests 1010 SW 69th Ave is a real unit address of the same community. Own site address 1055 SW 70th Ave differs from input.",
+  "queries": [
+   "\"1010 SW 69th Ave\" OR \"1055 SW 70th Ave\" Miami for rent realty",
+   "\"The Trail Lofts\" Miami property management OR realty OR rentals"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "10874 SW 2nd St",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only people-search and property-record pages for the address; other results were different addresses. No local realtor page.",
+  "queries": [
+   "\"10874 SW 2nd St\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Summer Grove Apartments",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Address search ran earlier ('10331 SW 24th St' OR '10331 Coral Way'): only a county-data commercial-realty info page and general Coral Way directories. No local realtor page. Own host was 403 earlier.",
+  "queries": [
+   "\"10331 SW 24th St\" OR \"10331 Coral Way\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Town Park Apartments",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Results: Yardi Matrix profile, a Compass page that says the multi-family property is not currently listed, and a different building at 9952 SW 88th St. No local realtor page.",
+  "queries": [
+   "\"9952 SW 8th St\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Coral Park Apartments",
+  "verdict": "listing_site_only",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only directories and review pages with no price for this building; no local realtor page.",
+  "queries": [
+   "\"9854 SW 8th St\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "The Birchwoods",
+  "verdict": "listing_site_only",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only a corporate-housing listing site, directories and property-record pages; no local realtor page. Complex uses 8940 NW 8th St in directories, parcel is 8920 (same complex per unit lines).",
+  "queries": [
+   "\"8920 NW 8th St\" OR \"8940 NW 8th St\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Casa Luna Apartments",
+  "verdict": "listing_site_only",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only listing sites ('call for price') and a neighbouring 10305 SW 40th St listing by a national brokerage (not used). No local realtor page.",
+  "queries": [
+   "\"10300 SW 40th St\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Royal Palms",
+  "verdict": "listing_site_only",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only listing sites, a Compass and a RE/MAX unit page (national franchise, not used), directories. No local realtor page.",
+  "queries": [
+   "\"7707 NW 7th St\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "10725 SW 3rd St",
+  "verdict": "listing_site_only",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Search run by the coordinating session; I did not repeat it. Reported result: only listing sites and other house numbers. Directory text elsewhere names it Honeysuckle Apartments.",
+  "queries": [
+   "\"10725 SW 3rd St\" Miami Sweetwater apartments property management rentals (run 2026-12-15 05:43 by the coordinating session, not by me; result as reported: only listing sites and other house numbers)"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "11491 NW 2nd St",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only property-record pages, a Sunbiz document and an old (2,000+ days) brokerage page for a unit #108; no current local realtor page.",
+  "queries": [
+   "\"11491 NW 2nd St\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Concord Garden Apartments",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only property-record pages for the address; all rentals found were at other 112th Ave addresses.",
+  "queries": [
+   "\"3500 SW 112th Ave\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Westbrooke Gardens",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only a student-housing directory and property-record pages; no local realtor page.",
+  "queries": [
+   "\"9755 SW 24th St\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Midway Point Apartments",
+  "verdict": "listing_site_only",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only directories (Yelp, MapQuest), a county-record site and a RentSeeker listing; no local realtor page.",
+  "queries": [
+   "\"8300 NW 7th St\" OR \"8340 NW 7th St\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Blue Riviera Apartments",
+  "verdict": "listing_site_only",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only listing sites and a Keyes Company unit page for 171 NW 97th Ave marked rented (brokerage page not read). Listings group the complex as 111/171/181/191 NW 97th Ave.",
+  "queries": [
+   "\"161 NW 97th Ave\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Art 88",
+  "verdict": "blocked_bot_check",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": "near_miss",
+  "manager": null,
+  "note": "Own portal host art88.trionliving.com answered 403 earlier; not touched. Search results (listing sites, Yelp) place the building at 8855 Fontainebleau Blvd, not 8801: near_miss (different house number, from search-result text only). Parcel record has the address 8801 under owner 8855 FONTAINEBLEAU BLVD c/o Trion Properties.",
+  "queries": [
+   "\"8801 Fontainebleau Blvd\" OR \"8855 Fontainebleau Blvd\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Apartamentos Asturias Court",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only property-record and a court-decision page (36-unit building sale); no rental page, no local realtor page.",
+  "queries": [
+   "\"3995 SW 108th Ave\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Apartamentos Las Palmas",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Only a contractor's office listing at that address and other 99th Ave rentals; no local realtor page.",
+  "queries": [
+   "\"3870 SW 99th Ave\" Miami for rent realty"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ }
+]

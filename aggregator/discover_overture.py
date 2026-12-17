@@ -27,11 +27,15 @@ def main(slug):
     cfg = campus(slug)
     areas = [("core", cfg["center"], cfg["core_radius_m"] + 600)] + \
             [(n["name"].lower().replace(" ", "_"), n["center"], n["radius_m"] + 400) for n in cfg["neighborhoods"]]
-    cands, seen, agents = [], set(), []
+    cands, seen, agents, skipped = [], set(), [], []
     for tag, c, r in areas:
-        dl(cfg, "building", c, r, tag)
-        dl(cfg, "address", c, r, tag)
-        for line in open(dl(cfg, "place", c, r, tag)):
+        try:
+            dl(cfg, "building", c, r, tag)
+            dl(cfg, "address", c, r, tag)
+            pf = dl(cfg, "place", c, r, tag)
+        except Exception as e:     # Overture's STAC catalog answers 429 now and then (FIU wave 2): skip the area, list it, rerun later
+            print(f"  skipped area {tag}: {str(e)[:60]}"); skipped.append(tag); continue
+        for line in open(pf):
             line = line.strip().lstrip("\x1e")
             if not line:
                 continue
@@ -67,6 +71,7 @@ def main(slug):
                           "sources": ["overture_places"]})
     (cfg["dir"] / "cand_overture.json").write_text(json.dumps(cands, indent=1))
     (cfg["dir"] / "pm_overture_agents.json").write_text(json.dumps(agents, indent=1))
+    print("areas skipped (rerun):", skipped)
     print("overture residential-ish places:", len(cands), "realtor sites:", len(agents))
 
 

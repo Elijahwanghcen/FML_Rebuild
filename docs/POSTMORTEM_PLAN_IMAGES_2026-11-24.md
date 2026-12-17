@@ -55,7 +55,7 @@ Counts are buildings among the 60 short ones. A building can appear in more than
 - `data/texas_am/plan_image_overrides.json`: hand-checked map for sites that print the plan name only inside the
   image (Richmond Ridge).
 - New flags: `plan_images_missing:N/M` and `plan_images_check_by_eye:N`.
-- `PLAYBOOK_2 §4x`: contingency ladder (below).
+- `PLAYBOOK Part 2 §4x`: contingency ladder (below).
 
 ## Still to do
 

@@ -1,0 +1,521 @@
+{
+ "campus": "washington",
+ "date": "2026-12-16",
+ "rule": "Elijah 2026-12-16: look whether it is possible, then Elijah decides. No data from these sites is in our files.",
+ "unpriced_buildings_total": 166,
+ "unpriced_buildings_behind_these_sites": 42,
+ "sites": [
+  {
+   "host": "windermere-pm.com",
+   "kind": "terms",
+   "reason": "Terms: \"Webscraping, downloading or webcrawling of any property or other data for inclusion in another real estate search site\" is banned.",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "yes",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Blakeley Commons"
+   ],
+   "other_source": "Maple Leaf (mapleleafmanagement.appfolio.com) listed unit 332 earlier; no unit today",
+   "visited": "2026-12-16, rental page and terms",
+   "note": "Condo rents by a local brokerage. Its other Seattle rentals match none of our buildings. The rent was seen but is not in our data."
+  },
+  {
+   "host": "www.udistrict.apartments",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 8,
+   "buildings": [
+    "Cedar Apartments",
+    "Dry Creek Apartments",
+    "Echo Apartments",
+    "Alder Apartments",
+    "Badger Apartments",
+    "Forde Apartments",
+    "Goss Apartments",
+    "Blue Lake Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-16 07:23",
+   "note": "Present manager Fulcrum. Its old manager pages (Tripalink, Coho) still open but hold no current rent. One yes here covers the most buildings."
+  },
+  {
+   "host": "nordicrealestate.prospectportal.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 2,
+   "buildings": [
+    "Husky Court",
+    "Vista Apartments"
+   ],
+   "other_source": "Husky Court: nordicinv.appfolio.com opens, empty today",
+   "visited": "automated read refused 12-16 07:13",
+   "note": "Manager Nordic. Husky Place has its own portal address in this list; www.nordicinv.com covers all three."
+  },
+  {
+   "host": "bonavistamgmt.securecafe.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Roosevelt Station Apartments"
+   ],
+   "other_source": "Roosevelt Station Apartments: its own site opens but shows no rent",
+   "visited": "automated read refused 12-15 17:11",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "canterburyct.prospectportal.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Canterbury Court"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:39",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "huskyplace.prospectportal.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Husky Place"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 15:53",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "kulle.prospectportal.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Kulle Urban Living"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 15:53",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "meridianplaceapartments.prospectportal.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Meridian Place Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 15:53",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "soleil.prospectportal.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Soleil Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:38",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.42streetapartment.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "1113 NE 42nd St"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-16 07:13",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.circagreenlake.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Circa Green Lake Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:52",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.copperleafnorthgate.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Copperleaf Northgate"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 15:53",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.corner63apartments.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Corner 63"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:37",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.cosmopolitanapartments.net",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Cosmopolitan Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:17",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.greenlakeparkplace.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Greenlake Park Place Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 15:53",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.helixandellipse.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Helix-Ellipse Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:16",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.housingforhuskies.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Campus View Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 15:54",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.liveatnordheimcourt.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Nordheim Court"
+   ],
+   "other_source": "Nordheim Court: greystar.com page of the same building opens; it showed no floor plan and no rent on 2026-12-16",
+   "visited": "automated read refused 12-15 16:15",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.liveatprism.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Prism"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 15:53",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.luxeatmeridian.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Luxe at Meridian"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 15:53",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.malloyapts.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Malloy Apartment Homes"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:21",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.moderanorthgateseattle.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Modera Northgate"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:59",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.mytwinoakshome.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Twin Oaks Apartments"
+   ],
+   "other_source": "Twin Oaks Apartments: the feed of manager Gibraltar (gibraltar.appfolio.com) is pinned; no unit today",
+   "visited": "automated read refused 12-16 07:20",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.nwrenting.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 200 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "U-710 Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 17:04",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.parsonageuw.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Parsonage"
+   ],
+   "other_source": "The Parsonage: greystar.com page of the same building opens; it showed no floor plan and no rent on 2026-12-16",
+   "visited": "automated read refused 12-15 16:17",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.radfordcourtliving.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Radford Court"
+   ],
+   "other_source": "Radford Court: greystar.com page of the same building opens; it showed no floor plan and no rent on 2026-12-16",
+   "visited": "automated read refused 12-15 16:20",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.reoflats.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "REO Flats"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:52",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.sundodgerseattle.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Sundodger Apartments"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:16",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.theaccoladeudistrict.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Accolade"
+   ],
+   "other_source": "The Accolade: greystar.com page of the same building opens; it showed no floor plan and no rent on 2026-12-16",
+   "visited": "automated read refused 12-15 16:14",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.thecorydon.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Corydon"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:17",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.theryderseattle.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Ryder"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 15:53",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.theubuilding.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The U Building"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 17:00",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.travigneapartments.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "TraVigne on Eleventh Avenue"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 16:16",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.violettonmelrose.com",
+   "kind": "bot check",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Violett Apartments on Melrose"
+   ],
+   "other_source": null,
+   "visited": "automated read refused 12-15 17:04",
+   "note": "Nothing read, nothing in our files."
+  },
+  {
+   "host": "www.nordicinv.com",
+   "kind": "bot check",
+   "reason": "rental page landed on a bot check",
+   "opens_normally_in_browser": "its home page loaded before and after the check",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": 3,
+   "buildings": [
+    "Husky Court",
+    "Vista Apartments",
+    "Husky Place"
+   ],
+   "other_source": "nordicinv.appfolio.com opens, empty today",
+   "visited": "2026-12-16",
+   "note": "Same three buildings as the Nordic portals, so they are counted once in the total."
+  },
+  {
+   "host": "www.windermere.com",
+   "kind": "refusal",
+   "reason": "plain HTTP 403 with a bot check page",
+   "opens_normally_in_browser": "not checked: it refused our reader, so it was not opened again",
+   "rents_visibly_shown": "not known",
+   "unpriced_buildings_covered": null,
+   "buildings": [],
+   "other_source": null,
+   "visited": "2026-12-16, refused",
+   "note": "Brokerage; may show condo rents. Not known which of our buildings."
+  }
+ ]
+}

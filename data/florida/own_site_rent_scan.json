@@ -1,0 +1,297 @@
+[
+ {
+  "objectID": "midtown-apartments",
+  "name": "Midtown Apartments",
+  "website": "https://livemidtownapts.com/?utm_perq=gbp",
+  "pages": [
+   [
+    "https://livemidtownapts.com/?utm_perq=gbp",
+    0
+   ],
+   [
+    "https://livemidtownapts.com/availability",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "legacy-at-the-standard",
+  "name": "Legacy at The Standard",
+  "website": "https://www.legacyatthestandard.com/?utm_source=GoogleMyBusiness&utm_medium=organic&utm_campaign=GMB",
+  "pages": [
+   [
+    "https://www.legacyatthestandard.com/?utm_source=GoogleMyBusiness&utm_medium=organic&utm_campaign=GMB",
+    0
+   ],
+   [
+    "https://www.legacyatthestandard.com/floorplans/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [
+   "legacyatthestandard.prospectportal.com"
+  ],
+  "n_rents": 0,
+  "status": "feed, no rent in text",
+  "verdict": "manager_known_no_rent",
+  "decision": "rejected, no rent",
+  "decision_reason": "Prospect portal plans read \"Sold Out\"; no open plan rent in text."
+ },
+ {
+  "objectID": "the-palms-condominiums",
+  "name": "The Palms Condominiums",
+  "website": "http://www.gainesvillepalms.com/",
+  "pages": [
+   [
+    "http://www.gainesvillepalms.com/",
+    0
+   ],
+   [
+    "http://www.gainesvillepalms.com/floorplans.html",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "not_found"
+ },
+ {
+  "objectID": "country-village",
+  "name": "Country Village",
+  "website": "http://countryvillageofgainesville.com/",
+  "pages": [
+   [
+    "http://countryvillageofgainesville.com/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "madison-on-20th-apartments",
+  "name": "Madison on 20th Apartments",
+  "website": "http://madisonon20th.com/",
+  "pages": [
+   [
+    "http://madisonon20th.com/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "roberts-stadium-club",
+  "name": "Roberts Stadium Club",
+  "website": "https://stadiumclubuf.com/",
+  "pages": [
+   [
+    "https://stadiumclubuf.com/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "williamsburg-village-apartments",
+  "name": "Williamsburg Village Apartments",
+  "website": "https://www.wvgainesville.com/?switch_cls[id]=91631",
+  "pages": [
+   [
+    "https://www.wvgainesville.com/?switch_cls[id]=91631",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [
+   "2Fcommoncf.entrata.com",
+   "commoncf.entrata.com",
+   "medialibrarycfo.entrata.com"
+  ],
+  "n_rents": 0,
+  "status": "feed, no rent in text",
+  "verdict": "manager_known_no_rent",
+  "decision": "rejected, no rent",
+  "decision_reason": "Entrata site shows policy text only; floorplans page 404/bot check; no rent in text."
+ },
+ {
+  "objectID": "bellamay-grand-apartments",
+  "name": "Bellamay Grand Apartments",
+  "website": "http://www.bellamaygrand.com/",
+  "pages": [
+   [
+    "http://www.bellamaygrand.com/",
+    0
+   ],
+   [
+    "https://bellamaygrand.com/floorplans.html",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-seaboard-apartments",
+  "name": "The Seaboard Apartments",
+  "website": "https://theseaboard.apartments/",
+  "pages": [
+   [
+    "https://theseaboard.apartments/",
+    0
+   ],
+   [
+    "https://theseaboard.apartments/availability",
+    2
+   ]
+  ],
+  "rents": [
+   {
+    "rent": 1199,
+    "text": "s Filter by maximum rent Sort listings 1 floor plan Loading listings… $1,199 – $1,299 /mo Renovated 1 Bedroom Apartm",
+    "page": "https://theseaboard.apartments/availability"
+   },
+   {
+    "rent": 1299,
+    "text": "by maximum rent Sort listings 1 floor plan Loading listings… $1,199 – $1,299 /mo Renovated 1 Bedroom Apartment Near",
+    "page": "https://theseaboard.apartments/availability"
+   }
+  ],
+  "feeds": [
+   "aligncommunities.appfolio.com"
+  ],
+  "n_rents": 2,
+  "status": "rent on page",
+  "verdict": "manager_known_no_rent",
+  "decision": "rejected",
+  "decision_reason": "Availability page now says \"No floor plans found\" and the Align Communities AppFolio feed (100 ads) has no Gainesville row; the $1,199-$1,299 text is a loading-state placeholder; listing card address 814 SE 5th Ave vs roster 478 SE 9th St (QUESTIONS 3): hold stays."
+ },
+ {
+  "objectID": "serenola-pines-apartments",
+  "name": "Serenola Pines Apartments",
+  "website": "https://www.desimonerentals.com/properties-managed/serenola-pines-apartments",
+  "pages": [
+   [
+    "https://www.desimonerentals.com/properties-managed/serenola-pines-apartments",
+    0
+   ],
+   [
+    "https://www.desimonerentals.com/available-apartments",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [
+   "desimonerentals.appfolio.com",
+   "pierrock.appfolio.com"
+  ],
+  "n_rents": 0,
+  "status": "feed, no rent in text",
+  "verdict": "manager_known_no_rent",
+  "decision": "rejected, no rent",
+  "decision_reason": "DeSimone and Pierrock AppFolio feeds (8 and 17 ads) have no Serenola row; page has no rent."
+ },
+ {
+  "objectID": "robinsons-manor",
+  "name": "Robinsons Manor",
+  "website": "https://robinsonsmanor.com/",
+  "pages": [
+   [
+    "https://robinsonsmanor.com/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "southwood",
+  "name": "Southwood",
+  "website": "https://www.bantaproperties.com/Southwood",
+  "pages": [
+   [
+    "https://www.bantaproperties.com/Southwood",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "lenox-corner",
+  "name": "Lenox Corner",
+  "website": "https://lenoxcorner.com/",
+  "pages": [
+   [
+    "https://lenoxcorner.com/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "the-mayfair",
+  "name": "The Mayfair",
+  "website": "https://mayfairgainesville.com/",
+  "pages": [
+   [
+    "https://mayfairgainesville.com/",
+    0
+   ],
+   [
+    "https://mayfairgainesville.com/floorplans.html",
+    "empty"
+   ],
+   [
+    "https://mayfairgainesville.com/availability.html",
+    "empty"
+   ],
+   [
+    "https://mayfairgainesville.com/floorplans.html?floorplan=1",
+    "empty"
+   ]
+  ],
+  "rents": [],
+  "feeds": [
+   "doorway.knck.io",
+   "knockDoorway"
+  ],
+  "n_rents": 0,
+  "status": "feed, no rent in text",
+  "verdict": "manager_known_no_rent",
+  "decision": "rejected, no rent",
+  "decision_reason": "Knock doorway renders client-side; floorplans/availability pages empty in text and renderer stopped at 404/bot check; no rent seen."
+ }
+]

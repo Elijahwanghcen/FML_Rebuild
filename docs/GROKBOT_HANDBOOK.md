@@ -10,11 +10,12 @@ This is the operator runbook. It does not replace the playbooks.
 
 | Doc | Use it for |
 |---|---|
-| [docs/PLAYBOOK_2_ENRICHMENT.md](PLAYBOOK_2_ENRICHMENT.md) | Official websites, platform fingerprints, listings adapters, Cloudflare ladder, plan images |
+| [docs/PLAYBOOK.md](PLAYBOOK.md) Part 2 | Official websites, platform fingerprints, listings adapters, Cloudflare ladder, plan images |
 | [tools/scrape_archive/README.md](../tools/scrape_archive/README.md) | Snapshot, change log, master list, Drive upload plan |
 | [docs/NEW_CAMPUS_RUNBOOK.md](NEW_CAMPUS_RUNBOOK.md) | A new university from nothing to fully on Rate My Rent |
 | [tools/rmr-discrepancy-updater/README.md](../tools/rmr-discrepancy-updater/README.md) | UT (Find My Lease listing catalog): dry-run and guarded apply (v4, `discrepancy_updater.py`), copied from FML_Data 2026-11-30 |
 | `tools/rmr-building-publisher/publish_buildings.py` | Every other campus (A&M, Michigan, new ones): floor plans and empty-gallery photos on building profiles, same dry-run / approve / apply policy |
+| `tools/plan_labels/` | Every floor plan name the scrapes have seen, and the ones a refresh sees for the first time (section 2.5) |
 | `reference/legacy_ut_scraper/` | FML_Data's scraper: extractors, `run.py`, `properties_config.json`, fingerprints (widget keys redacted), CLAUDE_WEEKLY, scripts, tests |
 
 Live listing updates go only through the Rate My Rent MCP. Algolia is no longer pushed.
@@ -125,6 +126,25 @@ After a parser or URL fix, re-run only those sources with `--only` / `--patch`. 
 
 Follow [section 5](#5-save-the-scrape-archive-and-drive) and [section 6](#6-rate-my-rent-mcp-only). Nothing goes live until he approves a named building.
 
+### 2.5 Plan names (label QC)
+
+The site shows plan names cleaned for students ("25th W: 2 Bed - 2 Bath C Premium w/Loft Private Bedroom
+[Per Installment/Person]" reads "2 bed / 2 bath C, loft, private bedroom"; the feed's name stays in the page's
+`data-raw-name`). Rate My Rent does that at render time (`shared/plan-names.ts`), so **never rename a plan to clean it**:
+the stored name is what the updaters match and what per-person and shared-room pricing read. Nothing here is a
+live write.
+
+After each refresh, list the names this campus has never had and check how they read:
+
+```bash
+python3 -m tools.plan_labels new <campus> --json data/plan_labels/new_<campus>.json   # paste its output into the run report
+cd ../rate-my-rent && node scripts/plan-names-report.mjs ../FML_rebuild/data/plan_labels/new_<campus>.json
+```
+
+The report's checks must pass (exit 0). Put any name that reads badly in the run report for Elijah; the fix is a
+rule in rate-my-rent `shared/plan-names.ts` plus a test, never a data edit. Then accept the new names:
+`python3 -m tools.plan_labels export` (rewrites `data/plan_labels/labels.json` for every campus) and commit it.
+
 ---
 
 ## 3. Add a building to an existing campus
@@ -160,6 +180,7 @@ A scrape or a building add is not done until the items that apply are true:
 - [ ] The run finished, or a partial run is clearly labeled (never ingested with `--full`).
 - [ ] `refresh_YYYY-MM-DD.md` was read; failures and big swings are in the report, with the rescue used or still needed.
 - [ ] The scrape was ingested into the archive; untouched properties were carried forward; Drive was updated.
+- [ ] New plan names were listed (`tools.plan_labels new`), read through the rate-my-rent report, and `labels.json` re-exported.
 - [ ] Review markdown was sent; **nothing was written to live Rate My Rent** unless he already approved a named building.
 - [ ] New or changed listing-config / extractor code was merged to `main`.
 
@@ -272,7 +293,7 @@ RMR_APPLY_CONFIRM=I_REVIEWED_THE_PLAN python3 publish_buildings.py apply texas_a
 
 Same guards as the UT updater (8 / 40% flip hold, 45% price hold, $300 floor, failed or price-less scrapes left as is,
 re-read before write, one building per call, no retries). Photos from `data/<campus>/out/photos.json` only fill an
-empty gallery or cover, and each one must be looked at before approval (PLAYBOOK_2 §5d). First A&M dry run
+empty gallery or cover, and each one must be looked at before approval (PLAYBOOK Part 2 §5d). First A&M dry run
 (2026-11-30, from the 11-25 units): 110 mapped, 78 buildings with changes (4 of them empty galleries), 25 held for a person (duplicate plans on
 the site, renamed plans, unit-level AppFolio rows, failed scrapes).
 
@@ -330,6 +351,7 @@ python3 -u places_enrich.py ut_austin --buildings ../tools/rmr-discrepancy-updat
 | Many buildings show "0 changes" week after week | Frozen rescues (`headed_rescue`) replay the same rows. The refresh report lists those older than 14 days; try the live adapter again (A&M 12-13: 11 Entrata portals and a RentCafe site worked headless again) before re-capturing in Chrome. |
 | A building on the site has plans but never changes | It has no `listing_config.json` entry (A&M 12-13: Grove at Southwood, Northgate Proper). Compare the site's buildings with plans against the config and add one. |
 | A site works in Chrome but the extractor gets 0 rows | Usually a redesign (12-11: Yugo -> `yugo_rsc`, reads the embedded JSON over plain HTTP). Fix the adapter; use Chrome only to look. |
+| A plan name reads badly on the site ("2 River, terrace, ct #103") | Display only. Add a rule and a test case to rate-my-rent `shared/plan-names.ts`, run `scripts/plan-names-report.mjs` over all of `data/plan_labels/labels.json` (must exit 0). Never rename the stored plan. |
 | Last fallback for any failure | After `--retry-failed` and the cheap fixes: capture in Claude in Chrome, run it through the extractor's own parser (`chrome_rescue_patch.py ... --raw-backend <backend>` uses dom_extract.js `normalize`), patch one day. The config stays on the live adapter. |
 | `publish_buildings.py` holds a building for flips | Usually duplicate plans already on the site (the same plans pushed twice), renamed plans, or unit-level rows. Read the notes in review.md; fix the site by hand or approve with care. |
 | A held building still has flips after the 12-03 matcher | The matcher already folds rate tiers ("A1 (Private)", "(Signature)"), drops exact duplicate plans, pairs the one renamed plan per bed count, and skips flips for vacancy lists. What is left is a real rename: add `"scraped label": "live plan id"` to `data/<campus>/publish/plan_matches.json` (Woodlands "r2flat", Campus Village "1x1 Lg") and plan again. |
@@ -338,12 +360,12 @@ python3 -u places_enrich.py ut_austin --buildings ../tools/rmr-discrepancy-updat
 | Live images or prices would go blank, or a >45% jump / sub-$300 rent appears | Never blank a price or an image. The updater holds those rents. Re-read the building before any write. |
 | Apply would write two buildings, or retry a failed write | One building at a time. Approval file + `RMR_APPLY_CONFIRM=I_REVIEWED_THE_PLAN`. No retries. Held buildings need `override_held: true`. |
 | `refresh_listings.py --only` stops with `KeyError: 'source_id'` or `'property_name'` | A hand-written pin is missing fields. Add `objectID`, `property_name`, `address`, `building_type`, `extractor_type` and `source_id` (`"src_" + sha1(json.dumps([backend, url, params], sort_keys=True))[:8]`, as `enrich_listings.py`). `listing_config.json` `properties` is a list (NEW_CAMPUS_RUNBOOK Stage 2 step 4). |
-| Reddit page loads as `chrome-error://chromewebdata/` with "HTTP ERROR 429" | Rate-limited. `reddit_fetch.js` detects it and backs off; if it exits 5, wait (four hours after the parallel-run block, 2026-12-14) and run the serial queue only, never two fetches at once (PLAYBOOK_1 Source 5). |
+| Reddit page loads as `chrome-error://chromewebdata/` with "HTTP ERROR 429" | Rate-limited. `reddit_fetch.js` detects it and backs off; it waits for Reddit's own reset time (10-minute windows, 100 points per account) and resumes; every tab shares one gate (PLAYBOOK Part 1 Source 5). |
 | A page renders only "Loading..." (RealPage OLL, Razz, other slow apps) | Not necessarily blocked: `render.js` waits 3.5 s. Wait for the content in the shared scrape Chrome (`dom_realpage_oll.js` waits up to 90 s; `waitUntil: networkidle` for Razz). That Chrome passes DataDome interstitials on its own; never solve a CAPTCHA. |
 | A plan image is a room photo | The saved-page image step grabbed a photo next to a price card. Set `params.no_page_images` on that pin and look at every image again (Tempe Palms, 2026-12-14). |
 | A dropped building is still scraped and still in the day's units | Its pin is still in `listing_config.json`. Remove the pin and its rows; see NEW_CAMPUS_RUNBOOK "Changing the roster after the build". |
 | A building should stay in the data but not go on the site | `"publish_hold": "<why>"` on its `resolutions.json` row, then `apply_resolutions.py <c> roster_enrich.json` + `build_json.py <c> roster_enrich.json`. The publisher skips it. |
-| Refresh report "Range fallback: stated rent read from the live page" | An unlocked pin had no priced row, so the stated range / "from" price on its own pages was added (`advertised_range` / `advertised_from`). Fine for a week; a real adapter is better. Locked pins never get this unless `params.range_fallback: true` (PLAYBOOK_2 §4r). |
+| Refresh report "Range fallback: stated rent read from the live page" | An unlocked pin had no priced row, so the stated range / "from" price on its own pages was added (`advertised_range` / `advertised_from`). Fine for a week; a real adapter is better. Locked pins never get this unless `params.range_fallback: true` (PLAYBOOK Part 2 §4r). |
 | Refresh report "No public pricing: evidence", "Recheck", "Unverified" | Each `no_public_pricing` pin with its quote and age; older than 30 days = recheck; no quote or a portal link = unverified. `python3 aggregator/no_pricing_evidence.py <campus> --live` shows why; `--write` stores evidence only on valid pins. Never relabel a pin inside a refresh. |
 | Refresh report "The live page states a rent" | A `no_public_pricing` pin's own page prints a rent. The label is wrong: rebuild that pin (range or a real adapter) in the build phase. |
 | Refresh report "Layout QC" | The saved page shows plan images or named plans but the rows have no plan names (or there are no rows). Report only: give the pin named rows, `plan_gallery` or `params.unpriced_label`. |

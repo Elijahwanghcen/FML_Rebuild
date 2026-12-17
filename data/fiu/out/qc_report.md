@@ -1,0 +1,540 @@
+# Florida International University - QC report (2026-12-16)
+
+- buildings: **333**  by type: {'student_housing': 7, 'apartment': 161, 'condo': 165}
+- by area: {'University City Sweetwater': 43, 'Fontainebleau': 82, 'Tamiami': 31, 'Westchester': 7, 'Flagami Blue Lagoon': 18, 'Kendall 107th Avenue': 7, 'Olympia Heights Bird Road': 11, 'Doral 107th Avenue': 8, 'Kendale Lakes West Kendall': 13, 'Dolphin West Sweetwater': 11, None: 1, 'South Doral': 11, 'Ludlam Road Coral Terrace': 7, 'Kendall Lakes': 8, 'Doral North': 5, 'campus_core': 1, 'Cherry Grove Kendall': 1, 'Doral CityPlace Cordoba': 1, 'Kendall East 87th Avenue': 17, 'Miami Springs': 5, 'Coral Gables North': 26, 'Hialeah West': 13, 'Coral Gables South University of Miami': 1, 'Westchester South Kendall': 3, 'Hialeah Gardens': 2}
+- coord methods: {'nad_address+footprint_centroid': 101, 'places_pin+footprint_centroid': 38, 'pin_unverified': 28, 'nad_address_point': 1, 'county_condo_parcel': 165}
+- with amenities: 132  (median 0)
+- price status: {'not_publicly_listed': 211, 'listed': 88, 'not_scraped': 34}  unit rows: 1854
+- with aliases: 192
+- held back from publishing (publish_hold): 48
+
+## Coordinates needing a manual right-click check
+
+- 4th Street Commons (10899 SW 4th St, Miami, FL 33174) - nad_address+footprint_centroid
+- Fontainebleau Milton Apartments (9501 Fontainebleau Blvd, Miami, FL 33172) - nad_address+footprint_centroid
+- Advenir at University Park (10491 SW 15th Ln, Miami, FL 33174) - nad_address+footprint_centroid
+- Vista Del Lago IV (12249 SW 14th Ln, Miami, FL 33184) - nad_address+footprint_centroid
+- Green Briar West Apartments (9615 SW 24th St, Miami, FL 33165) - nad_address+footprint_centroid
+- International Club Apartments (1850 SW 122nd Ave, Miami, FL 33175) - nad_address+footprint_centroid
+- Lago Club (12245 SW 18th St, Miami, FL 33175) - nad_address+footprint_centroid
+- Legacy Palm Isle (11365 NW 7th St, Miami, FL 33172) - nad_address+footprint_centroid
+- Upland Park (1455 NW 121st Ave, Miami, FL 33182) - pin_unverified
+- Palmera Apartments (8400 NW 102nd Ave, Doral, FL 33178, USA) - nad_address+footprint_centroid
+- The Birchwoods (8920 NW 8th St, Miami, FL 33172) - nad_address+footprint_centroid
+- Doral View (913 NW 97th Ave, Miami, FL 33172) - nad_address+footprint_centroid
+- Windsor at Doral (4401 NW 87th Ave, Doral, FL 33178, USA) - nad_address+footprint_centroid
+- Palma Downtown Doral (5250 NW 84th Ave, Doral, FL 33166, USA) - nad_address+footprint_centroid
+- Cordoba (8150 NW 53rd St, Doral, FL 33166, USA) - nad_address+footprint_centroid
+- The Palmer Dadeland Apartments (8215 SW 72nd Ave, Miami, FL 33143, USA) - nad_address+footprint_centroid
+- Palmetto Place (9601 SW 142nd Ave, Miami, FL 33186, USA) - nad_address+footprint_centroid
+- Gables Grand Plaza Apartments (353 Aragon Ave, Coral Gables, FL 33134, USA) - pin_unverified
+- Sofia Coral Gables Apartments (2000 Salzedo St, Coral Gables, FL 33134, USA) - pin_unverified
+- The Residences at Merrick Park Luxury Apartments (4251 Salzedo St, Coral Gables, FL 33146, USA) - pin_unverified
+- Berkshire Coral Gables Apartments (3880 Bird Rd, Miami, FL 33146, USA) - pin_unverified
+- The Mile at Coral Gables (3622 Coral Wy, Miami, FL 33145, USA) - pin_unverified
+- MB Station (3170 Coral Wy, Miami, FL 33145, USA) - pin_unverified
+- Alture Westland (1950 W 49th St, Hialeah, FL 33012, USA) - nad_address+footprint_centroid
+- 11491 NW 2nd St (11491 NW 2nd St, Miami, FL 33172) - nad_address+footprint_centroid
+- Westbrooke Gardens (9755 SW 24th St, Miami, FL 33165) - nad_address+footprint_centroid
+- Midway Point Apartments (8300 NW 7th St, Miami, FL 33126) - nad_address+footprint_centroid
+- Club Prado (950 SW 57th Ave, West Miami, FL 33144, USA) - nad_address+footprint_centroid
+- The Cloisters Miami (5830 SW 57th Ave, Miami) - nad_address+footprint_centroid
+- 800 Capri (800 Capri St, Coral Gables, FL 33134, USA) - pin_unverified
+- Avalon South Miami (7350 SW 58th Court) - nad_address+footprint_centroid
+- Villa Majorca (343 Majorca Ave, Coral Gables, FL 33134, USA) - pin_unverified
+- Alexan Roxy (330 Catalonia Ave, Coral Gables, FL 33134, USA) - pin_unverified
+- The Henry (4131 Laguna St, Coral Gables, FL 33146, USA) - pin_unverified
+- The Plaza Coral Gables (2811 Ponce de Leon Blvd, Coral Gables, FL 33134, USA) - pin_unverified
+- The Reserve at The Plaza (122 Sevilla Ave, Coral Gables, FL 33134, USA) - pin_unverified
+- 1700 Building (1700 Douglas Rd, Miami, FL 33134, USA) - pin_unverified
+- Gables 37 Grand (987 SW 37th Ave, Miami, FL 33135, USA) - pin_unverified
+- Blume Coral Gables (1501 SW 37th Ave, Miami, FL 33145, USA) - pin_unverified
+- The Point at Coral Gables (2263 SW 37th Ave, Miami, FL 33145, USA) - pin_unverified
+- Modera Douglas Station (3760 Bird Rd, Miami, FL 33146, USA) - pin_unverified
+- Cascade Link at Douglas (3050 SW 37th Ave, Miami, FL 33133, USA) - pin_unverified
+- Platform 3750 (3750 S Dixie Hwy, Miami, FL 33133, USA) - pin_unverified
+- Legacy Las Palmas (3505 W 10th Ave, Hialeah, FL 33012, USA) - nad_address+footprint_centroid
+- Zoi House Grove (2900 SW 28th Ln, Miami, FL 33133, USA) - pin_unverified
+- Grove Central Residences (2800 SW 27th Terrace, Miami, FL 33133, USA) - pin_unverified
+- Legacy Villa Vicenza (9392 NW 120th St, Hialeah Gardens, FL 33018, USA) - nad_address+footprint_centroid
+- Art 88 (8801 Fontainebleau Blvd, Miami, FL 33172) - nad_address+footprint_centroid
+- 701 Valencia Luxury Rental Apartments (701 Valencia Ave, Coral Gables, FL 33134, USA) - pin_unverified
+- Regency Parc (2601 Salzedo St, Coral Gables, FL 33134, USA) - pin_unverified
+- Gables Galiano (1091 Galiano St, Coral Gables, FL 33134, USA) - pin_unverified
+- Avalon Kendall (9595 SW 158th Ave) - pin_unverified
+- Lago Paradiso at the Hammocks (15000 SW 104th St) - nad_address+footprint_centroid
+- Casa Azzura (3164 Plaza St, Miami, FL 33133, USA) - pin_unverified
+- Residences at Grove Station (2560 SW 27th Ave, Miami, FL 33133, USA) - pin_unverified
+- The Dori Apartments (4760 NW 85th Ave, Doral, FL 33166, USA) - nad_address+footprint_centroid
+
+## Listings likely undercounted (feed platform with no adapter rows, or page shows more prices than rows)
+
+listing source per building: {'none': 240, 'sightmap': 28, 'range_fallback': 25, 'text_plan_list': 16, 'rentcafe_inline': 6, 'repli360_feed': 3, 'landmark': 2, 'duda_appfolio_feed': 2, 'inventory_models': 2, 'jonah_detail_json': 2, 'jsonld_floorplans': 1, 'leaseleads_embed': 1, 'entrata_pp': 1, 'appfolio_smart': 1, 'rentcafe_fp_detail': 1, 'villas_wp': 1, 'fp_units_modal_v2': 1}
+
+- The One at University City - 10 rows via landmark - page_shows_31_distinct_prices_vs_10_rows - tried: landmark=10
+- Terrazul - 9 rows via text_plan_list - plan_images_missing:8/9 - tried: jsonld_floorplans=14, villas_wp=0, entrata_pp=0, text_plan_list=9
+- Identity Miami - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Fontainebleau Milton Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Advenir at University Park - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Vista Del Lago IV - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Green Briar West Apartments - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: entrata_pp=0, text_plan_list=3
+- Giovanna Apartments - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- The Flagler - 3 rows via duda_appfolio_feed - plan_images_missing:3/3 - tried: duda_appfolio_feed=3
+- Four Quarters - 3 rows via range_fallback - plan_images_missing:1/3 - tried: jsonld_floorplans=2, entrata_pp=0, text_plan_list=0, range_fallback=1
+- International Club Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Lago Club - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 7 West - 2 rows via text_plan_list - plan_images_check_by_eye:1 - tried: rentcafe_ysi=0, g5_sniff=18, text_plan_list=2
+- Paraiso at Fountain Square - 25 rows via sightmap - plan_images_missing:1/25 - tried: sightmap=25, jonah_detail_json=12
+- Westwood Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Springtree Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Vista Lago at the Hammocks - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Sweetwater House - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_3_plan_images_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Coral Haven Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- Legacy Palm Isle - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; page_shows_6_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Atala Apartments - 103 rows via sightmap - plan_images_missing:4/103 - tried: sightmap=103, jonah_detail_json=29, jsonld_floorplans=29
+- Upland Park - 237 rows via sightmap - plan_images_missing:1/237 - tried: sightmap=237
+- 275 Fontaine Parc - 31 rows via range_fallback - plan_images_missing:2/31 - tried: jsonld_floorplans=29, jsonld_offers=0, gogetter_wc_floorplans=0, rentcafe_ysi=0, text_plan_list=0, range_fallback=2
+- The Point at Lakeside - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Iberia Plaza Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Trail Lofts - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- AMLI 8800 - 46 rows via range_fallback - plan_images_missing:1/46 - tried: jsonld_floorplans=42, entrata_pp=0, realpage_sniff=0, text_plan_list=3, range_fallback=4
+- Ludlam Plaza Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Céntrico by Windsor - 16 rows via range_fallback - plan_images_missing:2/16; plan_images_check_by_eye:1 - tried: jsonld_floorplans=13, rentcafe_ysi=0, text_plan_list=0, range_fallback=3
+- Gran Vista at Doral - 4 rows via rentcafe_inline - layout_qc:page_shows_4_plan_images_rows_have_no_plan_names - tried: rentcafe_cards=0, rentcafe_inline=4, jsonld_floorplans=4
+- Waterford Point - 1 rows via range_fallback - page_shows_10_distinct_prices_vs_1_rows; plan_images_missing:1/1; layout_qc:page_shows_8_plan_images_rows_have_no_plan_names - tried: jsonld_offers=0, text_plan_list=0, range_fallback=1
+- Bell Kendall West - 15 rows via sightmap - plan_images_missing:1/15 - tried: sightmap=15, jsonld_floorplans=5
+- Palmera Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:knock,g5; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_3_plan_images_rows_0 - tried: g5_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- Cortland at the Hammocks - 24 rows via text_plan_list - plan_images_missing:10/24 - tried: rentcafe_ysi=0, text_plan_list=24
+- 10874 SW 2nd St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Summer Grove Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Town Park Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Coral Park Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Birchwoods - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Casa Luna Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Doral View - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- Royal Palms - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Mirador at Doral by Windsor Apartments - 8 rows via range_fallback - page_shows_21_distinct_prices_vs_8_rows; plan_images_missing:2/8 - tried: jsonld_floorplans=6, rentcafe_ysi=0, text_plan_list=0, range_fallback=2
+- Sanctuary Doral - 0 rows via None - feed_platform_but_no_adapter_rows:sightmap; page_shows_14_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_offers=0, sightmap=0, text_plan_list=0, no_public_pricing_check=0
+- Beverly Hills Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Sunset Gardens - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Camden Doral Villas Apartment Townhomes - 9 rows via text_plan_list - plan_images_missing:9/9; layout_qc:page_shows_10_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=0, villas_wp=0, realpage_sniff=0, text_plan_list=9
+- Camden Doral Apartments - 10 rows via text_plan_list - plan_images_missing:10/10; layout_qc:page_shows_11_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=0, villas_wp=0, realpage_sniff=0, text_plan_list=10
+- The Flats at CityPlace - 28 rows via range_fallback - plan_images_missing:2/28 - tried: jsonld_floorplans=25, jsonld_offers=0, gogetter_wc_floorplans=0, rentcafe_ysi=0, text_plan_list=0, range_fallback=3
+- Windsor at Doral - 27 rows via range_fallback - plan_images_missing:3/27 - tried: jsonld_floorplans=24, rentcafe_ysi=0, text_plan_list=5, range_fallback=3
+- Legacy at the Palms - 1 rows via range_fallback - plan_images_missing:1/1 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- Palma Downtown Doral - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Legacy Nob Hill - 1 rows via range_fallback - page_shows_8_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- Cherry Grove Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- AMLI Joya - 28 rows via range_fallback - plan_images_missing:1/28 - tried: jsonld_floorplans=26, entrata_pp=0, realpage_sniff=0, text_plan_list=3, range_fallback=2
+- AMLI Dadeland - 35 rows via range_fallback - plan_images_missing:1/35 - tried: jsonld_floorplans=32, entrata_pp=0, realpage_sniff=0, text_plan_list=3, range_fallback=3
+- Sunset Way Apartments - 12 rows via range_fallback - plan_images_missing:2/12 - tried: jsonld_floorplans=9, jsonld_offers=0, gogetter_wc_floorplans=0, rentcafe_ysi=0, text_plan_list=0, range_fallback=3
+- The Palmer Dadeland Apartments - 87 rows via sightmap - plan_images_missing:1/87 - tried: sightmap=87
+- Pearl Dadeland - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Colony At Dadeland Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Green House at Dadeland Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Motion at Dadeland - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Palmetto Place - 2 rows via range_fallback - plan_images_check_by_eye:2 - tried: webflow_cms_floorplans=0, gogetter_wc_floorplans=0, realpage_sniff=0, text_plan_list=0, webflow_cms_floorplans=0, webflow_cms_floorplans=0, webflow_cms_floorplans=0, webflow_cms_floorplans=0, range_fallback=2
+- Fairway Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Sofia Coral Gables Apartments - 34 rows via sightmap - plan_images_missing:11/34 - tried: sightmap=34, jonah_detail_json=31, jsonld_floorplans=31
+- Saratoga Springs Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Metro Grande III Apartment Homes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Berkshire Coral Gables Apartments - 32 rows via sightmap - plan_images_missing:1/32 - tried: sightmap=32, jonah_detail_json=12
+- The Mile at Coral Gables - 21 rows via jonah_detail_json - plan_images_missing:21/21 - tried: jonah_detail_json=21, jsonld_floorplans=20
+- Alture Westland - 18 rows via range_fallback - plan_images_check_by_eye:1 - tried: jsonld_floorplans=7, g5_sniff=17, text_plan_list=0, range_fallback=1
+- Legacy at Hialeah - 1 rows via range_fallback - page_shows_10_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- Todel Apartment Rentals - 1 rows via range_fallback - plan_images_missing:1/1 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- Westland 49 Apartments - 9 rows via text_plan_list - plan_images_missing:9/9 - tried: jsonld_floorplans=6, entrata_pp=0, text_plan_list=9
+- Les Monttellier Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Legacy Amanda Palms - 1 rows via range_fallback - plan_images_missing:1/1 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- Aciano Hialeah - 4 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:4/4 - tried: appfolio_smart=0, rambler_lvbode=0, text_plan_list=4, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, no_public_pricing_check=0
+- 10725 SW 3rd St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 11491 NW 2nd St - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Concord Garden Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Westbrooke Gardens - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Midway Point Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Leksa at CityPlace - 31 rows via sightmap - plan_images_missing:2/31 - tried: sightmap=31, jonah_detail_json=22
+- Windsor Ludlam Trail Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- LaVida Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Sherwood West Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Legacy Harbour Key - 1 rows via range_fallback - plan_images_missing:1/1 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- Athena and TP Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Wellington Manor Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Club Prado - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Legacy at Dadeland - 1 rows via range_fallback - page_shows_13_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- The Atlantic Doral - 4 rows via rentcafe_inline - layout_qc:page_shows_16_plan_images_rows_have_no_plan_names - tried: rentcafe_cards=0, rentcafe_inline=4, jsonld_floorplans=4
+- Altis Grand Kendall Apartments - 3 rows via range_fallback - plan_images_missing:3/3 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=3
+- SOMI Townhomes - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Waterford Landing - 1 rows via range_fallback - page_shows_13_distinct_prices_vs_1_rows; plan_images_missing:1/1; layout_qc:page_shows_8_plan_images_rows_have_no_plan_names - tried: jsonld_offers=0, text_plan_list=0, range_fallback=1
+- The Cloisters Miami - 12 rows via landmark - page_shows_38_distinct_prices_vs_12_rows - tried: landmark=12
+- Kendall House Apartments - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Century Town Center Apartments - 44 rows via sightmap - plan_images_missing:1/44 - tried: sightmap=44, repli360_feed=16
+- Grand at Doral - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Villa Majorca - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Plaza Coral Gables - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Reserve at The Plaza - 26 rows via sightmap - plan_images_missing:1/26 - tried: sightmap=26, jonah_detail_json=23, jsonld_floorplans=22
+- 1700 Building - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Gables 37 Grand - 8 rows via text_plan_list - plan_images_missing:8/8; layout_qc:page_shows_3_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=6, entrata_pp=0, entrata_pp=0, text_plan_list=8
+- Blume Coral Gables - 0 rows via None - feed_platform_but_no_adapter_rows:knock,entrata; page_shows_5_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: knock_doorway=0, entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- Pura Vida Hialeah - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Paradise Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Point at Coral Gables - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Plaza Gardenia Apartments - 4 rows via text_plan_list - plan_images_missing:1/4; plan_images_check_by_eye:1 - tried: text_plan_list=4, no_public_pricing_check=0
+- Modera Douglas Station - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Cascades at the Hammocks - 4 rows via rentcafe_inline - plan_images_missing:1/4 - tried: rentcafe_cards=0, rentcafe_inline=4, jsonld_floorplans=4
+- Cascade Link at Douglas - 32 rows via sightmap - plan_images_missing:5/32 - tried: sightmap=32, jonah_detail_json=4
+- Legacy Las Palmas - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Legacy Coral Palms - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Legacy Meadowgreen - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Legacy Villa Vicenza - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Blue Riviera Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Art 88 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Dadeland Cove Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:realpage; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: buildium_search=0, realpage_sniff=0, text_plan_list=0, buildium_search=0, no_public_pricing_check=0
+- Imperial At Kendall - 3 rows via text_plan_list - plan_images_missing:3/3 - tried: text_plan_list=3
+- Gardens of Pinecrest Apartments - 5 rows via range_fallback - plan_images_missing:5/5 - tried: rentcafe_ysi=0, text_plan_list=3, rentcafe_fp_detail=0, range_fallback=2
+- Pine Park Villas - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_2_plan_images_rows_0 - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- 701 Valencia Luxury Rental Apartments - 1 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices - tried: text_plan_list=1, no_public_pricing_check=0
+- Altis at Kendall Square - 0 rows via None - feed_platform_but_no_adapter_rows:sightmap,rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, no_public_pricing_check=0
+- Regency Parc - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Gables Galiano - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Casa Azzura - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Apartamentos Asturias Court - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Apartamentos Las Palmas - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Legacy at Pinecrest - 1 rows via range_fallback - page_shows_7_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- Jade Gardens Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Red Road Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Ecco Lofts - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Villas at University Square - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Trail Heights Gardens Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Las Palmas Condominium (1305 SW 104th Ct) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Twin Chalets at International Gardens - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Sweetwater Groves (100 SW 110th Ave) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- International Gardens Section 5 Part 3 (1305 SW 117th Ct A) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- International Gardens Section 5 Part 4 (1135 SW 117th Ct B-I) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Las Palmas Condominium (10377 SW 8th Ter) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Cossios Subdivision No 1 (2405 SW 112th Ave I) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- International Princess Condominium (11765 SW 18th St) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- West Flagler Heritage Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- International Princess Condominium (11789 SW 18th St) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- West Flagler Heritage Number One - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Los Patios of Snapper Creek - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- International Princess Condominium (11841 SW 18th St) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Christy's Place Villas - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- International Princess Condominium (1405 SW 122nd Ave) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Les Chateaux at International Gardens - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- International Princess Condominium (1615 SW 122nd Ave) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- International Princess Condominium (12015 SW 18th St) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Twin Woods (8 NW 109th Pl North) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Coral Towers Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Century Park West Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- West Flagler Estates (10871 NW 1st Ln East) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Twin Homes Gardens (1008 SW 121st Ct A) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Villas del Alhambra Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Paseos Castellanos Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Laguna Club West Condominium (315 NW 109th Ave) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Peninsula at International Gardens - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- New Paseos Castellanos Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Twin Homes International Gardens Section 3 (12223 SW 10th Ter) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- International Villas Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Patio Grande II-B Townhomes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- West Lake Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Park Lake Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Lake Village at International Lake - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fontainebleau Park West Section Ii (430 W Park Dr) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Villa Venezia Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Patio Grande Townhomes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Laguna Club Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Soleil Lake Condominium (500 NW 114th Ave) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Indian Summer Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Indian Summer Village II - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Park Townhomes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- West Gardens Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- La Arboleda II Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- West Garden Subdivision 1St Addition (9850 SW 2nd St A) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Spring Lakes Village II - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Villas Grande (11 SW 97th Pl A) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Grand Canal Homes (404 SW 96th Ct) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- La Fuente Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Spring Lakes Village I - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Grand Canal Homes (9533 SW 4th St) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Villas of West Bird Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Chateaubleau Villas Condominium (3820 SW 107th Ave) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Homes of Versailles Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Indian Lake Village II - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- West Fontaine Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- East Wind Lake Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Las Brisas Village Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Golfview Club at Fontainebleau 4 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fontainebleau Park Subdivision Section 9 (9686 Fontainebleau Blvd) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Golfview Club at Fontainebleau 1 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Southwinds West - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Golfview Club at Fontainebleau 2 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Southwinds Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Marina Real Condo No. 3 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Fountains at Fontainebleau No. 4 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Courts of Birdwood - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University Trail Condominium (800 SW 129th Pl) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Fountains at Fontainebleau No. 2 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Fountains at Fontainebleau No. 1 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Keystone Courts Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Marina Real Condo No. 1 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Bleau Fontaine Condominium One - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Puerto Bello Condo No. 1 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Parkside at Fontainebleau II - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Villa Real Condo No. 4 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Parkview Condominium No. 2 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Bleau Fontaine Condominium Two - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Westchester Luxury - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Villa Real Condo No. 7 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Parkside at Fontainebleau I - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Playa Lago Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Bleau Fontaine Condominium Three - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Century Park Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Oakview Condominium (9143 Fontainebleau Blvd) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Oakview Condominium (9155 Fontainebleau Blvd) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Greens - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Oakview Condo No. 5 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Oakview Condo No. 4 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Royale Green Condominium (12811 SW 43rd Dr) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Royale Green Condominium (12800 SW 43rd Dr) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fernwoods Condo 1 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Pine Lake Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Royale Green Condominium (12840 SW 43rd Dr) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Royale Green Condominium (12830 SW 43rd Dr) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Royale Green Condominium (12810 SW 43rd Dr) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Royale Green Condominium (12850 SW 43rd Dr) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Royale Green Condominium (12820 SW 43rd Dr) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fernwoods Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Royale Green Condominium (12860 SW 43rd Dr) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Pineside Condominium No. 1 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Marbella Apartments Condo - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fernwoods Condo 2 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Pinebark - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Riviera at Coral Lakes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fernwoods Condo 3 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Westchester Point Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Pinebark Subdivision (840 NW 87th Ave) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Pinebark Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Sandalwood Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Gables I Townhomes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Gables III Townhomes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Florida 2000 Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fox Chase Condominium 3 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Gables II Townhomes - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fox Chase Condominium 1 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fox Chase Condominium 2 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Visions at Fountainbleau Park I - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Sunset Villas At Midway (8430 NW 8th St) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Summit Chase Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Visions at Fountainbleau Park II - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fountain Blue Townhouses - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Flamingo Court Condominium (8320 NW 8th St) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Mira Villas Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Secret Gardens Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Chateaubleau Villas at Midway South - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Chateaubleau Villas at Midway - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Midway Gardens Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Azul at Fontainebleau Condominium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+
+## No amenity data (site missing / blocked / condo without a page)
+
+- Vista Del Lago IV - no_website - None
+- Giovanna Apartments - ok - https://www.thebefelergroup.com/portfolio/giovanna-apartments
+- The Flagler - ok - https://www.burke4rent.com/260-nw-71st-avenue-availability
+- Vista Lago at the Hammocks - ok - https://www.rentvistalago.com/
+- 10874 SW 2nd St - no_website - None
+- Summer Grove Apartments - no_website - None
+- Town Park Apartments - no_website - None
+- Coral Park Apartments - no_website - None
+- The Birchwoods - no_website - None
+- Casa Luna Apartments - no_website - http://casalunaapts.com/
+- Beverly Hills Apartments - ok - http://www.bhmiami.com/
+- Cherry Grove Village - no_website - https://cherrygrovevillage.prospectportal.com/
+- AMLI Joya - blocked_or_empty - https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya
+- Pearl Dadeland - ok - https://www.pearldadeland.com/
+- Colony At Dadeland Apartments - ok - https://thecolony.prospectportal.com/
+- Green House at Dadeland Apartments - ok - http://www.greenhousedadeland.com/
+- Motion at Dadeland - no_website - https://motionatdadeland.com/
+- Metro Grande III Apartment Homes - no_website - https://www.rentatmetrogrande.com/
+- Les Monttellier Apartments - no_website - http://www.lesmonttellierapartments.com/
+- 10725 SW 3rd St - no_website - None
+- 11491 NW 2nd St - no_website - None
+- Concord Garden Apartments - no_website - None
+- Westbrooke Gardens - no_website - None
+- Midway Point Apartments - no_website - None
+- Windsor Ludlam Trail Apartments - ok - https://www.windsorludlamtrail.com/
+- Club Prado - no_website - https://www.clubprado.com/
+- 1700 Building - ok - https://pmiflorida.com/property/1700-building/
+- Pura Vida Hialeah - ok - https://www.puravidahialeah.com/
+- The Point at Coral Gables - ok - https://www.thepointatcoralgables.com/
+- Modera Douglas Station - no_website - https://www.moderadouglasstation.com/
+- Blue Riviera Apartments - no_website - None
+- Dadeland Cove Apartments - ok - http://dadelandcove.managebuilding.com/
+- Lago Paradiso at the Hammocks - ok - https://www.alapts.com/apartments/fl/miami/lago-paradiso-at-the-hammocks
+- Casa Azzura - no_website - https://www.azzuramiami.com/
+- Apartamentos Asturias Court - no_website - None
+- Apartamentos Las Palmas - no_website - None
+- Tamiami Village Condominium (1121 SW 105th Ave) - not_crawled - https://contactplatinum.com/properties/listing/SEF/A12069269/Miami/10500-SW-8th-St-410
+- Villas at University Square - no_website - https://contactplatinum.com/properties/listing/SEF/A12094605/Miami/1807-SW-107th-Avenue-2210
+- Trail Heights Gardens Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12032030/Miami/800-SW-104th-Ct-A-103
+- Las Palmas Condominium (1305 SW 104th Ct) - no_website - https://contactplatinum.com/properties/listing/SEF/A11896992/Miami/1236-SW-104th-Ct
+- Twin Chalets at International Gardens - no_website - https://contactplatinum.com/properties/listing/SEF/F10488725/Miami/11796-SW-14th-Terrace-B
+- Sweetwater Creek Condominium - not_crawled - https://contactplatinum.com/properties/listing/SEF/A11966030/Sweetwater/550-SW-115th-Ave-310F
+- Florida 2001 Condominium - not_crawled - https://realvista.com/building/florida-2001-miami/
+- Sweetwater Groves (100 SW 110th Ave) - no_website - None
+- International Gardens Section 5 Part 3 (1305 SW 117th Ct A) - no_website - https://contactplatinum.com/properties/listing/SEF/A11845025/Miami/11711-SW-13th-St-B
+- International Gardens Section 5 Part 4 (1135 SW 117th Ct B-I) - no_website - https://contactplatinum.com/properties/listing/SEF/A12053743/Miami/12262-SW-10th-St-3-8AI
+- Crystal Colony Condominium - not_crawled - https://contactplatinum.com/properties/listing/SEF/A12089763/Sweetwater/130-SW-109th-Ave-12
+- Las Palmas Condominium (10377 SW 8th Ter) - no_website - https://contactplatinum.com/properties/listing/SEF/A11915568/Miami/10365-SW-9th-Ter-3-9B
+- Cossios Subdivision No 1 (2405 SW 112th Ave I) - no_website - None
+- International Princess Condominium (11765 SW 18th St) - no_website - https://contactplatinum.com/properties/listing/SEF/A11909948/Miami/11781-SW-18th-St-4
+- West Flagler Heritage Condominium - no_website - https://realvista.com/building/west-flagler-heritage-no-sweetwater/
+- Agua Dulce Condominium - not_crawled - https://realvista.com/building/agua-dulce-sweetwater/
+- International Park I Condominium - not_crawled - https://realvista.com/building/international-park-i-miami-11750/
+- International Princess Condominium (11789 SW 18th St) - no_website - https://contactplatinum.com/properties/listing/SEF/A12028291/Miami/11789-SW-18th-Street-430
+- West Flagler Heritage Number One - no_website - https://contactplatinum.com/properties/listing/SEF/A12078519/Sweetwater/10850-W-Flagler-St-D314
+- Los Patios of Snapper Creek - no_website - https://contactplatinum.com/properties/listing/SEF/A11513766/Sweetwater/11500-SW-2nd-St-102
+- International Princess Condominium (11841 SW 18th St) - no_website - https://contactplatinum.com/properties/listing/SEF/A12096361/Miami/11841-SW-18th-Street-3-21
+- International Park Condominium (11800 SW 18th St) - not_crawled - https://realvista.com/building/international-park-miami/
+- Christy's Place Villas - no_website - https://realvista.com/building/christy-place-villas-miami-12005/
+- International Princess Condominium (1405 SW 122nd Ave) - no_website - https://contactplatinum.com/properties/listing/SEF/A12020015/Miami/1405-SW-122nd-Ave-10-13
+- Les Chateaux at International Gardens - no_website - https://realvista.com/building/les-chateaux-at-int-garde-miami-12055/
+- International Princess Condominium (1615 SW 122nd Ave) - no_website - https://realvista.com/building/international-princess-miami-1501/
+- Segovia Condominium - not_crawled - https://realvista.com/building/segovia-miami/
+- International Princess Condominium (12015 SW 18th St) - no_website - https://realvista.com/building/international-princess-miami/
+- Twin Woods (8 NW 109th Pl North) - no_website - https://contactplatinum.com/properties/listing/SEF/A11655379/Miami/54-NW-109th-Ct-North
+- Garden Lake Towers Condominium - not_crawled - https://realvista.com/building/garden-lake-towers-miami/
+- Coral Towers Condominium - no_website - https://realvista.com/building/coral-towers-miami/
+- Century Park West Condominium - no_website - https://realvista.com/building/century-park-west-miami-210/
+- West Flagler Estates (10871 NW 1st Ln East) - no_website - https://contactplatinum.com/properties/listing/SEF/A11577560/Miami/61-NW-109th-Ave-1-3
+- Twin Homes Gardens (1008 SW 121st Ct A) - no_website - None
+- Villas del Alhambra Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A11529734/Miami/209-NW-109th-Ave-404
+- Paseos Castellanos Condominium - no_website - https://realvista.com/building/paseos-castellanos-miami/
+- Vista Del Lago Condominium (12209 SW 14th Ln) - not_crawled - https://realvista.com/building/vista-del-lago-ph-2-miami/
+- International Towers Condominium - not_crawled - https://realvista.com/building/international-towers-miami/
+- Laguna Club West Condominium (315 NW 109th Ave) - no_website - https://realvista.com/building/laguna-club-west-bl-miami/
+- Laguna Club East Condominium - not_crawled - https://realvista.com/building/laguna-club-east-miami-200/
+- The Peninsula at International Gardens - no_website - https://realvista.com/building/peninsula-at-intl-gardens-miami/
+- New Paseos Castellanos Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12086354/Miami/12247-SW-17th-Ln-105-S
+- Twin Homes International Gardens Section 3 (12223 SW 10th Ter) - no_website - https://contactplatinum.com/properties/listing/SEF/A11945904/Miami/1045-SW-122nd-Ct
+- The Villas at Bristol Park - not_crawled - https://contactplatinum.com/properties/listing/SEF/A12073983/Sweetwater/330-NW-114th-Ave-7-105
+- International Villas Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A11996381/Sweetwater/11426-NW-4th-Ter-11426
+- Patio Grande II-B Townhomes - no_website - https://contactplatinum.com/properties/listing/SEF/A12001240/Miami/520-NW-109th-Ave-602
+- West Lake Village - no_website - https://realvista.com/building/west-lake-village-miami/
+- Park Lake Village - no_website - https://realvista.com/building/park-lake-vilg-phs-miami/
+- Lake Village at International Lake - no_website - https://contactplatinum.com/properties/listing/SEF/A12004245/Miami/12227-SW-24th-Terrace-30
+- Fontainebleau Park West Section Ii (430 W Park Dr) - no_website - https://realvista.com/building/west-lake-village-ii-miami-540/
+- Villa Venezia Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12083339/Miami/1201-SW-124th-Court-1-B
+- Patio Grande Townhomes - no_website - https://contactplatinum.com/properties/listing/SEF/A12022859/Miami/10904-NW-7th-Street-203
+- Laguna Club Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/B26088294/Miami/10710-NW-7TH-Street-8A
+- Soleil Lake Condominium (500 NW 114th Ave) - no_website - https://realvista.com/building/soleil-lake-sweetwater/
+- Indian Summer Village - no_website - https://realvista.com/building/indian-summer-vilg-miami/
+- Indian Summer Village II - no_website - https://contactplatinum.com/properties/listing/SEF/A12109027/Miami/545-W-Park-Drive-2-8
+- The Park Townhomes - no_website - https://contactplatinum.com/properties/listing/SEF/A12083179/Miami/3408-SW-112th-Avenue-6-6
+- West Gardens Village - no_website - https://realvista.com/building/west-gardens-village-miami-660/
+- Patio West One Condominium - not_crawled - https://realvista.com/building/patio-west-one-miami/
+- La Arboleda II Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A11789423/Miami/830-NW-106th-Ave-8B7-1
+- West Garden Subdivision 1St Addition (9850 SW 2nd St A) - no_website - None
+- Spring Lakes Village II - no_website - https://contactplatinum.com/properties/listing/SEF/A12059725/Miami/10085-NW-6th-Ter
+- La Arboleda Village Condominium - not_crawled - https://contactplatinum.com/properties/listing/SEF/A12078747/Miami/746-NW-105th-Pl-A6
+- Westbird Village Condominium (3581 SW 117th Ave) - not_crawled - https://realvista.com/building/westbird-village-miami/
+- Villas Grande (11 SW 97th Pl A) - no_website - https://contactplatinum.com/properties/listing/SEF/A11924001/Miami/9754-SW-1st-Ter-A
+- Grand Canal Homes (404 SW 96th Ct) - no_website - https://contactplatinum.com/properties/listing/SEF/A12056872/Miami/617-SW-96th-Court-1
+- Caribbean Springs Village Condominium - not_crawled - https://contactplatinum.com/properties/listing/SEF/A12090951/Miami/10315-NW-9th-St-Cir-407-14
+- Las Sevillas Condominium - not_crawled - https://realvista.com/building/fontainbleau-lakes-courty-miami/
+- Indian Lake Village Condominium - not_crawled - https://realvista.com/building/indian-lk-village-phase-1-miami-10221/
+- La Fuente Condominium - no_website - https://realvista.com/building/la-fuente-miami/
+- Spring Lakes Village I - no_website - https://contactplatinum.com/properties/listing/SEF/A12067786/Miami/540-NW-99th-Place-540
+- Grand Canal Homes (9533 SW 4th St) - no_website - https://contactplatinum.com/properties/listing/SEF/A12073767/Miami/435-SW-95th-Ct-1
+- Villas of West Bird Condominium - no_website - https://realvista.com/building/villas-of-west-bird-miami/
+- Chateaubleau Villas Condominium (3820 SW 107th Ave) - no_website - https://contactplatinum.com/properties/listing/SEF/A12053756/Miami/3832-SW-107th-Ave-1-3
+- Homes of Versailles Condominium - no_website - None
+- Indian Lake Village II - no_website - https://realvista.com/building/indian-lake-village-ii-miami-10050/
+- West Fontaine Condominium - no_website - https://realvista.com/building/west-fontaine-miami/
+- East Wind Lake Village - no_website - https://contactplatinum.com/properties/listing/SEF/A12088995/Miami/447-NW-98th-Ct
+- Versailles Gardens I Condominium - not_crawled - https://realvista.com/building/versaille-gardens-i-miami/
+- Windsong Lakes Condominium - not_crawled - https://contactplatinum.com/properties/listing/SEF/A12058007/Miami/9937-NW-9th-St-Cir-12-19
+- Las Brisas Village Condominium - no_website - https://realvista.com/building/las-brisas-village-miami/
+- Versailles Gardens II Condominium - not_crawled - https://realvista.com/building/versialles-gardens-ii-con-miami-9400/
+- Golfview Club at Fontainebleau 4 - no_website - https://realvista.com/building/golfview-cl-fontainbl-pk-miami/
+- Fontainebleau Park Subdivision Section 9 (9686 Fontainebleau Blvd) - no_website - https://realvista.com/building/golfview-cl-fontainebleau-miami/
+- Golfview Club at Fontainebleau 1 - no_website - https://realvista.com/building/golfview-club-fontaineble-miami/
+- Southwinds West - no_website - https://realvista.com/building/south-winds-west-miami/
+- Castillian Club Condominium - not_crawled - https://realvista.com/building/castillian-club-miami/
+- Soleil at Fontainebleau Condominium - not_crawled - https://realvista.com/building/soleil-at-fontainebleau-c-miami-9701/
+- Golfview Club at Fontainebleau 2 - no_website - https://realvista.com/building/golfview-club-at-fontaine-miami/
+- Southwinds Condominium - no_website - https://realvista.com/building/south-winds-miami/
+- Marina Real Condo No. 3 - no_website - https://contactplatinum.com/properties/listing/SEF/A11882200/Miami/12302-NW-11th-St-1402
+- The Fountains at Fontainebleau No. 4 - no_website - https://realvista.com/building/the-fountains-at-fontaine-miami/
+- The Courts of Birdwood - no_website - https://contactplatinum.com/properties/listing/SEF/A12066404/Miami/3659-SW-99th-Ave-7
+- The Fountains at Fontainebleau Park (9350 Fontainebleau Blvd) - not_crawled - https://realvista.com/building/the-fountains-at-fontaine-miami-9350/
+- Bleau Grotto Condominium - not_crawled - https://realvista.com/building/bleau-grotto-miami/
+- University Trail Condominium (800 SW 129th Pl) - no_website - https://realvista.com/building/university-trail-miami/
+- The Fountains at Fontainebleau No. 2 - no_website - https://realvista.com/building/the-fountains-at-fontaine-miami-9320/
+- The Fountains at Fontainebleau No. 1 - no_website - https://realvista.com/building/the-fountains-of-fontaine-miami/
+- Keystone Courts Condominium - no_website - https://realvista.com/building/keystone-courts-miami/
+- Marina Real Condo No. 1 - no_website - https://contactplatinum.com/properties/listing/SEF/A11887572/Miami/1178-NW-123rd-Pl-1210
+- Bleau Fontaine Condominium One - no_website - https://realvista.com/building/bleau-fontaine-one-miami/
+- Puerto Bello Condo No. 1 - no_website - https://contactplatinum.com/properties/listing/SEF/A12074526/Miami/12400-NW-11th-Ln-2101
+- Parkview Condominium No 1 (9210 Fontainebleau Blvd) - not_crawled - https://contactplatinum.com/properties/listing/SEF/A12031861/Miami/9250-Fontainebleau-Blvd-202
+- Parkside at Fontainebleau II - no_website - https://realvista.com/building/parkside-bld-miami/
+- Villa Real Condo No. 4 - no_website - https://contactplatinum.com/properties/listing/SEF/A12081539/Miami/12527-NW-11th-Lane-204
+- Parkview Condominium No. 2 - no_website - https://contactplatinum.com/properties/listing/SEF/A12078574/Miami/9280-Fontainebleau-Boulevard-502
+- Bleau Fontaine Condominium Two - no_website - https://realvista.com/building/bleau-fontaine-2-miami/
+- Westchester Luxury - no_website - https://realvista.com/building/westchester-luxury-miami/
+- The Beach Club at Fontainebleau Park - not_crawled - https://realvista.com/building/the-beach-club-fontainebl-miami-9351/
+- Villa Real Condo No. 7 - no_website - https://contactplatinum.com/properties/listing/SEF/A12053100/Miami/12555-NW-11th-Way-103
+- Parkside at Fontainebleau I - no_website - https://contactplatinum.com/properties/listing/SEF/A11975085/Miami/9120-Fontainebleau-Blvd-501
+- Century Park Condominium No 2 - not_crawled - https://realvista.com/building/century-park-miami/
+- Playa Lago Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12073241/Miami/13351-SW-17th-Ln-3-7
+- Bleau Fontaine Condominium Three - no_website - https://realvista.com/building/bleau-fontaine-3-miami/
+- Century Park Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12088285/Miami/8838-W-Flagler-St-208
+- Oakview Condominium (9143 Fontainebleau Blvd) - no_website - https://contactplatinum.com/properties/listing/SEF/A12013414/Miami/9133-Fontainebleau-Blvd-8
+- Oakview Condominium (9155 Fontainebleau Blvd) - no_website - https://realvista.com/building/oakview-miami/
+- The Greens - no_website - https://realvista.com/building/the-greens-miami/
+- San Marco at Fontainebleau Condominium - not_crawled - https://realvista.com/building/san-marco-miami/
+- Oakview Condo No. 5 - no_website - https://contactplatinum.com/properties/listing/SEF/B26050287/Miami/9187-Fontainebleau-Boulevard-419
+- Oakview Condo No. 4 - no_website - https://realvista.com/building/oakview-4-miami/
+- Royale Green Condominium (12811 SW 43rd Dr) - no_website - https://contactplatinum.com/properties/listing/SEF/A12088870/Miami/12811-SW-43rd-Dr-114-A
+- Park East Condominium - not_crawled - https://realvista.com/building/park-east-miami/
+- Royale Green Condominium (12800 SW 43rd Dr) - no_website - https://contactplatinum.com/properties/listing/SEF/A11736876/Miami/12800-SW-43rd-Dr-211B
+- Fernwoods Condo 1 - no_website - https://contactplatinum.com/properties/listing/SEF/A12037468/Miami/8775-Park-Blvd-406
+- Pine Lake Village - no_website - https://realvista.com/building/pine-lake-village-miami/
+- Royale Green Condominium (12840 SW 43rd Dr) - no_website - None
+- Royale Green Condominium (12830 SW 43rd Dr) - no_website - None
+- Royale Green Condominium (12810 SW 43rd Dr) - no_website - https://contactplatinum.com/properties/listing/SEF/A11910947/Miami/12810-SW-43rd-Dr-115-B
+- Royale Green Condominium (12850 SW 43rd Dr) - no_website - https://contactplatinum.com/properties/listing/SEF/A11784026/Miami/12850-SW-43rd-Dr-259
+- Royale Green Condominium (12820 SW 43rd Dr) - no_website - https://contactplatinum.com/properties/listing/SEF/A11899928/Miami/12820-SW-43rd-Dr-233-B
+- Pineside No 2 Condominium - not_crawled - https://realvista.com/building/pineside-miami/
+- Fernwoods Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12024808/Miami/502-NW-87th-Ave-403
+- Tuscany Pointe Villas Condominium - not_crawled - https://realvista.com/building/tuscany-pointe-villas-miami/
+- Royale Green Condominium (12860 SW 43rd Dr) - no_website - https://contactplatinum.com/properties/listing/SEF/A12068038/Miami/12860-SW-43rd-Dr-244-B
+- Pineside Condominium No. 1 - no_website - https://realvista.com/building/pineside-miami-8895/
+- Marbella Apartments Condo - no_website - https://realvista.com/building/marbella-apts-miami/
+- Fernwoods Condo 2 - no_website - https://contactplatinum.com/properties/listing/SEF/A12075274/Miami/506-NW-87th-Avenue-309
+- Pinebark - no_website - https://contactplatinum.com/properties/listing/SEF/A11875004/Miami/870-NW-87th-Ave-301
+- The Riviera at Coral Lakes - no_website - https://contactplatinum.com/properties/listing/SEF/A12069236/Miami/390-NW-86th-Pl-201
+- Fernwoods Condo 3 - no_website - https://realvista.com/building/fernwoods-bldg-miami/
+- Westchester Point Condominium - no_website - https://realvista.com/building/westchester-point-miami/
+- The Pinebark Subdivision (840 NW 87th Ave) - no_website - https://contactplatinum.com/properties/listing/SEF/A12066221/Miami/840-NW-87th-Avenue-406
+- Pinebark Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12037841/Miami/820-NW-87th-Ave-201
+- Sandalwood Condominium - no_website - https://realvista.com/building/sandalwood-apts-miami/
+- Coral Pointe Condominium (675 NW 85th Ct) - not_crawled - https://realvista.com/building/coral-pointe-townhomes-co-miami-650/
+- Gables I Townhomes - no_website - https://contactplatinum.com/properties/listing/SEF/A12121087/Miami/8570-NW-3rd-Ln-201
+- Gables III Townhomes - no_website - https://contactplatinum.com/properties/listing/SEF/A12063899/Miami/8590-NW-3rd-Ln-104
+- Florida 2000 Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A11975177/Miami/8556-NW-8th-St
+- Fox Chase Condominium 3 - no_website - https://realvista.com/building/fox-chase-3-miami/
+- Gables II Townhomes - no_website - https://contactplatinum.com/properties/listing/SEF/A12000616/Miami/8510-NW-3rd-Ln-508
+- Fox Chase Condominium 1 - no_website - https://realvista.com/building/fox-chase-1-miami/
+- Fox Chase Condominium 2 - no_website - https://realvista.com/building/fox-chase-2-miami/
+- Visions at Fountainbleau Park I - no_website - https://realvista.com/building/visions-at-fountainbleau-miami-8517/
+- Sunset Villas At Midway (8430 NW 8th St) - no_website - https://realvista.com/building/midway-forest-miami/
+- Summit Chase Condominium - no_website - https://realvista.com/building/summit-chase-miami/
+- Visions at Fountainbleau Park II - no_website - https://realvista.com/building/visions-at-fountainbleau-p-miami/
+- Fountain Blue Townhouses - no_website - https://contactplatinum.com/properties/listing/SEF/A12029455/Miami/8340-NW-8th-St-N4
+- Flamingo Court Condominium (8320 NW 8th St) - no_website - https://realvista.com/building/flamingo-court-miami/
+- Mira Villas Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12088843/Miami/560-NW-82nd-Pl-306
+- Secret Gardens Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12036607/Miami/8340-NW-10th-St-1G
+- Chateaubleau Villas at Midway South - no_website - https://contactplatinum.com/properties/listing/SEF/A11940476/Miami/311-NW-82nd-Ave-1214
+- Chateaubleau Villas at Midway - no_website - https://contactplatinum.com/properties/listing/SEF/A12035376/Miami/431-NW-82nd-Ave-913
+- Midway Gardens Condominium - no_website - https://contactplatinum.com/properties/listing/SEF/A12114893/Miami/8279-NW-7th-Street-8279
+- Azul at Fontainebleau Condominium - no_website - https://realvista.com/building/azul-at-fontainebleau-miami/

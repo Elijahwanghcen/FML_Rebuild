@@ -1,0 +1,43 @@
+[
+ {
+  "host": "www.cozeflats.com",
+  "why": "returns 403 to scripts (WAF); no ban text read",
+  "opens_normally_in_browser": true,
+  "rents_visible": false,
+  "note": "floorplans page shows 'No matches' in Chrome 2026-12-16; RentCafe page says Ask for Pricing",
+  "buildings_covered": 1,
+  "other_source": "RentCafe property page (no rent)"
+ },
+ {
+  "host": "www.priscillastandish.com",
+  "why": "403 to scripts",
+  "opens_normally_in_browser": "not tried (already refused)",
+  "rents_visible": "unknown",
+  "buildings_covered": 1,
+  "other_source": "listing sites only (leads)"
+ },
+ {
+  "host": "www.athomeapartments.com",
+  "why": "403 to scripts",
+  "opens_normally_in_browser": "not tried (already refused)",
+  "rents_visible": "unknown",
+  "buildings_covered": 1,
+  "other_source": "St. Anthony Village (320 7th St SE, 307 units); listing sites only"
+ },
+ {
+  "host": "www.thebretonapts.com",
+  "why": "Cloudflare 'Just a moment' bot check",
+  "opens_normally_in_browser": "not tried (bot check)",
+  "rents_visible": "unknown",
+  "buildings_covered": 1,
+  "other_source": "RentCafe says Ask for pricing"
+ },
+ {
+  "host": "www.badercompanies.com",
+  "why": "403 to scripts",
+  "opens_normally_in_browser": "not tried (already refused)",
+  "rents_visible": "unknown",
+  "buildings_covered": 1,
+  "other_source": "719 7th St SE may be a wrong address"
+ }
+]

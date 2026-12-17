@@ -1,0 +1,2777 @@
+[
+ {
+  "objectID": "fieldhouse-dinkytown",
+  "name": "Fieldhouse Dinkytown",
+  "aliases": [
+   "Fieldhouse",
+   "801 15th Ave SE"
+  ],
+  "address": "805 15th Ave SE, Minneapolis, MN 55414",
+  "city": null,
+  "lat": 44.984414,
+  "lng": -93.231769,
+  "units": null,
+  "manager": "UP Campus Properties",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "entrata_pp",
+   "url": "https://fieldhousedinkytown.prospectportal.com/minneapolis/fieldhouse/student/",
+   "note": "entrata_pp: the community's own leasing page, read live 2026-12-15"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "the-rail-apartments",
+  "name": "The Rail Apartments",
+  "aliases": [
+   "815 14th Ave SE"
+  ],
+  "address": "814 13th Ave SE, Minneapolis, MN 55414",
+  "city": null,
+  "lat": 44.985258,
+  "lng": -93.233014,
+  "units": null,
+  "manager": "Miles Group Rentals",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.therailapts.com/floor-plans/",
+   "note": "Building's own plan pages; they say call for pricing"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "note": "own plan pages, call for pricing"
+   }
+  }
+ },
+ {
+  "objectID": "924-17th-ave-se",
+  "name": "924 17th Ave SE",
+  "aliases": [
+   "Elmwood Apartments 924"
+  ],
+  "address": "924 17th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985032,
+  "lng": -93.228144,
+  "units": null,
+  "manager": "Happy Rentals",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Happy Rentals"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents",
+    "manager": "Happy Rentals"
+   }
+  }
+ },
+ {
+  "objectID": "five15-on-the-park",
+  "name": "Five15 on the Park",
+  "aliases": [
+   "515 15th Ave S"
+  ],
+  "address": "515 15th Ave S, Minneapolis, MN",
+  "city": null,
+  "lat": 44.969517,
+  "lng": -93.25014,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.515onthepark.com/open-floor-plan-apartments-minneapolis",
+   "note": "Building's own plan list, no rent shown"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "note": "own plan list"
+   }
+  }
+ },
+ {
+  "objectID": "the-freund-haus",
+  "name": "The Freund Haus",
+  "aliases": [],
+  "address": "1015 University Ave SE, Minneapolis, MN 55414",
+  "city": null,
+  "lat": 44.981721,
+  "lng": -93.241109,
+  "units": null,
+  "manager": "Freund Haus",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.freundhaus.com/",
+   "note": "Building's own plan names and bedroom counts, no rent shown"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "note": "own plan names and bedroom counts"
+   }
+  }
+ },
+ {
+  "objectID": "studio-622-4th-st-se",
+  "name": "Studio 622 4th St SE",
+  "aliases": [
+   "622 4th St SE"
+  ],
+  "address": "622 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984203,
+  "lng": -93.245859,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents"
+   }
+  }
+ },
+ {
+  "objectID": "the-endurance",
+  "name": "The Endurance",
+  "aliases": [
+   "725 8th St SE"
+  ],
+  "address": "725 8th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.988078,
+  "lng": -93.241117,
+  "units": null,
+  "manager": "Dinkytown Rentals",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://dinkytownrentals.com/pricing/",
+   "note": "Dinkytown Rentals pricing table, rows at this street address"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Dinkytown Rentals"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Dinkytown Rentals"
+   }
+  }
+ },
+ {
+  "objectID": "limelight-apartments",
+  "name": "limeLight Apartments",
+  "aliases": [
+   "811 4th St SE"
+  ],
+  "address": "811 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983871,
+  "lng": -93.243529,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "plan_gallery",
+   "url": "https://www.limelightapts.com/floor-plans/",
+   "note": "Building's own plan images, no rent shown"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "note": "own plan images with beds and sq ft"
+   }
+  }
+ },
+ {
+  "objectID": "franklin-housing-cooperative",
+  "name": "Franklin Housing Cooperative",
+  "aliases": [
+   "2300 Franklin Ave E",
+   "2329 9th St S"
+  ],
+  "address": "2300 Franklin Ave E, Minneapolis, MN",
+  "city": null,
+  "lat": 44.963199,
+  "lng": -93.238595,
+  "units": null,
+  "manager": "Riverton Community Housing",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://rivertoncommunityhousing.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Riverton Community Housing"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Riverton Community Housing"
+   }
+  }
+ },
+ {
+  "objectID": "coze-flats",
+  "name": "Coz\u0113 Flats",
+  "aliases": [
+   "628 University Ave SE",
+   "Coze Flats"
+  ],
+  "address": "628 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983139,
+  "lng": -93.24663,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents"
+   }
+  }
+ },
+ {
+  "objectID": "801-university-ave-se",
+  "name": "801 University Ave SE",
+  "aliases": [],
+  "address": "801 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983058,
+  "lng": -93.244577,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "marcy-park-student-housing-co-op",
+  "name": "Marcy Park Student Housing Co-op",
+  "aliases": [],
+  "address": "700 10th Ave SE, Minneapolis, MN 55414, USA",
+  "city": null,
+  "lat": 44.985676,
+  "lng": -93.238281,
+  "units": null,
+  "manager": "Riverton Community Housing",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://rivertoncommunityhousing.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Riverton Community Housing"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Riverton Community Housing"
+   }
+  }
+ },
+ {
+  "objectID": "yale-place",
+  "name": "Yale Place",
+  "aliases": [
+   "48 27th Ave SE"
+  ],
+  "address": "48 27th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.966224,
+  "lng": -93.219765,
+  "units": null,
+  "manager": "Hornig Companies",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://hornigcompanies.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Hornig Companies"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Hornig Companies"
+   }
+  }
+ },
+ {
+  "objectID": "22-on-the-river",
+  "name": "22 on the River",
+  "aliases": [
+   "22 27th Ave SE",
+   "22 On The River"
+  ],
+  "address": "22 27th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.965353,
+  "lng": -93.21993,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.22ontheriver.com/apartment-with-view-minneapolis/one-bedroom-apartments-minneapolis",
+   "note": "Building's own plan list, no rent shown"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "note": "own plan list"
+   }
+  }
+ },
+ {
+  "objectID": "nordic-court",
+  "name": "Nordic Court",
+  "aliases": [],
+  "address": "1080 Raymond Ave, St Paul, MN 55108,",
+  "city": null,
+  "lat": 44.973779,
+  "lng": -93.194547,
+  "units": null,
+  "manager": "MGM Management",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "MGM Management"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents",
+    "manager": "MGM Management"
+   }
+  }
+ },
+ {
+  "objectID": "lauderdale-hollows-apartments",
+  "name": "Lauderdale Hollows Apartments",
+  "aliases": [],
+  "address": "1622 Carl St, Lauderdale, MN 55108,",
+  "city": null,
+  "lat": 44.990275,
+  "lng": -93.200554,
+  "units": null,
+  "manager": "MGM Management",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "MGM Management"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents",
+    "manager": "MGM Management"
+   }
+  }
+ },
+ {
+  "objectID": "925-4th-st-se",
+  "name": "925 4th St SE",
+  "aliases": [],
+  "address": "925 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983506,
+  "lng": -93.241529,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "gopher-commons",
+  "name": "Gopher Commons",
+  "aliases": [
+   "Gopher Commons 1701 1725",
+   "1701 Elm St SE",
+   "1725 Elm St SE"
+  ],
+  "address": "1701 Elm St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.98458,
+  "lng": -93.228163,
+  "units": null,
+  "manager": "Grand Real Estate",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Grand Real Estate"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents",
+    "manager": "Grand Real Estate"
+   }
+  }
+ },
+ {
+  "objectID": "519-10th-ave-se",
+  "name": "519 10th Ave SE",
+  "aliases": [],
+  "address": "519 10th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984231,
+  "lng": -93.240086,
+  "units": null,
+  "manager": "Go Gopher",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Go Gopher"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Go Gopher"
+   }
+  }
+ },
+ {
+  "objectID": "525-tenth-apartments",
+  "name": "525 Tenth Apartments",
+  "aliases": [
+   "525 10th Ave SE",
+   "525 Tenth Dinkytown Apartments"
+  ],
+  "address": "525 10th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984463,
+  "lng": -93.239989,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents"
+   }
+  }
+ },
+ {
+  "objectID": "van-cleve-townhomes",
+  "name": "Van Cleve Townhomes",
+  "aliases": [
+   "1724 Rollins Ave SE",
+   "Elmwood Apartments 1724 & 1732 Rollins Ave SE",
+   "1732 Rollins Ave SE",
+   "941 17th Ave SE"
+  ],
+  "address": "1724 Rollins Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985115,
+  "lng": -93.227458,
+  "units": null,
+  "manager": "Happy Rentals",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Minnesota Apartments"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents",
+    "manager": "Minnesota Apartments"
+   }
+  }
+ },
+ {
+  "objectID": "1122-como-ave-se",
+  "name": "1122 Como Ave SE",
+  "aliases": [
+   "1122 Como Avenue SE",
+   "1122 Como"
+  ],
+  "address": "1122 Como Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.987612,
+  "lng": -93.234935,
+  "units": null,
+  "manager": "Pergola Management",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Pergola Management"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents",
+    "manager": "Pergola Management"
+   }
+  }
+ },
+ {
+  "objectID": "818-8th-st-se",
+  "name": "818 8th St SE",
+  "aliases": [],
+  "address": "818 8th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.987342,
+  "lng": -93.240544,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "st-anthony-village-apartments",
+  "name": "St. Anthony Village Apartments",
+  "aliases": [
+   "320 7th St SE",
+   "519 3rd Ave SE",
+   "323 7th St SE",
+   "209 5th St SE",
+   "520 2nd Ave SE",
+   "407 7th St SE",
+   "309 6th St SE"
+  ],
+  "address": "320 7th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.988973,
+  "lng": -93.24849,
+  "units": null,
+  "manager": "At Home Apartments",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "At Home Apartments"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents",
+    "manager": "At Home Apartments"
+   }
+  }
+ },
+ {
+  "objectID": "bina-apartments",
+  "name": "Bina Apartments",
+  "aliases": [
+   "413 Cedar Ave S"
+  ],
+  "address": "413 Cedar Ave S, Minneapolis, MN",
+  "city": null,
+  "lat": 44.969401,
+  "lng": -93.247017,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licensed apartment building; only listing sites name it, no manager page, rent or layout found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "318-8th-ave-se",
+  "name": "318 8th Ave SE",
+  "aliases": [],
+  "address": "318 8th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983251,
+  "lng": -93.244076,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "718-4th-st-se",
+  "name": "718 4th St SE",
+  "aliases": [],
+  "address": "718 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983882,
+  "lng": -93.244953,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "401-8th-ave-se",
+  "name": "401 8th Ave SE",
+  "aliases": [],
+  "address": "401 8th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984307,
+  "lng": -93.24434,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "local15-apartments",
+  "name": "Local15 Apartments",
+  "aliases": [
+   "1501 Como Ave SE"
+  ],
+  "address": "1501 Como Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.988016,
+  "lng": -93.230375,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://local15apts.com/floor-plans",
+   "note": "Building's own plan list, no rents printed"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "note": "own plan list"
+   }
+  }
+ },
+ {
+  "objectID": "1010-15th-ave-se",
+  "name": "1010 15th Ave SE",
+  "aliases": [],
+  "address": "1010 15th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.988249,
+  "lng": -93.230387,
+  "units": null,
+  "manager": "Live Close Minneapolis",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Live Close Minneapolis"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Live Close Minneapolis"
+   }
+  }
+ },
+ {
+  "objectID": "405-6th-ave-se",
+  "name": "405 6th Ave SE",
+  "aliases": [],
+  "address": "405 6th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985087,
+  "lng": -93.246465,
+  "units": null,
+  "manager": "Live Close Minneapolis",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Live Close Minneapolis"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Live Close Minneapolis"
+   }
+  }
+ },
+ {
+  "objectID": "moerty-apartments",
+  "name": "Moerty Apartments",
+  "aliases": [
+   "821 6th Ave SE"
+  ],
+  "address": "821 6th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.989643,
+  "lng": -93.243906,
+  "units": null,
+  "manager": "Go Gopher Rentals",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://moertyapts.com/floor-plans",
+   "note": "Manager portal units first; the building's own plan list when nothing is listed"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "note": "own plan list"
+   }
+  }
+ },
+ {
+  "objectID": "400-14th-ave-se",
+  "name": "400 14th Ave SE",
+  "aliases": [],
+  "address": "400 14th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.980628,
+  "lng": -93.235583,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "1215-4th-st-se",
+  "name": "1215 4th St SE",
+  "aliases": [],
+  "address": "1215 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.98163,
+  "lng": -93.23767,
+  "units": null,
+  "manager": "MATCOM",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://matcominc.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "MATCOM"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "MATCOM"
+   }
+  }
+ },
+ {
+  "objectID": "615-ontario-st-se",
+  "name": "615 Ontario St SE",
+  "aliases": [],
+  "address": "615 Ontario St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.969588,
+  "lng": -93.224828,
+  "units": null,
+  "manager": "MATCOM",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://matcominc.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "MATCOM"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "MATCOM"
+   }
+  }
+ },
+ {
+  "objectID": "campus-east-apartments",
+  "name": "Campus East Apartments",
+  "aliases": [
+   "615 15th Ave SE"
+  ],
+  "address": "615 15th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.982461,
+  "lng": -93.232548,
+  "units": null,
+  "manager": "Twin Realty Investment Company (per listing site, unverified)",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Twin Realty Investment Company (per listing site, unverified)"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_listing",
+    "manager": "Twin Realty Investment Company (per listing site, unverified)"
+   }
+  }
+ },
+ {
+  "objectID": "11th-on-campus",
+  "name": "11th on Campus",
+  "aliases": [
+   "526 11th Ave SE"
+  ],
+  "address": "526 11th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983679,
+  "lng": -93.238055,
+  "units": null,
+  "manager": "DM Companies",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "DM Companies"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "DM Companies"
+   }
+  }
+ },
+ {
+  "objectID": "1202-7th-st-se",
+  "name": "1202 7th St SE",
+  "aliases": [],
+  "address": "1202 7th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984291,
+  "lng": -93.236161,
+  "units": null,
+  "manager": "Go Gopher",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Go Gopher"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Go Gopher"
+   }
+  }
+ },
+ {
+  "objectID": "1112-8th-st-se",
+  "name": "1112 8th St SE",
+  "aliases": [],
+  "address": "1112 8th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985545,
+  "lng": -93.236234,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "1108-8th-st-se",
+  "name": "1108 8th St SE",
+  "aliases": [],
+  "address": "1108 8th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985782,
+  "lng": -93.236717,
+  "units": null,
+  "manager": "MATCOM",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://matcominc.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "MATCOM"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "MATCOM"
+   }
+  }
+ },
+ {
+  "objectID": "the-burrow",
+  "name": "The Burrow",
+  "aliases": [
+   "915 6th St SE"
+  ],
+  "address": "915 6th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985175,
+  "lng": -93.240189,
+  "units": null,
+  "manager": "Go Gopher Rentals",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Go Gopher Rentals"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Go Gopher Rentals"
+   }
+  }
+ },
+ {
+  "objectID": "8th-on-campus",
+  "name": "8th on Campus",
+  "aliases": [
+   "325 8th Ave SE"
+  ],
+  "address": "325 8th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983882,
+  "lng": -93.244953,
+  "units": null,
+  "manager": "DM Companies",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "DM Companies"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "DM Companies"
+   }
+  }
+ },
+ {
+  "objectID": "814-11th-ave-se",
+  "name": "814 11th Ave SE",
+  "aliases": [],
+  "address": "814 11th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.986526,
+  "lng": -93.236076,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "707-university-ave-se",
+  "name": "707 University Ave SE",
+  "aliases": [],
+  "address": "707 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983266,
+  "lng": -93.245136,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licensed apartment building; only listing sites name it, no manager page, rent or layout found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "4th-and-park",
+  "name": "4th and Park",
+  "aliases": [
+   "700 4th St SE"
+  ],
+  "address": "700 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984072,
+  "lng": -93.245537,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "326-6th-ave-apartments",
+  "name": "326 6th Ave Apartments",
+  "aliases": [
+   "326 6th Ave SE",
+   "326 Apartments"
+  ],
+  "address": "326 6th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984536,
+  "lng": -93.246654,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "university-court-llc",
+  "name": "University Court LLC",
+  "aliases": [
+   "725 8th Ave SE"
+  ],
+  "address": "725 8th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.987739,
+  "lng": -93.241556,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "breton-apartments",
+  "name": "Breton Apartments",
+  "aliases": [],
+  "address": "725 7th St SE, Minneapolis, MN 55414, USA",
+  "city": null,
+  "lat": 44.986993,
+  "lng": -93.241846,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.thebretonapts.com/floorplans",
+   "note": "Building's own RentCafe plan cards (named plans, rent where shown)"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "note": "own plan cards, call for details"
+   }
+  }
+ },
+ {
+  "objectID": "five-twenty-apartments",
+  "name": "Five Twenty Apartments",
+  "aliases": [
+   "520 5th St SE"
+  ],
+  "address": "520 5th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985828,
+  "lng": -93.246765,
+  "units": null,
+  "manager": "Dennis Investments of Minneapolis",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.dennisinv.com/listings/",
+   "note": "Manager's own AppFolio listings feed, units at this building"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Dennis Investments of Minneapolis"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Dennis Investments of Minneapolis"
+   }
+  }
+ },
+ {
+  "objectID": "archer-apartments",
+  "name": "Archer Apartments",
+  "aliases": [
+   "401 University Ave SE",
+   "315 University Ave SE",
+   "Marcy holme apartments"
+  ],
+  "address": "401 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985246,
+  "lng": -93.250066,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents"
+   }
+  }
+ },
+ {
+  "objectID": "uofm-flats",
+  "name": "UofM Flats",
+  "aliases": [
+   "410 6th St SE",
+   "410 Apartments",
+   "400 6th St SE"
+  ],
+  "address": "410 6th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.987667,
+  "lng": -93.248102,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents"
+   }
+  }
+ },
+ {
+  "objectID": "hennepin-apartments",
+  "name": "Hennepin Apartments",
+  "aliases": [
+   "1319 Hennepin Ave E"
+  ],
+  "address": "1319 Hennepin Ave E, Minneapolis, MN",
+  "city": null,
+  "lat": 44.991645,
+  "lng": -93.232322,
+  "units": null,
+  "manager": "Chris Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://chrisprop.com/property-details/?pid=7",
+   "note": "Manager's page of this building, Available Units table"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Chris Properties"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Chris Properties"
+   }
+  }
+ },
+ {
+  "objectID": "9th-street-flats",
+  "name": "9th Street Flats",
+  "aliases": [
+   "330 9th St SE"
+  ],
+  "address": "330 9th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.990341,
+  "lng": -93.245705,
+  "units": null,
+  "manager": "Lumina Management",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents"
+   }
+  }
+ },
+ {
+  "objectID": "319-8th-st-se",
+  "name": "319 8th St SE",
+  "aliases": [],
+  "address": "319 8th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.990784,
+  "lng": -93.247663,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "brick-and-beam-flats",
+  "name": "Brick and Beam Flats",
+  "aliases": [
+   "3400 University Ave SE"
+  ],
+  "address": "3400 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.968284,
+  "lng": -93.209176,
+  "units": null,
+  "manager": "Covest (license domain joincovest.com, site unreachable)",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Covest (license domain joincovest.com, site unreachable)"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_listing",
+    "manager": "Covest (license domain joincovest.com, site unreachable)"
+   }
+  }
+ },
+ {
+  "objectID": "237-cecil-st-se",
+  "name": "237 Cecil St SE",
+  "aliases": [
+   "237 Cecil Street SE"
+  ],
+  "address": "237 Cecil St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.961462,
+  "lng": -93.210274,
+  "units": null,
+  "manager": "uofmapts.com",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://uofmapts.com/apartments-available",
+   "note": "uofmapts.com availability page, section of this building"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "uofmapts.com"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "uofmapts.com"
+   }
+  }
+ },
+ {
+  "objectID": "milton-square",
+  "name": "Milton Square",
+  "aliases": [],
+  "address": "2262 Como Ave, St Paul, MN 55108, USA",
+  "city": null,
+  "lat": 44.981384,
+  "lng": -93.19481,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents"
+   }
+  }
+ },
+ {
+  "objectID": "green-corner-apartments",
+  "name": "Green Corner Apartments",
+  "aliases": [
+   "1005 12th Ave SE",
+   "1015 12th Ave SE"
+  ],
+  "address": "1005 12th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.988138,
+  "lng": -93.234977,
+  "units": null,
+  "manager": "Golden Gate",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Golden Gate"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents",
+    "manager": "Golden Gate"
+   }
+  }
+ },
+ {
+  "objectID": "719-7th-st-se",
+  "name": "719 7th St SE",
+  "aliases": [],
+  "address": "719 7th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.986993,
+  "lng": -93.241846,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "santiago-apartments",
+  "name": "Santiago Apartments",
+  "aliases": [
+   "516 University Ave SE"
+  ],
+  "address": "516 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983931,
+  "lng": -93.248521,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "ashmore-apartments",
+  "name": "Ashmore Apartments",
+  "aliases": [
+   "323 6th Ave SE"
+  ],
+  "address": "323 6th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984752,
+  "lng": -93.247148,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "the-elmroe-apartments",
+  "name": "The Elmroe Apartments",
+  "aliases": [
+   "530 5th St SE"
+  ],
+  "address": "530 5th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985679,
+  "lng": -93.246322,
+  "units": null,
+  "manager": "Lindum Realty (license domain; unverified)",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Lindum Realty (license domain; unverified)"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_listing",
+    "manager": "Lindum Realty (license domain; unverified)"
+   }
+  }
+ },
+ {
+  "objectID": "409-university-ave-se",
+  "name": "409 University Ave SE",
+  "aliases": [],
+  "address": "409 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985199,
+  "lng": -93.250058,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "301-university-ave-se",
+  "name": "301 University Ave SE",
+  "aliases": [
+   "301 University Avenue SE"
+  ],
+  "address": "301 University Avenue SE",
+  "city": null,
+  "lat": 44.985891,
+  "lng": -93.251796,
+  "units": null,
+  "manager": "Live Close Minneapolis",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://livecloseminneapolis.com/availability/",
+   "note": "Live Close Minneapolis availability page (its own public listings feed, 12 per page), units at this street address"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Live Close Minneapolis"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Live Close Minneapolis"
+   }
+  }
+ },
+ {
+  "objectID": "park24-apartments",
+  "name": "Park24 Apartments",
+  "aliases": [],
+  "address": "2301 Como Ave, St Paul, MN 55108, USA",
+  "city": null,
+  "lat": 44.982356,
+  "lng": -93.195411,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.park-24.com/floorplans.html",
+   "note": "Building's own plan list; every unit is marked leased, no rent shown"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "note": "own plan list, all leased"
+   }
+  }
+ },
+ {
+  "objectID": "priscilla-standish-apartments",
+  "name": "Priscilla Standish Apartments",
+  "aliases": [],
+  "address": "2280 Priscilla St, St Paul, MN 55108, USA",
+  "city": null,
+  "lat": 44.975121,
+  "lng": -93.189757,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "own or manager page prints no rent and no layouts",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "own_site_no_rents"
+   }
+  }
+ },
+ {
+  "objectID": "alden-park-apartments",
+  "name": "Alden Park Apartments",
+  "aliases": [],
+  "address": "2044 Brewster St, St Paul, MN 55108, USA",
+  "city": null,
+  "lat": 44.9749,
+  "lng": -93.187275,
+  "units": null,
+  "manager": "KRCA",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://krcapartments.com/property-detail/alden-park/",
+   "note": "KRCA property page, unit table"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "KRCA"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "KRCA"
+   }
+  }
+ },
+ {
+  "objectID": "514-5th-st-se",
+  "name": "514 5th St SE",
+  "aliases": [],
+  "address": "514 5th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985845,
+  "lng": -93.246782,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "606-7th-st-se",
+  "name": "606 7th St SE",
+  "aliases": [],
+  "address": "606 7th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.987489,
+  "lng": -93.244279,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "9th-street-lofts",
+  "name": "9th Street Lofts",
+  "aliases": [
+   "801 9th St SE"
+  ],
+  "address": "801 9th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.988865,
+  "lng": -93.239698,
+  "units": null,
+  "manager": "DRG (drgmpls.com)",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "DRG (drgmpls.com)"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_listing",
+    "manager": "DRG (drgmpls.com)"
+   }
+  }
+ },
+ {
+  "objectID": "401-4th-st-se",
+  "name": "401 4th St SE",
+  "aliases": [],
+  "address": "401 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.986428,
+  "lng": -93.249851,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "327-university-ave-se",
+  "name": "327 University Ave SE",
+  "aliases": [],
+  "address": "327 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985403,
+  "lng": -93.250577,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "4th-on-campus",
+  "name": "4th on Campus",
+  "aliases": [
+   "3107 4th St SE"
+  ],
+  "address": "3107 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.970638,
+  "lng": -93.211332,
+  "units": null,
+  "manager": "DM Companies",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://dmcompanies.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "DM Companies"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "DM Companies"
+   }
+  }
+ },
+ {
+  "objectID": "3111-4th-st-se",
+  "name": "3111 4th St SE",
+  "aliases": [],
+  "address": "3111 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.970936,
+  "lng": -93.211929,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "4th-street",
+  "name": "4th Street",
+  "aliases": [
+   "316 4th St SE"
+  ],
+  "address": "316 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985947,
+  "lng": -93.250922,
+  "units": null,
+  "manager": "RightMove Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.rightmoveprops.com/4th-street",
+   "note": "Site's own AppFolio listings feed (Duda collection), units at this building"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "RightMove Properties"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "RightMove Properties"
+   }
+  }
+ },
+ {
+  "objectID": "624-4th-ave-se",
+  "name": "624 4th Ave SE",
+  "aliases": [],
+  "address": "624 4th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.988543,
+  "lng": -93.247763,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "park-meadows",
+  "name": "Park Meadows",
+  "aliases": [
+   "301 5th St SE"
+  ],
+  "address": "301 5th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.987522,
+  "lng": -93.249595,
+  "units": null,
+  "manager": "RightMove Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.rightmoveprops.com/park-meadows",
+   "note": "Site's own AppFolio listings feed (Duda collection), units at this building"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "RightMove Properties"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "RightMove Properties"
+   }
+  }
+ },
+ {
+  "objectID": "maple-oak-apartments",
+  "name": "Maple Oak Apartments",
+  "aliases": [
+   "214 4th St SE"
+  ],
+  "address": "214 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.986811,
+  "lng": -93.252277,
+  "units": null,
+  "manager": "Oasys Properties (license domain; not confirmed); one listing names AP Mgmt Solutions",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Oasys Properties (license domain; not confirmed); one listing names AP Mgmt Solutions"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_listing",
+    "manager": "Oasys Properties (license domain; not confirmed); one listing names AP Mgmt Solutions"
+   }
+  }
+ },
+ {
+  "objectID": "330-8th-st-se",
+  "name": "330 8th St SE",
+  "aliases": [],
+  "address": "330 8th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.989803,
+  "lng": -93.24699,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "310-lofts",
+  "name": "310 Lofts",
+  "aliases": [
+   "310 8th St SE"
+  ],
+  "address": "310 8th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.990032,
+  "lng": -93.247553,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "identity known, no public page of its own",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "319-saint-anthony-ave",
+  "name": "319 Saint Anthony Ave",
+  "aliases": [],
+  "address": "319 Saint Anthony Ave, Minneapolis, MN",
+  "city": null,
+  "lat": 44.957418,
+  "lng": -93.209786,
+  "units": null,
+  "manager": "MATCOM",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://matcominc.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "MATCOM"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "MATCOM"
+   }
+  }
+ },
+ {
+  "objectID": "1108-4th-st-se",
+  "name": "1108 4th St SE",
+  "aliases": [],
+  "address": "1108 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.981532,
+  "lng": -93.239232,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licensed apartment building; only listing sites name it, no manager page, rent or layout found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "315-11th-ave-se",
+  "name": "315 11th Ave SE",
+  "aliases": [],
+  "address": "315 11th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.982052,
+  "lng": -93.241068,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licensed apartment building; only listing sites name it, no manager page, rent or layout found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "1327-7th-st-se",
+  "name": "1327 7th St SE",
+  "aliases": [],
+  "address": "1327 7th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.983703,
+  "lng": -93.233424,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "616-12th-ave-se",
+  "name": "616 12th Ave SE",
+  "aliases": [],
+  "address": "616 12th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984188,
+  "lng": -93.236565,
+  "units": null,
+  "manager": "Go Gopher",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://gogopher.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Go Gopher"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Go Gopher"
+   }
+  }
+ },
+ {
+  "objectID": "612-10th-ave-se",
+  "name": "612 10th Ave SE",
+  "aliases": [],
+  "address": "612 10th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.984795,
+  "lng": -93.23897,
+  "units": null,
+  "manager": "Dinkytown Rentals",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://dinkytownrentals.com/pricing/",
+   "note": "Dinkytown Rentals pricing table, rows at this street address"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Dinkytown Rentals"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Dinkytown Rentals"
+   }
+  }
+ },
+ {
+  "objectID": "18-arthur-ave-se",
+  "name": "18 Arthur Ave SE",
+  "aliases": [],
+  "address": "18 Arthur Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.970163,
+  "lng": -93.215275,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "1016-15th-ave-se",
+  "name": "1016 15th Ave SE",
+  "aliases": [],
+  "address": "1016 15th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.988497,
+  "lng": -93.230149,
+  "units": null,
+  "manager": "Millennium Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://millenniummn.appfolio.com/listings",
+   "note": "AppFolio public listings of the building's manager, exact street address; one listed_unit row per vacancy, none -> '(no active listings)'"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "Millennium Management"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "Millennium Management"
+   }
+  }
+ },
+ {
+  "objectID": "521-4th-st-se",
+  "name": "521 4th St SE",
+  "aliases": [],
+  "address": "521 4th St SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.985498,
+  "lng": -93.246997,
+  "units": null,
+  "manager": "Freund Haus",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "manager named, no public listing or page for this building",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed",
+    "manager": "Freund Haus"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_listing",
+    "manager": "Freund Haus"
+   }
+  }
+ },
+ {
+  "objectID": "como-apartments",
+  "name": "Como Apartments",
+  "aliases": [
+   "Setona Apartments"
+  ],
+  "address": "2124 Como Ave, St Paul, MN 55108, USA",
+  "city": null,
+  "lat": 44.977835,
+  "lng": -93.190218,
+  "units": null,
+  "manager": "KRCA",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "manager's live listing feed read 2026-12-15 has no unit here; no rent or layout published. Lift when a refresh finds one",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://krcapartments.com/property-detail/?propID=543",
+   "note": "KRCA property page, unit table"
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "site_no_rents"
+   },
+   "realtor_pass": {
+    "verdict": "manager_feed_read_no_vacancy",
+    "manager": "KRCA"
+   },
+   "third_pass": {
+    "verdict": "manager_known_no_vacancy",
+    "manager": "KRCA"
+   }
+  }
+ },
+ {
+  "objectID": "330-5th-ave-se",
+  "name": "330 5th Ave SE",
+  "aliases": [],
+  "address": "330 5th Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.98462,
+  "lng": -93.248515,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "505-university-ave-se",
+  "name": "505 University Ave SE",
+  "aliases": [],
+  "address": "505 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.98462,
+  "lng": -93.248515,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ },
+ {
+  "objectID": "511-university-ave-se",
+  "name": "511 University Ave SE",
+  "aliases": [],
+  "address": "511 University Ave SE, Minneapolis, MN",
+  "city": null,
+  "lat": 44.98462,
+  "lng": -93.248515,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "licence only: no public name, manager page or rent found",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "listing_sites_only"
+   },
+   "realtor_pass": {
+    "verdict": "no_manager_feed"
+   },
+   "third_pass": {
+    "verdict": "no_manager_found"
+   }
+  }
+ }
+]

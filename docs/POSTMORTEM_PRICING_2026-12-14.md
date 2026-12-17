@@ -59,7 +59,7 @@ on the page: Grandes Cortes, 525 Town Lake, Villa Valencia, Riverwind and Common
 - `plan_gallery` (`aggregator/layout_only.py`), the `params.unpriced_label` hook, and `convert()` keeping a row's own
   `price_label` when there's no price.
 - Realtor and manager unit readers return a "no active listings" row instead of failing when nothing is listed.
-- Catalog rows moved into `docs/PLAYBOOK_2_ENRICHMENT.md` §4.
+- Catalog rows moved into `docs/PLAYBOOK.md (Part 2)` §4.
 
 ## System updates recommended
 
@@ -72,7 +72,7 @@ Ranked by how many of the 33 each would have caught automatically. Status as of 
 | 3 | Evidence for `no_public_pricing` | **Done 12-15** (`evidence()`, `no_pricing_evidence.py`, refresh report section, 30-day recheck). 0 of 24 current labels have a valid quote; old pins listed as "unverified", rows unchanged |
 | 4 | Stage 2c second-pass search | **Done as process**: NEW_CAMPUS_RUNBOOK Stage 2b, now three passes (second, local realtor, manager-first) |
 | 5 | Prefer the building's own domain | **Done 12-15** (`enrich_site.pick_seed`; locked website stays). Moves 15 seeds on 5 campuses; The Cleo now crawls thecleotempe.com, but its prices sit on per-plan pages, so 0 of 1 priced automatically |
-| 6 | Not-a-rental checks at the roster stage | **Done as rules**: NEW_CAMPUS_RUNBOOK Stage 1 step 5, PLAYBOOK_1 §5a-3 (checked by the agent, not automated) |
+| 6 | Not-a-rental checks at the roster stage | **Done as rules**: NEW_CAMPUS_RUNBOOK Stage 1 step 5, PLAYBOOK Part 1 §5a-3 (checked by the agent, not automated) |
 | 7 | Always capture layouts | **Done for these campuses** (`plan_gallery`, `unpriced_label`, `pdf_plan_links`); QC flag **done 12-15** (`layout_qc()`, `coverage_flags` + refresh report "Layout QC": 41 pins flagged today on 5 campuses) |
 | 8 | Locator policy | **Done 12-15**: last fallback only (Elijah). `common.is_locator()`; `is_ils` no longer blocks locators; ranked last; pin gets `source_type: "locator"`. Riverwind has its own site, so its locator pin is flagged for replacement (not rewritten) |
 

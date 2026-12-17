@@ -196,6 +196,8 @@ def load_buildings(src):
                 pids = json.loads(pf.read_text()) if pf.exists() else {}
                 b = dict(b, _geoloc={"lat": b["lat"], "lng": b["lng"]},
                          place_id=b.get("place_id") or b.get("google_place_id") or pids.get(b.get("objectID")))
+            if b.get("entity_type") == "condo_community" or str(b.get("publish_hold") or "").startswith("condo community"):
+                continue          # held county condo rows stay out of every Google step (Elijah 2026-12-16)
             if b.get("objectID") and b.get("_geoloc"):
                 out.append(b)
     return out

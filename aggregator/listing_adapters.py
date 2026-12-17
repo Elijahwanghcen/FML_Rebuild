@@ -401,6 +401,8 @@ def _run(cand):
         if backend in DOM_BACKENDS:
             rows, status = [], "not_run"
             ladder = [{}, {"DOM_PROFILE": PROFILE}] + ([{"DOM_PROFILE": PROFILE, "DOM_HEADED": "1", "DOM_CHALLENGE_WAIT_S": os.environ.get("FML_SOLVE_WAIT_S", "300")}] if HEADED_OK else [])
+            if os.environ.get("FML_STOP_AT_CHALLENGE") == "1":     # opt-in (Elijah, 2026-12-15): one load, no wait, no retry
+                ladder = [{"DOM_CHALLENGE_WAIT_S": "0"}]
             for i, env in enumerate(ladder):
                 if "DOM_PROFILE" in env:
                     # Chrome allows one process per profile directory; the build runs 6 threads. Take turns.
@@ -1623,7 +1625,8 @@ def inventory_models(url, params):
         lo, hi = rent.get("min"), rent.get("max")
         if isinstance(lo, (int, float)) and lo <= 0:
             lo = hi = None
-        img = next((f"https://ucarecdn.com/{x['uuid']}/" for x in m.get("images") or []
+        # params.image_base (opt-in, Valencia at Doral 2026-12-15): ucarecdn.com answers 404, the page itself uses its own host
+        img = next((f"{(params or {}).get('image_base') or 'https://ucarecdn.com/'}{x['uuid']}/" for x in m.get("images") or []
                     if isinstance(x, dict) and x.get("uuid")), "")
         label = " ".join(x for x in [str(m.get("id") or ""), f"({m['label']})" if m.get("label") else ""] if x)
         out.append(HX._row(unit_or_floorplan_label=label, beds=str(m.get("beds", "")), baths=str(m.get("baths", "")),
@@ -1878,7 +1881,8 @@ def realpage_cms_site(url, params):
     available=true (the legacy call also returns every LEASED unit with its rent: 200+ rows for a building with 10
     vacancies), and for a multi-community site (`#fp2-phase-select`, Grandview Yard 2026-12-14) one community's
     SiteId: GetFloorPlans&mppropertyid=<site_id>, GetUnits&siteid=<site_id>. Without params.site_id the site's
-    default community is read. Plans with no available unit stay as unpriced "[floorplan]" rows."""
+    default community is read. Plans with no available unit stay as unpriced "[floorplan]" rows, unless params.plan_from is
+    true: then the plan's own printed "From $X" (minimumMarketRent, 220 Water NYU 2026-12-16) is kept as advertised_from."""
     base = re.match(r"(https://[^/]+)", _https(url)).group(1)
     sid = str(params.get("site_id") or "")
 
@@ -1919,9 +1923,12 @@ def realpage_cms_site(url, params):
             continue
         rent = p.get("rentMin") or p.get("rent")
         val = float(rent) if rent not in (None, "", 0) else ""
+        pf = bool(params.get("plan_from")) and val == "" and str(p.get("rentRange") or "").startswith("From") and bool(p.get("minimumMarketRent"))
+        if pf:
+            val = float(p["minimumMarketRent"])
         rows.append(HX._row(unit_or_floorplan_label=(p.get("name") or "") + " [floorplan]", beds=p.get("bedRooms", ""),
                             baths=p.get("bathRooms", ""), sqft=p.get("squareFeet", "") or p.get("minSquareFeet", ""),
-                            base_rent=val, price_basis="base" if val != "" else "", availability="no available units listed",
+                            base_rent=val, price_basis="advertised_from" if pf else "base" if val != "" else "", availability="no available units listed",
                             layout_image_url=plan_img(p), price_status="listed" if val != "" else "not_publicly_listed"))
     return rows
 
@@ -1995,7 +2002,7 @@ def floorplan_tiles(url, params):
         img = re.search(r'<img[^>]+src="([^"]+)"', body)
         lo, hi = HX._num(a.get("rent-min")), HX._num(a.get("rent-max"))
         lo = lo if lo not in ("", 0, 0.0) else ""
-        rows.append(HX._row(unit_or_floorplan_label=name, beds=a.get("beds", ""), baths=a.get("baths", ""),
+        rows.append(HX._row(unit_or_floorplan_label=name, beds="0" if a.get("beds", "").upper() == "S" else a.get("beds", ""), baths=a.get("baths", ""),
                             sqft=a.get("size", ""), base_rent=lo, price_basis="base" if lo != "" else "",
                             availability="; ".join(x for x in [av.group(1).strip() if av else "",
                                                                f"up to ${int(hi)}" if lo != "" and hi not in ("", 0) and hi > lo else ""] if x),
@@ -2185,6 +2192,16 @@ def unglue(r):
     return r
 
 
+def _basis_hint(cand, label):
+    """Rent basis of one row when the building type gets it wrong. Opt-in by pin: params.basis_unit_match / basis_bed_match
+    are regexes on the row label ("(Entire Unit)" rows of a by-the-bed building; "(Private)" rows of an apartment community)."""
+    p = cand.get("params") or {}
+    for k, v in (("basis_unit_match", "unit"), ("basis_bed_match", "bed")):
+        if p.get(k) and re.search(p[k], label or "", re.I):
+            return v
+    return "unit" if cand["backend"] in UNIT_PRICED else None
+
+
 def convert(r, cand, basis_fn, btype):
     """Legacy scraper row -> rebuild units row."""
     r = unglue(r)
@@ -2214,14 +2231,16 @@ def convert(r, cand, basis_fn, btype):
             "price_label": (f"${pmin}" + (f" (${total} with mandatory fees)" if total and total != pmin else "")) if pmin
             else (r.get("price_label") or None),
             # whole-unit rental portals (AppFolio, Buildium) price the unit, whatever the building type says
-            "rent_basis": basis_fn(label + " " + (avail or ""), btype, "unit" if cand["backend"] in UNIT_PRICED else None),
+            "rent_basis": basis_fn(label + " " + (avail or ""), btype, _basis_hint(cand, label)),
             "availability": avail, "concession": r.get("concessions_raw") or None,
             # legacy schema kept whole (FML_scraper CLAUDE_BUILD.md): base vs total-with-fees, parsed concessions, images
             "base_rent": pmin, "total_price_with_mandatory_fees": total, "price_basis": r.get("price_basis") or None,
             "concessions_type": r.get("concessions_type") or None, "concessions_value": _n(r.get("concessions_value")),
             "price_image_url": r.get("price_image_url") or None, "concessions_image_url": r.get("concessions_image_url") or None,
-            "layout_image_url": r.get("layout_image_url") or None, "source_url": cand["url"],
-            "source_type": "first_party_site", "adapter": cand["backend"]}
+            "layout_image_url": r.get("layout_image_url") or None, "source_url": r.get("source_url") or cand["url"],
+            "source_type": r.get("source_type") or ("locator" if cand.get("source_type") == "locator" or is_locator(cand["url"]) else "first_party_site"),
+            "source_notice": r.get("source_notice") or None,      # public brokerage page with a personal-use notice (dawn_realty_rentals, 2026-12-16)
+            "adapter": cand["backend"]}
 
 
 def extract(b, meta, html_by_kind, cfg, basis_fn, log=None):

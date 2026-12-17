@@ -1,0 +1,1311 @@
+[
+ {
+  "objectID": "106-108-e-john-st",
+  "name": "106-108 E John St",
+  "aliases": [],
+  "address": "108 E John St, Champaign, IL",
+  "city": null,
+  "lat": 40.109163,
+  "lng": -88.237957,
+  "units": null,
+  "manager": "",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "no first-party page found: the building is only on listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "no page names this address"
+   },
+   "third_pass": {
+    "verdict": "not_found",
+    "notes": "no page names this address"
+   }
+  }
+ },
+ {
+  "objectID": "310-e-chalmers-st",
+  "name": "310 E Chalmers St",
+  "aliases": [],
+  "address": "310 E Chalmers St, Champaign, IL",
+  "city": null,
+  "lat": 40.106941,
+  "lng": -88.234158,
+  "units": null,
+  "manager": "",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "no first-party page found: the building is only on listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "realtor_pass": {
+    "verdict": "still_ils_only",
+    "notes": "only listing sites (27 or 16 units by site); no manager named"
+   },
+   "third_pass": {
+    "verdict": "not_found",
+    "notes": "only listing sites (27 or 16 units by site); no manager named"
+   }
+  }
+ },
+ {
+  "objectID": "503-e-clark-st",
+  "name": "503 E Clark St",
+  "aliases": [],
+  "address": "503 E Clark St, Champaign, IL",
+  "city": null,
+  "lat": 40.115258,
+  "lng": -88.23154,
+  "units": null,
+  "manager": "",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "no first-party page found: the building is only on listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "realtor_pass": {
+    "verdict": "still_ils_only",
+    "notes": "listing sites name a manager \"Robs Apartments\"; no website of that manager found"
+   },
+   "third_pass": {
+    "verdict": "not_found",
+    "notes": "listing sites name a manager \"Robs Apartments\"; no website of that manager found"
+   }
+  }
+ },
+ {
+  "objectID": "807-809-s-first-st",
+  "name": "807-809 S First St",
+  "aliases": [],
+  "address": "807 S First St, Champaign, IL",
+  "city": null,
+  "lat": 40.10819,
+  "lng": -88.238858,
+  "units": null,
+  "manager": "",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "no first-party page found: the building is only on listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "no page names this address"
+   },
+   "third_pass": {
+    "verdict": "not_found",
+    "notes": "no page names this address"
+   }
+  }
+ },
+ {
+  "objectID": "903-n-lincoln-ave",
+  "name": "903 N Lincoln Ave",
+  "aliases": [],
+  "address": "903 N Lincoln Ave, Urbana, IL",
+  "city": null,
+  "lat": 40.120232,
+  "lng": -88.219941,
+  "units": null,
+  "manager": "1L Properties",
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "manager site 1lproperties.com is only a Coming Soon page",
+  "current_source": null,
+  "earlier_passes": {
+   "third_pass": {
+    "verdict": "manager_found_no_listing",
+    "notes": "manager site 1lproperties.com is a Coming Soon page"
+   }
+  }
+ },
+ {
+  "objectID": "1010-s-anderson-ave",
+  "name": "1010 S Anderson Ave",
+  "aliases": [],
+  "address": "1010 S Anderson Ave, Urbana, IL",
+  "city": null,
+  "lat": 40.10403,
+  "lng": -88.200052,
+  "units": null,
+  "manager": "CMT Apartments",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://cmtapartments.com/1010anderson",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://cmtapartments.com/1010anderson"
+   }
+  }
+ },
+ {
+  "objectID": "500-e-michigan-ave",
+  "name": "500 E Michigan Ave",
+  "aliases": [],
+  "address": "500 E Michigan Ave, Urbana, IL",
+  "city": null,
+  "lat": 40.102131,
+  "lng": -88.20156,
+  "units": null,
+  "manager": "Community Property Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "appfolio_plan_ads",
+   "url": "https://campuspm.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://campuspm.appfolio.com/listings"
+   }
+  }
+ },
+ {
+  "objectID": "611-s-state-st",
+  "name": "611 S State St",
+  "aliases": [],
+  "address": "611 S State St, Champaign, IL",
+  "city": null,
+  "lat": 40.109202,
+  "lng": -88.247042,
+  "units": null,
+  "manager": "JSJ Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "appfolio_plan_ads",
+   "url": "https://jsjproperty.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsjproperty.appfolio.com/listings"
+   }
+  }
+ },
+ {
+  "objectID": "302-s-fourth-st",
+  "name": "302 S Fourth St",
+  "aliases": [],
+  "address": "302 S Fourth St, Champaign, IL",
+  "city": null,
+  "lat": 40.114169,
+  "lng": -88.233297,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/129594",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/129594"
+   }
+  }
+ },
+ {
+  "objectID": "108-w-charles-st",
+  "name": "108 W Charles St",
+  "aliases": [],
+  "address": "108 W Charles St, Champaign, IL",
+  "city": null,
+  "lat": 40.106085,
+  "lng": -88.244547,
+  "units": null,
+  "manager": "Moisson Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.moissonproperties.net/108-w-charles",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_no_rent_printed",
+    "url": "https://www.moissonproperties.net/108-w-charles"
+   }
+  }
+ },
+ {
+  "objectID": "403-w-white-st",
+  "name": "403 W White St",
+  "aliases": [],
+  "address": "403 W White St, Champaign, IL",
+  "city": null,
+  "lat": 40.114083,
+  "lng": -88.249085,
+  "units": null,
+  "manager": "Moisson Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.moissonproperties.net/403-w-white",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.moissonproperties.net/403-w-white"
+   }
+  }
+ },
+ {
+  "objectID": "708-w-springfield-ave",
+  "name": "708 W Springfield Ave",
+  "aliases": [],
+  "address": "708 W Springfield Ave, Champaign, IL",
+  "city": null,
+  "lat": 40.112911,
+  "lng": -88.255324,
+  "units": null,
+  "manager": "Moisson Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.moissonproperties.net/708-w-springfield",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_no_rent_printed",
+    "url": "https://www.moissonproperties.net/708-w-springfield"
+   }
+  }
+ },
+ {
+  "objectID": "511-w-oregon-ave",
+  "name": "511 W Oregon Ave",
+  "aliases": [],
+  "address": "511 W Oregon Ave, Urbana, IL",
+  "city": null,
+  "lat": 40.107198,
+  "lng": -88.214063,
+  "units": null,
+  "manager": "Neves",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://nevesgroup.managebuilding.com/Resident/public/rentals",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://nevesgroup.managebuilding.com/Resident/public/rentals"
+   }
+  }
+ },
+ {
+  "objectID": "1012-s-first-st",
+  "name": "1012 S First St",
+  "aliases": [],
+  "address": "1012 S First St, Champaign, IL",
+  "city": null,
+  "lat": 40.10575,
+  "lng": -88.238648,
+  "units": null,
+  "manager": "Ramshaw",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://ramshaw.com/properties/1012-first-champaign/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ramshaw.com/properties/1012-first-champaign/"
+   }
+  }
+ },
+ {
+  "objectID": "1105-w-main-st",
+  "name": "1105 W Main St",
+  "aliases": [],
+  "address": "1105 W Main St, Urbana, IL",
+  "city": null,
+  "lat": 40.114178,
+  "lng": -88.222842,
+  "units": null,
+  "manager": "Ramshaw",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://ramshaw.com/properties/1105-main/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ramshaw.com/properties/1105-main/"
+   }
+  }
+ },
+ {
+  "objectID": "312-w-springfield-ave",
+  "name": "312 W Springfield Ave",
+  "aliases": [],
+  "address": "312 W Springfield Ave, Urbana, IL",
+  "city": null,
+  "lat": 40.11266,
+  "lng": -88.211776,
+  "units": null,
+  "manager": "Ramshaw",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://ramshaw.com/properties/312-springfield-urbana/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ramshaw.com/properties/312-springfield-urbana/"
+   }
+  }
+ },
+ {
+  "objectID": "802-w-iowa-ave",
+  "name": "802 W Iowa Ave",
+  "aliases": [],
+  "address": "802 W Iowa Ave, Urbana, IL",
+  "city": null,
+  "lat": 40.104422,
+  "lng": -88.217261,
+  "units": null,
+  "manager": "Ramshaw",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://ramshaw.com/properties/802-iowa-urbana/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ramshaw.com/properties/802-iowa-urbana/"
+   }
+  }
+ },
+ {
+  "objectID": "907-s-second-st",
+  "name": "907 S Second St",
+  "aliases": [],
+  "address": "907 S Second St, Champaign, IL",
+  "city": null,
+  "lat": 40.10727,
+  "lng": -88.237616,
+  "units": null,
+  "manager": "Ramshaw",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://ramshaw.com/properties/907-second/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ramshaw.com/properties/907-second/"
+   }
+  }
+ },
+ {
+  "objectID": "southwest-place",
+  "name": "Southwest Place",
+  "aliases": [],
+  "address": "2502 Myers Ct, Champaign, IL",
+  "city": null,
+  "lat": 40.082131,
+  "lng": -88.276712,
+  "units": null,
+  "manager": "Ramshaw",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://ramshaw.com/properties/southwest-2502-myers/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ramshaw.com/properties/southwest-2502-myers/"
+   }
+  }
+ },
+ {
+  "objectID": "56-e-daniel-st",
+  "name": "56 E Daniel St",
+  "aliases": [],
+  "address": "56 E Daniel St, Champaign, IL",
+  "city": null,
+  "lat": 40.108241,
+  "lng": -88.239442,
+  "units": null,
+  "manager": "Roland Realty",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "roland_unit_index",
+   "url": "https://www.roland-realty.com/for-rent/available-fall/all-unit-listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.roland-realty.com/for-rent/available-fall/all-unit-listings"
+   }
+  }
+ },
+ {
+  "objectID": "805-s-first-st",
+  "name": "805 S First St",
+  "aliases": [],
+  "address": "805 S First St, Champaign, IL",
+  "city": null,
+  "lat": 40.108153,
+  "lng": -88.238501,
+  "units": null,
+  "manager": "Roland Realty",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "roland_unit_index",
+   "url": "https://www.roland-realty.com/for-rent/available-fall/all-unit-listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.roland-realty.com/for-rent/available-fall/all-unit-listings"
+   }
+  }
+ },
+ {
+  "objectID": "807-s-locust-st",
+  "name": "807 S Locust St",
+  "aliases": [],
+  "address": "807 S Locust St, Champaign, IL",
+  "city": null,
+  "lat": 40.108532,
+  "lng": -88.240908,
+  "units": null,
+  "manager": "Roland Realty",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "roland_unit_index",
+   "url": "https://www.roland-realty.com/for-rent/available-fall/all-unit-listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.roland-realty.com/for-rent/available-fall/all-unit-listings"
+   }
+  }
+ },
+ {
+  "objectID": "312-w-clark-st",
+  "name": "312 W Clark St",
+  "aliases": [],
+  "address": "312 W Clark St, Champaign, IL",
+  "city": null,
+  "lat": 40.115372,
+  "lng": -88.247818,
+  "units": null,
+  "manager": "Royse + Brinkmeyer",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "appfolio_plan_ads",
+   "url": "https://roysebrinkmeyer.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://roysebrinkmeyer.appfolio.com/listings"
+   }
+  }
+ },
+ {
+  "objectID": "healey-gardens",
+  "name": "Healey Gardens",
+  "aliases": [
+   "Healey Street Apartments"
+  ],
+  "address": "607 W Healey St, Champaign, IL",
+  "city": null,
+  "lat": 40.111066,
+  "lng": -88.25291,
+  "units": null,
+  "manager": "Royse + Brinkmeyer",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "appfolio_plan_ads",
+   "url": "https://roysebrinkmeyer.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://roysebrinkmeyer.appfolio.com/listings"
+   }
+  }
+ },
+ {
+  "objectID": "507-s-fourth-st",
+  "name": "507 S Fourth St",
+  "aliases": [],
+  "address": "507 S Fourth St, Champaign, IL",
+  "city": null,
+  "lat": 40.111841,
+  "lng": -88.233998,
+  "units": null,
+  "manager": "Smile Student Living",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "appfolio_plan_ads",
+   "url": "https://fairlawn.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://fairlawn.appfolio.com/listings"
+   }
+  }
+ },
+ {
+  "objectID": "610-e-springfield-ave",
+  "name": "610 E Springfield Ave",
+  "aliases": [],
+  "address": "610 E Springfield Ave, Champaign, IL",
+  "city": null,
+  "lat": 40.113207,
+  "lng": -88.22948,
+  "units": null,
+  "manager": "Smile Student Living",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "appfolio_plan_ads",
+   "url": "https://fairlawn.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://fairlawn.appfolio.com/listings"
+   }
+  }
+ },
+ {
+  "objectID": "busey-court",
+  "name": "Busey Court",
+  "aliases": [
+   "303 S Busey Ave"
+  ],
+  "address": "303 S Busey Ave, Urbana, IL",
+  "city": null,
+  "lat": 40.110256,
+  "lng": -88.218568,
+  "units": null,
+  "manager": "Smile Student Living",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "appfolio_plan_ads",
+   "url": "https://fairlawn.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://fairlawn.appfolio.com/listings"
+   }
+  }
+ },
+ {
+  "objectID": "201-w-washington-st",
+  "name": "201 W Washington St",
+  "aliases": [],
+  "address": "201 W Washington St, Champaign, IL",
+  "city": null,
+  "lat": 40.120088,
+  "lng": -88.245746,
+  "units": null,
+  "manager": "TLT Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.tltproperties.com/properties/201-w-washington",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.tltproperties.com/properties/201-w-washington"
+   }
+  }
+ },
+ {
+  "objectID": "306-n-state-st",
+  "name": "306 N State St",
+  "aliases": [],
+  "address": "306 N State St, Champaign, IL",
+  "city": null,
+  "lat": 40.118807,
+  "lng": -88.246594,
+  "units": null,
+  "manager": "TLT Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.tltproperties.com/properties/306-n-state",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.tltproperties.com/properties/306-n-state"
+   }
+  }
+ },
+ {
+  "objectID": "406-w-washington-st",
+  "name": "406 W Washington St",
+  "aliases": [],
+  "address": "406 W Washington St, Champaign, IL",
+  "city": null,
+  "lat": 40.120475,
+  "lng": -88.249244,
+  "units": null,
+  "manager": "TLT Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.tltproperties.com/properties/406-w-washington",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.tltproperties.com/properties/406-w-washington"
+   }
+  }
+ },
+ {
+  "objectID": "412-w-hill-st",
+  "name": "412 W Hill St",
+  "aliases": [],
+  "address": "412 W Hill St, Champaign, IL",
+  "city": null,
+  "lat": 40.119506,
+  "lng": -88.250051,
+  "units": null,
+  "manager": "TLT Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.tltproperties.com/properties/412-w-hill",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.tltproperties.com/properties/412-w-hill"
+   }
+  }
+ },
+ {
+  "objectID": "515-w-washington-st",
+  "name": "515 W Washington St",
+  "aliases": [],
+  "address": "515 W Washington St, Champaign, IL",
+  "city": null,
+  "lat": 40.119855,
+  "lng": -88.251451,
+  "units": null,
+  "manager": "TLT Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.tltproperties.com/properties/515-w-washington",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.tltproperties.com/properties/515-w-washington"
+   }
+  }
+ },
+ {
+  "objectID": "711-s-randolph-st",
+  "name": "711 S Randolph St",
+  "aliases": [],
+  "address": "711 S Randolph St, Champaign, IL",
+  "city": null,
+  "lat": 40.108044,
+  "lng": -88.245597,
+  "units": null,
+  "manager": "TLT Properties",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.tltproperties.com/properties/711-s-randolph",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://www.tltproperties.com/properties/711-s-randolph"
+   }
+  }
+ },
+ {
+  "objectID": "1007-s-first-st",
+  "name": "1007 S First St",
+  "aliases": [],
+  "address": "1007 S First St, Champaign, IL",
+  "city": null,
+  "lat": 40.105883,
+  "lng": -88.239032,
+  "units": null,
+  "manager": "University Group",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "ugroup_property_json",
+   "url": "https://ugroupcu.com/property-details/1007-s-first-champaign",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ugroupcu.com/property-details/1007-s-first-champaign"
+   }
+  }
+ },
+ {
+  "objectID": "clarkside",
+  "name": "Clarkside",
+  "aliases": [],
+  "address": "406 W Clark St, Champaign, IL",
+  "city": null,
+  "lat": 40.115591,
+  "lng": -88.24931,
+  "units": null,
+  "manager": "Wampler",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://wamplerapartments.com/listings/clarkside-1-bedroom/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://wamplerapartments.com/listings/clarkside-1-bedroom/"
+   }
+  }
+ },
+ {
+  "objectID": "411-east-park",
+  "name": "411 East Park",
+  "aliases": [],
+  "address": "411 E Park St, Champaign, IL",
+  "city": null,
+  "lat": 40.117103,
+  "lng": -88.23232,
+  "units": null,
+  "manager": "",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.411park.net/apartments.html",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_no_rent_printed",
+    "url": "https://www.411park.net/apartments.html"
+   }
+  }
+ },
+ {
+  "objectID": "105-e-chalmers-st",
+  "name": "105 E Chalmers St",
+  "aliases": [],
+  "address": "105 E Chalmers St, Champaign, IL",
+  "city": null,
+  "lat": 40.106212,
+  "lng": -88.237852,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/129370",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/129370"
+   }
+  }
+ },
+ {
+  "objectID": "201-e-healey-st",
+  "name": "201 E Healey St",
+  "aliases": [
+   "201 E. Healey"
+  ],
+  "address": "201 E Healey St, Champaign, IL",
+  "city": null,
+  "lat": 40.111156,
+  "lng": -88.236814,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/129504",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/129504"
+   }
+  }
+ },
+ {
+  "objectID": "306-e-armory-ave",
+  "name": "306 E Armory Ave",
+  "aliases": [],
+  "address": "306 E Armory Ave, Champaign, IL",
+  "city": null,
+  "lat": 40.105726,
+  "lng": -88.234696,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/129630",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/129630"
+   }
+  }
+ },
+ {
+  "objectID": "403-e-white-st",
+  "name": "403 E White St",
+  "aliases": [],
+  "address": "403 E White St, Champaign, IL",
+  "city": null,
+  "lat": 40.114222,
+  "lng": -88.23317,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/129910",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/129910"
+   }
+  }
+ },
+ {
+  "objectID": "501-e-healey-st",
+  "name": "501 E Healey St",
+  "aliases": [
+   "Boardwalk Apartments 501"
+  ],
+  "address": "501 E Healey St, Champaign, IL",
+  "city": null,
+  "lat": 40.111134,
+  "lng": -88.231814,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/130041",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/130041"
+   }
+  }
+ },
+ {
+  "objectID": "505-e-healey-st",
+  "name": "505 E Healey St",
+  "aliases": [],
+  "address": "505 E Healey St, Champaign, IL",
+  "city": null,
+  "lat": 40.111225,
+  "lng": -88.231495,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/130144",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/130144"
+   }
+  }
+ },
+ {
+  "objectID": "604-e-clark-st",
+  "name": "604 E Clark St",
+  "aliases": [],
+  "address": "604 E Clark St, Champaign, IL",
+  "city": null,
+  "lat": 40.115528,
+  "lng": -88.22971,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/130494",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/130494"
+   }
+  }
+ },
+ {
+  "objectID": "608-s-sixth-st",
+  "name": "608 S Sixth St",
+  "aliases": [],
+  "address": "608 S Sixth St, Champaign, IL",
+  "city": null,
+  "lat": 40.110704,
+  "lng": -88.229868,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/130564",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/130564"
+   }
+  }
+ },
+ {
+  "objectID": "green-street-towers",
+  "name": "Green Street Towers",
+  "aliases": [
+   "JSM Living",
+   "616 E Green St"
+  ],
+  "address": "616 E Green St, Champaign, IL",
+  "city": null,
+  "lat": 40.110643,
+  "lng": -88.229633,
+  "units": null,
+  "manager": "JSM Living",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "jsm_building_units",
+   "url": "https://jsmliving.com/node/130567",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_no_openings",
+    "url": "https://jsmliving.com/node/130567"
+   }
+  }
+ },
+ {
+  "objectID": "205-s-lynn-st",
+  "name": "205 S Lynn St",
+  "aliases": [],
+  "address": "205 S Lynn St, Champaign, IL",
+  "city": null,
+  "lat": 40.114555,
+  "lng": -88.251824,
+  "units": null,
+  "manager": "Moisson Properties",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.moissonproperties.net/205-s-lynn",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_no_rent_printed",
+    "url": "https://www.moissonproperties.net/205-s-lynn"
+   }
+  }
+ },
+ {
+  "objectID": "506-w-white-st",
+  "name": "506 W White St",
+  "aliases": [],
+  "address": "506 W White St, Champaign, IL",
+  "city": null,
+  "lat": 40.11458,
+  "lng": -88.250779,
+  "units": null,
+  "manager": "Moisson Properties",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.moissonproperties.net/copy-of-506-w-white",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_no_rent_printed",
+    "url": "https://www.moissonproperties.net/copy-of-506-w-white"
+   }
+  }
+ },
+ {
+  "objectID": "the-hickory-street-apartments",
+  "name": "The Hickory Street Apartments",
+  "aliases": [],
+  "address": "513 N Hickory St, Champaign, IL",
+  "city": null,
+  "lat": 40.120287,
+  "lng": -88.242395,
+  "units": null,
+  "manager": "RDI Properties",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://rdi.properties/uptown-on-columbia",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://rdi.properties/uptown-on-columbia"
+   }
+  }
+ },
+ {
+  "objectID": "105-e-daniel-st",
+  "name": "105 E Daniel St",
+  "aliases": [],
+  "address": "105 E Daniel St, Champaign, IL",
+  "city": null,
+  "lat": 40.107607,
+  "lng": -88.237983,
+  "units": null,
+  "manager": "University Group",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "ugroup_property_json",
+   "url": "https://ugroupcu.com/property-details/105-e-daniel-champaign",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ugroupcu.com/property-details/105-e-daniel-champaign"
+   }
+  }
+ },
+ {
+  "objectID": "307-309-e-healey-st",
+  "name": "307-309 E Healey St",
+  "aliases": [
+   "307 E Healey St"
+  ],
+  "address": "307 E Healey St, Champaign, IL",
+  "city": null,
+  "lat": 40.11116,
+  "lng": -88.23463,
+  "units": null,
+  "manager": "University Group",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "ugroup_property_json",
+   "url": "https://ugroupcu.com/property-details/307-e-healey-champaign",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ugroupcu.com/property-details/307-e-healey-champaign"
+   }
+  }
+ },
+ {
+  "objectID": "509-bash-ct",
+  "name": "509 Bash Ct",
+  "aliases": [],
+  "address": "509 Bash Ct, Champaign, IL",
+  "city": null,
+  "lat": 40.112056,
+  "lng": -88.231144,
+  "units": null,
+  "manager": "University Group",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "ugroup_property_json",
+   "url": "https://ugroupcu.com/property-details/509-bash-ct-champaign",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ugroupcu.com/property-details/509-bash-ct-champaign"
+   }
+  }
+ },
+ {
+  "objectID": "705-w-church-st",
+  "name": "705 W Church St",
+  "aliases": [],
+  "address": "705 W Church St, Champaign, IL",
+  "city": null,
+  "lat": 40.117915,
+  "lng": -88.254928,
+  "units": null,
+  "manager": "University Group",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "ugroup_property_json",
+   "url": "https://ugroupcu.com/property-details/705-w-church-champaign",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "manager_source_leased",
+    "url": "https://ugroupcu.com/property-details/705-w-church-champaign"
+   }
+  }
+ }
+]

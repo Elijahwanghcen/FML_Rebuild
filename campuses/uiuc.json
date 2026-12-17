@@ -1,0 +1,259 @@
+{
+ "name": "University of Illinois Urbana-Champaign",
+ "short": [
+  "UIUC",
+  "Illinois"
+ ],
+ "city": "Champaign",
+ "neighbor_cities": [
+  "Urbana",
+  "Savoy"
+ ],
+ "state": "IL",
+ "center": [
+  40.108,
+  -88.228
+ ],
+ "core_radius_m": 1600,
+ "max_radius_m": 9000,
+ "pm_radius_m": 8000,
+ "neighborhoods": [
+  {
+   "name": "Campustown",
+   "center": [
+    40.1095,
+    -88.234
+   ],
+   "radius_m": 900,
+   "source": "Wikipedia Campustown (Green St, west edge of campus); occl.illinois.edu 'Campustown district'; city Apartments layer densest cells"
+  },
+  {
+   "name": "Midtown Champaign",
+   "center": [
+    40.115,
+    -88.2385
+   ],
+   "radius_m": 600,
+   "source": "Midtown Plaza / Midtown Lofts names; city Apartments layer cell 40.11,-88.24 (138 buildings 5+ units)"
+  },
+  {
+   "name": "Downtown Champaign",
+   "center": [
+    40.1175,
+    -88.244
+   ],
+   "radius_m": 600,
+   "source": "grad.illinois.edu housing guide; homes.com neighbourhood names"
+  },
+  {
+   "name": "West Urbana",
+   "center": [
+    40.107,
+    -88.217
+   ],
+   "radius_m": 850,
+   "source": "homes.com / Urbana neighbourhood name; Urbana rental inspection list density east of Lincoln Ave"
+  },
+  {
+   "name": "Downtown Urbana",
+   "center": [
+    40.1125,
+    -88.208
+   ],
+   "radius_m": 700,
+   "source": "homes.com neighbourhood name; Urbana rental inspection list"
+  },
+  {
+   "name": "North Lincoln Urbana",
+   "center": [
+    40.121,
+    -88.219
+   ],
+   "radius_m": 900,
+   "source": "Daily Illini directory (The Forge on Lincoln, Campus Circle, Retreat); Urbana rental list"
+  },
+  {
+   "name": "Randolph and State Streets",
+   "center": [
+    40.1115,
+    -88.25
+   ],
+   "radius_m": 800,
+   "source": "city Apartments layer cells 40.11/40.12,-88.25 (146 buildings 5+ units); manager portfolios"
+  },
+  {
+   "name": "South Neil and Stadium",
+   "center": [
+    40.098,
+    -88.244
+   ],
+   "radius_m": 900,
+   "source": "city Apartments layer cell 40.10,-88.25 (Hessel on the Park), 40.10,-88.24"
+  },
+  {
+   "name": "Southeast Urbana",
+   "center": [
+    40.096,
+    -88.193
+   ],
+   "radius_m": 1300,
+   "source": "homes.com 'Southeast Urbana'; Overture density Philo Rd / Colorado Ave"
+  },
+  {
+   "name": "Savoy",
+   "center": [
+    40.068,
+    -88.251
+   ],
+   "radius_m": 1500,
+   "source": "department housing guide (Champaign-Savoy rentals); neighbor city"
+  },
+  {
+   "name": "Country Fair",
+   "center": [
+    40.113,
+    -88.283
+   ],
+   "radius_m": 1300,
+   "source": "city Apartments layer cells 40.11,-88.28/-88.29 (166 buildings 5+ units)"
+  },
+  {
+   "name": "Market Place North",
+   "center": [
+    40.144,
+    -88.251
+   ],
+   "radius_m": 1500,
+   "source": "city Apartments layer cells 40.15,-88.24/-88.25 (Hunters Pond, Town Center)"
+  },
+  {
+   "name": "Southwest Champaign",
+   "center": [
+    40.086,
+    -88.3
+   ],
+   "radius_m": 1700,
+   "source": "city Apartments layer cells 40.08,-88.31 (Windsor West, Legends)"
+  }
+ ],
+ "subreddits": [
+  "UIUC"
+ ],
+ "city_words": [
+  "champaign",
+  "urbana",
+  "savoy",
+  "illinois",
+  "illini",
+  "uiuc",
+  "il"
+ ],
+ "ils_hosts": [
+  "housing.dailyillini.com",
+  "illinois.uloop.com",
+  "casita.com",
+  "amberstudent.com"
+ ],
+ "extra_pm_sites": [
+  "https://www.greenstrealty.com/",
+  "https://jsmliving.com/",
+  "https://www.jsjmanagement.com/",
+  "https://www.roland-realty.com/",
+  "https://ugroupcu.com/",
+  "https://ugroup96.com/",
+  "https://bankierapartments.com/",
+  "https://www.smilestudentliving.com/",
+  "https://ramshaw.com/",
+  "https://www.mhmproperties.com/",
+  "https://www.roysebrinkmeyer.com/",
+  "https://www.cpm-apts.com/",
+  "https://campuspm.appfolio.com/listings",
+  "https://advantageproperties.com/",
+  "https://www.ppmrent.com/",
+  "https://wamplerapartments.com/",
+  "https://baileyapartments.com/",
+  "https://www.weinercompanies.com/",
+  "https://burnham310.com/",
+  "https://www.americancampus.com/student-apartments/il/champaign",
+  "https://www.hendrickhouse.com/",
+  "https://www.jts-properties.com/",
+  "https://www.colony-property.com/",
+  "https://www.cupropertymanagement.com/",
+  "https://drmcu.com/",
+  "https://illinimanagement.managebuilding.com/",
+  "https://joeallanproperties.com/",
+  "https://www.nextchapterproperties.com/",
+  "https://rectorapts.com/",
+  "https://www.regency-multifamily.com/",
+  "https://www.rc-rental.com/",
+  "https://www.rentchampaign.com/",
+  "https://www.tricountymg.com/",
+  "https://www.nevesgroup.com/",
+  "https://nevesgroup.managebuilding.com/",
+  "https://www.blackdiamondmaintenance.net/",
+  "https://www.bmicity.com/",
+  "https://lincolnshireprop.com/",
+  "https://www.fairlawn.com/",
+  "https://www.fairlawncu.com/",
+  "https://www.one-illinois.com/",
+  "https://www.primepropertymgmtgroup.com/",
+  "https://teamgordon.net/",
+  "https://www.ccfproperties.com/",
+  "https://thomasrentalsllc.net/",
+  "https://www.tltproperties.com/",
+  "https://www.tuscanypartnerscu.com/",
+  "https://willowspringsrentals.com/",
+  "https://nogleproperties.3dplans.com/",
+  "https://www.nsequities.com/",
+  "https://www.fox-companies.com/",
+  "https://www.facilitymanagersinc.com/",
+  "https://akstoncapital.com/",
+  "https://www.75armory.com/",
+  "https://midtownpropcu.com/",
+  "https://www.moissonproperties.net/",
+  "https://rdi.properties/",
+  "https://cmtapartments.com/",
+  "https://homeonerealty.appfolio.com/listings",
+  "https://www.champaign-apartments.net/"
+ ],
+ "walk_target": {
+  "kind": "polygon",
+  "note": "UIUC main campus: University Ave (N), Lincoln Ave (E), Pennsylvania Ave (S), Fourth St (W, south of Armory), Armory Ave, Wright St (W, north of Armory; Campustown west of Wright is private). Source: the university's own Facilities & Services historic-preservation pages define north campus as Green/Wright/University/Lincoln and central campus as Green/Lincoln/Gregory/Fourth (fs.illinois.edu/historic-preservation); extended one block past Gregory to Pennsylvania Ave for Huff Hall, the ACES quad and the Law building (which stands on the south side of Pennsylvania). Left out: Stadium/State Farm Center/Ikenberry dorms (west of Fourth), PAR/FAR, South Farms, Vet Med and the Research Park (south of St Mary's Rd). Corners are OSM intersection nodes, every road within 12 m of its straight edge (campus_geofence.py, 2026-12-15).",
+  "points": [
+   [
+    40.116375,
+    -88.228968
+   ],
+   [
+    40.116428,
+    -88.219387
+   ],
+   [
+    40.100626,
+    -88.219132
+   ],
+   [
+    40.10053,
+    -88.233365
+   ],
+   [
+    40.105413,
+    -88.233452
+   ],
+   [
+    40.105502,
+    -88.228828
+   ]
+  ],
+  "edge_names": [
+   "east_university_avenue",
+   "north_lincoln_avenue",
+   "west_pennsylvania_avenue",
+   "south_fourth_street",
+   "east_armory_avenue",
+   "south_wright_street"
+  ]
+ },
+ "address_named_stock": true,
+ "roster_top_n": 700
+}

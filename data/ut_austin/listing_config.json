@@ -748,16 +748,18 @@
    "property_name": "Venue on Guadalupe",
    "address": "Austin, TX 78705",
    "building_type": "apartment",
-   "source_id": "b3_22",
-   "backend": "no_public_pricing",
+   "source_id": "src_72eabd06",
+   "backend": "entrata_pp",
    "extractor_type": "http",
    "url": "https://venueonguadalupe.prospectportal.com/austin/venue-on-guadalupe/student/",
-   "params": {
-    "reason": "Entrata ProspectPortal loads but reports 'No lease terms available for this property' — no plans or rates published"
-   },
+   "params": {},
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "fml_data_properties_config"
+   "locked_from": "ut_austin_live_verified_2026-12-15",
+   "detected_rows": 13,
+   "detected_priced": 13,
+   "detected_at": "2026-12-15",
+   "note": "Fixed 2026-12-15 (wrong no_public_pricing label, postmortem fix 3): 2027-28 pre-leasing is open: the portal now shows 13 plans with per-bed rent and plan images (it said 'No lease terms available' when this was labelled no_public_pricing). Previous pin: no_public_pricing https://venueonguadalupe.prospectportal.com/austin/venue-on-guadalupe/student/ (Entrata ProspectPortal loads but reports 'No lease terms available for this property' — no plans or rates published)"
   },
   {
    "objectID": "somerset",
@@ -2312,16 +2314,18 @@
    "property_name": "Texan 26",
    "address": "Austin, TX 78705",
    "building_type": "apartment",
-   "source_id": "b4_06",
-   "backend": "no_public_pricing",
+   "source_id": "src_0a12bfec",
+   "backend": "entrata_pp",
    "extractor_type": "http",
-   "url": "https://www.texan26.com/floor-plans",
-   "params": {
-    "reason": "first-party page is an image slider with no plan data; Entrata portal (entrata.texan26.com student path) is hard-blocked by Cloudflare — needs manual handling"
-   },
+   "url": "https://texan26.prospectportal.com/austin/texan-26/student/",
+   "params": {},
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "fml_data_properties_config"
+   "locked_from": "ut_austin_live_verified_2026-12-15",
+   "detected_rows": 11,
+   "detected_priced": 11,
+   "detected_at": "2026-12-15",
+   "note": "Fixed 2026-12-15 (wrong no_public_pricing label, postmortem fix 3): The Entrata portal's student path lists 11 plans with per-room rent for 2027-28 (the old label read the Apply page, which has no prices). Previous pin: no_public_pricing https://www.texan26.com/floor-plans (first-party page is an image slider with no plan data; Entrata portal (entrata.texan26.com student path) is hard-blocked by Cloudflare — needs manual handling)"
   },
   {
    "objectID": "envoy-apartments",

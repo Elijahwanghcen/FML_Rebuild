@@ -8,6 +8,7 @@
 // NODE_OPTIONS. Off: FML_SHARED_BROWSER=0. Port/profile: FML_SHARED_PORT, FML_SHARED_PROFILE.
 // Kill the window: pkill -f fml_scrape_profile (it restarts on the next launch).
 // The Reddit window (reddit_fetch.js, port 9333, ~/.fml_reddit_profile) is separate and not touched by this.
+require('./orphan_worker');   // a leftover service worker must not break every attach
 const os = require('os'), path = require('path');
 const SHARED = process.env.FML_SHARED_BROWSER !== '0';
 const PORT = process.env.FML_SHARED_PORT || '9335';
@@ -22,7 +23,7 @@ function install(pw) {
 
   async function connect() {
     const cdp = 'http://127.0.0.1:' + PORT;
-    let b = await bt.connectOverCDP(cdp).catch(() => null);
+    let b = await bt.connectOverCDP(cdp, { timeout: 70000 }).catch(() => null);
     const fs = require('fs');
     if (!b && fs.existsSync(CHROME)) {
       // Several workers race here on a cold start: only the one that takes the spawn lock starts Chrome, the rest wait
@@ -36,7 +37,7 @@ function install(pw) {
         { detached: true, stdio: 'ignore' }).unref();
       for (let i = 0; i < 60 && !b; i++) {
         await new Promise(r => setTimeout(r, 500));
-        b = await bt.connectOverCDP(cdp).catch(() => null);
+        b = await bt.connectOverCDP(cdp, { timeout: 70000 }).catch(() => null);
       }
       if (mine) try { fs.rmdirSync(lock); } catch (e) { /* gone */ }
     }

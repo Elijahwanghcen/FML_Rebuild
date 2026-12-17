@@ -1,0 +1,1065 @@
+[
+ {
+  "name": "The Courtyards",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://courtyardsgainesville.securecafe.com/onlineleasing/courtyards-student-apartments/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Nine31 Apartments",
+  "backend": "range_fallback",
+  "url": "https://www.nine31apts.com/",
+  "params": {
+   "urls": [
+    "https://www.nine31apts.com/"
+   ],
+   "base": {
+    "backend": "entrata_pp",
+    "url": "https://entrata.nine31apts.com/gainesville/nine31/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=0&=",
+    "params": {}
+   }
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Theory Gainesville",
+  "backend": "text_plan_live",
+  "url": "https://theorygainesville.com/floor-plans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Lark Gainesville",
+  "backend": "ion_wp",
+  "url": "https://larkgainesville.com/rates-floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Standard at Gainesville",
+  "backend": "landmark",
+  "url": "https://thestandardgainesville.landmark-properties.com/floorplans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Royal Village",
+  "backend": "acc_lightning",
+  "url": "https://www.americancampus.com/student-apartments/fl/gainesville/royal-village/floor-plans",
+  "params": {
+   "list_id": 544
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Metropolitan Gainesville",
+  "backend": "landmark",
+  "url": "https://www.themetgainesville.com/floorplans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Legacy at The Standard",
+  "backend": "landmark",
+  "url": "https://www.legacyatthestandard.com/floorplans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Griffin",
+  "backend": "range_fallback",
+  "url": "http://www.thegriffingainesville.com/",
+  "params": {
+   "urls": [
+    "https://thegriffingainesville.com/floor-plans/",
+    "https://thegriffingainesville.com/floor-plan/a1-lsdmrd/",
+    "http://www.thegriffingainesville.com/floor-plans/",
+    "https://thegriffingainesville.com/floor-plan/a2-ypwddx/",
+    "https://thegriffingainesville.com/floor-plan/b1-yu7njh/",
+    "https://thegriffingainesville.com/floor-plan/c1-6qvj2l/",
+    "https://thegriffingainesville.com/floor-plan/d1-qy5vyl/",
+    "https://thegriffingainesville.com/floor-plan/th4/"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Sun Bay Apartments",
+  "backend": "sightmap",
+  "url": "https://sunbayuf.com/map/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/8epm5826w6d/sightmaps/117640"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Mirabella Apartments",
+  "backend": "appfolio_smart",
+  "url": "https://mirabellaatuf.com/check-availability/",
+  "params": {
+   "portal": "https://atriummanagement.appfolio.com",
+   "names": [
+    "Mirabella Apartments",
+    "Cazabella"
+   ],
+   "lat": 29.645889,
+   "lng": -82.373152,
+   "street": [
+    720,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Wynwood",
+  "backend": "text_plan_live",
+  "url": "https://thewynwooduf.com/2026-2027-floor-plans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Legacy at Fort Clarke",
+  "backend": "repli360_feed",
+  "url": "https://legacyatfortclarke.com/floor-plans",
+  "params": {
+   "script_url": "https://app.repli360.com/admin/rrac-website-script/eyJpdiI6IlNOY3h2akNkWERrTGdJMFdyaVhHZ1E9PSIsInZhbHVlIjoiUnNlQlZDVHJvQ0hLaHprRjloamVMdz09IiwibWFjIjoiMjZlY2UyOTZjZmFkMWZlMDRkNDVlY2U0YmE4ZWIyZDBhMWNkMmI5Y2FkMzdmYzkwZjM5ZWIwMzYxNTRhYzU2ZiJ9"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "University Club",
+  "backend": "acc_lightning",
+  "url": "https://www.americancampus.com/student-apartments/fl/gainesville/university-club-apartments/floor-plans",
+  "params": {
+   "list_id": 540
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Camelot Apartments",
+  "backend": "appfolio_smart",
+  "url": "https://camelotatuf.com/check-availability/",
+  "params": {
+   "portal": "https://atriummanagement.appfolio.com",
+   "names": [
+    "Camelot Apartments"
+   ],
+   "lat": 29.649509,
+   "lng": -82.373106,
+   "street": [
+    3425,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Aero on 24th",
+  "backend": "gogetter_wc_floorplans",
+  "url": "https://aeroon24th.com/rates-floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Hammocks on 20th",
+  "backend": "appfolio_smart",
+  "url": "https://hammockson20th.com/check-availability/",
+  "params": {
+   "portal": "https://atriummanagement.appfolio.com",
+   "names": [
+    "The Hammocks on 20th",
+    "Courtney Greens"
+   ],
+   "lat": 29.633119,
+   "lng": -82.379554,
+   "street": [
+    3751,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Lexington Crossing",
+  "backend": "text_plan_live",
+  "url": "https://www.lexingtoncrossingapartments.com/floor-plans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Hammocks on 34th",
+  "backend": "appfolio_smart",
+  "url": "https://hammockson34th.com/check-availability/",
+  "params": {
+   "portal": "https://atriummanagement.appfolio.com",
+   "names": [
+    "The Hammocks on 34th",
+    "Summer Place"
+   ],
+   "lat": 29.616194,
+   "lng": -82.371043,
+   "street": [
+    3316,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Quarters",
+  "backend": "leaseleads_embed",
+  "url": "https://thequartersgainesville.com/floor-plans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Hammocks Off Newberry",
+  "backend": "appfolio_smart",
+  "url": "https://hammocksoffnewberry.com/check-availability/",
+  "params": {
+   "portal": "https://atriummanagement.appfolio.com",
+   "names": [
+    "The Hammocks Off Newberry",
+    "Hammocks off Newberry",
+    "Fox Hollow Apartments"
+   ],
+   "lat": 29.651807,
+   "lng": -82.419732,
+   "street": [
+    7301,
+    "university"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Windsor Hall Dorms",
+  "backend": "range_fallback",
+  "url": "https://www.windsorhalldorms.com/",
+  "params": {
+   "urls": [
+    "https://www.windsorhalldorms.com/"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "2nd Avenue Centre",
+  "backend": "acc_lightning",
+  "url": "https://www.americancampus.com/student-apartments/fl/gainesville/2nd-avenue-centre/floor-plans",
+  "params": {
+   "list_id": 541
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Ridgemar Commons",
+  "backend": "range_fallback",
+  "url": "https://www.aspensquare.com/apartments/florida/gainesville/ridgemar-commons",
+  "params": {
+   "urls": [
+    "https://www.aspensquare.com/apartments/florida/gainesville/ridgemar-commons/floor-plans/the-city",
+    "https://www.aspensquare.com/apartments/florida/gainesville/ridgemar-commons/floor-plans/the-chalet"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Boardwalk",
+  "backend": "sightmap",
+  "url": "https://www.boardwalkapt.com/gainesville/boardwalk/conventional/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/6m9pzrzqwk1/sightmaps/13735"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Hammocks off 6th",
+  "backend": "appfolio_smart",
+  "url": "https://hammocksoff6th.com/check-availability/",
+  "params": {
+   "portal": "https://atriummanagement.appfolio.com",
+   "names": [
+    "The Hammocks off 6th",
+    "Gator Village"
+   ],
+   "lat": 29.672105,
+   "lng": -82.328555,
+   "street": [
+    321,
+    "nw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Zaya Gainesville",
+  "backend": "text_plan_live",
+  "url": "https://zayagainesville.com/floor-plans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Hammocks by Butler",
+  "backend": "appfolio_smart",
+  "url": "https://hammocksbybutler.com/check-availability/",
+  "params": {
+   "portal": "https://atriummanagement.appfolio.com",
+   "names": [
+    "The Hammocks by Butler",
+    "Sundowne Villas"
+   ],
+   "lat": 29.629447,
+   "lng": -82.375971,
+   "street": [
+    3600,
+    "windmeadows"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Marlow Gainesville",
+  "backend": "rentcafe_cards",
+  "url": "https://www.themarlowgainesville.com/floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "StadiumHouse",
+  "backend": "range_fallback",
+  "url": "https://stadiumhousegainesville.com/",
+  "params": {
+   "urls": [
+    "https://stadiumhousegainesville.com/floor-plans/",
+    "https://stadiumhousegainesville.com/floor-plan/d1-hpqcfg/",
+    "https://stadiumhousegainesville.com/floor-plan/a1-volbhs/",
+    "https://stadiumhousegainesville.com/floor-plan/b1-d8fb2g/",
+    "https://stadiumhousegainesville.com/floor-plan/b2-by1cao/",
+    "https://stadiumhousegainesville.com/floor-plan/c1-wikuhp/",
+    "https://stadiumhousegainesville.com/floor-plan/d2-abarkc/",
+    "https://stadiumhousegainesville.com/floor-plan/e1-ooy8jp/"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Ufora Gainesville",
+  "backend": "text_plan_live",
+  "url": "https://liveufora.com/floor-plans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Cooperative Living Organization",
+  "backend": "range_fallback",
+  "url": "https://cloliving.org/",
+  "params": {
+   "urls": [
+    "https://cloliving.org/about/rates/"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Arbor Park",
+  "backend": "sightmap",
+  "url": "https://www.arborpark.com/gainesville/arbor-park/conventional/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/z40vl4xlple/sightmaps/13733"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Arlington Square",
+  "backend": "sightmap",
+  "url": "https://www.arlingtonsquare.org/find-your-floor-plan",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/l8epm274w6d/sightmaps/126632"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Arbor Apartments",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://arborgainesville.securecafe.com/onlineleasing/arbor-apartments-list/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Madison Pointe",
+  "backend": "sightmap",
+  "url": "https://www.madisonpointe.org/gainesville/madison-pointe/conventional/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/m1ywyrz1pq0/sightmaps/13725"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Varsity House",
+  "backend": "gogetter_wc_floorplans",
+  "url": "https://varsityhousegainesville.com/rates-floorplans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Liv Apartments",
+  "backend": "duda_appfolio_feed",
+  "url": "http://www.livgnv.com/availability",
+  "params": {
+   "feed_url": "https://www.livgnv.com/rts/collections/public/c1fba9ea/runtime/collection/appfolio-listings/query-data?pageSize=100",
+   "address_match": [
+    "Liv Apartments",
+    "1902 SW"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Redpoint Gainesville",
+  "backend": "ion_wp",
+  "url": "https://redpoint-gainesville.com/rates-floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Treebecka Park Apartments",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://treebeckapark.securecafe.com/onlineleasing/treebecka-park/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Bentwood Apartments",
+  "backend": "appfolio_smart",
+  "url": "http://www.phoenixsouth.com/bentwood-apartments",
+  "params": {
+   "portal": "https://phoenixsouth.appfolio.com",
+   "names": [
+    "Bentwood Apartments"
+   ],
+   "lat": 29.651835,
+   "lng": -82.415925,
+   "street": [
+    6929,
+    "university"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Reflections",
+  "backend": "rentcafe_cards",
+  "url": "https://www.reflections-apts.com/floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Gator Palms Apartments",
+  "backend": "range_fallback",
+  "url": "http://www.gatorpalms.com/",
+  "params": {
+   "urls": [
+    "http://www.gatorpalms.com/"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Osler Apartments",
+  "backend": "appfolio_smart",
+  "url": "https://theosler.apartments/availability",
+  "params": {
+   "portal": "https://aligncommunities.appfolio.com",
+   "names": [
+    "The Osler Apartments"
+   ],
+   "lat": 29.634544,
+   "lng": -82.34138,
+   "street": [
+    1430,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Commons",
+  "backend": "appfolio_smart",
+  "url": "http://www.thecommonsapartmentsgainesville.com/floorplans/",
+  "params": {
+   "portal": "https://roselyfemgmt.appfolio.com",
+   "names": [
+    "The Commons",
+    "Country Gardens"
+   ],
+   "lat": 29.633944,
+   "lng": -82.34277,
+   "street": [
+    2001,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Georgetown Apartments",
+  "backend": "range_fallback",
+  "url": "http://www.georgetowngainesville.com/",
+  "params": {
+   "urls": [
+    "http://georgetowngainesville.com/2-bedrooms-apartments-gainsville-florida/"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Bivens Cove",
+  "backend": "sightmap",
+  "url": "https://www.bivenscove.com/gainesville/bivens-cove/conventional/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/l27vqk49vox/sightmaps/13734"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Archer Court Apartments",
+  "backend": "g5_sniff",
+  "url": "https://www.morgan-properties.com/apartments/fl/gainesville/archer-court/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Bridgelight Apartments",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://bridgelightapts.securecafe.com/onlineleasing/bridgelight-townhomes/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Cobblestone",
+  "backend": "sightmap",
+  "url": "https://www.cobblestonegainesville.com/gainesville/cobblestone/conventional/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/nrkwnngewd2/sightmaps/13719"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Ridge",
+  "backend": "range_fallback",
+  "url": "https://www.theridgefl.com/",
+  "params": {
+   "urls": [
+    "https://www.theridgefl.com/floor-plans"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Cottage Grove at Gainesville",
+  "backend": "text_plan_live",
+  "url": "http://cottagegroveatgainesville.com/floorplans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Stoneridge Apartments",
+  "backend": "sightmap",
+  "url": "https://www.stoneridgegainesville.com/floorplans",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/60p7kgeew7n/sightmaps/104430"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Centric on 34th",
+  "backend": "appfolio_smart",
+  "url": "https://centricaptsgainesville.com/floorplans/",
+  "params": {
+   "portal": "https://roselyfemgmt.appfolio.com",
+   "names": [
+    "Centric on 34th",
+    "Gateway at Glades"
+   ],
+   "lat": 29.616721,
+   "lng": -82.373256,
+   "street": [
+    3415,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Greenwich Green",
+  "backend": "sightmap",
+  "url": "https://www.greenwichgreen.net/gainesville/greenwich-green/conventional/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/60p7k1new7n/sightmaps/101542"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Uptown Village Apartments",
+  "backend": "sightmap",
+  "url": "https://www.uptowngainesville.com/floor-plans",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/jlw0nmkjp2y/sightmaps/116939"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Laurels",
+  "backend": "sightmap",
+  "url": "https://www.thelaurelsgainesville.com/gainesville/the-laurels/conventional/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/zdqw901zwo9/sightmaps/13726"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Vibe at Celebration Pointe",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://thevibeatcelebrationpointe.securecafe.com/onlineleasing/the-vibe-at-celebration-pointe-0/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Evergreen Westside",
+  "backend": "sightmap",
+  "url": "https://www.evergreenwestsideapartments.com/apartments/fl/gainesville/floor-plans",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/dqw9731zvo9/sightmaps/102250"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Noble on Newberry",
+  "backend": "jonah_detail_json",
+  "url": "https://nobleonnewberry.com/floorplans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Arbours at Tumblin Creek",
+  "backend": "rentcafe_cards",
+  "url": "https://www.arboursattumblincreek.com/floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Square One Apartment Homes",
+  "backend": "rentcafe_cards",
+  "url": "https://www.squareoneapartments.com/floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Lofts",
+  "backend": "appfolio_smart",
+  "url": "http://www.theloftsapartmentsgainesville.com/floorplans/",
+  "params": {
+   "portal": "https://roselyfemgmt.appfolio.com",
+   "names": [
+    "The Lofts",
+    "Archer Woods"
+   ],
+   "lat": 29.62976,
+   "lng": -82.368892,
+   "street": [
+    3020,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Silver Creek Apartments",
+  "backend": "appfolio_smart",
+  "url": "https://silvercreekgainesville.apartments/availability",
+  "params": {
+   "portal": "https://aligncommunities.appfolio.com",
+   "names": [
+    "Silver Creek Apartments"
+   ],
+   "lat": 29.627708,
+   "lng": -82.367679,
+   "street": [
+    3009,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Hickory Place Apartments",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://hickoryplacebyelon.securecafe.com/onlineleasing/hickory-place/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Arbor East Apartments",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://arborgainesville.securecafe.com/onlineleasing/arbor-apartments-list/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Polos of Gainesville",
+  "backend": "sightmap",
+  "url": "https://www.thepolosgainesville.com/gainesville/the-polos/conventional/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/4yjp26n9wxl/sightmaps/13764"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Park",
+  "backend": "appfolio_smart",
+  "url": "http://www.theparkapartmentsgainesville.com/floorplans/",
+  "params": {
+   "portal": "https://roselyfemgmt.appfolio.com",
+   "names": [
+    "The Park",
+    "Southwest Villas"
+   ],
+   "lat": 29.633257,
+   "lng": -82.377964,
+   "street": [
+    3643,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Point Apartments",
+  "backend": "appfolio_smart",
+  "url": "http://www.thepointapartmentsgainesville.com/floorplans/",
+  "params": {
+   "portal": "https://roselyfemgmt.appfolio.com",
+   "names": [
+    "The Point Apartments",
+    "Rocky Point"
+   ],
+   "lat": 29.622774,
+   "lng": -82.369535,
+   "street": [
+    3100,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Cypress Glen Apartments",
+  "backend": "range_fallback",
+  "url": "http://www.cypressglenapartments.com/",
+  "params": {
+   "urls": [
+    "https://www.cypressglenapartments.com/availability"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Century Town Center",
+  "backend": "sightmap",
+  "url": "https://www.centurytowncenter.com/floorplans",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/6m9pz852pk1/sightmaps/5722"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Silver Springs Apartments",
+  "backend": "appfolio_smart",
+  "url": "https://silversprings.apartments/availability",
+  "params": {
+   "portal": "https://aligncommunities.appfolio.com",
+   "names": [
+    "Silver Springs Apartments",
+    "Palm Villas"
+   ],
+   "lat": 29.615103,
+   "lng": -82.368273,
+   "street": [
+    4203,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Dream Gainesville",
+  "backend": "jonah_detail_json",
+  "url": "https://dreamgainesville.com/floorplans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Whisperwood Apartments",
+  "backend": "appfolio_smart",
+  "url": "https://whisperwood.prospectportal.com/",
+  "params": {
+   "portal": "https://smgpm.appfolio.com",
+   "names": [
+    "Whisperwood Apartments"
+   ],
+   "lat": 29.680297,
+   "lng": -82.386597,
+   "street": [
+    4100,
+    "nw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Element at Celebration Pointe",
+  "backend": "text_plan_live",
+  "url": "https://www.elementatcelebrationpointe.com/floor-plans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Earl Apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.theearl.apartments/floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Villas at Ashton Square",
+  "backend": "appfolio_smart",
+  "url": "https://www.villasashtonsquare.com/floor-plans",
+  "params": {
+   "portal": "https://communitysquare.appfolio.com",
+   "names": [
+    "Villas at Ashton Square"
+   ],
+   "lat": 29.651826,
+   "lng": -82.416583,
+   "street": [
+    6933,
+    "university"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Magnolia Place Townhomes",
+  "backend": "rentcafe_cards",
+  "url": "https://www.magnoliaplacetownhome.com/floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "MAA Steeplegate",
+  "backend": "sightmap",
+  "url": "https://www.maac.com/florida/gainesville/maa-steeplegate/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/n9w6my5mv71/sightmaps/25911"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Hammocks at Camelot",
+  "backend": "appfolio_smart",
+  "url": "https://www.hammocksatcamelot.com/check-availability/",
+  "params": {
+   "portal": "https://atriummanagement.appfolio.com",
+   "names": [
+    "Hammocks at Camelot",
+    "Village 34"
+   ],
+   "lat": 29.648188,
+   "lng": -82.373121,
+   "street": [
+    328,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Brookwood Terrace Apartments",
+  "backend": "range_fallback",
+  "url": "http://www.brookwoodterraceapts.com/",
+  "params": {
+   "urls": [
+    "http://www.brookwoodterraceapts.com/"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Cypress Villas",
+  "backend": "appfolio_smart",
+  "url": "https://cypressvillas.apartments/availability",
+  "params": {
+   "portal": "https://aligncommunities.appfolio.com",
+   "names": [
+    "Cypress Villas",
+    "Whispering Pines"
+   ],
+   "lat": 29.62069,
+   "lng": -82.357176,
+   "street": [
+    2330,
+    "sw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Natura by Murbeck",
+  "backend": "text_plan_live",
+  "url": "https://www.naturabymurbeck.com/floor-plans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "23West",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://www.rentcafe.com/onlineleasing/23-west/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "MAA Magnolia Parke",
+  "backend": "sightmap",
+  "url": "https://www.maac.com/florida/gainesville/maa-magnolia-parke/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/zlpo5eq8vg4/sightmaps/25639"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Residences at Markets West",
+  "backend": "jonah_detail_json",
+  "url": "https://www.residencesatmarketswest.com/floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Tower 24 Apartments",
+  "backend": "range_fallback",
+  "url": "https://www.24tower.com/",
+  "params": {
+   "urls": [
+    "https://www.24tower.com/floor-plans/"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Wilbury Apartments",
+  "backend": "appfolio_smart",
+  "url": "https://www.thewilbury.apartments/availability",
+  "params": {
+   "portal": "https://aligncommunities.appfolio.com",
+   "names": [
+    "The Wilbury Apartments"
+   ],
+   "lat": 29.678924,
+   "lng": -82.331911,
+   "street": [
+    2846,
+    "nw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "The Elizabeth Apartments",
+  "backend": "appfolio_smart",
+  "url": "https://theelizabeth.apartments/availability",
+  "params": {
+   "portal": "https://aligncommunities.appfolio.com",
+   "names": [
+    "The Elizabeth Apartments"
+   ],
+   "lat": 29.669019,
+   "lng": -82.334887,
+   "street": [
+    1820,
+    "nw"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Tivoli Apartments",
+  "backend": "sightmap",
+  "url": "https://www.tivoligainesville.com/floorplans",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/8epm6ogev6d/sightmaps/104840"
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Sweetwater on 16th",
+  "backend": "rentcafe_cards",
+  "url": "http://www.sweetwateron16th.net/floorplans",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "The Katherine Apartments",
+  "backend": "appfolio_smart",
+  "url": "https://thekatherine.apartments/availability",
+  "params": {
+   "portal": "https://aligncommunities.appfolio.com",
+   "names": [
+    "The Katherine Apartments",
+    "Pine Forest Homes"
+   ],
+   "lat": 29.69217,
+   "lng": -82.324519,
+   "street": [
+    4203,
+    "ne"
+   ]
+  },
+  "extractor_type": null
+ },
+ {
+  "name": "Park Lane",
+  "backend": "jonah_detail_json",
+  "url": "https://www.parklaneapts.com/floorplans/",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Eagle Point Villas",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://eaglepointvillas.securecafe.com/onlineleasing/eagle-point-villas/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "88th Street Cottages",
+  "backend": "rentcafe_fp_detail",
+  "url": "https://88thstreetcottages.securecafe.com/onlineleasing/88th-street-cottages/floorplans.aspx",
+  "params": {},
+  "extractor_type": null
+ },
+ {
+  "name": "Santa Fe Trace",
+  "backend": "duda_appfolio_feed",
+  "url": "https://www.santafetrace.com/availability",
+  "params": {
+   "feed_url": "https://www.santafetrace.com/rts/collections/public/33b3bcd7/runtime/collection/appfolio-listings/query-data?pageSize=100",
+   "address_match": [
+    "Santa Fe Trace",
+    "3310 NW"
+   ]
+  },
+  "extractor_type": null
+ }
+]

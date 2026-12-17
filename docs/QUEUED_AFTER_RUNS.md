@@ -5,7 +5,7 @@ Start only when all three campus agents have finished. Then add the ASU and OSU 
 build the adapters, re-run `refresh_listings.py` for every campus they touch, and confirm UT and A&M rows don't change.
 
 The layouts themselves (markers, where the data is, how to read it) are documented in
-`docs/PLAYBOOK_2_ENRICHMENT.md` §4, "Layouts seen, no adapter yet". Move each row into the extractor catalog when it is built.
+`docs/PLAYBOOK.md (Part 2)` §4, "Layouts seen, no adapter yet". Move each row into the extractor catalog when it is built.
 
 ## 1. Missing listing adapters: UCF list, 7 site layouts (`data/ucf/stage2_adapter_missing.json` has the evidence) - DONE 2026-12-14
 
@@ -54,7 +54,7 @@ From `data/<campus>/pricing_second_pass.json` (verdict `found_priced_source`). N
 `udr_floorplans`, `resman_portal`, `rates_table_rows`, `krg_units`, `zrs_fp_cards`; reused `appfolio_smart`, `entrata_fp_cards`,
 `rentcafe_fp_detail`. Each pin verified live with `locked_scrape.scrape_property` (`locked_from:
 <campus>_second_pass_verified_2026-12-14`), `floorplans_url` + `listing_note` in `resolutions.json`. Layouts are in
-PLAYBOOK_2 §4. Picked up by the next `refresh_listings.py` of each campus (not run here). Riverwind is a locator source
+PLAYBOOK Part 2 §4. Picked up by the next `refresh_listings.py` of each campus (not run here). Riverwind is a locator source
 (`source_type: local_apartment_locator`): pull it if locators are ruled out. NorthView rows are per semester.
 
 - [x] ASU 525 Town Lake (`525-town-lake`): `text_rows`, 1/1 rows priced, advertised range; locked
@@ -120,7 +120,7 @@ From `data/<campus>/third_pass.json`. New opt-in backends: `mri_prospectconnect`
 `pdf_plan_links` (end of `layout_only.py`); `text_rows` gained `pdf_link` + `fetch: pdf_text`; `refresh_listings.py` honors the
 pin flag `no_page_images`. Reused `appfolio_units`, `plan_gallery`. Pins `locked_from: <campus>_third_pass_verified_2026-12-14`,
 `floorplans_url` + `listing_note` in `resolutions.json`, merged with `refresh_listings.py --only ... --patch`. 3 UT + 3 A&M
-locked pins give identical rows before/after. Catalog rows in PLAYBOOK_2 §4.
+locked pins give identical rows before/after. Catalog rows in PLAYBOOK Part 2 §4.
 
 - [x] ASU Tempe Palms Apartments (`tempe-palms-apartments`): `text_rows` on `tempepalmsaz.com/items`, 2/2 rows priced, plan rent per unit (1BR $1,300, 2BR $1,650), all utilities included (in the note); `no_page_images`; locked
 - [x] ASU The Ivy Apartments (`the-ivy-apartments`): `appfolio_units` (Sundial, `1116 E Lemon St`), 2/2 rows priced, listed unit; locked

@@ -1,0 +1,3508 @@
+[
+ {
+  "objectID": "cedar-village-apartments",
+  "property_name": "Cedar Village Apartments",
+  "address": "1000 Village Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.cedarvillage.com/availability",
+  "params": {
+   "embed": "gow3ogz1w2m",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_e78a7b41"
+ },
+ {
+  "objectID": "river-park-apartments",
+  "property_name": "River Park Apartments",
+  "address": "251 River St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.liveriverparkapartments.com/availability",
+  "params": {
+   "embed": "m9pz8zezpk1",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment",
+   "plan_match": "River Park"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_3aa820f6"
+ },
+ {
+  "objectID": "eden-roc-apartments",
+  "property_name": "Eden Roc Apartments",
+  "address": "252 River St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.liveedenrocapartments.com/availability",
+  "params": {
+   "embed": "m9pz8zezpk1",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment",
+   "plan_match": "Eden Roc"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_bdffb82c"
+ },
+ {
+  "objectID": "cedar-greens",
+  "property_name": "Cedar Greens",
+  "address": "1135 E Michigan Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.cedargreensapartments.com/availability",
+  "params": {
+   "embed": "8xvr55lqwjk",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_9640b867"
+ },
+ {
+  "objectID": "the-oaks-apartments",
+  "property_name": "The Oaks Apartments",
+  "address": "136 Reniger Ct, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.oaksmsu.com/availability",
+  "params": {
+   "embed": "r5v56ok3pny",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_7fccf28f"
+ },
+ {
+  "objectID": "capitol-villa-apartments",
+  "property_name": "Capitol Villa Apartments",
+  "address": "1700 E Grand River Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.capitolvillaapartments.com/availability",
+  "params": {
+   "embed": "rxwj5rk0v1e",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_bf61fd13"
+ },
+ {
+  "objectID": "collingwood-apartments",
+  "property_name": "Collingwood Apartments",
+  "address": "2771 Northwind Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.collingwoodapartments.com/availability",
+  "params": {
+   "embed": "10pdq0nlw2z",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_02b87fb6"
+ },
+ {
+  "objectID": "berrytree",
+  "property_name": "Berrytree",
+  "address": "2950 Whitehall Dr, Okemos, MI 48864",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.berrytreeapartments.com/availability",
+  "params": {
+   "embed": "r5v560dzpny",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment",
+   "plan_match": "Berrytree Apartments"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_69d2b021"
+ },
+ {
+  "objectID": "waterbury-place",
+  "property_name": "Waterbury Place",
+  "address": "2950 Mt Hope Rd, Okemos, MI 48864",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.waterburyplaceapartments.com/availability",
+  "params": {
+   "embed": "r5v560dzpny",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment",
+   "plan_match": "Waterbury Place"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_d2c696ba"
+ },
+ {
+  "objectID": "the-hamptons",
+  "property_name": "The Hamptons",
+  "address": "4480 Hagadorn Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.livehamptonsapartments.com/availability",
+  "params": {
+   "embed": "r5v560dzpny",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment",
+   "plan_match": "The Hamptons"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_6fdeeff0"
+ },
+ {
+  "objectID": "abbott-pointe",
+  "property_name": "Abbott Pointe",
+  "address": "204 E Pointe Ln, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.abbottpointeapartments.com/availability",
+  "params": {
+   "embed": "y8px8ldmv19",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_1f44f1d7"
+ },
+ {
+  "objectID": "riverwalk",
+  "property_name": "Riverwalk",
+  "address": "232 S Clippert St, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.liveriverwalkapartments.com/availability",
+  "params": {
+   "embed": "8xvr559qwjk",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_78f292ae"
+ },
+ {
+  "objectID": "glenwood",
+  "property_name": "Glenwood",
+  "address": "4632 Hagadorn Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.liveglenwoodapartments.com/availability",
+  "params": {
+   "embed": "n9w634zjw71",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_8f5bb72b"
+ },
+ {
+  "objectID": "woodbrook-village",
+  "property_name": "Woodbrook Village",
+  "address": "1705 Coolidge Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.woodbrookvillage.com/availability",
+  "params": {
+   "embed": "n9w63rkew71",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_eff94659"
+ },
+ {
+  "objectID": "campus-hill-apartments",
+  "property_name": "Campus Hill Apartments",
+  "address": "4965 Campus Hill Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.livecampushillapartments.com/availability",
+  "params": {
+   "embed": "9zw4zz99v87",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment",
+   "plan_match": "^(?!TEMP)"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_b037a55e"
+ },
+ {
+  "objectID": "carriage-hill-east",
+  "property_name": "Carriage Hill East",
+  "address": "6080 Carriage Hill Dr, East Lansing, MI 48823",
+  "building_type": "condo",
+  "backend": "sightmap_shared",
+  "url": "https://www.carriagehilleast.com/availability",
+  "params": {
+   "embed": "yjp2dgd9vxl",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_69552d51"
+ },
+ {
+  "objectID": "the-vista-at-the-heights",
+  "property_name": "The Vista at the Heights",
+  "address": "2505 Showtime Dr, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.vistaattheheights.com/availability",
+  "params": {
+   "embed": "yjp2dgz5vxl",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_4498cd88"
+ },
+ {
+  "objectID": "newton-place-apartments",
+  "property_name": "Newton Place Apartments",
+  "address": "6276 Newton Rd, Haslett, MI 48840",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.livenewtonplace.com/availability",
+  "params": {
+   "embed": "27vq1726wox",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_087dcbcb"
+ },
+ {
+  "objectID": "okemos-grand-reserve",
+  "property_name": "Okemos Grand Reserve",
+  "address": "1580 Woodland Wy, Okemos, MI 48864",
+  "building_type": "condo",
+  "backend": "sightmap_shared",
+  "url": "https://www.okemosgrandreserve.com/availability",
+  "params": {
+   "embed": "zlporom4pg4",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_6e61b62b"
+ },
+ {
+  "objectID": "arbor-glen-apartments",
+  "property_name": "Arbor Glen Apartments",
+  "address": "295 Arbor Glen Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.arborglenapartments.com/availability",
+  "params": {
+   "embed": "rkwn1d1epd2",
+   "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_3078b354"
+ },
+ {
+  "objectID": "haslett-arms-apartments",
+  "property_name": "Haslett Arms Apartments",
+  "address": "135 Collingwood Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.haslettarmsapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_9c56de65"
+ },
+ {
+  "objectID": "cedar-street-apartments",
+  "property_name": "Cedar Street Apartments",
+  "address": "220 Cedar St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.cedarstreetapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:4|four)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "4 Bedroom",
+     "label": "4 Bedroom",
+     "beds": 4,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_539b1cbe"
+ },
+ {
+  "objectID": "campus-view-apartments",
+  "property_name": "Campus View Apartments",
+  "address": "324 E Michigan Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livecampusviewapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "3 Bedroom",
+     "label": "3 Bedroom",
+     "beds": 3,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_f9026d76"
+ },
+ {
+  "objectID": "studio-house-apartments",
+  "property_name": "Studio House Apartments",
+  "address": "223 Delta St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.studiohouseapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "\\bstudios?\\b",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_dbf32ce9"
+ },
+ {
+  "objectID": "university-terrace",
+  "property_name": "University Terrace",
+  "address": "414 East Michigan Avenue East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveuniversityterraceapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "3 Bedroom",
+     "label": "3 Bedroom",
+     "beds": 3,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_4bd70ebe"
+ },
+ {
+  "objectID": "americana-apartments",
+  "property_name": "Americana Apartments",
+  "address": "1128 Victor St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveamericanaapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "3 Bedroom",
+     "label": "3 Bedroom",
+     "beds": 3,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_1f8b5276"
+ },
+ {
+  "objectID": "woodmere-apartments",
+  "property_name": "Woodmere Apartments",
+  "address": "139 Woodmere Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livewoodmereapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_1d5ddeb2"
+ },
+ {
+  "objectID": "park-place-apartments",
+  "property_name": "Park Place Apartments",
+  "address": "1654 E Grand River Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveriverwalkapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "starts at Park Place! Explore spacious 3-bedroom apartments starting at just \\$ ?(?P<price>[\\d,]+) per person",
+     "name": "3 Bedroom",
+     "label": "3 Bedroom",
+     "beds": 3
+    }
+   ],
+   "note": "per person (DTN banner for Park Place)",
+   "price_basis": "advertised_from",
+   "fallback": {
+    "backend": "text_rows",
+    "url": "https://www.liveparkplaceapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "3 Bedroom",
+       "label": "3 Bedroom",
+       "beds": 3,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    }
+   }
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_13a5a173"
+ },
+ {
+  "objectID": "east-knolls",
+  "property_name": "East Knolls",
+  "address": "430 Glenmoor Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.eastknollsapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_e97216cc"
+ },
+ {
+  "objectID": "delta-arms-apartments",
+  "property_name": "Delta Arms Apartments",
+  "address": "233 Delta St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.deltaarmsapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_957584e0"
+ },
+ {
+  "objectID": "waters-edge-apartments",
+  "property_name": "Waters Edge Apartments",
+  "address": "1050 Waters Edge Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livewatersedgeapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_c18cb079"
+ },
+ {
+  "objectID": "west-village",
+  "property_name": "West Village",
+  "address": "351 Oakhill Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.westvillageapartmentsmsu.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "\\bstudios?\\b",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_b05b8c9c"
+ },
+ {
+  "objectID": "beechwood-apartments",
+  "property_name": "Beechwood Apartments",
+  "address": "1130 Beech St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livebeechwoodapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_073d05c1"
+ },
+ {
+  "objectID": "trowbridge-lofts-apartments",
+  "property_name": "Trowbridge Lofts Apartments",
+  "address": "1040 Trowbridge Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.live300grandapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "starts at Trowbridge Lofts! Explore spacious 2-bedroom apartments starting at just \\$ ?(?P<price>[\\d,]+) per person",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "per person (DTN banner for Trowbridge Lofts)"
+    },
+    {
+     "pattern": "With studio, 1, and 2-bedroom floor plans",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "DTN site names the layout, prints no rent",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "With studio, 1, and 2-bedroom floor plans",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent",
+     "price_basis": "base"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "urls": [
+    "https://www.live300grandapartments.com/",
+    "https://www.livetrowbridgelofts.com/"
+   ]
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_a01c2afa"
+ },
+ {
+  "objectID": "courtyard-flatlets-apartments",
+  "property_name": "Courtyard Flatlets Apartments",
+  "address": "129 Highland Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.courtyardflatlets.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "\\bstudios?\\b",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_ccfec7c9"
+ },
+ {
+  "objectID": "oakridge-apartments",
+  "property_name": "Oakridge Apartments",
+  "address": "1250 Oak Ridge Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveoakridgeapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_394f8ec3"
+ },
+ {
+  "objectID": "the-linden",
+  "property_name": "The Linden",
+  "address": "1275 Oak Ridge Ave, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livelindenapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent",
+     "baths": 2
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_69b05351"
+ },
+ {
+  "objectID": "auburn-place",
+  "property_name": "Auburn Place",
+  "address": "208 W Saginaw St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.auburnplaceapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "\\bstudios?\\b",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_482d4cd2"
+ },
+ {
+  "objectID": "north-pointe-apartments",
+  "property_name": "North Pointe Apartments",
+  "address": "1230 Haslett Rd, East Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livenorthpointeapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "\\bstudios?\\b",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_76943a3b"
+ },
+ {
+  "objectID": "the-lodges",
+  "property_name": "The Lodges",
+  "address": "3120 Holiday Dr, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.lodgesapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "\\bstudios?\\b",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_5274fda3"
+ },
+ {
+  "objectID": "the-pines",
+  "property_name": "The Pines",
+  "address": "1850 Abbot Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livethepinesapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_1fc4a97d"
+ },
+ {
+  "objectID": "olde-farm-apartments",
+  "property_name": "Olde Farm Apartments",
+  "address": "6180 Gossard Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.oldefarmapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "\\bstudios?\\b",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_ea3635b7"
+ },
+ {
+  "objectID": "burnt-tree",
+  "property_name": "Burnt Tree",
+  "address": "2430 E Burnt Tree Ln, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.burnttreeapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_e95e73c4"
+ },
+ {
+  "objectID": "woodside-apartments",
+  "property_name": "Woodside Apartments",
+  "address": "1790 Woodside Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.woodsidenorthapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_f5e33d28"
+ },
+ {
+  "objectID": "stoneridge",
+  "property_name": "Stoneridge",
+  "address": "1547 N Hagadorn Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livestoneridgeapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_06492f8e"
+ },
+ {
+  "objectID": "eastpoint-townlets",
+  "property_name": "Eastpoint Townlets",
+  "address": "1732 Cambria Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.eastpointtownlets.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "\\bstudios?\\b",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_157236fc"
+ },
+ {
+  "objectID": "eastwind",
+  "property_name": "Eastwind",
+  "address": "1551 E Lansing Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveeastwindapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_43381b41"
+ },
+ {
+  "objectID": "valley-forge",
+  "property_name": "Valley Forge",
+  "address": "1031 W Lake Lansing Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.valleyforgeapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_95c1e3d9"
+ },
+ {
+  "objectID": "300-grand",
+  "property_name": "300 Grand",
+  "address": "300 W Grand River Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.live300grandapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent",
+     "baths": 2
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_4767b098"
+ },
+ {
+  "objectID": "beech-townhomes",
+  "property_name": "Beech Townhomes",
+  "address": "1122 Beech St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.beechtownhomes.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_cb274559"
+ },
+ {
+  "objectID": "old-canton-apartments",
+  "property_name": "Old Canton Apartments",
+  "address": "1342 Old Canton Ln, East Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.oldcantonapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:4|four)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "4 Bedroom",
+     "label": "4 Bedroom",
+     "beds": 4,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_b61428f3"
+ },
+ {
+  "objectID": "albert-apartments",
+  "property_name": "Albert Apartments",
+  "address": "551 Albert Ave, East Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livealbertapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_d109d50c"
+ },
+ {
+  "objectID": "holiday-townhomes",
+  "property_name": "Holiday Townhomes",
+  "address": "3218 Holiday Dr, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveholidaytownhomes.com/gallery",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_cda76588"
+ },
+ {
+  "objectID": "cambria-townhomes",
+  "property_name": "Cambria Townhomes",
+  "address": "1530 Cambria Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.cambriatownhomes.com/gallery",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_32e04cb8"
+ },
+ {
+  "objectID": "1016-chester",
+  "property_name": "1016 Chester",
+  "address": "1016 Chester Rd, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.1016chesterapartments.com/floorplans",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) BED \\| (?P<baths>\\d) BATH \\| (?P<sqft>[\\d,]+) SF",
+     "label": "{beds} Bedroom",
+     "note": "DTN site names the layout, prints no rent"
+    },
+    {
+     "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base",
+   "urls": [
+    "https://www.1016chesterapartments.com/floorplans",
+    "https://www.1016chesterapartments.com/"
+   ]
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_9e6c5a69"
+ },
+ {
+  "objectID": "brookport-apartments",
+  "property_name": "Brookport Apartments",
+  "address": "1308 Haslett Rd, East Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.brookportapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_93427cf1"
+ },
+ {
+  "objectID": "ambassador-apartments",
+  "property_name": "Ambassador Apartments",
+  "address": "1028 Chester Rd, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveambassadorapartments.com/floorplans",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) BED \\| (?P<baths>\\d) BATH \\| (?P<sqft>[\\d,]+) SF",
+     "label": "{beds} Bedroom",
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_3cdefd91"
+ },
+ {
+  "objectID": "okemos-village-apartments",
+  "property_name": "Okemos Village Apartments",
+  "address": "1804 Hamilton Rd, Okemos, MI 48864",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.okemosvillageapartments.com/floorplans",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) BED \\| (?P<baths>\\d) BATH \\| (?P<sqft>[\\d,]+) SF",
+     "label": "{beds} Bedroom",
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_e10ebc77"
+ },
+ {
+  "objectID": "countryway-east-apartments",
+  "property_name": "Countryway East Apartments",
+  "address": "4800 Country Way, Okemos, MI 48864",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.countrywayeastapartments.com/floorplans",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) BED \\| (?P<baths>\\d) BATH \\| (?P<sqft>[\\d,]+) SF",
+     "label": "{beds} Bedroom",
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_c631312c"
+ },
+ {
+  "objectID": "pine-lane",
+  "property_name": "Pine Lane",
+  "address": "2512 Lake Lansing Rd, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.livepinelane.com/floorplans",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) BED \\| (?P<baths>\\d) BATH \\| (?P<sqft>[\\d,]+) SF",
+     "label": "{beds} Bedroom",
+     "note": "DTN site names the layout, prints no rent"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_e33203e2"
+ },
+ {
+  "objectID": "the-view-on-collins",
+  "property_name": "The View on Collins",
+  "address": "4540 Collins Rd, Lansing, MI",
+  "building_type": "apartment",
+  "backend": "greystar_page",
+  "url": "https://www.greystar.com/the-view-on-collins-apartments-lansing-mi/p_22326",
+  "params": {},
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_0de73421"
+ },
+ {
+  "objectID": "campus-village",
+  "property_name": "Campus Village",
+  "address": "1151 E Michigan Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "greystar_page",
+  "url": "https://www.greystar.com/campus-village-e-lansing-east-lansing-mi/p_15734",
+  "params": {},
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_c1aacf2d"
+ },
+ {
+  "objectID": "skyvue",
+  "property_name": "SkyVue",
+  "address": "3165 E Michigan Ave, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "greystar_page",
+  "url": "https://www.greystar.com/skyvue-lansing-mi/p_15717",
+  "params": {},
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_edc0fb77"
+ },
+ {
+  "objectID": "madgrey-apartments",
+  "property_name": "MadGrey Apartments",
+  "address": "3013 Belmar Cir, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/madgrey-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "Property-wide (rent range)",
+     "label": "Property-wide (rent range)",
+     "note": "manager's page, rent range edited February 2026; whole apartment"
+    },
+    {
+     "pattern": "1 BR / 1 Bath",
+     "name": "1 Bed / 1 Bath",
+     "label": "1 Bed / 1 Bath",
+     "beds": 1,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1
+    },
+    {
+     "pattern": "2 BR / 1 Bath",
+     "name": "2 Bed / 1 Bath",
+     "label": "2 Bed / 1 Bath",
+     "beds": 2,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_707606dc"
+ },
+ {
+  "objectID": "blue-spruce-apartments",
+  "property_name": "Blue Spruce Apartments",
+  "address": "1710 Barritt St, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/blue-spruce-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "Property-wide (rent range)",
+     "label": "Property-wide (rent range)",
+     "note": "manager's page, rent range edited February 2026; whole apartment"
+    },
+    {
+     "pattern": "1 BR / 1 Bath",
+     "name": "1 Bed / 1 Bath",
+     "label": "1 Bed / 1 Bath",
+     "beds": 1,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1
+    },
+    {
+     "pattern": "2 BR / 1 Bath",
+     "name": "2 Bed / 1 Bath",
+     "label": "2 Bed / 1 Bath",
+     "beds": 2,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_249478c6"
+ },
+ {
+  "objectID": "mapletree-apartments",
+  "property_name": "Mapletree Apartments",
+  "address": "2500 E Saginaw St, Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/mapletree-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "Property-wide (rent range)",
+     "label": "Property-wide (rent range)",
+     "note": "manager's page, rent range edited February 2026; whole apartment"
+    },
+    {
+     "pattern": "1 BR / 1 Bath",
+     "name": "1 Bed / 1 Bath",
+     "label": "1 Bed / 1 Bath",
+     "beds": 1,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1
+    },
+    {
+     "pattern": "2 BR / 1 Bath",
+     "name": "2 Bed / 1 Bath",
+     "label": "2 Bed / 1 Bath",
+     "beds": 2,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_9bda4e81"
+ },
+ {
+  "objectID": "kimberly-house-apartments",
+  "property_name": "Kimberly House Apartments",
+  "address": "1111 Kimberly Dr, Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/kimberly-house-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "2 Bed / 1 Bath",
+     "label": "2 Bed / 1 Bath",
+     "note": "manager's page, rent range edited February 2026; whole apartment",
+     "beds": 2,
+     "baths": 1
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_1137ac9b"
+ },
+ {
+  "objectID": "woodruff-house-apartments",
+  "property_name": "Woodruff House Apartments",
+  "address": "3009 Woodruff Ave, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/woodruff-house-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "2 Bed / 1 Bath",
+     "label": "2 Bed / 1 Bath",
+     "note": "manager's page, rent range edited February 2026; whole apartment",
+     "beds": 2,
+     "baths": 1
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_8992a48d"
+ },
+ {
+  "objectID": "senate-place-apartments",
+  "property_name": "Senate Place Apartments",
+  "address": "2620 Senate Dr, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/senate-place-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "Property-wide (rent range)",
+     "label": "Property-wide (rent range)",
+     "note": "manager's page, rent range edited February 2026; whole apartment"
+    },
+    {
+     "pattern": "1 BR / 1 Bath",
+     "name": "1 Bed / 1 Bath",
+     "label": "1 Bed / 1 Bath",
+     "beds": 1,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1
+    },
+    {
+     "pattern": "2 BR / 1\\.5 Bath",
+     "name": "2 Bed / 1.5 Bath",
+     "label": "2 Bed / 1.5 Bath",
+     "beds": 2,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1.5
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_ceff5cc8"
+ },
+ {
+  "objectID": "senate-place-ii-apartments",
+  "property_name": "Senate Place II Apartments",
+  "address": "2730 Senate Dr, Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/senate-place-ii-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "2 Bed / 2 Bath",
+     "label": "2 Bed / 2 Bath",
+     "note": "manager's page, rent range edited February 2026; whole apartment",
+     "beds": 2,
+     "baths": 2
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_7134ece4"
+ },
+ {
+  "objectID": "chief-okemos-circle-apartments",
+  "property_name": "Chief Okemos Circle Apartments",
+  "address": "1720 Chief Okemos Circle, Okemos, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/chief-okemos-circle-apts.",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "2 Bedroom (rent range)",
+     "label": "2 Bedroom (rent range)",
+     "note": "manager's page, rent range edited February 2026; whole apartment",
+     "beds": 2
+    },
+    {
+     "pattern": "2 BR / 1\\.5 Bath",
+     "name": "2 Bed / 1.5 Bath",
+     "label": "2 Bed / 1.5 Bath",
+     "beds": 2,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1.5
+    },
+    {
+     "pattern": "2 BR / 2 Bath",
+     "name": "2 Bed / 2 Bath",
+     "label": "2 Bed / 2 Bath",
+     "beds": 2,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 2
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_818e3775"
+ },
+ {
+  "objectID": "white-house-apartments",
+  "property_name": "White House Apartments",
+  "address": "926 Downer Ave, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/white-house-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "Property-wide (rent range)",
+     "label": "Property-wide (rent range)",
+     "note": "manager's page, rent range edited February 2026; whole apartment"
+    },
+    {
+     "pattern": "including studio, 1-bedroom",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "unit type on the manager's page; the rent range is for the whole property"
+    },
+    {
+     "pattern": "1-bedroom/1-bath",
+     "name": "1 Bed / 1 Bath",
+     "label": "1 Bed / 1 Bath",
+     "beds": 1,
+     "note": "unit type on the manager's page; the rent range is for the whole property",
+     "baths": 1
+    },
+    {
+     "pattern": "rare 4-bedroom unit",
+     "name": "4 Bedroom",
+     "label": "4 Bedroom",
+     "beds": 4,
+     "note": "unit type on the manager's page; the rent range is for the whole property"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_6ea07f9b"
+ },
+ {
+  "objectID": "amber-square-apartments-townhomes",
+  "property_name": "Amber Square Apartments & Townhomes",
+  "address": "2601 E Grand River Ave, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.morleighinc.com/properties-1/amber-square-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Downer Ave[^$]{0,60}Rent (?:Eastside of Lansing|Okemos) \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "Property-wide (rent range)",
+     "label": "Property-wide (rent range)",
+     "note": "manager's page, rent range edited February 2026; whole apartment"
+    },
+    {
+     "pattern": "Amber Square Townhomes [^$]{0,90}Rent Eastside of Lansing \\$ ?(?P<price>[\\d,]+) ?- ?\\$?(?P<price_hi>[\\d,]+)",
+     "name": "2 Bed / 1 Bath Townhome",
+     "label": "2 Bed / 1 Bath Townhome",
+     "beds": 2,
+     "baths": 1,
+     "note": "manager's page, rent range edited February 2026; whole apartment"
+    },
+    {
+     "pattern": "mix of studio",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "note": "unit type on the manager's page; the rent range is for the whole property"
+    },
+    {
+     "pattern": "mix of studio, one-bedroom",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1,
+     "note": "unit type on the manager's page; the rent range is for the whole property"
+    },
+    {
+     "pattern": "two-bedroom apartment homes",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2,
+     "note": "unit type on the manager's page; the rent range is for the whole property"
+    }
+   ],
+   "price_basis": "base",
+   "urls": [
+    "https://www.morleighinc.com/properties-1/amber-square-apartments",
+    "https://www.morleighinc.com/properties-1/amber-square-townhomes"
+   ]
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_2c5a4867"
+ },
+ {
+  "objectID": "the-abbot",
+  "property_name": "The Abbot",
+  "address": "233 Abbot Road, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveabbot.com/floor-plans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?:left!|LEFT!|Sold Out!|Left!|NEXT RATE \\$[\\d,]+|GONE!|PERKS!) (?P<name>[\\w\u00d7+./ ]{3,40}?) (?:\\$[\\d,]+ \\$(?P<price>[\\d,]+)/Installment|Call [Ff]or Pricing!?|Sold Out!) (?P<beds>\\d) Bedroom / (?P<baths>[\\d.]+) Bathroom / (?P<sqft>[\\d,]+) sq"
+    },
+    {
+     "pattern": "(?:left!|LEFT!|Sold Out!|Left!|NEXT RATE \\$[\\d,]+|GONE!|PERKS!) (?P<name>[\\w\u00d7+./ ]{3,40}?) (?:\\$[\\d,]+ \\$(?P<price>[\\d,]+)/Installment|Call [Ff]or Pricing!?|Sold Out!) Studio / (?P<baths>[\\d.]+) Bathroom / (?P<sqft>[\\d,]+) sq",
+     "beds": 0
+    }
+   ],
+   "note": "rent of the whole apartment",
+   "price_basis": "base",
+   "urls": [
+    "https://www.liveabbot.com/floor-plans/1x1/",
+    "https://www.liveabbot.com/floor-plans/2x2/",
+    "https://www.liveabbot.com/floor-plans/2x2-2/",
+    "https://www.liveabbot.com/floor-plans/2x2-corner-shared/",
+    "https://www.liveabbot.com/floor-plans/2x2-shared/",
+    "https://www.liveabbot.com/floor-plans/2x2-shared-2/",
+    "https://www.liveabbot.com/floor-plans/3x2/",
+    "https://www.liveabbot.com/floor-plans/studio/",
+    "https://www.liveabbot.com/floor-plans/studio-2/"
+   ]
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_b1672cce"
+ },
+ {
+  "objectID": "hannah-lofts-and-townhomes",
+  "property_name": "Hannah Lofts and Townhomes",
+  "address": "2929 Hannah Boulevard, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveathannah.com/floor-plans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?:left!|LEFT!|Sold Out!|Left!|NEXT RATE \\$[\\d,]+|GONE!|PERKS!) (?P<name>[\\w\u00d7+./ ]{3,40}?) (?:\\$[\\d,]+ \\$(?P<price>[\\d,]+)/Installment|Call [Ff]or Pricing!?|Sold Out!) (?P<beds>\\d) Bedroom / (?P<baths>[\\d.]+) Bathroom / (?P<sqft>[\\d,]+) sq"
+    },
+    {
+     "pattern": "(?:left!|LEFT!|Sold Out!|Left!|NEXT RATE \\$[\\d,]+|GONE!|PERKS!) (?P<name>[\\w\u00d7+./ ]{3,40}?) (?:\\$[\\d,]+ \\$(?P<price>[\\d,]+)/Installment|Call [Ff]or Pricing!?|Sold Out!) Studio / (?P<baths>[\\d.]+) Bathroom / (?P<sqft>[\\d,]+) sq",
+     "beds": 0
+    }
+   ],
+   "note": "call for pricing",
+   "price_basis": "base",
+   "urls": [
+    "https://www.liveathannah.com/floor-plans/studio/",
+    "https://www.liveathannah.com/floor-plans/1-bed-1-bath/",
+    "https://www.liveathannah.com/floor-plans/2-bed-2-bath/",
+    "https://www.liveathannah.com/floor-plans/2-bed-2-bath-deluxe/",
+    "https://www.liveathannah.com/floor-plans/2-bed-2-5-bath-townhome/",
+    "https://www.liveathannah.com/floor-plans/3-bed-3-bath/",
+    "https://www.liveathannah.com/floor-plans/3x3-5-townhome/",
+    "https://www.liveathannah.com/floor-plans/4-bed-4-5-bath-townhome/",
+    "https://www.liveathannah.com/floor-plans/4-bed-4-5-bath-townhome-deluxe/",
+    "https://www.liveathannah.com/floor-plans/4-bed-4-bath-townhome-corner/"
+   ]
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_54bba3d5"
+ },
+ {
+  "objectID": "hub-on-campus-east-lansing",
+  "property_name": "Hub on Campus East Lansing",
+  "address": "918 E Grand River Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "sightmap",
+  "url": "https://huboncampus.com/east-lansing/floor-plans/",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/jlw07ro9v2y/sightmaps/79736"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_b033574a"
+ },
+ {
+  "objectID": "gateway-lofts",
+  "property_name": "Gateway Lofts",
+  "address": "3140 E Michigan Ave, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "sightmap",
+  "url": "https://www.gatewayloftslansing.com/apartments/mi/lansing/floor-plans",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/r5v567xrpny/sightmaps/109259"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_4ec540b2"
+ },
+ {
+  "objectID": "red-cedar-flats",
+  "property_name": "Red Cedar Flats",
+  "address": "2875 Northwind Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "wp_entrata_json",
+  "url": "https://www.redcedarflats.com/",
+  "params": {
+   "api_url": "https://www.redcedarflats.com/wp-json/theme/entrata/v1/floor-plans",
+   "basis_bed_match": "^[2-9] Bed.*\\(Private\\)"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_27ea3137"
+ },
+ {
+  "objectID": "solo-msu",
+  "property_name": "Solo MSU",
+  "address": "610 Abbot Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "http://www.solomsu.com/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "Rental Rates \\$ ?(?P<price>[\\d,]+) per month",
+     "name": "Studio",
+     "label": "Studio",
+     "beds": 0,
+     "baths": 1
+    }
+   ],
+   "note": "about 215 sq ft; trash, sewer, water, internet included",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_588187da"
+ },
+ {
+  "objectID": "the-lodges-of-east-lansing",
+  "property_name": "The Lodges of East Lansing",
+  "address": "2700 Hannah Blvd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.americancampus.com/student-apartments/mi/east-lansing/the-lodges-of-east-lansing/floor-plans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "floorplan image\\) (?P<name>(?P<beds>\\d) Bed(?: - (?P<baths>[\\d.]+) Bath)?[\\w ]{0,14}?) (?:Empty heading )?\\$ ?(?P<price>[\\d,]+) Per Installment/Person"
+    },
+    {
+     "pattern": "floorplan image\\) (?P<name>Studio(?: - (?P<baths>[\\d.]+) Bath)?[\\w ]{0,14}?) (?:Empty heading )?\\$ ?(?P<price>[\\d,]+) Per Installment/Person",
+     "beds": 0
+    }
+   ],
+   "note": "per person, per installment",
+   "price_basis": "advertised_from"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_93d4cd58"
+ },
+ {
+  "objectID": "the-quarters-east-lansing",
+  "property_name": "The Quarters East Lansing",
+  "address": "261 Rampart Way, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.thequarterseastlansing.com/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "\\) Quarters - (?P<name>[A-F]\\d?) - (?P<beds>\\d) Bed / (?P<baths>[\\d.]+) Bath \u2014 (?P<sqft>[\\d,]+) sq"
+    }
+   ],
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_71aa5910"
+ },
+ {
+  "objectID": "the-cottages-east-lansing",
+  "property_name": "The Cottages East Lansing",
+  "address": "6170 Abbot Rd, East Lansing, MI 48823",
+  "building_type": "condo",
+  "backend": "text_rows",
+  "url": "https://www.thequarterseastlansing.com/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "\\) Cottages - (?P<beds>\\d) Bed / (?P<baths>[\\d.]+) Bath \u2014 (?P<sqft>[\\d,]+) sq",
+     "label": "Cottage {beds} Bedroom"
+    }
+   ],
+   "note": "site prints no Cottages rent",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_4b891e51"
+ },
+ {
+  "objectID": "the-rocks",
+  "property_name": "The Rocks",
+  "address": "16970 Chandler Road, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://therocksatmsu.com/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:\\dBR|Studio)/[\\d.]+BA(?: \u2013 [\\w ]+?)*) (?:(?P<beds>\\d) bd|Studio) \\| (?P<baths>[\\d.]+) bth \\| (?P<sqft>[\\d,]+) sqft Rent \\$ ?(?P<price>[\\d,]+)"
+    }
+   ],
+   "note": "per person",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_3c90cffa"
+ },
+ {
+  "objectID": "25-east",
+  "property_name": "25 East",
+  "address": "2501 Abbot Rd, East Lansing, MI 48823",
+  "building_type": "student_housing",
+  "backend": "text_rows",
+  "url": "https://live25east.com/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:\\dBR|Studio)/[\\d.]+BA(?: \u2013 [\\w ]+?)*) (?:(?P<beds>\\d) bd|Studio) \\| (?P<baths>[\\d.]+) bth \\| (?P<sqft>[\\d,]+) sqft Rent \\$ ?(?P<price>[\\d,]+)"
+    }
+   ],
+   "note": "per person",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_f2591cb8"
+ },
+ {
+  "objectID": "the-club-at-chandler-crossings",
+  "property_name": "The Club at Chandler Crossings",
+  "address": "3850 Coleman Rd, East Lansing, MI 48823",
+  "building_type": "condo",
+  "backend": "text_rows",
+  "url": "https://www.clubatchandler.com/floorplans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) ?bd / (?P<baths>\\d) ?ba (?:APPLY NOW )?ROOM TYPE \\* (?P<name>Private|Standard|Shared) RENT \\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))? DEPOSIT \\S+ SQ\\.FT (?P<sqft>[\\d,]+)",
+     "label": "{beds} Bed / {baths} Bath, {name}, {sqft} sq ft"
+    }
+   ],
+   "note": "per person (price of a bedroom by room type)",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_bfa31eba"
+ },
+ {
+  "objectID": "the-landings-at-chandler-crossings",
+  "property_name": "The Landings at Chandler Crossings",
+  "address": "16789 Chandler Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.landingsatchandler.com/floorplans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) ?bd / (?P<baths>\\d) ?ba (?:APPLY NOW )?ROOM TYPE \\* (?P<name>Private|Standard|Shared) RENT \\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))? DEPOSIT \\S+ SQ\\.FT (?P<sqft>[\\d,]+)",
+     "label": "{beds} Bed / {baths} Bath, {name}, {sqft} sq ft"
+    }
+   ],
+   "note": "per person (price of a bedroom by room type)",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_48ddb6b8"
+ },
+ {
+  "objectID": "the-village-at-chandler-crossings",
+  "property_name": "The Village at Chandler Crossings",
+  "address": "3839 Hunsaker Dr, East Lansing, MI 48823",
+  "building_type": "condo",
+  "backend": "text_rows",
+  "url": "https://www.villageatchandler.com/floorplans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) ?bd / (?P<baths>\\d) ?ba (?:APPLY NOW )?ROOM TYPE \\* (?P<name>Private|Standard|Shared) RENT \\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))? DEPOSIT \\S+ SQ\\.FT (?P<sqft>[\\d,]+)",
+     "label": "{beds} Bed / {baths} Bath, {name}, {sqft} sq ft"
+    }
+   ],
+   "note": "per person (price of a bedroom by room type)",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_2832d1ec"
+ },
+ {
+  "objectID": "landmark-on-grand-river",
+  "property_name": "Landmark on Grand River",
+  "address": "205 E Grand River Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.landmarkongrandriver.com/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "Studios S (?P<baths>\\d) [\\d-]+ SQFT\\. From \\$ ?(?P<price>[\\d,]+)",
+     "name": "Studio",
+     "beds": 0
+    },
+    {
+     "pattern": "(?P<name>(?P<beds>\\d) Bedroom) \\d (?P<baths>\\d)(?:-\\d)? [\\d-]+ SQFT\\. From \\$ ?(?P<price>[\\d,]+)"
+    }
+   ],
+   "note": "per person",
+   "price_basis": "advertised_from",
+   "need": "SQFT"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_2eb57573"
+ },
+ {
+  "objectID": "victory-on-abbot",
+  "property_name": "Victory on Abbot",
+  "address": "635 Abbot Rd, East Lansing, MI",
+  "building_type": "apartment",
+  "backend": "cg_synergy_match",
+  "url": "https://victoryeastlansing.com/msu-student-apartments-abbot/",
+  "params": {
+   "domain": "victoryeastlansing.com",
+   "name_match": "635 Abbot",
+   "note": "per person"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_b71526aa"
+ },
+ {
+  "objectID": "victory-on-burcham",
+  "property_name": "Victory on Burcham",
+  "address": "755 Burcham Dr, East Lansing, MI",
+  "building_type": "apartment",
+  "backend": "cg_synergy_match",
+  "url": "https://victoryeastlansing.com/msu-off-campus-student-housing-burcham/",
+  "params": {
+   "domain": "victoryeastlansing.com",
+   "name_match": "7\\d\\d Burcham",
+   "note": "per person"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_38312506"
+ },
+ {
+  "objectID": "victory-studios",
+  "property_name": "Victory Studios",
+  "address": "129 Burcham Dr, East Lansing, MI",
+  "building_type": "apartment",
+  "backend": "cg_synergy_match",
+  "url": "https://victoryeastlansing.com/off-campus-student-housing-near-msu/",
+  "params": {
+   "domain": "victoryeastlansing.com",
+   "name_match": "129 Burcham",
+   "note": ""
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_6e43e455"
+ },
+ {
+  "objectID": "midtown-apartments",
+  "property_name": "Midtown Apartments",
+  "address": "3433 E Michigan Ave, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.midtownlansing.com/apartments/mi/lansing/floor-plans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?"
+    },
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?",
+     "beds": 0
+    },
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Please )?Call",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Please )?Call",
+     "price_basis": "base",
+     "beds": 0
+    }
+   ],
+   "price_basis": "advertised_from"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_7632c961"
+ },
+ {
+  "objectID": "beaumont",
+  "property_name": "Beaumont",
+  "address": "3500 Beaumont Park Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.beaumontliving.com/apartments/mi/east-lansing/floor-plans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?"
+    },
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?",
+     "beds": 0
+    },
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Please )?Call",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Please )?Call",
+     "price_basis": "base",
+     "beds": 0
+    }
+   ],
+   "price_basis": "advertised_from"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_842ed68b"
+ },
+ {
+  "objectID": "okemos-station-apartments",
+  "property_name": "Okemos Station Apartments",
+  "address": "4235 Southport Cir, Okemos, MI 48864",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.okemosstationapartments.com/apartments/mi/okemos/floor-plans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?"
+    },
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?",
+     "beds": 0
+    },
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Please )?Call",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "(?:add|Apartments?|Units?|-\\d{4}) (?P<name>(?:Unit \\w|\\d Bed(?:room)?(?: \\d Bath| Townhome)?)) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Please )?Call",
+     "price_basis": "base",
+     "beds": 0
+    }
+   ],
+   "price_basis": "advertised_from"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_f0bb3b95"
+ },
+ {
+  "objectID": "block-36",
+  "property_name": "Block 36",
+  "address": "3636 Coleman Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.block-36.com/floorplans",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "4 Bedroom 4 Bathroom - \\$ ?(?P<price>[\\d,]+)",
+     "name": "4 Bedroom / 4 Bath",
+     "beds": 4,
+     "baths": 4
+    }
+   ],
+   "note": "per person",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_4537d856"
+ },
+ {
+  "objectID": "hull-flats",
+  "property_name": "Hull Flats",
+  "address": "1424 Haslett Rd, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.hullflats.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) (?P<beds>\\d) Bedrooms? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7 (?:Starting at )?\\$ ?(?P<price>[\\d,]+)/month \u00b7"
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) Studio \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7 (?:Starting at )?\\$ ?(?P<price>[\\d,]+)/month \u00b7",
+     "beds": 0
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) (?P<beds>\\d) Bedrooms? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7(?! (?:Starting at )?\\$)",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) Studio \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7(?! (?:Starting at )?\\$)",
+     "price_basis": "base",
+     "beds": 0
+    }
+   ],
+   "price_basis": "advertised_from",
+   "need": "sq ft"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_bf7d11cc"
+ },
+ {
+  "objectID": "the-uptowne-apartments",
+  "property_name": "The Uptowne Apartments",
+  "address": "230 W Saginaw St, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.theuptowneapartments.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) (?P<beds>\\d) Bedrooms? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7 (?:Starting at )?\\$ ?(?P<price>[\\d,]+)/month \u00b7"
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) Studio \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7 (?:Starting at )?\\$ ?(?P<price>[\\d,]+)/month \u00b7",
+     "beds": 0
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) (?P<beds>\\d) Bedrooms? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7(?! (?:Starting at )?\\$)",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) Studio \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7(?! (?:Starting at )?\\$)",
+     "price_basis": "base",
+     "beds": 0
+    }
+   ],
+   "price_basis": "advertised_from",
+   "need": "sq ft"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_5b07c3d3"
+ },
+ {
+  "objectID": "college-towne-apartments",
+  "property_name": "College Towne Apartments",
+  "address": "4915 Belle Chase Blvd, Lansing, MI 48910",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.collegetowneapartments.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) (?P<beds>\\d) Bedrooms? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7 (?:Starting at )?\\$ ?(?P<price>[\\d,]+)/month \u00b7"
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) Studio \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7 (?:Starting at )?\\$ ?(?P<price>[\\d,]+)/month \u00b7",
+     "beds": 0
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) (?P<beds>\\d) Bedrooms? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7(?! (?:Starting at )?\\$)",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) Studio \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7(?! (?:Starting at )?\\$)",
+     "price_basis": "base",
+     "beds": 0
+    }
+   ],
+   "price_basis": "advertised_from",
+   "need": "sq ft"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_83e2ed68"
+ },
+ {
+  "objectID": "towne-square-apartments",
+  "property_name": "Towne Square Apartments",
+  "address": "3029 Beau Jardin Dr, Lansing, MI 48910",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.townesquareapartments.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) (?P<beds>\\d) Bedrooms? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7 (?:Starting at )?\\$ ?(?P<price>[\\d,]+)/month \u00b7"
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) Studio \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7 (?:Starting at )?\\$ ?(?P<price>[\\d,]+)/month \u00b7",
+     "beds": 0
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) (?P<beds>\\d) Bedrooms? \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7(?! (?:Starting at )?\\$)",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "(?:Floor plans at [\\w ]{3,30}?(?: Apartments| Flats)|now|Waitlist|View Details) (?P<name>[\\w. ]{2,30}?) Studio \u00b7 (?P<baths>[\\d.]+) Baths? \u00b7 (?P<sqft>[\\d,]+) sq ft \u00b7(?! (?:Starting at )?\\$)",
+     "price_basis": "base",
+     "beds": 0
+    }
+   ],
+   "price_basis": "advertised_from",
+   "need": "sq ft"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_d1c0e337"
+ },
+ {
+  "objectID": "hunters-ridge-apartments-townhomes",
+  "property_name": "Hunters Ridge Apartments & Townhomes",
+  "address": "4060 Springer Way, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://huntersridgeapts.com/floor-plans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?:Left|Available|img: [^)]*\\)\\)) (?P<name>[A-Z]\\w+ \\(\\w+\\)) (?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath \\| (?P<sqft>[\\d,]+) Sq\\. Ft\\. Starting at \\$ ?(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:Left|Available|img: [^)]*\\)\\)) (?P<name>[A-Z]\\w+ \\(\\w+\\)) (?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath \\| (?P<sqft>[\\d,]+) Sq\\. Ft\\. (?!Starting at)",
+     "price_basis": "base"
+    }
+   ],
+   "price_basis": "advertised_from"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_8006c5d2"
+ },
+ {
+  "objectID": "club-meridian-apartments",
+  "property_name": "Club Meridian Apartments",
+  "address": "4425 Heritage Ave, Okemos, MI 48864",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.liveatclubmeridian.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "View Floorplan (?P<name>[A-Z][\\w ]+? Suite) (?P<beds>\\d) bed (?P<baths>[\\d.]+) bath (?P<sqft>[\\d,]+) sq\\. ft\\. Starting at \\$ ?(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "View Floorplan (?P<name>[A-Z][\\w ]+? Suite) (?P<beds>\\d) bed (?P<baths>[\\d.]+) bath (?P<sqft>[\\d,]+) sq\\. ft\\. Join Waitlist",
+     "price_basis": "base"
+    }
+   ],
+   "price_basis": "advertised_from",
+   "need": "Suite"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_565450bd"
+ },
+ {
+  "objectID": "university-edge",
+  "property_name": "University Edge",
+  "address": "155 Cascade Blvd, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://university-edge.com/rates-floorplans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "\\) (?P<name>(?P<beds>\\d) Bedroom, (?P<baths>\\d) Bath(?: [A-Z]+)?)\\* \\d Bed \\d Bath \\$ ?(?P<price>[\\d,]+) per installment"
+    }
+   ],
+   "note": "per person, per installment",
+   "price_basis": "base",
+   "need": "per installment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_692e79ba"
+ },
+ {
+  "objectID": "authentix-okemos",
+  "property_name": "Authentix Okemos",
+  "address": "4850 Central Park Dr, Okemos, MI 48864",
+  "building_type": "apartment",
+  "backend": "sightmap",
+  "url": "https://www.authentixapartments.com/apartments/mi/okemos/authentix-okemos/floor-plans",
+  "params": {
+   "api_url": "https://sightmap.com/app/api/v1/10pd46n7p2z/sightmaps/65472"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_585896b2"
+ },
+ {
+  "objectID": "arrowtree-apartments",
+  "property_name": "Arrowtree Apartments",
+  "address": "4568 Blackstone Trail, Okemos, MI 48864",
+  "building_type": "apartment",
+  "backend": "appfolio_smart",
+  "url": "https://www.arrowtreeapartments.com/floor-plans.html",
+  "params": {
+   "portal": "https://dynastyproperties.appfolio.com",
+   "names": [
+    "Arrowtree Apartments"
+   ],
+   "lat": 42.714645,
+   "lng": -84.409045,
+   "street": [
+    4568,
+    "blackstone"
+   ]
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_640f7105"
+ },
+ {
+  "objectID": "timber-lake-apartments",
+  "property_name": "Timber Lake Apartments",
+  "address": "1501 N Shore Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "repli360_feed",
+  "url": "https://www.liveattimberlakeapts.com/floor-plans",
+  "params": {
+   "script_url": "https://app.repli360.com/admin/rrac-website-script/eyJpdiI6IktwbGRtb3VFSmFQeGRNdkZJcW5xWGc9PSIsInZhbHVlIjoibFJ6Y1dKcHJvVFh3L0o1QkdJTHR4UT09IiwibWFjIjoiYzQwZDE4MmZiZDIyODZjNTg0ZTY4M2MwZTUyMmIwYmEyZDFjMmYzNzZjZGE4NDI3YjA4ZmU3OGUzNzk4NzU0NiJ9"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_7555511b"
+ },
+ {
+  "objectID": "stonehedge-apartments",
+  "property_name": "Stonehedge Apartments",
+  "address": "2210 Stonehedge Dr, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "repli360_feed",
+  "url": "https://www.liveatstonehedgeapts.com/floor-plans",
+  "params": {
+   "script_url": "https://app.repli360.com/admin/rrac-website-script/eyJpdiI6Ii9IZVJrNyt5UWVmenl3OWpCcThrQ3c9PSIsInZhbHVlIjoiZVBnQnpwSzFjM2h1ZndQMDhDaTM3QT09IiwibWFjIjoiYTk5YzAxYWFmYTg1ZmU3ZmMwNjExYzMwY2UxOGE0MjkxM2Q2ZWFkMGQxODNhMTdhYTFlZTZiM2NkYzA2NDAwMCJ9"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_6b76b2b5"
+ },
+ {
+  "objectID": "lakeview-apartments",
+  "property_name": "Lakeview Apartments",
+  "address": "5984 Bois Ile Dr #1b, Haslett, MI 48840",
+  "building_type": "apartment",
+  "backend": "text_plan_live",
+  "url": "http://www.lakeviewapartmentshaslett.com/layouts",
+  "params": {},
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_5fd94689"
+ },
+ {
+  "objectID": "kimberly-square-apartments",
+  "property_name": "Kimberly Square Apartments",
+  "address": "1115 Chester Rd, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "http://redoakmanagement.com/property/kimberly-square-apartments/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "Two Bedroom 2 Bedrooms (?P<baths>[\\d.]+) Bathrooms ",
+     "name": "2 Bedroom",
+     "beds": 2
+    }
+   ],
+   "note": "rent on the page is from September 2025 and is not used; ask the manager",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_eebf0181"
+ },
+ {
+  "objectID": "lake-of-the-hills-apartments",
+  "property_name": "Lake of the Hills Apartments",
+  "address": "2101 Lac Du Mont Dr, Haslett, MI 48840",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://choiceproperties.com/community/Lake-of-the-Hills/floor-plans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "offers one and two-bedroom apartment homes",
+     "name": "1 Bedroom",
+     "beds": 1
+    },
+    {
+     "pattern": "one and two-bedroom apartment homes",
+     "name": "2 Bedroom",
+     "beds": 2
+    },
+    {
+     "pattern": "three bedroom townhomes",
+     "name": "3 Bedroom Townhome",
+     "beds": 3
+    }
+   ],
+   "note": "the page prints one undated range for the whole property and lists no open unit; not used; ask the manager",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_3abd7604"
+ },
+ {
+  "objectID": "college-manor",
+  "property_name": "College Manor",
+  "address": "102 Albert Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.collegemanor.info/onebedrms",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "Regular 1 Bedroom (?P<price>\\d{3,4}) ",
+     "name": "1 Bedroom",
+     "beds": 1
+    },
+    {
+     "pattern": "LARGE 1 Bedroom (?P<price>\\d{3,4}) ",
+     "name": "Large 1 Bedroom",
+     "beds": 1
+    },
+    {
+     "pattern": "mid-size studio apartment (?P<price>\\d{3,4}) ",
+     "name": "Mid-size studio",
+     "beds": 0
+    },
+    {
+     "pattern": "Large-size studios (?P<price>\\d{3,4}) ",
+     "name": "Large studio",
+     "beds": 0
+    },
+    {
+     "pattern": "payments of (?P<price>\\d{3}) EFFICIENCY",
+     "name": "Efficiency (one person)",
+     "beds": 0
+    },
+    {
+     "pattern": "Priced at (?P<price>\\d{4}) Flat Rate",
+     "name": "2 Bedroom",
+     "beds": 2
+    }
+   ],
+   "note": "whole apartment, 12 payments, all utilities paid; rent page last edited 11 Nov 2026",
+   "price_basis": "base",
+   "urls": [
+    "https://www.collegemanor.info/onebedrms",
+    "https://www.collegemanor.info/the-country-annex",
+    "https://www.collegemanor.info/the-woodhouse",
+    "https://www.collegemanor.info/2-bedroom-apartment"
+   ]
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_62f73500"
+ },
+ {
+  "objectID": "711-burcham",
+  "property_name": "711 Burcham",
+  "address": "711 Burcham Dr, East Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.cuddebackrealestate.com/properties/apartments/apt1.html",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "1 Bed / 1 Bath (?P<name>Garden|Balcony) Level - \\$(?P<price>[\\d,]+) per month",
+     "label": "1 Bedroom, {name} Level",
+     "beds": 1,
+     "baths": 1
+    }
+   ],
+   "note": "whole apartment, one resident (second resident +$200); heat, water, internet, trash paid; leasing 2027-28",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_15117557"
+ },
+ {
+  "objectID": "125-kenberry",
+  "property_name": "125 Kenberry",
+  "address": "125 Kenberry Dr, East Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.cuddebackrealestate.com/properties/apartments/apt2.html",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "1 Bed / 1Bath - (?P<name>upper|garden) levels? - \\$(?P<price>[\\d,]+) per month",
+     "label": "1 Bedroom, {name} level",
+     "beds": 1,
+     "baths": 1
+    },
+    {
+     "pattern": "3 Bed / (?P<baths>[\\d.]+) Bath - \\$(?P<price>[\\d,]+) per month",
+     "label": "3 Bedroom / {baths} Bath",
+     "beds": 3
+    }
+   ],
+   "note": "whole apartment; heat, water, internet, trash paid; 2027-28 rate",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_f103b3d7"
+ },
+ {
+  "objectID": "woodmar-apartments",
+  "property_name": "Woodmar Apartments",
+  "address": "936 N Fairview Ave, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.bgcommunities.com/rental-communities/woodmar",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?P<beds>\\d) Bedroom (?:Flat|Townhouse)) - (?P<sqft>\\d{3,4}) sq ft",
+     "baths": 1
+    }
+   ],
+   "note": "call for current rates",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_c257d11f"
+ },
+ {
+  "objectID": "andrea-hills-apartments",
+  "property_name": "Andrea Hills Apartments",
+  "address": "2417 Kerry St, Lansing, MI 48912",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "http://andreahillsapartments.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "One and two bedroom apartments",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1
+    },
+    {
+     "pattern": "One and two bedroom apartments",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2
+    }
+   ],
+   "note": "site prints no rent",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_87cfb019"
+ },
+ {
+  "objectID": "masonic-temple-apartments",
+  "property_name": "Masonic Temple Apartments",
+  "address": "314 M. A. C. Ave, East Lansing, MI 48823",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://masonictempleapts.com/apartments/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "Unit (?P<name>\\w+) (?:\\d Bedroom )?(?P<st>Available|Unavailable) for 2027 ?- ?2028(?: - Already Leased)? Bed/Bath: (?P<beds>\\d)BD/(?P<baths>\\d)BA",
+     "label": "Unit {name} ({st} 2027-28)"
+    }
+   ],
+   "note": "site prints no rent",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_639e1c1a"
+ },
+ {
+  "objectID": "knob-hill-apartments",
+  "property_name": "Knob Hill Apartments",
+  "address": "2300 Knob Hill Dr, Okemos, MI",
+  "building_type": "apartment",
+  "backend": "sightmap_shared",
+  "url": "https://www.knobhillapartments.com/availability",
+  "params": {
+   "embed": "r5v56jympny",
+   "plan_match": "^(?!TEMP)",
+   "note": "whole apartment"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_110d75b4"
+ },
+ {
+  "objectID": "cedar-creek-apartments",
+  "property_name": "Cedar Creek Apartments",
+  "address": "4394 Okemos Rd, Okemos, MI 48864",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://princetonmanagement.com/communities/cedar-creek-apartments/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "floor plan\\) (?P<name>[A-Z][\\w ]+?) (?P<beds>\\d) bed \u00b7 (?P<baths>[\\d.]+) bath \u00b7 (?P<sqft>[\\d,]+) sq ft From \\$ ?(?P<price>[\\d,]+)"
+    }
+   ],
+   "price_basis": "advertised_from"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_bfd4f987"
+ },
+ {
+  "objectID": "fountain-place-apartments",
+  "property_name": "Fountain Place Apartments",
+  "address": "920 S Washington Ave, Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://princetonmanagement.com/communities/fountain-place-apartments/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "floor plan\\) (?P<name>[A-Z][\\w ]+?) (?P<beds>\\d) bed \u00b7 (?P<baths>[\\d.]+) bath \u00b7 (?P<sqft>[\\d,]+) sq ft From \\$ ?(?P<price>[\\d,]+)"
+    }
+   ],
+   "price_basis": "advertised_from"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_eb6f2edc"
+ },
+ {
+  "objectID": "peppertree-park-townhomes",
+  "property_name": "Peppertree Park Townhomes",
+  "address": "1715 Peppertree Ln, Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.bgcommunities.com/rental-communities/peppertree-park",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) Bedroom Townhouse - (?P<sqft>\\d{3,4}) Sq Ft",
+     "label": "{beds} Bedroom Townhouse",
+     "baths": 1.5
+    }
+   ],
+   "note": "call for current rates",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_cb0e80f3"
+ },
+ {
+  "objectID": "prudden-place",
+  "property_name": "Prudden Place",
+  "address": "620 May St, Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.pruddenplace.com/apartments/mi/lansing/floor-plans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?:add|Apartments?) (?P<name>\\w[\\w, ]*?(?: \\(\\d+ Sq Ft\\))?) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Starting at: |From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?"
+    },
+    {
+     "pattern": "(?:add|Apartments?) (?P<name>\\w[\\w, ]*?(?: \\(\\d+ Sq Ft\\))?) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?=View|Call|Please)",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "(?:add|Apartments?) (?P<name>\\w[\\w, ]*?(?: \\(\\d+ Sq Ft\\))?) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Starting at: |From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?",
+     "beds": 0
+    },
+    {
+     "pattern": "(?:add|Apartments?) (?P<name>\\w[\\w, ]*?(?: \\(\\d+ Sq Ft\\))?) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?=View|Call|Please)",
+     "beds": 0,
+     "price_basis": "base"
+    }
+   ],
+   "price_basis": "advertised_from"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_f0682284"
+ },
+ {
+  "objectID": "marketplace-apartments",
+  "property_name": "Marketplace Apartments",
+  "address": "313 N Cedar St, Lansing, MI",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.marketplacelansing.com/apartments/mi/lansing/floor-plans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?:add|Apartments?) (?P<name>\\w[\\w, ]*?(?: \\(\\d+ Sq Ft\\))?) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Starting at: |From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?"
+    },
+    {
+     "pattern": "(?:add|Apartments?) (?P<name>\\w[\\w, ]*?(?: \\(\\d+ Sq Ft\\))?) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?=View|Call|Please)",
+     "price_basis": "base"
+    },
+    {
+     "pattern": "(?:add|Apartments?) (?P<name>\\w[\\w, ]*?(?: \\(\\d+ Sq Ft\\))?) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?:Starting at: |From )?\\$ ?(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?",
+     "beds": 0
+    },
+    {
+     "pattern": "(?:add|Apartments?) (?P<name>\\w[\\w, ]*?(?: \\(\\d+ Sq Ft\\))?) Studio (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft (?=View|Call|Please)",
+     "beds": 0,
+     "price_basis": "base"
+    }
+   ],
+   "price_basis": "advertised_from"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_ca1863b3"
+ },
+ {
+  "objectID": "montgomery-court-apartments",
+  "property_name": "Montgomery Court Apartments",
+  "address": "1715 Huntsville Dr, Haslett, MI 48840",
+  "building_type": "apartment",
+  "backend": "text_rows",
+  "url": "https://www.montgomerycourtaptsmi.com/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "private-entry, single-level one- and two-bedroom apartments",
+     "name": "1 Bedroom",
+     "label": "1 Bedroom",
+     "beds": 1
+    },
+    {
+     "pattern": "private-entry, single-level one- and two-bedroom apartments",
+     "name": "2 Bedroom",
+     "label": "2 Bedroom",
+     "beds": 2
+    }
+   ],
+   "note": "site shows an undated $750-$1000 range and no available unit; ask the manager",
+   "price_basis": "base"
+  },
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "michigan_state_complex_pins_2026-12-15",
+  "detected_at": "2026-12-15",
+  "source_id": "src_ccda73eb"
+ }
+]

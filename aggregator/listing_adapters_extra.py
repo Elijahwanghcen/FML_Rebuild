@@ -97,9 +97,127 @@ def _price(s):
     return v if v != "" and v >= HX.MIN_PLAUSIBLE_RENT else ""
 
 
+def _clean_page(url):
+    """One plain load through render_clean.js (no saved cookies, no retry). A refusal or bot check raises: never go on."""
+    import os, subprocess, tempfile
+    from pathlib import Path
+    out = Path(tempfile.mkdtemp()) / "page.html"
+    npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
+    r = subprocess.run(["node", str(Path(__file__).resolve().parent / "render_clean.js"), url, str(out)], capture_output=True,
+                       text=True, timeout=150, env={**os.environ, "NODE_PATH": npm_root})
+    if not out.exists():
+        raise RuntimeError((r.stderr or "no page").strip()[:200])
+    return out.read_text(errors="replace")
+
+
+def entrata_fp_grid(url, params):
+    """Entrata ProspectPortal `/conventional/` grid: li.fp-grid-item with h4.fp-name, span.available-units, 'bd / ba', rent,
+    sq ft and the plan image (United Property Management, FIU 2026-12-15). The site prints the rent after its current
+    special ("From $2,048"); the standard rent is in the card's min_advertised_base_rent and goes into the availability
+    note. A card without a price is a wait-list plan. Opt-in by pin; page read by render_clean.js."""
+    import html as _h
+    rows, seen = [], set()
+    for p in re.split(r'(?=<li class="fp-grid-item)', _clean_page(url))[1:]:
+        t = " ".join(_h.unescape(re.sub(r"<[^>]+>", " ", p)).replace("\xa0", " ").split())
+        nm = re.search(r'class="fp-name-link"[^>]*>\s*([^<]+?)\s*<', p) or re.search(r'class="fp-name[^"]*"[^>]*>\s*([^<]+?)\s*<', p)
+        bb = re.search(r"Bed / Bath\s+(Studio|\d+)\s*(?:bd)?\s*(?:/\s*([\d.]+)\s*ba)?", t, re.I)   # a studio card prints no bath count
+        name = _h.unescape(nm.group(1)).strip() if nm else ""
+        if not name or not bb or name in seen:
+            continue
+        seen.add(name)
+        pr = re.search(r'class="fee-transparency-text"[^>]*>([\s\S]{0,500}?)/month', p)
+        m = re.search(r"\$\s?([\d,]{3,6})", pr.group(1)) if pr else None
+        rent = float(m.group(1).replace(",", "")) if m else ""
+        std = re.search(r"min_advertised_base_rent=(\d+)", p)
+        av = re.search(r'class="available-units"[^>]*>\s*([^<]+?)\s*<', p)
+        term = re.search(r"\b(\d+mo) lease", t)
+        sq = re.search(r"Sq\. Ft\s*([\d,]+)", t)
+        img = re.search(r'<img[^>]+src="(https://medialibrary[^"]+)"', p)
+        note = [av.group(1) if av else "", f"{term.group(1)} lease" if term and rent != "" else "",
+                f"rent after current special, standard rent ${int(std.group(1)):,}" if std and rent != "" and float(std.group(1)) > rent else ""]
+        rows.append(HX._row(unit_or_floorplan_label=name, beds="0" if bb.group(1).lower() == "studio" else bb.group(1), baths=bb.group(2) or "",
+                            sqft=sq.group(1).replace(",", "") if sq else "", base_rent=rent, price_basis="base" if rent != "" else "",
+                            availability="; ".join(x for x in note if x), layout_image_url=re.sub(r"/fit-in/\d+x\d+/", "/", _h.unescape(img.group(1))) if img else "",
+                            price_status="listed" if rent != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["entrata_fp_grid"] = entrata_fp_grid
+
+
+def rentcafe_cards_clean(url, params):
+    """RentCafe fp-container cards read with one plain browser load (Art 88, Alameda West, FIU 2026-12-15). Opt-in by pin."""
+    import listing_adapters as LA
+    return LA.rentcafe_cards(_clean_page(url))
+
+
+HX.EXTRACTORS["rentcafe_cards_clean"] = rentcafe_cards_clean
+
+
+def rentcafe_startingat_clean(url, params):
+    """Floor-plan pages whose rent shows only in a browser, as "Starting at $X" beside the plan or unit (one plain clean load, no retry, opt-in by pin).
+    Three layouts seen (FIU 2026-12-16): (1) plan cards "N Bed N Bath S Sq. Ft. [k Available] Starting at $X" (Gran Vista at Doral, Vista Lago at the
+    Hammocks, Green House at Dadeland); (2) unit list "<Name> N Bed N Bath S Sq. Ft. Available ... Starting at $total Base rent $X" (Pura Vida
+    Hialeah: the base rent is used, the total with fees goes to the note); (3) unit list "<Plan> Unit NNN N bed / N bath . S Sq. Ft. ... Starting
+    at $X" (The Point at Coral Gables). A plan or unit seen twice is one row. Plan images are not read."""
+    import html as _h
+    t = " ".join(_h.unescape(re.sub(r"<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", _clean_page(url), flags=re.S)).replace("\xa0", " ").split())
+    rows, seen = [], set()
+    def add(label, beds, baths, sq, rent, note="", basis="starting at (plan)"):
+        key = (label, beds, baths, sq, rent)
+        if key in seen:
+            return
+        seen.add(key)
+        rows.append(HX._row(unit_or_floorplan_label=label, beds="0" if str(beds).lower().startswith("stud") else beds, baths=baths, sqft=sq.replace(",", ""),
+                            base_rent=float(str(rent).replace(",", "")), price_basis=basis, availability=note, price_status="listed"))
+    for m in re.finditer(r"(?:([A-Z][\w/.\-]*(?: [\w/.\-]+){0,2}) )?(\d|Studio) Beds?(?:rooms?)? (\d(?:\.\d)?) Baths?(?:rooms?)? ([\d,]+) Sq\. Ft\. (?:Inquire for details |(\d+) Available )?Starting at \$([\d,]+)", t):
+        nm, beds, baths, sq, av, rent = m.groups()
+        add((nm or "").strip() or f"{beds} Bedroom / {baths} Bath", beds, baths, sq, rent, f"{av} available" if av else "")
+    for m in re.finditer(r"([A-Z][A-Za-z0-9 ]{1,24}?) (\d|Studio) Beds? (\d(?:\.\d)?) Baths? ([\d,]+) Sq\. Ft\. (Available[^$]{0,40}?) Total Monthly Leasing Price Starting at \$([\d,.]+) Base rent \$([\d,]+)", t):
+        nm, beds, baths, sq, av, tot, base = m.groups()
+        add(nm.strip(), beds, baths, sq, base, f"{av.strip()}; total monthly leasing price with fees ${tot}", "base")
+    for m in re.finditer(r"([A-Z]\w* Unit \d+) (\d) bed / (\d(?:\.\d)?) bath . ([\d,]+) Sq\. Ft\. ([^$]{0,40}?) Starting at \$([\d,]+)", t):
+        nm, beds, baths, sq, av, rent = m.groups()
+        add(nm, beds, baths, sq, rent, av.strip(), "starting at (unit)")
+    return rows
+
+
+HX.EXTRACTORS["rentcafe_startingat_clean"] = rentcafe_startingat_clean
+
+
+def rentcafe_cards_auto(url, params):
+    """RentCafe fp-container cards: plain HTTP first (MB Station prints "Starting at" rents there), one clean browser load when the host answers 403
+    (The Atlantic Doral, Cascades at the Hammocks, Platform 3750: plans only, the clean render prints no rent). FIU wave 2, 2026-12-16. Opt-in by pin."""
+    import listing_adapters as LA
+    try:
+        h = HX.fetch(url)
+    except Exception:
+        h = _clean_page(url)
+    return LA.rentcafe_cards(h)
+
+
+HX.EXTRACTORS["rentcafe_cards_auto"] = rentcafe_cards_auto
+
+
+def sightmap_multi(url, params):
+    """One community with one SightMap per phase (Solena West Miami, FIU 2026-12-16: Phase I 109309, Phase II 109310). params.api_urls = list of
+    sightmap api addresses; rows are joined, the label gets params.labels[i] as a prefix when given. Opt-in by pin; run feed_name_audit.py after."""
+    rows = []
+    for i, a in enumerate(params["api_urls"]):
+        lab = (params.get("labels") or [""] * len(params["api_urls"]))[i]
+        for r in HX.sightmap(url, {"api_url": a}):
+            if lab:
+                r["unit_or_floorplan_label"] = f"{lab} {r['unit_or_floorplan_label']}".strip()
+            rows.append(r)
+    return rows
+
+
+HX.EXTRACTORS["sightmap_multi"] = sightmap_multi
+
+
 def entrata_fp_cards(url, params):
     import lxml.html
-    h = _fetch_or_render(url, "fp-")
+    h = _clean_page(url) if params.get("clean_render") else _fetch_or_render(url, "fp-")
     root = lxml.html.fromstring(h) if h.strip() else None
     out, seen = [], set()
     if root is None:
@@ -495,6 +613,8 @@ def _page_text(u, params):
         return " ".join(_pdf_text(u, params.get("pdf_first_page"), params.get("pdf_last_page")).split()), ""
     if mode == "render":
         h = _rendered(u)
+    elif mode == "clean":          # one plain load through render_clean.js (no saved cookies); a refusal or bot check raises (FIU 2026-12-16)
+        h = _clean_page(u)
     elif mode == "auto":           # plain HTTP, the rendered page when the fetch fails (403) or lacks params.need
         h = _fetch_or_render(u, params.get("need") or "<")
     else:
@@ -554,6 +674,8 @@ def text_rows(url, params):
       params.empty_label  when nothing matches on a page that loaded: one "(no active listings)" row with this note
       params.pdf_link     (third pass 2026-12-14) regex on link text / file name: `url` is the site's page, and the PDF
                           it links to is read instead (with fetch "pdf_text" or "pdf_ocr"); no such link raises
+      params.delay_s      seconds between requests to this host inside one run (a Duda site reset every connection for hours after
+                          a run of quick reads, Penn State 2026-12-15)
     fetch "pdf_text" (third pass 2026-12-14): the PDF's text layer (pdftotext -layout), OCR when it has none.
     Rows dedupe on (label, price, price_hi)."""
     if params.get("prefer"):
@@ -569,6 +691,8 @@ def text_rows(url, params):
                       note="; ".join(x for x in [params.get("note"), f"read from {_unquote(pdf.rsplit('/', 1)[-1])}"] if x))
     rows, seen, loaded = [], set(), False
     for u in params.get("urls") or [url]:
+        if params.get("delay_s"):
+            _polite_wait(u, params["delay_s"])
         try:
             t, h = _page_text(u, params)
         except Exception:
@@ -969,9 +1093,12 @@ HX.EXTRACTORS.setdefault("zrs_fp_cards", zrs_fp_cards)
 # | propertyware_listings| Propertyware website listing widget (connect.propertyware.com JSON), by address        |
 # | sevenrent_units      | 7rent.com (Wix) community page -> one page per unit, kept with its status and date     |
 # | combined_listings    | several of the above for one building, deduped by unit                                 |
+# | wp_floorplan_cpt     | wp-json/wp/v2/floorplan post type with Entrata meta (price_min, image_url), one row per plan |
+# | amli_floorplans      | amli.com tRPC floorplansAllUnits, one row per open unit, unpriced row per closed plan    |
 # | camden_next          | camdenliving.com available-apartments __NEXT_DATA__, one row per plan (base + total)    |
 # ---------------------------------------------------------------------------------------------------------------------
 import threading as _threading
+import urllib.parse
 import time as _time
 
 _ABBR = [(r"\bstreet\b", "st"), (r"\bavenue\b", "ave"), (r"\bdrive\b", "dr"), (r"\broad\b", "rd"), (r"\blane\b", "ln"),
@@ -1115,12 +1242,27 @@ def appfolio_units(url, params):
     appfolio_smart matches a building by property filter / 150 m radius / same street +-80 house numbers and labels the
     rows as plan rent; a manager with many small Tempe buildings on one street needs the exact street address
     (params.address_match), and these rows are single units. The card title is kept as the concession when it names
-    one ("1st FULL MONTH RENT FREE!!!"). One listed_unit row per unit; none -> one "(no active listings)" row."""
+    one ("1st FULL MONTH RENT FREE!!!"). One listed_unit row per unit; none -> one "(no active listings)" row.
+    Opt-in (Purdue 2026-12-15): params.split_listings keeps every card when a manager prints the unit after a comma
+    ("351 S. Chauncey, 5") or posts several layouts under the bare street address (label = unit, else the card title);
+    params.per_person_match is a regex on the card text, a match notes the rent as per person.
+    Opt-in (Minnesota 2026-12-15): AppFolio prints 300 cards a page; params.pages = the most pages to read (stops when
+    no next-page link is printed). params.skip_stale drops a card whose words only name past years ("for Sept 2024")
+    unless its Available field is a date: managers leave old posts up as "Available NOW".
+    Opt-in (Washington 2026-12-15): params.label_unit labels a row with the unit printed in the address ("..., Apt A406,
+    Seattle" -> "#A406"), else with bed / bath, never with the ad title; params.drop_cards is a regex on address + title
+    for cards that are no apartment (parking, moorage)."""
+    import datetime
     import lxml.html
     portal = (params.get("portal") or url).rstrip("/")
     page = portal if portal.endswith("/listings") else portal + "/listings"
     h = HX.fetch(page)
     root = lxml.html.fromstring(h)
+    for k in range(2, int(params.get("pages") or 1) + 1):
+        if not re.search(rf"[?&;]page={k}\b", h or ""):
+            break
+        h = HX.fetch(f"{page}?page={k}")
+        root.extend(lxml.html.fromstring(h).xpath(f"//div[{_cls('listing-item')}]"))
     match = params.get("address_match") or []
     rows, seen, n = [], set(), 0
     for c in root.xpath(f"//div[{_cls('listing-item')}]"):
@@ -1128,24 +1270,48 @@ def appfolio_units(url, params):
         if not addr:
             continue
         n += 1
-        if not _addr_matches(addr, match) or _addr_norm(addr) in seen:
+        split = params.get("split_listings")
+        ident = " ".join(_t(c).split()) if split else _addr_norm(addr)
+        if not _addr_matches(addr, match) or ident in seen:
             continue
-        seen.add(_addr_norm(addr))
+        seen.add(ident)
         facts = {}
         for d in c.xpath(f".//div[{_cls('detail-box__item')}]"):
             facts[_t(_first(d, ".//dt")).lower()] = _t(_first(d, ".//dd"))
-        price = _num_or_blank(facts.get("rent", ""))
+        if params.get("skip_stale") and not re.search(r"\d/\d", facts.get("available", "")):
+            yrs = [int(y) for y in re.findall(r"\b20[12]\d\b", _t(c))]
+            if yrs and max(yrs) < datetime.date.today().year:
+                continue
+        price = _num_or_blank(facts.get("rent") or (facts.get("bed rent", "") if params.get("label_unit") else ""))
         bb = facts.get("bed / bath", "")
         title = _t(_first(c, f".//*[{_cls('js-listing-title')}]"))
         promo = title if re.search(r"free|\boff\b|special|discount", title, re.I) else ""
         cc = HX.parse_concession(promo) if promo else ("", "")
         avail = facts.get("available", "")
-        rows.append(HX._row(unit_or_floorplan_label=_addr_label(addr), beds=_bed_norm(bb) or _beds(bb), baths=_baths(bb),
+        label = _addr_label(addr)
+        if split:
+            um = re.match(r"[^,]+,\s*#?([A-Za-z]?\d{1,4}[A-Za-z]?)\s*,", addr)
+            if um:
+                label = f"{label} #{um.group(1)}"
+            elif not re.search(r"#|\s-\s", label):
+                label = f"{label} - {title[:70]}" if title else label
+        if params.get("drop_cards") and re.search(params["drop_cards"], addr + " | " + title, re.I):
+            continue
+        if params.get("label_unit"):
+            um = re.match(r".*?\b\d+\s*[A-Za-z. ]*?(?:[,#]|\s-|\b(?:Unit|Apt|Apr)\b|(?<=NE)\s|(?<=Street)\s)[\s,#-]*(?:(?:Unit|Apt|Apr|No)\b\.?\s*#?)?([A-Z]{0,2}-?\d{1,4}[A-Z]?|[A-Z])(?=\s*,)", re.sub(r"^(\d+) - ", r"\1 ", addr), re.I)
+            label = f"#{um.group(1)}" if um else re.sub(r"\s*/\s*", " / ", bb) or label
+        pp = params.get("per_person_match") and re.search(params["per_person_match"], _t(c), re.I)
+        for rx, what in params.get("price_match") or []:   # opt-in (Penn State 2026-12-15): card with "Call for rent" whose text says "$1,850/person $3,700/unit"
+            pm = price == "" and re.search(rx, _t(c), re.I)
+            if pm:
+                price, label = _num_or_blank(pm.group(1)), label + (f" ({what})" if what else "")
+        rows.append(HX._row(unit_or_floorplan_label=label, beds=_bed_norm(bb) or _beds(bb), baths=_baths(bb),
                             sqft=facts.get("square feet", "").replace(",", ""), base_rent=price,
                             price_basis="listed_unit" if price != "" else "", concessions_raw=promo,
                             concessions_type=cc[0], concessions_value=cc[1],
                             availability="; ".join(x for x in ["listed unit (price for this unit only)",
                                                                 f"available {avail}" if avail else "",
+                                                                "rent is per person" if pp else "",
                                                                 params.get("note") or ""] if x),
                             price_status="listed" if price != "" else "not_publicly_listed"))
     if not rows and ("listing-item" in (h or "") or re.search(r"no vacancies|no listings", h or "", re.I)):
@@ -1326,7 +1492,61 @@ def camden_next(url, params):
     return rows
 
 
-for _f in (sierra_idx_feed, appfolio_units, propertyware_listings, sevenrent_units, combined_listings, camden_next):
+def amli_floorplans(url, params):
+    """AMLI community page (amli.com/apartments/<region>/<area>/<community>/floorplans, Next.js + tRPC; AMLI 8800, FIU
+    2026-12-15). The page text shows four prices; amli.floorplansAllUnits lists every plan with its open units (unitNumber,
+    baseRent, totalRent, squareFeet, rpAvailableDate) and plan image. Plain HTTP 200, no key. params.amli_property_id and
+    params.property_id are the two ids in the page's own call. One row per unit; a plan with no open unit keeps one
+    unpriced row."""
+    from urllib.parse import quote
+    q = json.dumps({"0": {"json": {"amliPropertyId": int(params["amli_property_id"]), "propertyId": params["property_id"],
+                                   "limit": False}}}, separators=(",", ":"))
+    d = json.loads(HX.fetch("https://www.amli.com/api/trpc/amli.floorplansAllUnits?batch=1&input=" + quote(q, safe="")))
+    rows = []
+    for x in d[0]["result"]["data"]["json"] or []:
+        name = x.get("floorplanName") or ""
+        img = ((((x.get("cms") or {}).get("data") or {}).get("main_image") or {}).get("url") or "").split("&rect=")[0]
+        lo, hi = x.get("sqftMin"), x.get("sqftMax")
+        base = dict(beds=str(x.get("bedroomMax") if x.get("bedroomMax") is not None else ""),
+                    baths=str(x.get("bathroomMax") or ""), layout_image_url=img)
+        units = [u for u in x.get("units") or [] if not u.get("affordableUnit")]
+        for u in units:
+            b, t = _num_or_blank(u.get("baseRent")), _num_or_blank(u.get("totalRent"))
+            rows.append(HX._row(unit_or_floorplan_label=f"{name} \u2014 Unit {u.get('unitNumber')}", sqft=str(u.get("squareFeet") or ""),
+                                base_rent=b, total_price_with_mandatory_fees=t if t != b else "",
+                                price_basis=("base" if b != "" else "total") if (b != "" or t != "") else "",
+                                availability=f"Available {u.get('rpAvailableDate')}" if u.get("rpAvailableDate") else "",
+                                price_status="listed" if (b != "" or t != "") else "not_publicly_listed", **base))
+        if not units:
+            rows.append(HX._row(unit_or_floorplan_label=name, sqft=str(lo) if lo == hi else f"{lo}-{hi}",
+                                availability="no available units listed", price_status="not_publicly_listed", **base))
+    return rows
+
+
+def wp_floorplan_cpt(url, params):
+    """AgencyFIFTY3 WordPress sites with Entrata synced into a `floorplan` post type (Lapis, Terrazul; FIU 2026-12-15).
+    {site}/wp-json/wp/v2/floorplan lists every plan; meta carries bedrooms, bathrooms, size_min/max, price_min/max,
+    available_units, image_url, last_sync. The same numbers are the page's "Starting at $X" cards. One row per plan."""
+    import html as _html
+    from urllib.parse import urlparse
+    site = "{0.scheme}://{0.netloc}".format(urlparse(url))
+    rows = []
+    for x in json.loads(HX.fetch(site + "/wp-json/wp/v2/floorplan?per_page=100")):
+        m = x.get("meta") or {}
+        lo, hi = _num_or_blank(m.get("price_min")), _num_or_blank(m.get("price_max"))
+        lo, hi = (lo if lo else ""), (hi if hi else "")
+        a, b = str(m.get("size_min") or ""), str(m.get("size_max") or "")
+        n = str(m.get("available_units") or "0")
+        rows.append(HX._row(unit_or_floorplan_label=" ".join(_html.unescape((x.get("title") or {}).get("rendered") or "").split()),
+                            beds=str(m.get("bedrooms") or ""), baths=str(m.get("bathrooms") or ""),
+                            sqft=a if a == b or not b else f"{a}-{b}", base_rent=lo, price_basis="base" if lo != "" else "",
+                            availability="; ".join(y for y in [f"{n} available" if n != "0" else "", f"up to ${hi:,.0f}" if hi and hi != lo else "",
+                                                               params.get("note") or ""] if y),
+                            layout_image_url=m.get("image_url") or "", price_status="listed" if lo != "" else "not_publicly_listed"))
+    return rows
+
+
+for _f in (sierra_idx_feed, appfolio_units, propertyware_listings, sevenrent_units, combined_listings, camden_next, amli_floorplans, wp_floorplan_cpt):
     HX.EXTRACTORS.setdefault(_f.__name__, _f)
 
 
@@ -1438,3 +1658,1165 @@ def mri_prospectconnect(url, params):
 
 
 HX.EXTRACTORS.setdefault("mri_prospectconnect", mri_prospectconnect)
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Local managers with one feed for a whole portfolio (UIUC, 2026-12-15). Each feed is read once per process and split by
+# the manager's own property slug / street address. Opt-in by config; detect() does not propose them.
+# | greenst_property_json | greenstrealty.com search page: <script class="property-info-json"> per property; params.slug |
+# | ugroup_property_json  | University Group public property JSON (admin.ugroupcu.com wp-json); params.seo_url (list)    |
+# | jsm_building_units    | jsmliving.com building page (Drupal): article.unit per plan, rent table per term              |
+# | roland_unit_index     | roland-realty.com unit index (Webflow, 25 per page): one row per unit, params.address_match  |
+# ---------------------------------------------------------------------------------------------------------------------
+_FEED_CACHE, _FEED_LOCK = {}, _threading.Lock()
+
+
+def _feed_once(key, fn, ttl=3600):
+    with _FEED_LOCK:
+        c = _FEED_CACHE.get(key)
+        if not c or _time.time() - c[0] > ttl:
+            c = _FEED_CACHE[key] = (_time.time(), fn())
+        return c[1]
+
+
+def _lo_hi(s):
+    """'1650-1750' -> (1650.0, 1750.0); '1595' -> (1595.0, ''); '' / '0.00' / a figure under the rent floor -> ('', '')."""
+    n = [_num_or_blank(x) for x in re.findall(r"[\d,]+(?:\.\d+)?", str(s or ""))]
+    n = [x for x in n if x != ""]
+    return (min(n), max(n) if max(n) > min(n) else "") if n else ("", "")
+
+
+def _plan_row(label, beds, baths, sqft, lo, hi, avail, img="", promo=""):
+    cc = HX.parse_concession(promo) if promo else ("", "")
+    head = f"advertised range ${int(lo)}-${int(hi)}" if hi != "" else ""
+    return HX._row(unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=lo,
+                   price_basis=("advertised_range" if hi != "" else "base") if lo != "" else "",
+                   concessions_raw=promo, concessions_type=cc[0], concessions_value=cc[1],
+                   availability="; ".join(x for x in [head] + avail if x), layout_image_url=img,
+                   price_status="listed" if lo != "" else "not_publicly_listed")
+
+
+def greenst_property_json(url, params):
+    """Green Street Realty (Champaign-Urbana): the student search page carries every property as JSON (250 on 2026-12-15),
+    with fplans: title, beds ("studio", "5+"), baths, sqft ("390-410"), total_price ("1595" / "1650-1750", whole unit),
+    availability ("August 2027", "Leased", "Available Now") and an album whose captions name the plan ("Plan A1").
+    Rent is the whole-unit price. A leased plan keeps the price the page still shows, with "leased" in availability."""
+    def load():
+        h = HX.fetch("https://www.greenstrealty.com/properties/search/student")
+        out = {}
+        for x in re.findall(r'class="property-info-json">(.*?)</script>', h or "", re.S):
+            p = json.loads(x)
+            out[p["slug"]] = p
+        if not out:
+            raise ValueError("no property-info-json on the Green Street search page")
+        return out
+    feed = _feed_once("greenst", load)
+    rows, seen = [], set()
+    for slug in [params["slug"]] if isinstance(params["slug"], str) else params["slug"]:
+        p = feed.get(slug)
+        if not p:
+            continue
+        for f in p.get("fplans") or []:
+            if re.search(r"roommate match", str(f.get("title") or ""), re.I):
+                continue            # a bed in someone else's lease, not a plan
+            b = str(f.get("beds") or "").lower()
+            lo, hi = _lo_hi(f.get("total_price"))
+            pb, _ = _lo_hi(f.get("price_per_bed"))
+            try:   # total and per-bed price of one plan contradict each other (909 S Third: $22,600 and $650 x 4): no price
+                clash = lo != "" and pb != "" and float(lo) > 2.5 * float(pb) * max(1.0, float(f.get("beds") or 1))
+            except ValueError:
+                clash = False
+            clash_note = f"page prints ${lo} total and ${pb} per bed, which contradict each other" if clash else ""
+            if clash:
+                lo = hi = ""
+            av = str(f.get("availability") or "").strip()
+            img = next((a for a in f.get("album") or [] if re.search(r"\bplan\b|layout", str(a.get("caption") or ""), re.I)), None)
+            pi = (params.get("plan_images") or {}).get(str(f.get("title") or "").strip())   # checked by eye, for uncaptioned albums
+            img = img or ({"img": pi} if pi else None)
+            sq = str(f.get("sqft") or "")
+            m = re.match(r"\s*([\d,]{3,6})", sq)
+            t = str(f.get("title") or "").strip() or (b + " Bedroom" if b.isdigit() else b.title())
+            key = (t, b, f.get("baths"), lo, hi, sq)
+            if key in seen:
+                continue
+            seen.add(key)
+            mb = re.search(r"\b([5-9])\s*(?:bed|br)", t, re.I)
+            rows.append(_plan_row(t, "0" if b == "studio" else b if b.isdigit() else (mb.group(1) if mb else "5"),
+                                  re.sub(r"\.0$", "", str(f.get("baths") or "")), m.group(1).replace(",", "") if m else "", lo, hi,
+                                  [clash_note, "leased (price as still shown on the page)" if re.search("leased", av, re.I) and lo != "" else
+                                   "leased" if re.search("leased", av, re.I) else f"available {re.sub('(?i)^available ', '', av).replace('Now', 'now')}" if av else "",
+                                   f"{sq} sq ft" if "-" in sq else ""],
+                                  f"https://www.greenstrealty.com/image/{img['img']}/600" if img else ""))
+    if not rows and any(s in feed for s in ([params["slug"]] if isinstance(params["slug"], str) else params["slug"])):
+        rows = [_no_listings("property page is live; no floor plan is listed today")]
+    return rows
+
+
+_UG_AVAIL = {"58": "August 2027", "60": "January 2027", "62": "winter special", "63": "August 2027, individual leases",
+             "12": "now", "64": "May/June 2027"}
+
+
+def ugroup_property_json(url, params):
+    """The University Group (Champaign-Urbana): the site's own property JSON. property_details.units is a bedroom code
+    (beds + 1; 1 = studio), not a unit count; tot_price is the whole-unit rent, price_per_occupant the share. When both
+    are equal on a plan of 2+ beds the price is per person (75 Armory). 0.00 = no price shown. available_now is a list of
+    ids (names above; 51 = fully leased). floor_plan is an image under property_images/floor_plan/; params.not_plans lists
+    the files that are photos, not drawings (checked by eye)."""
+    def load():
+        return {p["seo_url"]: p for p in json.loads(HX.fetch("https://admin.ugroupcu.com/wp-json/custom/v1/getallproperties"))["properties"]}
+    feed = _feed_once("ugroup", load)
+    rows, seen, hit = [], set(), False
+    for s in [params["seo_url"]] if isinstance(params["seo_url"], str) else params["seo_url"]:
+        p = feed.get(s)
+        hit = hit or bool(p)
+        for d in (p or {}).get("property_details") or []:
+            code = str(d.get("units") or "")
+            t = " ".join(str(d.get("title") or "").split())
+            beds = str(int(code) - 1) if code.isdigit() and int(code) > 0 else _beds(t)
+            lo, _ = _lo_hi(d.get("tot_price"))
+            pp, _ = _lo_hi(d.get("price_per_occupant"))
+            ids = [x for x in str(d.get("available_now") or "").split(",") if x]
+            leased = ids == ["51"] or str(d.get("leased")) == "1"
+            per_person = lo != "" and pp == lo and beds.isdigit() and int(beds) > 1
+            key = (t, beds, lo)
+            if not t or key in seen:
+                continue
+            seen.add(key)
+            fp = str(d.get("floor_plan") or "")
+            note = " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", str(d.get("unit_comments") or ""))).split())
+            promo = note if re.search(r"free|\boff\b|special|waive|gift|reduced", note, re.I) else ""
+            names = [_UG_AVAIL[x] for x in ids if x in _UG_AVAIL]
+            rows.append(_plan_row(t, beds, str(d.get("bathrooms") or ""), _sqft(t + " " + note), lo, "",
+                                  ["per person" if per_person else "", "leased" if leased else "available " + ", ".join(names) if names else ""],
+                                  "https://admin.ugroupcu.com/property_images/floor_plan/" + fp.replace(" ", "%20") if fp and fp not in (params.get("not_plans") or []) else "", promo[:200]))
+    return rows or ([_no_listings("property page is live; no unit type is listed today")] if hit else [])
+
+
+def jsm_building_units(url, params):
+    """JSM Living (Champaign-Urbana) building page: article.unit.teaser per plan ("1 Beds, 1 Baths, Floorplan C"), a rent
+    table (Available / Rent or Rent/Bed + Rent/Unit / Utility Fee) with one row per term, or "No availabile units"; gallery file names
+    without a "Unit 102-large" photo pattern are the plan drawings. Rent is per unit.
+      params.archived_rents  {date, source, plans: [{beds, baths, plan, lo, hi, per: person|unit}]}: last rents of plans the live page
+                             shows as leased. A plan with any live term ignores them."""
+    import lxml.html
+    from urllib.parse import urljoin
+    root = lxml.html.fromstring(HX.fetch(url))
+    rows, seen, live = [], set(), set()
+    arc = params.get("archived_rents") or {}
+    left = list(arc.get("plans") or [])
+
+    def _was(q, label, beds, baths, img=""):
+        n = lambda v: f"{v:,.0f}" if float(v).is_integer() else f"{v:,.2f}"
+        money = f"${n(q['lo'])}" + (f"-${n(q['hi'])}" if q["hi"] != "" else "")
+        rng = f"advertised range ${int(q['lo'])}-${int(q['hi'])}; " if q["hi"] != "" else ""
+        r = _plan_row(label, beds, baths, "", q["lo"], q["hi"], [], img)
+        r["availability"] = f"Leased, was {money} per {q['per']} on {arc['date']} ({rng}source: archived copy of the manager's page, {arc['source'].split('/https')[0]})"
+        r["price_status"] = "not_publicly_listed"
+        return r
+    for a in root.xpath("//article[contains(@class,'unit') and contains(@class,'teaser')]"):
+        t = _t(_first(a, ".//h2"))
+        m = re.match(r"(Studio|\d+)\s*(?:Beds?)?,\s*([\d.]+)\s*Baths?(?:,\s*(.*))?", t, re.I)
+        beds = _bed_norm(m.group(1)) if m else _beds(t)
+        img = _first(a, ".//*[contains(@class,'main-gallery-image')]/@href") or ""
+        img = urljoin(url, img) if re.search(r"plan|\d\s*-?BR|COLOR|layout|FP", img) and not re.search(r"1500x1000", img) else ""
+        terms = []
+        for tb in a.xpath(".//table"):
+            hd = [_t(x).lower() for x in tb.xpath(".//tr/th")]
+            for tr in tb.xpath(".//tr[td]"):
+                c = dict(zip(hd, [_t(x) for x in tr.xpath("./td")]))
+                if not c:           # "No availabile units." spans the table
+                    continue
+                lo, hi = _lo_hi(c.get("rent/unit") or c.get("rent"))
+                terms.append((c.get("available", ""), lo, hi, c.get("unit utility fee") or c.get("utility fee") or ""))
+        bb = (str(beds), str(m.group(2)) if m else "")
+        if terms:
+            live.add(bb)
+        old = next((q for q in left if (q["beds"], q["baths"]) == bb and m and re.sub(r"^floorplan\s*", "", m.group(3) or "", flags=re.I).lower() == q["plan"].lower()), None)
+        if old:
+            left.remove(old)
+            if not terms:
+                rows.append(_was(old, t, beds, m.group(2), img))
+                continue
+        for av, lo, hi, fee in terms or [("", "", "", "")]:
+            key = (t, av, lo)
+            if key in seen:
+                continue
+            seen.add(key)
+            rows.append(_plan_row(t, beds, m.group(2) if m else "", "", lo, hi,
+                                  [f"available {av}" if av else "no available units", f"plus {fee} unit utility fee" if fee else ""], img))
+    if rows:      # an archived plan the live page no longer names, unless that bed / bath type is open again
+        rows += [_was(q, f"{q['beds']} Beds, {q['baths']} Baths, Floorplan {q['plan']}", q["beds"], q["baths"]) for q in left if (q["beds"], q["baths"]) not in live]
+    return rows
+
+
+def roland_unit_index(url, params):
+    """Roland Realty unit index (Webflow list, ?<hash>_page=N): address-unit, beds, baths, rent per month for the fall term
+    and an availability flag. One listed_unit row per unit available for fall; a unit not available for fall keeps no
+    price. Units of one building are matched by params.address_match (street prefixes as the site writes them)."""
+    import lxml.html
+    from urllib.parse import urljoin
+
+    def load():
+        out, u, n = [], url, 0
+        while u and n < 40:
+            n += 1
+            h = HX.fetch(u)
+            root = lxml.html.fromstring(h)
+            for c in root.xpath("//div[contains(@class,'collection-item-unit-listing')]"):
+                g = lambda cls: _t(_first(c, f".//*[{_cls(cls)}]"))
+                out.append({"name": g("fs-name"), "beds": g("bedrooms-db-label"), "baths": g("bathrooms-db-label"),
+                            "str": g("fs_bed-string"), "rent": g("fs_rent-fall"), "avail": g("fs-available"),
+                            "special": g("leasing-special-a-box")})
+            nx = _first(root, "//a[contains(@class,'w-pagination-next')]/@href")
+            u = urljoin(u, nx) if nx else None
+            _time.sleep(0.7)
+        if not out:
+            raise ValueError("no unit cards on the Roland index")
+        return out
+    rows, seen, n = [], set(), 0
+    for x in _feed_once("roland", load):
+        nm = x["name"]
+        street = re.sub(r"\s*-\s*\S+$", "", nm)
+        if not any(_addr_norm(street) == _addr_norm(m) for m in params["address_match"]):
+            continue
+        n += 1
+        beds = "0" if re.search("studio", x["str"], re.I) else x["beds"]
+        ok = x["avail"].lower() == "true"
+        lo, _ = _lo_hi(x["rent"])
+        if nm in seen:
+            continue
+        seen.add(nm)
+        if ok:
+            r = _plan_row("#" + nm.rsplit("-", 1)[1] if "-" in nm else nm, beds, x["baths"], "", lo, "",
+                          ["listed unit (price for this unit only)", "available for fall"])
+            r["price_basis"] = "listed_unit" if lo != "" else ""
+            rows.append(r)
+        elif params.get("keep_unavailable_rent") and lo != "":
+            r = _plan_row("#" + nm.rsplit("-", 1)[1] if "-" in nm else nm, beds, x["baths"], "", lo, "",
+                          ["listed unit (price for this unit only)", params["keep_unavailable_rent"]])
+            r["price_basis"] = "listed_unit"
+            rows.append(r)
+    return rows or ([_no_listings(f"{n} units on the manager's index; none is marked available for fall today")] if n else [])
+
+
+for _f in (greenst_property_json, ugroup_property_json, jsm_building_units, roland_unit_index):
+    HX.EXTRACTORS.setdefault(_f.__name__, _f)
+
+
+_CURL_CACHE, _CURL_LOCK = {}, _threading.Lock()
+
+
+def _curl(u, pause_s=0.3):
+    """Plain `curl` GET (curl's own User-Agent), cached per process and serialized: some WordPress hosts answer Python's
+    urllib with 403 whatever the headers say but serve curl (granitestudentliving.com, Purdue 2026-12-15)."""
+    with _CURL_LOCK:
+        if u not in _CURL_CACHE:
+            r = _sp.run(["curl", "-sSfL", "--compressed", "--max-time", "45", u], capture_output=True, text=True, errors="replace")
+            if r.returncode:
+                raise RuntimeError(f"curl {r.returncode} {u}: {(r.stderr or '').strip()[:80]}")
+            _CURL_CACHE[u] = r.stdout
+            _time.sleep(pause_s)
+        return _CURL_CACHE[u]
+
+
+def sitemap_unit_pages(url, params):
+    """A manager that publishes one page per unit / layout (Granite Student Living, Purdue 2026-12-15): unit URLs are read
+    from the sitemap on every run, so new units appear and leased ones go without a pin edit.
+      params.sitemap       sitemap URL(s) listing the unit pages
+      params.slug_match    regex on the URL slug that selects this building's pages
+      params.urls          extra unit pages whose slug does not name the building
+      params.address_match street prefixes; a page whose printed address is another building is dropped
+      params.per_bed       regex on the title / description; a match notes the rent as per bedroom
+      params.plan_images   ids (URL substrings) of images seen by eye to be plan drawings: the first one on the page is the
+                           row's plan. The page gallery mixes plans with photos under identical markup, so nothing is guessed
+    Page text: '<title>' '<address>, <City>, ST zip' '2 Beds, 1 Bath • 980 sq. ft. • Available 08/06/2027' '$1,300'.
+    One listed_unit row per page; 'Call for Pricing' gives a row with no price."""
+    import html as _html
+    sm = params.get("sitemap") or []
+    locs = [x for s in ([sm] if isinstance(sm, str) else sm) for x in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", _curl(s))]
+    urls = [u for u in locs if params.get("slug_match") and re.search(params["slug_match"], u.rstrip("/").rsplit("/", 1)[-1], re.I)]
+    urls = list(dict.fromkeys(urls + [u for u in params.get("urls") or [] if not locs or u in locs]))
+    rows, errs = [], []
+    for u in urls:
+        try:
+            h = _curl(u)
+        except Exception as e:
+            errs.append(str(e)[:60])
+            continue
+        plan = next((x for x in re.findall(r'<img[^>]+src="([^"]+)"', h) if any(i in x for i in params.get("plan_images") or [])), "")
+        h = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", h, flags=re.S | re.I)
+        L = [" ".join(_html.unescape(x).split()) for x in re.sub(r"<[^>]+>", "\n", h).split("\n")]
+        L = [x for x in L if x]
+        i = next((j for j, x in enumerate(L) if re.match(r"(?:\d+ Beds?|Studio), [\d.]+ Baths?\b.*Available", x)), None)
+        if i is None or i < 2:
+            continue
+        title, addr, facts = L[i - 2], L[i - 1], L[i]
+        if params.get("address_match") and not _addr_matches(addr, params["address_match"]):
+            continue
+        pm = re.match(r"\$([\d,]+)", L[i + 1] if i + 1 < len(L) else "")
+        price = _num_or_blank(pm.group(1)) if pm else ""
+        fm = re.match(r"(?:(\d+) Beds?|Studio), ([\d.]+) Baths?(?: • ([\d,]+) sq\. ft\.)? • Available (.+)", facts)
+        if not fm:
+            continue
+        body = " ".join([title] + L[i + 2:i + 12])
+        studio = not fm.group(1) or re.search(r"\bstudio\b", title, re.I)
+        perbed = params.get("per_bed") and re.search(params["per_bed"], body, re.I)
+        rows.append(HX._row(unit_or_floorplan_label=title, beds="0" if studio else fm.group(1), baths=fm.group(2),
+                            sqft=(fm.group(3) or "").replace(",", ""), base_rent=price,
+                            price_basis="listed_unit" if price != "" else "", layout_image_url=plan,
+                            availability="; ".join(x for x in ["listed unit (price for this unit only)", f"available {fm.group(4)}",
+                                                                "rent is per bedroom (individual lease)" if perbed else "",
+                                                                params.get("note") or ""] if x),
+                            price_status="listed" if price != "" else "not_publicly_listed"))
+    if not rows and errs:
+        raise RuntimeError("; ".join(errs[:3]))
+    return rows or [_no_listings(f"manager sitemap loaded ({len(locs)} unit pages); none is for this building today")]
+
+
+HX.EXTRACTORS.setdefault("sitemap_unit_pages", sitemap_unit_pages)
+
+
+def appfolio_plan_ads(url, params):
+    """AppFolio listings page of a manager that advertises unit TYPES, not single units (Smile Student Living,
+    fairlawn.appfolio.com, UIUC 2026-12-15): several cards share one bare street address ("615 S Wright" x6), so
+    appfolio_units, which keeps one card per address, loses all but the first. One row per card here, labelled by
+    bed / bath (plus the unit when the address has one). Rent may be a range ("$1,308 - $1,630", lease-length tiers).
+      params.address_match  street prefixes (as appfolio_units); params.city  the card's address must name it
+      params.per_person     the manager leases by the bed ("Prices displayed are for individual leases"): 2+ bed cards
+                            are noted "per person"
+      params.unit_cards     True = cards are single units: price_basis listed_unit
+      params.address_anywhere  the address may stand after a building name or inside a list of addresses
+      params.pages          read this many pages (/listings, /listings/listings?page=2 ...); AppFolio prints 300 cards a page
+      params.per_person_title  "Individual Leases" / "Roommate Matching" in an ad's title marks it per person"""
+    import lxml.html
+    page = url.rstrip("/")
+    page = page if page.endswith("/listings") else page + "/listings"
+    h = HX.fetch(page)
+    root = lxml.html.fromstring(h)
+    roots = [root]
+    for pg in range(2, int(params.get("pages") or 1) + 1):      # params.pages: AppFolio prints 300 cards a page (fairlawn: 350 cards)
+        try:
+            more = HX.fetch(page + f"/listings?page={pg}")
+        except Exception:      # noqa: BLE001 - a missing later page must not lose the first one
+            break
+        r2 = lxml.html.fromstring(more) if (more or "").strip() else None
+        if r2 is None or not r2.xpath(f"//div[{_cls('listing-item')}]"):
+            break
+        roots.append(r2)
+    rows, seen, n = [], set(), 0
+    for c in [x for rt in roots for x in rt.xpath(f"//div[{_cls('listing-item')}]")]:
+        addr = _t(_first(c, f".//*[{_cls('js-listing-address')}]"))
+        n += 1
+        hit = _addr_matches(addr, params.get("address_match"))
+        if not hit and params.get("address_anywhere") and addr:   # "Rally Apts, 303 E. Clark St." / "701-703 Hollycrest, 702 Crescent, 2003 W John"
+            hit = any(_addr_matches(part.strip(), params.get("address_match")) for part in addr.split(","))
+        if not addr or not hit:
+            continue
+        if params.get("city") and params["city"].lower() not in addr.lower():
+            continue
+        facts = {_t(_first(d, ".//dt")).lower(): _t(_first(d, ".//dd")) for d in c.xpath(f".//div[{_cls('detail-box__item')}]")}
+        rent = facts.get("rent") or facts.get("bed rent") or ""
+        lo, hi = _lo_hi(rent)
+        bb, title = facts.get("bed / bath", ""), _t(_first(c, f".//*[{_cls('js-listing-title')}]"))
+        beds, baths = ("0" if re.search("studio", bb, re.I) else _beds(bb)), _baths(bb)
+        m = re.search(r"#\S+", _addr_label(addr))
+        label = " / ".join(x for x in ["Studio" if beds == "0" else f"{beds} Bed" if beds else "", f"{baths} Bath" if baths else ""] if x) or title[:60]
+        label = (f"{m.group(0)} — " if m else "") + label
+        sq, av = facts.get("square feet", "").replace(",", ""), facts.get("available", "")
+        key = (label, sq, lo, hi, av)
+        if key in seen:
+            continue
+        seen.add(key)
+        promo = title if re.search(r"free|\boff\b|special|discount|gift card|price drop", title, re.I) else ""
+        pp = (params.get("per_person") or (params.get("per_person_title") and re.search(r"individual (?:bed|leas)|roommate", title, re.I))) and beds.isdigit() and int(beds) > 1
+        r = _plan_row(label, beds, baths, sq, lo, hi, ["per person (individual lease)" if pp else "",
+                      "listed unit (price for this unit only)" if params.get("unit_cards") else "", f"available {av}" if av else ""], "", promo[:200])
+        if params.get("unit_cards") and lo != "":
+            r["price_basis"] = "listed_unit"
+        rows.append(r)
+    return rows or ([_no_listings(f"manager listings page loaded ({n} cards); none is for this building today")] if n else [])
+
+
+HX.EXTRACTORS.setdefault("appfolio_plan_ads", appfolio_plan_ads)
+
+
+def feed_plus_page(url, params):
+    """A manager whose live rents sit in a portal feed while the building page only lists layouts as "Leased" (Ramshaw AppFolio,
+    Moisson Buildium, UIUC 2026-12-15). Feed rows first, then the page's unpriced layouts with another bed / bath count.
+      params.feed / params.page  {"backend", "url", "params"} of any reader"""
+    def run(q):
+        return HX.EXTRACTORS[q["backend"]](q["url"], q.get("params") or {}) or []
+    feed = [r for r in run(params["feed"]) if r.get("base_rent") not in ("", None)]
+    num = lambda v: float(v) if re.fullmatch(r"[\d.]+", str(v)) else 0.0 if str(v).lower() == "studio" else str(v)
+    try:
+        page = run(params["page"])
+    except Exception:      # noqa: BLE001 - a live rent must survive a dead building page
+        if not feed:
+            raise
+        page = []
+    def bb(r):
+        t = re.search(r"\b(studio|\d)(?: bed|\b)", str(r["unit_or_floorplan_label"]), re.I)
+        return num(r.get("beds") or (t.group(1) if t else "")), num(r.get("baths"))
+    have = {bb(r) for r in feed}
+    more = [r for r in page if bb(r) not in have]
+    if feed:
+        more = [r for r in more if not str(r["unit_or_floorplan_label"]).startswith("(")]
+    return feed + more
+
+
+HX.EXTRACTORS.setdefault("feed_plus_page", feed_plus_page)
+
+# iHomefinder IDX rental report of a local brokerage (Dawn Realty Gainesville, UF 2026-12-15)
+_IHF_FEED = {}
+_IHF_LOCK = _threading.Lock()
+
+
+def _ihf_feed(url, max_pages=40, delay_s=1.0):
+    """Every card of a paged iHomefinder report (`/listing-report/Rental/<id>/?pg=N`, 24 cards a page), read once per
+    process. The pager has no last-page number and a page past the end repeats page 1, so the scan stops at the first
+    page that brings no new listing number. A page that fails twice raises."""
+    import lxml.html
+    base = re.sub(r"[?&]pg=\d+", "", url).rstrip("?&")
+    with _IHF_LOCK:
+        hit = _IHF_FEED.get(base)
+        if hit and _time.time() - hit[0] < _SIERRA_TTL_S:
+            return hit[1]
+        cards, seen = [], set()
+        for pg in range(1, max_pages + 1):
+            for attempt in (0, 1):
+                try:
+                    h = HX.fetch(f"{base}?pg={pg}")
+                    break
+                except Exception:
+                    if attempt:
+                        raise
+                    _time.sleep(5)
+            new = 0
+            root = lxml.html.fromstring(h) if (h or "").strip() else None
+            for c in root.xpath("//div[@data-ihf-listing-number]") if root is not None else []:
+                mls = c.get("data-ihf-listing-number")
+                if mls in seen:
+                    continue
+                seen.add(mls)
+                new += 1
+                info = {}
+                for d in c.xpath(".//div[contains(@class,'ihf-grid-result-basic-info-item')]"):
+                    m = re.match(r"([\d.,]+)(?:\s*\|\s*(\d+))?\s*(Beds?|Baths?|SqFt)", _t(d), re.I)
+                    if m:
+                        info[m.group(3).lower().rstrip("s")] = (m.group(1).replace(",", ""), m.group(2) or "")
+                cards.append({"addr": c.get("data-ihf-listing-address") or "", "price": c.get("data-ihf-listing-price") or "",
+                              "rental": "(rental)" in _t(_first(c, f".//*[{_cls('ihf-grid-result-price')}]")).lower(),
+                              "info": info, "mls": mls, "pg": pg})
+            if not new:
+                break
+            _time.sleep(delay_s)
+        _IHF_FEED[base] = (_time.time(), cards)
+        return cards
+
+
+def ihf_idx_feed(url, params):
+    """iHomefinder rental report (MLS rentals of every brokerage in the county), split by params.address_match (street
+    prefixes, as sierra_idx_feed). Only cards marked "(Rental)". One listed_unit row per MLS unit; a half bath is the
+    second number of "2 | 1". Opt-in by config; no match -> one "(no active listings)" row."""
+    cards = _ihf_feed(url, int(params.get("max_pages") or 40))
+    rows = []
+    for c in cards:
+        if not c["rental"] or not _addr_matches(c["addr"], params.get("address_match")):
+            continue
+        full, half = c["info"].get("bath", ("", ""))
+        price = _num_or_blank(c["price"])
+        rows.append(HX._row(unit_or_floorplan_label=_addr_label(c["addr"]), beds=c["info"].get("bed", ("",))[0],
+                            baths=f"{full}.5" if half and half != "0" else full, sqft=c["info"].get("sqft", ("",))[0],
+                            base_rent=price, price_basis="listed_unit" if price != "" else "",
+                            availability="; ".join(x for x in ["listed unit (price for this unit only)", f"MLS {c['mls']}",
+                                                                params.get("note") or ""] if x),
+                            price_status="listed" if price != "" else "not_publicly_listed"))
+    if not rows and cards:
+        rows = [_no_listings(f"realtor feed loaded ({len(cards)} cards); no unit of this building is listed for rent today")]
+    return rows
+
+
+HX.EXTRACTORS.setdefault("ihf_idx_feed", ihf_idx_feed)
+
+def buildium_public(url, params):
+    """Buildium's newer public site (<manager>.managebuilding.com/Resident/public/rentals, UF 2026-12-15): one
+    a.featured-listing card per vacant unit with data-rent / data-bedrooms / data-square-feet. buildium_search reads the
+    older ApartmentSearch.aspx page, which is empty on these portals. Titles spell the direction out ("2635 Southwest
+    35th Place - 201"), so both sides are shortened before params.address_match (street prefixes) is compared.
+    One listed_unit row per unit; no match -> one "(no active listings)" row. Opt-in by config."""
+    import lxml.html
+    def short(s):
+        s = _addr_norm(s)
+        for a, b in (("southwest", "sw"), ("northwest", "nw"), ("southeast", "se"), ("northeast", "ne"), ("terrace", "ter"),
+                     ("place", "pl"), ("court", "ct"), ("circle", "cir")):
+            s = re.sub(rf"\b{a}\b", b, s)
+        return s
+    h = HX.fetch(re.match(r"https?://[^/]+", url).group(0) + "/Resident/public/rentals")
+    cards = lxml.html.fromstring(h).xpath(f"//a[{_cls('featured-listing')}]")
+    match, rows = [short(m) for m in params.get("address_match") or []], []
+    for c in cards:
+        title = _t(_first(c, f".//*[{_cls('featured-listing__title')}]"))
+        a = short(title)
+        if match and not any(a == m or re.match(re.escape(m) + r"[\s#-]", a) for m in match):
+            continue
+        feat = _t(_first(c, f".//*[{_cls('featured-listing__features')}]"))
+        bt, avail = re.search(r"([\d.]+)\s*Bath", feat), _t(_first(c, f".//*[{_cls('featured-listing__availability')}]"))
+        price = _num_or_blank(c.get("data-rent") or "")
+        sq = c.get("data-square-feet") or ""
+        for x, y in (("Southwest", "SW"), ("Northwest", "NW"), ("Southeast", "SE"), ("Northeast", "NE")):
+            title = re.sub(rf"\b{x}\b", y, title)
+        title = re.sub(r"\s*-\s*(?:UNIT\s*)?([A-Z]?\d+[A-Z]?|[A-Z])$", r" #\1", title, flags=re.I)   # same unit key as the other feeds
+        rows.append(HX._row(unit_or_floorplan_label=title, beds="0" if re.search("studio", feat, re.I) else c.get("data-bedrooms") or "",
+                            baths=bt.group(1) if bt else "", sqft="" if sq == "0" else sq, base_rent=price,
+                            price_basis="listed_unit" if price != "" else "",
+                            availability="; ".join(x for x in ["listed unit (price for this unit only)", avail, params.get("note") or ""] if x),
+                            price_status="listed" if price != "" else "not_publicly_listed"))
+    if not rows and (cards or "rentals-filter" in (h or "")):
+        rows = [_no_listings(f"manager listings page loaded ({len(cards)} units); no unit of this building is listed today")]
+    return rows
+
+
+HX.EXTRACTORS.setdefault("buildium_public", buildium_public)
+
+def entrata_space_cards(url, params):
+    """Entrata `/student/` page in the card layout with `span.unit-title-text` + `span.unit-bed-bath` + "N Space Option(s)
+    Available" (Old Row at Ivy House / Eastwood / Ansley's Way / on 12th, UF 2026-12-15). entrata_pp glues the card text
+    into the plan name and repeats every plan three times (grid, list, carousel) with blank beds. One row per
+    data-floorplan-id: name, beds, baths, sqft, rent, lease term, plan image. The rent is for one space option; where the
+    site states the basis put it in params.note. Plain HTTP, rendered page when the cards are missing."""
+    import lxml.html
+    def parse(h):
+        root, out, order = lxml.html.fromstring(h or "<p/>"), {}, []
+        for t in root.xpath(f"//*[{_cls('unit-title-text')}]"):
+            a = next(iter(t.xpath("ancestor-or-self::*[@data-floorplan-id][1]")), None)
+            box = next((x for x in t.iterancestors() if x.xpath(f".//*[{_cls('unit-bed-bath')}]") and x.xpath(f".//*[{_cls('unit-price')}]")), None)
+            if a is None or box is None or len(set(box.xpath(".//@data-floorplan-id"))) != 1:
+                continue
+            fid, up = a.get("data-floorplan-id"), box
+            while up.getparent() is not None and not up.xpath(".//img[contains(@src,'entrata.com')]"):
+                if len(set(up.getparent().xpath(".//@data-floorplan-id"))) != 1:
+                    break
+                up = up.getparent()
+            bb, price = _t(_first(box, f".//*[{_cls('unit-bed-bath')}]")), _t(_first(box, f".//*[{_cls('unit-price')}]"))
+            if fid not in out:
+                out[fid] = {}
+                order.append(fid)
+            new = {"name": _t(t), "bb": bb, "price": price, "term": _t(_first(box, f".//*[{_cls('lease-term-name')}]")),
+                   "space": _t(_first(box, f".//*[{_cls('unit-floor-plan-count')}]")),
+                   "img": next((i for i in up.xpath(".//img[contains(@src,'entrata.com')]/@src")), "")}
+            out[fid].update({k: v for k, v in new.items() if v and not out[fid].get(k)})
+        return [out[f] for f in order]
+    cards = parse(_fetch_or_render(url, "unit-title-text"))
+    rows = []
+    for c in cards:
+        bb, (lo, hi) = c.get("bb", ""), _lo_hi(c.get("price", ""))
+        m = re.search(r"([\d,]+)\+?\s*SqFt", bb)
+        rows.append(_plan_row(c["name"], "0" if re.search("studio", bb + " " + c["name"], re.I) else _beds(bb), _baths(bb),
+                              m.group(1).replace(",", "") if m else "", lo, hi,
+                              [c.get("term", ""), c.get("space", ""), params.get("note") or ""], c.get("img", "")))
+    return rows
+
+
+HX.EXTRACTORS.setdefault("entrata_space_cards", entrata_space_cards)
+
+def filtered_source(url, params):
+    """One building's plans out of a portal that mixes sister buildings (The Row on 5th and on 7th share one Entrata
+    portal; plan names start "R5-" / "R7-", UF 2026-12-15). Runs params.backend (DOM or HTTP) on url with
+    params.source_params and keeps the rows whose label matches the regex params.label_match. Opt-in by config."""
+    import listing_adapters as LA
+    r = LA._run({"backend": params["backend"], "url": url, "params": params.get("source_params") or {}})
+    rows, status = r if isinstance(r, tuple) else (r, "")
+    if not rows:
+        raise RuntimeError(f"{params['backend']}: {status or 'no rows'}")
+    out = []
+    for x in rows:
+        lab = x.get("unit_or_floorplan_label") or ""
+        if params.get("label_sub"):      # opt-in (UW 2026-12-15): a feed that prints its JSON as the plan name; [regex, replacement]
+            lab = re.sub(params["label_sub"][0], params["label_sub"][1], lab).strip()
+            x = dict(x, unit_or_floorplan_label=lab)
+        if not re.search(params.get("label_match") or "", lab):
+            continue
+        x = dict(x)
+        for rx, n in (params.get("label_beds") or {}).items():      # the page prints no bed count: {"^B": "2"}
+            if not str(x.get("beds") or "").strip() and re.search(rx, lab):
+                x["beds"] = n
+        if params.get("sold_out_label") and re.search(params["sold_out_label"], lab, re.I):   # ribbon glued to the plan name
+            lab = re.sub(params["sold_out_label"], "", lab, flags=re.I).strip(" -")
+            x["availability"] = "; ".join(v for v in ["sold out", re.sub(r"^Available\b[\s—-]*", "", x.get("availability") or "")] if v)
+        x["unit_or_floorplan_label"] = lab
+        out.append(x)
+    if not out and params.get("empty_label"):
+        out = [_no_listings(params["empty_label"])]
+    return out
+
+
+HX.EXTRACTORS.setdefault("filtered_source", filtered_source)
+
+
+_POLITE = {}
+
+
+def _polite_fetch(url, delay_s):
+    """HTTP fetch that honours a host's robots.txt Crawl-delay inside one run (refresh_listings already reads one host in order)."""
+    import time
+    from urllib.parse import urlparse
+    _polite_wait(url, delay_s)
+    try:
+        return HX.fetch(url)
+    finally:
+        _POLITE[urlparse(url).hostname] = time.time()
+
+
+def _polite_wait(url, delay_s):
+    import time
+    from urllib.parse import urlparse
+    h = urlparse(url).hostname
+    wait = delay_s - (time.time() - _POLITE.get(h, 0))
+    if wait > 0:
+        time.sleep(wait)
+    _POLITE[h] = time.time()
+
+
+def arpm_floor_table(url, params):
+    """Associated Realty Property Management (arpm.com, State College, Penn State 2026-12-15): every building page has one
+    table.property-floorplan-table: Floorplan, Beds, Bath, Rent, Type (furnished), Availability (Available / Rented), Max Occupancy, for the
+    school year named in the page's "Available for 2027 - 2028" line. The company prices per unit ("PER UNIT not per person" on its price
+    list). A rented plan keeps the rent the page still prints, with "leased" in availability. params.urls = several pages for one
+    building (321 / 327 / 333 S Atherton). params.plan_images = [[regex on the Floorplan cell, image URL], ...], first match wins: the page
+    shows its plan drawings in the gallery, not in the table; matched by eye. robots.txt asks for 10 s between pages."""
+    import lxml.html
+    rows, seen, live = [], set(), False
+    for u in params.get("urls") or [url]:
+        h = _polite_fetch(u, 10)
+        root = lxml.html.fromstring(h)
+        live = live or "arpm" in h.lower()
+        year = re.search(r"(Available|Fully Rented|Rented) for (\d{4}) ?[-–] ?(\d{4})", _t(root))
+        for tr in root.xpath(f"//table[{_cls('property-floorplan-table')}]//tbody/tr"):
+            c = [_t(x) for x in tr.xpath("./td")]
+            if len(c) < 6:
+                continue
+            c += [""] * (7 - len(c))
+            lo, hi = _lo_hi(c[3])
+            eff = re.search(r"eff|studio", c[0] + " " + c[1], re.I)
+            beds = "0" if eff else (re.search(r"[1-9]", c[1]) or re.match(r"([1-9])(?= ?BR)", c[0]) or [""])[0]
+            per = "per person" if re.search(r"\broom\b|room?mate|roomate", c[0], re.I) else ""
+            tag = (u.rstrip("/").rsplit("/", 1)[1].replace("-", " ") + " — ") if len(params.get("urls") or []) > 1 else ""
+            label = tag + " / ".join(x for x in [c[0], f"{c[2]} Bath" if c[2] else "", c[4]] if x)
+            key = (label, lo, hi)
+            if key in seen:
+                continue
+            seen.add(key)
+            rented = re.search(r"rented|leased", c[5], re.I)
+            av = ("leased (price as still shown on the page)" if lo != "" else "leased") if rented else c[5].lower()
+            rows.append(_plan_row(label, beds, re.sub(r"[^\d.]", "", c[2]), "", lo, hi,
+                                  [av, f"{year.group(2)}-{year.group(3)} rent" if year else "", per, f"max occupancy {c[6]}" if c[6] else ""],
+                                  next((i for m, i in params.get("plan_images") or [] if re.search(m, c[0], re.I)), "")))
+    if not rows and live:
+        rows = [_no_listings("building page is live; it prints no floor plan table")]
+    return rows
+
+
+HX.EXTRACTORS.setdefault("arpm_floor_table", arpm_floor_table)
+
+
+def aptstore_catalog(url, params):
+    """The Apartment Store (apartmentstore.com, State College, Penn State 2026-12-15): the list page
+    /locations/state-college/?s_market=state-college carries the whole catalog as JSON objects {"postId", "post_name", "floorplans":
+    [{title, bedrooms, bathrooms, image, leases: [{lease_name, details: [{price, occ}], fully_rented}]}]}. robots.txt asks for 600 s between
+    requests, so the page is read ONCE per run and shared by every building (params.post_name, one name or several).
+    "Rates listed are per person": the same plan is priced for 1, 2, 3 ... people. Price kept: the one-person ("Private Apt") figure, which is
+    the whole apartment; a plan with no one-person figure keeps the per-person price at one person per bedroom, noted "per person". A
+    single figure of $1,800+ for a fixed household ("3 people": 2050) is the whole unit. Full school-year lease first, else the first lease."""
+    def load():
+        h = _polite_fetch("https://www.apartmentstore.com/locations/state-college/?s_market=state-college", 600)
+        dec, out = json.JSONDecoder(), {}
+        for m in re.finditer(r'\{"postId":\d+,"post_title"', h or ""):
+            o, _ = dec.raw_decode(h[m.start():])
+            out[o["post_name"]] = o
+        if not out:
+            raise ValueError("no catalog JSON on the Apartment Store list page")
+        return out
+    feed = _feed_once("aptstore", load)
+    names = [params["post_name"]] if isinstance(params["post_name"], str) else params["post_name"]
+    rows, seen = [], set()
+    for n in names:
+        for f in (feed.get(n) or {}).get("floorplans") or []:
+            leases = sorted(f.get("leases") or [], key=lambda x: "full-year" not in (x.get("lease_name") or ""))
+            L = leases[0] if leases else {}
+            det = {}
+            for d in L.get("details") or []:
+                if str(d.get("occ") or "").isdigit() and _num_or_blank(str(d.get("price") or "")) != "":
+                    det[int(d["occ"])] = _num_or_blank(str(d["price"]))
+            b = str(f.get("bedrooms") or "").strip()
+            beds = "0" if re.search(r"studio", f.get("title") or "", re.I) else (re.search(r"^\d", b) or [""])[0]
+            word = re.match(r"\s*(one|two|three|four|five|six)\s+bed", f.get("title") or "", re.I)   # the code says 2 for a "Three Bedroom"
+            if word:
+                beds = str(["one", "two", "three", "four", "five", "six"].index(word.group(1).lower()) + 1)
+            lo, note = "", ""
+            if 1 in det:
+                lo, note = det[1], "whole apartment" + (f"; ${int(det[max(det)])} each with {max(det)} people" if len(det) > 1 else "")  # not "per person": basis() would store it per_bed
+            elif len(det) == 1 and next(iter(det.values())) >= 1800:
+                o, lo = next(iter(det.items()))
+                note = f"whole apartment, {o} people"
+            elif det:
+                o = int(beds) if beds.isdigit() and int(beds) in det else min(det)
+                lo, note = det[o], f"per person with {o} people"
+            title = re.sub(r"\s+", " ", f.get("title") or "").strip()
+            key = (n, title, f.get("bathrooms"), lo)
+            if key in seen:
+                continue
+            seen.add(key)
+            img = f.get("image") or ""
+            img = "" if re.search(r"coming_soon|[-_]ext\b|[-_]ext[-_.]|rented|bedroom-\d", img, re.I) or not img.startswith("http") else re.sub(r"[?&]resize=[^&]*", "", img).replace("&ssl=1", "").replace("?ssl=1", "")
+            rows.append(_plan_row(title, beds, re.sub(r"[^\d.]", "", str(f.get("bathrooms") or "")), "", lo, "",
+                                  [("leased (price as still shown on the page)" if lo != "" else "leased") if L.get("fully_rented") else "available" if lo != "" else "",
+                                   f"{L.get('lease_title') or ''} lease".strip() if L.get("lease_title") else "", note], img))
+    if not rows and any(n in feed for n in names):
+        rows = [_no_listings("building is in the manager's catalog; no floor plan is listed today")]
+    return rows
+
+
+HX.EXTRACTORS.setdefault("aptstore_catalog", aptstore_catalog)
+
+
+def rentmanager_units(url, params):
+    """RentManager unit search (Campus Community Management, ccmleasing.com, Michigan State 2026-12-15): the site's property-listings
+    page is filled by {corpid}.ua.rentmanager.com/search_result, 10 units a page ("Page 3 of 46"), each with address + "#unit",
+    "Available: Yes / No", bedrooms, bathrooms and "First Month's Rent". The feed is read once per run and shared by every building
+    (params.corpid, params.orderby, params.address_match = street prefixes as the feed prints them, no direction or suffix: "241 Louis").
+    Same beds / baths / rent / availability -> one listed_unit row. A unit marked No keeps the printed rent with "not available now".
+    $0.00 is no rent. Opt-in by pin."""
+    import html as _html
+    corp, order = params["corpid"], params.get("orderby") or "aunituserdef_street%20name"
+
+    def load():
+        base = (f"https://{corp}.ua.rentmanager.com/search_result?command=search_result&template=default&page={{p}}&start={{s}}"
+                f"&corpid={corp}&mode=javascript&locations=1&orderby={order}")
+        out, n, p = [], 1, 1
+        clean = lambda x: " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", x or "")).split())
+        while p <= n:
+            h = (HX.fetch(base.format(p=p, s=(p - 1) * 10)) or "").replace('\\"', '"')
+            m = re.search(r"Page \d+ of (\d+)", h)
+            if not m:
+                raise ValueError(f"RentManager feed page {p}: no page count")
+            n = int(m.group(1))
+            for b in h.split('<div class="listing">')[1:]:
+                f = {k: clean((re.search(rf'{c}">(.*?)</div>', b, re.S) or ["", ""])[1]) for k, c in
+                     (("addr", "listingAddress"), ("det", "listingDetails"), ("price", "listingPrice"), ("desc", "listingDescription"))}
+                out.append(f)
+            p += 1
+        return out
+    feed = _feed_once("rentmanager:" + corp, load)
+    groups = {}
+    for u in feed:
+        a = u["addr"].lower()
+        if not any(re.match(re.escape(m.lower()) + r"(?= |$)", a) for m in params["address_match"]):
+            continue
+        g = lambda k: (re.search(rf"{k}:\s*([\w.]+)", u["det"]) or ["", ""])[1]
+        rent = _num_or_blank((re.search(r"\$\s*([\d,]+)", u["price"]) or ["", ""])[1])
+        rent = "" if rent in (0, 0.0) else rent
+        beds = "0" if re.match(r"\s*studio\b", u["desc"], re.I) or re.search(r"Type:\s*Studio", u["det"]) else g("Bedrooms")
+        sq = re.search(r"([\d,]{3,5})\s*(?:sq|sf)", u["desc"], re.I)
+        unit = (re.search(r"#\s*([\w-]+)", u["addr"]) or ["", ""])[1]
+        groups.setdefault((beds, g("Bathrooms"), rent, g("Available").lower() == "yes", sq.group(1).replace(",", "") if sq else ""), []).append(unit)
+    rows = []
+    for (beds, baths, rent, yes, sq), units in sorted(groups.items(), key=lambda x: str(x[0])):
+        units = sorted(x for x in units if x)
+        label = ("Studio" if beds == "0" else f"{beds} Bed") + (f" / {baths} Bath" if baths else "")
+        label += f" (units {', '.join('#' + x for x in units[:4])}{' ...' if len(units) > 4 else ''})" if units else ""
+        rows.append(HX._row(unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sq, base_rent=rent,
+                            price_basis="listed_unit" if rent != "" else "",
+                            availability="; ".join(x for x in ["available" if yes else "not available now (rent as the manager's list still prints it)" if rent != "" else "not available now",
+                                                                f"{max(1, len(units))} unit(s)", params.get("note") or ""] if x),
+                            price_status="listed" if rent != "" else "not_publicly_listed"))
+    if not rows:
+        rows = [_no_listings(f"manager feed loaded ({len(feed)} units); no unit of this building is in it today")]
+    return rows
+
+
+HX.EXTRACTORS.setdefault("rentmanager_units", rentmanager_units)
+
+
+def sightmap_shared(url, params):
+    """A SightMap that a manager shares between sister buildings (DTN Management, Michigan State 2026-12-15: "Berrytree Communities"
+    holds Berrytree, The Hamptons and Waterbury Place; plan names end in "- Waterbury Place"). params.embed = the id in
+    sightmap.com/embed/<id> (the api address is read from that page each run), params.plan_match = regex on the plan name, so a unit
+    goes to one building only. params.strip = regex removed from the label: DTN's "(rate per person)" stands beside whole-apartment
+    prices (Waterbury 4 bed "for 4 People (rate per person)" $3,354, while DTN's banner says $825 per person). params.note says so.
+    Opt-in by pin."""
+    h = HX.fetch(f"https://sightmap.com/embed/{params['embed']}").replace("\\/", "/")
+    m = re.search(r"https:[^\"' ]*?/app/api/v1/[^\"' <]+", h)
+    if not m:
+        raise ValueError("SightMap embed page has no api address")
+    rows = HX.sightmap(url, {"api_url": m.group(0)})
+    keep = [r for r in rows if re.search(params.get("plan_match") or ".", r["unit_or_floorplan_label"], re.I)]
+    for r in keep:
+        lab = r["unit_or_floorplan_label"]
+        for p in [params.get("strip"), params.get("plan_match")]:
+            lab = re.sub(p, "", lab, flags=re.I) if p else lab
+        r["unit_or_floorplan_label"] = re.sub(r"\s*[-–]\s*(?=—|$)", " ", re.sub(r"\(\s*\)", "", re.sub(r"\s{2,}", " ", lab))).strip(" -—")
+        if params.get("note"):
+            r["availability"] = "; ".join(x for x in [r.get("availability") or "", params["note"]] if x)
+    if not keep:
+        keep = [_no_listings("the shared map loaded; it names no plan of this building today")]
+    return keep
+
+
+HX.EXTRACTORS.setdefault("sightmap_shared", sightmap_shared)
+
+
+def cg_synergy_match(url, params):
+    """cg_synergy for a manager whose one domain covers several buildings (Victory, East Lansing 2026-12-15): keeps the plans whose
+    name matches params.name_match (the street address stands in the name: "2BR/1BA - 745 Burcham Drive"). params.note is appended
+    to the availability, e.g. "per person". Opt-in by pin."""
+    import listing_adapters as _LA
+    rows = [r for r in _LA.cg_synergy(url, params) if re.search(params["name_match"], r["unit_or_floorplan_label"], re.I)]
+    for r in rows:
+        if params.get("note") and r.get("beds") not in (0, 0.0, "0", "0.0", 1, 1.0, "1", "1.0"):
+            r["availability"] = "; ".join(x for x in [r.get("availability") or "", params["note"]] if x)
+    return rows or [_no_listings("the manager's plan feed loaded; no plan names this address")]
+
+
+HX.EXTRACTORS.setdefault("cg_synergy_match", cg_synergy_match)
+
+
+def greystar_page(url, params):
+    """Greystar's own property page, https://www.greystar.com/<name>-<city>-<state>/p_<id> (from sitemap-pdp.xml; robots.txt allows it,
+    plain HTTP). Second first-party source when the building's own site shows a bot check (The View on Collins, SkyVue, Campus Village,
+    Michigan State 2026-12-15). The Next.js data in the page holds "floorplans" and one object per open unit; the price is the lowest
+    base rent and its lease length is named in the availability. A student property lists plan images only ("contact the community"):
+    its plans come out as layouts without rent. params.note is appended. Opt-in by pin."""
+    t = HX.fetch(url).replace('\\"', '"')
+    if '"unitCount"' not in t:
+        raise ValueError("Greystar page has no property data")
+    note = params.get("note") or ""
+    dec = json.JSONDecoder()
+    i = t.find('"floorplans":[')
+    plans = {p["id"]: p for p in (dec.raw_decode(t[i + 13:])[0] if i >= 0 else [])}
+    rows, seen = [], set()
+    for m in re.finditer(r'\{"area":(\d+|null),"availableOn":"([\d-]+)","floorPlanId":"(\d+)","floorPlanLabel":"([^"]*)"(?:(?!"area":).)*?'
+                         r'"minPrice":([\d.]+),"minBaseRentLeaseTerm":"(\d+)"(?:(?!"area":).)*?"unitNumber":"([^"]*)"', t, re.S):
+        sq, on, pid, lab, price, term, unit = m.groups()
+        if unit in seen:
+            continue
+        seen.add(unit)
+        p = plans.get(pid) or {}
+        rows.append((pid, HX._row(unit_or_floorplan_label=f"{lab} — APT {unit}", beds=p.get("bedroomCount", ""), baths=p.get("bathroomCount", ""),
+                                  sqft="" if sq == "null" else sq, base_rent=price, price_basis="base", price_status="listed", layout_image_url=p.get("imageUrl") or "",
+                                  availability="; ".join(x for x in [f"Available {on}", f"lowest base rent, {term}-month lease", note] if x))))
+    have = {pid for pid, _ in rows}
+    out = [r for _, r in rows]
+    for pid, p in plans.items():
+        if pid not in have:
+            out.append(HX._row(unit_or_floorplan_label=p.get("label") or "", beds=p.get("bedroomCount", ""), baths=p.get("bathroomCount", ""), base_rent="",
+                               layout_image_url=p.get("imageUrl") or "", availability="no available units listed", price_status="not_publicly_listed"))
+    if not plans:
+        for im, name in dict.fromkeys(re.findall(r'\{"url":"([^"]+)","floorplanName":"([^"]+)"', t)):
+            m = re.match(r"(\d) BED(?:ROOM)?S?\s*(\d) BATH(?:ROOM)?S?(?:\s*-\s*([A-Z]\d))?", name, re.I)
+            if m:
+                out.append(HX._row(unit_or_floorplan_label=f"{m.group(1)} Bedroom {m.group(2)} Bathroom" + (f" - {m.group(3)}" if m.group(3) else ""), beds=m.group(1),
+                                   baths=m.group(2), base_rent="", layout_image_url=im.replace(" ", "%20"), availability="; ".join(x for x in ["manager's page names the plan, prints no rent", note] if x),
+                                   price_status="not_publicly_listed"))
+    return out or [_no_listings("Greystar property page loaded; it names no plan and no unit today")]
+
+
+HX.EXTRACTORS.setdefault("greystar_page", greystar_page)
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Brokerage rental lists matched to condo communities by address (FIU condos, 2026-12-16)
+# ---------------------------------------------------------------------------------------------------------------------
+_DIR = {"northwest": "nw", "northeast": "ne", "southwest": "sw", "southeast": "se", "north": "n", "south": "s", "east": "e", "west": "w"}
+_SUF = {"street": "st", "str": "st", "avenue": "ave", "av": "ave", "aven": "ave", "boulevard": "blvd", "terrace": "ter", "terr": "ter", "court": "ct",
+        "drive": "dr", "road": "rd", "lane": "ln", "place": "pl", "circle": "cir", "cir": "cir", "trail": "trl", "way": "way", "highway": "hwy", "parkway": "pkwy"}
+
+
+def addr_key(s):
+    """ONE normalizer for county and brokerage addresses: '11195 SW 1 ST' == '11195 SW 1st St' == '11195 Southwest 1st Street, Apt 3'.
+    Street part only (before the first comma, unit words and '#x' cut), lower case, ordinals dropped from numbers (105th -> 105), directionals
+    and suffixes unified (TERR/TER/Terrace, AV/AVE/Avenue, W/West). Returns 'number street words' or ''."""
+    s = (s or "").split(",")[0].lower().replace(".", " ")
+    s = re.sub(r"\s*(?:#|\b(?:unit|apt|apartment|suite|ste)\b).*$", "", s)
+    s = re.sub(r"(\d)(?:st|nd|rd|th)\b", r"\1", s)
+    toks = [t for t in re.split(r"[^a-z0-9]+", s) if t]
+    toks = [_DIR.get(t) or _SUF.get(t) or t for t in toks]
+    return " ".join(toks) if toks and toks[0].isdigit() else ""
+
+
+_FLR_PAGES = {}
+
+
+def _flr_page(url, delay=4.0):
+    """Shared per-process fetch of one public area page; a slow pace between distinct pages."""
+    if url not in _FLR_PAGES:
+        _time.sleep(delay)
+        _FLR_PAGES[url] = HX.fetch(url)
+    return _FLR_PAGES[url]
+
+
+def florida_lux_rentals(url, params):
+    """floridaluxrealestate.com public area pages (/sweetwater-condos-for-rent, /miami-..., /doral-..., /kendall-...): robots.txt allows the area
+    pages and /property/ pages and disallows /search, /api/ and filter query strings, so only the plain area pages are read, once per run and shared by
+    every pinned community. params.pages = list of area page paths; params.addresses = the community's county addresses (cache/condos.json), matched by
+    addr_key; params.community = name for the row note. Site pages 24 listings on the first screen of a big area (Miami 3,215, Doral, Kendall): a unit
+    beyond the first screen is not seen (the note says so). One row per active listing at a matched address, with rent, beds, baths, sqft, listing
+    age or status and the property page as source_url; no photos, descriptions or agent names. Returns no rows when nothing is listed (pin sets
+    empty_ok). Public brokerage page with an MLS 'personal, non-commercial use' notice; Elijah approved relaying facts with a link (2026-12-16)."""
+    want = {addr_key(a) for a in params.get("addresses") or [] if addr_key(a)}
+    rows, seen = [], set()
+    for path in params.get("pages") or []:
+        page = _flr_page(urllib.parse.urljoin(url, path) if not path.startswith("http") else path)
+        urls = {}
+        for m in re.finditer(r'"url":"(https://www\.floridaluxrealestate\.com/property/[^"]+)","name":"([^"]+)"', page.replace('\\"', '"')):
+            urls[addr_key(m.group(2)) + "|" + m.group(2).split(",")[0].split("#")[-1].strip().lower()] = m.group(1)
+        text = " ".join(_h.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", page))).split()) if False else \
+            " ".join(__import__("html").unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", page))).split())
+        for m in re.finditer(r"(?:(\d+ Days on Market|Newly Listed|Price Reduced)\s+)?(?:Condo|Townhouse|Apartment|House)[A-Za-z ]* for Rent \$([\d,]+)\s+(\d+) bd \S+ (\d+(?:\.\d)?) ba(?: \S+ ([\d,]+) sqft)?\s+(\d+ [^,#]+?)(?: # ?([\w-]+))?, [A-Za-z ]+, FL (\d{5})", text):
+            age, rent, bd, ba, sq, street, unit, zipc = m.groups()
+            if addr_key(street) not in want:
+                continue
+            link = urls.get(addr_key(street) + "|" + (unit or "").lower()) or next((v for k, v in urls.items() if k.startswith(addr_key(street) + "|") and k.endswith("|" + (unit or "").lower())), "")
+            key = (addr_key(street), unit)
+            if key in seen:
+                continue
+            seen.add(key)
+            rows.append(HX._row(unit_or_floorplan_label=f"#{unit}" if unit else street, beds=bd, baths=ba, sqft=(sq or "").replace(",", ""),
+                                base_rent=float(rent.replace(",", "")), price_basis="listed monthly rent",
+                                availability=age or "listed", source_notice="personal use notice; relay with link approved 2026-12-16; first screen of the site's area page only",
+                                price_status="listed", source_url=link or urllib.parse.urljoin(url, path), source_type="locator"))
+    return rows
+
+
+HX.EXTRACTORS["florida_lux_rentals"] = florida_lux_rentals
+
+
+# Dawn Realty Gainesville rental report as a named adapter (UF 2026-12-16)
+DAWN_NOTICE = "personal use notice; relay with link approved 2026-12-16"    # internal field source_notice only: never in a visible field
+
+
+def dawn_realty_rentals(url, params):
+    """Named adapter for the public iHomefinder rental report of Dawn Realty Gainesville
+    (https://www.dawnrealtygainesville.com/listing-report/Rental/871682/, MLS rentals of every brokerage in the county,
+    ~300 cards, 24 a page). robots.txt allows all; the page carries a "personal, non-commercial use" notice, and Elijah
+    approved relaying facts with a link on 2026-12-16 (brief rule change). Facts only: unit, beds, baths, sqft, rent; no photos, remarks or agent names. The whole report is fetched once per refresh (`_ihf_feed`
+    caches it for the process) and shared by every pinned community.
+    params.address_match = the community's street prefixes (roster address + parcel range, as sierra_idx_feed).
+    One row per active rental at a matched address; the row's source_url is the exact report page it was read on
+    (?pg=N), source_type "locator", source_notice the line above. No match -> no rows (the pin sets empty_ok)."""
+    base = re.sub(r"[?&]pg=\d+", "", url).rstrip("?&")
+    rows = []
+    for c in _ihf_feed(url, int(params.get("max_pages") or 40)):
+        if not c["rental"] or not _addr_matches(c["addr"], params.get("address_match")):
+            continue
+        full, half = c["info"].get("bath", ("", ""))
+        price = _num_or_blank(c["price"])
+        if price == "":
+            continue
+        rows.append(HX._row(unit_or_floorplan_label=_addr_label(c["addr"]), beds=c["info"].get("bed", ("",))[0],
+                            baths=f"{full}.5" if half and half != "0" else full, sqft=c["info"].get("sqft", ("",))[0],
+                            base_rent=price, price_basis="listed_unit",
+                            availability="; ".join(x for x in ["listed unit (price for this unit only)", params.get("note") or ""] if x),
+                            price_status="listed", source_url=f"{base}?pg={c.get('pg') or 1}", source_type="locator",
+                            source_notice=DAWN_NOTICE))
+    return rows
+
+
+HX.EXTRACTORS["dawn_realty_rentals"] = dawn_realty_rentals
+
+
+def legacy_residential_plans(url, params):
+    """Legacy Residential's community sites (legacylakeside.com, legacycoralpalms.com, legacymeadowgreen.com, legacyvillavicenza.com,
+    legacyresidential.com/communities/...): the floor-plans page prints the plan names once as a heading row ("Floor Plans Model A Model B1 Model B2
+    Model B3") and then one block per plan in the same order: "Beds: 2 Baths: 2 SQFT: 810 Rent: $2,300 - $2,300 5 Unit(s) Available". Names are taken from the
+    heading row by position (only when the counts agree, else the label is "N Bed / N Bath"). base_rent = low end of the rent, range and unit count in
+    the note. Plain HTTP, a clean browser load on a 403. No block -> no rows."""
+    import html as _h
+    try:
+        h = HX.fetch(url)
+    except Exception:
+        h = _clean_page(url)
+    t = " ".join(_h.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", h))).split())
+    blocks = list(re.finditer(r"Beds?: (\d|Studio) Baths?: (\d(?:\.\d)?) SQFT: ([\d,]+) Rent: \$([\d,]+)(?: - \$([\d,]+))? (\d+) Unit", t))
+    if not blocks:
+        return []
+    head = t[:blocks[0].start()]
+    head = head[head.rfind("Floor Plans") + len("Floor Plans"):] if "Floor Plans" in head else head[-200:]
+    names = re.findall(r"Model [A-Z]\d?(?: w/ [A-Za-z]+)?", head)
+    rows, seen = [], set()
+    for k, m in enumerate(blocks):
+        bd, ba, sq, lo, hi, n = m.groups()
+        key = (bd, ba, sq, lo)
+        if key in seen:
+            continue
+        seen.add(key)
+        nm = names[k] if len(names) == len(blocks) else f"{bd} Bed / {ba} Bath"
+        rows.append(HX._row(unit_or_floorplan_label=nm, beds="0" if bd == "Studio" else bd, baths=ba, sqft=sq.replace(",", ""),
+                            base_rent=float(lo.replace(",", "")), price_basis="starting at (plan)",
+                            availability=f"rent ${lo}" + (f" - ${hi}" if hi else "") + f"; {n} unit(s) available", price_status="listed"))
+    return rows
+
+
+HX.EXTRACTORS["legacy_residential_plans"] = legacy_residential_plans
+
+
+# RealVista (realvista.com), South Florida brokerage with the Miami and Beaches MLS feeds, as a named adapter (FIU 2026-12-16)
+REALVISTA_NOTICE = "personal use notice; relay with link approved 2026-12-16"    # internal field source_notice only: never in a visible field
+_RV = {"urls": None, "pages": {}}
+_STREET_TYPES = set(_SUF.values()) | {"st", "ave", "blvd", "ter", "ct", "dr", "rd", "ln", "pl", "cir", "trl", "way", "hwy", "pkwy", "path"}
+
+
+# a room in a shared unit is not the unit's rent (2026-12-16: $875 "1 bed" at 1350 SW 122nd Ave was a room in a 1,170 sq ft condo)
+_RV_ROOM = re.compile(r"\b(?:room (?:for|to) rent|private room|rent(?:ing)? (?:a |one |the )?(?:bed)?room|room ?mates? wanted|use (?:of )?the (?:whole |entire )?(?:condo|kitchen)|"
+                      r"shared? (?:kitchen|bathroom|apartment|condo|unit))\b", re.I)
+
+
+def _rv_fetch(url, delay=2.0):
+    """One plain request, 2 s apart. 403 / 429 is raised, so the run reports a failed source instead of 'nothing for rent'."""
+    _time.sleep(delay)
+    return HX.fetch(url)
+
+
+def _rv_urls():
+    """All listing page URLs from the public sitemap, once per run, as (normalized slug, url)."""
+    if _RV["urls"] is None:
+        idx = re.findall(r"<loc>\s*([^<\s]+)", _rv_fetch("https://realvista.com/sitemap.xml"))
+        urls = [u for m in idx if re.search(r"/listings(?:-\d+)?\.xml$", m)
+                for u in re.findall(r"<loc>\s*(https://realvista\.com/listing/[^<\s]+)", _rv_fetch(m))]
+        if len(urls) < 5000:           # 2026-12-16: tens of thousands; a short list means the sitemap changed, not that nothing is listed
+            raise RuntimeError(f"realvista sitemap returned only {len(urls)} listing pages")
+        _RV["urls"] = [(" ".join(_DIR.get(t) or _SUF.get(t) or re.sub(r"^(\d+)(?:st|nd|rd|th)$", r"\1", t)
+                                 for t in u.rstrip("/").rsplit("/", 1)[-1].split("-")) + " ", u) for u in dict.fromkeys(urls)]
+    return _RV["urls"]
+
+
+def _rv_listing(url):
+    """Facts of one listing page from its schema.org block, or None when the page is gone or has no block. Agent, brokerage, photos and
+    description are never read out."""
+    import html as _h
+    if url not in _RV["pages"]:
+        try:
+            page = _rv_fetch(url)
+        except urllib.error.HTTPError as e:
+            if e.code not in (404, 410):
+                raise
+            page = ""
+        out = None
+        for block in re.findall(r'(?s)<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page):
+            try:
+                d = json.loads(block)
+            except ValueError:
+                continue
+            for g in d.get("@graph") or [d]:
+                if g.get("@type") == "RealEstateListing":
+                    o, a = g.get("offers") or {}, g.get("about") or {}
+                    ps = o.get("priceSpecification") or {}
+                    text = " ".join(_h.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", page))).split())
+                    st = re.search(r"\bFor (rent|sale) (Active|Coming soon|Under contract|Pending|Rented|Leased|Closed|Sold|[A-Z]\w+)", text)
+                    out = {"rent": "LeaseOut" in json.dumps(o.get("businessFunction") or ""), "monthly": ps.get("unitCode") == "MON",
+                           "price": o.get("price"), "in_stock": str(o.get("availability") or "").endswith("InStock"),
+                           "status": st.group(2) if st else "", "label": st.group(1) if st else "", "beds": a.get("numberOfBedrooms"),
+                           "baths_full": a.get("numberOfFullBathrooms"), "baths": a.get("numberOfBathroomsTotal"),
+                           "sqft": (a.get("floorSize") or {}).get("value"), "name": g.get("name") or "", "condo": a.get("name") or "",
+                           "listed": g.get("datePosted") or "",
+                           "room": bool(_RV_ROOM.search(text[:text.find("The text above is the listing description")])),
+                           "building_page": next(iter(re.findall(r'href="(?:https://realvista\.com)?(/buildings?/[^"?#]+)"[^>]*>(?:(?!</a>).)*?in this building', page, re.S)), "")}
+        _RV["pages"][url] = out
+    return _RV["pages"][url]
+
+
+_PAST = {}
+
+
+def past_rentals(want, history_file, months=24):
+    """Rents of units already rented, from the local file written by showcaseidx_area.js (a brokerage's public "Sold" search, which marks rentals
+    Rented/Leased and dates them). One row per bed/bath type at the wanted addresses: lowest and highest rent of the last 12 months, or of the last
+    `months` when that has none, how many units and the latest date. The availability text always says the units are not available now.
+    Rooms and oddities are dropped (under $800, or rent outside $1.20-$5.00 a sq ft). Unit numbers are not kept. No ZIP check:
+    the file covers one map box, and agents often type a neighbour ZIP."""
+    import datetime as _dt
+    from pathlib import Path
+    f = Path(__file__).resolve().parent.parent / history_file
+    if str(f) not in _PAST:
+        _PAST[str(f)] = json.loads(f.read_text())
+    d = _PAST[str(f)]
+    read = _dt.date.fromisoformat(d["read"][:10])
+    types = {}
+    for r in d["rows"]:
+        if r.get("status") != "Rented/Leased" or not r.get("close_date"):
+            continue
+        k = addr_key(r["address"])
+        if not any(k == w or (k.startswith(w + " ") and k[len(w):].split()[0] not in _STREET_TYPES) for w in want):
+            continue
+        day = _dt.datetime.strptime(r["close_date"], "%m/%d/%Y").date()
+        rent, sq = float(r.get("price") or 0), float(r.get("sqft") or 0)
+        if rent < 800 or (read - day).days > months * 30.5 or (sq and not 1.2 <= rent / sq <= 5):
+            continue
+        half = int(float(r.get("halfbaths") or 0)); full = int(float(r.get("bathrooms") or 0)) - half      # the feed counts half baths in the total
+        types.setdefault((str(r.get("bedrooms") or ""), (f"{full}.5" if half else str(full)) if full else ""), []).append((day, rent, sq, r["orig_mls_number"], r["address"], r["city"]))
+    rows = []
+    for (beds, baths), L in sorted(types.items()):
+        year = [x for x in L if (read - x[0]).days <= 366]
+        use, span = (year, "the last 12 months") if year else (L, f"the last {months} months")
+        lo, hi, last = min(x[1] for x in use), max(x[1] for x in use), max(use)
+        sizes = sorted(x[2] for x in use if x[2])
+        note = f"rented, not available now; last rented {last[0]:%m/%d/%Y}"
+        if hi > lo:
+            note += f"; advertised range ${lo:.0f}-${hi:.0f}"
+        note += f"; {len(use)} rented in {span}"
+        rows.append(HX._row(unit_or_floorplan_label=("Studio" if beds == "0" else f"{beds} Bed") + (f" / {baths} Bath" if baths else ""), beds=beds, baths=baths,
+                            sqft=str(int(sizes[len(sizes) // 2])) if sizes else "", base_rent=lo, price_basis="past rent (rented units)", availability=note,
+                            price_status="past_rent", source_url=d["listing_url"].format(mls=last[3], city=last[5].replace(" ", "-"), slug=re.sub(r"[^A-Za-z0-9]+", "-", last[4])),
+                            source_type="locator", source_notice=REALVISTA_NOTICE))
+    return rows
+
+
+def realvista_rentals(url, params):
+    """realvista.com listing pages: the public sitemap lists every active MLS listing with its address in the URL
+    (/listing/<address>-<unit>-<city>-fl-<mls>/), so only pages at a pinned community's addresses are opened. robots.txt allows /listing/ and the
+    sitemaps for Claude and disallows query strings and /api/, neither used. params.addresses = the community's county addresses (addr_key form);
+    params.zips = its ZIP codes, checked on the page because Hialeah and Miami Beach reuse street numbers; params.skip_file = json list of URLs
+    already seen as sales (an MLS number never turns from sale to rent), so a weekly run opens little. One row per active monthly rental of a whole unit (rooms in shared
+    condos are dropped by their wording or by a rent under $1.20 a sq ft): unit, beds,
+    baths, sqft, rent, listed date, page link. No photos, description, agent or brokerage names. Nothing for rent = no rows (pin sets empty_ok);
+    a refusal or a changed sitemap raises."""
+    from pathlib import Path
+    want = {addr_key(a) for a in params.get("addresses") or [] if addr_key(a)}
+    zips = set(params.get("zips") or [])
+    skip_path = Path(__file__).resolve().parent.parent / params["skip_file"] if params.get("skip_file") else None
+    sales = set(json.loads(skip_path.read_text())) if skip_path and skip_path.exists() else set()
+    n0, rows, seen = len(sales), [], set()
+    for slug, page in _rv_urls():
+        k = next((w for w in want if slug.startswith(w + " ")), None)
+        if not k or page in sales or slug[len(k):].split()[0] in _STREET_TYPES:      # '13 st' must not take '13 st cir'
+            continue
+        f = _rv_listing(page)
+        if not f:
+            continue
+        if not f["rent"]:
+            if f["price"]:
+                sales.add(page)
+            continue
+        z = re.search(r"FL (\d{5})", f["name"])
+        if not (f["monthly"] and f["in_stock"] and f["label"] == "rent" and f["status"] == "Active" and f["price"]) or (zips and z and z.group(1) not in zips):
+            continue
+        if f["room"] or (f["sqft"] and f["price"] / float(f["sqft"]) < 1.2):
+            continue
+        unit = re.search(r"#\s*([\w-]+)", f["name"])
+        key = (k, (unit.group(1) if unit else "").lower())
+        if key in seen:                  # the same unit is sometimes in both MLS feeds
+            continue
+        seen.add(key)
+        half = (f["baths"] or 0) - (f["baths_full"] or 0) if f["baths"] and f["baths_full"] else 0
+        rows.append(HX._row(unit_or_floorplan_label=f"#{unit.group(1)}" if unit else f["name"].split(",")[0], beds="" if f["beds"] is None else str(f["beds"]),
+                            baths=(f"{f['baths_full']}.5" if half else str(f["baths"] or "")), sqft=str(f["sqft"] or ""), base_rent=float(f["price"]),
+                            price_basis="listed monthly rent", availability=f"listed {f['listed'][:10]}" if f["listed"] else "listed", price_status="listed",
+                            source_url=page, source_type="locator", source_notice=REALVISTA_NOTICE))
+    if skip_path and len(sales) > n0:
+        skip_path.parent.mkdir(parents=True, exist_ok=True)
+        skip_path.write_text(json.dumps(sorted(sales), indent=0))
+    if not rows and params.get("history_file"):      # nothing for rent today: show what units rented for
+        rows = past_rentals(want, params["history_file"])
+    return rows
+
+
+HX.EXTRACTORS["realvista_rentals"] = realvista_rentals

@@ -1,0 +1,42 @@
+
+
+def entrata_space_cards(url, params):
+    """Entrata `/student/` page in the card layout with `span.unit-title-text` + `span.unit-bed-bath` + "N Space Option(s)
+    Available" (Old Row at Ivy House / Eastwood / Ansley's Way / on 12th, UF 2026-12-15). entrata_pp glues the card text
+    into the plan name and repeats every plan three times (grid, list, carousel) with blank beds. One row per
+    data-floorplan-id: name, beds, baths, sqft, rent, lease term, plan image. The rent is for one space option; where the
+    site states the basis put it in params.note. Plain HTTP, rendered page when the cards are missing."""
+    import lxml.html
+    def parse(h):
+        root, out, order = lxml.html.fromstring(h or "<p/>"), {}, []
+        for t in root.xpath(f"//*[{_cls('unit-title-text')}]"):
+            a = next(iter(t.xpath("ancestor-or-self::*[@data-floorplan-id][1]")), None)
+            box = next((x for x in t.iterancestors() if x.xpath(f".//*[{_cls('unit-bed-bath')}]") and x.xpath(f".//*[{_cls('unit-price')}]")), None)
+            if a is None or box is None or len(set(box.xpath(".//@data-floorplan-id"))) != 1:
+                continue
+            fid, up = a.get("data-floorplan-id"), box
+            while up.getparent() is not None and not up.xpath(".//img[contains(@src,'entrata.com')]"):
+                if len(set(up.getparent().xpath(".//@data-floorplan-id"))) != 1:
+                    break
+                up = up.getparent()
+            bb, price = _t(_first(box, f".//*[{_cls('unit-bed-bath')}]")), _t(_first(box, f".//*[{_cls('unit-price')}]"))
+            if fid not in out:
+                out[fid] = {}
+                order.append(fid)
+            new = {"name": _t(t), "bb": bb, "price": price, "term": _t(_first(box, f".//*[{_cls('lease-term-name')}]")),
+                   "space": _t(_first(box, f".//*[{_cls('unit-floor-plan-count')}]")),
+                   "img": next((i for i in up.xpath(".//img[contains(@src,'entrata.com')]/@src")), "")}
+            out[fid].update({k: v for k, v in new.items() if v and not out[fid].get(k)})
+        return [out[f] for f in order]
+    cards = parse(_fetch_or_render(url, "unit-title-text"))
+    rows = []
+    for c in cards:
+        bb, (lo, hi) = c.get("bb", ""), _lo_hi(c.get("price", ""))
+        m = re.search(r"([\d,]+)\+?\s*SqFt", bb)
+        rows.append(_plan_row(c["name"], "0" if re.search("studio", bb + " " + c["name"], re.I) else _beds(bb), _baths(bb),
+                              m.group(1).replace(",", "") if m else "", lo, hi,
+                              [c.get("term", ""), c.get("space", ""), params.get("note") or ""], c.get("img", "")))
+    return rows
+
+
+HX.EXTRACTORS.setdefault("entrata_space_cards", entrata_space_cards)

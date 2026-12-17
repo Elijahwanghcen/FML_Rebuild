@@ -1,0 +1,36 @@
+[
+ {
+  "host": "www.savvygainesville.com",
+  "why_off_limits": "robots.txt disallows ClaudeBot, anthropic-ai and Claude-Web (\"Disallow: /\") and sets Content-Signal ai-train=no, use=reference; the site is Cloudflare-managed",
+  "opens_normally_in_browser": "yes (the MLS rental search pages loaded in Claude in Chrome on 2026-12-15/16 before the rule was decided)",
+  "rents_visibly_shown": "yes: address, rent, beds, baths, sqft, listing office for each of 259 rentals within 6 miles of campus",
+  "unpriced_buildings_it_would_cover": "at least Kensington North (3970 SW 20th Ave), Treehouse Village (75-109 SE 16th Ave), Roberts Stadium Club (1800 W University Ave), Chase Hollow (extra rows beyond University Realty)",
+  "other_source_if_any": "Treehouse and Kensington North: no first-party feed found; Chase Hollow and Roberts Stadium Club: University Realty / Coldwell Banker pages. Earlier rows taken from this site are flagged blocked_source in data/florida/deep_pass_a.json and must not be relied on.",
+  "note": "No further page view made. Decision is Elijah's."
+ },
+ {
+  "host": "www.condosingainesville.com",
+  "why_off_limits": "its terms of use (read earlier by the Florida builder, QUESTIONS 13) allow personal, non-commercial use only and forbid copying; the terms page returned 404 to me on 2026-12-16, so the quote could not be re-read; robots.txt allows all",
+  "opens_normally_in_browser": "yes (condo pages open)",
+  "rents_visibly_shown": "mostly sale pages; some condo pages carry rental units",
+  "unpriced_buildings_it_would_cover": "condo communities such as Seventh Street Station, Regents Park, Union Street Station (no rent seen on the pages I did open)",
+  "other_source_if_any": "University Realty's own AppFolio feed (separate site) already serves its Campus Point, Taylor Square, Lofts Oasis, Chase Hollow rents",
+  "note": "No page was opened this round. Elijah decides whether the 'forbid copying' wording is express enough."
+ },
+ {
+  "host": "lenoxcorner.com",
+  "why": "script/cookie bot challenge (aes.js, JavaScript required) on plain HTTP, 2026-12-16",
+  "opens_normally_in_browser": "not tried (not passed)",
+  "rents_visible": "unknown",
+  "buildings_covered": 1,
+  "other_source": "UF off-campus listing $1,185-$1,285 (listing site, lead)"
+ },
+ {
+  "host": "www.swamprentals.com",
+  "why_off_limits": "terms ban \"spidering, screen scraping, database scraping\"",
+  "opens_normally_in_browser": "yes",
+  "rents_visibly_shown": "yes, \"from\" prices per complex",
+  "unpriced_buildings_it_would_cover": "The Palms Condominiums",
+  "note": "two pages opened 2026-12-16 while the terms were being checked; nothing saved"
+ }
+]

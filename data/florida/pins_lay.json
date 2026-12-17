@@ -1,0 +1,59 @@
+[
+ {
+  "name": "Lenox Corner",
+  "backend": "text_rows",
+  "url": "https://lenoxcorner.com/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<name>One Bedroom) Apartments",
+     "beds": "1"
+    },
+    {
+     "pattern": "(?P<name>Two Bedroom) Apartments",
+     "beds": "2"
+    }
+   ],
+   "note": "call for pricing"
+  },
+  "keep": true
+ },
+ {
+  "name": "Robinsons Manor",
+  "backend": "text_rows",
+  "url": "https://robinsonsmanor.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<name>single bedroom) apartments",
+     "label": "1 Bedroom",
+     "beds": "1"
+    }
+   ],
+   "note": "call for pricing"
+  },
+  "keep": true
+ },
+ {
+  "name": "Serenola Pines Apartments",
+  "backend": "text_rows",
+  "url": "https://www.desimonerentals.com/properties-managed/serenola-pines-apartments",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>1)/(?P<baths>1) and 2/1 apartments",
+     "label": "1 Bed 1 Bath"
+    },
+    {
+     "pattern": "1/1 and (?P<beds>2)/(?P<baths>1) apartments",
+     "label": "2 Bed 1 Bath"
+    }
+   ],
+   "note": "call for pricing"
+  },
+  "keep": true
+ }
+]

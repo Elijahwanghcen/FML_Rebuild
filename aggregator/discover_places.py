@@ -16,7 +16,7 @@ FM = ",".join("places." + f for f in ("id", "displayName", "formattedAddress", "
 MIN_HALF = 70
 TEXT_Q = ["student apartments", "apartments", "student housing", "condominiums", "condos for rent",
           "housing co-op", "private dormitory", "apartment complex"]
-BUDGET = 25.0
+BUDGET = 30.0
 
 
 def nearby(cfg, lat, lng, half, out, depth=0):
@@ -54,6 +54,36 @@ def text(cfg, query, center, radius, out):
         body = {**body, "pageToken": tok}
 
 
+def main_areas(slug, names):
+    """Wave 2 (FIU 2026-12-16): only the named neighbourhoods (nearby quadtree + the text queries), merged into the existing cand_places.json by place id."""
+    cfg = campus(slug)
+    out, c = {}, cfg["center"]
+    areas = [n for n in cfg["neighborhoods"] if n["name"] in names]
+    assert len(areas) == len(names), "unknown area name"
+    for a in areas:
+        before = places_spend(cfg)
+        nearby(cfg, a["center"][0], a["center"][1], a["radius_m"], out)
+        for q in TEXT_Q:
+            text(cfg, f"{q} near {a['name']} {cfg['city']} {cfg['state']}", a["center"], a["radius_m"] * 1.3, out)
+        print(f"{a['name']}: places so far {len(out)}, spent ${places_spend(cfg) - before:.2f}, total ${places_spend(cfg):.2f}", flush=True)
+    f = cfg["dir"] / "cand_places.json"
+    old = json.loads(f.read_text()) if f.exists() else []
+    have = {r["place_id"]: r for r in old}
+    new = 0
+    for p in out.values():
+        loc = p.get("location", {})
+        row = {"place_id": p["id"], "name": p.get("displayName", {}).get("text"), "address": p.get("formattedAddress"), "lat": loc.get("latitude"),
+               "lng": loc.get("longitude"), "types": p.get("types", []), "primary_type": p.get("primaryType"), "website": p.get("websiteUri"),
+               "rating_count": p.get("userRatingCount"), "status": p.get("businessStatus"),
+               "dist_m": round(haversine_m(c[0], c[1], loc.get("latitude", 0), loc.get("longitude", 0))), "sources": sorted(p["_src"])}
+        if p["id"] not in have:
+            have[p["id"]] = row; new += 1
+        else:
+            have[p["id"]]["sources"] = sorted(set(have[p["id"]]["sources"]) | set(row["sources"]))
+    f.write_text(json.dumps(list(have.values()), indent=1))
+    print(f"wave2 areas={len(areas)} found={len(out)} new={new} total={len(have)} est_spend=${places_spend(cfg):.2f}")
+
+
 def main(slug):
     cfg = campus(slug)
     out = {}
@@ -85,4 +115,7 @@ def main(slug):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if "--areas" in sys.argv:
+        main_areas(sys.argv[1], sys.argv[sys.argv.index("--areas") + 1].split("|"))
+    else:
+        main(sys.argv[1])

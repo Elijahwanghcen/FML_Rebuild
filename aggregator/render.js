@@ -7,6 +7,14 @@ const { chromium } = require('playwright');
   const ctx = await browser.newContext({ locale: 'en-US', viewport: { width: 1440, height: 900 },
     userAgent: process.env.FML_UA || 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36' });
   const page = await ctx.newPage();
+  // Callers kill this process at 120 s (SIGKILL), which leaked its tab into the shared Chrome: 185 open tabs stalled
+  // every campus on 2026-12-15. Close the tab and stop on our own before that.
+  setTimeout(async () => {
+    console.error('ERR render watchdog 90 s', url);
+    setTimeout(() => process.exit(3), 5000);
+    await browser.close().catch(() => {});
+    process.exit(3);
+  }, 90000).unref();
   try {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
     await page.waitForTimeout(3500);

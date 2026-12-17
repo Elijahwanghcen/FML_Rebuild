@@ -1,0 +1,43 @@
+[
+ {
+  "name": "39th Avenue Apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.39thaveapts.com/floorplans",
+  "params": {},
+  "note": "plain fetch refused since 2026-12-15"
+ },
+ {
+  "name": "The Bartram Apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.thebartram.com/floorplans",
+  "params": {},
+  "note": "plain fetch refused since 2026-12-15"
+ },
+ {
+  "name": "Addison Lane Apartments",
+  "backend": "rentcafe_cards",
+  "url": "https://www.addisonlaneliving.com/floorplans",
+  "params": {},
+  "note": "plain fetch refused since 2026-12-15"
+ },
+ {
+  "name": "Madison Cove",
+  "backend": "rentcafe_cards",
+  "url": "https://www.madisoncoveapartments.com/floorplans",
+  "params": {},
+  "note": "plain fetch refused since 2026-12-15"
+ },
+ {
+  "name": "The Gardens",
+  "backend": "text_rows",
+  "url": "https://www.thegardensgainesville.com/gainesville/the-gardens/conventional/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:Day Lily|Orange Blossom|[A-Z][a-z]+ ?[A-Z]?[a-z]*)(?: with (?:Enhanced Finishes|Premium Cabinetry))?) Beds / Baths (?P<beds>\\d) bd / (?P<baths>[\\d.]+) ba Rent \\$(?P<price>[\\d,]+)"
+    }
+   ]
+  }
+ }
+]

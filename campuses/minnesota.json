@@ -1,0 +1,418 @@
+{
+  "name": "University of Minnesota Twin Cities",
+  "short": [
+    "UMN",
+    "University of Minnesota"
+  ],
+  "city": "Minneapolis",
+  "state": "MN",
+  "center": [
+    44.9745,
+    -93.234
+  ],
+  "core_radius_m": 1600,
+  "max_radius_m": 6500,
+  "neighborhoods": [
+    {
+      "name": "Dinkytown",
+      "center": [
+        44.9815,
+        -93.2365
+      ],
+      "radius_m": 600,
+      "source": "Wikipedia Dinkytown (14th Ave & 4th St SE); gogopherdinkytown.com/neighborhoods; directory clusters 44.98,-93.24"
+    },
+    {
+      "name": "Marcy-Holmes",
+      "center": [
+        44.985,
+        -93.244
+      ],
+      "radius_m": 900,
+      "source": "university's own list: ocl.umn.edu/renting 'Nearby Neighborhoods' (East Bank); gogopherdinkytown.com; directory clusters 44.99,-93.24 / 44.98,-93.25"
+    },
+    {
+      "name": "Stadium Village",
+      "center": [
+        44.973,
+        -93.2235
+      ],
+      "radius_m": 600,
+      "source": "gogopherdinkytown.com/neighborhoods; directory cluster 44.97,-93.22"
+    },
+    {
+      "name": "Southeast Como",
+      "center": [
+        44.989,
+        -93.224
+      ],
+      "radius_m": 1000,
+      "source": "university's own list: ocl.umn.edu/renting 'Nearby Neighborhoods' (SE Como); directory clusters 44.99,-93.23 / 44.99,-93.22"
+    },
+    {
+      "name": "Prospect Park",
+      "center": [
+        44.969,
+        -93.211
+      ],
+      "radius_m": 900,
+      "source": "university's own list: ocl.umn.edu/renting 'Nearby Neighborhoods' (Prospect Park); Green Line station; directory cluster 44.97,-93.21"
+    },
+    {
+      "name": "Cedar-Riverside",
+      "center": [
+        44.9685,
+        -93.246
+      ],
+      "radius_m": 700,
+      "source": "university's own list: ocl.umn.edu/renting 'Nearby Neighborhoods' (West Bank: Cedar-Riverside); directory 44.97,-93.25"
+    },
+    {
+      "name": "Seward",
+      "center": [
+        44.961,
+        -93.235
+      ],
+      "radius_m": 700,
+      "source": "university's own list: ocl.umn.edu/renting 'Nearby Neighborhoods' (West Bank: Seward); directory: The Bessemer at Seward Commons"
+    },
+    {
+      "name": "St. Anthony Park",
+      "center": [
+        44.979,
+        -93.196
+      ],
+      "radius_m": 1100,
+      "source": "university's own list: ocl.umn.edu/renting 'Nearby Neighborhoods' (St. Paul campus area: St. Anthony Park, Lauderdale); directory: Nordic Court, Lauderdale Hollows, The Mason, 808 Berry"
+    }
+  ],
+  "rcp_urls": [
+    "https://listings.umn.edu/listing",
+    "https://www.rentcollegepads.com/off-campus-housing/university-of-minnesota/search"
+  ],
+  "ils_hosts": [
+    "listings.umn.edu"
+  ],
+  "pm_radius_m": 2200,
+  "neighbor_cities": [
+    "St. Paul",
+    "Saint Paul",
+    "St Paul",
+    "Lauderdale",
+    "Falcon Heights",
+    "Roseville"
+  ],
+  "subreddits": [
+    "uofmn"
+  ],
+  "city_words": [
+    "minneapolis",
+    "umn",
+    "uofm",
+    "minnesota",
+    "mn",
+    "st",
+    "paul",
+    "saint",
+    "twin",
+    "cities"
+  ],
+  "extra_pm_sites": [
+    "https://millenniummn.com/",
+    "https://dinkytownrentals.com/",
+    "https://www.gogopherdinkytown.com/",
+    "https://www.dinnaken.com/",
+    "http://elmwoodproperties.com/",
+    "http://www.freundhaus.com/",
+    "https://livecloseminneapolis.com/",
+    "http://www.therailapts.com/",
+    "https://uofmapts.com/",
+    "http://uofmrentals.com/",
+    "https://lowryhillpropertymanagement.com/",
+    "https://www.mnapts.com/",
+    "https://www.legionprops.com/",
+    "http://www.selainvestments.com/",
+    "https://www.hartleyproperties.com/",
+    "https://mgmmgmt.net/",
+    "http://www.happyrentalsmn.com",
+    "https://www.redmondaptsmpls.com/",
+    "https://www.greencornermpls.com/",
+    "https://44northapartments.com/",
+    "https://700washington.com/",
+    "https://aha-mn.com/",
+    "https://americancampus.com/",
+    "https://arcadiamanagement.com/",
+    "https://badercompanies.com/",
+    "https://bhomstudentliving.com/",
+    "https://blvd-management.com/",
+    "https://cbburnet.com/",
+    "https://cru.org/",
+    "https://dennisinv.com/",
+    "https://dominiumin.com/",
+    "https://dororealestate.com/",
+    "https://drgmpls.com/",
+    "https://driveresultsrealty.com/",
+    "https://edmanmanagement.com/",
+    "https://evergreenreg.com/",
+    "https://evrealestate.com/",
+    "https://fieldhousedinkytown.com/",
+    "https://fineassociates.com/",
+    "https://gogopherrentals.com/",
+    "https://gosupportive.com/",
+    "https://grandrea.com/",
+    "https://greatlakesmc.com/",
+    "https://greystar.com/",
+    "https://guardianprop.com/",
+    "https://hbgltd.net/",
+    "https://hereminneapolis.com/",
+    "https://hornigcompanies.com/",
+    "https://housinghubmn.com/",
+    "https://identitydinkytown.com/",
+    "https://inhproperties.com/",
+    "https://joincovest.com/",
+    "https://kleinmanrealty.com/",
+    "https://lindumrealty.com/",
+    "https://linkliving.com/",
+    "https://liveatcollective.com/",
+    "https://livelmc.com/",
+    "https://liveuniversitycommons.com/",
+    "https://ludwigco.com/",
+    "https://luminamgt.com/",
+    "https://lx-realestae.com/",
+    "https://lx-realestate.com/",
+    "https://matcominc.com/",
+    "https://modern-cre.com/",
+    "https://mpmnapartments.com/",
+    "https://mydmco.com/",
+    "https://northbaycos.com/",
+    "https://northstarsf.com/",
+    "https://oasysproperties.com/",
+    "https://peakcampus.com/",
+    "https://phmdcorp.com/",
+    "https://propertyss.com/",
+    "https://qtcommercial.com/",
+    "https://quadondelaware.com/",
+    "https://reacor.com/",
+    "https://relayproperties.com/",
+    "https://renterswarehouse.com/",
+    "https://rentpergola.com/",
+    "https://rightmoveprops.com/",
+    "https://riverton.org/",
+    "https://rpmgmt.com/",
+    "https://solhem.com/",
+    "https://steven-scott.com/",
+    "https://tbigos.com/",
+    "https://thegoodmangroup.com/",
+    "https://thestandarddinkytown.com/",
+    "https://thesteppingstonegroup.com/",
+    "https://timberlandpartners.com/",
+    "https://transwestern.com/",
+    "https://trinity-pm.com/",
+    "https://umfrea.org/",
+    "https://umn.edu/",
+    "https://uncommondinkytown.com/",
+    "https://unionparkmgmt.com/",
+    "https://urbanland.net/",
+    "https://venueatdinkytown.com/",
+    "https://villagegreen.com/",
+    "https://weidner.com/",
+    "https://wellingtonmgt.com/",
+    "https://willowbridgepc.com/",
+    "https://yugo.com/"
+  ],
+  "walk_target": {
+    "kind": "polygon",
+    "note": "FINAL (Elijah confirmed 2026-12-15, data/minnesota/QUESTIONS.md Q1): both banks of the Minneapolis campus. East Bank: University Ave SE (11th Ave to Oak St), Oak St SE, East River Pkwy, west edge of the Knoll. West Bank: Washington Ave S, 19th Ave S, Riverside Ave, West River Pkwy. The two are joined by the Washington Ave Bridge (a pedestrian walkway), so one polygon holds both. Corners are OpenStreetMap intersection nodes (2026-12-15). Left out: St. Paul campus, athletics north of University Ave (Huntington Bank Stadium, Williams Arena), clinics and dorm-side land east of Oak St, Fairview/Riverside hospital and Augsburg.",
+    "points": [
+      [
+        44.981194,
+        -93.240776
+      ],
+      [
+        44.975843,
+        -93.226336
+      ],
+      [
+        44.968877,
+        -93.227141
+      ],
+      [
+        44.970277,
+        -93.229511
+      ],
+      [
+        44.970717,
+        -93.231975
+      ],
+      [
+        44.971346,
+        -93.235529
+      ],
+      [
+        44.972786,
+        -93.237918
+      ],
+      [
+        44.9731,
+        -93.23792
+      ],
+      [
+        44.97245,
+        -93.24138
+      ],
+      [
+        44.971396,
+        -93.240906
+      ],
+      [
+        44.969548,
+        -93.238813
+      ],
+      [
+        44.968189,
+        -93.242484
+      ],
+      [
+        44.969542,
+        -93.245664
+      ],
+      [
+        44.973383,
+        -93.245874
+      ],
+      [
+        44.973446,
+        -93.242521
+      ],
+      [
+        44.973611,
+        -93.241429
+      ],
+      [
+        44.97275,
+        -93.24138
+      ],
+      [
+        44.9734,
+        -93.23791
+      ],
+      [
+        44.975906,
+        -93.237947
+      ]
+    ],
+    "edge_names": [
+      "university_ave_se",
+      "oak_st_se",
+      "east_river_pkwy",
+      "east_river_pkwy",
+      "east_river_pkwy",
+      "east_river_pkwy",
+      "east_river_pkwy",
+      "washington_ave_bridge",
+      "west_river_pkwy",
+      "west_river_pkwy",
+      "4th_st_s",
+      "riverside_ave",
+      "19th_ave_s",
+      "washington_ave_s",
+      "washington_ave_s",
+      "west_river_pkwy",
+      "washington_ave_bridge",
+      "east_river_pkwy",
+      "knoll_west_edge"
+    ]
+  },
+  "walk_target_alternatives": {
+    "east_bank_only": {
+      "kind": "polygon",
+      "points": [
+        [
+          44.981194,
+          -93.240776
+        ],
+        [
+          44.975843,
+          -93.226336
+        ],
+        [
+          44.968877,
+          -93.227141
+        ],
+        [
+          44.970277,
+          -93.229511
+        ],
+        [
+          44.970717,
+          -93.231975
+        ],
+        [
+          44.971346,
+          -93.235529
+        ],
+        [
+          44.972786,
+          -93.237918
+        ],
+        [
+          44.975906,
+          -93.237947
+        ]
+      ],
+      "edge_names": [
+        "university_ave_se",
+        "oak_st_se",
+        "east_river_pkwy",
+        "east_river_pkwy",
+        "east_river_pkwy",
+        "east_river_pkwy",
+        "east_river_pkwy",
+        "knoll_west_edge"
+      ]
+    },
+    "west_bank_only": {
+      "kind": "polygon",
+      "points": [
+        [
+          44.973383,
+          -93.245874
+        ],
+        [
+          44.973446,
+          -93.242521
+        ],
+        [
+          44.973611,
+          -93.241429
+        ],
+        [
+          44.971396,
+          -93.240906
+        ],
+        [
+          44.969548,
+          -93.238813
+        ],
+        [
+          44.968189,
+          -93.242484
+        ],
+        [
+          44.969542,
+          -93.245664
+        ]
+      ],
+      "edge_names": [
+        "washington_ave_s",
+        "washington_ave_s",
+        "west_river_pkwy",
+        "west_river_pkwy",
+        "4th_st_s",
+        "riverside_ave",
+        "19th_ave_s"
+      ]
+    }
+  },
+  "roster_top_n": 400
+}

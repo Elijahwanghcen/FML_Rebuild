@@ -1,0 +1,2122 @@
+[
+ {
+  "objectID": "310-e-chalmers-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"310 E Chalmers St\" Champaign University of Illinois apartments",
+   "\"310 E Chalmers\" Champaign apartments Ramshaw Real Estate",
+   "\"310 Chalmers\" Champaign IL apartments"
+  ],
+  "notes": "Not read (no website on file); needs WebSearch steps 1-4. Not searched: WebSearch budget used up. Earlier verdict not_searched is only a hint. | One search answered (the rest were refused, budget out): listing sites only; one listing gives leasing phone 217-359-6400, the same number Ramshaw Real Estate prints on ramshaw.com (lead only; ram.appfolio.com feed has no row for 310 E Chalmers). Remains not_searched. | Listing sites only (16 or 27 units, $565-$645, HotPads dates Aug 2024: not usable). Listing phone (217) 359-6400 is the number ramshaw.com prints, but no result names Ramshaw: manager unconfirmed (lead). ram.appfolio.com feed has no row for this address. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "310 E Chalmers St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate (lead by phone number only)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "807-809-s-first-st",
+  "verdict": "not_found",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"807 S First St\" OR \"809 S First St\" Champaign apartments University of Illinois",
+   "\"807-809 S First St\" Champaign IL",
+   "\"807 South First\" Champaign Illinois apartments property manager"
+  ],
+  "notes": "Not read (no website on file); needs WebSearch steps 1-4. Not searched: WebSearch budget used up. Earlier verdict not_searched is only a hint. | No listing, page or record for 807 or 809 S First St in any result (only other numbers: 705, 707, 708, 805, 903, 908, 909, 1007, 1009). No manager named. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead. Tried: listing-site manager names (none), city and assessor pages (403). no public owner record found.",
+  "name": "807-809 S First St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "106-108-e-john-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"106 E John St\" OR \"108 E John St\" Champaign apartments University of Illinois",
+   "\"106-108 E John\" Champaign IL apartments",
+   "\"Breeze Court\" Champaign IL apartments 106 E John Wampler"
+  ],
+  "notes": "Not read (no website on file); needs WebSearch steps 1-4. Not searched: WebSearch budget used up. Earlier verdict not_searched is only a hint. | Alias Breeze Court (106 E John West / 108 E John East). Listing sites name Wampler Apartments, (217) 352-1335, as contact. wamplerapartments.com/listings and /our-properties list other buildings only (Breeze Court is not among its locations; its availability labels \"8/2\", \"8/16\" are undated) and wamplerpm.appfolio.com feed is empty. Listing-site rents ($645 dated 2018, $675 dated 2021, ~$1,063) are stale or listing-site only. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "106-108 E John St",
+  "url": "https://wamplerapartments.com/listings/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Wampler Apartments (lead from listing sites)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "503-e-clark-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"503 E Clark St\" Champaign apartments University of Illinois",
+   "\"Robs Apartments\" Champaign IL 503 E Clark",
+   "\"503 East Clark\" Champaign IL studio apartments \"Robs\""
+  ],
+  "notes": "Not read (no website on file); needs WebSearch steps 1-4. Not searched: WebSearch budget used up. Earlier verdict not_searched is only a hint. | Listing sites (Rentable, ApartmentIQ) name \"Robs Apartments\", (217) 369-3315, as manager; no site of its own found by search. Rents on listing sites ($684-$789, Avail listing 2024) are not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "503 E Clark St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Robs Apartments (lead from listing sites)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "311-e-white-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"311 E White St\" Champaign apartments University of Illinois The University Group",
+   "\"311 E White\" Champaign IL studio apartments",
+   "\"311 East White\" Champaign Illinois apartments University Group"
+  ],
+  "notes": "Not read (no website on file); needs WebSearch steps 1-4. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | Own manager page already on file (ugroupcu.com 311 E White: unit table \"Studio, 1 bath, $0.00, Fully Leased - Not Available\", rent only by email); the searches found no page that names The University Group for this address except that page. Listing-site rents ($795, $950) are not usable. ugroupcu.com/availability (rendered) lists no units. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "311 E White St",
+  "url": "https://ugroupcu.com/property-details/311-e-white-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "57-e-healey-st",
+  "verdict": "not_found",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"57 E Healey St\" Champaign apartments University of Illinois",
+   "\"57 E Healey\" Champaign IL furnished studio apartments",
+   "\"57 East Healey\" Champaign Illinois apartments"
+  ],
+  "notes": "Not read (no website on file); needs WebSearch steps 1-4. Not searched: WebSearch budget used up. Earlier verdict not_found is only a hint. | Only listing sites ($695 furnished studio 288 sf, $525; one page dated Aug 2021). Phone (217) 665-1995 on listing sites (lead, no owner name). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead. no public owner record found.",
+  "name": "57 E Healey St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "110-e-john-st",
+  "verdict": "not_found",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"110 E John St\" Champaign apartments University of Illinois",
+   "\"110 E John\" Champaign IL loft apartments manager",
+   "\"Campustown Rentals\" Champaign IL \"110 E John\" OR \"109 E John\" apartments"
+  ],
+  "notes": "Not read (no website on file); needs WebSearch steps 1-4. Not searched: WebSearch budget used up. Earlier verdict not_found is only a hint. | Only listing sites ($875 and $735 undated, phone (866) 961-6131). Campustown Rentals manages 109 E John (ApartmentIQ), no result ties it to 110. A listing on affordablehousingonline.com (\"verified for 2024\", $735, 550 sf) hints the building may be income-restricted housing: unproven lead for Elijah (possible not_a_rental). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead. no public owner record found.",
+  "name": "110 E John St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "411-e-healey-st",
+  "verdict": "not_found",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"411 E Healey St\" Champaign apartments University of Illinois",
+   "\"411 E Healey\" Champaign IL apartments property management",
+   "\"411 East Healey\" Champaign Illinois apartments rent"
+  ],
+  "notes": "Not read (no website on file); needs WebSearch steps 1-4. Not searched: WebSearch budget used up. Earlier verdict never is only a hint. | Only listing sites: 3-4 bedroom plans (1,225-1,500 sf) all \"Not Available\", 3 units per Zillow; no manager named. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead. no public owner record found.",
+  "name": "411 E Healey St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "608-e-green-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"608 E Green\" Champaign IL apartments JSM Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://sightmap.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSM Living: jsmliving.com/search-available-units (rendered, 35 unit rows covering 12 buildings) has no row for this address; the dollar figures on its building page are parking rates. | (One combined search per building: name + address + city; step 4 is the manager page/feed read separately.) The search summary said JSM's availability page showed 608 E. Green at $2,980, 4bd/2ba for Fall 2026. I re-rendered jsmliving.com/search-available-units on 2026-12-16 (35 unit rows): 608 E. Green appears only in the building filter, with no unit row: lead only, price_is_current false. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "608 E Green St",
+  "url": "https://www.jsmliving.com/search-available-units",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null,
+  "price_is_current": false
+ },
+ {
+  "objectID": "601-603-e-clark-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"601-603 E Clark\" Champaign IL apartments University Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search per building: name + address + city; step 4 is the manager page/feed read separately.) Listing sites only (48 units; $980-$1,050 1BR, $810; Zillow \"Unclaimed\"). No search names The University Group beyond its own page; ugroupcu.com/availability (rendered) shows no rent. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "601-603 E Clark St",
+  "url": "https://ugroupcu.com/property-details/601-603-e-clark-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "southwest-place",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Southwest Place\" \"2502 Myers\" Champaign IL apartments Ramshaw University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://ram.appfolio.com'], dollar strings ['$10', '$60/mo']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Ramshaw Real Estate: ram.appfolio.com/listings (36 cards) has no row for this address. | (One combined search per building: name + address + city; step 4 is the manager page/feed read separately.) Ramshaw (217-359-6400) named on 2502 Myers Ct listing-site units ($625-$850, undated). uHomes lists a \"Southwest Place\" at Karen Ct, a different address: identity question. ram.appfolio.com feed has no row at 2502 Myers Ct. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "Southwest Place",
+  "url": "https://ramshaw.com/properties/southwest-2502-myers/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "healey-gardens",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Healey Gardens\" \"607 W Healey\" Champaign IL apartments Royse Brinkmeyer"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://roysebrinkmeyer.appfolio.com', 'https://www.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Royse & Brinkmeyer: roysebrinkmeyer.appfolio.com/listings (39 cards) has no row for this address. | (One combined search per building: name + address + city; step 4 is the manager page or feed read separately.) Royse + Brinkmeyer named on listing sites; roysebrinkmeyer.appfolio.com (39 cards) has no row for 607-611 W Healey; own page prints no rent. Listing-site rents $615-$775 (undated, not usable). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "Healey Gardens",
+  "url": "https://www.roysebrinkmeyer.com/property-page/healey-gardens",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Royse + Brinkmeyer",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "johnstowne-apartments",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Johnstowne Apartments\" \"508 E John\" Champaign IL JSM Living"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://sightmap.com'], dollar strings ['$1380']. The dollar figures on these jsmliving.com pages are PARKING rates (Rate/Deposit/Parking Type), not rent. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSM Living: jsmliving.com/search-available-units (rendered, 35 unit rows covering 12 buildings) has no row for this address; the dollar figures on its building page are parking rates. | (One combined search per building: name + address + city; step 4 is the manager page or feed read separately.) JSM page lists 508 E. John (parking Rate figures only); jsmliving.com/search-available-units (rendered 2026-12-16) has no unit row for it. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "Johnstowne Apartments",
+  "url": "https://www.jsmliving.com/search-available-units",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "307-309-e-healey-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"307 E Healey\" OR \"309 E Healey\" Champaign IL apartments University Group"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search per building: name + address + city; step 4 is the manager page or feed read separately.) No search names The University Group for this address except its own page (ugroupcu.com property page); listing sites: 14 units, $1,000-$1,500 (not usable), Zillow \"Unclaimed\". Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "307-309 E Healey St",
+  "url": "https://ugroupcu.com/property-details/307-e-healey-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group (own page)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "308-e-armory-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"308 E Armory\" Champaign IL apartments JSM Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://sightmap.com'], dollar strings ['$1110', '$1110', '$0']. The dollar figures on these jsmliving.com pages are PARKING rates (Rate/Deposit/Parking Type), not rent. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSM Living: jsmliving.com/search-available-units (rendered, 35 unit rows covering 12 buildings) has no row for this address; the dollar figures on its building page are parking rates. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) JSM building page read: only parking rates ($1,110, not rent), no unit rent; zillow shows none available. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "308 E Armory Ave",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "508-e-healey-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"508 E Healey\" Champaign IL apartments JSM Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://sightmap.com'], dollar strings ['$1145', '$1145', '$0']. The dollar figures on these jsmliving.com pages are PARKING rates (Rate/Deposit/Parking Type), not rent. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSM Living: jsmliving.com/search-available-units (rendered, 35 unit rows covering 12 buildings) has no row for this address; the dollar figures on its building page are parking rates. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) JSM building page read: only parking rates ($1,145, not rent); pinned jsm_building_units, no unit rows. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "508 E Healey St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "610-e-springfield-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"610 E Springfield\" Champaign IL apartments Smile Student Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://www.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Smile Student Living: the rendered /availability page (about 24 cards) has no card for this address; the building page says \"Showing 0 of 0 results\". | (One combined search.) Search found only listing sites ($1,380-$2,500, 25 units; none ties 610 E Springfield to Smile). Smile's own page says \"Showing 0 of 0 results\" and its AppFolio feed fairlawn.appfolio.com (350 rows) has no row at 610 E Springfield. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "610 E Springfield Ave",
+  "url": "https://www.smilestudentliving.com/property/610-e-springfield",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Smile Student Living (own page)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "312-w-springfield-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"312 W Springfield\" Urbana IL apartments Ramshaw University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://ram.appfolio.com'], dollar strings ['$55/mo']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Ramshaw Real Estate: ram.appfolio.com/listings (36 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Listing sites tie it to Ramshaw (aliases \"312SPU\", \"The Opera House at 312 W. Springfield\"); ram.appfolio.com feed has no row; own page prints no rent; listing-site rents $895-$1,288 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "312 W Springfield Ave",
+  "url": "https://ramshaw.com/properties/312-springfield-urbana/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "500-e-michigan-ave",
+  "verdict": "priced_source",
+  "url": "https://campuspm.appfolio.com/listings",
+  "source_type": "portal",
+  "platform": "AppFolio (campuspm.appfolio.com)",
+  "address_on_source": "500-510 E Michigan, Urbana, IL 61801 (our address 500 E Michigan Ave; range address, confirm identity)",
+  "price_samples": [
+   "1 bd / 1 ba, 652 sq ft: RENT $950, Available 7/29/27",
+   "2 bd / 1 ba, 838 sq ft: RENT $1,050, Available 7/29/27",
+   "2 bd / 1.5 ba, 992 sq ft: RENT $1,200, Available 7/29/27",
+   "3 bd / 1 ba, 985 sq ft: RENT $1,125, Available 7/29/27"
+  ],
+  "per": "unit",
+  "manager": "Community Property Management (cpm-apts.com)",
+  "how_to_read": "GET https://campuspm.appfolio.com/listings (server-rendered cards, 64 listings); filter .js-listing-address starting \"500-510 E Michigan\".",
+  "steps_done": [],
+  "searches": [],
+  "notes": "Found by reading the AppFolio feed linked from the manager site, no web search. Four live rows today. | cpm-apts.com/communities.html lists a community named \"500 E Michigan\" at 500-510 E Michigan Ave, Urbana (leasing office 404 E Michigan Ave): the AppFolio rows \"500-510 E Michigan\" ARE this community, our 500 E Michigan Ave is the first number of that address range. price_is_current: true (live rows today, move-in 7/29/27).",
+  "name": "500 E Michigan Ave",
+  "unit_count": null,
+  "new_name": null,
+  "searched": null,
+  "price_is_current": true
+ },
+ {
+  "objectID": "904-w-stoughton-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"904 W Stoughton\" Urbana IL apartments University Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) The University Group page ugroupcu.com/?p=1455 lists only past availability (Jan and Aug 2025); listing sites 14 units, $845 (not usable). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "904 W Stoughton St",
+  "url": "https://ugroupcu.com/property-details/904-w-stoughton-urbana",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "garden-court-apartments",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Garden Court Apartments\" \"1001 Francis Dr\" Champaign IL JSJ Management"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://jsjproperty.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSJ Management: jsjproperty.appfolio.com/listings (107 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) JSJ Property Management named; jsjproperty.appfolio.com feed (107 cards) has no row at 1001 Francis; listing-site $680-$895 (not usable); ~102 units. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "Garden Court Apartments",
+  "url": "https://www.jsjmanagement.com/garden-court",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSJ Property Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "clark-street-apartments",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Clark Street Apartments\" \"307 W Clark\" Champaign IL Royse Brinkmeyer"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://roysebrinkmeyer.appfolio.com', 'https://www.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Royse & Brinkmeyer: roysebrinkmeyer.appfolio.com/listings (39 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Royse + Brinkmeyer named (\"by Royse + Brinkmeyer\", 24 units, 307-311 W Clark); roysebrinkmeyer.appfolio.com (39 cards) has no row; listing-site $775-$850 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "Clark Street Apartments",
+  "url": "https://www.roysebrinkmeyer.com/property-page/307-311-w-clark-street",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Royse + Brinkmeyer",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "armory-towers",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Armory Towers\" \"1103 S Euclid\" Champaign IL JSM Living"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://sightmap.com'], dollar strings ['$1040', '$1040', '$0']. The dollar figures on these jsmliving.com pages are PARKING rates (Rate/Deposit/Parking Type), not rent. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSM Living: jsmliving.com/search-available-units (rendered, 35 unit rows covering 12 buildings) has no row for this address; the dollar figures on its building page are parking rates. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No result uses the name \"Armory Towers\" (alias unconfirmed); JSM has a page for 1103 S. Euclid whose $115 is a parking Rate, not rent; jsmliving.com/search-available-units (rendered) has no unit row. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "Armory Towers",
+  "url": "https://jsmliving.com/node/129458",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "316-e-healey-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"316 E Healey\" Champaign IL apartments University Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No search names a manager for 316 E Healey; The University Group own page on file prints no rent. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "316 E Healey St",
+  "url": "https://ugroupcu.com/property-details/316-e-healey-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group (own page on file)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "515-w-washington-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"515 W Washington St\" Champaign apartments University of Illinois",
+   "\"515 W Washington\" Champaign IL TLT Properties apartments",
+   "TLT Properties Thorstenson Management Champaign IL apartments available rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | Own TLT page (tltproperties.com/properties/515-w-washington: 20 one-bedroom apartments, no rent; images \"may not represent available units\"). No listing at 515 W Washington on any listing site. TLT portfolio pages print no rent anywhere; no AppFolio feed found for TLT. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "515 W Washington St",
+  "url": "https://www.tltproperties.com/properties/515-w-washington",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (Thorstenson Management)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "busey-court",
+  "verdict": "priced_source",
+  "steps_done": [],
+  "searches": [],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://www.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Smile Student Living: the rendered /availability page (about 24 cards) has no card for this address; the building page says \"Showing 0 of 0 results\". | Found by reading Smile Student Living's AppFolio feed (linked from smilestudentliving.com, learned from a search result naming \"Smile Fairlawn\"), no search. Live rows 2026-12-16. Description says \"priced per person\". Address \"805 W Green Street, 303 S Busey Avenue, Urbana\" matches our 303 S Busey Ave.",
+  "name": "Busey Court",
+  "url": "https://fairlawn.appfolio.com/listings",
+  "source_type": "portal",
+  "platform": "AppFolio (fairlawn.appfolio.com)",
+  "address_on_source": "805 W Green Street, 303 S Busey Avenue, Urbana, IL 61801",
+  "price_samples": [
+   "1 bd / 1 ba, 344 sq ft: RENT $1,039, Available NOW, term UIUC Smile 2026-2027 (Busey Court first-floor 1BR, fully furnished, in-unit laundry)",
+   "1 bd / 1 ba, 344 sq ft: RENT $1,049, Available 8/17/27, term UIUC Smile 2027-2028"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": "Smile Student Living (Fairlawn)",
+  "new_name": null,
+  "how_to_read": "GET https://fairlawn.appfolio.com/listings and ?page=2,3 (server-rendered AppFolio cards, 350 rows for Smile Student Living / Fairlawn); filter .js-listing-address on \"303 S Busey Avenue\" and \"507 S Fourth\". robots.txt: Crawl-delay 10, listings allowed.",
+  "searched": null,
+  "price_is_current": true
+ },
+ {
+  "objectID": "106-e-healey-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"106 E Healey\" Champaign IL apartments Smile Student Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://www.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Smile Student Living: the rendered /availability page (about 24 cards) has no card for this address; the building page says \"Showing 0 of 0 results\". | MANAGER FEED CHECK 2026-12-16: Smile Student Living AppFolio feed fairlawn.appfolio.com (350 rows) has no row at this address. Not searched (budget out). | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Smile named (2026-27 resident guide, Zumper \"Smile Fairlawn\"); Smile AppFolio feed fairlawn.appfolio.com (all 350 rows read) has no row at 106 E Healey; listing-site $679 pp / $1,325 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "106 E Healey St",
+  "url": "https://www.smilestudentliving.com/property/106-e-healey",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Smile Student Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "the-hickory-street-apartments",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Hickory Street\" apartments Champaign IL student rental manager University of Illinois",
+   "\"513 N Hickory\" Champaign IL apartments",
+   "\"The Hickory\" Champaign IL RDI Properties apartments rent 101 W Vine"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): RDI: page prints no rent. | Alias The Hickory (505-515 N Hickory; leasing office 101 W Vine St per listing sites). rdi.properties robots.txt allows crawling (Content-Signal notice read); the building page prints 18 apartments, a contact phone and email, and no rent. Listing-site rents ($1,046-$1,886, undated) are not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "The Hickory Street Apartments",
+  "url": "https://rdi.properties/the-hickory-street-apartments",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "RDI Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "the-lodge-on-hill",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"The Lodge on Hill\" \"202 W Hill\" Champaign IL apartments"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Lodge on Hill: own page prints no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Own site lodgeonhill.com prints no rent; Birdeye reviews only; listing-site unit $1,325 not usable. No other manager named. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "The Lodge on Hill",
+  "url": "https://www.lodgeonhill.com/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Lodge on Hill (own site)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "611-s-state-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"611 S State\" Champaign IL apartments JSJ Property Management University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://jsjproperty.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSJ Management: jsjproperty.appfolio.com/listings (107 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) JSJ Property Management named (PadMapper); jsjproperty.appfolio.com feed (107 cards) has no row at 611 S State; a waitlist ad titled \"August 2027\" exists on listing sites (not usable); PadMapper $1,465-$1,795 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "611 S State St",
+  "url": "https://www.jsjmanagement.com/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSJ Property Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "509-bash-ct",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"509 Bash Ct\" Champaign IL apartments University Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No result ties 509 Bash Ct to The University Group beyond its own page on file; Zillow 3 units, no availability. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "509 Bash Ct",
+  "url": "https://ugroupcu.com/property-details/509-bash-ct-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group (own page on file)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "507-s-fourth-st",
+  "verdict": "priced_source",
+  "steps_done": [],
+  "searches": [],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://www.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Smile Student Living: the rendered /availability page (about 24 cards) has no card for this address; the building page says \"Showing 0 of 0 results\". | Found by reading Smile Student Living's AppFolio feed, no search. Live row 2026-12-16 (\"2 left\"), described as priced per person.",
+  "name": "507 S Fourth St",
+  "url": "https://fairlawn.appfolio.com/listings",
+  "source_type": "portal",
+  "platform": "AppFolio (fairlawn.appfolio.com)",
+  "address_on_source": "507 S Fourth, Champaign, IL 61820",
+  "price_samples": [
+   "1 bd / 1 ba, 558 sq ft: RENT $1,439, Available NOW, term UIUC Smile 2026-2027 (newly remodeled 1BR, \"$1,000 Gift Card! 2 left\")"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": "Smile Student Living (Fairlawn)",
+  "new_name": null,
+  "how_to_read": "GET https://fairlawn.appfolio.com/listings and ?page=2,3 (server-rendered AppFolio cards, 350 rows for Smile Student Living / Fairlawn); filter .js-listing-address on \"303 S Busey Avenue\" and \"507 S Fourth\". robots.txt: Crawl-delay 10, listings allowed.",
+  "searched": null,
+  "price_is_current": true
+ },
+ {
+  "objectID": "107-e-chalmers-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"107 E Chalmers\" Champaign IL apartments JSM Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://sightmap.com'], dollar strings ['$910']. The dollar figures on these jsmliving.com pages are PARKING rates (Rate/Deposit/Parking Type), not rent. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSM Living: jsmliving.com/search-available-units (rendered, 35 unit rows covering 12 buildings) has no row for this address; the dollar figures on its building page are parking rates. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) JSM page for 107 E. Chalmers (alias Charmor Apartments); rendered jsmliving.com/search-available-units has no unit row; page $ figures are parking rates. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "107 E Chalmers St",
+  "url": "https://jsmliving.com/node/129444",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "705-w-church-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"705 W Church\" Champaign IL apartments University Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) The University Group page ugroupcu.com/?p=846 says \"immediate move-in\" but prints no rent; no other source. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "705 W Church St",
+  "url": "https://ugroupcu.com/property-details/705-w-church-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "907-s-second-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"907 S Second\" Champaign IL apartments Ramshaw University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://ram.appfolio.com'], dollar strings ['$150/mo', '$60/mo']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Ramshaw Real Estate: ram.appfolio.com/listings (36 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No source ties Ramshaw to 907 S Second (only to 905); own Ramshaw page on file prints no rent; ram.appfolio.com feed has no row. Listing-site rents $795-$1,230 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "907 S Second St",
+  "url": "https://ramshaw.com/properties/907-second/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate (own page on file)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "803-w-springfield-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"803 W Springfield\" Champaign IL apartments Moisson Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict layouts_only is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Moisson Properties: building page and site print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Own Moisson page prints no rent; no search names a manager; listing-site unit C $925 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "803 W Springfield Ave",
+  "url": "https://www.moissonproperties.net/803-w-springfield",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Moisson Properties (own page)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "202-w-columbia-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"202 W Columbia\" Champaign IL apartments Ramshaw University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://ram.appfolio.com'], dollar strings ['$60/mo']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Ramshaw Real Estate: ram.appfolio.com/listings (36 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) PadMapper names \"202COL (Ramshaw Real Estate)\", 14 units; Zillow and HotPads label the building INCOME RESTRICTED: any rent here must be left out as income-restricted; ram.appfolio.com has no row; listing-site $999-$1,315 not used. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "202 W Columbia Ave",
+  "url": "https://ramshaw.com/properties/202-columbia-champaign/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "108-w-charles-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"108 W Charles St\" Champaign apartments University of Illinois",
+   "\"108 W Charles\" Champaign IL Moisson Properties apartments",
+   "Moisson Properties Champaign IL apartments studios one bedroom rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Moisson Properties: building page and site print no rent. | Own Moisson page (moissonproperties.net/108-w-charles) prints no rent; no search names Moisson for this address except its own site. Apartments.com (listing site): 14 units, Unit 109 loft $925 (not usable). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "108 W Charles St",
+  "url": "https://www.moissonproperties.net/108-w-charles",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "1007-s-first-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"1007 S First\" Champaign IL apartments University Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No search names The University Group for 1007 S First except its own page on file; 9 units; no rent printed. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "1007 S First St",
+  "url": "https://ugroupcu.com/property-details/1007-s-first-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group (own page on file)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "303-s-wright-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"303 S Wright\" Champaign IL apartments JSM Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://sightmap.com'], dollar strings ['$800']. The dollar figures on these jsmliving.com pages are PARKING rates (Rate/Deposit/Parking Type), not rent. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSM Living: jsmliving.com/search-available-units (rendered, 35 unit rows covering 12 buildings) has no row for this address; the dollar figures on its building page are parking rates. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) JSM page for 303 S. Wright (alias \"Wright Street Apartments\"); rendered jsmliving.com/search-available-units has no unit row; page $ figure is a parking rate. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "303 S Wright St",
+  "url": "https://jsmliving.com/node/129611",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "905-s-second-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"905 S Second\" Champaign IL apartments Ramshaw University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://ram.appfolio.com'], dollar strings ['$65/mo']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Ramshaw Real Estate: ram.appfolio.com/listings (36 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) ApartmentIQ and Rentler name Ramshaw (alias 905SEC); ram.appfolio.com feed has no row; listing-site data from 2024/2025 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "905 S Second St",
+  "url": "https://ramshaw.com/properties/905-second-champaign/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "1012-s-first-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"1012 S First\" Champaign IL apartments Ramshaw University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://ram.appfolio.com'], dollar strings ['$55/mo']. Not searched: WebSearch budget used up. Earlier verdict identity_question is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Ramshaw Real Estate: ram.appfolio.com/listings (36 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Ramshaw named (217-359-6400); ram.appfolio.com feed has no row; identity question earlier (\"1012fri\"); listing-site $470-$995 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "1012 S First St",
+  "url": "https://ramshaw.com/properties/1012-first-champaign/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "903-n-lincoln-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"903 N Lincoln\" Urbana IL apartments 1L Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): 1L Properties: no rent on page. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No result names 1L Properties; ApartmentIQ names Kellner Rental Properties (lead only; 12 units); own site 1lproperties.com prints no rent; listing-site $1,048 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "903 N Lincoln Ave",
+  "url": "https://www.1lproperties.com/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "1L Properties (own site); Kellner Rental Properties (listing-site lead)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "312-w-clark-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"312 W Clark\" Champaign IL apartments Royse Brinkmeyer University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://roysebrinkmeyer.appfolio.com', 'https://www.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Royse & Brinkmeyer: roysebrinkmeyer.appfolio.com/listings (39 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Part of the Royse + Brinkmeyer Clark Street complex; roysebrinkmeyer.appfolio.com has no row; listing-site $825-$885 not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "312 W Clark St",
+  "url": "https://www.roysebrinkmeyer.com/property-page/312-w-clark-street",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Royse + Brinkmeyer",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "clarkside",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Clarkside\" \"406 W Clark\" Champaign IL apartments Wampler"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://wamplerpm.appfolio.com'], dollar strings ['$15/mo', '$25/mo']. Not searched: WebSearch budget used up. Earlier verdict priced_source is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Wampler: wamplerpm.appfolio.com/listings empty today. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No result for Clarkside at 406 W Clark or tying Wampler to it; wamplerpm.appfolio.com feed empty and wamplerapartments.com lists other buildings. Own page on file (wamplerapartments.com/listings/clarkside-1-bedroom) not a current rent source (stale listing). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "Clarkside",
+  "url": "https://wamplerapartments.com/listings/clarkside-1-bedroom/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Wampler Apartments (own page on file)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "811-w-hill-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"811 W Hill\" Champaign IL apartments TLT Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No search ties TLT to 811 W Hill; own TLT page prints no rent; listing-site $540-$740 (12 units, 1909) not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "811 W Hill St",
+  "url": "https://www.tltproperties.com/properties/811-w-hill",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (own page)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "711-s-randolph-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"711 S Randolph St\" Champaign apartments University of Illinois",
+   "\"711 S Randolph\" Champaign IL TLT Properties apartments rent",
+   "TLT Properties Thorstenson Management Champaign IL apartments available rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | Own TLT page prints no rent; Apartments.com (listing site): 12 units, no availability. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "711 S Randolph St",
+  "url": "https://www.tltproperties.com/properties/711-s-randolph",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "104-e-armory-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"104 E Armory\" Champaign IL apartments University Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No search names a manager; The University Group own page on file prints no rent. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "104 E Armory Ave",
+  "url": "https://ugroupcu.com/property-details/104-e-armory-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group (own page on file)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "806-s-third-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"806 S Third\" Champaign IL apartments Smile Student Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://www.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Smile Student Living: the rendered /availability page (about 24 cards) has no card for this address; the building page says \"Showing 0 of 0 results\". | MANAGER FEED CHECK 2026-12-16: Smile Student Living AppFolio feed fairlawn.appfolio.com (350 rows) has no row at this address. Not searched (budget out). | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Smile page read: 4 bed 2 bath, no rent; fairlawn.appfolio feed has no row; third-party room rate range is lead only (price_is_current false). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "806 S Third St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Smile Student Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "107-e-daniel-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"107 E Daniel\" Champaign IL apartments Ramshaw University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://ram.appfolio.com'], dollar strings ['$60/mo']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Ramshaw Real Estate: ram.appfolio.com/listings (36 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Ramshaw named (40 units; room rates $299-$400 on ApartmentIQ, mostly rented, undated: not usable); ram.appfolio.com feed has no row. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "107 E Daniel St",
+  "url": "https://ramshaw.com/properties/107-daniel-champaign/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "105-e-daniel-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"105 E Daniel\" Champaign IL apartments University Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No search names a manager; The University Group own page on file prints no rent; 10 units, no pets per ForRent. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "105 E Daniel St",
+  "url": "https://ugroupcu.com/property-details/105-e-daniel-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group (own page on file)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "406-e-clark-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"406 E Clark\" Champaign IL apartments JSM Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://sightmap.com'], dollar strings ['$525']. The dollar figures on these jsmliving.com pages are PARKING rates (Rate/Deposit/Parking Type), not rent. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSM Living: jsmliving.com/search-available-units (rendered, 35 unit rows covering 12 buildings) has no row for this address; the dollar figures on its building page are parking rates. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) The search summary quoted a JSM availability row \"406 E. Clark RENT $975, 1bd/1ba, Fall 2026\". I re-opened jsmliving.com/search-available-units in Chrome 2026-12-16 and scrolled to the end: 35 unit rows, none for 406 E. Clark (nor 608 E. Green): the figure is stale/cached: lead only, price_is_current false. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "406 E Clark St",
+  "url": "https://www.jsmliving.com/search-available-units",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null,
+  "price_is_current": false
+ },
+ {
+  "objectID": "311-e-clark-st",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.mhmproperties.com/property/311-e-clark-street/",
+  "source_type": "manager",
+  "platform": "MHM Properties site; Rent Manager portal mhmprop.twa.rentmanager.com",
+  "address_on_source": "311 E Clark Street, Champaign, IL",
+  "price_samples": [],
+  "per": "person",
+  "manager": "MHM Properties",
+  "how_to_read": "Plain HTTP GET of the property page; the rent is in the page text next to \"Secure your bedroom today!\".",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"311 E Clark\" Champaign IL apartments MHM Properties University of Illinois"
+  ],
+  "notes": "REJECTED by the main session 2026-12-16: \"$785/person\" is a banner on every MHM page for 303 S Fifth St / 606 E White St, not this building | Found by reading the site already on file, no web search. Page is undated: confirm it is the current lease year before use. This is the building matched by earlier passes as manager_known_no_rent. | MANAGER FEED CHECK 2026-12-16 (no web search): MHM Properties: only banner price bands; a \"$785/person\" banner is shared by several buildings and is NOT this building's rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) MHM Properties named (217-337-8852); ApartmentIQ shows room prices $475-$525 per room, undated and \"updated over 1 month ago\" (listing site, not usable). MHM own page: the $785/person banner belongs to other buildings (error recorded earlier). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "311 E Clark St",
+  "unit_count": null,
+  "new_name": null,
+  "searched": null,
+  "rejected_price": [
+   "\"Secure your bedroom today! $785/person\" (4 bedroom/4 bathroom and 3 bedroom/3 bathroom units, roommate matching)",
+   "Parking: covered/uncovered $65/month, underground $85/month; 9 or 11 month leases"
+  ],
+  "price_is_current": false
+ },
+ {
+  "objectID": "306-n-state-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"306 N State St\" Champaign apartments University of Illinois",
+   "\"306 N State\" Champaign IL apartments TLT Properties",
+   "TLT Properties Thorstenson Management Champaign IL apartments available rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | Own TLT page prints no rent. Listing sites show \"The Eldridge\" (alias lead), a 2BR unit $1,405 marked \"owner managed\", which conflicts with TLT: unproven. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "306 N State St",
+  "url": "https://www.tltproperties.com/properties/306-n-state",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (listing site says owner managed)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "606-w-healey-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"606 W Healey\" Champaign IL apartments Moisson Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict layouts_only is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Moisson Properties: building page and site print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Name \"606HEA\" on listing sites; no manager named; Moisson own page on file prints no rent. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "606 W Healey St",
+  "url": "https://www.moissonproperties.net/606-w-healey",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Moisson Properties (own page on file)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "616-w-healey-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"616 W Healey\" Champaign IL apartments Ramshaw University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Ramshaw Real Estate: ram.appfolio.com/listings (36 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Rentable (listing site) says Ramshaw, studios $640-$690, all rented; ram.appfolio.com feed has no row. Not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "616 W Healey St",
+  "url": "https://ramshaw.com/properties/616-healey/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "618-w-healey-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"618 W Healey\" Champaign IL apartments TLT Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings ['$25/mo']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No source ties TLT to 618 W Healey; Apartments.com says \"owner managed\" (studios $720-$730, listing site); own TLT page on file prints no rent. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "618 W Healey St",
+  "url": "https://www.tltproperties.com/properties/618-w-healey",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (own page); listing says owner managed",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "406-w-washington-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"406 W Washington St\" Champaign apartments University of Illinois",
+   "\"406 W Washington\" Champaign IL TLT Properties apartments rent",
+   "TLT Properties Thorstenson Management Champaign IL apartments available rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | No listing at 406 W Washington on any listing site. Own TLT page prints no rent. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "406 W Washington St",
+  "url": "https://www.tltproperties.com/properties/406-w-washington",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "109-e-chalmers-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"109 E Chalmers\" Champaign IL apartments University Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): The University Group: ugroupcu.com/availability (rendered) shows no unit rows and no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No search ties The University Group to 109 E Chalmers (only 101 E Chalmers, Aug 2025 page); own page on file prints no rent; listing sites disagree (12 vs 3 units). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "109 E Chalmers St",
+  "url": "https://ugroupcu.com/property-details/109-e-chalmers-champaign",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "The University Group (own page on file)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "205-s-lynn-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"205 S Lynn St\" Champaign apartments University of Illinois",
+   "\"205 S Lynn\" Champaign IL Moisson Properties apartments",
+   "Moisson Properties Champaign IL apartments studios one bedroom rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Moisson Properties: building page and site print no rent. | Own Moisson page prints no rent. Listing sites mix Champaign unit 5 ($720) and an Urbana 205 S Lynn ($1,175): city identity unclear. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "205 S Lynn St",
+  "url": "https://www.moissonproperties.net/205-s-lynn",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "403-w-white-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"403 W White St\" Champaign apartments University of Illinois",
+   "\"403 W White\" Champaign IL Moisson Properties apartments",
+   "Moisson Properties Champaign IL apartments studios one bedroom rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings ['$500', '$150']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Moisson Properties: building page and site print no rent. | Own Moisson page (moissonproperties.net/403-w-white) prints a $500 security deposit and $150 cleaning fee only, no rent. No listing at 403 W White on listing sites (403 E White is Chateau/JSM, a different building). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "403 W White St",
+  "url": "https://www.moissonproperties.net/403-w-white",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "503-w-columbia-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"503 W Columbia\" Champaign IL apartments TLT Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) TLT page read: seven 1-bed, one 2-bed, \"Nothing listed as available right now\", no rent. Search found nothing for the address. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "503 W Columbia Ave",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (Thorstenson Management)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "111-w-washington-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"111 W Washington\" Champaign IL apartments TLT Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) TLT page read: seven 1-bed 750 sf, nothing available, no rent. Apartments.com $770 listing is a lead only, undated, no manager named (price_is_current false). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "111 W Washington St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (Thorstenson Management)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "201-w-washington-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"201 W Washington St\" Champaign apartments University of Illinois",
+   "\"201 W Washington\" Champaign IL TLT Properties apartments rent",
+   "TLT Properties Thorstenson Management Champaign IL apartments available rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | No listing at 201 W Washington on any listing site. Own TLT page prints no rent. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "201 W Washington St",
+  "url": "https://www.tltproperties.com/properties/201-w-washington",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "411-east-park",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"411 East Park\" Champaign IL apartments University of Illinois",
+   "\"411 E Park St\" Champaign luxury apartments roof terrace Laurel",
+   "\"411 Park\" Champaign Illinois apartments LaurelProp"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict not_searched is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): 411 Park: own page prints no rent. | Own site 411park.net (copyright 2019, hosted by Sprugo): apartments page and contact only, no rent; contact LaurelProp@gmail.com, 217-369-7925. Listing sites show a $1,500 2bd/2ba (unit 202) from 411parknet links: not usable. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "411 East Park",
+  "url": "https://www.411park.net/",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Laurel Properties (contact on own site)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "502-e-john-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"502 E John\" Champaign IL apartments JSM Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://sightmap.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): JSM Living: jsmliving.com/search-available-units (rendered, 35 unit rows covering 12 buildings) has no row for this address; the dollar figures on its building page are parking rates. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) The search summary quoted a JSM row \"502 E. John $1,970 limited availability\" but the live JSM list (opened in Chrome, scrolled to the end, 2026-12-16) has a row for 502 E. White ($975-$1,100) and none for 502 E. John: stale/mixed, lead only, price_is_current false. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "502 E John St",
+  "url": "https://www.jsmliving.com/search-available-units",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null,
+  "price_is_current": false
+ },
+ {
+  "objectID": "404-s-prairie-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"404 S Prairie\" Champaign IL apartments Moisson Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict layouts_only is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Moisson Properties: building page and site print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) 4 units per Apartments.com; Moisson own page on file prints no rent and says internet included; no manager named by any result. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "404 S Prairie St",
+  "url": "https://www.moissonproperties.net/404-s-prairie",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Moisson Properties (own page)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "708-w-springfield-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"708 W Springfield Ave\" Champaign apartments University of Illinois",
+   "\"708 W Springfield\" Champaign IL Moisson Properties apartments",
+   "Moisson Properties Champaign IL apartments studios one bedroom rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Moisson Properties: building page and site print no rent. | Own Moisson page prints no rent. Apartments.com: 6 units, unit 4 $780 \"Check Back Soon\" (listing site, not usable). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "708 W Springfield Ave",
+  "url": "https://www.moissonproperties.net/708-w-springfield",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "1010-s-anderson-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"1010 S Anderson\" Urbana IL apartments CMT Apartments University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): CMT: page prints no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) No search ties CMT to 1010 S Anderson; cmtapartments.com/1010anderson prints no rent; HotPads unit #2 is a listing-site lead. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "1010 S Anderson Ave",
+  "url": "https://cmtapartments.com/1010anderson",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "CMT Apartments (own page)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "511-w-oregon-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"511 W Oregon\" Urbana IL apartments Neves Group University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 406, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Neves Group: site refuses plain HTTP (406), not read. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Manager Neves Group (nevesgroup.com is in off_limits_sites.json: nothing taken, page not opened). Listing-site rents ($600/$880/$825) dated 2025, building reported sold Dec 2025: leads only, price_is_current false. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "511 W Oregon Ave",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Neves Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "311-w-springfield-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"311 W Springfield\" Champaign IL apartments Moisson Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict layouts_only is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Moisson Properties: building page and site print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Moisson page read: four 1-bed units 376-750 sf, no rent on page. Apartments.com $700-725 dated 2022: lead only, price_is_current false. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "311 W Springfield Ave",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "408-w-hill-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"408 W Hill\" Champaign IL apartments TLT Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) TLT page read: two 2-bed, three 1-bed, studio; \"Nothing listed as available right now\", no rent. Zillow figure is a Zestimate (not rent). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "408 W Hill St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (Thorstenson Management)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "601-w-green-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"601 W Green\" Urbana IL apartments Smile Student Living University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://cdn.appfoliowebsites.com', 'https://www.appfolio.com'], dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Smile Student Living: the rendered /availability page (about 24 cards) has no card for this address; the building page says \"Showing 0 of 0 results\". | MANAGER FEED CHECK 2026-12-16: Smile Student Living AppFolio feed fairlawn.appfolio.com (350 rows) has no row at this address. Not searched (budget out). | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Smile property page read: 0 results, no rent; fairlawn.appfolio feed has no row. Third-party rents conflict and are old (2023/2024): leads only, price_is_current false. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "601 W Green St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Smile Student Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "511-w-nevada-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"511 W Nevada\" Urbana IL apartments CMT Apartments University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): CMT: page prints no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) CMT page read: no units open, no rent. Apartments.com $1,150 is a lead only (no current availability, price_is_current false). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "511 W Nevada Ave",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "CMT Apartments",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "1006-w-springfield-ave",
+  "verdict": "blocked",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"1006 W Springfield\" Urbana IL apartments Bailey Apartments University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings ['$540', '$50/mo', '$650', '$60/mo', '$250', '$85', '$130', '$165']. Not searched: WebSearch budget used up. Earlier verdict layouts_only is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Bailey Apartments: page prints parking only, no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) baileyapartments.com answered 403 to plain HTTP, not attempted further (added to off_limits_sites.json). Search snippets show $950/$1,095 undated: lead only, nothing taken. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "1006 W Springfield Ave",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Bailey Apartments",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "802-w-iowa-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"802 W Iowa\" Urbana IL apartments Ramshaw Real Estate University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://ram.appfolio.com'], dollar strings ['$50/mo']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Ramshaw Real Estate: ram.appfolio.com/listings (36 cards) has no row for this address. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Ramshaw property page read: utilities only, no rent. Apartments.com $2,450 and RentCollegePads $2,400 are leads only; sale listing says leased through Aug 2026. No unit row in ram.appfolio feed. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "802 W Iowa Ave",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "nevada-stakes",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"Nevada Stakes\" 808 W Nevada Urbana IL apartments Wampler Apartments University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals ['https://wamplerpm.appfolio.com'], dollar strings ['$95/mo', '$40/mo', '$20/mo', '$25/mo']. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): Wampler: wamplerpm.appfolio.com/listings empty today. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) Wampler 1-bed page read: \"Rent: LEASED\" (no rent); 3-bed also leased. Search snippet $1,000 is not on the live page. Apartments.com $775 dated 2020: lead only. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "Nevada Stakes",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "Wampler Apartments",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "205-w-columbia-ave",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"205 W Columbia\" Champaign IL apartments TLT Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) TLT page read: nothing available, no rent. Apartments.com $800 and a $1,495 student-site figure are leads only (no current availability). Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "205 W Columbia Ave",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (Thorstenson Management)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "402-w-washington-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"402 W Washington\" Champaign IL apartments TLT Properties University of Illinois"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | (One combined search naming building, address and manager/city; step 4 = manager page/feed read.) TLT page read: five units, nothing available, no rent. RentCollegePads rent is lead only. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "402 W Washington St",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (Thorstenson Management)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ },
+ {
+  "objectID": "412-w-hill-st",
+  "verdict": "manager_known_no_rent",
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "searches": [
+   "\"412 W Hill St\" Champaign apartments University of Illinois",
+   "\"412 W Hill\" Champaign IL TLT Properties apartments rent",
+   "TLT Properties Thorstenson Management Champaign IL apartments available rent"
+  ],
+  "notes": "Site read by plain HTTP 2026-12-16 (no web search): HTTP 200, portals none, dollar strings none. Not searched: WebSearch budget used up. Earlier verdict manager_known_no_rent is only a hint. | MANAGER FEED CHECK 2026-12-16 (no web search): TLT Properties: tltproperties.com/properties and the building page print no rent. | Zumper page names Thorstenson Management for 412 W Hill #7 (listing site, lead; rents $705-$805 historic, not usable). Own TLT page prints no rent. Step 4: no public county owner lookup (Champaign County assessor 403, champaignil.gov 403 to scripts), so no public owner record found; manager taken from listing sites as a lead.",
+  "name": "412 W Hill St",
+  "url": "https://www.tltproperties.com/properties/412-w-hill",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": null,
+  "per": null,
+  "unit_count": null,
+  "manager": "TLT Properties (Thorstenson Management)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": null
+ }
+]

@@ -2,7 +2,7 @@
 
 Why: a web search for "<name> <city>" often returns only listing sites, and a search summary that says
 "no official site found" is not evidence. Many properties sit on an obvious domain that a plain request
-loads (see docs/PLAYBOOK_2_ENRICHMENT.md section 2).
+loads (see docs/PLAYBOOK.md (Part 2) section 2).
 
   python3 resolve_website.py "<name>" "<city>" "<state>" ["<street address>"] ["<other city>" ...]
   python3 resolve_website.py --roster <roster.json>     # rows: name, city, state, address (optional)

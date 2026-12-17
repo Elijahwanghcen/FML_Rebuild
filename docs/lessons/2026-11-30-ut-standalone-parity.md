@@ -21,7 +21,7 @@ New in Rebuild:
 | `refresh_listings.py` → `out/run_log_<date>.txt` | FML_Data's `run_log.txt` format, for the updater's `--run-log` |
 | `refresh_listings.py --retry-failed`, safe `--patch` | re-run failed buildings and merge into the day's files (the old `--patch` overwrote the 20-column file with the subset) |
 | `aggregator/compare_runs.py` | building-by-building comparison of two runs (rows, priced, imaged, distinct images) |
-| `aggregator/building_photos.py` | automatic photo candidates (PLAYBOOK_2 §5) |
+| `aggregator/building_photos.py` | automatic photo candidates (PLAYBOOK Part 2 §5) |
 | `tools/rmr-building-publisher/` | the updater for every campus whose plans live on building profiles |
 
 ## Results (same day, this Mac)
@@ -57,7 +57,7 @@ Rebuild takes photos from the property's own site only: see the photo section be
 
 ## Building photos
 
-`building_photos.py` (property's own pages only, filters from PLAYBOOK_2 §5c, up to 5, exterior cover):
+`building_photos.py` (property's own pages only, filters from PLAYBOOK Part 2 §5c, up to 5, exterior cover):
 
 | | Buildings with 3+ | 1–2 | none | Photos |
 |---|---|---|---|---|

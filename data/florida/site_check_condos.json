@@ -1,0 +1,1469 @@
+{
+ "managers": [
+  {
+   "manager": "AMJ Inc",
+   "site": "https://www.amjinc.com",
+   "listings_url": "https://amj.appfolio.com/listings",
+   "feed_type": "appfolio",
+   "live_listings_seen": 49,
+   "how_to_read": "Public AppFolio page; each card has address, rent, bed/bath, availability; title often names the complex (e.g. \"@ Casablanca West\", \"@ Mill Run\").",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "KNR Property Management",
+   "site": "https://www.knrpm.com",
+   "listings_url": "https://knrpropertymanagement.appfolio.com/listings",
+   "feed_type": "appfolio",
+   "live_listings_seen": 58,
+   "how_to_read": "Public AppFolio page (site widget at knrpm.com/availability pulls it); several rows are single bedrooms in shared condos with per-room rent.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Pepine Realty",
+   "site": "https://www.pepinerealty.com",
+   "listings_url": "https://pepinerealty.appfolio.com/listings",
+   "feed_type": "appfolio",
+   "live_listings_seen": 14,
+   "how_to_read": "Public AppFolio page; \"Room 1/Room 2\" rows are per-bedroom rents.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Gideon Property Services",
+   "site": "https://gideonpropertyservices.com",
+   "listings_url": "https://gideonpropertyservices.appfolio.com/listings",
+   "feed_type": "appfolio",
+   "live_listings_seen": 11,
+   "how_to_read": "Public AppFolio page (main site returns 403 to scripted GET); room-level rows are per-bedroom rents.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Bosshardt Property Management",
+   "site": "https://www.bosshardtpm.com",
+   "listings_url": "https://bosshardt.appfolio.com/listings",
+   "feed_type": "appfolio",
+   "live_listings_seen": 19,
+   "how_to_read": "Public AppFolio page; covers Gainesville, Ocala and surrounding towns; filter by Gainesville addresses.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Cornerstone Management Services (CMS Florida)",
+   "site": "https://www.cmsflorida.com",
+   "listings_url": "https://cornerstonemanagementservices.managebuilding.com/Resident/public/rentals",
+   "feed_type": "buildium",
+   "live_listings_seen": 37,
+   "how_to_read": "Public Buildium rentals page lists cards with address, rent, bed/bath/sqft and availability; detail at /Resident/public/rentals/<id>.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Golden Rule Property Management",
+   "site": "https://goldenrulerealestate.com",
+   "listings_url": "https://goldenrulepropertymanagementllc.managebuilding.com/Resident/public/rentals",
+   "feed_type": "buildium",
+   "live_listings_seen": 7,
+   "how_to_read": "Public Buildium rentals page; cards give address, rent, bed/bath/sqft, availability.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Alligator Realty",
+   "site": "https://alligatorrealty.com",
+   "listings_url": "https://alligator.appfolio.com/listings",
+   "feed_type": "appfolio",
+   "live_listings_seen": 50,
+   "how_to_read": "Public AppFolio page \"Showing all available listings\"; mostly near-campus houses and small buildings, no condo-complex matches found.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "JD Realty",
+   "site": "https://jdrealtyinc.managebuilding.com",
+   "listings_url": "https://jdrealtyinc.managebuilding.com/Resident/public/rentals",
+   "feed_type": "buildium",
+   "live_listings_seen": 7,
+   "how_to_read": "Public Buildium rentals page; 7 listings, none in the condo list.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Chris Martin Properties",
+   "site": "https://cmprealestate.com",
+   "listings_url": "https://cmprealestate.com/status/for-rent/",
+   "feed_type": "wordpress (Blooming Websites) with Leased! badges",
+   "live_listings_seen": 2,
+   "how_to_read": "Cards flagged \"Leased!\" are not live; only the non-flagged cards count (none are condo-list addresses; Grantwood unit M75 and Pickwick Park unit 803 show Leased!).",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Union Properties of Gainesville",
+   "site": "https://www.rentnorthfl.com",
+   "listings_url": "https://union.appfolio.com/listings",
+   "feed_type": "appfolio",
+   "live_listings_seen": 13,
+   "how_to_read": "Public AppFolio page (rentnorthfl.com/listings widget pulls it); address and title show complex.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Dawn Realty Gainesville (MLS IDX rentals)",
+   "site": "https://www.dawnrealtygainesville.com",
+   "listings_url": "https://www.dawnrealtygainesville.com/rental/",
+   "feed_type": "wordpress idx (iHomefinder / Stellar MLS)",
+   "live_listings_seen": 300,
+   "how_to_read": "/rental/ shows 12 per page JS-paginated; the same data is readable by GET at /listing-report/Rental/871682?pg=N for N=1..25. It is an MLS-wide rental feed (many brokerages), brokerage per row not shown.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Desimone Rentals",
+   "site": "https://www.desimonerentals.com",
+   "listings_url": "https://desimonerentals.appfolio.com/listings",
+   "feed_type": "appfolio",
+   "live_listings_seen": 8,
+   "how_to_read": "Public AppFolio page; Ocala-area only, no Gainesville condo matches.",
+   "gainesville_wide": false
+  },
+  {
+   "manager": "Cross Keys Realty",
+   "site": "https://crosskeysrealty.net",
+   "listings_url": "https://morganp27bh.managebuilding.com/Resident/public/rentals",
+   "feed_type": "buildium",
+   "live_listings_seen": 0,
+   "how_to_read": "Site links to a Buildium portal whose public rentals page showed no listings on read; site \"Rentals\" button goes to Zillow (not used).",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Arista Realty",
+   "site": "https://aristarealty.com",
+   "listings_url": "https://aristarealty.com/properties",
+   "feed_type": "html (MLS IDX, mostly for sale)",
+   "live_listings_seen": 0,
+   "how_to_read": "No rental feed found on the site; /properties is a for-sale IDX search.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Bosshardt Realty (brokerage side)",
+   "site": "https://www.bosshardtrealty.com",
+   "listings_url": "https://www.bosshardtrealty.com/property-type/condo/",
+   "feed_type": "html (for-sale IDX); rentals are on the Bosshardt AppFolio feed listed above",
+   "live_listings_seen": 0,
+   "how_to_read": "Brokerage pages are for-sale; read the AppFolio feed for rentals.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Savvy Gainesville (Better Homes and Gardens Thomas Group)",
+   "site": "https://savvygainesville.com",
+   "listings_url": "https://savvygainesville.com/condos/",
+   "feed_type": "html (for-sale MLS IDX only)",
+   "live_listings_seen": 0,
+   "how_to_read": "Complex pages list condos for sale only (e.g. Summit House 6 for sale); no rentals.",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "University Realty / condosingainesville.com",
+   "site": "https://www.condosingainesville.com",
+   "listings_url": "https://www.condosingainesville.com/",
+   "feed_type": "html (for-sale only)",
+   "live_listings_seen": 0,
+   "how_to_read": "Complex pages show only condos for sale (Taylor Square: none currently); no rental feed (universityrealty.appfolio.com is a different company in Pennsylvania).",
+   "gainesville_wide": true
+  },
+  {
+   "manager": "Contemporary Management Concepts (CMC)",
+   "site": "https://www.cmcapt.com",
+   "listings_url": "https://www.cmcapt.com/apartments-in-gainesville-area/",
+   "feed_type": "html (apartment communities)",
+   "live_listings_seen": 0,
+   "how_to_read": "Runs apartment communities, not owner-by-owner condo units; no condo-list match.",
+   "gainesville_wide": false
+  },
+  {
+   "manager": "Saul Silber",
+   "site": "https://saulsilber.com",
+   "listings_url": "https://saulsilber.com/apartments/",
+   "feed_type": "html (apartment communities)",
+   "live_listings_seen": 0,
+   "how_to_read": "Apartment communities only; no condo-list match.",
+   "gainesville_wide": false
+  },
+  {
+   "manager": "Banta Properties",
+   "site": "https://bantaproperties.com",
+   "listings_url": null,
+   "feed_type": "unknown",
+   "live_listings_seen": 0,
+   "how_to_read": "Site did not respond to a GET (connection failed); not read.",
+   "gainesville_wide": null
+  },
+  {
+   "manager": "Not Gainesville / not found",
+   "site": "bellaproperties.net, rentfloridarealty.com, reebin, vibrant, azalea",
+   "listings_url": null,
+   "feed_type": "n/a",
+   "live_listings_seen": 0,
+   "how_to_read": "bellaproperties.net feed is New Mexico; rentfloridarealty.com is Palm Beach; reebin/vibrant sites did not respond; azaleaproperties.com is a for-sale domain page.",
+   "gainesville_wide": false
+  }
+ ],
+ "condos": [
+  {
+   "name": "Campus View Condominiums",
+   "address": "1257 SW 9th Rd, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "1257 SW 9TH ROAD #206, GAINESVILLE, FL 32601",
+     "beds": "3",
+     "baths": "3",
+     "sqft": "1330",
+     "rent": "$2,500",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1257-SW-9TH-ROAD-206-GAINESVILLE-FL-32601/GC545270/32/"
+    }
+   ],
+   "best_source_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1257-SW-9TH-ROAD-206-GAINESVILLE-FL-32601/GC545270/32/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Nantucket Walk Condominiums",
+   "address": "1440 NW 3RD PL, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "St. Charles Condominiums",
+   "address": "1418 NW 3RD AVE, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "Cornerstone and MLS rows exist for 1412 NW 3rd Ave (1 bed, $1,375) but the complex address is 1418; not matched. Web search not done: quota."
+  },
+  {
+   "name": "Countryside at the University Condominiums",
+   "address": "4000 SW 23RD ST, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "KNR Property Management (knrpropertymanagement.appfolio.com)",
+     "unit_address": "4000 SW 23rd St, 6-308 - 1, Gainesville, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$550",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://knrpropertymanagement.appfolio.com/listings/detail/e873322d-be53-40db-83df-8e4c55d60dbe"
+    },
+    {
+     "manager": "Pepine Realty (pepinerealty.appfolio.com)",
+     "unit_address": "4000 SW 23rd St APT 4-308, Room 2, Gainesville, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$600",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://pepinerealty.appfolio.com/listings/detail/f7771084-9ebd-4ebd-aeeb-9a8444282b0e"
+    },
+    {
+     "manager": "Pepine Realty (pepinerealty.appfolio.com)",
+     "unit_address": "4000 SW 23rd St APT 4-308, Room 1, Gainesville, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$600",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://pepinerealty.appfolio.com/listings/detail/a7559546-879e-40e2-abc8-8e9c9ab1bca3"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "4000 SW 23RD STREET #1-106, GAINESVILLE, FL 32608",
+     "beds": "4",
+     "baths": "4",
+     "sqft": "1177",
+     "rent": "$2,000",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/4000-SW-23RD-STREET-1-106-GAINESVILLE-FL-32608/GC538498/32/"
+    }
+   ],
+   "best_source_url": "https://knrpropertymanagement.appfolio.com/listings/detail/e873322d-be53-40db-83df-8e4c55d60dbe",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Windsor Park Condominiums",
+   "address": "3705 SW 27TH ST, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "3705 SW 27TH STREET #1026, GAINESVILLE, FL 32608",
+     "beds": "2",
+     "baths": "2",
+     "sqft": "950",
+     "rent": "$1,600",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/3705-SW-27TH-STREET-1026-GAINESVILLE-FL-32608/GC542342/32/"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "3705 SW 27TH STREET #1012, GAINESVILLE, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": "600",
+     "rent": "$1,150",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/3705-SW-27TH-STREET-1012-GAINESVILLE-FL-32608/GC545308/32/"
+    }
+   ],
+   "best_source_url": "https://dawnrealtygainesville.com/homes-for-sale-details/3705-SW-27TH-STREET-1026-GAINESVILLE-FL-32608/GC542342/32/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "University Terrace West Condominiums",
+   "address": "3800 SW 20th Ave, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "Pepine Realty (pepinerealty.appfolio.com)",
+     "unit_address": "3800 SW 20th Ave #311 - Rm 1, Room 1, Gainesville, FL 32607",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$550",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://pepinerealty.appfolio.com/listings/detail/a4950cbf-a812-4ab4-8757-e56ba0a64691"
+    },
+    {
+     "manager": "Pepine Realty (pepinerealty.appfolio.com)",
+     "unit_address": "3800 SW 20th Ave #311 - Rm 2, Room 2, Gainesville, FL 32607",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$550",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://pepinerealty.appfolio.com/listings/detail/de4a0a41-494f-4703-a3c3-b225e69705f5"
+    },
+    {
+     "manager": "Gideon Property Services (gideonpropertyservices.appfolio.com)",
+     "unit_address": "3800 SW 20th Avenue, Room 511C, Gainesville, FL 32607",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$850",
+     "per_room": true,
+     "available": null,
+     "listing_url": "https://gideonpropertyservices.appfolio.com/listings/detail/522c1e64-9594-4f26-8108-bca2692174d3"
+    },
+    {
+     "manager": "Gideon Property Services (gideonpropertyservices.appfolio.com)",
+     "unit_address": "3800 SW 20th Avenue, Room 511D, Gainesville, FL 32607",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$850",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://gideonpropertyservices.appfolio.com/listings/detail/03a1a295-513b-4e46-b206-2b1d28240ba6"
+    }
+   ],
+   "best_source_url": "https://pepinerealty.appfolio.com/listings/detail/a4950cbf-a812-4ab4-8757-e56ba0a64691",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Campus View South Condominiums",
+   "address": "1185 Southwest 9th Road, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Oxford Terrace Condominiums",
+   "address": "835 SW 9th St, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Summit House Condominiums",
+   "address": "1700 SW 16TH CT, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "Union Properties of Gainesville (union.appfolio.com)",
+     "unit_address": "1700 SW 16th Court, Unit E04 , Gainesville, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$950",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://union.appfolio.com/listings/detail/992028bf-1251-4a10-8f18-dc9bc4326f81"
+    },
+    {
+     "manager": "Union Properties of Gainesville (union.appfolio.com)",
+     "unit_address": "1700 SW 16th Court, Unit M04, Gainesville, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$999",
+     "per_room": false,
+     "available": "1/8/27",
+     "listing_url": "https://union.appfolio.com/listings/detail/8ca302d2-eb36-4884-b0cc-96fdf38c486b"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "1700 SW 16TH COURT #G-1, GAINESVILLE, FL 32608",
+     "beds": "2",
+     "baths": "1",
+     "sqft": "787",
+     "rent": "$1,150",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1700-SW-16TH-COURT-G-1-GAINESVILLE-FL-32608/O6459709/32/"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "1700 SW 16TH COURT #D-27, GAINESVILLE, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": "574",
+     "rent": "$1,025",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1700-SW-16TH-COURT-D-27-GAINESVILLE-FL-32608/GC540793/32/"
+    }
+   ],
+   "best_source_url": "https://union.appfolio.com/listings/detail/992028bf-1251-4a10-8f18-dc9bc4326f81",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "University Terrace Condominiums",
+   "address": "3921 SW 34th St, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "KNR Property Management (knrpropertymanagement.appfolio.com)",
+     "unit_address": "3921 SW 34th St - University Terrace Bedroom 4, Apt 210 , Gainesville, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$600",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://knrpropertymanagement.appfolio.com/listings/detail/28886511-3e8b-4fc4-a9d7-2f86d4566410"
+    },
+    {
+     "manager": "KNR Property Management (knrpropertymanagement.appfolio.com)",
+     "unit_address": "3921 SW 34th St - University Terrace Bedroom 3 , Apt 210 , Gainesville, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$600",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://knrpropertymanagement.appfolio.com/listings/detail/ceba9145-850a-41d3-b5b7-9c1a7acbb58f"
+    },
+    {
+     "manager": "KNR Property Management (knrpropertymanagement.appfolio.com)",
+     "unit_address": "3921 SW 34th St - University Terrace Bedroom 2, Apt 210 , Gainesville, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$600",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://knrpropertymanagement.appfolio.com/listings/detail/9603a2e1-2993-457d-aca3-e6e730f3943b"
+    },
+    {
+     "manager": "Gideon Property Services (gideonpropertyservices.appfolio.com)",
+     "unit_address": "3921 SW 34th Street, 105, Gainesville, FL 32608",
+     "beds": "4",
+     "baths": "4",
+     "sqft": null,
+     "rent": "$2,300",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://gideonpropertyservices.appfolio.com/listings/detail/b0e2856a-539e-4c9d-b95c-f9351ab77f2d"
+    },
+    {
+     "manager": "Gideon Property Services (gideonpropertyservices.appfolio.com)",
+     "unit_address": "3921 SW 34th St, Unit 105D, Gainesville, FL 32608-6583",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$925",
+     "per_room": true,
+     "available": "NOW",
+     "listing_url": "https://gideonpropertyservices.appfolio.com/listings/detail/e35ae75b-4498-4633-b243-258eaa397aa8"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "3921 SW 34TH STREET #301, GAINESVILLE, FL 32608",
+     "beds": "4",
+     "baths": "4",
+     "sqft": "1312",
+     "rent": "$1,600",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/3921-SW-34TH-STREET-301-GAINESVILLE-FL-32608/GC544005/32/"
+    }
+   ],
+   "best_source_url": "https://knrpropertymanagement.appfolio.com/listings/detail/28886511-3e8b-4fc4-a9d7-2f86d4566410",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Destiny at UF Condominiums",
+   "address": "1220 SW 1st Ave, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Taylor Square Condominiums",
+   "address": "621 SW 10th St, Gainesville, FL 32601, USA",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Campus Walk Apartments",
+   "address": "914 SW 8th Ave, Gainesville, FL 32601, USA",
+   "listings": [
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "914 SW 8TH AVENUE #53, GAINESVILLE, FL 32601",
+     "beds": "2",
+     "baths": "2",
+     "sqft": "972",
+     "rent": "$1,200",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/914-SW-8TH-AVENUE-53-GAINESVILLE-FL-32601/GC543914/32/"
+    }
+   ],
+   "best_source_url": "https://dawnrealtygainesville.com/homes-for-sale-details/914-SW-8TH-AVENUE-53-GAINESVILLE-FL-32601/GC543914/32/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": "",
+   "locator_url": "https://gatorrentals.com/campus-walk-apartments/"
+  },
+  {
+   "name": "Campus Point Condominiums",
+   "address": "1035 SW 9th St, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Somerset Village Condominiums",
+   "address": "1680 SW 16th St, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Union Street Station Condominiums",
+   "address": "201 SE 2nd Ave, Gainesville, FL 32601, USA",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Rockwood Villas Condominiums",
+   "address": "5727 SW 10TH PL, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Jackson Square Condominiums",
+   "address": "325 NW 14TH ST, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Lionsgate Condominiums",
+   "address": "1500 NW 4TH AVE, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Bivens Lake Estates South Condominiums",
+   "address": "2720 SW 14th Dr, Gainesville, FL 32608",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Lofts Oasis Condominiums",
+   "address": "2515 SW 35TH PL, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Casablanca East Condominiums",
+   "address": "2635 SW 35TH PL, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "Cornerstone Management Services (cornerstonemanagementservices.managebuilding.com)",
+     "unit_address": "2635 Southwest 35th Place - 201, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "1.5",
+     "sqft": "900",
+     "rent": "$1,500",
+     "per_room": false,
+     "available": "available November 18",
+     "listing_url": "https://cornerstonemanagementservices.managebuilding.com/Resident/public/rentals/72383"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "2635 SW 35TH PLACE #1302, GAINESVILLE, FL 32608",
+     "beds": "2",
+     "baths": "1.5",
+     "sqft": "1001",
+     "rent": "$1,495",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/2635-SW-35TH-PLACE-1302-GAINESVILLE-FL-32608/GC545268/32/"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "2635 SW 35TH PLACE #1407, GAINESVILLE, FL 32608",
+     "beds": "2",
+     "baths": "1.5",
+     "sqft": "900",
+     "rent": "$1,350",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/2635-SW-35TH-PLACE-1407-GAINESVILLE-FL-32608/GC543513/32/"
+    }
+   ],
+   "best_source_url": "https://cornerstonemanagementservices.managebuilding.com/Resident/public/rentals/72383",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Eagle Trace Townhomes",
+   "address": "1581 NW 29TH RD, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page) [house number differs from complex address; same street, probable same community, unverified]",
+     "unit_address": "1589 NW 29TH ROAD #7, GAINESVILLE, FL 32605",
+     "beds": "3",
+     "baths": "2.5",
+     "sqft": "1349",
+     "rent": "$2,300",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1589-NW-29TH-ROAD-7-GAINESVILLE-FL-32605/GC544095/32/"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page) [house number differs from complex address; same street, probable same community, unverified]",
+     "unit_address": "1565 NW 29TH ROAD #4, GAINESVILLE, FL 32605",
+     "beds": "3",
+     "baths": "2.5",
+     "sqft": "1747",
+     "rent": "$1,895",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1565-NW-29TH-ROAD-4-GAINESVILLE-FL-32605/GC543329/32/"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page) [house number differs from complex address; same street, probable same community, unverified]",
+     "unit_address": "1593 NW 29TH ROAD #5, GAINESVILLE, FL 32605",
+     "beds": "3",
+     "baths": "3.5",
+     "sqft": "1125",
+     "rent": "$1,875",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1593-NW-29TH-ROAD-5-GAINESVILLE-FL-32605/OM736882/32/"
+    }
+   ],
+   "best_source_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1589-NW-29TH-ROAD-7-GAINESVILLE-FL-32605/GC544095/32/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": "Matches are same-road units (1565, 1589, 1593 NW 29th Rd) with house numbers differing from 1581; probable same community, unverified. 1589 #7 also appears on Cornerstone feed."
+  },
+  {
+   "name": "Chase Hollow Condominiums",
+   "address": "2942 SW 35TH PL, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Casablanca West",
+   "address": "2735 SW 35th Place, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1201, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "1.5",
+     "sqft": null,
+     "rent": "$1,375",
+     "per_room": false,
+     "available": "12/18/26",
+     "listing_url": "https://amj.appfolio.com/listings/detail/7b641520-fbcc-4c68-8006-f66c3bc4cfc5"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1104, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,467",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/9cf379ca-e400-483c-af9b-2f678a235eed"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #902, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "1.5",
+     "sqft": null,
+     "rent": "$1,420",
+     "per_room": false,
+     "available": "1/12/27",
+     "listing_url": "https://amj.appfolio.com/listings/detail/77a0ea82-04f7-47e2-b8f3-a699379a9c15"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1907, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "1.5",
+     "sqft": null,
+     "rent": "$1,350",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/fba97555-622d-4cf4-9cb3-de40c95023e1"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1404, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,375",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/3fa97632-82d0-4f0e-b7eb-2f380a0a65e4"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #407, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "1.5",
+     "sqft": null,
+     "rent": "$1,350",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/562f47b9-59ff-495f-bd88-90026460b7ec"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #107, Gainesville, FL 32608",
+     "beds": "3",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,650",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/abd723b2-a625-44c2-9657-ab5fac032e31"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1103, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,467",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/dd57f186-140c-46a9-b4a8-2e90a4be761b"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1302, Gainesville, FL 32608",
+     "beds": "3",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,650",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/6e9d1c44-9ccf-48c6-8038-9e6b7f5330cd"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1206, Gainesville, FL 32608",
+     "beds": "3",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,650",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/35cc9fa6-24da-4476-a929-5fa49f54c6eb"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1007, Gainesville, FL 32608",
+     "beds": "3",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,650",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/1af7ef18-6b42-4709-8d94-6da849957dee"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1105, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,467",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/50b7b5e6-df51-447b-80ef-164c02c4691e"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1203, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,467",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/b642dfb0-18dc-450a-b2be-4dd0b4e0d48e"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1005, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,467",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/044c2b3f-264e-47f9-b5d2-9d9eef16c112"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1305, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,467",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/00c1f06f-fb1c-469b-9764-29423a51d1c2"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2735 SW 35th Place #1505, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": null,
+     "rent": "$1,467",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/5eda144b-0ff0-4da4-ad59-d819b6e6717f"
+    }
+   ],
+   "best_source_url": "https://amj.appfolio.com/listings/detail/7b641520-fbcc-4c68-8006-f66c3bc4cfc5",
+   "hoa_or_community_url": "https://www.amjinc.com/casablanca-west",
+   "rental_evidence": "live_listings",
+   "note": "AMJ Group manages the Casablanca West association (140 townhomes) and lists 17 units live on its AppFolio feed (whole-unit rents); MLS also shows #1801.",
+   "locator_url": "https://www.swamprentals.com/casablanca-west-apartments-gainesville"
+  },
+  {
+   "name": "Victoria Station Condominiums",
+   "address": "3549 SW 30th Way, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page) [house number differs from complex address; same street, probable same community, unverified]",
+     "unit_address": "3521 SW 30TH WAY #104, GAINESVILLE, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": "1114",
+     "rent": "$1,350",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/3521-SW-30TH-WAY-104-GAINESVILLE-FL-32608/GC544871/32/"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page) [house number differs from complex address; same street, probable same community, unverified]",
+     "unit_address": "3584 SW 30TH WAY #129, GAINESVILLE, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": "1114",
+     "rent": "$1,295",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/3584-SW-30TH-WAY-129-GAINESVILLE-FL-32608/GC541290/32/"
+    }
+   ],
+   "best_source_url": "https://dawnrealtygainesville.com/homes-for-sale-details/3521-SW-30TH-WAY-104-GAINESVILLE-FL-32608/GC544871/32/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": "Matches are same-street units (3521, 3584 SW 30th Way) with house numbers differing from 3549; probable same community, unverified."
+  },
+  {
+   "name": "Kensington North Condominiums",
+   "address": "3930 SW 20th Ave, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "AMJ lists 3640 SW 20th Ave units (Pinnacle Point) and MLS shows 3970 SW 20th Ave; neither matches 3930 SW 20th Ave. Web search not done: quota."
+  },
+  {
+   "name": "Charleston Place Condominiums",
+   "address": "2225 NW 16TH TER, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Capstone Quarters Condominiums",
+   "address": "2905 SW ARCHER RD, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Grantwood Condominiums",
+   "address": "2508 SW 35TH PL, Gainesville, FL",
+   "listings": [],
+   "best_source_url": "https://cmprealestate.com/listings/condo-living-near-uf-shands-spacious-2br-2ba/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "manager_page_no_listing",
+   "note": "Chris Martin Properties had 2508 SW 35th Pl Unit M75 at $1,600 marked Leased! (not live). No live listing elsewhere. Web search not done: quota."
+  },
+  {
+   "name": "Foxmoor Condominiums",
+   "address": "3600 SW 19TH AVE, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "3600 SW 19TH AVENUE #5D, GAINESVILLE, FL 32607",
+     "beds": "3",
+     "baths": "2",
+     "sqft": "1106",
+     "rent": "$1,980",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/3600-SW-19TH-AVENUE-5D-GAINESVILLE-FL-32607/GC543853/32/"
+    }
+   ],
+   "best_source_url": "https://dawnrealtygainesville.com/homes-for-sale-details/3600-SW-19TH-AVENUE-5D-GAINESVILLE-FL-32607/GC543853/32/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Isabella Park Condominiums",
+   "address": "2636 SW 35TH PL, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "2636 SW 35TH PLACE #8, GAINESVILLE, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": "1141",
+     "rent": "$1,425",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/2636-SW-35TH-PLACE-8-GAINESVILLE-FL-32608/GC540957/32/"
+    }
+   ],
+   "best_source_url": "https://dawnrealtygainesville.com/homes-for-sale-details/2636-SW-35TH-PLACE-8-GAINESVILLE-FL-32608/GC540957/32/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Mallorca Square Condominiums",
+   "address": "538 NW 39TH RD, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Mill Run Condominiums",
+   "address": "2127 SW 39TH DR, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2303 SW 39th Way Apt. C, Gainesville, FL 32607",
+     "beds": "2",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$1,300",
+     "per_room": false,
+     "available": "2/12/27",
+     "listing_url": "https://amj.appfolio.com/listings/detail/41b54da3-932c-4236-b8bc-199479e74ebb"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "2318 SW 39th Drive Apt. B, Gainesville, FL 32607",
+     "beds": "2",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$1,200",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/2c05593e-980f-4198-ab43-12e281032b50"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "4025 SW 21st Lane Apt. D, Gainesville, FL 32607",
+     "beds": "2",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$1,200",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/5604d3ca-1f88-4720-9999-ea3b93773cae"
+    },
+    {
+     "manager": "AMJ Inc (amj.appfolio.com)",
+     "unit_address": "4025 SW 21st Lane Apt. A, Gainesville, FL 32607",
+     "beds": "2",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$1,200",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://amj.appfolio.com/listings/detail/b08256a0-1d4b-4ebb-9346-b883991401a6"
+    }
+   ],
+   "best_source_url": "https://amj.appfolio.com/listings/detail/41b54da3-932c-4236-b8bc-199479e74ebb",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": "AMJ AppFolio titles name Mill Run for units at 2303 SW 39th Way, 2318 SW 39th Dr and 4025 SW 21st Ln, whose house numbers differ from the complex address 2127 SW 39th Dr; matched by AMJ title.",
+   "locator_url": "https://gatorrentals.com/mill-run-apartments/"
+  },
+  {
+   "name": "Brighton Park Condominiums",
+   "address": "4415 SW 34TH ST, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Marchwood Condominiums",
+   "address": "4431 SW 21ST LN, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Southfork Oaks Condominiums",
+   "address": "2300 SW 43RD ST, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "Golden Rule Property Management (goldenrulepropertymanagementllc.managebuilding.com)",
+     "unit_address": "2300 Southwest 43rd Street, Gainesville, FL 32607",
+     "beds": "2",
+     "baths": "1.5",
+     "sqft": "1062",
+     "rent": "$1,175",
+     "per_room": false,
+     "available": "available February 19",
+     "listing_url": "https://goldenrulepropertymanagementllc.managebuilding.com/Resident/public/rentals/311159"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "2300 SW 43RD STREET #M4, GAINESVILLE, FL 32607",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": "1133",
+     "rent": "$1,495",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/2300-SW-43RD-STREET-M4-GAINESVILLE-FL-32607/GC542552/32/"
+    }
+   ],
+   "best_source_url": "https://goldenrulepropertymanagementllc.managebuilding.com/Resident/public/rentals/311159",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Oaks Condominiums",
+   "address": "6519 W Newberry Rd, Gainesville, FL 32605, USA",
+   "listings": [
+    {
+     "manager": "Cornerstone Management Services (cornerstonemanagementservices.managebuilding.com)",
+     "unit_address": "6519 West Newberry Road, Gainesville, FL 32607",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": "1176",
+     "rent": "$1,450",
+     "per_room": false,
+     "available": "available September 4",
+     "listing_url": "https://cornerstonemanagementservices.managebuilding.com/Resident/public/rentals/69650"
+    }
+   ],
+   "best_source_url": "https://cornerstonemanagementservices.managebuilding.com/Resident/public/rentals/69650",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Brick House Villas",
+   "address": "1026 SW 1st Ave, Gainesville, FL 32601",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Brandywine Condominiums",
+   "address": "2811 SW Archer Rd, Gainesville, FL 32608",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Garland Condominiums",
+   "address": "941 NW 21ST AVE, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Greenbriar Terrace Condominiums",
+   "address": "1762 NW 34TH ST, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Woodsedge South Condominiums",
+   "address": "2945 SW 35TH PL, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "Cornerstone Management Services (cornerstonemanagementservices.managebuilding.com)",
+     "unit_address": "2945 Southwest 35th Place, Gainesville, FL 32608",
+     "beds": "2",
+     "baths": "2.5",
+     "sqft": "1250",
+     "rent": "$1,750",
+     "per_room": false,
+     "available": "available December 7",
+     "listing_url": "https://cornerstonemanagementservices.managebuilding.com/Resident/public/rentals/72924"
+    }
+   ],
+   "best_source_url": "https://cornerstonemanagementservices.managebuilding.com/Resident/public/rentals/72924",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Hawthorne Reserve Condominiums",
+   "address": "507 NW 39th Rd, Gainesville, FL 32607, USA",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Prairiewood Condominiums",
+   "address": "2490 SW 14th Dr, Gainesville, FL 32608, USA",
+   "listings": [
+    {
+     "manager": "KNR Property Management (knrpropertymanagement.appfolio.com)",
+     "unit_address": "2490 SW 14th Drive Unit 32, Gainesville, FL 32608",
+     "beds": "1",
+     "baths": "1",
+     "sqft": null,
+     "rent": "$1,300",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://knrpropertymanagement.appfolio.com/listings/detail/7c20ba7a-b86c-48d8-bfd3-84488187f6c4"
+    }
+   ],
+   "best_source_url": "https://knrpropertymanagement.appfolio.com/listings/detail/7c20ba7a-b86c-48d8-bfd3-84488187f6c4",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Seventh Street Station Condominiums",
+   "address": "1710 NW 7TH ST, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Creeks Edge Condominiums",
+   "address": "1810 NW 23RD BLVD, Gainesville, FL",
+   "listings": [
+    {
+     "manager": "Bosshardt Property Management (bosshardt.appfolio.com)",
+     "unit_address": "1810 NW 23rd Blvd #241, Gainesville, FL 32605",
+     "beds": "2",
+     "baths": "2",
+     "sqft": null,
+     "rent": "$1,395",
+     "per_room": false,
+     "available": "NOW",
+     "listing_url": "https://bosshardt.appfolio.com/listings/detail/83587a9c-3599-4ecf-98fd-ec777e4d3885"
+    }
+   ],
+   "best_source_url": "https://bosshardt.appfolio.com/listings/detail/83587a9c-3599-4ecf-98fd-ec777e4d3885",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Concordia Condominiums",
+   "address": "403 NW 39th Rd Gainesville, FL 32607",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "Only locator page seen (no rent used). AMJ lists Plaza Royale units at 363/377 NW 39th Rd (not this address). Web search not done: quota.",
+   "locator_url": "https://gatorrentals.com/concordia-condos/"
+  },
+  {
+   "name": "Rustic Springs Condominiums",
+   "address": "1923 NW 23rd Blvd, Gainesville, FL 32605, USA",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Gator Place Condominiums",
+   "address": "3600 SW 23rd St, Gainesville, FL 32608, USA",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Creekside Villas Condo",
+   "address": "1515 NW 29 Rd, Gainesville, FL 32605, USA",
+   "listings": [
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "1515 NW 29TH ROAD #E1, GAINESVILLE, FL 32605",
+     "beds": "1",
+     "baths": "1",
+     "sqft": "493",
+     "rent": "$1,100",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1515-NW-29TH-ROAD-E1-GAINESVILLE-FL-32605/GC543623/32/"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "1515 NW 29TH ROAD #A-8-U, GAINESVILLE, FL 32605",
+     "beds": "1",
+     "baths": "1",
+     "sqft": "493",
+     "rent": "$1,000",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1515-NW-29TH-ROAD-A-8-U-GAINESVILLE-FL-32605/GC544573/32/"
+    }
+   ],
+   "best_source_url": "https://dawnrealtygainesville.com/homes-for-sale-details/1515-NW-29TH-ROAD-E1-GAINESVILLE-FL-32605/GC543623/32/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Hailey Gardens Condominiums",
+   "address": "2348 SW 42ND DR, Gainesville, FL",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Lockwood Villas",
+   "address": "900 SW 62nd Blvd, Gainesville, FL 32607, USA",
+   "listings": [
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "900 SW 62ND BOULEVARD #1, GAINESVILLE, FL 32607",
+     "beds": "3",
+     "baths": "3",
+     "sqft": "1370",
+     "rent": "$1,795",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/900-SW-62ND-BOULEVARD-1-GAINESVILLE-FL-32607/TB8561707/32/"
+    },
+    {
+     "manager": "MLS rental listing shown on Dawn Realty IDX (listing brokerage not shown on the page)",
+     "unit_address": "900 SW 62ND BOULEVARD #I54, GAINESVILLE, FL 32607",
+     "beds": "3",
+     "baths": "3",
+     "sqft": "1370",
+     "rent": "$1,650",
+     "per_room": null,
+     "available": null,
+     "listing_url": "https://dawnrealtygainesville.com/homes-for-sale-details/900-SW-62ND-BOULEVARD-I54-GAINESVILLE-FL-32607/GC545053/32/"
+    }
+   ],
+   "best_source_url": "https://dawnrealtygainesville.com/homes-for-sale-details/900-SW-62ND-BOULEVARD-1-GAINESVILLE-FL-32607/TB8561707/32/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "live_listings",
+   "note": ""
+  },
+  {
+   "name": "Kensington South Condominiums",
+   "address": "3901 SW 20th Ave, Gainesville, FL 32607",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Campus View North Condominiums",
+   "address": "1142 SW 9th Rd, Gainesville, FL 32601",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Tumblin Creek Condominiums",
+   "address": "1015 SW 9th St, Gainesville, FL 32601",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Oakbrook Condominiums",
+   "address": "1208 SW 16th Ave, Gainesville, FL 32601",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Pickwick Park Condominiums",
+   "address": "4411 SW 34th St, Gainesville, FL 32608",
+   "listings": [],
+   "best_source_url": "https://cmprealestate.com/listings/2-bedroom-2-5-bathroom-pickwick-park-townhouse/",
+   "hoa_or_community_url": null,
+   "rental_evidence": "manager_page_no_listing",
+   "note": "Chris Martin Properties had 4411 SW 34th St Unit 803 at $1,150 marked Leased! (not live). No live listing elsewhere. Web search not done: quota."
+  },
+  {
+   "name": "Regents Park Condominiums",
+   "address": "335 NE 2nd Ave, Gainesville, FL 32601",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": "https://www.amjinc.com/",
+   "rental_evidence": "none",
+   "note": "AMJ Group lists Regents Park as an association it manages; no live listing at 335 NE 2nd Ave found on its feed. Web search not done: quota."
+  },
+  {
+   "name": "Lofts at West University Condominiums",
+   "address": "20 SW 6th St, Gainesville, FL 32601",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Bivens Forest Condominiums",
+   "address": "1430 SW 25th Pl, Gainesville, FL 32608",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  },
+  {
+   "name": "Bivens Lake Estates North Condominiums",
+   "address": "2554 SW 14th Dr, Gainesville, FL 32608",
+   "listings": [],
+   "best_source_url": null,
+   "hoa_or_community_url": null,
+   "rental_evidence": "none",
+   "note": "No live listing found on the local manager feeds read (AMJ, KNR, Pepine, Gideon, Union, Bosshardt, Cornerstone, Golden Rule, Alligator, JD Realty, Cross Keys, Chris Martin, Dawn Realty MLS rental feed). Per-condo web search not done: quota."
+  }
+ ]
+}

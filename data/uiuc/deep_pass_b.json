@@ -1,0 +1,1054 @@
+[
+ {
+  "objectID": "rally-apartments",
+  "name": "Rally Apartments",
+  "verdict": "priced_source",
+  "url": "https://ram.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (ram.appfolio.com)",
+  "address_on_source": "Rally Apts, 303 E. Clark St., Champaign, IL 61820 (also 305 E. Clark)",
+  "price_samples": [
+   "303 E. Clark - 1 Bedroom, Rent $975, 1 bd/1 ba, 420 sq ft, Available 8/18/27, Parking and Internet Included",
+   "303 E. Clark - Furnished 1 Bedroom, Rent $1,015, 586 sq ft, Available 8/18/27",
+   "305 E. Clark - 1 Bedroom $975; 305 E. Clark - Furnished 1 Bedroom $1,015"
+  ],
+  "per": "unit",
+  "unit_count": 10,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": "GET https://ram.appfolio.com/listings (AppFolio, 'Showing all available listings', one page); filter listing address text; rent in 'RENT|$x' per listing; pricing is Fall 2027 (avail 8/18/27); address contains '303 E. Clark' or '305 E. Clark'",
+  "searched": [
+   "ramshaw.com/properties/rally-apartments page (units show Leased)",
+   "ram.appfolio.com/listings full feed"
+  ],
+  "notes": "Ramshaw property page shows every unit Leased and its AppFolio detail links redirect; the live feed lists Fall 2027 units. Page 303 & 305 E Clark is one complex; our pin is 303 E Clark."
+ },
+ {
+  "objectID": "stoughton-goodwin-apartments",
+  "name": "Stoughton-Goodwin Apartments",
+  "verdict": "priced_source",
+  "url": "https://ram.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (ram.appfolio.com)",
+  "address_on_source": "Stoughton - Goodwin Apts, 1110 W. Stoughton St., Urbana, IL 61801",
+  "price_samples": [
+   "1110 W. Stoughton - Upper-Floor 2 Bedrooms, Rent $1,150, 2 bd/1 ba, 700 sq ft, Heat and Internet Included, Available 8/18/27",
+   "1110 W. Stoughton - First Floor 2 Bedrooms, Rent $1,075, 700 sq ft, Available 8/18/27",
+   "Parking (optional): $65"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": "GET https://ram.appfolio.com/listings (AppFolio, 'Showing all available listings', one page); filter listing address text; rent in 'RENT|$x' per listing; pricing is Fall 2027 (avail 8/18/27); address contains '1110 W. Stoughton'",
+  "searched": [
+   "ramshaw.com/properties/stoughton-goodwin (all Leased)",
+   "ram.appfolio.com/listings"
+  ],
+  "notes": "Ramshaw page 2-bed units; the feed shows two 2BR rows. Listing price per unit (2 bedrooms)."
+ },
+ {
+  "objectID": "1010-s-first-st",
+  "name": "1010 S First St",
+  "verdict": "priced_source",
+  "url": "https://ram.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (ram.appfolio.com)",
+  "address_on_source": "1010 S First St, Champaign, IL 61820",
+  "price_samples": [
+   "Convenient Furnished Studio on Campus: Leasing for Fall 2027, Rent $835, Studio/1 ba, 300 sq ft, Available 8/20/27"
+  ],
+  "per": "unit",
+  "unit_count": 12,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": "GET https://ram.appfolio.com/listings (AppFolio, 'Showing all available listings', one page); filter listing address text; rent in 'RENT|$x' per listing; pricing is Fall 2027 (avail 8/18/27); address contains '1010 S First'",
+  "searched": [
+   "ramshaw.com/properties/1010-first-champaign (Studio, 1 Bed, 2 Bed all Leased)",
+   "ram.appfolio.com/listings"
+  ],
+  "notes": "Only the studio is in the feed; 1 bed and 2 bed rows on Ramshaw page show Leased with no price. Parking $55/month, no pets."
+ },
+ {
+  "objectID": "woodcrest-apartments",
+  "name": "Woodcrest Apartments",
+  "verdict": "priced_source",
+  "url": "https://campuspm.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (campuspm.appfolio.com)",
+  "address_on_source": "701-703 Hollycrest, 702 Crescent, 2003 W John, Champaign, IL 61821",
+  "price_samples": [
+   "2-Bedroom Living with Incredible Amenities!, RENT $950, 2 bd/1 ba, 720 sq ft, Available Now; Laundry On Site, Parking Included, Water Included, Fiber Internet"
+  ],
+  "per": "unit",
+  "unit_count": 10,
+  "manager": "Community Property Management (Campus Property Management)",
+  "new_name": null,
+  "how_to_read": "GET https://campuspm.appfolio.com/listings; match address text containing '2003 W John' (the listing address string lists the whole Woodcrest complex, so it will not match on street number alone)",
+  "searched": [
+   "campuspm.appfolio.com/listings full feed"
+  ],
+  "notes": "Complex-level address string includes 2003 W John, so this is Woodcrest (city registry: Woodcrest Apartments, 2003 W John St, 10 units). Identity is good but the listing address is a multi-address string; Elijah may want a look."
+ },
+ {
+  "objectID": "507-w-white-st",
+  "name": "507 W White St",
+  "verdict": "priced_source",
+  "url": "https://moissonproperties.managebuilding.com/Resident/public/rentals",
+  "source_type": "manager",
+  "platform": "Buildium (managebuilding.com)",
+  "address_on_source": "507 W White #32, Champaign, IL 61820",
+  "price_samples": [
+   "507 W White #32, Unique 2 bedroom / 1 bathroom - includes water, $1,250, available January 1"
+  ],
+  "per": "unit",
+  "unit_count": 8,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": "GET https://moissonproperties.managebuilding.com/Resident/public/rentals (server-rendered list); filter titles starting '507 W White'; rent in the '$' line",
+  "searched": [
+   "moissonproperties.net/507-w-white (prints no rent)",
+   "Moisson Buildium rentals page"
+  ],
+  "notes": "Live Buildium feed lists only two units (507 W White #32 and 506 W White #3). Moisson site pages for 311 W Springfield, 803 W Springfield, 404 S Prairie, 606 W Healey are not in the feed now."
+ },
+ {
+  "objectID": "806-s-first-st",
+  "name": "806 S First St",
+  "verdict": "priced_source",
+  "url": "https://www.roland-realty.com/unit-listings/806-s-1st-st-101",
+  "source_type": "manager",
+  "platform": "Roland Realty (Webflow CMS)",
+  "address_on_source": "806 S 1st St-101, Champaign",
+  "price_samples": [
+   "6 Bedrooms 4 Bathrooms, By-the-Bed, Fall 2026 Rate $7,122 per month / $1,187 per bed, per month",
+   "Immediate Move-in Rate $6,702 / $1,117 per bed",
+   "$100 utility fee and $100 furniture fee included in advertised rate"
+  ],
+  "per": "person",
+  "unit_count": 6,
+  "manager": "Roland Realty",
+  "new_name": null,
+  "how_to_read": "GET https://www.roland-realty.com/for-rent/available-fall/all-unit-listings (HTML list, all addresses); filter 'S 1st St' / unit slug '/unit-listings/806-s-1st-st-101'",
+  "searched": [
+   "roland-realty all-unit-listings",
+   "unit page"
+  ],
+  "notes": "Rate labelled Fall 2026 on a live page (page titled Fall 26 availability, last lease year). Check whether the page rolls to Fall 2027; treat as current listed rate, dated within 12 months. City registry: 6 units."
+ },
+ {
+  "objectID": "911-s-oak-st",
+  "name": "911 S Oak St",
+  "verdict": "priced_source",
+  "url": "https://www.roland-realty.com/unit-listings/911-s-oak-st-d",
+  "source_type": "manager",
+  "platform": "Roland Realty (Webflow CMS)",
+  "address_on_source": "911 S Oak St-D, Champaign",
+  "price_samples": [
+   "911 S Oak St-D, 2 Bedrooms 1.5 Bathrooms, By-the-Bed, Fall 2026 Rate $1,994 per month / $997 per bed, per month",
+   "Immediate Move-in Rate $1,530 / $765 per bed, per month"
+  ],
+  "per": "person",
+  "unit_count": null,
+  "manager": "Roland Realty",
+  "new_name": null,
+  "how_to_read": "Roland unit pages /unit-listings/911-s-oak-st-<letter> (D, G, H seen); index all-unit-listings omits them, fetch slugs directly. Slug g and h returned the same page text as d, so check the header per slug.",
+  "searched": [
+   "roland-realty all-unit-listings (only 911 S First St, 910 S Oak etc.)",
+   "Bing \"911 S Oak\" Champaign -ILS: Roland unit D, Roland prospectportal 911 S Oak St G (2 Bed), Amber 911 S Oak St-H (ILS lead)"
+  ],
+  "notes": "Earlier identity question resolved: Roland does have 911 S Oak St units (D, G, H). 911 S First St ($950/bed) is a different building. City registry: 8 units, 2 stories."
+ },
+ {
+  "objectID": "58-e-daniel-st",
+  "name": "58 E Daniel St",
+  "verdict": "priced_source",
+  "url": "https://www.roland-realty.com/unit-listings/58-e-daniel-st-c1",
+  "source_type": "manager",
+  "platform": "Roland Realty (Webflow CMS)",
+  "address_on_source": "58 E Daniel St-C1, Champaign",
+  "price_samples": [
+   "58 E Daniel St-C1, 2 Bedrooms 1 Bathroom, By-the-Bed, Fall 2026 Rate $1,390 per month / $695 per bed, per month",
+   "Immediate Move-in Rate $1,250 / $625 per bed, per month",
+   "$100 utility fee and $100 furniture fee included in advertised rate"
+  ],
+  "per": "person",
+  "unit_count": 12,
+  "manager": "Roland Realty",
+  "new_name": null,
+  "how_to_read": "Roland unit pages follow /unit-listings/<street-slug>-<unit> (58-e-daniel-st-c1; other units C2.. C4, A2 exist per Bing). The all-unit-listings index page does not list this building (units hidden/unavailable), so a scraper must fetch unit slugs directly or via sitemap; do not rely on the index.",
+  "searched": [
+   "roland-realty all-unit-listings (absent)",
+   "Bing \"58 E Daniel\" Champaign -ILS: Roland unit page C1, Roland prospectportal (Entrata, Cloudflare challenge, not opened) GRA-Apts 58 E Daniel St A2, Amber student (ILS lead)"
+  ],
+  "notes": "Found by Bing, not by the index. Rate labelled Fall 2026 on a live page (dated within 12 months). Roland also runs a roland.prospectportal.com Entrata site (GRA-Apts); it showed a Cloudflare check so I did not use it. City registry: 12 units. Other units C3/C4/A2 seen only in search results, not fetched."
+ },
+ {
+  "objectID": "107-e-chalmers-st",
+  "name": "107 E Chalmers St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsmliving.com/node/129444",
+  "source_type": "manager",
+  "platform": "JSM Living (Drupal) + Canva rate sheet",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 16,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsmliving.com building page",
+   "JSM rate sheet (Canva) 2027-28",
+   "jsmliving.com/search-available-units"
+  ],
+  "notes": "2027-28 Rate Sheet (Canva, updated Dec 15 2026) https://www.canva.com/design/DAHNfgo0kkY/aiDwVRt9obIa3JIETeMWmw/view shows 3 BED: LEASED. Only parking/utility-fee numbers print on building page. Unit counts from city registry."
+ },
+ {
+  "objectID": "303-s-wright-st",
+  "name": "303 S Wright St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsmliving.com/node/129611",
+  "source_type": "manager",
+  "platform": "JSM Living (Drupal) + Canva rate sheet",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 12,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsmliving.com building page",
+   "JSM rate sheet (Canva) 2027-28",
+   "jsmliving.com/search-available-units"
+  ],
+  "notes": "2027-28 Rate Sheet (Canva, updated Dec 15 2026) https://www.canva.com/design/DAHNfgo0kkY/aiDwVRt9obIa3JIETeMWmw/view shows 2 BED: LEASED. Only parking/utility-fee numbers print on building page. Unit counts from city registry."
+ },
+ {
+  "objectID": "308-e-armory-ave",
+  "name": "308 E Armory Ave",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsmliving.com/node/129709",
+  "source_type": "manager",
+  "platform": "JSM Living (Drupal) + Canva rate sheet",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 31,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsmliving.com building page",
+   "JSM rate sheet (Canva) 2027-28",
+   "jsmliving.com/search-available-units"
+  ],
+  "notes": "2027-28 Rate Sheet (Canva, updated Dec 15 2026) https://www.canva.com/design/DAHNfgo0kkY/aiDwVRt9obIa3JIETeMWmw/view shows Studio, 2 BED and 4 BED: all LEASED. Only parking/utility-fee numbers print on building page. Unit counts from city registry."
+ },
+ {
+  "objectID": "406-e-clark-st",
+  "name": "406 E Clark St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsmliving.com/node/129954",
+  "source_type": "manager",
+  "platform": "JSM Living (Drupal) + Canva rate sheet",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 10,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsmliving.com building page",
+   "JSM rate sheet (Canva) 2027-28",
+   "jsmliving.com/search-available-units"
+  ],
+  "notes": "2027-28 Rate Sheet (Canva, updated Dec 15 2026) https://www.canva.com/design/DAHNfgo0kkY/aiDwVRt9obIa3JIETeMWmw/view shows 1 BED: LEASED. Only parking/utility-fee numbers print on building page. Unit counts from city registry."
+ },
+ {
+  "objectID": "502-e-john-st",
+  "name": "502 E John St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsmliving.com/node/130077",
+  "source_type": "manager",
+  "platform": "JSM Living (Drupal) + Canva rate sheet",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 6,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsmliving.com building page",
+   "JSM rate sheet (Canva) 2027-28",
+   "jsmliving.com/search-available-units"
+  ],
+  "notes": "2027-28 Rate Sheet (Canva, updated Dec 15 2026) https://www.canva.com/design/DAHNfgo0kkY/aiDwVRt9obIa3JIETeMWmw/view shows 2 BED and 4 BED: LEASED. Only parking/utility-fee numbers print on building page. Unit counts from city registry."
+ },
+ {
+  "objectID": "508-e-healey-st",
+  "name": "508 E Healey St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsmliving.com/node/130179",
+  "source_type": "manager",
+  "platform": "JSM Living (Drupal) + Canva rate sheet",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 29,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsmliving.com building page",
+   "JSM rate sheet (Canva) 2027-28",
+   "jsmliving.com/search-available-units"
+  ],
+  "notes": "2027-28 Rate Sheet (Canva, updated Dec 15 2026) https://www.canva.com/design/DAHNfgo0kkY/aiDwVRt9obIa3JIETeMWmw/view shows 4 BED: LEASED. Only parking/utility-fee numbers print on building page. Unit counts from city registry."
+ },
+ {
+  "objectID": "608-e-green-st",
+  "name": "608 E Green St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsmliving.com/node/130561",
+  "source_type": "manager",
+  "platform": "JSM Living (Drupal) + Canva rate sheet",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 72,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsmliving.com building page",
+   "JSM rate sheet (Canva) 2027-28",
+   "jsmliving.com/search-available-units"
+  ],
+  "notes": "2027-28 Rate Sheet (Canva, updated Dec 15 2026) https://www.canva.com/design/DAHNfgo0kkY/aiDwVRt9obIa3JIETeMWmw/view shows 4 BED: LEASED. Only parking/utility-fee numbers print on building page. Unit counts from city registry."
+ },
+ {
+  "objectID": "armory-towers",
+  "name": "Armory Towers",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsmliving.com/node/129458",
+  "source_type": "manager",
+  "platform": "JSM Living (Drupal) + Canva rate sheet",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 23,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsmliving.com building page",
+   "JSM rate sheet (Canva) 2027-28",
+   "jsmliving.com/search-available-units"
+  ],
+  "notes": "2027-28 Rate Sheet (Canva, updated Dec 15 2026) https://www.canva.com/design/DAHNfgo0kkY/aiDwVRt9obIa3JIETeMWmw/view shows Studio, 1 BED, 2 BED, 3 BED, 4 BED, 5&6 BED at 1103 S Euclid: LEASED. Only parking/utility-fee numbers print on building page. Unit counts from city registry."
+ },
+ {
+  "objectID": "johnstowne-apartments",
+  "name": "Johnstowne Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsmliving.com/node/130211",
+  "source_type": "manager",
+  "platform": "JSM Living (Drupal) + Canva rate sheet",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 36,
+  "manager": "JSM Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsmliving.com building page",
+   "JSM rate sheet (Canva) 2027-28",
+   "jsmliving.com/search-available-units"
+  ],
+  "notes": "2027-28 Rate Sheet (Canva, updated Dec 15 2026) https://www.canva.com/design/DAHNfgo0kkY/aiDwVRt9obIa3JIETeMWmw/view shows 4 BED at 508 E John: LEASED. Only parking/utility-fee numbers print on building page. Unit counts from city registry."
+ },
+ {
+  "objectID": "904-w-stoughton-st",
+  "name": "904 W Stoughton St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/904-w-stoughton-urbana",
+  "source_type": "manager",
+  "platform": "University Group (Next.js + WordPress admin.ugroupcu.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "ugroupcu.com property page rendered in Chrome"
+  ],
+  "notes": "Page prints 2 bedroom and 3 Bedroom, $0.00, Fully Leased - Not Available (no price shown while leased). Page needs JS (empty in curl)."
+ },
+ {
+  "objectID": "104-e-armory-ave",
+  "name": "104 E Armory Ave",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/104-e-armory-champaign",
+  "source_type": "manager",
+  "platform": "University Group (Next.js + WordPress admin.ugroupcu.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "ugroupcu.com property page rendered in Chrome"
+  ],
+  "notes": "Page prints 4 bedrooms/2 baths, $0.00, Fully Leased; banner FULL FOR AUGUST 2027 (no price shown while leased). Page needs JS (empty in curl)."
+ },
+ {
+  "objectID": "109-e-chalmers-st",
+  "name": "109 E Chalmers St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/109-e-chalmers-champaign",
+  "source_type": "manager",
+  "platform": "University Group (Next.js + WordPress admin.ugroupcu.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "ugroupcu.com property page rendered in Chrome"
+  ],
+  "notes": "Page prints 4 bedroom and 2 bedrooms, $0.00, Fully Leased (no price shown while leased). Page needs JS (empty in curl)."
+ },
+ {
+  "objectID": "316-e-healey-st",
+  "name": "316 E Healey St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/316-e-healey-champaign",
+  "source_type": "manager",
+  "platform": "University Group (Next.js + WordPress admin.ugroupcu.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "ugroupcu.com property page rendered in Chrome"
+  ],
+  "notes": "Page prints 4 Bedroom / 4 Bathroom, $0.00, Fully Leased (no price shown while leased). Page needs JS (empty in curl)."
+ },
+ {
+  "objectID": "601-603-e-clark-st",
+  "name": "601-603 E Clark St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/601-603-e-clark-champaign",
+  "source_type": "manager",
+  "platform": "University Group (Next.js + WordPress admin.ugroupcu.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "ugroupcu.com property page rendered in Chrome"
+  ],
+  "notes": "Page prints 1 Bedroom, $0.00, Fully Leased (no price shown while leased). Page needs JS (empty in curl)."
+ },
+ {
+  "objectID": "107-e-daniel-st",
+  "name": "107 E Daniel St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ramshaw.com/properties/107-daniel-champaign/",
+  "source_type": "manager",
+  "platform": "AppFolio (ram.appfolio.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "ramshaw.com property page (units Leased)",
+   "ram.appfolio.com/listings full feed: address absent (905 S Second absent; only 1002 S Second listed)"
+  ],
+  "notes": "Property page shows units Leased, AppFolio unit links redirect to the general list, building not in the live feed. Parking price only."
+ },
+ {
+  "objectID": "202-w-columbia-ave",
+  "name": "202 W Columbia Ave",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ramshaw.com/properties/202-columbia-champaign/",
+  "source_type": "manager",
+  "platform": "AppFolio (ram.appfolio.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "ramshaw.com property page (units Leased)",
+   "ram.appfolio.com/listings full feed: address absent (905 S Second absent; only 1002 S Second listed)"
+  ],
+  "notes": "Property page shows units Leased, AppFolio unit links redirect to the general list, building not in the live feed. Parking price only."
+ },
+ {
+  "objectID": "616-w-healey-st",
+  "name": "616 W Healey St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ramshaw.com/properties/616-healey/",
+  "source_type": "manager",
+  "platform": "AppFolio (ram.appfolio.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "ramshaw.com property page (units Leased)",
+   "ram.appfolio.com/listings full feed: address absent (905 S Second absent; only 1002 S Second listed)"
+  ],
+  "notes": "Property page shows units Leased, AppFolio unit links redirect to the general list, building not in the live feed. Parking price only."
+ },
+ {
+  "objectID": "905-s-second-st",
+  "name": "905 S Second St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ramshaw.com/properties/905-second-champaign/",
+  "source_type": "manager",
+  "platform": "AppFolio (ram.appfolio.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Ramshaw Real Estate",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "ramshaw.com property page (units Leased)",
+   "ram.appfolio.com/listings full feed: address absent (905 S Second absent; only 1002 S Second listed)"
+  ],
+  "notes": "Property page shows units Leased, AppFolio unit links redirect to the general list, building not in the live feed. Parking price only."
+ },
+ {
+  "objectID": "111-w-washington-st",
+  "name": "111 W Washington St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.tltproperties.com/properties/111-w-washington",
+  "source_type": "manager",
+  "platform": "TLT Properties (Next.js + Sanity)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 7,
+  "manager": "TLT Properties / Thorstenson Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "tltproperties.com property page, /available, /properties, /faq"
+  ],
+  "notes": "Building page says 'Nothing listed as available right now' and prints no rent. /available (Dec 2026) lists only 505 W Healey ($790/mo), 508 W Hill ($790/mo), 603 W Green (3 bed $2,060 all utilities); sister buildings, not ours, not carried over."
+ },
+ {
+  "objectID": "205-w-columbia-ave",
+  "name": "205 W Columbia Ave",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.tltproperties.com/properties/205-w-columbia",
+  "source_type": "manager",
+  "platform": "TLT Properties (Next.js + Sanity)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 5,
+  "manager": "TLT Properties / Thorstenson Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "tltproperties.com property page, /available, /properties, /faq"
+  ],
+  "notes": "Building page says 'Nothing listed as available right now' and prints no rent. /available (Dec 2026) lists only 505 W Healey ($790/mo), 508 W Hill ($790/mo), 603 W Green (3 bed $2,060 all utilities); sister buildings, not ours, not carried over."
+ },
+ {
+  "objectID": "402-w-washington-st",
+  "name": "402 W Washington St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.tltproperties.com/properties/402-w-washington",
+  "source_type": "manager",
+  "platform": "TLT Properties (Next.js + Sanity)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 5,
+  "manager": "TLT Properties / Thorstenson Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "tltproperties.com property page, /available, /properties, /faq"
+  ],
+  "notes": "Building page says 'Nothing listed as available right now' and prints no rent. /available (Dec 2026) lists only 505 W Healey ($790/mo), 508 W Hill ($790/mo), 603 W Green (3 bed $2,060 all utilities); sister buildings, not ours, not carried over."
+ },
+ {
+  "objectID": "408-w-hill-st",
+  "name": "408 W Hill St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.tltproperties.com/properties/408-w-hill",
+  "source_type": "manager",
+  "platform": "TLT Properties (Next.js + Sanity)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 6,
+  "manager": "TLT Properties / Thorstenson Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "tltproperties.com property page, /available, /properties, /faq"
+  ],
+  "notes": "Building page says 'Nothing listed as available right now' and prints no rent. /available (Dec 2026) lists only 505 W Healey ($790/mo), 508 W Hill ($790/mo), 603 W Green (3 bed $2,060 all utilities); sister buildings, not ours, not carried over."
+ },
+ {
+  "objectID": "503-w-columbia-ave",
+  "name": "503 W Columbia Ave",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.tltproperties.com/properties/503-w-columbia",
+  "source_type": "manager",
+  "platform": "TLT Properties (Next.js + Sanity)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 8,
+  "manager": "TLT Properties / Thorstenson Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "tltproperties.com property page, /available, /properties, /faq"
+  ],
+  "notes": "Building page says 'Nothing listed as available right now' and prints no rent. /available (Dec 2026) lists only 505 W Healey ($790/mo), 508 W Hill ($790/mo), 603 W Green (3 bed $2,060 all utilities); sister buildings, not ours, not carried over."
+ },
+ {
+  "objectID": "618-w-healey-st",
+  "name": "618 W Healey St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.tltproperties.com/properties/618-w-healey",
+  "source_type": "manager",
+  "platform": "TLT Properties (Next.js + Sanity)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 10,
+  "manager": "TLT Properties / Thorstenson Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "tltproperties.com property page, /available, /properties, /faq"
+  ],
+  "notes": "Building page says 'Nothing listed as available right now' and prints no rent. /available (Dec 2026) lists only 505 W Healey ($790/mo), 508 W Hill ($790/mo), 603 W Green (3 bed $2,060 all utilities); sister buildings, not ours, not carried over."
+ },
+ {
+  "objectID": "811-w-hill-st",
+  "name": "811 W Hill St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.tltproperties.com/properties/811-w-hill",
+  "source_type": "manager",
+  "platform": "TLT Properties (Next.js + Sanity)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 12,
+  "manager": "TLT Properties / Thorstenson Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "tltproperties.com property page, /available, /properties, /faq"
+  ],
+  "notes": "Building page says 'Nothing listed as available right now' and prints no rent. /available (Dec 2026) lists only 505 W Healey ($790/mo), 508 W Hill ($790/mo), 603 W Green (3 bed $2,060 all utilities); sister buildings, not ours, not carried over."
+ },
+ {
+  "objectID": "106-e-healey-st",
+  "name": "106 E Healey St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://fairlawn.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (fairlawn.appfolio.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Smile Student Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Smile 2026-2027 Resident Guide PDF (irp.cdn-website.com) lists this address",
+   "fairlawn.appfolio.com/listings full feed (no match; 107/108 E Healey present)",
+   "smilestudentliving.com"
+  ],
+  "notes": "Manager confirmed by the Smile resident guide property list. Not in current AppFolio feed. Smile availability pages are JS widgets with 0 results now."
+ },
+ {
+  "objectID": "601-w-green-st",
+  "name": "601 W Green St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://fairlawn.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (fairlawn.appfolio.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Smile Student Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Smile 2026-2027 Resident Guide PDF (irp.cdn-website.com) lists this address",
+   "fairlawn.appfolio.com/listings full feed (no match; 107/108 E Healey present)",
+   "smilestudentliving.com"
+  ],
+  "notes": "Manager confirmed by the Smile resident guide property list. Not in current AppFolio feed. Smile availability pages are JS widgets with 0 results now."
+ },
+ {
+  "objectID": "806-s-third-st",
+  "name": "806 S Third St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://fairlawn.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (fairlawn.appfolio.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Smile Student Living",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Smile 2026-2027 Resident Guide PDF (irp.cdn-website.com) lists this address",
+   "fairlawn.appfolio.com/listings full feed (no match; 107/108 E Healey present)",
+   "smilestudentliving.com"
+  ],
+  "notes": "Manager confirmed by the Smile resident guide property list. Not in current AppFolio feed. Smile availability pages are JS widgets with 0 results now."
+ },
+ {
+  "objectID": "1006-w-springfield-ave",
+  "name": "1006 W Springfield Ave",
+  "verdict": "layouts_only",
+  "url": "https://baileyapartments.com/amenities/",
+  "source_type": "own_site",
+  "platform": "Bailey Apartments (WordPress)",
+  "address_on_source": "1006 W Springfield, Urbana",
+  "price_samples": [
+   "1006 W Springfield | 1 | Efficiency | (price blank) | Available"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Bailey Apartments",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "baileyapartments.com/apartment/1006-w-springfield",
+   "baileyapartments.com/amenities price table"
+  ],
+  "notes": "Amenities/prices table (header 'AVAILABLE 2025-2026', stale) prices other Bailey buildings (901 W $715-925, 911 W $875-920, 1004 W $790-875, 1010 W $1,530-2,480, 111 S Lincoln $1,100-1,680) but leaves 1006 W Springfield and 808 W Springfield blank. 1006 page text also mentions 1010 W Springfield."
+ },
+ {
+  "objectID": "511-w-nevada-ave",
+  "name": "511 W Nevada Ave",
+  "verdict": "manager_known_no_rent",
+  "url": "https://cmtapartments.com/511nevada",
+  "source_type": "manager",
+  "platform": "CMT Apartments",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "CMT Apartments",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "cmtapartments.com/511nevada"
+  ],
+  "notes": "Page: 'No units are currently available for rent at this location.' Units: #1 3BR first floor, #2 and #3 1BR second floor. No rent shown."
+ },
+ {
+  "objectID": "nevada-stakes",
+  "name": "Nevada Stakes",
+  "verdict": "manager_known_no_rent",
+  "url": "https://wamplerapartments.com/listings/nevada-stakes-1-bedroom/",
+  "source_type": "manager",
+  "platform": "Wampler Apartments (WordPress)",
+  "address_on_source": "808 W. Nevada St., Urbana",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Wampler Property Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "wamplerapartments.com page"
+  ],
+  "notes": "Both 1BR units Leased, Rent: LEASED. Additional charges Heat $95/mo, Water $40/mo, Sewer $20/mo, optional parking $25/mo; 12-month lease."
+ },
+ {
+  "objectID": "the-lodge-on-hill",
+  "name": "The Lodge on Hill",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.lodgeonhill.com/apartments/",
+  "source_type": "own_site",
+  "platform": "GoDaddy WordPress",
+  "address_on_source": "202 W. Hill Street, Champaign",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 18,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "lodgeonhill.com/apartments"
+  ],
+  "notes": "'All suites are leased through July 31, 2027. We will post our availability for August 2027 in February 2027.' Floor plans with sq ft, no rent. Contact 217-693-3500. Recheck after Feb 2027."
+ },
+ {
+  "objectID": "311-e-clark-st",
+  "name": "311 E Clark St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.mhmproperties.com/property/311-e-clark-street/",
+  "source_type": "manager",
+  "platform": "MHM Properties (WordPress)",
+  "address_on_source": "311 E. Clark Street",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 10,
+  "manager": "MHM Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "mhmproperties.com 311 E Clark page"
+  ],
+  "notes": "Price section: 'Price Per Person ... 2 Bed/1 bath LEASED!, 3 Bed/1 bath LEASED!' Roommate-matching banner $785/person is for 303 S Fifth / 606 E White, not this building."
+ },
+ {
+  "objectID": "311-w-springfield-ave",
+  "name": "311 W Springfield Ave",
+  "verdict": "layouts_only",
+  "url": "https://www.moissonproperties.net/311-w-springfield-1bdr",
+  "source_type": "manager",
+  "platform": "Moisson Properties (Wix) + Buildium",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 6,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Moisson building page",
+   "one-bedrooms/two-bedrooms index",
+   "Buildium public rentals feed (lists only 507 W White #32 and 506 W White #3)"
+  ],
+  "notes": "Building page gives unit mix, sq ft, utilities, no rent. Not in the live Buildium feed now. Rent might be in photos (not read)."
+ },
+ {
+  "objectID": "803-w-springfield-ave",
+  "name": "803 W Springfield Ave",
+  "verdict": "layouts_only",
+  "url": "https://www.moissonproperties.net/803-w-springfield",
+  "source_type": "manager",
+  "platform": "Moisson Properties (Wix) + Buildium",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 14,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Moisson building page",
+   "one-bedrooms/two-bedrooms index",
+   "Buildium public rentals feed (lists only 507 W White #32 and 506 W White #3)"
+  ],
+  "notes": "Building page gives unit mix, sq ft, utilities, no rent. Not in the live Buildium feed now. Rent might be in photos (not read)."
+ },
+ {
+  "objectID": "404-s-prairie-st",
+  "name": "404 S Prairie St",
+  "verdict": "layouts_only",
+  "url": "https://www.moissonproperties.net/404-s-prairie",
+  "source_type": "manager",
+  "platform": "Moisson Properties (Wix) + Buildium",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 6,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Moisson building page",
+   "one-bedrooms/two-bedrooms index",
+   "Buildium public rentals feed (lists only 507 W White #32 and 506 W White #3)"
+  ],
+  "notes": "Building page gives unit mix, sq ft, utilities, no rent. Not in the live Buildium feed now. Rent might be in photos (not read)."
+ },
+ {
+  "objectID": "606-w-healey-st",
+  "name": "606 W Healey St",
+  "verdict": "layouts_only",
+  "url": "https://www.moissonproperties.net/606-w-healey",
+  "source_type": "manager",
+  "platform": "Moisson Properties (Wix) + Buildium",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 10,
+  "manager": "Moisson Properties",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Moisson building page",
+   "one-bedrooms/two-bedrooms index",
+   "Buildium public rentals feed (lists only 507 W White #32 and 506 W White #3)"
+  ],
+  "notes": "Building page gives unit mix, sq ft, utilities, no rent. Not in the live Buildium feed now. Rent might be in photos (not read)."
+ },
+ {
+  "objectID": "garden-court-apartments",
+  "name": "Garden Court Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": "https://jsjproperty.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio (jsjproperty.appfolio.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 24,
+  "manager": "JSJ Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "jsjproperty.appfolio.com feed: no 1001 Francis Dr",
+   "web search"
+  ],
+  "notes": "Manager JSJ per search lead (JSJ at 302 W Springfield). Listing sites show about $760-895 undated; not usable. Not in current JSJ feed."
+ },
+ {
+  "objectID": "clark-street-apartments",
+  "name": "Clark Street Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.roysebrinkmeyer.com/property-page/307-311-w-clark-street",
+  "source_type": "manager",
+  "platform": "Royse + Brinkmeyer site (Duda) + AppFolio search widget",
+  "address_on_source": "Clark Street Apartments (307-311 W Clark Street)",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 12,
+  "manager": "Royse + Brinkmeyer",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "roysebrinkmeyer.appfolio.com feed (no 307 W Clark)",
+   "Bing \"Clark Street Apartments\" \"307 W Clark\" Royse Brinkmeyer",
+   "roysebrinkmeyer.com/properties and own property page"
+  ],
+  "notes": "Own page: 0 results in the widget and 'Contact Us ... or to be Added to Our Waitlist'; no rent printed. Zillow lead shows an undated '630' (not used)."
+ },
+ {
+  "objectID": "countrybrook-apartments",
+  "name": "Countrybrook Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 150,
+  "manager": "Ludwig and Company (per affordable-housing directories)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "web search; HUD/affordable-housing directories as leads only"
+  ],
+  "notes": "150-unit HUD Section 8 / LIHTC property, waitlist, rent set by income (call for price). Own site prints no rent. HUD record shows address as 2592 W Springfield. Student relevance still undecided."
+ },
+ {
+  "objectID": "110-e-john-st",
+  "name": "110 E John St",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 18,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "WebSearch \"110 E John St\" Champaign IL apartment rent",
+   "WebSearch 110 E. John Street Champaign loft furnished property management",
+   "Bing \"110 E John\" Champaign IL apartments -apartments.com",
+   "ugroupcu.com/property-details/110-e-john-champaign (no page)",
+   "City of Champaign registry: 18 units, parcel 462118107011"
+  ],
+  "notes": "Real search of name and address done: only listing sites (apartments.com, apartmentfinder, forrent, apartmenthomeliving, zillow). ILS leads: furnished one-bedroom lofts ~550 sq ft, spiral staircase; one ILS shows $875 and another $735 undated (not used). No manager named. County parcel owner lookup not done."
+ },
+ {
+  "objectID": "311-e-white-st",
+  "name": "311 E White St",
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/311-e-white-champaign",
+  "source_type": "manager",
+  "platform": "University Group (Next.js, JS-rendered)",
+  "address_on_source": "311 E. White, Champaign",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 24,
+  "manager": "University Group",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Bing \"311 E White\" Champaign -apartments.com -zillow.com: University Group page",
+   "rendered the page in Chrome"
+  ],
+  "notes": "Unit table: Studio, 1 bath, $0.00, Fully Leased - Not Available. Text: 360 sq ft fully furnished studios, 'Email Danielles@ugroupcu.com for ... pricing'. No rent printed. Apartments.com says 8 units; city registry says 24 (unit count unreliable)."
+ },
+ {
+  "objectID": "57-e-healey-st",
+  "name": "57 E Healey St",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 24,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "WebSearch \"57 E Healey\" Champaign IL apartment",
+   "Bing \"57 E Healey\" Champaign IL apartments property management",
+   "Bing \"57 E Healey\" Champaign -apartments.com -zillow.com -apartmentfinder.com -forrent.com -apartmenthomeliving.com -realtor.com",
+   "ugroupcu.com/property-details/57-e-healey-champaign (no page)",
+   "City of Champaign registry: 24 units, parcel 432013232004"
+  ],
+  "notes": "Real search of name and address done: only listing sites and data brokers (apartments.com, apartmentfinder, forrent, homes.com, trulia, countyoffice, spokeo). ILS leads: furnished studios, 12-month lease, phone 217-665-1995 on apartments.com (no owner name found). County parcel owner lookup not done."
+ }
+]

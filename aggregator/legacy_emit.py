@@ -71,8 +71,8 @@ def property_record(prop, rows, scraped_at, scraped_ts):
         r_out = dict(r)
         r_out["property_name"] = name
         r_out["address"] = address
-        r_out["source_url"] = url
-        r_out["source_type"] = source_type
+        r_out["source_url"] = r.get("source_url") or url        # a unit-level page (brokerage list adapters) keeps its own address
+        r_out["source_type"] = r.get("source_type") or source_type
         r_out["scraped_at"] = scraped_at
         flat.append({k: r_out.get(k, "") for k in FIELDS})
         record["units"].append({

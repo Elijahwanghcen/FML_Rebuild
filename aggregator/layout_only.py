@@ -345,7 +345,7 @@ def _ocr_plan_facts(pdf_bytes):
 def pdf_plan_links(url, params):
     """Plans published only as one PDF per plan, linked from the manager's property page (jskilken.com: "FLOORPLANS
     One Bedroom" -> Neil-A.pdf ... Neil-D.pdf; Royal Neil, Park Royal, OSU third pass 2026-12-14). No image file of the
-    plan is online, so layout_image_url stays blank and the PDF is named in availability (PLAYBOOK_2 §4x D5: render page
+    plan is online, so layout_image_url stays blank and the PDF is named in availability (PLAYBOOK Part 2 §4x D5: render page
     1 and upload it is a person's step, not the weekly run). Beds / baths / sqft are OCR'd from page 1 of each PDF, then
     taken from the link text; params.plan_facts fills what neither shows. One row per PDF, price null, price_label
     "Call for pricing" (or params.price_label). New backend name only, opt-in by pin.

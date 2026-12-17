@@ -1,0 +1,349 @@
+{
+ "name": "Florida International University",
+ "short": [
+  "Florida International",
+  "FIU"
+ ],
+ "city": "Miami",
+ "state": "FL",
+ "neighbor_cities": [
+  "Sweetwater",
+  "Doral",
+  "Westchester",
+  "Fontainebleau",
+  "University Park",
+  "Tamiami",
+  "Kendall",
+  "Olympia Heights",
+  "West Miami",
+  "Coral Terrace",
+  "Sunset",
+  "Kendale Lakes"
+ ],
+ "center": [
+  25.7565,
+  -80.3735
+ ],
+ "core_radius_m": 2600,
+ "max_radius_m": 16000,
+ "neighborhoods": [
+  {
+   "name": "University City Sweetwater",
+   "center": [
+    25.765,
+    -80.3745
+   ],
+   "radius_m": 1100
+  },
+  {
+   "name": "Fontainebleau",
+   "center": [
+    25.775,
+    -80.347
+   ],
+   "radius_m": 1700
+  },
+  {
+   "name": "Dolphin West Sweetwater",
+   "center": [
+    25.779,
+    -80.388
+   ],
+   "radius_m": 1300
+  },
+  {
+   "name": "Tamiami",
+   "center": [
+    25.756,
+    -80.402
+   ],
+   "radius_m": 1700
+  },
+  {
+   "name": "Westchester",
+   "center": [
+    25.745,
+    -80.338
+   ],
+   "radius_m": 1900
+  },
+  {
+   "name": "Olympia Heights Bird Road",
+   "center": [
+    25.73,
+    -80.362
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "Flagami Blue Lagoon",
+   "center": [
+    25.773,
+    -80.318
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "South Doral",
+   "center": [
+    25.806,
+    -80.34
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "Doral 107th Avenue",
+   "center": [
+    25.815,
+    -80.376
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "Kendall 107th Avenue",
+   "center": [
+    25.693,
+    -80.369
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "Ludlam Road Coral Terrace",
+   "center": [
+    25.745,
+    -80.3045
+   ],
+   "radius_m": 2000
+  },
+  {
+   "name": "Cherry Grove Kendall",
+   "center": [
+    25.6846,
+    -80.3519
+   ],
+   "radius_m": 1200
+  },
+  {
+   "name": "Doral CityPlace Cordoba",
+   "center": [
+    25.8211,
+    -80.3285
+   ],
+   "radius_m": 1200
+  },
+  {
+   "name": "Doral North",
+   "center": [
+    25.842,
+    -80.365
+   ],
+   "radius_m": 2200,
+   "wave": 2
+  },
+  {
+   "name": "Doral West",
+   "center": [
+    25.808,
+    -80.405
+   ],
+   "radius_m": 1800,
+   "wave": 2
+  },
+  {
+   "name": "Hialeah Gardens",
+   "center": [
+    25.868,
+    -80.36
+   ],
+   "radius_m": 2000,
+   "wave": 2
+  },
+  {
+   "name": "Hialeah West",
+   "center": [
+    25.862,
+    -80.32
+   ],
+   "radius_m": 2200,
+   "wave": 2
+  },
+  {
+   "name": "Miami Springs",
+   "center": [
+    25.822,
+    -80.29
+   ],
+   "radius_m": 1800,
+   "wave": 2
+  },
+  {
+   "name": "Kendall East 87th Avenue",
+   "center": [
+    25.69,
+    -80.33
+   ],
+   "radius_m": 2200,
+   "wave": 2
+  },
+  {
+   "name": "Kendall Lakes",
+   "center": [
+    25.7,
+    -80.405
+   ],
+   "radius_m": 2000,
+   "wave": 2
+  },
+  {
+   "name": "Kendale Lakes West Kendall",
+   "center": [
+    25.688,
+    -80.44
+   ],
+   "radius_m": 2200,
+   "wave": 2
+  },
+  {
+   "name": "The Hammocks",
+   "center": [
+    25.668,
+    -80.44
+   ],
+   "radius_m": 2200,
+   "wave": 2
+  },
+  {
+   "name": "West Kendall Far",
+   "center": [
+    25.68,
+    -80.475
+   ],
+   "radius_m": 2200,
+   "wave": 2,
+   "wave2_not_run": "Google budget: first 10 areas cost $14.2 against an estimate of about $6"
+  },
+  {
+   "name": "Westchester South Kendall",
+   "center": [
+    25.7,
+    -80.305
+   ],
+   "radius_m": 2000,
+   "wave": 2,
+   "wave2_not_run": "Google budget: first 10 areas cost $14.2 against an estimate of about $6"
+  },
+  {
+   "name": "Coral Gables North",
+   "center": [
+    25.75,
+    -80.262
+   ],
+   "radius_m": 2200,
+   "wave": 2
+  },
+  {
+   "name": "Coral Gables South University of Miami",
+   "center": [
+    25.72,
+    -80.275
+   ],
+   "radius_m": 2200,
+   "wave": 2,
+   "wave2_not_run": "Google budget: first 10 areas cost $14.2 against an estimate of about $6"
+  },
+  {
+   "name": "South Miami",
+   "center": [
+    25.707,
+    -80.29
+   ],
+   "radius_m": 2000,
+   "wave": 2,
+   "wave2_not_run": "Google budget: first 10 areas cost $14.2 against an estimate of about $6"
+  },
+  {
+   "name": "Sunset Kendall",
+   "center": [
+    25.69,
+    -80.3
+   ],
+   "radius_m": 2000,
+   "wave": 2,
+   "wave2_not_run": "Google budget: first 10 areas cost $14.2 against an estimate of about $6"
+  },
+  {
+   "name": "Pinecrest",
+   "center": [
+    25.667,
+    -80.31
+   ],
+   "radius_m": 2000,
+   "wave": 2,
+   "wave2_not_run": "Google budget: first 10 areas cost $14.2 against an estimate of about $6"
+  }
+ ],
+ "subreddits": [
+  "FIU",
+  "Miami"
+ ],
+ "rcp_urls": [
+  "https://offcampushousing.fiu.edu/listing"
+ ],
+ "pm_radius_m": 3500,
+ "campus_radius_m": 900,
+ "city_words": [
+  "miami",
+  "sweetwater",
+  "doral",
+  "kendall",
+  "fiu",
+  "fl",
+  "florida"
+ ],
+ "extra_pm_sites": [],
+ "ils_hosts": [
+  "offcampushousing.fiu.edu"
+ ],
+ "neighborhood_sources": {
+  "note": "University City / Sweetwater: FIU off-campus housing information kit (housing.fiu.edu) and FIU CATS shuttle stops (Identity, 109 Tower, 4th Street Commons). Westchester, Fontainebleau, Tamiami / University Park, Sweetwater, Sunset-Kendall: StudentCrowd 'best neighborhoods for FIU students'. Dolphin / West Sweetwater, Flagami, Fontainebleau: addresses in FIU's own off-campus directory (Upland Park, 7 West, Fontainebleau Milton, Giovanna, Beekman). Doral and Bird Road: clusters of 10+ unit rental parcels in the Miami-Dade Property Appraiser layer, 2026-12-15. Centers = centroid of those parcel clusters."
+ },
+ "walk_target": {
+  "kind": "polygon",
+  "note": "FIU Modesto A. Maidique main campus: SW 8th St (N), SW 107th Ave (E), SW 17th St (S), and the west leg of East Campus Circle near the SW 113th Ave line (W). West of that line (Ocean Bank arena, soccer and softball fields, West 1-10 support buildings, hurricane center, court) and Pitbull Stadium south of SW 17th St are left out; Engineering Center (SW 107th Ave and Flagler) and Biscayne Bay are separate campuses. Corners and bends are OpenStreetMap nodes (2026-12-15).",
+  "points": [
+   [
+    25.76098,
+    -80.379
+   ],
+   [
+    25.76121,
+    -80.36855
+   ],
+   [
+    25.75298,
+    -80.3682
+   ],
+   [
+    25.75342,
+    -80.37256
+   ],
+   [
+    25.7527,
+    -80.37631
+   ],
+   [
+    25.75321,
+    -80.37871
+   ]
+  ],
+  "edge_names": [
+   "sw_8th_st",
+   "sw_107th_ave",
+   "sw_17th_st",
+   "sw_17th_st",
+   "sw_17th_st",
+   "east_campus_circle_west"
+  ]
+ },
+ "roster_top_n": 171
+}

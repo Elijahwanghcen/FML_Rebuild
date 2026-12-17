@@ -1,0 +1,413 @@
+{
+ "approved": "2026-12-16",
+ "basis": "Elijah (in chat, 2026-12-16): asked the managers of these 58 buildings and they said it was fine, as a student personal project. Their written replies are not on file here.",
+ "scope": "reading the public rent pages of these 58 buildings with a link back; robots.txt no longer a reason to leave them out. Other buildings or sites of the same managers are not included. Bot checks, 403s and logins are still never bypassed.",
+ "buildings": [
+  {
+   "campus": "arizona_state",
+   "objectID": "astria-tempe",
+   "name": "Astria Tempe",
+   "host": "astriatempe.com",
+   "url": "https://astriatempe.com/floor-plans/"
+  },
+  {
+   "campus": "arizona_state",
+   "objectID": "shorehaven",
+   "name": "Shorehaven",
+   "host": "liveshorehaven.com",
+   "url": "https://liveshorehaven.com/availability/"
+  },
+  {
+   "campus": "arizona_state",
+   "objectID": "suncadia-apartments",
+   "name": "Suncadia Apartments",
+   "host": "www.harborgroupmanagement.com",
+   "url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/floor-plans"
+  },
+  {
+   "campus": "fiu",
+   "objectID": "109-tower",
+   "name": "109 Tower",
+   "host": "109tower.com",
+   "url": "https://109tower.com/floor-plans/"
+  },
+  {
+   "campus": "fiu",
+   "objectID": "275-fontaine-parc",
+   "name": "275 Fontaine Parc",
+   "host": "www.harborgroupmanagement.com",
+   "url": "https://www.harborgroupmanagement.com/apartments/fl/miami/275-fontaine-parc/floor-plans"
+  },
+  {
+   "campus": "fiu",
+   "objectID": "the-flats-at-cityplace",
+   "name": "The Flats at CityPlace",
+   "host": "www.harborgroupmanagement.com",
+   "url": "https://www.harborgroupmanagement.com/apartments/fl/doral/the-flats"
+  },
+  {
+   "campus": "fiu",
+   "objectID": "sunset-way-apartments",
+   "name": "Sunset Way Apartments",
+   "host": "www.harborgroupmanagement.com",
+   "url": "https://www.harborgroupmanagement.com/apartments/fl/miami/sunset-way"
+  },
+  {
+   "campus": "florida",
+   "objectID": "zaya-gainesville",
+   "name": "Zaya Gainesville",
+   "host": "zayagainesville.com",
+   "url": "https://zayagainesville.com/floor-plans/"
+  },
+  {
+   "campus": "florida",
+   "objectID": "canopy-apartments",
+   "name": "Canopy Apartments",
+   "host": "canopygville.com",
+   "url": "https://canopygville.com/floor-plans/"
+  },
+  {
+   "campus": "florida",
+   "objectID": "pinewood-i",
+   "name": "Pinewood I",
+   "host": "www.pinewoodprop.com",
+   "url": "https://www.pinewoodprop.com/1-bedroom-1-bathroom-pw1"
+  },
+  {
+   "campus": "florida",
+   "objectID": "pinewood-terrace",
+   "name": "Pinewood Terrace",
+   "host": "www.pinewoodprop.com",
+   "url": "https://www.pinewoodprop.com/2-bedrooms-2-bathrooms-pinewood-terrace"
+  },
+  {
+   "campus": "florida",
+   "objectID": "pinewood-ii",
+   "name": "Pinewood II",
+   "host": "www.pinewoodprop.com",
+   "url": "https://www.pinewoodprop.com/home/pinewood-ii"
+  },
+  {
+   "campus": "michigan_state",
+   "objectID": "riverside-east-and-west",
+   "name": "Riverside East and West",
+   "host": "primehousinggroup.com",
+   "url": "https://primehousinggroup.com/pricing-snapshot/"
+  },
+  {
+   "campus": "michigan_state",
+   "objectID": "cedarview-east",
+   "name": "Cedarview East",
+   "host": "primehousinggroup.com",
+   "url": "https://primehousinggroup.com/pricing-snapshot/"
+  },
+  {
+   "campus": "michigan_state",
+   "objectID": "norwood-apartments",
+   "name": "Norwood Apartments",
+   "host": "primehousinggroup.com",
+   "url": "https://primehousinggroup.com/pricing-snapshot/"
+  },
+  {
+   "campus": "michigan_state",
+   "objectID": "stoddard-apartments",
+   "name": "Stoddard Apartments",
+   "host": "primehousinggroup.com",
+   "url": "https://primehousinggroup.com/pricing-snapshot/"
+  },
+  {
+   "campus": "michigan_state",
+   "objectID": "cedarbrook-apartments",
+   "name": "Cedarbrook Apartments",
+   "host": "primehousinggroup.com",
+   "url": "https://primehousinggroup.com/pricing-snapshot/"
+  },
+  {
+   "campus": "michigan_state",
+   "objectID": "cedarview-west",
+   "name": "Cedarview West",
+   "host": "primehousinggroup.com",
+   "url": "https://primehousinggroup.com/pricing-snapshot/"
+  },
+  {
+   "campus": "michigan_state",
+   "objectID": "lowebrook-apartments",
+   "name": "Lowebrook Apartments",
+   "host": "primehousinggroup.com",
+   "url": "https://primehousinggroup.com/pricing-snapshot/"
+  },
+  {
+   "campus": "michigan_state",
+   "objectID": "timber-lake-apartments",
+   "name": "Timber Lake Apartments",
+   "host": "www.liveattimberlakeapts.com",
+   "url": "https://www.liveattimberlakeapts.com/floor-plans"
+  },
+  {
+   "campus": "michigan_state",
+   "objectID": "stonehedge-apartments",
+   "name": "Stonehedge Apartments",
+   "host": "www.liveatstonehedgeapts.com",
+   "url": "https://www.liveatstonehedgeapts.com/floor-plans"
+  },
+  {
+   "campus": "minnesota",
+   "objectID": "tairrie-house",
+   "name": "Tairrie House",
+   "host": "www.dinnaken.com",
+   "url": "https://www.dinnaken.com/rates/"
+  },
+  {
+   "campus": "minnesota",
+   "objectID": "dinnaken-house",
+   "name": "Dinnaken House",
+   "host": "www.dinnaken.com",
+   "url": "https://www.dinnaken.com/rates/"
+  },
+  {
+   "campus": "minnesota",
+   "objectID": "fulton-townhomes",
+   "name": "Fulton Townhomes",
+   "host": "www.dinnaken.com",
+   "url": "https://www.dinnaken.com/rates/"
+  },
+  {
+   "campus": "minnesota",
+   "objectID": "argyle-house",
+   "name": "Argyle House",
+   "host": "www.dinnaken.com",
+   "url": "https://www.dinnaken.com/rates/"
+  },
+  {
+   "campus": "minnesota",
+   "objectID": "the-elysian",
+   "name": "The Elysian",
+   "host": "www.elysianapt.com",
+   "url": "https://www.elysianapt.com/floor-plans/"
+  },
+  {
+   "campus": "minnesota",
+   "objectID": "students-cooperative",
+   "name": "Students' Cooperative",
+   "host": "studentscoop.org",
+   "url": "https://studentscoop.org/"
+  },
+  {
+   "campus": "minnesota",
+   "objectID": "the-freund-haus",
+   "name": "The Freund Haus",
+   "host": "freundhaus.com",
+   "url": "https://freundhaus.com/freund-haus/"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "19-dutch",
+   "name": "19 Dutch",
+   "host": "www.19dutch.com",
+   "url": "https://www.19dutch.com/floor-plans/"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "the-morgan-at-provost-square",
+   "name": "The Morgan at Provost Square",
+   "host": "www.livethemorgan.com",
+   "url": "https://www.livethemorgan.com/floor-plans/"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "300-ashland",
+   "name": "300 Ashland",
+   "host": "www.twotreesny.com",
+   "url": "https://www.twotreesny.com/availabilities/apartments"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "125-court-street",
+   "name": "125 Court Street",
+   "host": "www.twotreesny.com",
+   "url": "https://www.twotreesny.com/availabilities/apartments"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "30-washington-street",
+   "name": "30 Washington Street",
+   "host": "www.twotreesny.com",
+   "url": "https://www.twotreesny.com/availabilities/apartments"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "20-fifth-avenue",
+   "name": "20 Fifth Avenue",
+   "host": "www.solil.com",
+   "url": "https://www.solil.com/residence/20-fifth-avenue/"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "96-fifth-avenue",
+   "name": "96 Fifth Avenue",
+   "host": "www.solil.com",
+   "url": "https://www.solil.com/residence/96-fifth-avenue/"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "145-east-16th-street",
+   "name": "145 East 16th Street",
+   "host": "www.solil.com",
+   "url": "https://www.solil.com/residence/145-east-16th-street/"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "26-grove-street",
+   "name": "26 Grove Street",
+   "host": "www.solil.com",
+   "url": "https://www.solil.com/residence/26-grove-street/"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "116-john",
+   "name": "116 John",
+   "host": "inspirejohnst.com",
+   "url": "https://inspirejohnst.com/"
+  },
+  {
+   "campus": "nyu",
+   "objectID": "the-suffolk",
+   "name": "The Suffolk",
+   "host": "thesuffolk.com",
+   "url": "https://thesuffolk.com/availability"
+  },
+  {
+   "campus": "ohio_state",
+   "objectID": "94-e-18th-ave",
+   "name": "94 E 18th Ave",
+   "host": "www.hometeamproperties.net",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings"
+  },
+  {
+   "campus": "ohio_state",
+   "objectID": "96-e-woodruff-ave",
+   "name": "96 E Woodruff Ave",
+   "host": "www.hometeamproperties.net",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings"
+  },
+  {
+   "campus": "ohio_state",
+   "objectID": "1907-summit-st",
+   "name": "1907 Summit St",
+   "host": "www.hometeamproperties.net",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings"
+  },
+  {
+   "campus": "ohio_state",
+   "objectID": "lantern-square-apartments",
+   "name": "Lantern Square Apartments",
+   "host": "www.hometeamproperties.net",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings"
+  },
+  {
+   "campus": "ohio_state",
+   "objectID": "53-w-8th-ave",
+   "name": "53 W 8th Ave",
+   "host": "www.hometeamproperties.net",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings"
+  },
+  {
+   "campus": "ohio_state",
+   "objectID": "192-w-norwich-ave",
+   "name": "192 W Norwich Ave",
+   "host": "www.hometeamproperties.net",
+   "url": "https://www.hometeamproperties.net/for-rent/available-fall/all-unit-listings"
+  },
+  {
+   "campus": "ohio_state",
+   "objectID": "the-canterbury",
+   "name": "The Canterbury",
+   "host": "www.harborgroupmanagement.com",
+   "url": "https://www.harborgroupmanagement.com/apartments/oh/columbus/the-canterbury/floor-plans"
+  },
+  {
+   "campus": "ohio_state",
+   "objectID": "kingsbury-plaza",
+   "name": "Kingsbury Plaza",
+   "host": "www.harborgroupmanagement.com",
+   "url": "https://www.harborgroupmanagement.com/apartments/oh/columbus/kingsbury-plaza/floor-plans"
+  },
+  {
+   "campus": "ohio_state",
+   "objectID": "iuka-park-commons",
+   "name": "Iuka Park Commons",
+   "host": "www.iukaparkcommons.com",
+   "url": "https://www.iukaparkcommons.com/overview/"
+  },
+  {
+   "campus": "purdue",
+   "objectID": "barrington-west-apartments",
+   "name": "Barrington West Apartments",
+   "host": "www.barringtonwestapartments.com",
+   "url": "https://www.barringtonwestapartments.com/"
+  },
+  {
+   "campus": "texas_am",
+   "objectID": "the-aria-at-college-station",
+   "name": "The Aria at College Station",
+   "host": "theariastudentliving.com",
+   "url": "https://theariastudentliving.com/floor-plans/"
+  },
+  {
+   "campus": "texas_am",
+   "objectID": "tower-park-apartments",
+   "name": "Tower Park Apartments",
+   "host": "towerparkapts.com",
+   "url": "https://towerparkapts.com/tower-park-apartments-floor-plans/"
+  },
+  {
+   "campus": "texas_am",
+   "objectID": "the-landing-college-station",
+   "name": "The Landing College Station",
+   "host": "thelandingcollegestation.com",
+   "url": "https://thelandingcollegestation.com/floor-plans/"
+  },
+  {
+   "campus": "ucf",
+   "objectID": "waterford-landing-condominium",
+   "name": "Waterford Landing Condominium",
+   "host": "floridahomegrouprealty.com",
+   "url": "https://floridahomegrouprealty.com/en/mls-properties/property/2550-n-alafaya-trail-unit-10202-o6444515/"
+  },
+  {
+   "campus": "ucf",
+   "objectID": "windmill-point",
+   "name": "Windmill Point",
+   "host": "floridahomegrouprealty.com",
+   "url": "https://floridahomegrouprealty.com/en/mls-properties/property/2541-n-alafaya-trail-unit-79-o6458042/"
+  },
+  {
+   "campus": "ucf",
+   "objectID": "royal-vista-townhomes",
+   "name": "Royal Vista Townhomes",
+   "host": "houseswithhart.net",
+   "url": "https://houseswithhart.net/home-search/listings/7930420519217415846-2018-ROYAL-VISTA-CT"
+  },
+  {
+   "campus": "ucf",
+   "objectID": "branchwood",
+   "name": "Branchwood",
+   "host": "www.harborgroupmanagement.com",
+   "url": "https://www.harborgroupmanagement.com/apartments/fl/winter-park/branchwood/floor-plans"
+  },
+  {
+   "campus": "ucf",
+   "objectID": "the-flats-at-avalon-park",
+   "name": "The Flats At Avalon Park",
+   "host": "avalon-park-tc1.myrazz.site",
+   "url": "https://avalon-park-tc1.myrazz.site/models"
+  },
+  {
+   "campus": "washington",
+   "objectID": "augusta-apartments",
+   "name": "Augusta Apartments",
+   "host": "www.bozzuto.com",
+   "url": "https://www.bozzuto.com/apartments-for-rent/wa/seattle/augusta-apartments/"
+  }
+ ]
+}

@@ -1,0 +1,1893 @@
+[
+ {
+  "objectID": "hub-state-street",
+  "property_name": "Hub State Street",
+  "address": "111 S Salisbury St, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_c0234d2d",
+  "backend": "text_rows",
+  "url": "https://huboncampus.com/west-lafayette-state-street/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "note": "starting price plus fees; the page does not say per person or per unit (its unit map lists single beds)",
+   "patterns": [
+    {
+     "beds": 0,
+     "pattern": "\\(img: (?P<name>(?:Murphy|Studio)[^)]{0,30})\\) (?:(?:Last Unit Available|[\\w ]{1,6} Spots? Left(?: Until Sold Out!)?|Going Fast!) )?(?:\\S{1,3} )+?1 Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) SF Starting at \\$(?P<price>[\\d,]+)",
+     "price_basis": "advertised_from"
+    },
+    {
+     "pattern": "\\(img: (?P<name>\\dx\\d[^)]{0,30})\\) (?:(?:Last Unit Available|[\\w ]{1,6} Spots? Left(?: Until Sold Out!)?|Going Fast!) )?(?:\\S{1,3} )+?(?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) SF Starting at \\$(?P<price>[\\d,]+)",
+     "price_basis": "advertised_from"
+    },
+    {
+     "pattern": "(?:may vary\\.|Matches|Going Fast!) (?P<name>\\d [xX] \\d) (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) SF Starting at \\$(?P<price>[\\d,]+)",
+     "price_basis": "advertised_from"
+    },
+    {
+     "beds": 0,
+     "pattern": "\\(img: (?P<name>(?:Murphy|Studio)[^)]{0,30})\\) (?:(?:Last Unit Available|[\\w ]{1,6} Spots? Left(?: Until Sold Out!)?|Going Fast!) )?(?:\\S{1,3} )+?1 Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) SF Call for availability",
+     "price_basis": "base",
+     "note": "call for availability"
+    },
+    {
+     "pattern": "\\(img: (?P<name>\\dx\\d[^)]{0,30})\\) (?:(?:Last Unit Available|[\\w ]{1,6} Spots? Left(?: Until Sold Out!)?|Going Fast!) )?(?:\\S{1,3} )+?(?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) SF Call for availability",
+     "price_basis": "base",
+     "note": "call for availability"
+    },
+    {
+     "pattern": "(?:may vary\\.|Matches|Going Fast!) (?P<name>\\d [xX] \\d) (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) SF Call for availability",
+     "price_basis": "base",
+     "note": "call for availability"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "hub-chauncey",
+  "property_name": "Hub Chauncey",
+  "address": "135 S Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_b442992a",
+  "backend": "text_rows",
+  "url": "https://huboncampus.com/west-lafayette-chauncey/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "note": "rent is per person",
+   "patterns": [
+    {
+     "pattern": "SIGN NOW FOR \\$?(?P<price>\\d,?\\d{3})! (?:(?!SIGN NOW).){0,60}?(?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) SF",
+     "label": "{beds} Bed {baths} Bath, {sqft} SF",
+     "price_basis": "advertised_from",
+     "note": "limited-time sign-now rate shown on the plan card"
+    },
+    {
+     "pattern": "(?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) SF Call for pricing",
+     "label": "{beds} Bed {baths} Bath, {sqft} SF",
+     "note": "call for pricing"
+    },
+    {
+     "pattern": "Studio (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) SF Call for pricing",
+     "beds": 0,
+     "label": "Studio, {sqft} SF",
+     "note": "call for pricing"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "fuse-apartments",
+  "property_name": "Fuse Apartments",
+  "address": "720 Northwestern Avenue, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_fba653f5",
+  "backend": "text_rows",
+  "url": "https://fuse-living.com/rates-floorplans/",
+  "params": {
+   "fetch": "render",
+   "note": "rent is per person",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:(?P<beds>\\d) Bedroom|Studio) (?:(?P<baths>\\d)(?:½)? Bath)?)[^$]{0,12}? \\$ ?(?P<price>[\\d,]{3,6}) \\*"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "lark-west-lafayette",
+  "property_name": "Lark West Lafayette",
+  "address": "3800 Campus Suites Blvd, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_00e5df90",
+  "backend": "ion_wp_rates",
+  "url": "https://larkwestlafayette.com/rates-floorplans/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "alight-west-lafayette",
+  "property_name": "Alight West Lafayette",
+  "address": "2243 Sagamore Pky W, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_a94fabb6",
+  "backend": "ion_wp_rates",
+  "url": "https://alight-westlafayette.com/rates-floorplans/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "redpoint-west-lafayette",
+  "property_name": "Redpoint West Lafayette",
+  "address": "2900 Snowdrop Drive, West Lafayette, IN 47906, USA",
+  "building_type": "student_housing",
+  "source_id": "src_2c4a4622",
+  "backend": "ion_wp_rates",
+  "url": "https://redpoint-westlafayette.com/rates-floorplans/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "rise-on-chauncey",
+  "property_name": "Rise on Chauncey",
+  "address": "100 South Chauncey Avenue, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_54c86de9",
+  "backend": "entrata_pp",
+  "url": "https://entrata.riseonchauncey.com/west-lafayette/rise-on-chauncey/student/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "chauncey-square",
+  "property_name": "Chauncey Square",
+  "address": "102 N Chauncey Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_4608cdc4",
+  "backend": "entrata_pp",
+  "url": "https://chaunceysquareapts.prospectportal.com/west-lafayette/chauncey-square/student/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "victory-on-salisbury",
+  "property_name": "Victory on Salisbury",
+  "address": "300 N Salisbury St, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_1097493a",
+  "backend": "entrata_pp",
+  "url": "https://entrata.victoryonsalisbury.com/west-lafayette/victory-on-salisbury/student/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "station-21",
+  "property_name": "Station 21",
+  "address": "2110 McCormick Rd, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_68f8e292",
+  "backend": "entrata_pp",
+  "url": "https://station21.prospectportal.com/west-lafayette/station-21/student/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "village-west",
+  "property_name": "Village West",
+  "address": "2353 Willowbrook Drive, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_c820ab32",
+  "backend": "entrata_pp",
+  "url": "https://livevillagewestwl.prospectportal.com/west-lafayette/village-west/student/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "wabash-lofts",
+  "property_name": "Wabash Lofts",
+  "address": "3630 Paramount Dr, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_c958cd08",
+  "backend": "entrata_pp",
+  "url": "https://www.wabashlofts.com/west-lafayette/wabash-lofts/student/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-ivy-towns-flats",
+  "property_name": "The Ivy Towns + Flats",
+  "address": "2080 Foxglove Way, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_3027d38d",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.theivytownsandflats.com/west-lafayette/the-ivy-towns-flats/conventional/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-cottages-on-lindberg",
+  "property_name": "The Cottages on Lindberg",
+  "address": "2191 Mida Dr, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_1e02e87a",
+  "backend": "entrata_pp",
+  "url": "https://www.thecottagesonlindberg.com/w-lafayette/the-cottages-on-lindberg/student/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-lodge-on-the-trail",
+  "property_name": "The Lodge on the Trail",
+  "address": "2101 Cumberland Avenue, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_e256779b",
+  "backend": "entrata_pp",
+  "url": "https://entratasnipit.lodgetrailpurdue.com/west-lafayette/lodge-on-the-trail/student/",
+  "params": {
+   "label_keep": "\\(Private\\)"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "district-1869",
+  "property_name": "District 1869",
+  "address": "2550 Cumberland Ave, West Lafayette, IN 47906, USA",
+  "building_type": "apartment",
+  "source_id": "src_dfbb3c27",
+  "backend": "entrata_fp_cards",
+  "url": "https://apply.livedistrict1869.com/west-lafayette/district-1869/conventional/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "marq",
+  "property_name": "MARQ",
+  "address": "101 Main St, Lafayette, IN 47901, USA",
+  "building_type": "apartment",
+  "source_id": "src_b0e763ae",
+  "backend": "entrata_fp_cards",
+  "url": "https://apply.liveatmarqapts.com/lafayette/marq/conventional/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "cypress-square-apartments",
+  "property_name": "Cypress Square Apartments",
+  "address": "301 Ravenwood Ln, Lafayette, IN 47909, USA",
+  "building_type": "apartment",
+  "source_id": "src_4dbb1255",
+  "backend": "entrata_fp_cards",
+  "url": "https://apply.livecypresssquareapts.com/lafayette/cypress-square-apartments/conventional/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-standard-at-west-lafayette",
+  "property_name": "The Standard at West Lafayette",
+  "address": "220 W Wood St, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_7ac888bb",
+  "backend": "landmark",
+  "url": "https://www.thestandardwestlafayette.com/floorplans/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "collegiate-communities",
+  "property_name": "Collegiate Communities",
+  "address": "705 Evergreen St, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_247666ca",
+  "backend": "text_rows",
+  "url": "https://www.collegiatecommunities.com/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "note": "rent is per person",
+   "patterns": [
+    {
+     "pattern": "Learn More \\(img: [^)]+\\) (?P<name>[\\w. ]+?) (?:Studio|(?P<beds>\\d) Bed) \\| (?P<baths>[\\d.]+) Bath Starting At: \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "\\(img: [^)]+\\) (?P<name>[\\w. ]+?) (?:Studio|(?P<beds>\\d) Bed) \\| (?P<baths>[\\d.]+) Bath Starting At: \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "\\(img: [^)]+\\) (?P<name>[\\w. ]+?) (?:Studio|(?P<beds>\\d) Bed) \\| (?P<baths>[\\d.]+) Bath Sold Out",
+     "note": "sold out"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "campus-edge-on-pierce",
+  "property_name": "Campus Edge on Pierce",
+  "address": "134 Pierce St, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_aaa02116",
+  "backend": "text_rows",
+  "url": "https://www.americancampus.com/student-apartments/in/west-lafayette/campus-edge-on-pierce/floor-plans",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "note": "per installment / person",
+   "patterns": [
+    {
+     "pattern": "\\(img: [^)]+floorplan image\\) (?P<name>(?:(?P<beds>\\d) Bed|Studio)[ -]+(?P<baths>[\\d.]+) Bath[^$]{0,30}?) Empty heading \\$(?P<price>[\\d,]+)(?:-\\$(?P<price_hi>[\\d,]+))?"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "yugo-west-lafayette-river-market",
+  "property_name": "Yugo West Lafayette River Market",
+  "address": "221 E State St, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_ed032029",
+  "backend": "yugo_rsc",
+  "url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market/rooms",
+  "params": {
+   "gtm_name": "Yugo West Lafayette River Market"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "southridge-commons",
+  "property_name": "Southridge Commons",
+  "address": "2319 Old Romney Rd, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_6089aa66",
+  "backend": "g5_graphql_floorplans",
+  "url": "https://www.liveatsouthridgecommons.com/apartments/in/lafayette/floor-plans",
+  "params": {
+   "location_urn": "g5-cl-1oqn1tzjhc-gray-residential-llc-lafayette-in"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "university-crossing",
+  "property_name": "University Crossing",
+  "address": "2601 Soldiers Home Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_4eb39eac",
+  "backend": "appfolio_units",
+  "url": "https://abbottpropertiesmultifamily.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "2601 Soldiers Home Rd"
+   ],
+   "split_listings": true
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "churchwood-apartments",
+  "property_name": "Churchwood Apartments",
+  "address": "320 Chapel Dr, Lafayette, IN 47909",
+  "building_type": "apartment",
+  "source_id": "src_0e0b2fc3",
+  "backend": "appfolio_units",
+  "url": "https://titanmanagementgroup.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "320 Chapel Dr",
+    "320 Chapel Drive"
+   ],
+   "split_listings": true
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-oasis",
+  "property_name": "The Oasis",
+  "address": "3579 Genoa Drive, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_7ea4ac62",
+  "backend": "appfolio_units",
+  "url": "https://titanmanagementgroup.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "3579 Genoa Drive",
+    "3579 Genoa Dr"
+   ],
+   "split_listings": true
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-manhattan",
+  "property_name": "The Manhattan",
+  "address": "1422 Main St, Lafayette, IN 47901",
+  "building_type": "apartment",
+  "source_id": "src_0572e883",
+  "backend": "text_rows",
+  "url": "https://titanpropertymanagement.co/properties/the-manhattan/",
+  "params": {
+   "price_basis": "listed_unit",
+   "note": "Titan's page, 'listed as of 2 November 2026'; on 2026-12-15 the loaded page says fully leased",
+   "prefer": {
+    "backend": "appfolio_units",
+    "url": "https://titanmanagementgroup.appfolio.com/listings",
+    "params": {
+     "address_match": [
+      "1422 Main Street",
+      "1422 Main St"
+     ],
+     "split_listings": true
+    }
+   },
+   "patterns": [
+    {
+     "pattern": "as of (?P<avail>2 November 2026) (?:(?!\\$).)*\\$(?P<price>[\\d,]+) Rent (?P<name>1422 Main Street, Unit #\\w+) .{0,40}?Bed / bath (?P<beds>\\d) bd / (?P<baths>[\\d.]+) ba Sq ft (?P<sqft>[\\d,]+)"
+    }
+   ],
+   "empty_label": "manager page lists no open apartment"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "cityview-apartments",
+  "property_name": "Cityview Apartments",
+  "address": "518 Jefferson St",
+  "building_type": "apartment",
+  "source_id": "src_d52ce7e5",
+  "backend": "appfolio_units",
+  "url": "https://titanmanagementgroup.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "518 Jefferson Street",
+    "518 Jefferson St"
+   ],
+   "split_listings": true
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "fulton-place",
+  "property_name": "Fulton Place",
+  "address": "1510 N 10th St, Lafayette, IN 47904, USA",
+  "building_type": "apartment",
+  "source_id": "src_c011cb30",
+  "backend": "appfolio_units",
+  "url": "https://titanmanagementgroup.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "1510 N 10th",
+    "1510 North 10th"
+   ],
+   "split_listings": true
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "continuum",
+  "property_name": "Continuum",
+  "address": "100 Foundry Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_0e5a738e",
+  "backend": "text_rows",
+  "url": "https://homeiscontinuum.com/floor-plans/",
+  "params": {
+   "price_basis": "advertised_from",
+   "note": "site prints 'starting at' hundreds only, by unit type ($1600s)",
+   "patterns": [
+    {
+     "pattern": "Starting At: Studio - \\$(?P<price>\\d{4})s",
+     "name": "Studio",
+     "beds": 0
+    },
+    {
+     "pattern": "1 Bed - \\$(?P<price>\\d{4})s",
+     "name": "1 Bedroom",
+     "beds": 1
+    },
+    {
+     "pattern": "2 Bed - \\$(?P<price>\\d{4})s",
+     "name": "2 Bedroom",
+     "beds": 2
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "compass-flats",
+  "property_name": "Compass Flats",
+  "address": "1620 Compass Flats Ct, Lafayette, IN 47905",
+  "building_type": "apartment",
+  "source_id": "src_cfa11aeb",
+  "backend": "text_rows",
+  "url": "https://compass-flats.securecafe.com/onlineleasing/compass-flats/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "aviada",
+  "property_name": "Aviada",
+  "address": "4150 Yeager Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_4db9e93d",
+  "backend": "text_rows",
+  "url": "https://www.aviadaapts.com/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?: \\d+ Available)? Starting at \\$(?P<price>[\\d,]+)"
+    },
+    {
+     "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?! \\d+ Available| Starting)",
+     "price_basis": "base"
+    }
+   ],
+   "price_basis": "advertised_from"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "redwood-lafayette",
+  "property_name": "Redwood Lafayette",
+  "address": "3000 Tantara Way, Lafayette, IN 47909",
+  "building_type": "apartment",
+  "source_id": "src_e4a96874",
+  "backend": "text_rows",
+  "url": "https://byredwood.securecafe.com/onlineleasing/redwood-lafayette/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "happy-hollow-apartments",
+  "property_name": "Happy Hollow Apartments",
+  "address": "2410 Happy Hollow Road, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_b8141efa",
+  "backend": "text_rows",
+  "url": "https://abbottpropertiesmultifamily.appfolio.com/listings",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "RENT \\$(?P<price>[\\d,]+) Square Feet (?P<sqft>[\\d,]+) Bed / Bath (?P<beds>\\d) bd / (?P<baths>[\\d.]+) ba Available (?P<avail>\\S+) (?:(?!RENT).){0,200}?(?P<name>[\\w-]+ (?:Flat|Townhome|Apartment)) at Happy Hollow",
+     "label": "{name} at Happy Hollow",
+     "note": "manager's portal"
+    }
+   ],
+   "empty_label": "no Happy Hollow unit listed today"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "faith-west-apartments",
+  "property_name": "Faith West Apartments",
+  "address": "1920 Northwestern Avenue, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_872607bd",
+  "backend": "text_rows",
+  "url": "https://www.faithlafayette.org/faith-west-housing/floor-plans-availability",
+  "params": {
+   "fetch": "auto",
+   "price_basis": "advertised_range",
+   "note": "rent per person",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?P<beds>\\d) Bedroom, (?P<baths>\\d) Bathroom) \\$(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))? (?P<sqft>[\\d,]+)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "crosswalk-commons",
+  "property_name": "Crosswalk Commons",
+  "address": "925 Hilltop Drive, West Lafayette, IN 47906",
+  "building_type": "student_housing",
+  "source_id": "src_fb375775",
+  "backend": "text_rows",
+  "url": "https://crosswalkcommons.com/1-2-4-bedroom-apartments-floorplans/",
+  "params": {
+   "fetch": "auto",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) bedroom, (?P<baths>\\d) bath, (?P<name>\\d) persons? Available [\\w ,]+? \\$(?P<price>[\\d,]+) per bed",
+     "label": "{beds} Bedroom, {baths} Bath, {name} person(s)",
+     "note": "per bed, plus $90 monthly"
+    },
+    {
+     "pattern": "(?P<beds>\\d) bedroom, (?P<baths>\\d) bath, (?P<name>\\d) persons? Sold Out",
+     "label": "{beds} Bedroom, {baths} Bath, {name} person(s)",
+     "note": "sold out"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "richfield-of-west-lafayette",
+  "property_name": "Richfield of West Lafayette",
+  "address": "2300 Yeager Rd, West Lafayette, IN 47906, USA",
+  "building_type": "apartment",
+  "source_id": "src_f51e0626",
+  "backend": "text_rows",
+  "url": "https://www.richfieldwestlafayette.com/floorplans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:One|Two|Three) Bedroom (?:Apartment|Townhome)) (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) Sq\\. Ft\\. Inquire for details"
+    },
+    {
+     "pattern": "(?P<name>(?:One|Two|Three) Bedroom (?:Apartment|Townhome)) (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) Sq\\. Ft\\. \\d+ Available .{0,200}?Starting at \\$(?P<price>[\\d,]+)",
+     "price_basis": "advertised_from"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "fowler-apartments",
+  "property_name": "Fowler Apartments",
+  "address": "407 Ferry St, Lafayette, IN 47901, USA",
+  "building_type": "apartment",
+  "source_id": "src_e97692e1",
+  "backend": "text_rows",
+  "url": "https://www.fowlerapartments.com/floorplans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:One|Two|Three) Bedroom Apartment(?: I+V?)?) (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) Sq\\. Ft\\. \\d+ Available .{0,200}?Starting at \\$(?P<price>[\\d,]+)",
+     "price_basis": "advertised_from"
+    },
+    {
+     "pattern": "(?P<name>(?:One|Two|Three) Bedroom Apartment(?: I+V?)?) (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+) Sq\\. Ft\\. Inquire for details"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "state-street-commons",
+  "property_name": "State Street Commons",
+  "address": "120 Andrew Pl, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_73298e6b",
+  "backend": "text_rows",
+  "url": "https://fratelloproperties.org/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "Commons\\W+(?P<name>Studio)\\b",
+     "beds": 0
+    },
+    {
+     "pattern": "Commons\\W+Studio\\W+2 (?P<name>Bedrooms)",
+     "beds": 2,
+     "label": "2 Bedroom"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "andrew-place-commons",
+  "property_name": "Andrew Place Commons",
+  "address": "132 Andrew Pl, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_73298e6b",
+  "backend": "text_rows",
+  "url": "https://fratelloproperties.org/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "Commons\\W+(?P<name>Studio)\\b",
+     "beds": 0
+    },
+    {
+     "pattern": "Commons\\W+Studio\\W+2 (?P<name>Bedrooms)",
+     "beds": 2,
+     "label": "2 Bedroom"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "riverwyn-on-the-wabash",
+  "property_name": "Riverwyn on the Wabash",
+  "address": "400 N River Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_dc812a9a",
+  "backend": "rentcafe_cards",
+  "url": "https://www.riverwynapartments.com/floorplans",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "salem-courthouse",
+  "property_name": "Salem Courthouse",
+  "address": "3001 Courthouse Dr E, West Lafayette, IN 47906, USA",
+  "building_type": "apartment",
+  "source_id": "src_02cbb964",
+  "backend": "jonah_detail_json",
+  "url": "https://www.salemcourthouse.com/floorplans/",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-lumen",
+  "property_name": "The Lumen",
+  "address": "1561 Harrison St, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_35345d34",
+  "backend": "text_rows",
+  "url": "https://lumenapt.com/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_from",
+   "urls": [
+    "https://lumenapt.com/floorplans/a1g/",
+    "https://lumenapt.com/floorplans/a2g/",
+    "https://lumenapt.com/floorplans/a3g/",
+    "https://lumenapt.com/floorplans/a4g/",
+    "https://lumenapt.com/floorplans/b1g/",
+    "https://lumenapt.com/floorplans/b2g/",
+    "https://lumenapt.com/floorplans/t1-f/",
+    "https://lumenapt.com/floorplans/t2-1/",
+    "https://lumenapt.com/floorplans/t2-2/"
+   ],
+   "patterns": [
+    {
+     "pattern": "Blog (?P<name>[A-Z][\\w ]{2,30}?) Starting at \\$(?P<price>[\\d,]+) (?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath • (?P<sqft>[\\d,]+) Sq"
+    },
+    {
+     "pattern": "Blog (?P<name>[A-Z][\\w ]{2,30}?) (?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath • (?P<sqft>[\\d,]+) Sq"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-gibson",
+  "property_name": "The Gibson",
+  "address": "530 Main St, Lafayette, IN 47901, USA",
+  "building_type": "apartment",
+  "source_id": "src_36281a34",
+  "backend": "text_rows",
+  "url": "http://thegibsononmain.com/residences",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<name>Residence \\d\\w) (?:(?P<beds>\\d) bedroom|Studio) \\| (?P<baths>[\\d.]+) bathroom \\| (?P<sqft>[\\d,]+) sqft(?: \\((?P<avail>Available [^)]+)\\))?"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "global-village-apartments",
+  "property_name": "Global Village Apartments",
+  "address": "139 Northwestern Ave, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_45605d90",
+  "backend": "text_rows",
+  "url": "https://globalvillageapts.com/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "\\$(?P<price>[\\d,]+)/month for a (?P<name>second-floor studio|third-floor studio with vaulted ceilings)",
+     "beds": 0,
+     "label": "Studio ({name})"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "raymer-historic-1115-brown",
+  "property_name": "Raymer Historic - 1115 Brown",
+  "address": "1115 Brown St, Lafayette, IN 47904, USA",
+  "building_type": "apartment",
+  "source_id": "src_1b5e638d",
+  "backend": "text_rows",
+  "url": "https://raymerhistoricapartments.com/upcoming-availables",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) (?:bedroom|BR)[^$]{0,80}\\$(?P<price>[\\d,]+)",
+     "name": "Apartment"
+    }
+   ],
+   "empty_label": "manager page lists no open apartment"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "835-main",
+  "property_name": "835 Main",
+  "address": "835 Main St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_2c32778a",
+  "backend": "text_rows",
+  "url": "https://bwparks.com/property/",
+  "params": {
+   "urls": [
+    "https://bwparks.com/property/",
+    "https://bwparks.com/property/page/2/"
+   ],
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only); all utilities and Wi-Fi included",
+   "patterns": [
+    {
+     "pattern": "835 Main St\\. Apt\\. #?(?P<name>\\d+) Lafayette,? IN \\d{5} \\$(?P<price>[\\d,]+)",
+     "label": "Apt {name}",
+     "beds": 1,
+     "baths": 1
+    }
+   ],
+   "empty_label": "no unit at 835 Main St listed today"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "historic-downtown-apartments-ii",
+  "property_name": "Historic Downtown Apartments II",
+  "address": "1123 Main St, Lafayette, IN 47901",
+  "building_type": "apartment",
+  "source_id": "src_0dc16d2e",
+  "backend": "text_rows",
+  "url": "https://bwparks.com/property/",
+  "params": {
+   "urls": [
+    "https://bwparks.com/property/",
+    "https://bwparks.com/property/page/2/"
+   ],
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "patterns": [
+    {
+     "pattern": "1123 Main St(?:reet)?\\.? (?:Apt\\.|Unit)? ?#?(?P<name>\\w+),? Lafayette,? IN \\d{5} \\$(?P<price>[\\d,]+)",
+     "label": "Apt {name}"
+    }
+   ],
+   "empty_label": "no unit at 1123 Main St listed today"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "419-vine-morris-rentals",
+  "property_name": "419 Vine (Morris Rentals)",
+  "address": "419 Vine St, West Lafayette, IN 47906, USA",
+  "building_type": "apartment",
+  "source_id": "src_8e7f5e02",
+  "backend": "text_rows",
+  "url": "http://www.morrisrentals.com/bedrooms-2",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "419 (?:S\\.? |South )?Vine[^$]{0,120}\\$(?P<price>[\\d,]+)",
+     "name": "419 Vine"
+    }
+   ],
+   "empty_label": "manager page lists no open apartment"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "prospect-hill-apartments",
+  "property_name": "Prospect Hill Apartments",
+  "address": "303 S 9th St, Lafayette, IN 47901, USA",
+  "building_type": "apartment",
+  "source_id": "src_1556267a",
+  "backend": "text_rows",
+  "url": "https://hunterrvp.securecafe.com/onlineleasing/regency-springs/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "Prospect Hill - (?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "Prospect Hill - (?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "river-walk-apartments",
+  "property_name": "River Walk Apartments",
+  "address": "1732 N 9th St Rd, Lafayette, IN 47904, USA",
+  "building_type": "apartment",
+  "source_id": "src_2da924cc",
+  "backend": "text_rows",
+  "url": "http://www.riverwalkapartmenthomes.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "sq ft",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at River Walk Apartments(?: Apartments?| Apartment Homes)?|now|Waitlist|, \\d{4}|\\d/\\d+\\.) (?P<name>(?:(?!·|Lease)\\S+ ){1,7}?)(?:(?P<beds>\\d) Bedrooms?|Studio) · (?P<baths>[\\d.]+) Baths? · (?P<sqft>[\\d,]+) sq ft(?: approx\\.)?(?: · \\$(?P<price>[\\d,]+)/month)?(?= · (?P<avail>Join Waitlist|No units available right now|Available (?:now|\\w+ \\d+, \\d{4}))?)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "beau-jardin-apartments",
+  "property_name": "Beau Jardin Apartments",
+  "address": "2550 Yeager Rd #22, West Lafayette, IN 47906, USA",
+  "building_type": "apartment",
+  "source_id": "src_0199a891",
+  "backend": "text_rows",
+  "url": "http://www.beaujardinapartments.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "sq ft",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at Beau Jardin(?: Apartments?| Apartment Homes)?|now|Waitlist|, \\d{4}|\\d/\\d+\\.) (?P<name>(?:(?!·|Lease)\\S+ ){1,7}?)(?:(?P<beds>\\d) Bedrooms?|Studio) · (?P<baths>[\\d.]+) Baths? · (?P<sqft>[\\d,]+) sq ft(?: approx\\.)?(?: · \\$(?P<price>[\\d,]+)/month)?(?= · (?P<avail>Join Waitlist|No units available right now|Available (?:now|\\w+ \\d+, \\d{4}))?)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "nobb-hill-apartments",
+  "property_name": "Nobb Hill Apartments",
+  "address": "1200 Happy Hollow Road, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_50c7e3da",
+  "backend": "text_rows",
+  "url": "http://www.nobbhillapartments.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "sq ft",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at Nobb Hill Apartments(?: Apartments?| Apartment Homes)?|now|Waitlist|, \\d{4}|\\d/\\d+\\.) (?P<name>(?:(?!·|Lease)\\S+ ){1,7}?)(?:(?P<beds>\\d) Bedrooms?|Studio) · (?P<baths>[\\d.]+) Baths? · (?P<sqft>[\\d,]+) sq ft(?: approx\\.)?(?: · \\$(?P<price>[\\d,]+)/month)?(?= · (?P<avail>Join Waitlist|No units available right now|Available (?:now|\\w+ \\d+, \\d{4}))?)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "mayfair-village-apartments",
+  "property_name": "Mayfair Village Apartments",
+  "address": "2450 Sycamore Lane, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_e8e06d72",
+  "backend": "text_rows",
+  "url": "https://www.mayfairvillageapartments.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "sq ft",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at Mayfair Village(?: Apartments?| Apartment Homes)?|now|Waitlist|, \\d{4}|\\d/\\d+\\.) (?P<name>(?:(?!·|Lease)\\S+ ){1,7}?)(?:(?P<beds>\\d) Bedrooms?|Studio) · (?P<baths>[\\d.]+) Baths? · (?P<sqft>[\\d,]+) sq ft(?: approx\\.)?(?: · \\$(?P<price>[\\d,]+)/month)?(?= · (?P<avail>Join Waitlist|No units available right now|Available (?:now|\\w+ \\d+, \\d{4}))?)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "peppermill-village-apartments",
+  "property_name": "Peppermill Village Apartments",
+  "address": "3303 Peppermill Dr, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_7b266980",
+  "backend": "text_rows",
+  "url": "http://www.peppermillvillageapartments.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "sq ft",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at Peppermill Village(?: Apartments?| Apartment Homes)?|now|Waitlist|, \\d{4}|\\d/\\d+\\.) (?P<name>(?:(?!·|Lease)\\S+ ){1,7}?)(?:(?P<beds>\\d) Bedrooms?|Studio) · (?P<baths>[\\d.]+) Baths? · (?P<sqft>[\\d,]+) sq ft(?: approx\\.)?(?: · \\$(?P<price>[\\d,]+)/month)?(?= · (?P<avail>Join Waitlist|No units available right now|Available (?:now|\\w+ \\d+, \\d{4}))?)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "south-street-lofts",
+  "property_name": "South Street Lofts",
+  "address": "6 S 4th St, Lafayette, IN 47901, USA",
+  "building_type": "apartment",
+  "source_id": "src_897a25ce",
+  "backend": "text_rows",
+  "url": "http://southstreetlofts.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "sq ft",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at South Street Lofts(?: Apartments?| Apartment Homes)?|now|Waitlist|, \\d{4}|\\d/\\d+\\.) (?P<name>(?:(?!·|Lease)\\S+ ){1,7}?)(?:(?P<beds>\\d) Bedrooms?|Studio) · (?P<baths>[\\d.]+) Baths? · (?P<sqft>[\\d,]+) sq ft(?: approx\\.)?(?: · \\$(?P<price>[\\d,]+)/month)?(?= · (?P<avail>Join Waitlist|No units available right now|Available (?:now|\\w+ \\d+, \\d{4}))?)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-bluffs-apartments",
+  "property_name": "The Bluffs Apartments",
+  "address": "305 Montefiore St, Lafayette, IN 47905, USA",
+  "building_type": "apartment",
+  "source_id": "src_6bd5e010",
+  "backend": "text_rows",
+  "url": "https://www.thebluffsapartmenthomes.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "sq ft",
+   "patterns": [
+    {
+     "pattern": "(?:Floor plans at The Bluffs(?: Apartments?| Apartment Homes)?|now|Waitlist|, \\d{4}|\\d/\\d+\\.) (?P<name>(?:(?!·|Lease)\\S+ ){1,7}?)(?:(?P<beds>\\d) Bedrooms?|Studio) · (?P<baths>[\\d.]+) Baths? · (?P<sqft>[\\d,]+) sq ft(?: approx\\.)?(?: · \\$(?P<price>[\\d,]+)/month)?(?= · (?P<avail>Join Waitlist|No units available right now|Available (?:now|\\w+ \\d+, \\d{4}))?)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "regency-springs",
+  "property_name": "Regency Springs",
+  "address": "103 S 4th St, Lafayette, IN 47901, USA",
+  "building_type": "apartment",
+  "source_id": "src_bd68aa03",
+  "backend": "text_rows",
+  "url": "https://hunterrvp.securecafe.com/onlineleasing/regency-springs/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "Regency Springs - (?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "Regency Springs - (?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-armory-lofts",
+  "property_name": "The Armory Lofts",
+  "address": "802 N 9th St Rd, Lafayette, IN 47904, USA",
+  "building_type": "apartment",
+  "source_id": "src_074e801c",
+  "backend": "text_rows",
+  "url": "https://hunterarmory.securecafe.com/onlineleasing/armory-loft/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "valley-tower",
+  "property_name": "Valley Tower",
+  "address": "300 Valley St, Lafayette, IN 47905, USA",
+  "building_type": "apartment",
+  "source_id": "src_783a6e30",
+  "backend": "text_rows",
+  "url": "https://hunterrvp.securecafe.com/onlineleasing/regency-springs/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "Valley Tower - (?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "Valley Tower - (?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "120-flats",
+  "property_name": "120 Flats",
+  "address": "120 W Fowler Ave, West Lafayette, IN 47906, USA",
+  "building_type": "apartment",
+  "source_id": "src_c1d94466",
+  "backend": "text_rows",
+  "url": "https://whlong-120flats.securecafe.com/onlineleasing/120-flats1/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "231-flats",
+  "property_name": "231 Flats",
+  "address": "2111 Lindberg Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_e5325c77",
+  "backend": "text_rows",
+  "url": "https://whlong-231flats.securecafe.com/onlineleasing/blackbrid-farms-apartments-iv/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "blackbird-farms",
+  "property_name": "Blackbird Farms",
+  "address": "2411 Kestral Blvd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_c703c8ff",
+  "backend": "text_rows",
+  "url": "https://whlong-blackbirdfarms.securecafe.com/onlineleasing/blackbird-farms-i0/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "mccormick-manor",
+  "property_name": "McCormick Manor",
+  "address": "2545 Kestral Blvd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_a3abf18a",
+  "backend": "text_rows",
+  "url": "https://whlong-mccormickmanor.securecafe.com/onlineleasing/blackbird-farms-ii0/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "lindberg-lofts",
+  "property_name": "Lindberg Lofts",
+  "address": "2081 Lindberg Rd, West Lafayette, IN 47906",
+  "building_type": "apartment",
+  "source_id": "src_fbf3d8e5",
+  "backend": "text_rows",
+  "url": "https://whlong-lindberglofts.securecafe.com/onlineleasing/blackbird-farms-iii0/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "burberry-place-apartments",
+  "property_name": "Burberry Place Apartments",
+  "address": "3814 Burberry Dr, Lafayette, IN 47905",
+  "building_type": "apartment",
+  "source_id": "src_13f8fdd1",
+  "backend": "text_rows",
+  "url": "https://whlong-burberryplace.securecafe.com/onlineleasing/burberry-place-apartments/floorplans.aspx",
+  "params": {
+   "fetch": "render",
+   "price_basis": "advertised_range",
+   "patterns": [
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?(?: - \\$(?P<price_hi>[\\d,]+)(?:\\.\\d\\d)?)?"
+    },
+    {
+     "pattern": "(?:\\) |details |Contact Us |units? )(?P<name>(?:(?!\\$|Sqft|\\(img|details|Contact)\\S+ ){1,9}?)(?:(?P<beds>\\d) Beds?|Studio) / (?P<baths>[\\d.]+) Baths? / (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sqft(?! \\$)",
+     "price_basis": "base"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "pheasant-run-apartments",
+  "property_name": "Pheasant Run Apartments",
+  "address": "3090 Pheasant Run Dr, Lafayette, IN 47909, USA",
+  "building_type": "apartment",
+  "source_id": "src_a428f125",
+  "backend": "rentcafe_cards",
+  "url": "https://www.pheasantrunlife.com/floorplans",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "shenandoah-properties",
+  "property_name": "Shenandoah Properties",
+  "address": "3601 Driftwood Dr N, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_7a8fee82",
+  "backend": "rentcafe_cards",
+  "url": "https://www.shenandoahprop.com/floorplans",
+  "params": {},
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "ashley-oaks",
+  "property_name": "Ashley Oaks",
+  "address": "3770 Ashley Oaks Dr, Lafayette, IN 47905, USA",
+  "building_type": "apartment",
+  "source_id": "src_04d005ca",
+  "backend": "text_rows",
+  "url": "https://ashleyoaks.igcre.com/availability",
+  "params": {
+   "fetch": "render",
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "patterns": [
+    {
+     "pattern": "(?P<name>\\d+ (?:Ashley Oaks Dr)[^$]{0,24}?), Lafayette, IN [\\d-]+ \\$(?P<price>[\\d,]+) / MONTH (?:(?P<beds>\\d+) beds?|Studio) (?P<baths>[\\d.]+) baths?(?: (?P<sqft>[\\d,]+) sqft)?"
+    }
+   ],
+   "empty_label": "manager page lists no open apartment"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "the-ravine",
+  "property_name": "The Ravine",
+  "address": "100 Timber Trail Dr, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_aaef2bd0",
+  "backend": "text_rows",
+  "url": "https://theravine.igcre.com/availability",
+  "params": {
+   "fetch": "render",
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "patterns": [
+    {
+     "pattern": "(?P<name>\\d+ (?:Timber (?:Edge )?Trail)[^$]{0,24}?), Lafayette, IN [\\d-]+ \\$(?P<price>[\\d,]+) / MONTH (?:(?P<beds>\\d+) beds?|Studio) (?P<baths>[\\d.]+) baths?(?: (?P<sqft>[\\d,]+) sqft)?"
+    }
+   ],
+   "empty_label": "manager page lists no open apartment"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "cross-winds-apartments",
+  "property_name": "Cross Winds Apartments",
+  "address": "3763 Winston Dr, Lafayette, IN 47905, USA",
+  "building_type": "apartment",
+  "source_id": "src_72a5ada6",
+  "backend": "text_rows",
+  "url": "https://www.crosswindslaf.com/availability",
+  "params": {
+   "fetch": "render",
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "patterns": [
+    {
+     "pattern": "(?P<name>\\d+ (?:Bayley|Winston|Windemere|Brampton)[^$]{0,24}?), Lafayette, IN [\\d-]+ \\$(?P<price>[\\d,]+) / MONTH (?:(?P<beds>\\d+) beds?|Studio) (?P<baths>[\\d.]+) baths?(?: (?P<sqft>[\\d,]+) sqft)?"
+    }
+   ],
+   "empty_label": "manager page lists no open apartment"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "village-square-apartments",
+  "property_name": "Village Square Apartments",
+  "address": "100 Tonto Trl, Lafayette, IN 47905, USA",
+  "building_type": "apartment",
+  "source_id": "src_21a31ec3",
+  "backend": "text_rows",
+  "url": "https://www.jandgcommunities.com/village-square-apartments",
+  "params": {
+   "fetch": "render",
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "patterns": [
+    {
+     "pattern": "(?P<name>\\d+ (?:Sunburst|Cochise|Red Cloud|Tonto)[^$]{0,24}?), Lafayette, IN [\\d-]+ \\$(?P<price>[\\d,]+) / MONTH (?:(?P<beds>\\d+) beds?|Studio) (?P<baths>[\\d.]+) baths?(?: (?P<sqft>[\\d,]+) sqft)?"
+    }
+   ],
+   "empty_label": "manager page lists no open apartment"
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "portledge-commons",
+  "property_name": "Portledge Commons",
+  "address": "505 Portledge Commons Dr, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_010b2c08",
+  "backend": "text_rows",
+  "url": "https://portledgeapartmentliving.com/floor-plans",
+  "params": {
+   "price_basis": "advertised_from",
+   "patterns": [
+    {
+     "pattern": "(?P<name>The \\w+) from \\$ ?(?P<price>[\\d,]+) /mo Bed (?P<beds>\\d) Bath (?P<baths>[\\d.]+) Sq ft (?P<sqft>[\\d,]+)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "deerfield-commons",
+  "property_name": "Deerfield Commons",
+  "address": "1725 Windemere Dr, Lafayette, IN 47905, USA",
+  "building_type": "apartment",
+  "source_id": "src_72f39219",
+  "backend": "text_rows",
+  "url": "https://hi-deerfieldcommons.com/floor-plans/",
+  "params": {
+   "patterns": [
+    {
+     "pattern": "(?P<name>Digby) Bedrooms Bathrooms Square Foot Rent \\S+ (?P<baths>\\d) (?P<sqft>[\\d,]+) \\$(?P<price>[\\d,]+)/month",
+     "beds": 0
+    },
+    {
+     "pattern": "(?P<name>\\w+) Bedrooms Bathrooms Square Foot Rent (?P<beds>\\d) (?P<baths>\\d) (?P<sqft>[\\d,]+) \\$(?P<price>[\\d,]+)/month"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "reserve-at-madison-flatts",
+  "property_name": "Reserve at Madison Flatts",
+  "address": "3225 Majestic Ln, Lafayette, IN 47909, USA",
+  "building_type": "apartment",
+  "source_id": "src_e5981b73",
+  "backend": "text_rows",
+  "url": "https://www.livereserveatmadisonflatts.com/floor-plans",
+  "params": {
+   "fetch": "render",
+   "note": "site prints no rent",
+   "patterns": [
+    {
+     "pattern": "one-bedroom apartments offer (?P<sqft>800)",
+     "name": "One Bedroom (800-836 sq ft)",
+     "beds": 1
+    },
+    {
+     "pattern": "two-bedroom, two-bathroom floor plans offer (?P<sqft>1,000)",
+     "name": "Two Bedroom (1,000-1,090 sq ft)",
+     "beds": 2,
+     "baths": 2
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "2-18-n-9th",
+  "property_name": "2-18 N 9th",
+  "address": "2 N 9th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_9311bd9a",
+  "backend": "text_rows",
+  "url": "https://smartdigs.com/availability/",
+  "params": {
+   "urls": [
+    "https://smartdigs.com/availability/",
+    "https://smartdigs.com/unit/?uid=748&location=1"
+   ],
+   "fetch": "render",
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "empty_label": "manager page lists no open apartment",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:(?:2|12|14|16|18) N 9th St)(?:,? Apt \\w+)?) Lafayette, IN \\d{5} \\(img: [^)]*\\) Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    },
+    {
+     "pattern": "(?P<name>(?:(?:2|12|14|16|18) N 9th St), Apt \\w+) Back to Listing (?:(?!Available).)*Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "104-s-3rd",
+  "property_name": "104 S 3rd",
+  "address": "104 S 3rd St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_7ccefd04",
+  "backend": "text_rows",
+  "url": "https://smartdigs.com/availability/",
+  "params": {
+   "urls": [
+    "https://smartdigs.com/availability/"
+   ],
+   "fetch": "render",
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "empty_label": "manager page lists no open apartment",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:10[46] S 3rd St)(?:,? Apt \\w+)?) Lafayette, IN \\d{5} \\(img: [^)]*\\) Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    },
+    {
+     "pattern": "(?P<name>(?:10[46] S 3rd St), Apt \\w+) Back to Listing (?:(?!Available).)*Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "110-126-s-3rd",
+  "property_name": "110-126 S 3rd",
+  "address": "110 S 3rd St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_adc15c65",
+  "backend": "text_rows",
+  "url": "https://smartdigs.com/availability/",
+  "params": {
+   "urls": [
+    "https://smartdigs.com/availability/"
+   ],
+   "fetch": "render",
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "empty_label": "manager page lists no open apartment",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:1(?:10|14|16|20|22|26) S 3rd St)(?:,? Apt \\w+)?) Lafayette, IN \\d{5} \\(img: [^)]*\\) Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    },
+    {
+     "pattern": "(?P<name>(?:1(?:10|14|16|20|22|26) S 3rd St), Apt \\w+) Back to Listing (?:(?!Available).)*Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "103-n-6th",
+  "property_name": "103 N 6th",
+  "address": "103 N 6th St, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_926b69f6",
+  "backend": "text_rows",
+  "url": "https://smartdigs.com/availability/",
+  "params": {
+   "urls": [
+    "https://smartdigs.com/availability/"
+   ],
+   "fetch": "render",
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "empty_label": "manager page lists no open apartment",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:103 N 6th Street)(?:,? Apt \\w+)?) Lafayette, IN \\d{5} \\(img: [^)]*\\) Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    },
+    {
+     "pattern": "(?P<name>(?:103 N 6th Street), Apt \\w+) Back to Listing (?:(?!Available).)*Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ },
+ {
+  "objectID": "400-saw-mill-road",
+  "property_name": "400 Saw Mill Road",
+  "address": "400 Saw Mill Rd, Lafayette, IN",
+  "building_type": "apartment",
+  "source_id": "src_ef1d2a59",
+  "backend": "text_rows",
+  "url": "https://smartdigs.com/availability/",
+  "params": {
+   "urls": [
+    "https://smartdigs.com/availability/",
+    "https://smartdigs.com/unit/?uid=498&location=1"
+   ],
+   "fetch": "render",
+   "price_basis": "listed_unit",
+   "note": "listed unit (price for this unit only)",
+   "empty_label": "manager page lists no open apartment",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:400 Saw Mill Road)(?:,? Apt \\w+)?) Lafayette, IN \\d{5} \\(img: [^)]*\\) Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    },
+    {
+     "pattern": "(?P<name>(?:400 Saw Mill Road), Apt \\w+) Back to Listing (?:(?!Available).)*Available (?P<avail>\\S+) Bedrooms (?P<beds>\\d+) Bathrooms (?P<baths>[\\d.]+) Rent \\$(?P<price>[\\d,]+)\\.\\d\\d Square Footage (?P<sqft>[\\d,]+)"
+    }
+   ]
+  },
+  "detected_at": "2026-12-15",
+  "extractor_type": "http",
+  "source_type": "first_party_site",
+  "locked": true,
+  "locked_from": "purdue_live_verified_2026-12-15"
+ }
+]

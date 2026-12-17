@@ -1,0 +1,103 @@
+# Second pass: Bing searches, own site, renamed site, portal, university page
+
+99 buildings, {'layouts_only': 8, 'site_no_rents': 45, 'priced': 17, 'listing_sites_only': 29}
+
+- The Rail Apartments: layouts_only (own plan pages, call for pricing)
+- 924 17th Ave SE: site_no_rents
+- Five15 on the Park: layouts_only (own plan list)
+- Marcy Park Student Housing Co-op: site_no_rents
+- Stone Arch Apartments: priced (own plan cards)
+- The Endurance: site_no_rents
+- The Freund Haus: priced (own plan names and bedroom counts)
+- Van Cleve Townhomes: site_no_rents
+- Studio 622 4th St SE: site_no_rents
+- limeLight Apartments: layouts_only (own plan images with beds and sq ft)
+- Franklin Housing Cooperative: site_no_rents
+- Cozē Flats: site_no_rents
+- Yale Townhomes: priced (manager's own page prints a starting rent)
+- 525 Tenth Apartments: site_no_rents
+- 801 University Ave SE: site_no_rents
+- 22 on the River: layouts_only (own plan list)
+- St. Anthony Village Apartments: site_no_rents
+- Nordic Court: site_no_rents
+- Lauderdale Hollows Apartments: site_no_rents
+- Commonwealth Terrace Cooperative: priced (university housing page prints the co-op's member rates)
+- 624 Huron Apartments: priced (own plan cards)
+- 925 4th St SE: site_no_rents
+- Gopher Commons: site_no_rents
+- 600 10th Ave Apartments: priced (manager's community list prints a building range)
+- 519 10th Ave SE: site_no_rents
+- 1122 Como Ave SE: site_no_rents
+- 818 8th St SE: priced
+- Mill & Main: priced (own plan feed, 14 priced)
+- Bina Apartments: listing_sites_only
+- 318 8th Ave SE: priced
+- 718 4th St SE: listing_sites_only
+- 401 8th Ave SE: site_no_rents
+- Local15 Apartments: layouts_only (own plan list)
+- 1010 15th Ave SE: site_no_rents
+- 405 6th Ave SE: site_no_rents
+- Moerty Apartments: layouts_only (own plan list)
+- East River Plaza Apartments: priced (owner's property list prints a building range)
+- 400 14th Ave SE: listing_sites_only
+- 1215 4th St SE: site_no_rents
+- 615 Ontario St SE: site_no_rents
+- Campus East Apartments: listing_sites_only
+- 11th on Campus: listing_sites_only
+- 1202 7th St SE: site_no_rents
+- 1112 8th St SE: listing_sites_only
+- 1108 8th St SE: site_no_rents
+- The Burrow: site_no_rents
+- 8th on Campus: listing_sites_only
+- 814 11th Ave SE: listing_sites_only
+- 707 University Ave SE: listing_sites_only
+- 326 6th Ave Apartments: listing_sites_only
+- University Court LLC: listing_sites_only
+- Breton Apartments: layouts_only (own plan cards, call for details)
+- Five Twenty Apartments: site_no_rents
+- Archer Apartments: site_no_rents
+- UofM Flats: site_no_rents
+- The Telemark Apartments: priced (own home page prints starting rents)
+- Hennepin Apartments: site_no_rents
+- 9th Street Flats: site_no_rents
+- 319 8th St SE: priced
+- Brick and Beam Flats: site_no_rents
+- 237 Cecil St SE: site_no_rents
+- Milton Square: site_no_rents
+- Alden Park Apartments: site_no_rents
+- Green Corner Apartments: priced
+- 719 7th St SE: listing_sites_only
+- Santiago Apartments: listing_sites_only
+- Ashmore Apartments: listing_sites_only
+- The Elmroe Apartments: listing_sites_only
+- 409 University Ave SE: listing_sites_only
+- 301 University Ave SE: site_no_rents
+- Park24 Apartments: layouts_only (own plan list, all leased)
+- Priscilla Standish Apartments: site_no_rents
+- 514 5th St SE: site_no_rents
+- 606 7th St SE: listing_sites_only
+- 9th Street Lofts: listing_sites_only
+- 401 4th St SE: priced
+- 327 University Ave SE: site_no_rents
+- 4th on Campus: listing_sites_only
+- 3111 4th St SE: priced
+- 4th Street: site_no_rents
+- 624 4th Ave SE: listing_sites_only
+- Park Meadows: site_no_rents
+- Maple Oak Apartments: listing_sites_only
+- 330 8th St SE: site_no_rents
+- 310 Lofts: listing_sites_only
+- 319 Saint Anthony Ave: site_no_rents
+- 1108 4th St SE: listing_sites_only
+- 1115 4th St SE: site_no_rents
+- 315 11th Ave SE: listing_sites_only
+- 1327 7th St SE: priced
+- 616 12th Ave SE: site_no_rents
+- 612 10th Ave SE: priced
+- 18 Arthur Ave SE: listing_sites_only
+- 1016 15th Ave SE: site_no_rents
+- 521 4th St SE: listing_sites_only
+- Como Apartments: site_no_rents
+- 330 5th Ave SE: listing_sites_only
+- 505 University Ave SE: listing_sites_only
+- 511 University Ave SE: listing_sites_only

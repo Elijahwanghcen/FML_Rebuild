@@ -1,0 +1,823 @@
+[
+ {
+  "objectID": "chelsea-lane-apartments",
+  "name": "Chelsea Lane Apartments",
+  "aliases": [],
+  "address": "2675-2979 SW 20th Ave, Gainesville, FL 32607, USA",
+  "city": null,
+  "lat": 29.633932,
+  "lng": -82.376486,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: rent found ($1,100) at 3555 SW 20th Ave, address near-miss, QUESTIONS 3 (checked 2026-12-15)",
+  "current_source": null,
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "fairview-apartments",
+  "name": "Fairview Apartments",
+  "aliases": [],
+  "address": "1615 NE 16th Ave, Gainesville, FL 32601, USA",
+  "city": null,
+  "lat": 29.665767,
+  "lng": -82.304855,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: manager Saul Silber has no page for it (checked 2026-12-15)",
+  "current_source": null,
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "harbor-cove",
+  "name": "Harbor Cove",
+  "aliases": [
+   "Harbor Cove Apartments"
+  ],
+  "address": "6815 W. University Ave., Gainesville, FL 32607",
+  "city": null,
+  "lat": 29.651089,
+  "lng": -82.414801,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: likely income-restricted, QUESTIONS 8 (checked 2026-12-15)",
+  "current_source": null,
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "linton-oaks",
+  "name": "Linton Oaks",
+  "aliases": [],
+  "address": "1005 SW 60 Terrace, Gainesville, FL 32607, USA",
+  "city": null,
+  "lat": 29.643328,
+  "lng": -82.406924,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: no website or manager found (checked 2026-12-15)",
+  "current_source": null,
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "oak-glade-apartments",
+  "name": "Oak Glade Apartments",
+  "aliases": [],
+  "address": "3421-3427 SW 30th Terrace, Gainesville, FL 32608, USA",
+  "city": null,
+  "lat": 29.616726,
+  "lng": -82.367843,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: manager Saul Silber has no page for it (checked 2026-12-15)",
+  "current_source": null,
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "skyglass-apartments",
+  "name": "Skyglass Apartments",
+  "aliases": [
+   "Lakeshore Towers"
+  ],
+  "address": "2306 SW 13th St, Gainesville, FL 32608, USA",
+  "city": null,
+  "lat": 29.629716,
+  "lng": -82.341297,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: possibly senior housing (Lakeshore Towers), QUESTIONS 4 (checked 2026-12-15)",
+  "current_source": null,
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "the-oasis-apartments",
+  "name": "The Oasis Apartments",
+  "aliases": [
+   "Oasis Apartments"
+  ],
+  "address": "3436 SW 42nd Ave, Gainesville, FL 32608, USA",
+  "city": null,
+  "lat": 29.615002,
+  "lng": -82.373127,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: no website or manager found (checked 2026-12-15)",
+  "current_source": null,
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "towne-parc-apartments",
+  "name": "Towne Parc Apartments",
+  "aliases": [],
+  "address": "2930 SW 23rd Terrace, Gainesville, FL 32608, USA",
+  "city": null,
+  "lat": 29.62464,
+  "lng": -82.359978,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: plans sit behind a move-in chooser on a Cloudflare site; recheck by hand (checked 2026-12-15)",
+  "current_source": null,
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "woodland-villas",
+  "name": "Woodland Villas",
+  "aliases": [],
+  "address": "5950 SW 20th Ave, Gainesville, FL 32607, USA",
+  "city": null,
+  "lat": 29.641062,
+  "lng": -82.406417,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: rent found (from $1,234) but the site address is 700 SW 62nd Blvd, QUESTIONS 3 (checked 2026-12-15)",
+  "current_source": null,
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "bellamay-grand-apartments",
+  "name": "Bellamay Grand Apartments",
+  "aliases": [],
+  "address": "2625 SW 75th St, Gainesville, FL 32608, USA",
+  "city": null,
+  "lat": 29.6276,
+  "lng": -82.419862,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://bellamaygrand.com/floorplans.html",
+   "note": null
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "bivens-lake-estates-north-condominiums",
+  "name": "Bivens Lake Estates North Condominiums",
+  "aliases": [
+   "Bivens Lake Estates North"
+  ],
+  "address": "2554 SW 14th Dr, Gainesville, FL 32608",
+  "city": null,
+  "lat": 29.627393,
+  "lng": -82.341431,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "brandywine-condominiums",
+  "name": "Brandywine Condominiums",
+  "aliases": [
+   "Brandywine Apartments",
+   "Brandywine"
+  ],
+  "address": "2811 SW Archer Rd, Gainesville, FL 32608",
+  "city": null,
+  "lat": 29.629902,
+  "lng": -82.365581,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "brighton-park-condominiums",
+  "name": "Brighton Park Condominiums",
+  "aliases": [],
+  "address": "4415 SW 34TH ST, Gainesville, FL",
+  "city": null,
+  "lat": 29.61287,
+  "lng": -82.368622,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "campus-view-north-condominiums",
+  "name": "Campus View North Condominiums",
+  "aliases": [
+   "Campus View North"
+  ],
+  "address": "1142 SW 9th Rd, Gainesville, FL 32601",
+  "city": null,
+  "lat": 29.64289,
+  "lng": -82.337421,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "capstone-quarters-condominiums",
+  "name": "Capstone Quarters Condominiums",
+  "aliases": [],
+  "address": "2905 SW ARCHER RD, Gainesville, FL",
+  "city": null,
+  "lat": 29.628566,
+  "lng": -82.366246,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "charleston-place-condominiums",
+  "name": "Charleston Place Condominiums",
+  "aliases": [],
+  "address": "2225 NW 16TH TER, Gainesville, FL",
+  "city": null,
+  "lat": 29.672883,
+  "lng": -82.34311,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "concordia-condominiums",
+  "name": "Concordia Condominiums",
+  "aliases": [
+   "Concordia Condos Apartments"
+  ],
+  "address": "403 NW 39th Rd Gainesville, FL 32607",
+  "city": null,
+  "lat": 29.654582,
+  "lng": -82.383579,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "destiny-at-uf-condominiums",
+  "name": "Destiny at UF Condominiums",
+  "aliases": [],
+  "address": "1220 SW 1st Ave, Gainesville, FL",
+  "city": null,
+  "lat": 29.651449,
+  "lng": -82.338001,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "gator-park",
+  "name": "Gator Park",
+  "aliases": [],
+  "address": "1600 NW 4th Ave, Gainesville, FL",
+  "city": null,
+  "lat": 29.655226,
+  "lng": -82.343275,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://circaproperties.com/floorplans/",
+   "note": "One Circa page for seven buildings, split by its Location line; price is for the whole apartment"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "grantwood-condominiums",
+  "name": "Grantwood Condominiums",
+  "aliases": [],
+  "address": "2508 SW 35TH PL, Gainesville, FL",
+  "city": null,
+  "lat": 29.620839,
+  "lng": -82.3594,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "hawthorne-reserve-condominiums",
+  "name": "Hawthorne Reserve Condominiums",
+  "aliases": [
+   "Hawthorne Reserve Apartments"
+  ],
+  "address": "507 NW 39th Rd, Gainesville, FL 32607, USA",
+  "city": null,
+  "lat": 29.656032,
+  "lng": -82.383273,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "jackson-square-condominiums",
+  "name": "Jackson Square Condominiums",
+  "aliases": [],
+  "address": "325 NW 14TH ST, Gainesville, FL",
+  "city": null,
+  "lat": 29.654622,
+  "lng": -82.340251,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "kensington-south-condominiums",
+  "name": "Kensington South Condominiums",
+  "aliases": [
+   "Kensington South"
+  ],
+  "address": "3901 SW 20th Ave, Gainesville, FL 32607",
+  "city": null,
+  "lat": 29.633568,
+  "lng": -82.381695,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "lionsgate-condominiums",
+  "name": "Lionsgate Condominiums",
+  "aliases": [],
+  "address": "1500 NW 4TH AVE, Gainesville, FL",
+  "city": null,
+  "lat": 29.655174,
+  "lng": -82.34202,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "lofts-at-west-university-condominiums",
+  "name": "Lofts at West University Condominiums",
+  "aliases": [
+   "Lofts at W University Ave",
+   "Lofts at West University"
+  ],
+  "address": "20 SW 6th St, Gainesville, FL 32601",
+  "city": null,
+  "lat": 29.65143,
+  "lng": -82.331102,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "mallorca-square-condominiums",
+  "name": "Mallorca Square Condominiums",
+  "aliases": [],
+  "address": "538 NW 39TH RD, Gainesville, FL",
+  "city": null,
+  "lat": 29.655333,
+  "lng": -82.386136,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "nantucket-walk-condominiums",
+  "name": "Nantucket Walk Condominiums",
+  "aliases": [
+   "Nantucket"
+  ],
+  "address": "1440 NW 3RD PL, Gainesville, FL",
+  "city": null,
+  "lat": 29.654741,
+  "lng": -82.340967,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "oakbrook-condominiums",
+  "name": "Oakbrook Condominiums",
+  "aliases": [
+   "Oakbrook"
+  ],
+  "address": "1208 SW 16th Ave, Gainesville, FL 32601",
+  "city": null,
+  "lat": 29.637142,
+  "lng": -82.337933,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "pickwick-park-condominiums",
+  "name": "Pickwick Park Condominiums",
+  "aliases": [
+   "Pickwick Park"
+  ],
+  "address": "4411 SW 34th St, Gainesville, FL 32608",
+  "city": null,
+  "lat": 29.61271,
+  "lng": -82.370884,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "robinsons-manor",
+  "name": "Robinsons Manor",
+  "aliases": [
+   "Robinson's Manor Apartments"
+  ],
+  "address": "2001 NW 6th St, Gainesville, FL 32601, USA",
+  "city": null,
+  "lat": 29.670928,
+  "lng": -82.330347,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://robinsonsmanor.com/",
+   "note": null
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "santa-fe-trace",
+  "name": "Santa Fe Trace",
+  "aliases": [],
+  "address": "3310 NW 91st St, Gainesville, FL 32606",
+  "city": null,
+  "lat": 29.683594,
+  "lng": -82.439018,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "duda_appfolio_feed",
+   "url": "https://www.santafetrace.com/availability",
+   "note": null
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "serenola-pines-apartments",
+  "name": "Serenola Pines Apartments",
+  "aliases": [],
+  "address": "4100 SW 31st Dr, Gainesville, FL 32608, USA",
+  "city": null,
+  "lat": 29.616825,
+  "lng": -82.369517,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.desimonerentals.com/properties-managed/serenola-pines-apartments",
+   "note": null
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "somerset-village-condominiums",
+  "name": "Somerset Village Condominiums",
+  "aliases": [],
+  "address": "1680 SW 16th St, Gainesville, FL",
+  "city": null,
+  "lat": 29.634934,
+  "lng": -82.343668,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "st-charles-condominiums",
+  "name": "St. Charles Condominiums",
+  "aliases": [],
+  "address": "1418 NW 3RD AVE, Gainesville, FL",
+  "city": null,
+  "lat": 29.654208,
+  "lng": -82.341108,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "the-palms-condominiums",
+  "name": "The Palms Condominiums",
+  "aliases": [
+   "The Palms",
+   "Gainesville Palms"
+  ],
+  "address": "230 SW 2nd Ave, Gainesville, FL",
+  "city": null,
+  "lat": 29.650587,
+  "lng": -82.327522,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "tumblin-creek-condominiums",
+  "name": "Tumblin Creek Condominiums",
+  "aliases": [
+   "Tumblin Creek"
+  ],
+  "address": "1015 SW 9th St, Gainesville, FL 32601",
+  "city": null,
+  "lat": 29.642874,
+  "lng": -82.332482,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: no unit listed today in the manager, realtor and MLS feeds checked; recheck on the next refresh (checked 2026-12-15)",
+  "current_source": {
+   "backend": "combined_listings",
+   "url": "https://knrpropertymanagement.appfolio.com/listings",
+   "note": "Individually owned condos: units of local managers and the county MLS rental feed, matched to the street addresses the parcel records give this complex"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "williamsburg-village-apartments",
+  "name": "Williamsburg Village Apartments",
+  "aliases": [],
+  "address": "2000 SW 16th St, Gainesville, FL 32608, USA",
+  "city": null,
+  "lat": 29.633751,
+  "lng": -82.343901,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: own site says no floor plans are set up; no rent anywhere first-party (checked 2026-12-15)",
+  "current_source": {
+   "backend": "text_plan_live",
+   "url": "https://gatorrentals.com/williamsburg-village-apartments/floor-plans/",
+   "note": "only a local locator publishes this building"
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "legacy-at-the-standard",
+  "name": "Legacy at The Standard",
+  "aliases": [],
+  "address": "1309 NW 4th Pl, Gainesville, FL",
+  "city": null,
+  "lat": 29.655264,
+  "lng": -82.339911,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "landmark",
+   "url": "https://www.legacyatthestandard.com/floorplans/",
+   "note": null
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "midtown-apartments",
+  "name": "Midtown Apartments",
+  "aliases": [],
+  "address": "104 Northwest 17th Street, Gainesville, FL",
+  "city": null,
+  "lat": 29.653155,
+  "lng": -82.345539,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "entrata_pp",
+   "url": "https://entrata.livemidtownapts.com/gainesville/midtown/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=1",
+   "note": null
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "southwood",
+  "name": "Southwood",
+  "aliases": [],
+  "address": "3904 SW 26th Dr, Gainesville, FL 32608",
+  "city": null,
+  "lat": 29.615026,
+  "lng": -82.361594,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.bantaproperties.com/Southwood",
+   "note": null
+  },
+  "earlier_passes": {}
+ },
+ {
+  "objectID": "ufora-gainesville",
+  "name": "Ufora Gainesville",
+  "aliases": [
+   "UFORA Gainesville"
+  ],
+  "address": "1218 SW 5th Ave, Gainesville, FL 32601, USA",
+  "city": null,
+  "lat": 29.648061,
+  "lng": -82.337734,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_plan_live",
+   "url": "https://liveufora.com/floor-plans/",
+   "note": null
+  },
+  "earlier_passes": {}
+ }
+]

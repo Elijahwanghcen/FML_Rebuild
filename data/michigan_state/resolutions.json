@@ -1,0 +1,2538 @@
+{
+ "resolutions": [
+  {
+   "original_name": "The Tower",
+   "original_address": "2900 Northwind Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://choosefoundation.com/the-tower/",
+   "manager": "Foundation (PeakMade)",
+   "reason": "on Foundation (PeakMade)'s own building list at 2900 Northwind Dr",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "The Abbot",
+   "original_address": "233 Abbot Road, East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Hub On Campus East Lansing",
+   "original_address": "918 E Grand River Ave, East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Hub on Campus East Lansing"
+  },
+  {
+   "original_name": "Cedar Village Apartments",
+   "original_address": "1000 Village DrEast Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "property_address": "1000 Village Dr, East Lansing, MI 48823"
+  },
+  {
+   "original_name": "Stonehouse Village",
+   "original_address": "605 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/stonehouse-village",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 605 E Grand River Ave"
+  },
+  {
+   "original_name": "Haslett Arms Apartments",
+   "original_address": "135 Collingwood Dr East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Campus View Apartments",
+   "original_address": "324 E Michigan Ave East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "DTN's Campus View, 324 E Michigan; not Foundation's older 'Campus View' (The Tower / The Manor)",
+   "property_address": "324 E Michigan Ave, East Lansing, MI 48823",
+   "aliases_remove": [
+    "east lansing, mi :: apartments and rentals"
+   ]
+  },
+  {
+   "original_name": "Abbot Manor",
+   "original_address": "910 Abbot Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://mth.appfolio.com/listings",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 910 Abbot Rd"
+  },
+  {
+   "original_name": "Cedar Greens",
+   "original_address": "1135 E Michigan Ave East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Campus Village",
+   "original_address": "1151 East Michigan Avenue East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "property_address": "1151 E Michigan Ave, East Lansing, MI 48823"
+  },
+  {
+   "original_name": "The Oaks Apartments",
+   "original_address": "136 Reniger Ct East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Capitol Villa Apartments",
+   "original_address": "1700 E Grand River Ave East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Skyvue MI",
+   "original_address": "3165 E Michigan Ave, Lansing, MI 48912",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "SkyVue",
+   "aliases_remove": [
+    "Skyvue MI"
+   ],
+   "aliases_add": [
+    "Skyvue Apartments"
+   ]
+  },
+  {
+   "original_name": "Gateway Lofts Lansing",
+   "original_address": "3140 E Michigan Ave, Lansing, MI 48912,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Gateway Lofts",
+   "aliases_add": [
+    "Gateway Lofts Lansing"
+   ]
+  },
+  {
+   "original_name": "Collingwood Apartments",
+   "original_address": "2771 Northwind Dr East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "565 Building",
+   "original_address": "565 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/565-building",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 565 E Grand River Ave"
+  },
+  {
+   "original_name": "431 Abbot",
+   "original_address": "431 Abbot Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 431 Abbot Rd"
+  },
+  {
+   "original_name": "Americana Apartments - A",
+   "original_address": "1128 Victor St East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Americana Apartments",
+   "aliases_remove": [
+    "Americana Apartments - A",
+    "Americana Apartments - B"
+   ]
+  },
+  {
+   "original_name": "West Village",
+   "original_address": "351 Oakhill Ave East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Park Place Apartments",
+   "original_address": "1654 E Grand River Ave East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Hillcrest Village",
+   "original_address": "540 Glenmoor Rd, East Lansing, MI 48823,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Red Cedar Flats",
+   "original_address": "5030 NORTHWIND DR, STE 101, EAST LANSING, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "website_url": "https://www.redcedarflats.com/",
+   "property_address": "2875 Northwind Dr, East Lansing, MI 48823",
+   "aliases_remove": [
+    "Red Cedar Flats, Phase II"
+   ]
+  },
+  {
+   "original_name": "Abbott Pointe",
+   "original_address": "204 E Pointe Ln East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "North Pointe Apartments",
+   "original_address": "1230 Haslett Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.livenorthpointeapartments.com/",
+   "manager": "DTN Management",
+   "reason": "on DTN Management's own building list at 1230 Haslett Rd"
+  },
+  {
+   "original_name": "Hannah Townhomes & Lofts",
+   "original_address": "2929 Hannah Boulevard, East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Hannah Lofts and Townhomes",
+   "aliases_add": [
+    "Hannah Lofts"
+   ],
+   "aliases_remove": [
+    "Sue's Apartment",
+    "Hannah Townhomes & Lofts"
+   ]
+  },
+  {
+   "original_name": "Glenwood",
+   "original_address": "4632 Hagadorn Rd East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Lodges",
+   "original_address": "3120 Holiday DrLansing, MI 48912",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "property_address": "3120 Holiday Dr, Lansing, MI 48912"
+  },
+  {
+   "original_name": "The Lodges of East Lansing",
+   "original_address": "2700 Hannah BlvdEast Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "property_address": "2700 Hannah Blvd, East Lansing, MI 48823"
+  },
+  {
+   "original_name": "The Pines",
+   "original_address": "1850 Abbot Rd East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Albert Townhomes",
+   "original_address": "517 Albert Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.hrirentals.com/Albert-Townhomes.html",
+   "manager": "Hagan Realty",
+   "reason": "on Hagan Realty's own building list at 517 Albert Ave"
+  },
+  {
+   "original_name": "Cedar Street Apartments",
+   "original_address": "220 Cedar St East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Cedarbrook Apartments",
+   "original_address": "208 Cedar St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://primehousinggroup.com/property/cedarbrook-apts-208-cedar-street/",
+   "manager": "Prime Housing Group",
+   "reason": "on Prime Housing Group's own building list at 208 Cedar St"
+  },
+  {
+   "original_name": "Studio House Apartments",
+   "original_address": "223 Delta St East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Delta Arms Apartments",
+   "original_address": "233 Delta St East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "University Terrace",
+   "original_address": "414 East Michigan Avenue East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Eden Roc Apartments",
+   "original_address": "252 River St East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Gates",
+   "original_address": "500 E Michigan Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://choosefoundation.com/the-gates/",
+   "manager": "Foundation (PeakMade)",
+   "reason": "on Foundation (PeakMade)'s own building list at 500 E Michigan Ave",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Beal Street Apartments",
+   "original_address": "208 Beal St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://primehousinggroup.com/property/beal-street-apts-208-beal-street/",
+   "manager": "Prime Housing Group",
+   "reason": "on Prime Housing Group's own building list at 208 Beal St"
+  },
+  {
+   "original_name": "Treehouse West",
+   "original_address": "234 Center St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/thw",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 234 Center St"
+  },
+  {
+   "original_name": "Stoddard Apartments",
+   "original_address": "134 Stoddard Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://primehousinggroup.com/property/stoddard-apts-134-144-stoddard-ave/",
+   "manager": "Prime Housing Group",
+   "reason": "on Prime Housing Group's own building list at 134 Stoddard Ave"
+  },
+  {
+   "original_name": "Treehouse South",
+   "original_address": "818 S Harrison Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/treehouse-south",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 818 S Harrison Rd"
+  },
+  {
+   "original_name": "Lowebrook Apartments",
+   "original_address": "1300 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://primehousinggroup.com/property/lowebrook-1300-east-grand-river-ave/",
+   "manager": "Prime Housing Group",
+   "reason": "on Prime Housing Group's own building list at 1300 E Grand River Ave"
+  },
+  {
+   "original_name": "Riverside East and West",
+   "original_address": "1310 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://primehousinggroup.com/property/riverside-1310-1320-east-grand-river-ave/",
+   "manager": "Prime Housing Group",
+   "reason": "on Prime Housing Group's own building list at 1310 E Grand River Ave"
+  },
+  {
+   "original_name": "Trowbridge Lofts Apartments",
+   "original_address": "1040 Trowbridge Rd East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Auburn Place",
+   "original_address": "208 W Saginaw St East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Hull Flats",
+   "original_address": "1424 Haslett Rd, East Lansing, MI 48823,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Hamptons",
+   "original_address": "4480 Hagadorn Rd East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Quarters East Lansing",
+   "original_address": "261 Rampart Way, East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Berrytree",
+   "original_address": "2950 Whitehall Dr Okemos, MI 48864",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Woodbrook Village",
+   "original_address": "1705 Coolidge Rd East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Olde Farm II",
+   "original_address": "6180 Gossard Ave, East Lansing, MI 48823,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Olde Farm Apartments",
+   "aliases_add": [
+    "Olde Farm II"
+   ],
+   "property_address": "6180 Gossard Ave, East Lansing, MI 48823"
+  },
+  {
+   "original_name": "Campus Hill Apartments",
+   "original_address": "4965 CAMPUS HILL DR.  EAST LANSING, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "property_address": "4965 Campus Hill Dr, East Lansing, MI 48823"
+  },
+  {
+   "original_name": "Carriage Hill East",
+   "original_address": "6080 Carriage Hill Dr East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Ashton Lake Apartments",
+   "original_address": "2610 Marfitt Road, East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "The Rocks",
+   "original_address": "16970 Chandler Road, East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Club Chandler Crossings",
+   "original_address": "3850 Coleman Rd, East Lansing, MI 48823,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "The Club at Chandler Crossings",
+   "aliases_add": [
+    "The Club Chandler Crossings"
+   ]
+  },
+  {
+   "original_name": "The Landings at Chandler Crossings",
+   "original_address": "16789 Chandler Rd, East Lansing, MI 48823,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "aliases_remove": [
+    "The Landings at Chandler Crossings - Lease by the Bedroom"
+   ]
+  },
+  {
+   "original_name": "The Village at Chandler Crossings",
+   "original_address": "3839 Hunsaker Dr, East Lansing, MI 48823,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Landmark on Grand River",
+   "original_address": "205 E Grand River Ave, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "St. Anne Lofts",
+   "original_address": "213 Ann St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/stanne",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 213 Ann St"
+  },
+  {
+   "original_name": "240 E Michigan",
+   "original_address": "240 E Michigan Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 240 E Michigan Ave"
+  },
+  {
+   "original_name": "133 Durand",
+   "original_address": "133 Durand St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 133 Durand St"
+  },
+  {
+   "original_name": "Raft Hill Co-op",
+   "original_address": "420 Evergreen Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/raft-hill/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 420 Evergreen Ave"
+  },
+  {
+   "original_name": "Waters Edge Apartments",
+   "original_address": "1050 Waters Edge Dr East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "River Park Apartments",
+   "original_address": "251 River St East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Treehouse North",
+   "original_address": "451 Evergreen Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/treehouse-north",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 451 Evergreen Ave"
+  },
+  {
+   "original_name": "241 Louis",
+   "original_address": "241 Louis St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 241 Louis St"
+  },
+  {
+   "original_name": "Woodmere Apartments",
+   "original_address": "139 Woodmere Ave East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "1855 Place",
+   "original_address": "550 S Harrison Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Victory on Abbot",
+   "original_address": "635 Abbot Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://victoryeastlansing.com/msu-student-apartments-abbot/",
+   "manager": "Victory East Lansing",
+   "reason": "on Victory East Lansing's own building list at 635 Abbot Rd"
+  },
+  {
+   "original_name": "513 Hillcrest",
+   "original_address": "513 Hillcrest Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 513 Hillcrest Ave"
+  },
+  {
+   "original_name": "The Avenue",
+   "original_address": "911 Marigold Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/the-avenue",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 911 Marigold Ave"
+  },
+  {
+   "original_name": "Bowie Co-op",
+   "original_address": "711 W Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/bowie/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 711 W Grand River Ave"
+  },
+  {
+   "original_name": "Courtyard Flatlets Apartments",
+   "original_address": "129 Highland Ave East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "East Knolls",
+   "original_address": "430 Glenmoor Rd East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Uptowne Apartments",
+   "original_address": "230 W Saginaw StEast Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Waterbury Place",
+   "original_address": "2950 Mt Hope Rd Okemos, MI 48864",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Woodside South",
+   "original_address": "1790 Woodside Dr, East Lansing, MI 48823,",
+   "status": "KEEP",
+   "reason": "DTN's Woodside North and South, one site",
+   "canonical_name": "Woodside Apartments",
+   "aliases_add": [
+    "Woodside North",
+    "Woodside South"
+   ]
+  },
+  {
+   "original_name": "Foundation | The Gates",
+   "original_address": "500 MICHIGAN AVE, East Lansing, MI 48823",
+   "status": "ALIAS_TO",
+   "alias_to": "The Gates",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "University Edge Student Living",
+   "original_address": "225 E Grand River Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "Campus Gate",
+   "original_address": "645 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/campus-gate",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 645 E Grand River Ave"
+  },
+  {
+   "original_name": "The Manor",
+   "original_address": "128 Collingwood Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://choosefoundation.com/the-manor/",
+   "manager": "Foundation (PeakMade)",
+   "reason": "on Foundation (PeakMade)'s own building list at 128 Collingwood Dr",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "335 Linden",
+   "original_address": "335 Linden St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 335 Linden St"
+  },
+  {
+   "original_name": "Howland Co-op",
+   "original_address": "415 MAC Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/howland/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 415 MAC Ave"
+  },
+  {
+   "original_name": "Pleasant View",
+   "original_address": "315 W Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://mth.appfolio.com/listings",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 315 W Grand River Ave"
+  },
+  {
+   "original_name": "Orion Co-op",
+   "original_address": "501 MAC Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/orion/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 501 MAC Ave"
+  },
+  {
+   "original_name": "Maplewood Apartments",
+   "original_address": "458 Evergreen Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/maplewood",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 458 Evergreen Ave"
+  },
+  {
+   "original_name": "Phoenix Co-op",
+   "original_address": "239 Oakhill Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/phoenix/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 239 Oakhill Ave"
+  },
+  {
+   "original_name": "Campus Gate Apartments",
+   "original_address": "117 Center St A, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "unnamed or unverifiable pin: no building of that name on any parcel, site or directory"
+  },
+  {
+   "original_name": "348 Oakhill",
+   "original_address": "348 Oakhill Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 348 Oakhill Ave"
+  },
+  {
+   "original_name": "Solo MSU",
+   "original_address": "610 Abbot Rd, East Lansing, MI 48823,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "1200 E Grand River",
+   "original_address": "1200 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 1200 E Grand River Ave"
+  },
+  {
+   "original_name": "316 Gunson",
+   "original_address": "316 Gunson St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 316 Gunson St"
+  },
+  {
+   "original_name": "609 W Grand River",
+   "original_address": "609 W Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 609 W Grand River Ave"
+  },
+  {
+   "original_name": "915 Lilac",
+   "original_address": "915 Lilac Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 915 Lilac Ave"
+  },
+  {
+   "original_name": "Beechwood Apartments",
+   "original_address": "1130 Beech St East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Victory on Burcham",
+   "original_address": "755 Burcham Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://victoryeastlansing.com/msu-off-campus-student-housing-burcham/",
+   "manager": "Victory East Lansing",
+   "reason": "on Victory East Lansing's own building list at 755 Burcham Dr"
+  },
+  {
+   "original_name": "Oakridge Apartments",
+   "original_address": "1250 Oak Ridge Ave East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Linden",
+   "original_address": "1275 Oak Ridge Ave Lansing, MI 48912",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Riverwalk",
+   "original_address": "232 S Clippert StLansing, MI 48912",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "property_address": "232 S Clippert St, Lansing, MI 48912"
+  },
+  {
+   "original_name": "Eastpoint Townlets",
+   "original_address": "1732 Cambria Dr East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Gaslight Village",
+   "original_address": "6210 Abbot Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "owner-sold condominium association, no rental office"
+  },
+  {
+   "original_name": "Burnt Tree",
+   "original_address": "2430 E Burnt Tree Ln East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Block 36",
+   "original_address": "3636 Coleman Rd East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Cottages at NOCA",
+   "original_address": "3945 Hunsaker Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.nocalofts.com/",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 3945 Hunsaker Dr"
+  },
+  {
+   "original_name": "Towne Square Apartments Townhomes",
+   "original_address": "3029 Beau Jardin Dr Lansing, MI 48910",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Towne Square Apartments"
+  },
+  {
+   "original_name": "College Towne Apartments",
+   "original_address": "4915 Belle Chase Blvd Lansing, MI 48910",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Residences",
+   "original_address": "211 Ann St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/residences",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 211 Ann St"
+  },
+  {
+   "original_name": "Milford Apartments",
+   "original_address": "126 Milford St, East Lansing, MI 48823,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name, address, name variant and owner, only listing sites answered"
+  },
+  {
+   "original_name": "River Glen Apartments",
+   "original_address": "",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name, address, name variant and owner, only listing sites answered"
+  },
+  {
+   "original_name": "Newman Lofts",
+   "original_address": "200 Albert Ave, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior or 55+ housing: stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Ferency Co-op",
+   "original_address": "146 Collingwood Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/ferency/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 146 Collingwood Dr"
+  },
+  {
+   "original_name": "New Community Co-op",
+   "original_address": "425 Ann St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/new-community/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 425 Ann St"
+  },
+  {
+   "original_name": "Campus Community Management 325 Grove Street",
+   "original_address": "325 Grove St, East Lansing, MI 48823,",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "CCM's own unit list has fewer than 5 units here"
+  },
+  {
+   "original_name": "Orion House",
+   "original_address": "501 M. A. C. Ave, East Lansing, MI 48823, USA",
+   "status": "ALIAS_TO",
+   "alias_to": "Orion Co-op",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "Vesta House Cooperative",
+   "original_address": "505 M. A. C. Ave, East Lansing, MI 48823, USA",
+   "status": "ALIAS_TO",
+   "alias_to": "Vesta Co-op",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "Vesta Co-op",
+   "original_address": "505 MAC Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/vesta/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 505 MAC Ave"
+  },
+  {
+   "original_name": "Apollo Co-op",
+   "original_address": "236 N Harrison Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/apollo/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 236 N Harrison Rd"
+  },
+  {
+   "original_name": "Victory Studios",
+   "original_address": "129 Burcham Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://victoryeastlansing.com/off-campus-student-housing-near-msu/",
+   "manager": "Victory East Lansing",
+   "reason": "on Victory East Lansing's own building list at 129 Burcham Dr"
+  },
+  {
+   "original_name": "Rather Hall",
+   "original_address": "995 N Brody Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "711 Burcham",
+   "original_address": "711 Burcham Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cuddebackrealestate.com/properties/index.html",
+   "manager": "Cuddeback Real Estate",
+   "reason": "on Cuddeback Real Estate's own building list at 711 Burcham Dr"
+  },
+  {
+   "original_name": "Holmes Hall",
+   "original_address": "919 E Shaw Ln, East Lansing, MI 48825, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Akers Hall",
+   "original_address": "908 Akers Rd, East Lansing, MI 48825, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Waterfront Apartments",
+   "original_address": "1600 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://mth.appfolio.com/listings",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 1600 E Grand River Ave"
+  },
+  {
+   "original_name": "Hannah Plaza",
+   "original_address": "4750 Hagadorn Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "Hidden Tree Apartments and Townhomes",
+   "original_address": "410 Pine Forest Dr, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Hidden Tree Apartments",
+   "aliases_add": [
+    "Hiddentree"
+   ],
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Parkside Apartments ( Parkside East Inc.)",
+   "original_address": "1224 East Saginaw, East Lansing, MI 48823,",
+   "status": "ALIAS_TO",
+   "alias_to": "Parkside Apartments",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "Holiday Townhomes",
+   "original_address": "3218 Holiday Dr Lansing, MI 48912",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Stoneridge",
+   "original_address": "1547 N Hagadorn RdEast Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "property_address": "1547 N Hagadorn Rd, East Lansing, MI 48823"
+  },
+  {
+   "original_name": "Eastwind",
+   "original_address": "1551 E Lansing Dr East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Cottages East Lansing",
+   "original_address": "6170 Abbot Rd, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Valley Forge",
+   "original_address": "1031 W Lake Lansing Rd East Lansing, MI 48823",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Castle Pointe Apartments",
+   "original_address": "3075 Endenhall Way, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.castlepointeapartments.com/",
+   "manager": "own site",
+   "reason": "on own site's own building list at 3075 Endenhall Way",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Independence Village of East Lansing",
+   "original_address": "2530 Marfitt Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior or 55+ housing: stays out (Elijah's default)"
+  },
+  {
+   "original_name": "The View on Collins",
+   "original_address": "4540 Collins Rd, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "http://www.theviewoncollins.com/",
+   "manager": "own site",
+   "reason": "on own site's own building list at 4540 Collins Rd"
+  },
+  {
+   "original_name": "Motor Wheel Lofts",
+   "original_address": "707 Prudden St, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "http://hinclive.com/motorwheel-lofts/",
+   "manager": "H Inc.",
+   "reason": "on H Inc.'s own building list at 707 Prudden St",
+   "publish_hold": "its lease portal shows a bot check; its own page prints only an undated range ($1,450-$3,250) and no layouts"
+  },
+  {
+   "original_name": "Marketplace Apartments",
+   "original_address": "313 N Cedar St, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "http://marketplacelansing.com/",
+   "manager": "Gillespie Group",
+   "reason": "on Gillespie Group's own building list at 313 N Cedar St"
+  },
+  {
+   "original_name": "Fountain Place Apartments",
+   "original_address": "920 S Washington Ave, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://princetonmanagement.com/communities/fountain-place-apartments/",
+   "manager": "Princeton Management",
+   "reason": "on Princeton Management's own building list at 920 S Washington Ave"
+  },
+  {
+   "original_name": "Montie House",
+   "original_address": "548 M. A. C. Ave #4, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "Montie House Cooperative Inc. owns 548 MAC (county parcel 201): independent student co-op, not Greek; own application not read yet",
+   "building_type": "co_op",
+   "publish_hold": "independent student co-op (548 MAC); its own application terms not read: question 4 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Stonehouse Village II",
+   "original_address": "623 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/stonehouse-village-ii",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 623 E Grand River Ave"
+  },
+  {
+   "original_name": "University Village",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Trowbridge Plaza",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "Hannah Administration Building",
+   "original_address": "426 Auditorium Rd, East Lansing, MI 48824, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "Beal Botanical Garden",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Hedrick Co-op",
+   "original_address": "140 Collingwood Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/hedrick/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 140 Collingwood Dr"
+  },
+  {
+   "original_name": "Miles Davis Co-op",
+   "original_address": "152 Collingwood Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/miles-davis/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 152 Collingwood Dr"
+  },
+  {
+   "original_name": "300 Grand Apartments",
+   "original_address": "300 W Grand River Ave, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "300 Grand",
+   "aliases_add": [
+    "300 Grand Apartments"
+   ]
+  },
+  {
+   "original_name": "Beal Co-op",
+   "original_address": "525 MAC Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/beal/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 525 MAC Ave"
+  },
+  {
+   "original_name": "Brody Square",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Msu Student Housing Cooperative",
+   "original_address": "541 E Grand River Ave Ste 6",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "Cedarview East",
+   "original_address": "1376 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://primehousinggroup.com/property/cedarview-east-1376-1412-east-grand-river-ave/",
+   "manager": "Prime Housing Group",
+   "reason": "on Prime Housing Group's own building list at 1376 E Grand River Ave"
+  },
+  {
+   "original_name": "Akers Dorms",
+   "original_address": "244-294 Akers Rd, East Lansing, MI 48825, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Woodside Apartments",
+   "original_address": "1810 Haslett Rd",
+   "status": "ALIAS_TO",
+   "alias_to": "Woodside South",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "Hubbard Hall",
+   "original_address": "964 Hubbard Rd, East Lansing, MI 48825, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Midtown Lansing Apartments",
+   "original_address": "3433 E Michigan Ave, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Midtown Apartments",
+   "aliases_add": [
+    "Midtown Lansing Apartments"
+   ]
+  },
+  {
+   "original_name": "Bower Co-op",
+   "original_address": "127 Whitehills Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/bower/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 127 Whitehills Dr"
+  },
+  {
+   "original_name": "2900 Place",
+   "original_address": "2900 Place, 2900 Northwind Dr, East Lansing, MI 48823, USA",
+   "status": "ALIAS_TO",
+   "alias_to": "The Tower",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "Norwood",
+   "original_address": "1328 East Grand River Avenue East Lansing, MI 48823",
+   "status": "ALIAS_TO",
+   "alias_to": "Norwood Apartments",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "Ambassador Apartments",
+   "original_address": "1028 Chester Rd, Lansing, MI 48912,",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Timber Lake Apartments",
+   "original_address": "1501 N Shore Dr, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "StoryPoint Abbot Park",
+   "original_address": "6300 Abbot Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior or 55+ housing: stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Stonehedge Apartments",
+   "original_address": "2210 Stonehedge Dr Apt F, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "property_address": "2210 Stonehedge Dr, East Lansing, MI 48823",
+   "website_url": "https://www.liveatstonehedgeapts.com/"
+  },
+  {
+   "original_name": "NOCA Lofts",
+   "original_address": "16820 Chandler Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.nocalofts.com/",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 16820 Chandler Rd"
+  },
+  {
+   "original_name": "Chandler Lofts LLC",
+   "original_address": "16790 Chandler Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "unnamed or unverifiable pin: no building of that name on any parcel, site or directory"
+  },
+  {
+   "original_name": "Club Meridian Apartments",
+   "original_address": "4425 Heritage Ave, Okemos, MI 48864, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Trappers Cove Apartments",
+   "original_address": "3001 Trappers Cove Trl, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.trapperscoveapts.com/",
+   "manager": "own site",
+   "reason": "on own site's own building list at 3001 Trappers Cove Trl",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Okemos Village Apartments",
+   "original_address": "1804 Hamilton Rd, Okemos, MI 48864, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Nemoke Trails Apartments",
+   "original_address": "1765 Nemoke Trail, Haslett, MI 48840, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "MSU International Center",
+   "original_address": "427 N Shaw Ln, East Lansing, MI 48824, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Alice B. Cowles House",
+   "original_address": "1 Abbot Rd, East Lansing, MI 48824, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "College Manor Apartments",
+   "original_address": "102 Albert Ave, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "College Manor"
+  },
+  {
+   "original_name": "Toad Lane Co-op",
+   "original_address": "415 Ann St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.spartan.coop/house/toad-lane/",
+   "manager": "Spartan Housing Cooperative",
+   "reason": "on Spartan Housing Cooperative's own building list at 415 Ann St"
+  },
+  {
+   "original_name": "The Element",
+   "original_address": "903 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/the-element",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 903 E Grand River Ave"
+  },
+  {
+   "original_name": "Howland",
+   "original_address": "415 M. A. C. Ave, East Lansing, MI 48823, USA",
+   "status": "ALIAS_TO",
+   "alias_to": "Howland Co-op",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "Dean Apartments",
+   "original_address": "427 Grove St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.hrirentals.com/Dean.html",
+   "manager": "Hagan Realty",
+   "reason": "on Hagan Realty's own building list at 427 Grove St"
+  },
+  {
+   "original_name": "Student Recreation and Wellness Center",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Campus Community Management 122 Stoddard Avenue",
+   "original_address": "122 Stoddard Ave, East Lansing, MI 48823,",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "CCM's own unit list has fewer than 5 units here"
+  },
+  {
+   "original_name": "Beech Townhomes",
+   "original_address": "1122 Beech St, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "MSU Residential Initiative on the Study of the Environment",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Norwood Apartments",
+   "original_address": "1328 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://primehousinggroup.com/property/norwood-1328-1332-east-grand-river-ave/",
+   "manager": "Prime Housing Group",
+   "reason": "on Prime Housing Group's own building list at 1328 E Grand River Ave"
+  },
+  {
+   "original_name": "Cedarview West",
+   "original_address": "1368 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://primehousinggroup.com/property/cedarview-west-1368-east-grand-river-ave/",
+   "manager": "Prime Housing Group",
+   "reason": "on Prime Housing Group's own building list at 1368 E Grand River Ave"
+  },
+  {
+   "original_name": "Highland Apartments",
+   "original_address": "144 Highland Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://liveathighlandapts.com/",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 144 Highland Ave"
+  },
+  {
+   "original_name": "Stoddard Student Living Center",
+   "original_address": "4908 Hagadorn Rd Apt 102, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Parkside Apartments",
+   "original_address": "1224 E Saginaw St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://mth.appfolio.com/listings",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 1224 E Saginaw St"
+  },
+  {
+   "original_name": "Meridian Stratford Place Apartments",
+   "original_address": "2790 Sirhal Dr, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (limited-dividend housing owner or LIHTC operator): stays out (Elijah's default)"
+  },
+  {
+   "original_name": "BLVD West Apartments",
+   "original_address": "3113 Forest Rd, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "http://www.blvdwestapartments.com/",
+   "manager": "own site",
+   "reason": "on own site's own building list at 3113 Forest Rd",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Edgewood Village Apartments",
+   "original_address": "6213 Towar Gardens Cir, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (limited-dividend housing owner or LIHTC operator): stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Okemos Station Apartments",
+   "original_address": "4235 Southport Cir, Okemos, MI 48864, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Beaumont",
+   "original_address": "3500 Beaumont Park Dr, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Vista at the Heights",
+   "original_address": "2505 Showtime Dr, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "aliases_add": [
+    "The Heights at Eastwood"
+   ]
+  },
+  {
+   "original_name": "Prudden Place",
+   "original_address": "620 May St, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.pruddenplace.com/",
+   "manager": "Gillespie Group",
+   "reason": "on Gillespie Group's own building list at 620 May St"
+  },
+  {
+   "original_name": "Metro job Tower on Grand",
+   "original_address": "217 S Grand Ave #3rd, Lansing, MI 48933, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Walden Pond Cooperative Homes",
+   "original_address": "1555 W Pond Dr #22, Okemos, MI 48864, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (limited-dividend housing owner or LIHTC operator): stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Meridian Meadows",
+   "original_address": "4555 Paddock Dr, Okemos, MI 48864, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "over 6 km from campus and not in the university directory"
+  },
+  {
+   "original_name": "220 MAC Condominiums",
+   "original_address": "220 MAC Ave, East Lansing, MI",
+   "status": "KEEP",
+   "manager": "unit owners",
+   "reason": "on unit owners's own building list at 220 MAC Ave",
+   "publish_hold": "owner-sold condo units, no rental office known: question 5"
+  },
+  {
+   "original_name": "Albert Place Condominiums",
+   "original_address": "600 Albert Ave, East Lansing, MI",
+   "status": "KEEP",
+   "manager": "unit owners (Albert Place Condominium Assoc.)",
+   "reason": "on unit owners (Albert Place Condominium Assoc.)'s own building list at 600 Albert Ave",
+   "publish_hold": "owner-sold condo units, no rental office known: question 5"
+  },
+  {
+   "original_name": "Wedgewood Apartment",
+   "original_address": "308 E Michigan Ave, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Wedgewood Apartments",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name and address, only listing sites answered"
+  },
+  {
+   "original_name": "River House Apartments",
+   "original_address": "204 River St, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name and address, only listing sites answered"
+  },
+  {
+   "original_name": "1250 Garden City Rd",
+   "original_address": "1250 Garden City Rd Apt 251, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Trowbridge Manor Apartments",
+   "original_address": "1199 Arbor Dr, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name, address, name variant and owner, only listing sites answered"
+  },
+  {
+   "original_name": "Abbot Pointe Building F",
+   "original_address": "317 Pointe Ln, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "unnamed or unverifiable pin: no building of that name on any parcel, site or directory"
+  },
+  {
+   "original_name": "Arbor Glen",
+   "original_address": "295 Arbor Glen Dr East Lansing, MI 48823",
+   "status": "ALIAS_TO",
+   "alias_to": "Arbor Glen Apartments",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "Office of Admissions",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Main Library",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "MSU Union",
+   "original_address": "49 Abbot Rd, East Lansing, MI 48824, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Douglas J Institute",
+   "original_address": "331 E Grand River Ave, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "Spartan (previously MSU Student) Housing Cooperative",
+   "original_address": "541 E Grand River Ave #4, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "The Vista at Shaw",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Appletree Apartments",
+   "original_address": "126 Orchard St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.hrirentals.com/126Orchard.html",
+   "manager": "Hagan Realty",
+   "reason": "on Hagan Realty's own building list at 126 Orchard St"
+  },
+  {
+   "original_name": "Campus Community Management 114 Linden Street",
+   "original_address": "114 Linden St, East Lansing, MI 48823,",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "CCM's own unit list has fewer than 5 units here"
+  },
+  {
+   "original_name": "911 E Grand River",
+   "original_address": "911 E Grand River Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.hrirentals.com/911.html",
+   "manager": "Hagan Realty",
+   "reason": "on Hagan Realty's own building list at 911 E Grand River Ave"
+  },
+  {
+   "original_name": "Durand Apartments",
+   "original_address": "128 Durand St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.hrirentals.com/DurandApartments.html",
+   "manager": "Hagan Realty",
+   "reason": "on Hagan Realty's own building list at 128 Durand St"
+  },
+  {
+   "original_name": "129 Gunson Street Apartments",
+   "original_address": "129 Gunson St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://hudginsrealty.com/hudgins-realty-apartments/",
+   "manager": "Hudgins Realty",
+   "reason": "on Hudgins Realty's own building list at 129 Gunson St"
+  },
+  {
+   "original_name": "125 Kenberry",
+   "original_address": "125 Kenberry Dr, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cuddebackrealestate.com/properties/index.html",
+   "manager": "Cuddeback Real Estate",
+   "reason": "on Cuddeback Real Estate's own building list at 125 Kenberry Dr"
+  },
+  {
+   "original_name": "Friendship Manor Apartments",
+   "original_address": "200 Friendship Cir, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior or 55+ housing: stays out (Elijah's default)"
+  },
+  {
+   "original_name": "University Edge",
+   "original_address": "155 Cascade Blvd, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Raleigh House Apartments",
+   "original_address": "5520 Timberlane St, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Cambria Townhomes",
+   "original_address": "1530 Cambria Dr, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Kimberly House Apartments",
+   "original_address": "1111 Kimberly Dr, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.morleighinc.com/properties-1/kimberly-house-apartments",
+   "manager": "Morleigh Inc.",
+   "reason": "on Morleigh Inc.'s own building list at 1111 Kimberly Dr"
+  },
+  {
+   "original_name": "Coolidge Place",
+   "original_address": "1551 Pebblecreek Blvd, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Tammany Hills Apartments",
+   "original_address": "3120 Staten Ave, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.mulderapartments.com/tammany-hills",
+   "manager": "Mulder Management",
+   "reason": "on Mulder Management's own building list at 3120 Staten Ave",
+   "publish_hold": "manager's floor-plan page says 'coming soon'; no rent"
+  },
+  {
+   "original_name": "25 East Student Apartments",
+   "original_address": "2501 Abbot Rd, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "25 East",
+   "aliases_add": [
+    "25 East Student Apartments"
+   ]
+  },
+  {
+   "original_name": "Eastside Lansing Food Co-Op",
+   "original_address": "1605 E Kalamazoo St, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "StoryPoint East Lansing",
+   "original_address": "5968 Park Lake Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior or 55+ housing: stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Cedar Creek Apartments",
+   "original_address": "4394 Okemos Rd, Okemos, MI 48864, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Outfield",
+   "original_address": "310 N Cedar St, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Hamilton Trace Apartments",
+   "original_address": "1846 Hamilton Rd, Okemos, MI 48864, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Riverfront Apartments",
+   "original_address": "601 N Cedar St, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Newton Place Apartments",
+   "original_address": "6276 Newton Rd, Haslett, MI 48840, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Lakeview Apartments",
+   "original_address": "5984 Bois Ile Dr #1b, Haslett, MI 48840, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Arrowtree Apartments",
+   "original_address": "4568 Blackstone Trail, Okemos, MI 48864, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Grange Acres",
+   "original_address": "1747 Hillcurve Ave, Haslett, MI 48840, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior or 55+ housing: stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Marsh Pointe",
+   "original_address": "5895 Marsh Rd, Haslett, MI 48840, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior or 55+ housing: stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Union Place Apartments",
+   "original_address": "203 M. A. C. Ave, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name, address, name variant and owner, only listing sites answered"
+  },
+  {
+   "original_name": "Cedar East Apartments",
+   "original_address": "140 Cedar St #3, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "two parcels of CEDAR(S) EAST APTS (124-140 Cedar St); no manager site found yet",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name, address, name variant and owner, only listing sites answered"
+  },
+  {
+   "original_name": "Harry’s shack",
+   "original_address": "212 N Harrison Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Spartan Duplexes",
+   "original_address": "215 Spartan Ave, East Lansing, MI 48823,",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Oakwood Apartments",
+   "original_address": "410 W Saginaw St, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name, address, name variant and owner, only listing sites answered"
+  },
+  {
+   "original_name": "Brentwood Park Condominiums",
+   "original_address": "338 W Saginaw St, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "owner-sold condominium association, no rental office"
+  },
+  {
+   "original_name": "Coolidge Arms Apartments",
+   "original_address": "921 Coolidge Rd, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name, address, name variant and owner, only listing sites answered"
+  },
+  {
+   "original_name": "Olde Farm",
+   "original_address": "6263 Gossard Ave East Lansing, MI 48823",
+   "status": "ALIAS_TO",
+   "alias_to": "Olde Farm II",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "Office of the Controller",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Office of Institutional Equity",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Office for Education Abroad",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "MSU Alumni Office",
+   "original_address": "535 Chestnut Rd #300, East Lansing, MI 48824, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Spartan Statue",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Eat at State",
+   "original_address": "1855 Place, 550 S Harrison Rd 2nd Floor, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "West Akers MSU",
+   "original_address": "388-530 Akers Rd, East Lansing, MI 48825, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "MSU Student Parent Resource Center",
+   "original_address": "1199 Garden City Rd room 107, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "125 N Hagadorn",
+   "original_address": "125 N Hagadorn Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.hrirentals.com/125-N-Hagadorn.html",
+   "manager": "Hagan Realty",
+   "reason": "on Hagan Realty's own building list at 125 N Hagadorn Rd"
+  },
+  {
+   "original_name": "Arbor Forest Apartments",
+   "original_address": "1185 Palmer Ln, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its web address is a parked domain; no manager or first-party site found by search 2026-12-16"
+  },
+  {
+   "original_name": "Woodward Way",
+   "original_address": "2720 Sirhal Dr Suite 100, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (limited-dividend housing owner or LIHTC operator): stays out (Elijah's default)"
+  },
+  {
+   "original_name": "MRD Apartments",
+   "original_address": "321 Woodland Pass, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "3106 Holiday Apartments",
+   "original_address": "3106 Holiday Dr, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://mth.appfolio.com/listings",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 3106 Holiday Dr"
+  },
+  {
+   "original_name": "Brentwood Apartments",
+   "original_address": "2936 Kenwick Cir, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://mth.appfolio.com/listings",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 2936 Kenwick Cir"
+  },
+  {
+   "original_name": "Deerpath Apartments",
+   "original_address": "1290 Deerpath Ln, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (limited-dividend housing owner or LIHTC operator): stays out (Elijah's default)"
+  },
+  {
+   "original_name": "East Glen",
+   "original_address": "1801 N Hagadorn Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (limited-dividend housing owner or LIHTC operator): stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Amber Square Apartments & Townhomes",
+   "original_address": "2601 E Grand River Ave, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Senate Place Apartments",
+   "original_address": "2620 Senate Dr, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.morleighinc.com/properties-1/senate-place-apartments",
+   "manager": "Morleigh Inc.",
+   "reason": "on Morleigh Inc.'s own building list at 2620 Senate Dr"
+  },
+  {
+   "original_name": "Provident Place",
+   "original_address": "2222 E Michigan Ave, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "The Gillespie Company's site prints no layouts or rent and sends applicants to a listing site"
+  },
+  {
+   "original_name": "Homestead Apartments",
+   "original_address": "426 W Lake Lansing Rd, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "The Venue",
+   "original_address": "2010 E Michigan Ave, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "The Gillespie Company's site prints no layouts or rent and sends applicants to a listing site"
+  },
+  {
+   "original_name": "Arbor Glen Apartments",
+   "original_address": "295 Arbor Glen Dr, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Walden Woods",
+   "original_address": "2345 N Harrison Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://liveatwaldenwoods.com/",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 2345 N Harrison Rd"
+  },
+  {
+   "original_name": "Cedarwood Townhomes",
+   "original_address": "",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "owner Cedarwood Enterprises LLC; no manager site found by search 2026-12-16, and MTH's portal has no ad for it"
+  },
+  {
+   "original_name": "Woodmar Apartments & Townhomes",
+   "original_address": "936 N Fairview Ave, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Woodmar Apartments"
+  },
+  {
+   "original_name": "Aurchid Skin",
+   "original_address": "2700 Marfitt Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior or 55+ housing: stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Shire House",
+   "original_address": "5473 Okemos Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "BLOCK600 Lofts",
+   "original_address": "600 E Michigan Ave Ste 100, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Stadium District Apartments",
+   "original_address": "500 E Michigan Ave, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Lansing Housing Commission",
+   "original_address": "419 Cherry St, Lansing, MI 48933, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (limited-dividend housing owner or LIHTC operator): stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Times Square Apartments",
+   "original_address": "5177 Marsh Rd, Okemos, MI",
+   "status": "KEEP",
+   "website_url": "https://mth.appfolio.com/listings",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 5177 Marsh Rd"
+  },
+  {
+   "original_name": "Countryway East Apartments",
+   "original_address": "4800 Country Way, Okemos, MI 48864, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Montgomery Court Apartments",
+   "original_address": "1715 Huntsville Dr, Haslett, MI 48840, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Arbaugh",
+   "original_address": "401 S Washington Square, Lansing, MI 48933, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Hawthorn",
+   "original_address": "120 N Washington Sq Ste 650",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "Knapp's Centre",
+   "original_address": "300 S Washington Square, Lansing, MI 48933, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Hunters Ridge Apartments & Townhomes",
+   "original_address": "4060 Springer Way, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "The Reserve at Falcon Pointe Apartments",
+   "original_address": "3987 Pasture Dr, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "over 6 km from campus and not in the university directory"
+  },
+  {
+   "original_name": "Brody Complex",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Tulip Tree Manor",
+   "original_address": "456 Tulip Tree Ln, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Hickory Hills Condo",
+   "original_address": "500 Woodingham Dr, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "owner-sold condominium association, no rental office"
+  },
+  {
+   "original_name": "College Park Apartments",
+   "original_address": "2722 E Grand River Ave, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name, address, name variant and owner, only listing sites answered"
+  },
+  {
+   "original_name": "Chateau Apartments",
+   "original_address": "2934 Mt Hope Rd, Okemos, MI 48864, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "owner-sold condominium association, no rental office"
+  },
+  {
+   "original_name": "Seventeen Seventy Seven",
+   "original_address": "1777 Haslett Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (limited-dividend housing owner or LIHTC operator): stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Woodruff House Apartments",
+   "original_address": "3009 Woodruff Ave, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "White House Apartments",
+   "original_address": "926 Downer Ave, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Avenue Flats",
+   "original_address": "1629 E Michigan Ave, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "publish_hold": "run by The Gillespie Company (its page: 13 units); the site prints no layouts or rent and sends applicants to a listing site"
+  },
+  {
+   "original_name": "Bella and Hazel's house",
+   "original_address": "1636 Lake Dr, Haslett, MI 48840, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "over 6 km from campus and not in the university directory"
+  },
+  {
+   "original_name": "Meridian Apartments",
+   "original_address": "5890 Marsh Rd, Haslett, MI 48840, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "over 6 km from campus and not in the university directory"
+  },
+  {
+   "original_name": "CAMPUS House",
+   "original_address": "520 Ann St, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "fraternity or faith house"
+  },
+  {
+   "original_name": "Masonic Temple Building (East Lansing, Michigan)",
+   "original_address": "314 M. A. C. Ave, East Lansing, MI 48823, USA",
+   "status": "KEEP",
+   "reason": "own site; 314 MAC",
+   "canonical_name": "Masonic Temple Apartments",
+   "aliases_remove": [
+    "Masonic Temple Building (East Lansing, Michigan)"
+   ],
+   "website_url": "https://masonictempleapts.com/"
+  },
+  {
+   "original_name": "Munn Intramural Field",
+   "original_address": "363 Chestnut Rd, East Lansing, MI 48824, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Peace Education Center",
+   "original_address": "1120 S Harrison Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "MSU Innovation Center",
+   "original_address": "195 Crescent Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university hall, university-run apartments or campus facility"
+  },
+  {
+   "original_name": "Fairway Lane Apartments",
+   "original_address": "1001 Fairway Ln, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/fairway-lane",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 1001 Fairway Ln"
+  },
+  {
+   "original_name": "MadGrey Apartments (Madison)",
+   "original_address": "3013 Belmar Cir, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "MadGrey Apartments"
+  },
+  {
+   "original_name": "1016 Che",
+   "original_address": "1016 Chester Rd, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "1016 Chester",
+   "aliases_remove": [
+    "1016 Che"
+   ]
+  },
+  {
+   "original_name": "Kimberly Square Apartments",
+   "original_address": "1115 Chester Rd, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Mapletree Apartments",
+   "original_address": "2500 E Saginaw St, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.morleighinc.com/properties-1/mapletree-apartments",
+   "manager": "Morleigh Inc.",
+   "reason": "on Morleigh Inc.'s own building list at 2500 E Saginaw St"
+  },
+  {
+   "original_name": "Allen Place",
+   "original_address": "1611 E Kalamazoo St, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted (limited-dividend housing owner or LIHTC operator): stays out (Elijah's default)"
+  },
+  {
+   "original_name": "Andrea Hills Apartments",
+   "original_address": "2417 Kerry St, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Sparrow Landing",
+   "original_address": "815 Jerome St, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "The Willis Apartments",
+   "original_address": "800 E Michigan Ave, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "The Heights At Eastwood",
+   "original_address": "2401 Showtime Dr Eastwood Towne Center Lansing, MI 48912, The Heights at Eastwood, 2405 Showtime Dr, Lansing, MI 48912, USA",
+   "status": "ALIAS_TO",
+   "alias_to": "The Vista at the Heights",
+   "reason": "second name / pin of the same building"
+  },
+  {
+   "original_name": "LansingLofts.com",
+   "original_address": "617 E Michigan Ave, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Brick Row Apartments",
+   "original_address": "613 E Michigan Ave, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Lake of the Hills Apartments",
+   "original_address": "2101 Lac Du Mont Dr, Haslett, MI 48840, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Cherry Hill Apartments",
+   "original_address": "319 E St Joseph St, Lansing, MI 48933, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Knob Hill Apartments",
+   "original_address": "2300 Knob Hill Dr, Okemos, MI",
+   "status": "KEEP",
+   "website_url": "https://www.knobhillapartments.com/",
+   "manager": "DTN Management",
+   "reason": "on DTN Management's own building list at 2300 Knob Hill Dr"
+  },
+  {
+   "original_name": "Authentix Okemos",
+   "original_address": "4850 Central Park Dr, Okemos, MI 48864, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Chief Okemos Circle Apartments",
+   "original_address": "1720 Chief Okemos Circle, Okemos, MI",
+   "status": "KEEP",
+   "website_url": "https://www.morleighinc.com/properties-1/chief-okemos-circle-apts.",
+   "manager": "Morleigh Inc.",
+   "reason": "on Morleigh Inc.'s own building list at 1720 Chief Okemos Circle"
+  },
+  {
+   "original_name": "Okemos Grand Reserve",
+   "original_address": "1580 Woodland Wy, Okemos, MI 48864, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Comparion Insurance Agency",
+   "original_address": "4750 Central Park Dr Ste D",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "office or manager's own pin, not a building"
+  },
+  {
+   "original_name": "Pine Lake Apartments",
+   "original_address": "6080 Marsh Rd, Haslett, MI 48840, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "over 6 km from campus and not in the university directory"
+  },
+  {
+   "original_name": "Welcome to 16728 Eunice",
+   "original_address": "16728 Eunice St. - Unit #D, East Lansing, MI 48823,",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "over 6 km from campus and not in the university directory"
+  },
+  {
+   "original_name": "Jacks college house 5th year",
+   "original_address": "406 Grove St, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Bramble rd",
+   "original_address": "337 Abbot Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Brentwood Place",
+   "original_address": "3225 & 3227 Holiday Dr, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "county parcels 3225 and 3227 Holiday Dr, owner Wilshire 23 LLC; the Google pin name Brentwood Place has no rating and no other source",
+   "canonical_name": "Wilshire Apartments",
+   "aliases_remove": [
+    "Brentwood Place"
+   ],
+   "publish_hold": "apartment parcel confirmed, but no manager or first-party site: searched by name, address, name variant and owner, only listing sites answered"
+  },
+  {
+   "original_name": "Heights townhomes",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "unnamed or unverifiable pin: no building of that name on any parcel, site or directory"
+  },
+  {
+   "original_name": "Hagadorn Hills Condo Associates",
+   "original_address": "1406 Fortune Dr, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "owner-sold condominium association, no rental office"
+  },
+  {
+   "original_name": "Apartment Complex",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "unnamed or unverifiable pin: no building of that name on any parcel, site or directory"
+  },
+  {
+   "original_name": "Kyra's Place",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "5672 Deville Court",
+   "original_address": "5674 Deville Ct, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "White Birch Condominiums",
+   "original_address": "3021 Birch Row Dr, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "owner-sold condominium association, no rental office"
+  },
+  {
+   "original_name": "Silverleaf Condos",
+   "original_address": "4527 Amber Sun Dr, Okemos, MI 48864, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "owner-sold condominium association, no rental office"
+  },
+  {
+   "original_name": "Groesbeck Pines Apartments",
+   "original_address": "1903 Wood St",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Emerald Lake Condominium Association",
+   "original_address": "1575 Watertower Pl",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "owner-sold condominium association, no rental office"
+  },
+  {
+   "original_name": "Pointe East Condominiums",
+   "original_address": "519 S Pennsylvania Ave, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Crestwood Apartments",
+   "original_address": "2510 Wood St, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "JI Case Lofts",
+   "original_address": "113 Pere Marquette Dr, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Tamara Apartments",
+   "original_address": "335 E St Joseph St, Lansing, MI 48933, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Forestview Apartments",
+   "original_address": "1727 Montgomery Ct, Haslett, MI 48840, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Lake Drive Apartments",
+   "original_address": "5715 Shaw St, Haslett, MI 48840, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "over 6 km from campus and not in the university directory"
+  },
+  {
+   "original_name": "225 Division Street Apartments",
+   "original_address": "225 Division St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://hudginsrealty.com/hudgins-realty-apartments/",
+   "manager": "Hudgins Realty",
+   "reason": "on Hudgins Realty's own building list at 225 Division St"
+  },
+  {
+   "original_name": "136 Durand",
+   "original_address": "136 Durand St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.hrirentals.com/136Durand.html",
+   "manager": "Hagan Realty",
+   "reason": "on Hagan Realty's own building list at 136 Durand St"
+  },
+  {
+   "original_name": "Oakhill Duplex",
+   "original_address": "314 Oakhill Ave, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Moldford Home of DTN",
+   "original_address": "218 Milford St, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Pacific Flatz Apartments",
+   "original_address": "1401 E Kalamazoo St, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "aliases_add": [
+    "Beverly Place"
+   ],
+   "aliases_remove": [
+    "Pacific Flatz Apartments (Formerly Beverly Place)"
+   ],
+   "publish_hold": "its own site showed a bot check on one plain request; not read, not retried: question 3 in QUESTIONS.md"
+  },
+  {
+   "original_name": "Elmhurst Apartments",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "unnamed or unverifiable pin: no building of that name on any parcel, site or directory"
+  },
+  {
+   "original_name": "Tannex",
+   "original_address": "646 Abbot Rd, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "The Alamo",
+   "original_address": "311 Stoddard Ave, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Pine Lane Estates",
+   "original_address": "2512 Lake Lansing Rd, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address",
+   "canonical_name": "Pine Lane"
+  },
+  {
+   "original_name": "Benson Hills Apartments & Townhomes",
+   "original_address": "5800 Benson Dr, Haslett, MI 48840, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "over 6 km from campus and not in the university directory"
+  },
+  {
+   "original_name": "House",
+   "original_address": "4833 Ardmore Ave, Okemos, MI 48864, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Holmes St School Apartments",
+   "original_address": "1030 S Holmes St, Lansing, MI 48912, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "Sigma Tau Gamma Fraternity MSU",
+   "original_address": "207 Bogue St, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "fraternity or faith house"
+  },
+  {
+   "original_name": "Peppertree Park Townhomes",
+   "original_address": "1715 Peppertree Ln, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.bgcommunities.com/rental-communities/peppertree-park",
+   "manager": "Beneicke Group",
+   "reason": "on Beneicke Group's own building list at 1715 Peppertree Ln"
+  },
+  {
+   "original_name": "Blue Spruce Apartments",
+   "original_address": "1710 Barritt St, Lansing, MI 48912, USA",
+   "status": "KEEP",
+   "reason": "named community with its own site or Google listing at this address"
+  },
+  {
+   "original_name": "Pronoia Place",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Grand Vista place apartments",
+   "original_address": "510 Cherry St, Lansing, MI 48933, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "downtown / west of Pennsylvania Ave Lansing, over 5 km and outside the areas named for this campus; not in the university directory"
+  },
+  {
+   "original_name": "The Falcon Pointe",
+   "original_address": "",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "over 6 km from campus and not in the university directory"
+  },
+  {
+   "original_name": "DTN Houses - MSU West",
+   "original_address": "805 Hicks Dr, East Lansing, MI 48823, USA",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex or personal pin; residential parcel (401) or no parcel at all"
+  },
+  {
+   "original_name": "Treehouse West II",
+   "original_address": "227 Beal St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.cronmgt.com/thw2",
+   "manager": "Cron Management",
+   "reason": "on Cron Management's own building list at 227 Beal St"
+  },
+  {
+   "original_name": "215 Louis",
+   "original_address": "215 Louis St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 215 Louis St"
+  },
+  {
+   "original_name": "137 Louis",
+   "original_address": "137 Louis St, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 137 Louis St"
+  },
+  {
+   "original_name": "421 Abbot",
+   "original_address": "421 Abbot Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://ccmleasing.com/property-listings/",
+   "manager": "Campus Community Management",
+   "reason": "on Campus Community Management's own building list at 421 Abbot Rd"
+  },
+  {
+   "original_name": "1410 Old Canton",
+   "original_address": "1410 Old Canton Ln, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://mth.appfolio.com/listings",
+   "manager": "MTH Management",
+   "reason": "on MTH Management's own building list at 1410 Old Canton Ln"
+  },
+  {
+   "original_name": "Brookport Apartments",
+   "original_address": "1308 Haslett Rd, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.brookportapartments.com/",
+   "manager": "DTN Management",
+   "reason": "on DTN Management's own building list at 1308 Haslett Rd"
+  },
+  {
+   "original_name": "Old Canton Apartments",
+   "original_address": "1342 Old Canton Ln, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.oldcantonapartments.com/",
+   "manager": "DTN Management",
+   "reason": "on DTN Management's own building list at 1342 Old Canton Ln"
+  },
+  {
+   "original_name": "Albert Apartments",
+   "original_address": "551 Albert Ave, East Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.livealbertapartments.com/",
+   "manager": "DTN Management",
+   "reason": "on DTN Management's own building list at 551 Albert Ave"
+  },
+  {
+   "original_name": "Jack Larson Apartments",
+   "original_address": "1019 Kimberly Dr, Lansing, MI",
+   "status": "KEEP",
+   "manager": "K & D Affiliates",
+   "reason": "on K & D Affiliates's own building list at 1019 Kimberly Dr",
+   "publish_hold": "apartment parcels 1019-1029 Kimberly Dr (K & D Affiliates); no manager page or first-party site found"
+  },
+  {
+   "original_name": "Senate Place II Apartments",
+   "original_address": "2730 Senate Dr, Lansing, MI",
+   "status": "KEEP",
+   "website_url": "https://www.morleighinc.com/properties-1/senate-place-ii-apartments",
+   "manager": "Morleigh Inc.",
+   "reason": "on Morleigh Inc.'s own building list at 2730 Senate Dr"
+  }
+ ]
+}

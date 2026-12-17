@@ -1,0 +1,107 @@
+{
+ "_note": "From the search turns 2026-12-16; coverage is what search results showed, not a full crawl. Company contacts only.",
+ "firms": [
+  {
+   "firm": "Bex Realty",
+   "site": "bexrealty.com",
+   "page_type": "MLS feed (own site, IDX)",
+   "notice": "IDX information is provided exclusively for personal, non-commercial use",
+   "prices_shown_for": [
+    "Tamiami Village Condominium",
+    "Sweetwater Creek Condominium",
+    "Agua Dulce Condominium",
+    "Crystal Colony Condominium",
+    "Segovia Condominium",
+    "The Villas at Bristol Park",
+    "Westbird Village Condominium",
+    "The Beach Club at Fontainebleau Park",
+    "Century Park Condominium No 2",
+    "Patio West One Condominium",
+    "La Arboleda Village Condominium",
+    "Laguna Club East Condominium",
+    "International Park I Condominium"
+   ],
+   "adapter": "none yet; listing pages are /FL/<city>/<street>/rental/<MLS>, community pages carry no static list",
+   "office": "public site contact only"
+  },
+  {
+   "firm": "Bogatov Realty",
+   "site": "bogatovrealty.com",
+   "page_type": "MLS feed; /miami/rent/<id> pages, expired ids return 404",
+   "notice": "personal, non-commercial use",
+   "prices_shown_for": [
+    "Westbird Village Condominium",
+    "Century Park Condominium No 2",
+    "Crystal Colony Condominium",
+    "Segovia Condominium",
+    "Patio West One Condominium",
+    "Laguna Club East Condominium"
+   ],
+   "office": "info@bogatovrealty.com (company address on its site)"
+  },
+  {
+   "firm": "Zilbert (One Sotheby's)",
+   "site": "zilbert.com",
+   "page_type": "MLS feed",
+   "notice": "personal, non-commercial use",
+   "prices_shown_for": [
+    "Tamiami Village Condominium",
+    "International Park I Condominium",
+    "Patio West One Condominium"
+   ]
+  },
+  {
+   "firm": "Josh Dotoli Group",
+   "site": "joshdotoligroup.com",
+   "page_type": "MLS feed, 'Residential Lease' pages",
+   "notice": "not read (redirect)",
+   "prices_shown_for": [
+    "Westbird Village Condominium",
+    "Segovia Condominium",
+    "Agua Dulce Condominium",
+    "Century Park Condominium No 2",
+    "Laguna Club East Condominium",
+    "International Park I Condominium"
+   ]
+  },
+  {
+   "firm": "Florida Lux Real Estate",
+   "site": "floridaluxrealestate.com",
+   "page_type": "MLS feed, public area pages; robots allow area and /property/ pages",
+   "notice": "personal use notice; relay with link approved 2026-12-16",
+   "prices_shown_for": [
+    "Agua Dulce Condominium",
+    "Sweetwater Groves (10851 SW 2nd St)",
+    "Amended Plat Of Lizbeth (11800 SW 18th St)"
+   ],
+   "adapter": "florida_lux_rentals (pinned, refreshable; first screen of each area page only)"
+  },
+  {
+   "firm": "Cervera Real Estate",
+   "site": "cervera.com",
+   "page_type": "MLS feed",
+   "notice": "not read",
+   "prices_shown_for": [
+    "Laguna Club East Condominium",
+    "Patio West One Condominium"
+   ],
+   "office": "1450 S. Miami Ave, Miami; (305) 374-3434 (company line from its public site)"
+  },
+  {
+   "firm": "Keyrenter Miami West",
+   "site": "keyrentermiamiwest.com / keyrenter070.appfolio.com",
+   "page_type": "own AppFolio rentals list (robots allows /listings)",
+   "notice": "none",
+   "prices_shown_for": [],
+   "note": "5 ads, none in our communities",
+   "office": "8400 NW 33rd St Suite 370, Miami 33122 (company address on its site)"
+  },
+  {
+   "firm": "Exclusive Property Management Group",
+   "site": "unknown (not found by search)",
+   "page_type": "unknown",
+   "prices_shown_for": [],
+   "office": "175 Fontainebleau Blvd Ste 1D, Miami 33172 (coordinator lead)"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+[
+ {
+  "objectID": "advenir-at-university-park",
+  "name": "Advenir at University Park",
+  "verdict": "identity_question",
+  "url": "https://www.advenirliving.com/universitypark/miami/advenir-at-university-park/conventional/",
+  "source_type": "manager",
+  "platform": "Entrata (advenirliving.com white-label)",
+  "address_on_source": "10495 SW 14th Ter, Miami (footer); ours 10491 SW 15th Ln",
+  "price_samples": [
+   "Azalea Studio/1 Bath 377 sq ft: Starting from $1,459 /month, 14mo lease, $400 deposit",
+   "Bougainvillea Studio/1 Bath 390 sq ft: Starting from $1,561 /month",
+   "Carnation 1 Bed/1 Bath 640 sq ft: Starting from $1,830 /month",
+   "Daffodil 2 Bed/2 Bath 824 sq ft: Starting from $2,173 /month",
+   "Violet 2 Bed/2 Bath 866 sq ft: Starting from $2,204 /month"
+  ],
+  "per": "unit",
+  "unit_count": 306,
+  "manager": "Advenir Azora Living (owner Advenir Azora; parcel owner ADVENIR AT UNIVERSITY PARK LLC)",
+  "new_name": null,
+  "how_to_read": "Page loads normally in Chrome (no bot check seen). Plain HTTP 403 for scripts. Needs real browser; Entrata floorplan cards (JS-rendered), filter tabs Studio/1/2 Bedroom shown as 'Starting from $X /month'. Read floorplan card text.",
+  "searched": [
+   "opened advenirliving.com/universitypark in Chrome: loaded",
+   "conventional (floor plans) page"
+  ],
+  "notes": "Read 2026-12-15 live. Site address 10495 SW 14th Ter vs our 10491 SW 15th Ln: near miss, same complex likely (MapQuest labelled 10491 SW 15th Ln University Fountain). Elijah to decide. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: our address 10491 SW 15 LN is folio 3040080390030, owner ADVENIR AT UNIVERSITY PARK LLC (mailing 17501 Biscayne Blvd Ste 300, same as other Advenir entities), 306 units, 12 buildings, built 1993. No parcel exists at 10495 SW 14 Ter. Owner name equals community name and site is operated by Advenir: same complex, strong evidence."
+ },
+ {
+  "objectID": "art-88",
+  "name": "Art 88",
+  "verdict": "identity_question",
+  "url": "https://art88.trionliving.com/floorplans",
+  "source_type": "manager",
+  "platform": "Trion Living own site (Entrata-style)",
+  "address_on_source": "8855 Fontainebleau Blvd., Miami, FL 33172; ours 8801 Fontainebleau Blvd",
+  "price_samples": [
+   "A1 1 Bed/1 Bath 686 sq ft: Starting at $1,859.00 (3 available)",
+   "B1 2 Bed/1.5 Bath 818 sq ft: Starting at $1,994.00 (4 available)",
+   "B2 2 Bed/2 Bath 842 sq ft: Starting at $2,108.00 (5 available)"
+  ],
+  "per": "unit",
+  "unit_count": 294,
+  "manager": "Trion Living / Trion Properties",
+  "new_name": null,
+  "how_to_read": "Fetch https://art88.trionliving.com/floorplans in a real browser (JS rendered cards: name, beds, baths, sqft, 'Starting at $').",
+  "searched": [
+   "opened art88.trionliving.com in Chrome: loaded normally, no check"
+  ],
+  "notes": "Read 2026-12-15 live. Parcel 8801 is owned by '8855 FONTAINEBLEAU BLVD c/o Trion Properties', so same owner as site address 8855; identity needs Elijah approval. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: our address 8801 Fontainebleau Blvd is folio 3040040290010, owner literally '8855 FONTAINEBLEAU BLVD' c/o TRION PROPERTIES INC (mailing 700 N San Vicente Blvd), 294 units, 9 buildings, built 1971. No parcel at 8855 Fontainebleau Blvd: 8855 is the owner entity/marketing address of the same parcel. Same complex, strong evidence."
+ },
+ {
+  "objectID": "fontainebleau-milton-apartments",
+  "name": "Fontainebleau Milton Apartments",
+  "verdict": "identity_question",
+  "url": "https://fontainebleaumiltonapartments.prospectportal.com/miami/fontainebleau-milton-apartments/conventional/",
+  "source_type": "manager",
+  "platform": "Entrata ProspectPortal (United Property Management)",
+  "address_on_source": "9517 Fontainebleau Blvd, Miami, FL 33172; ours 9501",
+  "price_samples": [
+   "FAQ: Rent at Fontainebleau Milton Apartments ranges from $1,770.00 to $2,972.00 /month",
+   "Model E Studio 666 sq ft: From $1,954 /month, 14mo lease, $400 deposit, 5 available",
+   "Plan counts: Studio 1, 1 Bed 4, 2 Bed 9, 3 Bed 3"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "United Property Management (phone (786) 369-4960)",
+  "new_name": null,
+  "how_to_read": "Real browser. Floorplan cards on /conventional/ page, 'From $X /month'; FAQ text gives range.",
+  "searched": [
+   "opened portal in Chrome: loaded normally"
+  ],
+  "notes": "Read 2026-12-15 live. Specials: 1 Month FREE on ALL Studios, $99 deposit. 9517 vs our 9501 (parcel owner JOSEPH MILTON TRS): near miss, directory text already used 9517. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 9501 Fontainebleau Blvd is folio 3030540940010, owner JOSEPH MILTON TRS / JMF TR, mailing 3211 Ponce de Leon Blvd, 1,227 units in 20 buildings (built 1992). No parcel at 9517 Fontainebleau Blvd, so 9517 lies inside this one big folio. But 1,227 units probably covers more than one community, so the portal's 17 plans may be a subset; Elijah should confirm the building footprint."
+ },
+ {
+  "objectID": "international-club-apartments",
+  "name": "International Club Apartments",
+  "verdict": "identity_question",
+  "url": "https://internationalclubapt.prospectportal.com/miami/international-club-apartments/conventional/",
+  "source_type": "manager",
+  "platform": "Entrata ProspectPortal (United Property Management)",
+  "address_on_source": "1900 SW 122nd Ave, Miami, FL 33175; ours 1850 SW 122nd Ave",
+  "price_samples": [
+   "FAQ: Rent ranges from $2,247.00 to $2,404.00 /month",
+   "Banner: 2 BEDROOMS STARTING AT $2,247!",
+   "Model 1-1 1bd/1ba 579 sq ft: rent '\u2014' (wait list), deposit from $1,000"
+  ],
+  "per": "unit",
+  "unit_count": 202,
+  "manager": "United Property Management (phone (786) 369-4971)",
+  "new_name": null,
+  "how_to_read": "Real browser, /conventional/ page cards plus FAQ range.",
+  "searched": [
+   "opened portal in Chrome: loaded normally"
+  ],
+  "notes": "Read 2026-12-15 live. 1850 vs 1900 SW 122nd Ave; parcel owner INTERNATIONAL APARTMENT TRUST LLC. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 1850 SW 122 AVE is folio 3049120620010, owner INTERNATIONAL APARTMENT TRUST LLC (mailing 3211 Ponce de Leon Blvd #301), 202 units, 3 buildings, built 1986. No parcel at 1900 SW 122 Ave. Owner name matches community and the portal's manager group; same complex, strong evidence."
+ },
+ {
+  "objectID": "lago-club",
+  "name": "Lago Club",
+  "verdict": "identity_question",
+  "url": "https://lagoclubapartments.prospectportal.com/miami/lago-club-apartments/conventional/",
+  "source_type": "manager",
+  "platform": "Entrata ProspectPortal (United Property Management)",
+  "address_on_source": "12375 SW 18th St, Miami, FL 33175; ours 12245 SW 18th St",
+  "price_samples": [
+   "FAQ: ranges from $2,405.00 to $2,487.00 /month",
+   "Model E 2bd/2ba 1,038 sq ft: From $2,443 /month, 14mo lease, $200 deposit",
+   "Model C 2bd/2ba 1,040 sq ft: From $2,443 /month",
+   "Model B 2bd/2ba 1,060 sq ft: From $2,406 /month",
+   "Models A (1,021 sq ft) and D (1,333 sq ft): wait list, no rent"
+  ],
+  "per": "unit",
+  "unit_count": 188,
+  "manager": "United Property Management (phone (786) 369-4983)",
+  "new_name": null,
+  "how_to_read": "Real browser, /conventional/ cards.",
+  "searched": [
+   "opened portal in Chrome: loaded normally"
+  ],
+  "notes": "Read 2026-12-15 live. 12375 vs 12245 SW 18th St: near miss. Only 2 bed/2 bath plans. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 12245 SW 18 ST is folio 3049120240012, owner LAGO CLUB APTS STATUTORY TR (mailing 3211 Ponce de Leon Blvd Ste 301), 188 units, 4 buildings, built 1991. No parcel at 12375 SW 18 St. Owner name equals community: same complex, strong evidence. (12245 SW 18 TER is an unrelated single-family home.) Parcel 12249 SW 14 LN (Vista Del Lago IV, folio 3049120240010) sits in the same subdivision 304912024."
+ },
+ {
+  "objectID": "royal-palms",
+  "name": "Royal Palms",
+  "verdict": "priced_source",
+  "url": "https://royalpalmsapt.prospectportal.com/miami/royal-palms-apartments/conventional/",
+  "source_type": "manager",
+  "platform": "Entrata ProspectPortal (United Property Management)",
+  "address_on_source": "7707 NW 7th Street Miami, FL 33126 (exact match)",
+  "price_samples": [
+   "FAQ: ranges from $2,047.00 to $2,575.00 /month",
+   "Model A 1bd/1ba 845 sq ft: From $2,048 /month, 13mo lease, $400 deposit, 5 available",
+   "Plan counts: 1 Bed 1, 2 Bed 4, 3 Bed 1"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "United Property Management (phone (305) 760-9745)",
+  "new_name": null,
+  "how_to_read": "Real browser, /conventional/ cards plus FAQ range.",
+  "searched": [
+   "opened portal in Chrome: loaded normally"
+  ],
+  "notes": "Read 2026-12-15 live. Address matches exactly."
+ },
+ {
+  "objectID": "the-trail-lofts",
+  "name": "The Trail Lofts",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.thetraillofts.com/",
+  "source_type": "own_site",
+  "platform": "Own site (no rents, floor-plans page 404)",
+  "address_on_source": "1055 SW 70th Ave (own site); parcel at our address is 1010 SW 69 Ave",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 107,
+  "manager": "Prestige Companies (developer; parcel owner LION MIAMI TERRACE LLC, mailing 16400 NW 59 Ave)",
+  "new_name": null,
+  "how_to_read": "No priced source. Own site says NOW LEASING, no rent.",
+  "searched": [
+   "thetraillofts.com/floor-plans (404)",
+   "prestige-companies.com/our-development/the-trail (no rent, location NW corner SW 12th St and SW 70th Ave)",
+   "burkes etc n/a",
+   "WebSearch: listing sites only for Trail Lofts (not used)",
+   "advenirliving.com/ludlamtrail opened in Chrome 2026-12-15",
+   "Bing in Chrome: \"The Trail Lofts\" \"1055 SW 70th\" leasing: only listing sites"
+  ],
+  "notes": "CORRECTION to earlier entry: Advenir at Ludlam Trail is NOT The Trail Lofts. Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 1010 SW 69 AVE = folio 3040110000051, owner LION MIAMI TERRACE LLC (mailing 16400 NW 59 Ave = Prestige), 107 units, 2 buildings, built 2025, subdivision 304011000. Advenir at Ludlam Trail is parcel 1040 SW 70 AVE (folio 3040110120050), owner ADVENIR AT TRAILS I LLC, 84 units, built 2023: different owner and building, so its prices ($1,999-$2,350 1-bed, advenirliving.com/ludlamtrail) do not apply to The Trail Lofts. Advenir at Ludlam Trail stays a separate roster row (REJECT_PROPERTY_ROW, >5 km). Listing sites (not used) show $2,190-$2,850 for Trail Lofts."
+ },
+ {
+  "objectID": "the-flagler",
+  "name": "The Flagler",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.burke4rent.com/property/beekman-first-holdings-llc-260",
+  "source_type": "manager",
+  "platform": "Burke Leighton site (own CMS)",
+  "address_on_source": "260 NW 71st Avenue, Miami, FL 33126 (exact)",
+  "price_samples": [
+   "rent table range $1,450-1,950 per month, 1-3 beds, 1-2 baths (page footer (c) 2019)",
+   "Terms & Conditions text: Rent $1,800.00"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "Burke Leighton Property Management LLC (owner Beekman First Holdings LLC)",
+  "how_to_read": "https://www.burke4rent.com/vacancies shows 0 of 0 results (footer 2019); property page static.",
+  "searched": [
+   "burke4rent.com property page and /vacancies read 2026-12-15",
+   "WebSearch Burke Leighton 260 NW 71st Ave: only listing sites"
+  ],
+  "notes": "Price undated, page footer 2019, vacancies empty: not usable as current. Name 'The Flagler' not on page. Listing sites (not used) show $1,800-$2,400."
+ },
+ {
+  "objectID": "giovanna-apartments",
+  "name": "Giovanna Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.thebefelergroup.com/portfolio/giovanna-apartments",
+  "source_type": "manager",
+  "platform": "Befeler Group site; tenant portal befeler.appfolio.com (sign-in only)",
+  "address_on_source": "8030 NW 8th St (portfolio)",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 28,
+  "manager": "The Befeler Group (office 3326 Mary St Ste 601, Miami; (786) 552 9780)",
+  "how_to_read": "No public listings page found. /rent-with-us has no units; only AppFolio tenant sign-in. Try befeler.appfolio.com/listings (not tested).",
+  "searched": [
+   "thebefelergroup.com/rent-with-us fetched: no units",
+   "WebSearch: only Rentler/Zillow/apartments.com/FIU directory"
+  ],
+  "notes": "Rentler (listing site, not used) shows Befeler-phone units at $1,800 1bd/ $2,050 2bd, undated. Not usable."
+ },
+ {
+  "objectID": "identity-miami",
+  "name": "Identity Miami",
+  "verdict": "layouts_only",
+  "url": "https://entrata.liveatidentity.com/miami/identity-miami/student/",
+  "source_type": "own_site",
+  "platform": "Entrata",
+  "address_on_source": "400 SW 107th Ave, Miami, FL 33174 (exact)",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Operator not named; footer links Article student living; parcel owner CA PENINSULA FIU PROPERTY OWNER LLC",
+  "how_to_read": "Chrome page lists Studio Suite 1,699 sf, 1/2/4 bed plans, no rents rendered in text (rates hidden until a lease term is chosen; not attempted). NOW LEASING FOR 2027-2028, 2 months free.",
+  "searched": [
+   "entrata and liveatidentity.com/availability read 2026-12-15",
+   "WebSearch: only student-housing portals (not used)",
+   "lease-term menu tried"
+  ],
+  "notes": "Third-party per-bed figures exist ($1,064-$1,609) but from non-allowed sources. | 2026-12-15 chose lease term 12 Month (08/21/2026 - 07/31/2027) in the page's own filter menu: still no rates, only Studio Suite/Penthouse 'Apply Now' cards; Entrata hides rates when no unit is available. Not a source of rent."
+ },
+ {
+  "objectID": "summer-grove-apartments",
+  "name": "Summer Grove Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 116,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "opened summergroveapts.com in Chrome: wrong property (OH)",
+   "WebSearch x2: only listing sites and Yardi Matrix",
+   "Bing in Chrome: \"Summer Grove\" \"10331 SW 24th\"",
+   "Bing in Chrome: Ralgo Zorilla & Associates"
+  ],
+  "notes": "summergroveapts.com (the host earlier recorded as 403) is Summergrove Apartments in Bowling Green, Ohio, a different property: do not use. No Miami own site found. Listing sites show 116 units, 2 stories, built 1973. Owner RALGO CORAL WAY LLC. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 10331 SW 24 ST does not match a parcel by that prefix (try Coral Way/SW 24 St variants); owner RALGO CORAL WAY LLC, mailing 1955 NW 110 Ave shared with Ralgo family entities and JV4 LLC c/o Zorilla & Associates. Bing 'Ralgo Zorilla & Associates' gave only Florida corporate-record sites, no manager page. A Multi-Housing News headline 'Miami Community Trades for $22M' appeared in results (not opened). Still no manager or site."
+ },
+ {
+  "objectID": "10725-sw-3rd-st",
+  "name": "10725 SW 3rd St",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 12,
+  "manager": "parcel owner AGUADULCE RE VENTURE LLC",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "WebSearch Honeysuckle Apartments with addresses"
+  ],
+  "notes": "Search 'Honeysuckle Apartments' found only listing sites (apartments.com addresses 10715 SW 3rd and 10720 SW 2nd; text 12 units, built 1977). Owner AGUADULCE RE VENTURE LLC. No own site. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 10725 SW 3 ST folio 2540060011330, owner AGUADULCE RE VENTURE LLC (mailing 2990 Ponce de Leon Blvd 500), 12 units, 1 building, built 1977, subdivision 254006001. Neighbour 10874 SW 2 ST (JV4 LLC) shares the subdivision. Not re-searched in Bing this round (WebSearch run earlier)."
+ },
+ {
+  "objectID": "10874-sw-2nd-st",
+  "name": "10874 SW 2nd St",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 42,
+  "manager": "JV4 LLC c/o Zorilla & Associates (mailing 1955 NW 110 Ave)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "WebSearch both addresses"
+  ],
+  "notes": "Only apartments.com pages for 10874/10824 without rent; priced hits are condo 10851 SW 2nd St (different building). | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 10874 SW 2 ST folio 2540060011340, owner JV4 LLC c/o ZORILLA & ASSOCIATES (mailing 1955 NW 110 Ave, same as Ralgo entities), 42 units, 1 building, built 1971. Priced hits seen were for the different condo 10851 SW 2nd St. Not re-searched in Bing."
+ },
+ {
+  "objectID": "11491-nw-2nd-st",
+  "name": "11491 NW 2nd St",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 96,
+  "manager": "parcel owner FOUR PARTNERS CORP",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "WebSearch both addresses",
+   "Bing in Chrome: \"11491 NW 2nd St\" Four Partners"
+  ],
+  "notes": "Only a cervera.com commercial page for unit #108 (Bristol Park II) and apartments.com 11695-11697 NW 2nd St page without rent. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: folio 2540060680010, owner FOUR PARTNERS CORP, now mailing 8500 W Flagler St Ste B-208, 96 units, 4 buildings, built 1992. Bing: only Whitepages and listing sites. No manager page."
+ },
+ {
+  "objectID": "casa-luna-apartments",
+  "name": "Casa Luna Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 56,
+  "manager": "Casa Luna Apartments LLC",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "WebSearch name+address",
+   "WebFetch casalunaapts.com/en/contacto: DNS fail"
+  ],
+  "notes": "casalunaapts.com still does not resolve (ENOTFOUND). Search snippet of its contact page: 10300 SW 40th St, phone +1 (305) 926-4300, info@casalunaapts.com; 56 units built 1968 per listing sites. Listing sites (not used) show $1,100-$1,800 undated. Site may be down: retry later. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 10300 BIRD RD folio 3040200000040, owner CASA LUNA APARTMENTS LLC (mailing 10300 SW 40 ST #127, on-site), 56 units, 1 building, built 1968. Owner-operated; site casalunaapts.com DNS still dead. Not re-searched in Bing."
+ },
+ {
+  "objectID": "the-birchwoods",
+  "name": "The Birchwoods",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 330,
+  "manager": "The Birchwoods LLP / c/o I. Neuman & Sons (parcel owner)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "WebSearch x2",
+   "WebFetch/Chrome thebirchwoods.net TLS error",
+   "Bing in Chrome: \"Birchwoods\" \"8940 NW 8th\" leasing"
+  ],
+  "notes": "Own host thebirchwoods.net fails TLS in WebFetch and Chrome (not a bot check). Listing sites say address 8940 NW 8th St, managed by 'The Birchwoods LLP' (one says Aliro, unverified), phone (786) 458-8726; 1bd ~800 sf, 2bd 965-1,020 sf. thebirchwoods.com is NJ, wrong. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 8920 NW 8 ST folio 3030540070070, owner THE BIRCHWOODS c/o I NEUMAN & SONS INC (mailing 122 E 42 St #3008, New York), 330 units, 5 buildings, built 1972: same complex as listing-site address 8940. Bing found only listing sites (one hit: 'now leasing 1-2 bed 800-1,020 sqft from $1,955' on highrises.com, an ILS, not used). thebirchwoods.net TLS error persists."
+ },
+ {
+  "objectID": "blue-riviera-apartments",
+  "name": "Blue Riviera Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 310,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "none new",
+   "Bing in Chrome: \"Blue Riviera\" apartments \"NW 97th Ave\"",
+   "Bing in Chrome: Blue Riviera leasing/property management"
+  ],
+  "notes": "Not re-searched this session: shared WebSearch budget ran out. Earlier passes: no source; licence DBA at 111 NW 97 Ave. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 161 NW 97 AVE folio 3040040090020, owner BLUE RIVIERA LTD PARTNERSHIP (mailing 3711 SW 27 St), 310 units, 4 buildings, built 1986: one folio covering the 111/171/181/191 NW 97 Ave buildings, so listing-site address 111 is the same complex. Bing (2 queries): only listing sites; HotPads shows $2,100+ (ILS, not used). No manager site."
+ },
+ {
+  "objectID": "apartamentos-asturias-court",
+  "name": "Apartamentos Asturias Court",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 36,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "none new",
+   "Bing in Chrome: \"Apartamentos Asturias Court\" OR \"Apartamentos Las Palmas\" renta"
+  ],
+  "notes": "Not re-searched this session (search budget exhausted). Earlier passes found nothing. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 3995 SW 108 AVE folio 3040180001152, owner APARTAMENTOS ASTURIAS CT INC (mailing 2 NE 1 St), 36 units, 2 buildings, built 1971. Bing Spanish query: only affordablehousing.com and ILS. No own page."
+ },
+ {
+  "objectID": "apartamentos-las-palmas",
+  "name": "Apartamentos Las Palmas",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 20,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "none new",
+   "Bing in Chrome: Apartamentos Las Palmas renta"
+  ],
+  "notes": "Not re-searched this session (search budget exhausted). Earlier passes found nothing. | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 3870 SW 99 AVE folio 3040170000371, owner APARTAMENTOS LAS PALMAS LLC (mailing 2 NE 1 Street, same as Asturias Court's owner), 20 units, 1 building, built 1965. Bing Spanish query: nothing own."
+ },
+ {
+  "objectID": "concord-garden-apartments",
+  "name": "Concord Garden Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 40,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "none new",
+   "Bing in Chrome: apartamentos en renta \"3500 SW 112th Ave\" Concord Garden"
+  ],
+  "notes": "Not re-searched this session (search budget exhausted). | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 3500 SW 112 AVE folio 3040180000737, owner INVERSIONES VEIGA SA c/o Leonardo Gonzalez (mailing 1362 West 42 Pl, Hialeah), 40 units, 2 buildings, built 1969. Bing Spanish 'apartamentos en renta': only Realtor.com/ILS and an unrelated ConcordRENTS site."
+ },
+ {
+  "objectID": "coral-park-apartments",
+  "name": "Coral Park Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 87,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "none new",
+   "Bing in Chrome: \"Coral Park Apartments\" \"9854 SW 8th\""
+  ],
+  "notes": "Not re-searched this session (search budget exhausted). | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 9854 SW 8 ST folio 3040080210010, owner A C O INVESTMENT INC (mailing 9854 SW 8 St, on-site), 87 units, 2 buildings, built 1973. Owner-operated. Bing: only ILS."
+ },
+ {
+  "objectID": "midway-point-apartments",
+  "name": "Midway Point Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 185,
+  "manager": "Midway Point Associates Ltd; phone (305) 264-1766 (directories)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "none new",
+   "Bing in Chrome: \"Midway Point Apartments\" \"8300 NW 7th\""
+  ],
+  "notes": "Not re-searched this session (search budget exhausted). | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 8300 NW 7 ST folio 3040030300010, owner MIDWAY POINT ASSOCIATES LTD (mailing 10000 SW 56 St Ste 32), 185 units, 21 buildings, built 1987. Bing: only directories (phone (305) 264-1766), no own site."
+ },
+ {
+  "objectID": "town-park-apartments",
+  "name": "Town Park Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 96,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "none new",
+   "Bing in Chrome: \"Town Park Apartments\" \"9952 SW 8th\""
+  ],
+  "notes": "Not re-searched this session (search budget exhausted). | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 9952 SW 8 ST folio 3040080000010, owner TOWN PARK APARTMANTS INC (mailing 501 SW 27 Rd), 96 units, 2 buildings, built 1968. Bing: ILS and a dwelloo profile only."
+ },
+ {
+  "objectID": "vista-del-lago-iv",
+  "name": "Vista Del Lago IV",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 47,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "none new",
+   "Bing in Chrome: \"Vista del Lago\" \"12249 SW 14th\""
+  ],
+  "notes": "Not re-searched this session (search budget exhausted). | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 12249 SW 14 LN folio 3049120240010, owner VISTA DEL LAGO WDA LLC (mailing 305 NW 119 Ct), 47 units, 1 building, built 1984, same subdivision 304912024 as Lago Club (12245 SW 18 St), different owner. Bing: directories plus a walkerdunlop.com result (capital-markets broker, sale side, not opened)."
+ },
+ {
+  "objectID": "westbrooke-gardens",
+  "name": "Westbrooke Gardens",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 70,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "none new",
+   "Bing in Chrome: \"Westbrooke Gardens\" \"9755 SW 24th\""
+  ],
+  "notes": "Not re-searched this session (search budget exhausted). | Miami-Dade parcel layer (gisweb.miamidade.gov MD_LandInformation/24) 2026-12-15: 9755 SW 24 ST folio 3040080190010, owner INDIAN REALTY CORP (mailing 2350 SW 97 Ave), 70 units, 4 buildings, built 1972. Listing sites spell it 'Westbrook Gardens'. Bing: only ILS and a property-data card."
+ }
+]

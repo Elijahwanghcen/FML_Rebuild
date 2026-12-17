@@ -1,0 +1,417 @@
+[
+ {
+  "name": "Westwood Village",
+  "status": "ADD",
+  "miss_cause": "merged_into_neighbour_by_discovery",
+  "file": "roster_final.json",
+  "applied": "2026-12-15"
+ },
+ {
+  "name": "Goodwin-Green Apartments(Student/Staff)",
+  "address": null,
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university housing (assigned by the university, not rented off campus)"
+ },
+ {
+  "name": "901 Western Apartments",
+  "address": "901 Western Ave",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Hub Champaign Daniel",
+  "address": "102 E Green St #101",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Chabad Center for Jewish Life and Living at U of Illinois at Urbana Champaign",
+  "address": "209 E Armory Ave, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "member, religious or cooperative house: rooms by membership, not leased like an apartment"
+ },
+ {
+  "name": "Lincoln Avenue Residence (LAR) - Leonard, Shelden",
+  "address": "1005 S Lincoln Ave, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university housing (assigned by the university, not rented off campus)"
+ },
+ {
+  "name": "University Park",
+  "address": "510 S Neil St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Greenhouse Co-op",
+  "address": "411 W Green St, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "member-run co-op house"
+ },
+ {
+  "name": "Gather Illinois Apartments",
+  "address": "714 S 6th St",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Stratford House",
+  "address": "310 E Daniel St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "member, religious or cooperative house: rooms by membership, not leased like an apartment"
+ },
+ {
+  "name": "Sunnycrest Manor",
+  "address": "1805 S Cottage Grove Ave, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior, supportive or age-restricted housing"
+ },
+ {
+  "name": "Winfield Village Cooperative",
+  "address": "425 Paddock Dr W, Savoy, IL 61874, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "member-run co-op house"
+ },
+ {
+  "name": "UP house",
+  "address": "1/2 509 E Green St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "JSM Apartments",
+  "address": "505 S 5th St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "office, store, bus stop or other place that is not a building for rent"
+ },
+ {
+  "name": "Whiteline Condominiums",
+  "address": "723 S Neil St Ste 102, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condominium association: units sold and let one by one"
+ },
+ {
+  "name": "Round Barn Manor",
+  "address": "2000 W John St, Champaign, IL 61821, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior, supportive or age-restricted housing"
+ },
+ {
+  "name": "206 S. Sixth St.",
+  "address": "206 S 6th St",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Delta Zeta",
+  "address": "111 E John St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "Greek house or chapter"
+ },
+ {
+  "name": "Evans Scholars Annex",
+  "address": "205 E Armory Ave, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "scholarship house"
+ },
+ {
+  "name": "Nabor House",
+  "address": "1002 S Lincoln Ave, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "member, religious or cooperative house: rooms by membership, not leased like an apartment"
+ },
+ {
+  "name": "The Chandlery",
+  "address": "611 W Oregon St, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "506 W Griggs",
+  "address": "506 W Griggs St, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "office, store, bus stop or other place that is not a building for rent"
+ },
+ {
+  "name": "Devonshire Residential Management",
+  "address": "201 W Springfield Ave Fl 11, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "office, store, bus stop or other place that is not a building for rent"
+ },
+ {
+  "name": "Town Center Apartments",
+  "address": "2413 N Neil St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior, supportive or age-restricted housing"
+ },
+ {
+  "name": "Parker Glen",
+  "address": "2607 JT Coffman Dr, Champaign, IL 61822, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "income-restricted housing"
+ },
+ {
+  "name": "Park Place Condominiums",
+  "address": "107 N Elm St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condominium association: units sold and let one by one"
+ },
+ {
+  "name": "Koinonia",
+  "address": "308 E Daniel St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university housing (assigned by the university, not rented off campus)"
+ },
+ {
+  "name": "University of Illinois Housing Food Stores",
+  "address": "1321 S Oak St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university housing (assigned by the university, not rented off campus)"
+ },
+ {
+  "name": "Edge of Mall Apartments",
+  "address": "109 W Illinois St, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Crystal View Townhomes",
+  "address": "102 E Stebbins Dr, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "income-restricted housing"
+ },
+ {
+  "name": "Ameren Building",
+  "address": "2100 S Oak St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "office, store, bus stop or other place that is not a building for rent"
+ },
+ {
+  "name": "LINC Apartments",
+  "address": null,
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "office, store, bus stop or other place that is not a building for rent"
+ },
+ {
+  "name": "Florida House Apartments",
+  "address": "1502 E Florida Ave, Urbana, IL 61802, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior, supportive or age-restricted housing"
+ },
+ {
+  "name": "Gramercy Park Apartments",
+  "address": "2106 W White St",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Fields South Apartments",
+  "address": "3302 Mission Dr, Champaign, IL 61822, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "more than 6.5 km out or single-family/condo stock, no or one sign of student demand"
+ },
+ {
+  "name": "Central Park Apartments",
+  "address": "407 W Park St, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Apartment 232",
+  "address": null,
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Steer Place",
+  "address": "1202 E Harding Dr, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior, supportive or age-restricted housing"
+ },
+ {
+  "name": "U of I Urbana-Champaign Off-Campus Community Living (OCCL)",
+  "address": "610 E John St #300, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "office, store, bus stop or other place that is not a building for rent"
+ },
+ {
+  "name": "University Housing - Housing Information Office",
+  "address": null,
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "university housing (assigned by the university, not rented off campus)"
+ },
+ {
+  "name": "R Rentals",
+  "address": "307 S Neil St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "office, store, bus stop or other place that is not a building for rent"
+ },
+ {
+  "name": "Homestead Apartments",
+  "address": "306 W Griggs St, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior, supportive or age-restricted housing"
+ },
+ {
+  "name": "Uptown on Columbia",
+  "address": "529 N Hickory St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Bailey House",
+  "address": "207 S Elm St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Aspen Court Apartments",
+  "address": "1557 Hunter St, Urbana, IL 61802, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Parkview Senior Apartment Homes",
+  "address": "100 Parkview Ln",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "senior, supportive or age-restricted housing"
+ },
+ {
+  "name": "Countrybrook Apartments",
+  "address": "2502 W Springfield Ave, Champaign, IL 61821, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "The Courtyards At Prairie Fields Apartments",
+  "address": "103 Abbey Ln, Savoy, IL 61874, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "more than 6.5 km out or single-family/condo stock, no or one sign of student demand"
+ },
+ {
+  "name": "Gabe's Place",
+  "address": "123 W Main St #220, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Union Pillars House",
+  "address": "503 S State St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "member, religious or cooperative house: rooms by membership, not leased like an apartment"
+ },
+ {
+  "name": "Building at 203-205 North Market Street",
+  "address": "110 E University Ave, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Regency East Condominium",
+  "address": "1004 E Harding Dr, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condominium association: units sold and let one by one"
+ },
+ {
+  "name": "The Cove Apartment",
+  "address": "1507 E Washington St, Urbana, IL 61802, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Urbana dream apartments",
+  "address": "1301 Mitchem Dr, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Prospect Plaza",
+  "address": "1401 N Prospect Ave, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "O'connor Apartments",
+  "address": "2018 Fletcher St, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Pointe apartment",
+  "address": "1615 E Florida Ave, Urbana, IL 61802, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Hillview Apartments",
+  "address": "1701 E Florida Ave, Urbana, IL 61802, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Villas at Ashland Farm",
+  "address": "2771 JT Coffman Dr, Champaign, IL 61822, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "more than 6.5 km out or single-family/condo stock, no or one sign of student demand"
+ },
+ {
+  "name": "The Haven",
+  "address": null,
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Braun-Meyer Apartments",
+  "address": "1905 Nancy Ct, Champaign, IL 61822, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Fields East Condominiums",
+  "address": "98-38 Fields E, Champaign, IL 61822, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "condominium association: units sold and let one by one"
+ },
+ {
+  "name": "Anisha's place",
+  "address": null,
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Gabe's Place",
+  "address": "509 S 4th St",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "SigLig Fraternity House",
+  "address": "908 S Lincoln Ave, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "Greek house or chapter"
+ },
+ {
+  "name": "Bop House Fraternity",
+  "address": "606 W Elm St, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "Greek house or chapter"
+ },
+ {
+  "name": "Roundtable House",
+  "address": "508 W Elm St, Urbana, IL 61801, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Dbea",
+  "address": null,
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "no own site or manager page found; map or directory pin only"
+ },
+ {
+  "name": "Randolph Street Housing Co-operative",
+  "address": "317 S Randolph St, Champaign, IL 61820, USA",
+  "status": "REJECT_PROPERTY_ROW",
+  "reason": "member-run co-op house"
+ }
+]

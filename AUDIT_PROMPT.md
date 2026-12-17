@@ -31,7 +31,7 @@ on Texas A&M. The owner's goals:
   `enrich_site.py`, `enrich_amenities.py`, `enrich_listings.py`, `build_json.py`.
   Shared: `common.py`, `geo.py`, `webtext.py`, `llm.py`. Eval: `eval_coverage.py`, `eval_amenities.py`.
 - `campuses/ut_austin.json`, `campuses/texas_am.json`: campus configs.
-- `docs/PLAYBOOK_1_DISCOVERY.md`, `docs/PLAYBOOK_2_ENRICHMENT.md`, `docs/RESULTS.md`: the
+- `docs/PLAYBOOK.md (Part 1)`, `docs/PLAYBOOK.md (Part 2)`, `docs/RESULTS.md`: the
   written method and the claimed numbers.
 - `data/<campus>/`: all intermediate and final data (most of it gitignored). Final outputs in
   `data/<campus>/out/{buildings,amenities,units}.json` and `qc_report.md`. Ranked roster in

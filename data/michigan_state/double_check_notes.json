@@ -1,0 +1,533 @@
+{
+ "_dtn": [
+  "haslett-arms-apartments",
+  "cedar-village-apartments",
+  "cedar-street-apartments",
+  "campus-view-apartments",
+  "studio-house-apartments",
+  "university-terrace",
+  "eden-roc-apartments",
+  "river-park-apartments",
+  "americana-apartments",
+  "woodmere-apartments",
+  "cedar-greens",
+  "the-oaks-apartments",
+  "park-place-apartments",
+  "capitol-villa-apartments",
+  "east-knolls",
+  "collingwood-apartments",
+  "hull-flats",
+  "the-hamptons",
+  "delta-arms-apartments",
+  "waters-edge-apartments",
+  "west-village",
+  "beechwood-apartments",
+  "trowbridge-lofts-apartments",
+  "courtyard-flatlets-apartments",
+  "oakridge-apartments",
+  "the-linden",
+  "the-uptowne-apartments",
+  "auburn-place",
+  "abbott-pointe",
+  "north-pointe-apartments",
+  "riverwalk",
+  "glenwood",
+  "the-lodges",
+  "waterbury-place",
+  "the-pines",
+  "olde-farm-apartments",
+  "burnt-tree",
+  "berrytree",
+  "woodside-apartments",
+  "stoneridge",
+  "eastpoint-townlets",
+  "woodbrook-village",
+  "eastwind",
+  "campus-hill-apartments",
+  "carriage-hill-east",
+  "valley-forge",
+  "300-grand",
+  "holiday-townhomes",
+  "ambassador-apartments",
+  "beech-townhomes",
+  "cambria-townhomes",
+  "the-vista-at-the-heights",
+  "newton-place-apartments",
+  "okemos-village-apartments",
+  "countryway-east-apartments",
+  "hunters-ridge-apartments-townhomes",
+  "1016-chester",
+  "okemos-grand-reserve",
+  "arbor-glen-apartments",
+  "pine-lane",
+  "old-canton-apartments",
+  "albert-apartments",
+  "brookport-apartments",
+  "old-canton-apartments",
+  "albert-apartments",
+  "north-pointe-apartments",
+  "americana-apartments"
+ ],
+ "wedgewood-apartments": {
+  "q": [
+   "Wedgewood"
+  ],
+  "steps": [
+   1,
+   2,
+   3
+  ],
+  "manager": null,
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). County record: the owner is a private person, so no search on the owner's name was run. That is the only step left."
+ },
+ "river-house-apartments": {
+  "q": [
+   "River House"
+  ],
+  "steps": [
+   1,
+   2,
+   3
+  ],
+  "note": "Only listing sites came up, and they list 204 River St without a name or manager. County record: the owner is a private person, so no search on the owner's name was run. That is the only step left."
+ },
+ "cedar-east-apartments": {
+  "q": [
+   "Cedar East"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). 124-140 Cedar St. Owner Cedar East Apartments LLC searched: no site. An earlier note said the county names no owner; it does, at 124 Cedar.",
+  "verdict": "not_found",
+  "manager": "Cedar East Apartments LLC (owner)"
+ },
+ "college-park-apartments": {
+  "q": [
+   "College Park"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "Accord Properties LLC (owner)",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). Owner Accord Properties LLC searched: no site.",
+  "verdict": "not_found"
+ },
+ "trowbridge-manor-apartments": {
+  "q": [
+   "Trowbridge Manor"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "Spartan Apartment LLC (owner)",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). Owner Spartan Apartment LLC searched: no site.",
+  "verdict": "not_found"
+ },
+ "union-place-apartments": {
+  "q": [
+   "Union Place"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "GRPB LLC (owner)",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). Owner GRPB LLC searched: no site.",
+  "verdict": "not_found"
+ },
+ "river-glen-apartments": {
+  "q": [
+   "River Glen"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "River Glen Apartments LLC (owner)",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). No site of the building or of River Glen Apartments LLC found.",
+  "verdict": "not_found"
+ },
+ "wilshire-apartments": {
+  "q": [
+   "Wilshire",
+   "Brentwood Place 3225"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "Wilshire 23 LLC (owner); listing sites name MTH and ETP Management",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). They disagree on the manager: MTH Management or ETP Management. MTH's whole portal was read (no ad for it); ETP has no site that could be found.",
+  "verdict": "not_found"
+ },
+ "oakwood-apartments": {
+  "q": [
+   "Oakwood"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "Nature Way Properties LLC (owner)",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). Owner Nature Way Properties LLC searched: no site.",
+  "verdict": "not_found"
+ },
+ "coolidge-arms-apartments": {
+  "q": [
+   "Coolidge Arms",
+   "GM Property II"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "GM Property II LLC (owner)",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). Owner GM Property II LLC searched: no site. An article reports the building was sold in 2021.",
+  "verdict": "not_found"
+ },
+ "milford-apartments": {
+  "q": [
+   "Milford",
+   "JM Management"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "JM Management LLC",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). They call it Millford Arms, 122-126 Milford St. JM Management has no site that could be found.",
+  "verdict": "not_found"
+ },
+ "montie-house": {
+  "q": [
+   "Montie"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "Montie House Cooperative Inc",
+  "note": "Independent co-op with no site of its own. Spartan Housing Cooperative lists it under other co-ops and says the only way to reach it is in person. Other mentions are old articles.",
+  "verdict": "not_found"
+ },
+ "jack-larson-apartments": {
+  "q": [
+   "Jack Larson",
+   "K & D Affiliates"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "manager": "K & D Affiliates Inc (owner)",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). Owner K & D Affiliates searched: no site. Morleigh's whole portfolio was read: it has Kimberly House at 1111 Kimberly, not this building.",
+  "verdict": "not_found"
+ },
+ "albert-place-condominiums": {
+  "q": [
+   "Albert Place",
+   "condo rentals available for lease downtown",
+   "Stockwell"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "note": "Each unit has its own owner, so there is no building manager. No unit here in the lists of Campus Community Management, Hagan, Hudgins, Cron and Prime Housing (read 2026-12-15) or the MTH and First Choice Real Estate feeds (read 2026-12-16). Search results were listing sites and units for sale. Step 6 only partly done: First Choice is the one local realtor whose rental feed was read; other realtors' rental pages were not opened.",
+  "verdict": "not_found"
+ },
+ "220-mac-condominiums": {
+  "q": [
+   "220 MAC",
+   "condo rentals available for lease downtown",
+   "Stockwell"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "note": "Each unit has its own owner, so there is no building manager. No unit here in the lists of Campus Community Management, Hagan, Hudgins, Cron and Prime Housing (read 2026-12-15) or the MTH and First Choice Real Estate feeds (read 2026-12-16). Search results were listing sites and units for sale. Step 6 only partly done: First Choice is the one local realtor whose rental feed was read; other realtors' rental pages were not opened.",
+  "verdict": "not_found"
+ },
+ "avenue-flats": {
+  "q": [
+   "Avenue Flats"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "note": "The Gillespie Company's site and portfolio page were read again 2026-12-16: they name it but print no layouts or rent, and the only links go to a listing site. It has no portal of its own.",
+  "verdict": "manager_known_no_rent"
+ },
+ "the-venue": {
+  "q": [
+   "The Venue"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "note": "The Gillespie Company's site and portfolio page were read again 2026-12-16: they name it but print no layouts or rent, and the only links go to a listing site. It has no portal of its own.",
+  "verdict": "manager_known_no_rent"
+ },
+ "provident-place": {
+  "q": [
+   "Provident Place"
+  ],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "note": "The Gillespie Company's site and portfolio page were read again 2026-12-16: they name it but print no layouts or rent, and the only links go to a listing site. It has no portal of its own.",
+  "verdict": "manager_known_no_rent"
+ },
+ "motor-wheel-lofts": {
+  "note": "Its Entrata portal (motorwheellofts.prospectportal.com) showed a bot check to one plain request 2026-12-16; not retried. Its own page loads but prints one undated range, $1,450 to $3,250, and no layouts: a lead, price_is_current false.",
+  "verdict": "blocked",
+  "steps": [
+   1,
+   2,
+   3
+  ],
+  "q": [
+   "Motor Wheel Lofts"
+  ],
+  "noblock": 1
+ },
+ "tammany-hills-apartments": {
+  "note": "Mulder's site, floor-plan page ('Floor plans coming soon'), application and resident pages were read 2026-12-16: no rent and no layouts. Residents' payment portal only.",
+  "verdict": "manager_known_no_rent",
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "q": [
+   "Tammany Hills"
+  ],
+  "manager": "Mulder Management"
+ },
+ "arbor-forest-apartments": {
+  "q": [
+   "Arbor Forest Ap",
+   "Lambrecht"
+  ],
+  "manager": "Arbor Forest Apartments LLC (owner); Lambrecht Associates named by a listing site",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). Its web address now shows GoDaddy's parking page (opened 2026-12-16), so it has no website. Owner and Lambrecht Associates searched: no site.",
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "verdict": "not_found"
+ },
+ "cedarwood-townhomes": {
+  "manager": "Cedarwood Enterprises LLC (owner of most units); Sustain Management LLC named by a listing site",
+  "note": "Only listing sites and directories came up (leads only, nothing taken from them). 2158-2198 Regency Dr. Owner and Sustain Management searched: no site. The MTH address in our roster was wrong: MTH's whole portal (208 ads) has nothing on Regency Dr.",
+  "verdict": "not_found",
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "q": [
+   "Cedarwood",
+   "Sustain Management"
+  ]
+ },
+ "lake-of-the-hills-apartments": {
+  "note": "Its page names 1 and 2 bedroom apartments and 3 bedroom townhomes (pinned as layouts). It prints one undated range for the whole property, $1,145 to $1,575, and lists no open unit: a lead, price_is_current false.",
+  "verdict": null,
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "q": [
+   "Lake of the Hills"
+  ],
+  "manager": "Choice Properties"
+ },
+ "the-tower": {
+  "q": [
+   "Foundation housing"
+  ],
+  "manager": null,
+  "verdict": "blocked",
+  "note": "Searched once for another first-party source: none found."
+ },
+ "the-gates": {
+  "q": [
+   "Foundation housing"
+  ],
+  "manager": null,
+  "verdict": "blocked",
+  "note": "Searched once for another first-party source: none found."
+ },
+ "the-manor": {
+  "q": [
+   "Foundation housing"
+  ],
+  "manager": null,
+  "verdict": "blocked",
+  "note": "Searched once for another first-party source: none found."
+ },
+ "stoddard-student-living-center": {
+  "q": [
+   "Stoddard Student"
+  ],
+  "manager": null,
+  "verdict": "blocked",
+  "note": "Searched once for another first-party source: none found."
+ },
+ "homestead-apartments": {
+  "q": [
+   "Homestead Apartments East"
+  ],
+  "manager": null,
+  "verdict": "blocked",
+  "note": "Searched once for another first-party source: none found."
+ },
+ "trappers-cove-apartments": {
+  "q": [
+   "Trappers Cove"
+  ],
+  "manager": "Edward Rose (named by a listing site; its own site also shows a check page)",
+  "verdict": "blocked",
+  "note": "Searched once for another first-party source: none found."
+ },
+ "nemoke-trails-apartments": {
+  "q": [],
+  "manager": "Monarch Investment (county owner record); its site also shows a check page",
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "hamilton-trace-apartments": {
+  "q": [],
+  "manager": "Monarch Investment (county owner record); its site also shows a check page",
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "hidden-tree-apartments": {
+  "q": [],
+  "manager": "Monarch Investment (county owner record); its site also shows a check page",
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "ashton-lake-apartments": {
+  "q": [],
+  "manager": null,
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "mrd-apartments": {
+  "q": [],
+  "manager": "Woodland Pass LP (owner)",
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "raleigh-house-apartments": {
+  "q": [],
+  "manager": null,
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "castle-pointe-apartments": {
+  "q": [],
+  "manager": "Brandywine Creek II LLC (owner)",
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "coolidge-place": {
+  "q": [],
+  "manager": null,
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "blvd-west-apartments": {
+  "q": [],
+  "manager": "BLVD West Property TC LLC (owner)",
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "hillcrest-village": {
+  "q": [],
+  "manager": "MF Hillcrest Village LLC (owner)",
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "pacific-flatz-apartments": {
+  "q": [],
+  "manager": "Monopoly Apartments LLC (owner)",
+  "verdict": "blocked",
+  "note": "No search was answered for it (budget used up)."
+ },
+ "montgomery-court-apartments": {
+  "q": [],
+  "manager": "PPM (AppFolio portal ppmmgt)",
+  "note": "Own site: layouts. It prints $750 to $1,000 for the property on a page last changed 2026-05-28, but its live availability page says 'We don't currently have vacancies' and the manager's whole AppFolio feed (3 ads) has none here: a lead, price_is_current false."
+ },
+ "kimberly-square-apartments": {
+  "q": [],
+  "manager": "Red Oak Management",
+  "note": "Manager's page: 2 bedroom, 1.5 bath. It prints $1,200, but the page was last changed 2025-09-19 (sitemap), over 12 months ago: a lead, price_is_current false."
+ },
+ "hub-on-campus-east-lansing": {
+  "verdict": "blocked",
+  "noblock": 1,
+  "manager": "Core Spaces",
+  "note": "Its floor plan page prints a rent per person for Fall 2027, but the site's terms ban robots and scrapers, so no rent was taken: Elijah decides (off_limits_sites.json). The earlier note 'no rent printed' was wrong: only its unit map had been read. Layouts are pinned from that map."
+ },
+ "hannah-lofts-and-townhomes": {
+  "note": "Own site: layouts, 'call for pricing'. Its lease portal (hannahloftstownhomes.prospectportal.com) showed a bot check to one plain request 2026-12-16; not retried, so a rent may exist there."
+ },
+ "the-quarters-east-lansing": {
+  "note": "Site read in full 2026-12-15: layouts, no rent. Its robots.txt does not allow ClaudeBot, so it is not read again (off_limits_sites.json)."
+ },
+ "the-cottages-east-lansing": {
+  "note": "Site read in full 2026-12-15: layouts, no rent. Its robots.txt does not allow ClaudeBot, so it is not read again (off_limits_sites.json)."
+ }
+}

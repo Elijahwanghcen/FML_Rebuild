@@ -1,0 +1,2323 @@
+{
+ "_comment": "written by enrich_listings.py; locked pins are kept verbatim",
+ "properties": [
+  {
+   "objectID": "twelve-at-u-district",
+   "property_name": "TWELVE at U District",
+   "address": "4535 12th Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_820296e8",
+   "backend": "acc_lightning",
+   "url": "https://www.americancampus.com/student-apartments/wa/seattle/twelve-at-u-district/floor-plans",
+   "params": {
+    "list_id": 226
+   },
+   "detected_rows": 26,
+   "detected_priced": 26,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "yugo-seattle-wilsonian",
+   "property_name": "Yugo Seattle Wilsonian",
+   "address": "4710 University Way NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_6ec3c1b2",
+   "backend": "text_plan_live",
+   "url": "https://yugo.com/en-us/global/united-states-of-america/seattle-wa/yugo-seattle-wilsonian",
+   "params": {},
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "trailside",
+   "property_name": "Trailside",
+   "address": "4801 24th Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_017adc44",
+   "backend": "range_fallback",
+   "url": "https://trailsidestudentliving.com/",
+   "params": {
+    "urls": [
+     "https://trailsidestudentliving.com/floor-plans/"
+    ]
+   },
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "the-m-seattle",
+   "property_name": "The M Seattle",
+   "address": "4700 Brooklyn Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_e1352488",
+   "backend": "sightmap",
+   "url": "https://themseattle.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/yzvgq11ypln/sightmaps/114701"
+   },
+   "detected_rows": 188,
+   "detected_priced": 188,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "bridges-11th",
+   "property_name": "Bridges @ 11th",
+   "address": "4557 11th Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_a1842b17",
+   "backend": "acc_lightning",
+   "url": "https://www.americancampus.com/student-apartments/wa/seattle/bridges-at-11th/floor-plans",
+   "params": {
+    "list_id": 227
+   },
+   "detected_rows": 39,
+   "detected_priced": 39,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "yugo-seattle-lothlorien",
+   "property_name": "Yugo Seattle Lothlorien",
+   "address": "4730 University Way NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_1170eb95",
+   "backend": "text_plan_live",
+   "url": "https://yugo.com/en-us/global/united-states-of-america/seattle-wa/yugo-seattle-lothlorien",
+   "params": {},
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "hub-u-district-seattle",
+   "property_name": "Hub U District Seattle",
+   "address": "5000 University Way NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_cb148051",
+   "backend": "acc_lightning",
+   "url": "https://www.americancampus.com/student-apartments/wa/seattle/hub-u-district-seattle/floor-plans",
+   "params": {
+    "list_id": 228
+   },
+   "detected_rows": 27,
+   "detected_priced": 27,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "ivy-ridge-apartments",
+   "property_name": "Ivy Ridge Apartments",
+   "address": "4730 21st Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_a731f706",
+   "backend": "sightmap",
+   "url": "https://ivyridgeapts.com/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/5eveqqe2vqo/sightmaps/114083"
+   },
+   "detected_rows": 26,
+   "detected_priced": 26,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "theory-u-district",
+   "property_name": "Theory U District",
+   "address": "4759 15th Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_794928f5",
+   "backend": "sinclair_wp",
+   "url": "https://theoryudistrict.com/floor-plans/",
+   "params": {},
+   "detected_rows": 70,
+   "detected_priced": 70,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "upstairs-downstairs",
+   "property_name": "Upstairs Downstairs",
+   "address": "4538 18th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_27398828",
+   "backend": "appfolio_smart",
+   "url": "https://udistricthousing.com/new-residents/pricing.php",
+   "params": {
+    "portal": "https://udistricthousing.appfolio.com",
+    "names": [
+     "Upstairs Downstairs"
+    ],
+    "lat": 47.662389,
+    "lng": -122.308026,
+    "street": [
+     4538,
+     "18th"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "ainsley-apartments",
+   "property_name": "Ainsley Apartments",
+   "address": "4719 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_5996447a",
+   "backend": "appfolio_smart",
+   "url": "https://www.ainsleyseattle.com/floor-plans/",
+   "params": {
+    "portal": "https://infinitylm.appfolio.com",
+    "names": [
+     "Ainsley Apartments",
+     "Sanni",
+     "Rivendell Apartments"
+    ],
+    "lat": 47.663719,
+    "lng": -122.312636,
+    "street": [
+     4719,
+     "15th"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "maplewood-apartments",
+   "property_name": "Maplewood Apartments",
+   "address": "4253 7th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_496b3ba1",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/maplewood/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Maplewood Apartments"
+    ],
+    "lat": 47.659074,
+    "lng": -122.32113,
+    "street": [
+     4253,
+     "7th"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "patricia-place",
+   "property_name": "Patricia Place",
+   "address": "4750 16th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_e53ef2ff",
+   "backend": "appfolio_smart",
+   "url": "http://www.udistricthousing.com/vacancies.php",
+   "params": {
+    "portal": "https://udistricthousing.appfolio.com",
+    "names": [
+     "Patricia Place"
+    ],
+    "lat": 47.664398,
+    "lng": -122.310105,
+    "street": [
+     4750,
+     "16th"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "university-manor-apartments",
+   "property_name": "University Manor Apartments",
+   "address": "1305 NE 43rd ST, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_023d640e",
+   "backend": "appfolio_smart",
+   "url": "https://umanorapts.com/listings/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "University Manor Apartments"
+    ],
+    "lat": 47.659519,
+    "lng": -122.313726,
+    "street": [
+     1305,
+     "ne"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "the-standard-at-seattle",
+   "property_name": "The Standard at Seattle",
+   "address": "4220 12th Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_6b913c96",
+   "backend": "landmark",
+   "url": "https://www.thestandardseattle.com/floorplans/",
+   "params": {},
+   "detected_rows": 64,
+   "detected_priced": 57,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "here-seattle",
+   "property_name": "HERE Seattle",
+   "address": "4732 Brooklyn Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_d4026d85",
+   "backend": "entrata_pp",
+   "url": "https://entrata.heresea.com/seattle/here-seattle/?&amp;is_responsive_snippet=1&amp;snippet_type=website&amp;occupancy_type=10&amp;locale_code=en_US&amp;is_collapsed=0&amp;include_paragraph_content=1&amp;",
+   "params": {},
+   "detected_rows": 22,
+   "detected_priced": 22,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "oliv-seattle",
+   "property_name": "oLiv Seattle",
+   "address": "4515 Brooklyn Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_a6d2fcbc",
+   "backend": "wp_entrata_json",
+   "url": "https://olivseattle.com/floor-plans/?floorplan=studio",
+   "params": {
+    "api_url": "https://olivseattle.com/wp-json/theme/entrata/v1/floor-plans"
+   },
+   "detected_rows": 39,
+   "detected_priced": 37,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "verve-flats",
+   "property_name": "Verve Flats",
+   "address": "4302 7th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_9309fcd4",
+   "backend": "text_plan_live",
+   "url": "https://tripalink.com/apartments/seattle/uw-university-district-off-campus-student-housing/50000068/floor-plans/",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 0,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "del-capri",
+   "property_name": "Del Capri",
+   "address": "4110 12th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_d643185b",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/del-capri/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Del Capri"
+    ],
+    "lat": 47.657304,
+    "lng": -122.315332,
+    "street": [
+     4110,
+     "12th"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "campus-apartments-4210-brooklyn-ave-ne",
+   "property_name": "Campus Apartments (4210 Brooklyn Ave NE)",
+   "address": "4210 Brooklyn Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_64914670",
+   "backend": "appfolio_smart",
+   "url": "https://www.arboreal.management/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Campus Apartments (4210 Brooklyn Ave NE)",
+     "Campus Apartments"
+    ],
+    "lat": 47.658634,
+    "lng": -122.313767,
+    "street": [
+     4210,
+     "brooklyn"
+    ]
+   },
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "college-place-apartments",
+   "property_name": "College Place Apartments",
+   "address": "4131 11th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_e37b0cca",
+   "backend": "text_plan_live",
+   "url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/floor-plans/",
+   "params": {},
+   "detected_rows": 20,
+   "detected_priced": 15,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "washington-square-apartments",
+   "property_name": "Washington Square Apartments",
+   "address": "4504 16th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_24173b3d",
+   "backend": "text_plan_live",
+   "url": "https://uwapartment.wordpress.com/bp-floor-plan/",
+   "params": {},
+   "detected_rows": 7,
+   "detected_priced": 7,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "augusta-apartments",
+   "property_name": "Augusta Apartments",
+   "address": "4041 Roosevelt Way NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_780190b9",
+   "backend": "sightmap",
+   "url": "https://www.bozzuto.com/apartments-for-rent/wa/seattle/augusta-apartments/floor-plans",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/n9w63r4rw71/sightmaps/120786"
+   },
+   "detected_rows": 59,
+   "detected_priced": 17,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "radian-apartments",
+   "property_name": "Radian Apartments",
+   "address": "4215 9th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_4c22cf32",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/radian/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Radian Apartments"
+    ],
+    "lat": 47.657744,
+    "lng": -122.318937,
+    "street": [
+     4215,
+     "9th"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "university-regency",
+   "property_name": "University Regency",
+   "address": "4522 Brooklyn Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_43a2d3d5",
+   "backend": "range_fallback",
+   "url": "https://nobleplaces.com/apartments/university-regency.html",
+   "params": {
+    "urls": [
+     "https://nobleplaces.com/apartments/university-regency.html"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "the-kennedy-building",
+   "property_name": "The Kennedy Building",
+   "address": "907 NE 45th ST, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_af636b7b",
+   "backend": "range_fallback",
+   "url": "https://www.udr.com/seattle-apartments/downtown-seattle/the-kennedy-building/",
+   "params": {
+    "urls": [
+     "https://www.udr.com/seattle-apartments/downtown-seattle/the-kennedy-building/apartments-pricing/interactive/",
+     "https://www.udr.com/seattle-apartments/downtown-seattle/the-kennedy-building/floor-plans/"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "plaza-45",
+   "property_name": "Plaza 45",
+   "address": "4511 8th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_89a47016",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/plaza-45/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Plaza 45"
+    ],
+    "lat": 47.661701,
+    "lng": -122.319999,
+    "street": [
+     4511,
+     "8th"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "lightbox",
+   "property_name": "Lightbox",
+   "address": "4545 8th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_b6da14c8",
+   "backend": "range_fallback",
+   "url": "https://www.udr.com/seattle-apartments/downtown-seattle/lightbox/",
+   "params": {
+    "urls": [
+     "https://www.udr.com/seattle-apartments/downtown-seattle/lightbox/apartments-pricing/interactive/",
+     "https://www.udr.com/seattle-apartments/downtown-seattle/lightbox/floor-plans/"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "arista-residences",
+   "property_name": "Arista Residences",
+   "address": "4715 25th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_7d881f59",
+   "backend": "sightmap",
+   "url": "https://livearista.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/yzvgxy06wln/sightmaps/84236"
+   },
+   "detected_rows": 52,
+   "detected_priced": 18,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "lee-plaza",
+   "property_name": "Lee Plaza",
+   "address": "4746 11th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_abc79127",
+   "backend": "text_plan_live",
+   "url": "https://www.leeandassociatespm.com/",
+   "params": {},
+   "detected_rows": 12,
+   "detected_priced": 12,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "broadstone-strata",
+   "property_name": "Broadstone Strata",
+   "address": "4906 25th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_2de83513",
+   "backend": "sightmap",
+   "url": "https://broadstonestrata.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/27vq62r6pox/sightmaps/83762"
+   },
+   "detected_rows": 40,
+   "detected_priced": 15,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "muriel-s-landing",
+   "property_name": "Muriel's Landing",
+   "address": "5240 University Way NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_da97a227",
+   "backend": "range_fallback",
+   "url": "http://www.murielslanding.com/",
+   "params": {
+    "urls": [
+     "http://www.murielslanding.com/floorplans/"
+    ]
+   },
+   "detected_rows": 14,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "ori-on-the-ave",
+   "property_name": "Ori on the Ave",
+   "address": "5260 University Way NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_72f5d0fc",
+   "backend": "appfolio_smart",
+   "url": "https://www.liveoriontheave.com/floor-plans",
+   "params": {
+    "portal": "https://atlasmanagementor.appfolio.com",
+    "names": [
+     "Ori on the Ave"
+    ],
+    "lat": 47.668276,
+    "lng": -122.312882,
+    "street": [
+     5260,
+     "university"
+    ]
+   },
+   "detected_rows": 12,
+   "detected_priced": 12,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "brooklyn-plaza-apartments",
+   "property_name": "Brooklyn Plaza Apartments",
+   "address": "4106 Brooklyn Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_24173b3d",
+   "backend": "text_plan_live",
+   "url": "https://uwapartment.wordpress.com/bp-floor-plan/",
+   "params": {},
+   "detected_rows": 7,
+   "detected_priced": 7,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "coho-apartments",
+   "property_name": "Coho Apartments",
+   "address": "4120 Brooklyn Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_7ba5de72",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/coho-apartments/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Coho Apartments"
+    ],
+    "lat": 47.657334,
+    "lng": -122.313598,
+    "street": [
+     4120,
+     "brooklyn"
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "the-maverick",
+   "property_name": "The Maverick",
+   "address": "4131 Brooklyn Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_abc79127",
+   "backend": "text_plan_live",
+   "url": "https://www.leeandassociatespm.com/",
+   "params": {},
+   "detected_rows": 12,
+   "detected_priced": 12,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "the-brooklyn-apartments",
+   "property_name": "The Brooklyn Apartments",
+   "address": "4135 Brooklyn Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_abc79127",
+   "backend": "text_plan_live",
+   "url": "https://www.leeandassociatespm.com/",
+   "params": {},
+   "detected_rows": 12,
+   "detected_priced": 12,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "identity-seattle-building-d",
+   "property_name": "Identity Seattle Building D",
+   "address": "4123 12th Ave NE, Seattle, WA 98105",
+   "building_type": "student_housing",
+   "source_id": "src_663881e5",
+   "backend": "entrata_pp",
+   "url": "https://www.identityseattle.com/seattle/identity/",
+   "params": {},
+   "detected_rows": 7,
+   "detected_priced": 7,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "forde-apartments",
+   "property_name": "Forde Apartments",
+   "address": "4231 12th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_3a704ffd",
+   "backend": "text_plan_live",
+   "url": "https://cohorealestate.com/property/forde-apartments/",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 0,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "noble-plaza-apartments",
+   "property_name": "Noble Plaza Apartments",
+   "address": "4145 11th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_d47d9521",
+   "backend": "range_fallback",
+   "url": "https://nobleplaces.com/apartments/noble-plaza.html",
+   "params": {
+    "urls": [
+     "https://nobleplaces.com/apartments/noble-plaza.html"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "la-mirada-apartments",
+   "property_name": "La Mirada Apartments",
+   "address": "1120 NE 43rd ST, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_4830be42",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "La Mirada Apartments",
+     "La Miranda Apartments"
+    ],
+    "lat": 47.659984,
+    "lng": -122.315731,
+    "street": [
+     1120,
+     "ne"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "m-and-j-apartments",
+   "property_name": "M and J Apartments",
+   "address": "4055 9th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_d93a8fea",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "M and J Apartments"
+    ],
+    "lat": 47.656943,
+    "lng": -122.319026,
+    "street": [
+     4055,
+     "9th"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "morino-apodments",
+   "property_name": "Morino aPodments",
+   "address": "4036 8th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_40be7c3d",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Morino aPodments",
+     "aPodment Suites at Morino",
+     "Morino North"
+    ],
+    "lat": 47.656655,
+    "lng": -122.319521,
+    "street": [
+     4036,
+     "8th"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "francis-court",
+   "property_name": "Francis Court",
+   "address": "4532 20th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_0e46bc29",
+   "backend": "range_fallback",
+   "url": "https://www.franciscourt.com/contact.html",
+   "params": {
+    "urls": [
+     "https://www.franciscourt.com/units/",
+     "https://www.franciscourt.com/units.html"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "u20-apartments",
+   "property_name": "U20 Apartments",
+   "address": "4536 20th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_fc8b21ed",
+   "backend": "range_fallback",
+   "url": "https://u20seattle.com/",
+   "params": {
+    "urls": [
+     "https://u20seattle.com/"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "apodment-suites-at-avenida",
+   "property_name": "Apodment Suites at Avenida",
+   "address": "4047 8th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_7109fe32",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Apodment Suites at Avenida",
+     "Avenida"
+    ],
+    "lat": 47.65707,
+    "lng": -122.320372,
+    "street": [
+     4047,
+     "8th"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "sora-apartments",
+   "property_name": "Sora Apartments",
+   "address": "4239 8th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_dd13202a",
+   "backend": "range_fallback",
+   "url": "https://tripalink.com/apartments/seattle/uw-university-district-off-campus-student-housing/10000193",
+   "params": {
+    "urls": [
+     "https://tripalink.com/apartments/seattle/studio-apartments-fremont/10000154"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "huang-apartments",
+   "property_name": "Huang Apartments",
+   "address": "4244 7th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_5b4be282",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "Huang Apartments"
+    ],
+    "lat": 47.658866,
+    "lng": -122.320799,
+    "street": [
+     4244,
+     "7th"
+    ]
+   },
+   "detected_rows": 7,
+   "detected_priced": 7,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "venetia-apodments",
+   "property_name": "Venetia aPodments",
+   "address": "4324 8th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_ff10a849",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Venetia aPodments",
+     "aPodment Suites at Venetia",
+     "Venetia"
+    ],
+    "lat": 47.660238,
+    "lng": -122.319558,
+    "street": [
+     4324,
+     "8th"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "trovere-apodments",
+   "property_name": "Trovere aPodments",
+   "address": "4309 7th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_5222b94f",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Trovere aPodments",
+     "aPodment Suites at Trover\u00e9",
+     "Trovere"
+    ],
+    "lat": 47.659735,
+    "lng": -122.321164,
+    "street": [
+     4309,
+     "7th"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "sophie-studios",
+   "property_name": "Sophie Studios",
+   "address": "4743 21st Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_c09079b0",
+   "backend": "range_fallback",
+   "url": "https://tripalink.com/apartments/seattle/uw-university-district-off-campus-student-housing/10000192",
+   "params": {
+    "urls": [
+     "https://tripalink.com/apartments/seattle/studio-apartments-fremont/10000154"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "ravenna-woods-apartment",
+   "property_name": "Ravenna Woods Apartment",
+   "address": "4727 Ravenna Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_d736f553",
+   "backend": "range_fallback",
+   "url": "https://nobleplaces.com/apartments/ravenna-woods.html",
+   "params": {
+    "urls": [
+     "https://nobleplaces.com/apartments/ravenna-woods.html"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "strada-apodments",
+   "property_name": "Strada aPodments",
+   "address": "4516 7th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_232edbb5",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Strada aPodments",
+     "aPodment Suites at Strada",
+     "Strada"
+    ],
+    "lat": 47.661834,
+    "lng": -122.320351,
+    "street": [
+     4516,
+     "7th"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "cielo-apodments",
+   "property_name": "Cielo aPodments",
+   "address": "4520 7th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_5707f976",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Cielo aPodments",
+     "Cielo North",
+     "Cielo South"
+    ],
+    "lat": 47.662009,
+    "lng": -122.320505,
+    "street": [
+     4520,
+     "7th"
+    ]
+   },
+   "detected_rows": 6,
+   "detected_priced": 6,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "mondrian-apartments",
+   "property_name": "Mondrian Apartments",
+   "address": "5017 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_68254caa",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "Mondrian Apartments"
+    ],
+    "lat": 47.665518,
+    "lng": -122.312323,
+    "street": [
+     5017,
+     "15th"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "l-and-p-apartments",
+   "property_name": "L and P Apartments",
+   "address": "5027 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_3a11ce3e",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "L and P Apartments"
+    ],
+    "lat": 47.665848,
+    "lng": -122.312512,
+    "street": [
+     5027,
+     "15th"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "50th-roosevelt",
+   "property_name": "50th & Roosevelt",
+   "address": "4750 Roosevelt Way NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_3dddb019",
+   "backend": "range_fallback",
+   "url": "http://www.50throosevelt.com/",
+   "params": {
+    "urls": [
+     "http://www.50throosevelt.com/"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "stb-apartments",
+   "property_name": "STB Apartments",
+   "address": "5204 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_de8dea52",
+   "backend": "range_fallback",
+   "url": "https://pacificcrestre.com/properties/stonebridge-apartments/",
+   "params": {
+    "urls": [
+     "https://pacificcrestre.com/properties/stonebridge-apartments/apartments/"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "u-place-urban-apartments-by-sweetome",
+   "property_name": "U Place Urban Apartments By Sweetome",
+   "address": "4609 Union Bay Pl NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_b1aace0c",
+   "backend": "range_fallback",
+   "url": "http://uplace.sweetome.com/",
+   "params": {
+    "urls": [
+     "http://uplace.sweetome.com/",
+     "http://uplace.sweetome.com/floor-plans"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "vida-apartments",
+   "property_name": "Vida Apartments",
+   "address": "1205 NE 66th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_3aa094fe",
+   "backend": "sightmap",
+   "url": "https://vidaseattle.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/d7p1o2y7vkx/sightmaps/27264"
+   },
+   "detected_rows": 35,
+   "detected_priced": 22,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "bell-view-apartments",
+   "property_name": "Bell View Apartments",
+   "address": "736 Bellevue PL E, Seattle, WA 98102",
+   "building_type": "apartment",
+   "source_id": "src_30242e46",
+   "backend": "appfolio_smart",
+   "url": "https://wallspropertymanagement.com/listings/",
+   "params": {
+    "portal": "https://wallspropmgmt.appfolio.com",
+    "names": [
+     "Bell View Apartments",
+     "Bellview"
+    ],
+    "lat": 47.626018,
+    "lng": -122.327432,
+    "street": [
+     736,
+     "bellevue"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "felix-flats",
+   "property_name": "Felix Flats",
+   "address": "121 15th Ave E, Seattle, WA 98112",
+   "building_type": "apartment",
+   "source_id": "src_49757368",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/felix-flats/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Felix Flats"
+    ],
+    "lat": 47.61918,
+    "lng": -122.313129,
+    "street": [
+     121,
+     "15th"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "collins-on-pine-apartments",
+   "property_name": "Collins on Pine Apartments",
+   "address": "1601 13th Ave, Seattle, WA 98122",
+   "building_type": "apartment",
+   "source_id": "src_1c40b244",
+   "backend": "range_fallback",
+   "url": "https://www.collinsapts.com/",
+   "params": {
+    "urls": [
+     "https://www.collinsapts.com/floorplans",
+     "https://www.collinsapts.com/floorplans/plan-sb",
+     "https://www.collinsapts.com/floorplans/plan-2b",
+     "https://www.collinsapts.com/floorplans/plan-1d",
+     "https://www.collinsapts.com/floorplans/plan-1a",
+     "https://www.collinsapts.com/floorplans/plan-1a1",
+     "https://www.collinsapts.com/floorplans/plan-1b"
+    ]
+   },
+   "detected_rows": 16,
+   "detected_priced": 5,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "commodore-duchess-apartments",
+   "property_name": "Commodore Duchess Apartments",
+   "address": "4005 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_f5698d63",
+   "backend": "range_fallback",
+   "url": "https://www.commodoreduchess.com/",
+   "params": {
+    "urls": [
+     "https://www.commodoreduchess.com/pricing/"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "clifton-apartments",
+   "property_name": "Clifton Apartments",
+   "address": "4120 11th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_e54897f0",
+   "backend": "text_plan_live",
+   "url": "https://collegeplaceapartments.managebuilding.com/Resident/public/home",
+   "params": {},
+   "detected_rows": 8,
+   "detected_priced": 5,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "st-moritz-apartments",
+   "property_name": "St. Moritz Apartments",
+   "address": "4513 University Way NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_ff0fadfc",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "St. Moritz Apartments",
+     "St. Mortiz"
+    ],
+    "lat": 47.661784,
+    "lng": -122.313767,
+    "street": [
+     4513,
+     "university"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "the-hiatt",
+   "property_name": "The Hiatt",
+   "address": "4701 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_5e6613f8",
+   "backend": "text_plan_live",
+   "url": "https://www.thehiatt.com/home",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 0,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "4222-apartments",
+   "property_name": "4222 Apartments",
+   "address": "4222 7th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_4418fad7",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "4222 Apartments"
+    ],
+    "lat": 47.658056,
+    "lng": -122.320128,
+    "street": [
+     4222,
+     "7th"
+    ]
+   },
+   "detected_rows": 9,
+   "detected_priced": 9,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "iris-apartments",
+   "property_name": "Iris Apartments",
+   "address": "4041 7th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_bec8d1ef",
+   "backend": "text_plan_live",
+   "url": "https://tripalink.com/apartments/seattle/uw-university-district-off-campus-student-housing/floor-plans/",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 0,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "the-olympic-house",
+   "property_name": "The Olympic House",
+   "address": "4731 18th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_382ef74d",
+   "backend": "range_fallback",
+   "url": "https://uwolympichouse.com/",
+   "params": {
+    "urls": [
+     "https://uwolympichouse.com/about"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "savanna-apartments",
+   "property_name": "Savanna Apartments",
+   "address": "4710 11th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_e5bc4e26",
+   "backend": "range_fallback",
+   "url": "http://savannaseattle.com/",
+   "params": {
+    "urls": [
+     "http://savannaseattle.com/"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "artisan-studios",
+   "property_name": "Artisan Studios",
+   "address": "5006 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_76b7fc62",
+   "backend": "range_fallback",
+   "url": "https://artisanstudios.homes/",
+   "params": {
+    "urls": [
+     "https://artisanstudios.homes/",
+     "https://artisanstudios.homes/units/b01?returnTo=%2F%23homes"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "bravo-studios",
+   "property_name": "Bravo Studios",
+   "address": "5014 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_5e700a8d",
+   "backend": "range_fallback",
+   "url": "https://bravostudios.homes/",
+   "params": {
+    "urls": [
+     "https://bravostudios.homes/",
+     "https://bravostudios.homes/units/b05?returnTo=%2F%23homes",
+     "https://bravostudios.homes/units/105?returnTo=%2F%23homes"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "ravenview-apartments",
+   "property_name": "Ravenview Apartments",
+   "address": "5001 Ravenna Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_abc79127",
+   "backend": "text_plan_live",
+   "url": "https://www.leeandassociatespm.com/",
+   "params": {},
+   "detected_rows": 12,
+   "detected_priced": 12,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "norman-arms-apartments",
+   "property_name": "Norman Arms Apartments",
+   "address": "5035 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_024b3a0a",
+   "backend": "text_plan_live",
+   "url": "https://collegeplaceapartments.managebuilding.com/Resident/PublicPages/Home.aspx/floor-plans/",
+   "params": {},
+   "detected_rows": 8,
+   "detected_priced": 5,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "joann-apartments",
+   "property_name": "JoAnn Apartments",
+   "address": "5020 22nd Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_4028d4aa",
+   "backend": "appfolio_smart",
+   "url": "https://pacificcrestre.com/properties/ja-joann/apartments/",
+   "params": {
+    "portal": "https://pacificcrest.appfolio.com",
+    "names": [
+     "JoAnn Apartments"
+    ],
+    "lat": 47.665772,
+    "lng": -122.304593,
+    "street": [
+     5020,
+     "22nd"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "noble-house",
+   "property_name": "Noble House",
+   "address": "5032 22nd Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_ae2b8d54",
+   "backend": "range_fallback",
+   "url": "https://nobleplaces.com/apartments/noble-house.html",
+   "params": {
+    "urls": [
+     "https://nobleplaces.com/apartments/noble-house.html"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "5036-22nd-ave-ne",
+   "property_name": "5036 22nd Ave NE",
+   "address": "5036 22nd Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_4b745b8f",
+   "backend": "range_fallback",
+   "url": "https://nobleplaces.com/apartments/noble-apartment.html",
+   "params": {
+    "urls": [
+     "https://nobleplaces.com/apartments/noble-apartment.html"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "court-lee",
+   "property_name": "Court Lee",
+   "address": "5029 11th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_abc79127",
+   "backend": "text_plan_live",
+   "url": "https://www.leeandassociatespm.com/",
+   "params": {},
+   "detected_rows": 12,
+   "detected_priced": 12,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "koru-court-apartments",
+   "property_name": "Koru Court Apartments",
+   "address": "5209 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_cbe8e5ea",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "Koru Court Apartments"
+    ],
+    "lat": 47.666645,
+    "lng": -122.311985,
+    "street": [
+     5209,
+     "15th"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "university-plaza",
+   "property_name": "University Plaza",
+   "address": "1201 NE 52nd ST, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_1ee3352b",
+   "backend": "text_plan_live",
+   "url": "https://www.seattlerentals.com/University-District/apartment/17806",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "devoe-apartments",
+   "property_name": "Devoe Apartments",
+   "address": "5234 University Way NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_51653bab",
+   "backend": "appfolio_smart",
+   "url": "http://www.devoeapartments.com/availability",
+   "params": {
+    "portal": "https://gibraltar.appfolio.com",
+    "names": [
+     "Devoe Apartments"
+    ],
+    "lat": 47.667469,
+    "lng": -122.312708,
+    "street": [
+     5234,
+     "university"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "ravenna-park-vista-apartments",
+   "property_name": "Ravenna Park Vista Apartments",
+   "address": "2300 NE 54th ST, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_34af82c9",
+   "backend": "range_fallback",
+   "url": "https://pacificcrestre.com/properties/rpv-ravenna-park-vista/",
+   "params": {
+    "urls": [
+     "https://pacificcrestre.com/properties/rpv-ravenna-park-vista/apartments/"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "palermo-apodments",
+   "property_name": "Palermo aPodments",
+   "address": "5528 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_13ac7fa2",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Palermo aPodments",
+     "aPodment Suites at Palermo",
+     "Palermo Micros"
+    ],
+    "lat": 47.669306,
+    "lng": -122.311598,
+    "street": [
+     5528,
+     "15th"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "square-one-apartments",
+   "property_name": "Square One Apartments",
+   "address": "1020 NE 63rd ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_1890b95d",
+   "backend": "text_plan_live",
+   "url": "https://www.equityapartments.com/seattle/roosevelt/square-one-apartments",
+   "params": {},
+   "detected_rows": 10,
+   "detected_priced": 0,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "mio",
+   "property_name": "MIO",
+   "address": "1319 NE 65th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_e5adcf45",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/mio-apartments/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "MIO"
+    ],
+    "lat": 47.675655,
+    "lng": -122.31356,
+    "street": [
+     1319,
+     "ne"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "6404-roosevelt-apartments",
+   "property_name": "6404 Roosevelt Apartments",
+   "address": "6404 9th Ave NE, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_ad0fd50b",
+   "backend": "appfolio_smart",
+   "url": "https://www.maingatemgmt.com/properties/6404-roosevelt",
+   "params": {
+    "portal": "https://maingatemgmt.appfolio.com",
+    "names": [
+     "6404 Roosevelt Apartments"
+    ],
+    "lat": 47.675236,
+    "lng": -122.318343,
+    "street": [
+     6404,
+     "9th"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "centerline",
+   "property_name": "Centerline",
+   "address": "1420 NE 65th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_ab49bd1d",
+   "backend": "sightmap",
+   "url": "https://centerlineseattle.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/rxwj60yzp1e/sightmaps/66149"
+   },
+   "detected_rows": 98,
+   "detected_priced": 18,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "brooklyn-65",
+   "property_name": "Brooklyn 65",
+   "address": "1222 NE 65th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_3b241d97",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/brooklyn-65/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Brooklyn 65"
+    ],
+    "lat": 47.675969,
+    "lng": -122.314631,
+    "street": [
+     1222,
+     "ne"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "track-66",
+   "property_name": "Track 66",
+   "address": "838 NE 66th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_d7549057",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/track-66/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Track 66"
+    ],
+    "lat": 47.676823,
+    "lng": -122.318459,
+    "street": [
+     838,
+     "ne"
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 5,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "eleanor",
+   "property_name": "Eleanor",
+   "address": "800 NE 67th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_51b4c76a",
+   "backend": "sightmap",
+   "url": "https://eleanorapartments.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/x1p8d712vd6/sightmaps/104076"
+   },
+   "detected_rows": 44,
+   "detected_priced": 23,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "fireside-flats",
+   "property_name": "Fireside Flats",
+   "address": "841 NE 68th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_a544ed29",
+   "backend": "sightmap",
+   "url": "https://firesideflats.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/x1p8d8yovd6/sightmaps/92219"
+   },
+   "detected_rows": 19,
+   "detected_priced": 10,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "vivid-roosevelt-apartments",
+   "property_name": "Vivid Roosevelt apartments",
+   "address": "7001 Roosevelt Way NE, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_bd9b6569",
+   "backend": "appfolio_smart",
+   "url": "https://vividroosevelt.com/floorplans/",
+   "params": {
+    "portal": "https://rpa.appfolio.com",
+    "names": [
+     "Vivid Roosevelt apartments"
+    ],
+    "lat": 47.679728,
+    "lng": -122.317819,
+    "street": [
+     7001,
+     "roosevelt"
+    ]
+   },
+   "detected_rows": 9,
+   "detected_priced": 9,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "green-lake-village",
+   "property_name": "Green Lake Village",
+   "address": "427 NE 72nd ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_723ce9ca",
+   "backend": "jonah_detail_json",
+   "url": "https://greenlakevillage.com/floorplans/",
+   "params": {},
+   "detected_rows": 22,
+   "detected_priced": 22,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "lane-apartments",
+   "property_name": "Lane Apartments",
+   "address": "10720 5th Ave NE, Seattle, WA 98125",
+   "building_type": "apartment",
+   "source_id": "src_80d02200",
+   "backend": "text_plan_live",
+   "url": "https://www.equityapartments.com/seattle/north-seattle/lane-apartments",
+   "params": {},
+   "detected_rows": 13,
+   "detected_priced": 0,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "lago",
+   "property_name": "Lago",
+   "address": "10610 Meridian Ave N, Seattle, WA 98133",
+   "building_type": "apartment",
+   "source_id": "src_87db2ae8",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Lago",
+     "510 Broadway"
+    ],
+    "lat": 47.706323,
+    "lng": -122.333702,
+    "street": [
+     10610,
+     "meridian"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "owl",
+   "property_name": "OWL",
+   "address": "11201 Roosevelt Way NE, Seattle, WA 98125",
+   "building_type": "apartment",
+   "source_id": "src_96f00287",
+   "backend": "sightmap",
+   "url": "https://liveatowl.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/rkwn54rewd2/sightmaps/83189"
+   },
+   "detected_rows": 61,
+   "detected_priced": 41,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "avenue-apartments",
+   "property_name": "Avenue Apartments",
+   "address": "1407 NE 45th St, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_be985992",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "Avenue Apartments"
+    ],
+    "lat": 47.661192,
+    "lng": -122.312991,
+    "street": [
+     1407,
+     "ne"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "lavender-apartments",
+   "property_name": "Lavender Apartments",
+   "address": "4519 18th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_53c6aca5",
+   "backend": "text_plan_live",
+   "url": "http://www.lavenderapartments.com/floorplans.html",
+   "params": {},
+   "detected_rows": 9,
+   "detected_priced": 0,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "ivy-house-apartments",
+   "property_name": "Ivy House Apartments",
+   "address": "4253 8th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_a72decf3",
+   "backend": "text_plan_live",
+   "url": "https://ivyhouseapartments.com/floorplans.html",
+   "params": {},
+   "detected_rows": 6,
+   "detected_priced": 0,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "penrith-apartments",
+   "property_name": "Penrith Apartments",
+   "address": "4708 22nd Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_25972612",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/penrith-apartments/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Penrith Apartments"
+    ],
+    "lat": 47.663406,
+    "lng": -122.304165,
+    "street": [
+     4708,
+     "22nd"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "husky-urban-living",
+   "property_name": "Husky Urban Living",
+   "address": "4729 21st Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_eb917a9a",
+   "backend": "range_fallback",
+   "url": "https://tripalink.com/apartments/seattle/uw-university-district-off-campus-student-housing/50000074",
+   "params": {
+    "urls": [
+     "https://tripalink.com/apartments/seattle/studio-apartments-fremont/10000154"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "davidson-apartments",
+   "property_name": "Davidson Apartments",
+   "address": "5003 15th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_046637b6",
+   "backend": "appfolio_smart",
+   "url": "https://www.cornellandassociates.com/portfolio",
+   "params": {
+    "portal": "https://cornellandassociates.appfolio.com",
+    "names": [
+     "Davidson Apartments",
+     "Davison Apartments"
+    ],
+    "lat": 47.665036,
+    "lng": -122.31216,
+    "street": [
+     5003,
+     "15th"
+    ]
+   },
+   "detected_rows": 4,
+   "detected_priced": 4,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "laurel-apartments",
+   "property_name": "Laurel Apartments",
+   "address": "2727 NE 55th ST, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_61c7e6cb",
+   "backend": "appfolio_smart",
+   "url": "https://pacificcrestre.com/properties/laurel-apartments-laur/apartments/",
+   "params": {
+    "portal": "https://pacificcrest.appfolio.com",
+    "names": [
+     "Laurel Apartments"
+    ],
+    "lat": 47.668279,
+    "lng": -122.296728,
+    "street": [
+     2727,
+     "ne"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "lee-ann-apartments",
+   "property_name": "Lee Ann Apartments",
+   "address": "5502 29th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_010b308c",
+   "backend": "appfolio_smart",
+   "url": "https://pacificcrestre.com/properties/lee-lee-ann-apartments/apartments/",
+   "params": {
+    "portal": "https://pacificcrest.appfolio.com",
+    "names": [
+     "Lee Ann Apartments"
+    ],
+    "lat": 47.668785,
+    "lng": -122.296159,
+    "street": [
+     5502,
+     "29th"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "lakeview-seattle-apartments",
+   "property_name": "Lakeview Seattle Apartments",
+   "address": "2227 Yale Ave E, Seattle, WA 98102",
+   "building_type": "apartment",
+   "source_id": "src_ebebc50b",
+   "backend": "appfolio_smart",
+   "url": "https://www.lakeviewsea.com/available-units",
+   "params": {
+    "portal": "https://brinkpm.appfolio.com",
+    "names": [
+     "Lakeview Seattle Apartments",
+     "Lake View"
+    ],
+    "lat": 47.639064,
+    "lng": -122.327448,
+    "street": [
+     2227,
+     "yale"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "theo",
+   "property_name": "Theo",
+   "address": "815 NE 66th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_273388eb",
+   "backend": "jonah_detail_json",
+   "url": "https://ironflats.com/floorplans/",
+   "params": {},
+   "detected_rows": 20,
+   "detected_priced": 20,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "enve-on-eastlake-apartments",
+   "property_name": "Enve on Eastlake Apartments",
+   "address": "1901 Franklin Ave E, Seattle, WA 98102",
+   "building_type": "apartment",
+   "source_id": "src_bfe19660",
+   "backend": "range_fallback",
+   "url": "https://www.enveeastlake.com/",
+   "params": {
+    "urls": [
+     "https://www.enveeastlake.com/",
+     "https://www.enveeastlake.com/floorplans",
+     "https://www.enveeastlake.com/floorplans/studio",
+     "https://www.enveeastlake.com/floorplans/studio/studio-a",
+     "https://www.enveeastlake.com/floorplans/studio/studio-b",
+     "https://www.enveeastlake.com/floorplans/studio/studio-c",
+     "https://www.enveeastlake.com/floorplans/studio/studio-d",
+     "https://www.enveeastlake.com/floorplans/studio/studio-b?vc=1"
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "luna",
+   "property_name": "Luna",
+   "address": "6921 Roosevelt Way NE, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_1474c6bd",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/luna/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Luna"
+    ],
+    "lat": 47.679229,
+    "lng": -122.317781,
+    "street": [
+     6921,
+     "roosevelt"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "matterhorn-apartments",
+   "property_name": "Matterhorn Apartments",
+   "address": "6500 35th Ave NE, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_b7035ef6",
+   "backend": "range_fallback",
+   "url": "http://nobleplaces.com/apartments/matterhorn.html",
+   "params": {
+    "urls": [
+     "http://nobleplaces.com/apartments/matterhorn.html"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "oswego-arms-apartments",
+   "property_name": "Oswego Arms Apartments",
+   "address": "6840 Oswego PL NE, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_49ac2857",
+   "backend": "appfolio_smart",
+   "url": "https://wallspropertymanagement.com/listings/",
+   "params": {
+    "portal": "https://wallspropmgmt.appfolio.com",
+    "names": [
+     "Oswego Arms Apartments"
+    ],
+    "lat": 47.678946,
+    "lng": -122.323098,
+    "street": [
+     6840,
+     "oswego"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "the-teel",
+   "property_name": "The Teel",
+   "address": "420 NE 72nd ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_723ce9ca",
+   "backend": "jonah_detail_json",
+   "url": "https://greenlakevillage.com/floorplans/",
+   "params": {},
+   "detected_rows": 22,
+   "detected_priced": 22,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "centro-apodments",
+   "property_name": "Centro aPodments",
+   "address": "1304 E John ST, Seattle, WA 98102",
+   "building_type": "apartment",
+   "source_id": "src_1e018690",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Centro aPodments",
+     "aPodment Suites at Centro",
+     "Centro"
+    ],
+    "lat": 47.620136,
+    "lng": -122.315248,
+    "street": [
+     1304,
+     "john"
+    ]
+   },
+   "detected_rows": 2,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "oslo-apartments",
+   "property_name": "Oslo Apartments",
+   "address": "323 Bellevue Ave E, Seattle, WA 98102",
+   "building_type": "apartment",
+   "source_id": "src_282f668e",
+   "backend": "range_fallback",
+   "url": "https://www.osloseattle.com/",
+   "params": {
+    "urls": [
+     "https://www.osloseattle.com/",
+     "https://www.osloseattle.com/floorplans",
+     "https://www.osloseattle.com/floorplans/studio",
+     "https://www.osloseattle.com/floorplans/studio/studio",
+     "https://www.osloseattle.com/floorplans/one-bedroom",
+     "https://www.osloseattle.com/floorplans/one-bedroom/1x1",
+     "https://www.osloseattle.com/floorplans/one-bedroom/1x1-open",
+     "https://www.osloseattle.com/floorplans/studio/studio?vc=1"
+    ]
+   },
+   "detected_rows": 5,
+   "detected_priced": 2,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "cortena-apodments",
+   "property_name": "Cortena aPodments",
+   "address": "227 Boylston Ave E, Seattle, WA 98102",
+   "building_type": "apartment",
+   "source_id": "src_5b92f2ae",
+   "backend": "appfolio_smart",
+   "url": "https://apodment.com/apartments/",
+   "params": {
+    "portal": "https://arboreal.appfolio.com",
+    "names": [
+     "Cortena aPodments",
+     "aPodment Suites at Cortena",
+     "Cortena"
+    ],
+    "lat": 47.620807,
+    "lng": -122.323228,
+    "street": [
+     227,
+     "boylston"
+    ]
+   },
+   "detected_rows": 1,
+   "detected_priced": 1,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "connection-on-broadway",
+   "property_name": "Connection on Broadway",
+   "address": "118 Broadway E, Seattle, WA 98102",
+   "building_type": "apartment",
+   "source_id": "src_14a28df8",
+   "backend": "sightmap",
+   "url": "https://connectiononbroadway.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/yjp20j5zwxl/sightmaps/85415"
+   },
+   "detected_rows": 63,
+   "detected_priced": 19,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "handel",
+   "property_name": "Handel",
+   "address": "844 NE 69th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_3da6c622",
+   "backend": "appfolio_smart",
+   "url": "http://www.redsidepartners.com/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Handel"
+    ],
+    "lat": 47.678923,
+    "lng": -122.317761,
+    "street": [
+     844,
+     "ne"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "pladhus-apartments",
+   "property_name": "Pladhus Apartments",
+   "address": "838 NE 69th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_1816d2c4",
+   "backend": "appfolio_smart",
+   "url": "http://www.redsidepartners.com/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Pladhus Apartments"
+    ],
+    "lat": 47.678976,
+    "lng": -122.318319,
+    "street": [
+     838,
+     "ne"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "thornton-place",
+   "property_name": "Thornton Place",
+   "address": "337 NE Thornton PL, Seattle, WA 98125",
+   "building_type": "apartment",
+   "source_id": "src_58c57c5e",
+   "backend": "sightmap",
+   "url": "https://thornton-place.com/floorplans/",
+   "params": {
+    "api_url": "https://sightmap.com/app/api/v1/my8pxrqzp19/sightmaps/13954"
+   },
+   "detected_rows": 98,
+   "detected_priced": 26,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "iron-flats",
+   "property_name": "Iron Flats",
+   "address": "828 NE 66th ST, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_273388eb",
+   "backend": "jonah_detail_json",
+   "url": "https://ironflats.com/floorplans/",
+   "params": {},
+   "detected_rows": 20,
+   "detected_priced": 20,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "canopy-apartments",
+   "property_name": "Canopy Apartments",
+   "address": "6820 Oswego Pl NE, Seattle, WA 98115",
+   "building_type": "apartment",
+   "source_id": "src_951f96f9",
+   "backend": "appfolio_smart",
+   "url": "https://www.redsidepartners.com/property/canopy/",
+   "params": {
+    "portal": "https://redside.appfolio.com",
+    "names": [
+     "Canopy Apartments"
+    ],
+    "lat": 47.678573,
+    "lng": -122.322684,
+    "street": [
+     6820,
+     "oswego"
+    ]
+   },
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-15"
+  },
+  {
+   "objectID": "bradford-house",
+   "property_name": "Bradford House",
+   "address": "4720 17th Ave NE, Seattle, WA 98105",
+   "building_type": "apartment",
+   "source_id": "src_5274b1e9",
+   "backend": "text_plan_live",
+   "url": "http://uwhousing.net/pricing.php",
+   "params": {},
+   "detected_rows": 1,
+   "detected_priced": 0,
+   "detected_at": "2026-12-15"
+  }
+ ]
+}

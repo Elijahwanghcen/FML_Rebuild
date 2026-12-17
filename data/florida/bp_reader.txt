@@ -1,0 +1,38 @@
+
+
+def buildium_public(url, params):
+    """Buildium's newer public site (<manager>.managebuilding.com/Resident/public/rentals, UF 2026-12-15): one
+    a.featured-listing card per vacant unit with data-rent / data-bedrooms / data-square-feet. buildium_search reads the
+    older ApartmentSearch.aspx page, which is empty on these portals. Titles spell the direction out ("2635 Southwest
+    35th Place - 201"), so both sides are shortened before params.address_match (street prefixes) is compared.
+    One listed_unit row per unit; no match -> one "(no active listings)" row. Opt-in by config."""
+    import lxml.html
+    def short(s):
+        s = _addr_norm(s)
+        for a, b in (("southwest", "sw"), ("northwest", "nw"), ("southeast", "se"), ("northeast", "ne"), ("terrace", "ter"),
+                     ("place", "pl"), ("court", "ct"), ("circle", "cir")):
+            s = re.sub(rf"\b{a}\b", b, s)
+        return s
+    h = HX.fetch(re.match(r"https?://[^/]+", url).group(0) + "/Resident/public/rentals")
+    cards = lxml.html.fromstring(h).xpath(f"//a[{_cls('featured-listing')}]")
+    match, rows = [short(m) for m in params.get("address_match") or []], []
+    for c in cards:
+        title = _t(_first(c, f".//*[{_cls('featured-listing__title')}]"))
+        a = short(title)
+        if match and not any(a == m or re.match(re.escape(m) + r"[\s#-]", a) for m in match):
+            continue
+        feat = _t(_first(c, f".//*[{_cls('featured-listing__features')}]"))
+        bt, avail = re.search(r"([\d.]+)\s*Bath", feat), _t(_first(c, f".//*[{_cls('featured-listing__availability')}]"))
+        price = _num_or_blank(c.get("data-rent") or "")
+        sq = c.get("data-square-feet") or ""
+        rows.append(HX._row(unit_or_floorplan_label=title, beds="0" if re.search("studio", feat, re.I) else c.get("data-bedrooms") or "",
+                            baths=bt.group(1) if bt else "", sqft="" if sq == "0" else sq, base_rent=price,
+                            price_basis="listed_unit" if price != "" else "",
+                            availability="; ".join(x for x in ["listed unit (price for this unit only)", avail, params.get("note") or ""] if x),
+                            price_status="listed" if price != "" else "not_publicly_listed"))
+    if not rows and (cards or "rentals-filter" in (h or "")):
+        rows = [_no_listings(f"manager listings page loaded ({len(cards)} units); no unit of this building is listed today")]
+    return rows
+
+
+HX.EXTRACTORS.setdefault("buildium_public", buildium_public)

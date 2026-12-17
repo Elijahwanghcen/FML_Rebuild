@@ -1,0 +1,210 @@
+# New York University - QC report (2026-12-16)
+
+- buildings: **297**  by type: {'student_housing': 31, 'apartment': 264, 'co_op': 2}
+- by area: {'East Village': 30, 'NoHo / NoLIta': 10, 'Greenwich Village': 36, 'SoHo / Hudson Square': 6, 'West Village': 8, 'Union Square': 2, 'Gramercy / Flatiron': 23, 'Chelsea': 23, 'Tribeca': 11, 'Financial District': 25, 'Battery Park City': 11, 'Brooklyn Heights / DUMBO': 24, 'Midtown East': 2, 'Upper East Side': 1, 'Morningside Heights': 1, 'Lower East Side': 1, 'NoMad / Kips Bay': 18, 'Hoboken': 3, 'Jersey City Downtown': 24, 'Newport': 2, 'Williamsburg': 11, 'Downtown Brooklyn': 19, 'Journal Square': 5, 'Upper West Side': 1}
+- coord methods: {'nad_address+footprint_centroid': 264, 'nad_address_point': 13, 'parcel_centroid': 6, 'footprint_centroid': 13, 'pin_unverified': 1}
+- with amenities: 243  (median 11)
+- price status: {'not_publicly_listed': 113, 'not_scraped': 149, 'listed': 35}  unit rows: 2517
+- with aliases: 53
+- held back from publishing (publish_hold): 96
+
+## Coordinates needing a manual right-click check
+
+- City Tower (10 City Point, Brooklyn, NY 11201) - pin_unverified
+
+## Listings likely undercounted (feed platform with no adapter rows, or page shows more prices than rows)
+
+listing source per building: {'none': 248, 'sightmap': 16, 'text_plan_list': 14, 'range_fallback': 11, 'jsonld_floorplans': 3, 'realpage_cms_proxy': 2, 'jonah_detail_json': 1, 'mri_prospectconnect': 1, 'appfolio_smart': 1}
+
+- EHS East Village Residence - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Markle Residence - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- EHS 301 First - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- THE FLAG New York - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 2 Cooper Square - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Alabama - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- SoHo Court - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 19 St. Marks - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Eleventh and Third - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- True North Union Square - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Nathaniel - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 94 East 4th Street - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 55 Thompson - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Left Bank - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Sierra Chelsea - 215 rows via sightmap - plan_images_missing:39/215 - tried: sightmap=215, g5_sniff=3, text_plan_list=0, no_public_pricing_check=0
+- True North Flatiron 27 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- True North Flatiron 43 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Penington Friends House - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Anagram Gramercy - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Ludlow - 253 rows via sightmap - plan_images_missing:73/253 - tried: sightmap=253, jonah_detail_json=19, jsonld_floorplans=19, entrata_pp=0, text_plan_list=15, jonah_detail_json=0, jonah_detail_json=0, jonah_detail_json=0, jonah_detail_json=0, jonah_detail_json=0, jonah_detail_json=0, no_public_pricing_check=0
+- Untitled on Avenue A - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- True North Meatpacking - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Gramercy Park Lofts - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 7 West 21st - 0 rows via None - feed_platform_but_no_adapter_rows:realpage; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: realpage_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- Menno House - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Echelon Chelsea - 0 rows via None - feed_platform_but_no_adapter_rows:realpage; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: realpage_sniff=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- True North Gramercy - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Essex - 16 rows via sightmap - plan_images_missing:4/16 - tried: sightmap=16, jonah_detail_json=3, jsonld_floorplans=12, jsonld_offers=1
+- The Caroline - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- True North Astor Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- True North University Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Sullivan Mews - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Dansar - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- EVGB - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1
+- The Suffolk - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Saranac - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Artisan - 22 rows via sightmap - plan_images_missing:1/22 - tried: sightmap=22, jonah_detail_json=5, jsonld_floorplans=17, jsonld_offers=1
+- St. Mary's Residence - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Vanguard Chelsea - 1 rows via range_fallback - page_shows_8_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- The Chelsea - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Rollins - 30 rows via sightmap - plan_images_missing:5/30 - tried: sightmap=30, jonah_detail_json=3, jsonld_floorplans=20
+- Independence Plaza - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: webflow_cms_floorplans=0, text_plan_list=0, no_public_pricing_check=0
+- CD 280 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Chelsea Landmark - 0 rows via None - feed_platform_but_no_adapter_rows:realpage; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: realpage_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- Chelsea Tower - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Adele - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Niko East Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 800 Sixth - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- True North Nomad - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Anagram NoMad - 4 rows via jsonld_floorplans - plan_images_missing:4/4 - tried: jsonld_floorplans=4, rentcafe_ysi=0, entrata_pp=0, realpage_sniff=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- The Habitat - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Biltmore Plaza - 4 rows via text_plan_list - plan_images_missing:4/4 - tried: text_plan_list=4, no_public_pricing_check=0
+- Mabel - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- London Terrace Gardens - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 225 West 28th - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Ruby - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- EOS NoMad - 6 rows via mri_prospectconnect - plan_images_missing:4/6 - tried: text_plan_list=0, mri_prospectconnect=6
+- One Sixty Madison - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Wrey - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Murray Hill Manor - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Murray Hill Marquis - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Knox - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Murray Hill - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Anthem - 3 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices; plan_images_missing:3/3 - tried: text_plan_list=3, no_public_pricing_check=0
+- Chelsea Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 7 DEY - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- The Murray - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- 40 Gold - 4 rows via text_plan_list - plan_images_missing:4/4 - tried: text_plan_list=4, no_public_pricing_check=0
+- Exhibit - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 507 West Chelsea - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- ARIA - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Aria 7 Platt - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 116 John - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Aqua House - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- 90 West Street - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Gateway Battery Park City - 72 rows via sightmap - plan_images_missing:67/72 - tried: sightmap=72, jonah_detail_json=6, jsonld_floorplans=6, jsonld_offers=9
+- Pearl House - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 70 Pine - 0 rows via None - feed_platform_but_no_adapter_rows:realpage; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: realpage_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- 20 Broad - 182 rows via sightmap - plan_images_missing:26/182; plan_images_check_by_eye:1 - tried: sightmap=182, jonah_detail_json=6, jsonld_floorplans=178
+- 90 Washington - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 63 Wall Street - 0 rows via None - feed_platform_but_no_adapter_rows:knock,realpage; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: knock_doorway=0, realpage_sniff=0, knock_doorway=0, text_plan_list=0, no_public_pricing_check=0
+- 55 Broad - 2 rows via range_fallback - page_shows_11_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: text_plan_list=0, range_fallback=2
+- 21 West Street - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Riverwatch - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- 2 Washington - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- One West - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- SoMA - 0 rows via None - page_shows_6_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- New York Plaza - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 34 Berry - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Amberly - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 101 Bedford - 2 rows via text_plan_list - plan_images_missing:2/2 - tried: text_plan_list=2
+- 22 Chapel - 1 rows via range_fallback - page_shows_16_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- 205 North 9th - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 485 Marin - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 247N7 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Pierrepont - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Grove Pointe - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Heritage 568 Union - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: rentcafe_ysi=0, text_plan_list=1, rentcafe_fp_detail=0, no_public_pricing_check=0
+- BKLYN AIR - 3 rows via range_fallback - plan_images_missing:3/3 - tried: text_plan_list=0, rentcafe_fp_detail=0, range_fallback=3
+- Heritage 544 Union - 6 rows via text_plan_list - plan_images_missing:6/6 - tried: rentcafe_ysi=0, text_plan_list=6, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Hudson House West - 49 rows via text_plan_list - plan_images_missing:45/49; plan_images_check_by_eye:4 - tried: rentcafe_ysi=0, entrata_pp=0, realpage_sniff=0, text_plan_list=49
+- Hudson House East - 49 rows via text_plan_list - plan_images_missing:45/49; plan_images_check_by_eye:4 - tried: rentcafe_ysi=0, entrata_pp=0, realpage_sniff=0, text_plan_list=49
+- Radio Lofts - 49 rows via text_plan_list - plan_images_missing:45/49; plan_images_check_by_eye:4 - tried: rentcafe_ysi=0, entrata_pp=0, realpage_sniff=0, text_plan_list=49
+- House 55 - 3 rows via range_fallback - page_shows_22_distinct_prices_vs_3_rows; plan_images_missing:1/3; plan_images_check_by_eye:2 - tried: text_plan_list=0, rentcafe_fp_detail=0, range_fallback=3
+- The Eagle - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Giovanni - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Maxwell Downtown Brooklyn - 24 rows via sightmap - plan_images_missing:5/24 - tried: sightmap=24
+- The Margo - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- One Grove - 25 rows via sightmap - plan_images_missing:1/25 - tried: sightmap=25, jonah_detail_json=14
+- 240 Willoughby - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Hoyt & Horn - 2 rows via text_plan_list - plan_images_check_by_eye:2 - tried: realpage_sniff=0, text_plan_list=2, no_public_pricing_check=0
+- The Brook - 0 rows via None - page_shows_5_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- The Paxton - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Hanover House - 0 rows via None - page_shows_15_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Guild - 0 rows via None - page_shows_6_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Caesura - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 505 State Street - 0 rows via None - page_shows_9_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Journal Square Urby - 12 rows via text_plan_list - plan_images_missing:12/12 - tried: entrata_pp=0, text_plan_list=12
+- Journal Squared - 5 rows via range_fallback - page_shows_41_distinct_prices_vs_5_rows; plan_images_missing:5/5 - tried: rentcafe_ysi=0, text_plan_list=3, rentcafe_fp_detail=0, rentcafe_fp_detail=0, range_fallback=2
+- The Journal - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; page_shows_78_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- St. Agnes Residence - 0 rows via None - page_shows_9_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Chelsea Canvas - 0 rows via None - page_shows_26_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Tribeca House - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Windsor Court - 26 rows via text_plan_list - plan_images_missing:26/26 - tried: text_plan_list=26, no_public_pricing_check=0
+- Magnolia DUMBO - 83 rows via sightmap - plan_images_missing:32/83 - tried: sightmap=83
+- 351 Marin - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Hendrix - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Dime - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Hub - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- CMPND 15 Central - 74 rows via appfolio_smart - plan_images_missing:74/74 - tried: appfolio_smart=74
+- True North Soho - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 66 Second Avenue - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 320 East 9th Street - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 37-39 West 16th Street - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Observer Park - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+
+## No amenity data (site missing / blocked / condo without a page)
+
+- Heritage 85 Second Avenue - ok - https://hericollny.com/apartments/2ndav-two-bedroom/
+- 94 East 4th Street - ok - https://www.bettinaequities.com/property/94-east-4th-street/
+- 55 Thompson - no_website - https://manhattanskyline.com/buildings/soho/55-thompson
+- 70 Charlton - not_crawled - None
+- The Left Bank - no_website - https://manhattanskyline.com/buildings/chelsea/the-left-bank
+- True North Flatiron 27 - no_website - https://www.panamequities.com/flatiron-27/
+- True North Flatiron 43 - no_website - https://www.panamequities.com/flatiron-43/
+- Anagram Gramercy - no_website - https://www.anagramgramercy.com/
+- True North Meatpacking - no_website - https://www.panamequities.com/meatpacking/
+- Gramercy Park Lofts - no_website - https://www.panamequities.com/gramercy-park-lofts/
+- True North Gramercy - no_website - https://www.panamequities.com/gramercy/
+- The Caroline - no_website - http://thecarolineny.com/
+- True North Astor Place - no_website - https://www.panamequities.com/astor-place/
+- True North University Place - no_website - https://www.panamequities.com/university-place/
+- Sullivan Mews - no_website - https://manhattanskyline.com/buildings/soho/107-109-sullivan-street
+- 19-21 Grove Street - ok - https://brodsky.com/rentals/west-village/19-21-grove-street
+- Dansar - no_website - https://manhattanskyline.com/buildings/flatiron/dansar
+- Saranac - no_website - https://manhattanskyline.com/buildings/tribeca/saranac
+- The Chelsea - no_website - https://www.thechelseaapts.com/
+- Independence Plaza - ok - https://www.ip-collection.com/
+- CD 280 - no_website - https://manhattanskyline.com/buildings/east-village/cd-280
+- The Townsway - no_website - https://alginny.com/properties/the-townsway/
+- 800 Sixth - no_website - https://www.800sixth.com/
+- True North Nomad - no_website - https://www.panamequities.com/nomad/
+- The Habitat - no_website - https://manhattanskyline.com/buildings/kips-bay/the-habitat
+- The Grayson - not_crawled - None
+- London Terrace Gardens - no_website - https://www.londonterrace.com/
+- Laurence Towers - no_website - https://alginny.com/properties/laurence-towers/
+- Murray Park - no_website - https://alginny.com/properties/murray-park/
+- Murray Hill Manor - no_website - https://manhattanskyline.com/buildings/murray-hill/murray-hill-manor
+- The Murray Hill - no_website - https://manhattanskyline.com/buildings/murray-hill/the-murray-hill
+- Chelsea Place - no_website - https://manhattanskyline.com/buildings/chelsea/chelsea-place
+- ARIA - no_website - https://www.liveatarianyc.com
+- Aria 7 Platt - no_website - https://www.liveataria7platt.com/
+- Aqua House - ok - https://www.aquahousenyc.com/
+- Pearl House - no_website - https://www.pearlhousenyc.com/
+- Broad Exchange Building - ok - https://www.broadexchangebuilding.com/
+- Hudson Square South - ok - https://ironstate.com/property/hudson-square-south/
+- 21 West Street - no_website - https://www.21west.com/
+- One West - no_website - https://www.liveatonewestnyc.com/
+- New York Plaza - no_website - https://www.panamequities.com/new-york-plaza/
+- 485 Marin - no_website - https://www.485marin.com/
+- 247N7 - no_website - https://www.hubbnyc.com/
+- Grove Pointe - no_website - https://www.grovepointe.com/
+- Heritage 544 Union - ok - https://heatherwood.com/our-properties/heritage-544-union
+- 1 Flatbush - ok - https://1flatbushbk.com/
+- 148 East 30th Street - no_website - https://alginny.com/properties/148-east-30th-street/
+- 530 Second Avenue - no_website - https://alginny.com/properties/530-second-avenue/
+- 351 Marin - no_website - https://www.351marinjc.com/
+- The Dime - ok - https://www.thedimebk.com/
+- True North Soho - no_website - https://www.panamequities.com/soho/
+- 26-30 Greenwich Avenue - no_website - https://brodsky.com/rentals/greenwich-village/26-30-greenwich-avenue
+- 37-39 West 16th Street - no_website - https://www.panamequities.com/37-39-west-16th/
+- Observer Park - no_website - https://www.liveobserverpark.com/

@@ -1,0 +1,523 @@
+[
+ {
+  "name": "Fontainebleau Milton Apartments",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://fontainebleaumiltonapartments.prospectportal.com/",
+  "source_kind": "portal",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Manager named in search-result text as United Property Management (a forrent directory says J. Milton & Associates; parcel mailing 3211 Ponce de Leon Blvd is shared with International Club and Lago Club). Manager's portal host upm.prospectportal.com answered HTTP 403 when opened once; stopped, no retry.",
+  "queries": [],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Identity Miami",
+  "verdict": "layouts_only",
+  "source_url": "https://www.liveatidentity.com/floorplans",
+  "source_kind": "own_site",
+  "example_rent_text": null,
+  "address_on_source": "400 SW 107th Ave, Miami, FL 33174",
+  "address_match": "exact",
+  "manager": "not named; parcel owner CA PENINSULA FIU PROPERTY OWNER LLC",
+  "note": "Parcel owner is a company; site footer points to Article (student-living operator) whose home page does not list Identity. Layouts only; no rent text on home, floorplans, contact or FAQ pages.",
+  "queries": [
+   "Identity Miami FIU student apartments 400 SW 107th Ave pricing floor plans per bed (earlier run, excluded listing sites)"
+  ],
+  "pages_opened": [
+   "https://www.liveatidentity.com/",
+   "https://www.liveatidentity.com/availability",
+   "https://www.liveatidentity.com/floorplans",
+   "https://liveatidentity.com/contact",
+   "https://www.liveatidentity.com/faqs",
+   "https://articlestudentliving.com/"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Giovanna Apartments",
+  "verdict": "site_no_prices",
+  "source_url": "https://www.thebefelergroup.com/rent-with-us",
+  "source_kind": "manager_page",
+  "example_rent_text": null,
+  "address_on_source": "8030 NW 8th St, Miami, FL 33126",
+  "address_match": "exact",
+  "manager": "The Befeler Group (parcel owner West Avenue Deco Apartments LLC, mailing 3326 Mary St, matches Befeler office)",
+  "note": "Portfolio and Rent With Us pages: no units, no dollar rents; only a tenant-portal sign-in link (not used).",
+  "queries": [
+   "Giovanna Apartments 8030 NW 8th St Miami for rent (earlier run)"
+  ],
+  "pages_opened": [
+   "https://www.thebefelergroup.com/portfolio/giovanna-apartments",
+   "https://www.thebefelergroup.com/",
+   "https://www.thebefelergroup.com/rent-with-us",
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "The Flagler",
+  "verdict": "site_no_prices",
+  "source_url": "https://www.burke4rent.com/property/beekman-first-holdings-llc-260",
+  "source_kind": "manager_page",
+  "example_rent_text": null,
+  "address_on_source": "260 NW 71st Avenue, Miami, FL 33126",
+  "address_match": "exact",
+  "manager": "Burke Leighton Property Management LLC (page header also shows Beekman First Holdings; parcel owner Beekman First Holdings LLC)",
+  "note": "manager page shows $1,450-1,950 for 1-3 bedrooms but has a 2019 footer and no unit listed; treated as outdated, not used. (The 2019 footer is as reported by the coordinating session; I did not read the footer myself.)",
+  "queries": [
+   "\"The Flagler\" 260 NW 71st Ave Miami apartments (earlier run, excluded listing sites)"
+  ],
+  "pages_opened": [
+   "https://www.burke4rent.com/260-nw-71st-avenue-availability",
+   "https://www.burke4rent.com/",
+   "https://www.burke4rent.com/vacancies",
+   "https://www.burke4rent.com/property/beekman-first-holdings-llc-260",
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Advenir at University Park",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://www.advenirliving.com/universitypark",
+  "source_kind": "own_site",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": "Advenir",
+  "note": "Manager is Advenir (parcel owner ADVENIR AT UNIVERSITY PARK LLC). advenirliving.com and adveniratuniversitypark.com both answered 403 (this run and earlier run); stopped. Nothing read.",
+  "queries": [
+   "Advenir at University Park Miami 10491 SW 15th Ln floor plans rent (earlier run)"
+  ],
+  "pages_opened": [
+   "https://www.fifteenmiami.com/ (unrelated property, not Advenir)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "International Club Apartments",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://internationalclubapt.prospectportal.com/",
+  "source_kind": "portal",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Manager named in search-result text as United Property Management; same portal host that answered 403 for the Fontainebleau Milton page, so not opened. Parcel mailing 3211 Ponce de Leon Blvd shared with Fontainebleau Milton and Lago Club.",
+  "queries": [],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Lago Club",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://lagoclubapartments.prospectportal.com/",
+  "source_kind": "portal",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Manager named in search-result text as United Property Management; same portal host that answered 403, not opened. Parcel mailing 3211 Ponce de Leon Blvd.",
+  "queries": [],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Vista Del Lago IV",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner VISTA DEL LAGO WDA LLC. Directory text shows a 'West Vista Del Lago Inc' entry (unverified) and a condo association at 12219 SW 14th Ln; no manager page found.",
+  "queries": [
+   "\"Vista Del Lago IV\" 12249 SW 14th Ln Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Sweetwater House",
+  "verdict": "priced_source",
+  "source_url": "https://sweetwaterhouse.com/frequently-asked-questions/",
+  "source_kind": "own_site",
+  "example_rent_text": "At Sweetwater House, the price per bedroom is $975 per month.",
+  "address_on_source": "11137 SW 3 ST, Sweetwater, FL 33174",
+  "address_match": "exact",
+  "manager": "Sweetwater House, LLC (individual landlord)",
+  "note": "Landlord is the owner on the About page (individual, not recorded). Own FAQ page states per-bedroom price; home, floor-plan, about and apply pages state none. Page text looked partly unedited (cut-off sentence); price taken as written.",
+  "queries": [
+   "\"Sweetwater House\" 11137 SW 3rd St Sweetwater FIU student housing rent (earlier run)"
+  ],
+  "pages_opened": [
+   "https://sweetwaterhouse.com/",
+   "https://sweetwaterhouse.com/floor-plan/",
+   "https://sweetwaterhouse.com/about/",
+   "https://sweetwaterhouse.com/apply/",
+   "https://sweetwaterhouse.com/frequently-asked-questions/"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "The Trail Lofts",
+  "verdict": "site_no_prices",
+  "source_url": "https://prestige-companies.com/our-development/the-trail/",
+  "source_kind": "manager_page",
+  "example_rent_text": null,
+  "address_on_source": "No street address on the page (northwest corner of SW 12th St and SW 70th Ave); own site 1055 SW 70th Ave",
+  "address_match": "near_miss",
+  "manager": "Prestige Companies (developer page; parcel owner LION MIAMI TERRACE LLC, mailing 16400 NW 59 Ave matches Prestige office)",
+  "note": "Developer page says one- to two-bedroom units, 84 plus 230 units, no rents, no leasing link. Own-site address 1055 SW 70th Ave vs input 1010 SW 69th Ave. /floor-plans returns 404.",
+  "queries": [
+   "\"The Trail Lofts\" Miami 1055 SW 70th Ave rent 1 bedroom (earlier run, excluded listing sites)"
+  ],
+  "pages_opened": [
+   "https://www.thetraillofts.com/",
+   "https://www.thetraillofts.com/contact",
+   "https://prestige-companies.com/our-development/the-trail/",
+   "https://www.thetraillofts.com/floor-plans (HTTP 404)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "10874 SW 2nd St",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner JV4 LLC c/o Zorilla & Associates (mailing 1955 NW 110 Ave, shared with Summer Grove's owner). One search for Zorilla & Associates found no company page. No manager listings page found.",
+  "queries": [
+   "\"Zorilla & Associates\" property management Miami apartments rentals 1955 NW 110 Ave (earlier run)",
+   "\"10874 SW 2nd St\" OR \"10824 SW 2nd St\" Miami FL 33174 for rent (earlier run)"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Summer Grove Apartments",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://www.summergroveapts.com/",
+  "source_kind": "own_site",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Own host summergroveapts.com was 403 earlier, not touched. Search for a manager found only the 2019 sale (owner RALGO CORAL WAY LLC, parcel mailing 1955 NW 110 Ave, shared with JV4 LLC) and no manager name. Yardi owner/manager fields are behind a demo prompt.",
+  "queries": [
+   "Summer Grove Apartments 10331 Coral Way Miami summergroveapts.com Ralgo (earlier run)",
+   "\"Summer Grove Apartments\" 10331 Coral Way Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Town Park Apartments",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Search-result text: a corporation Town Park Apartments, Inc. with principal address 9950 SW 8th St (matches parcel owner TOWN PARK APARTMANTS INC); no management firm named. No page opened.",
+  "queries": [
+   "Town Park Apartments 9952 SW 8th St Miami rent (earlier run)",
+   "\"Town Park Apartments\" 9952 SW 8th St Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Coral Park Apartments",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner A C O INVESTMENT INC. No owner/manager company site found; a directory sidebar hint about R S Management is unverified and not used.",
+  "queries": [
+   "\"Coral Park\" apartments 9854 SW 8th St Miami 33174 rent (earlier run)",
+   "\"Coral Park Apartments\" 9854 SW 8th St Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "The Birchwoods",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner 'THE BIRCHWOODS' c/o I. Neuman & Sons Inc (mailing New York). A directory-text hint of thebirchwoods.net failed on a TLS error three times (https www, http, https bare); thebirchwoods.com is an unrelated New Jersey property. No manager listings page read.",
+  "queries": [
+   "The Birchwoods apartments 8940 NW 8th St Miami official site floor plans (earlier run)",
+   "Neuman & Sons Birchwoods Miami NW 8th Street apartments property management (earlier run)",
+   "I. Neuman & Sons Miami apartments Birchwoods leasing office management company website (earlier run)"
+  ],
+  "pages_opened": [
+   "https://www.thebirchwoods.com/ (wrong property, New Brunswick NJ)",
+   "https://www.thebirchwoods.net/ and https://thebirchwoods.net/ and http://thebirchwoods.net/ (TLS error each time, nothing read)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Casa Luna Apartments",
+  "verdict": "not_found",
+  "source_url": "https://www.myfloridalicense.com/LicenseDetail.asp?SID=&id=50C936A0A05AA3339969B626436A5C36",
+  "source_kind": "manager_page",
+  "example_rent_text": null,
+  "address_on_source": "10300 BIRD RD, Miami, Florida 33165 (state licence)",
+  "address_match": "same_complex",
+  "manager": "Casa Luna Apartments LLC (licensee)",
+  "note": "State licence record: licensee and DBA Casa Luna Apartments LLC, location 10300 BIRD RD (parcel address; Bird Rd is SW 40th St), mailing 10300 SW 40 ST APT 127. Search-result text says the site's phone is a Casa Luna number but names no manager company. No manager listings page found.",
+  "queries": [
+   "\"Casa Luna Apartments\" 10300 SW 40th St Miami rent (earlier run)",
+   "\"Casa Luna Apartments\" 10300 SW 40th St Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [
+   "http://casalunaapts.com/ , https://casalunaapts.com/en/contacto/ , https://www.casalunaapts.com/en/contacto/ (DNS ENOTFOUND each, nothing read)",
+   "https://www.myfloridalicense.com/LicenseDetail.asp?SID=&id=50C936A0A05AA3339969B626436A5C36",
+   "https://casalunaapts.com/en/contacto/ (DNS ENOTFOUND, 4th failed try, nothing read)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Royal Palms",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://royalpalmsapt.prospectportal.com/",
+  "source_kind": "portal",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Own portal host 403 earlier. Search-result text names United Property Management as manager (same company as Fontainebleau Milton); its portal host answered 403, not opened. Owner not found.",
+  "queries": [
+   "Royal Palms Luxury Rentals 7707 NW 7th St Miami apartments (earlier run)",
+   "\"Royal Palms Apartments\" 7707 NW 7th St Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "10725 SW 3rd St",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner AGUADULCE RE VENTURE LLC (also owns 10720/10710 SW 2nd and 10715 SW 3rd). Directory text calls it Honeysuckle Apartments; no company or manager listings page found.",
+  "queries": [
+   "\"Aguadulce\" 10725 SW 3rd St Sweetwater apartments rent (earlier run)",
+   "\"10725 SW 3rd St\" OR \"10715 SW 3rd St\" OR \"10720 SW 2nd St\" Sweetwater Miami apartment rent (earlier run)",
+   "\"Honeysuckle Apartments\" Sweetwater Miami 33174 SW 3rd St (earlier run)"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "11491 NW 2nd St",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner FOUR PARTNERS CORP. State-record search results show the corporation at 11591 NW 2nd St #106 (different number) and no rental business; no manager page found.",
+  "queries": [
+   "\"Four Partners Corp\" 11491 NW 2nd St Miami apartments (earlier run)",
+   "\"11491 NW 2nd St\" OR \"11695 NW 2nd St\" Miami FL 33172 apartment for rent (earlier run)"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Concord Garden Apartments",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner INVERSIONES VEIGA SA c/o an individual. Results were other cities' Concord Gardens and a 1970 newspaper ad; no manager found.",
+  "queries": [
+   "\"Concord Garden\" apartments 3500 SW 112th Ave Miami rent (earlier run)",
+   "\"Concord Garden Apartments\" 3500 SW 112th Ave Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Westbrooke Gardens",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner INDIAN REALTY CORP, mailing 2350 SW 97 Ave (a directory puts 'Westbrook Gardens Apts' there). No manager page found.",
+  "queries": [
+   "\"Westbrooke Gardens\" OR \"Westbrook Gardens\" 9755 SW 24th St Miami apartments rent (earlier run)",
+   "\"Westbrooke Gardens\" 9755 SW 24th St Miami owner OR \"managed by\" property management company (query also contained \"Indian Realty Corp\")"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Midway Point Apartments",
+  "verdict": "not_found",
+  "source_url": "https://www.myfloridalicense.com/LicenseDetail.asp?id=F70FF3D3C9F6BA567E8ECD48639783B7",
+  "source_kind": "manager_page",
+  "example_rent_text": null,
+  "address_on_source": "8300 NW 7 ST, Miami, Florida 33126 (state licence record)",
+  "address_match": "exact",
+  "manager": "Midway Point Associates Ltd (licensee, DBA Midway Point Apartments; mailing 10000 SW 56 St #32)",
+  "note": "State licence confirms owner/operator; no manager listings page found.",
+  "queries": [
+   "Midway Point Apartments 8340 NW 7th St Miami rent leasing (earlier run)",
+   "Midway Point Associates Ltd apartments Miami NW 7th Street management company (earlier run)"
+  ],
+  "pages_opened": [
+   "https://www.myfloridalicense.com/LicenseDetail.asp?id=F70FF3D3C9F6BA567E8ECD48639783B7",
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Blue Riviera Apartments",
+  "verdict": "not_found",
+  "source_url": "https://www.myfloridalicense.com/LicenseDetail.asp?SID=&id=18497AB8F88B96958F00AE112B58411A",
+  "source_kind": "manager_page",
+  "example_rent_text": null,
+  "address_on_source": "111 NW 97 AVE, Miami, Florida 33172 (state licence)",
+  "address_match": "near_miss",
+  "manager": "not identified; licence DBA BLUE RIVIERA APTS (licensee individual, not recorded)",
+  "note": "State licence record: DBA BLUE RIVIERA APTS, location 111 NW 97 AVE (input 161 NW 97 Ave: different house number, same complex), mailing 3711 SW 27 ST, which matches the parcel owner BLUE RIVIERA LTD PARTNERSHIP mailing. Licensee is an individual (not recorded). No manager listings page found; directory text mentions a 'Savings Property Management' name, unverified.",
+  "queries": [
+   "Blue Riviera Apartments 161 NW 97th Ave Miami leasing office rent (earlier run)",
+   "\"Blue Riviera Apartments\" 161 NW 97th Ave Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [
+   "https://www.theblueriviera.com/ (unrelated book site)",
+   "cache/parcels.json (local file)",
+   "https://www.myfloridalicense.com/LicenseDetail.asp?SID=&id=18497AB8F88B96958F00AE112B58411A"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Art 88",
+  "verdict": "blocked_bot_check",
+  "source_url": "https://art88.trionliving.com/",
+  "source_kind": "portal",
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": "Trion Living / Trion Properties (parcel owner mailing c/o Trion Properties Inc)",
+  "note": "Manager home page trionliving.com opened: lists 'Art 88 by Trion Living', 1-2 bed, no rents, no address. Its Art 88 link redirects (301) to art88.trionliving.com, which answered 403 in the earlier run; not fetched. A search-result summary (not read on a page) mentions 8855 Fontainebleau Blvd vs input 8801: possible near_miss.",
+  "queries": [
+   "Trion Living Art 88 Miami Fontainebleau Blvd apartments floor plans (earlier run, allowed_domains trionliving.com)"
+  ],
+  "pages_opened": [
+   "https://trionliving.com/ (home page)",
+   "https://trionliving.com/apartments/art88-by-trion-living/ (301 to art88.trionliving.com, not followed)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T02:50:00-06:00"
+ },
+ {
+  "name": "Apartamentos Asturias Court",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner APARTAMENTOS ASTURIAS CT INC (mailing 2 NE 1 St). No owner or manager page found.",
+  "queries": [
+   "\"Asturias Court\" 3995 SW 108th Ave Miami apartamentos rent (earlier run)",
+   "\"Apartamentos Asturias Court\" 3995 SW 108th Ave Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ },
+ {
+  "name": "Apartamentos Las Palmas",
+  "verdict": "not_found",
+  "source_url": null,
+  "source_kind": null,
+  "example_rent_text": null,
+  "address_on_source": null,
+  "address_match": null,
+  "manager": null,
+  "note": "Parcel owner APARTAMENTOS LAS PALMAS LLC (mailing 2 NE 1 St, same as Asturias Court's owner). Results were unrelated Spanish and out-of-state properties.",
+  "queries": [
+   "\"Las Palmas\" 3870 SW 99th Ave Miami apartment for rent (earlier run)",
+   "\"Apartamentos Las Palmas\" 3870 SW 99th Ave Miami owner OR \"managed by\" property management company"
+  ],
+  "pages_opened": [
+   "cache/parcels.json (local file)"
+  ],
+  "search_status": "done",
+  "run_at": "2026-12-15T05:45-06:00"
+ }
+]

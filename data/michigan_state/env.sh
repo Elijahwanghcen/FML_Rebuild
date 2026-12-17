@@ -1,0 +1,2 @@
+export FML_STOP_AT_CHALLENGE=1 FML_ALLOW_HEADED=0
+export NODE_PATH=$(npm root -g)

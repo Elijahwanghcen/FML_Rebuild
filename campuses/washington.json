@@ -1,0 +1,158 @@
+{
+  "name": "University of Washington",
+  "short": [
+    "UW",
+    "UDub",
+    "University of Washington"
+  ],
+  "city": "Seattle",
+  "state": "WA",
+  "center": [
+    47.6558,
+    -122.3095
+  ],
+  "core_radius_m": 1900,
+  "max_radius_m": 7000,
+  "neighborhoods": [
+    {
+      "name": "University District",
+      "center": [
+        47.6622,
+        -122.3135
+      ],
+      "radius_m": 1150,
+      "source": "Wikipedia University District (bounds: I-5, NE Ravenna Blvd, U Village, Portage Bay); campus directory offcampushousing.uw.edu cluster; 304 RRIO buildings of 5+ units"
+    },
+    {
+      "name": "Roosevelt",
+      "center": [
+        47.6765,
+        -122.3165
+      ],
+      "radius_m": 750,
+      "source": "Link 1 Line: Roosevelt station, one stop north of U District station"
+    },
+    {
+      "name": "Ravenna",
+      "center": [
+        47.6755,
+        -122.301
+      ],
+      "radius_m": 900,
+      "source": "borders the U District at NE Ravenna Blvd; campus directory rows"
+    },
+    {
+      "name": "U Village",
+      "center": [
+        47.663,
+        -122.2985
+      ],
+      "radius_m": 750,
+      "source": "Wikipedia University District (bounds: I-5, NE Ravenna Blvd, U Village, Portage Bay); next to the campus edge at Montlake Blvd / NE 45th St"
+    },
+    {
+      "name": "Wallingford",
+      "center": [
+        47.6605,
+        -122.334
+      ],
+      "radius_m": 1050,
+      "source": "borders the U District across I-5 (NE 45th St)"
+    },
+    {
+      "name": "Eastlake",
+      "center": [
+        47.642,
+        -122.3262
+      ],
+      "radius_m": 900,
+      "source": "across the University Bridge from the west campus"
+    },
+    {
+      "name": "Montlake",
+      "center": [
+        47.6405,
+        -122.302
+      ],
+      "radius_m": 750,
+      "source": "across the Montlake Bridge from UW station and the medical center"
+    },
+    {
+      "name": "Northgate",
+      "center": [
+        47.706,
+        -122.3265
+      ],
+      "radius_m": 1000,
+      "source": "Link 1 Line: Northgate station, two stops north of U District station"
+    },
+    {
+      "name": "Capitol Hill",
+      "center": [
+        47.6205,
+        -122.3205
+      ],
+      "radius_m": 1000,
+      "source": "Link 1 Line: Capitol Hill station, one stop south of UW station"
+    }
+  ],
+  "rcp_urls": [
+    "https://offcampushousing.uw.edu/listing",
+    "https://www.rentcollegepads.com/off-campus-housing/washington/search"
+  ],
+  "ils_hosts": [
+    "offcampushousing.uw.edu"
+  ],
+  "pm_radius_m": 3000,
+  "neighbor_cities": [
+    "Shoreline"
+  ],
+  "subreddits": [
+    "udub",
+    "Seattle"
+  ],
+  "city_words": [
+    "seattle",
+    "uw",
+    "udub",
+    "washington",
+    "wa",
+    "university",
+    "district"
+  ],
+  "extra_pm_sites": [],
+  "walk_target": {
+    "kind": "polygon",
+    "note": "main (central) Seattle campus: 15th Ave NE (west), NE 45th St (north), Montlake Blvd NE (east, with its bend near the NE 45th viaduct as an extra corner), NE Pacific St (south). The four streets are the bounds named in Wikipedia 'University of Washington'. Corners are OpenStreetMap intersection nodes (aggregator/campus_geofence.py, 2026-12-15). Left out: south campus (health sciences, medical center), west campus (halls and offices on city streets), east campus (stadium, wetlands), Bothell, Tacoma, South Lake Union.",
+    "points": [
+      [
+        47.65299,
+        -122.312471
+      ],
+      [
+        47.661267,
+        -122.311972
+      ],
+      [
+        47.661072,
+        -122.298307
+      ],
+      [
+        47.659056,
+        -122.300996
+      ],
+      [
+        47.649019,
+        -122.304583
+      ]
+    ],
+    "edge_names": [
+      "15th_ave_ne",
+      "ne_45th_st",
+      "montlake_blvd_ne",
+      "montlake_blvd_ne",
+      "ne_pacific_st"
+    ]
+  },
+  "roster_top_n": 400
+}

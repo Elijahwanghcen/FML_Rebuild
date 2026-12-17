@@ -1,0 +1,353 @@
+# University of Minnesota Twin Cities - QC report (2026-12-16)
+
+- buildings: **253**  by type: {'student_housing': 29, 'apartment': 214, 'co_op': 10}
+- by area: {'Stadium Village': 28, 'Dinkytown': 93, 'Cedar-Riverside': 11, 'Southeast Como': 15, 'Marcy-Holmes': 61, 'Prospect Park': 20, 'Seward': 3, None: 8, 'campus_core': 1, 'St. Anthony Park': 13}
+- coord methods: {'mpls_licence_or_google_pin+footprint_centroid': 251, 'nad_address+footprint_centroid': 2}
+- with amenities: 155  (median 5)
+- price status: {'listed': 129, 'not_publicly_listed': 124}  unit rows: 2748
+- with aliases: 155
+- held back from publishing (publish_hold): 77
+
+## Coordinates needing a manual right-click check
+
+
+## Listings likely undercounted (feed platform with no adapter rows, or page shows more prices than rows)
+
+listing source per building: {'none': 92, 'appfolio_units': 42, 'range_fallback': 33, 'text_plan_list': 29, 'appfolio_smart': 23, 'duda_appfolio_feed': 11, 'rentcafe_inline': 7, 'sightmap': 6, 'realpage_cms_proxy': 3, 'text_rows': 3, 'headed_rescue': 1, 'wp_entrata_json': 1, 'repli360_feed': 1, 'jonah_detail_json': 1}
+
+- WaHu Apartments - 5 rows via range_fallback - plan_images_missing:4/5; plan_images_check_by_eye:1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=5
+- The Station on Washington - 8 rows via text_plan_list - page_shows_36_distinct_prices_vs_8_rows - tried: sinclair_wp=0, entrata_pp=0, text_plan_list=8
+- The 700 on Washington - 3 rows via range_fallback - plan_images_missing:2/3; plan_images_check_by_eye:1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=3
+- Doyle Apartments - 18 rows via appfolio_smart - plan_images_missing:17/18; plan_images_check_by_eye:1 - tried: appfolio_smart=18
+- Venue at Dinkytown - 9 rows via text_plan_list - plan_images_missing:2/9 - tried: gogetter_wc_floorplans=0, entrata_pp=0, text_plan_list=9
+- Solhaus Apartments & Tower - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, entrata_fp_cards=0, no_public_pricing_check=0
+- FloCo Fusion - 5 rows via range_fallback - plan_images_missing:5/5 - tried: text_plan_list=0, range_fallback=5
+- Fieldhouse Dinkytown - 53 rows via headed_rescue - rewritten_from_units_2026-12-16 - tried: nothing
+- Yugo Minneapolis Sydney Hall - 3 rows via text_plan_list - plan_images_missing:3/3 - tried: entrata_pp=0, text_plan_list=3
+- Stadium Village Flats - 11 rows via text_plan_list - plan_images_missing:4/11 - tried: gogetter_wc_floorplans=0, entrata_pp=0, text_plan_list=11
+- The Knoll Dinkytown - 12 rows via text_plan_list - page_shows_29_distinct_prices_vs_12_rows - tried: jsonld_floorplans=15, villas_wp=0, entrata_pp=0, text_plan_list=12
+- Radius at 15th - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; page_shows_13_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:named_plans_on_page_18_rows_0 - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=0, entrata_fp_cards=0, no_public_pricing_check=0
+- University Village - 990 rows via realpage_cms_proxy - plan_images_missing:56/990 - tried: realpage_cms_proxy=990
+- The Rail Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 924 17th Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- Elmwood Apartments - 817 12th Ave - 2 rows via range_fallback - plan_images_check_by_eye:2; layout_qc:page_shows_3_plan_images_rows_have_no_plan_names - tried: text_plan_list=0, range_fallback=2
+- Elmwood Apartments - 1100 Como - 1 rows via range_fallback - plan_images_check_by_eye:1; layout_qc:page_shows_2_plan_images_rows_have_no_plan_names - tried: text_plan_list=0, range_fallback=1
+- Elmwood Apartments - 1040 Como - 1 rows via range_fallback - plan_images_check_by_eye:1; layout_qc:page_shows_4_plan_images_rows_have_no_plan_names - tried: text_plan_list=0, range_fallback=1
+- Identity Dinkytown - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Dinnaken House - 2 rows via range_fallback - page_shows_23_distinct_prices_vs_2_rows; plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: text_plan_list=1, range_fallback=1
+- UNCOMMON Dinkytown - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- The Standard at Dinkytown - 30 rows via text_plan_list - page_shows_67_distinct_prices_vs_30_rows; plan_images_missing:29/30 - tried: landmark=0, entrata_pp=0, text_plan_list=30
+- Chateau Student Housing Co-op - 8 rows via duda_appfolio_feed - plan_images_missing:8/8 - tried: duda_appfolio_feed=8
+- Stadium Village Apartments - 5 rows via realpage_cms_proxy - plan_images_missing:1/5 - tried: realpage_cms_proxy=5
+- Factory Lofts - 8 rows via text_plan_list - plan_images_missing:3/8 - tried: text_plan_list=8
+- Elmwood Apartments - 823 15th Ave - 2 rows via range_fallback - plan_images_check_by_eye:2; layout_qc:page_shows_3_plan_images_rows_have_no_plan_names - tried: text_plan_list=0, range_fallback=2
+- The Elysian - 4 rows via range_fallback - page_shows_17_distinct_prices_vs_4_rows; plan_images_missing:4/4; layout_qc:page_shows_13_plan_images_rows_have_no_plan_names - tried: text_plan_list=0, range_fallback=4
+- HERE Minneapolis - 1 rows via range_fallback - plan_images_missing:1/1; layout_qc:page_shows_2_plan_images_rows_have_no_plan_names - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- Tairrie House - 2 rows via range_fallback - page_shows_23_distinct_prices_vs_2_rows; plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: text_plan_list=1, range_fallback=1
+- The Marshall - 80 rows via sightmap - plan_images_missing:1/80 - tried: sightmap=80, jsonld_floorplans=43
+- Campus Apartments - 13 rows via appfolio_smart - plan_images_missing:13/13 - tried: appfolio_smart=13
+- The Link Minneapolis - 3 rows via range_fallback - plan_images_missing:1/3; plan_images_check_by_eye:2 - tried: text_plan_list=0, entrata_fp_cards=0, range_fallback=3
+- Argyle House - 2 rows via range_fallback - page_shows_23_distinct_prices_vs_2_rows; plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: text_plan_list=1, range_fallback=1
+- 1405 5th St SE - 4 rows via range_fallback - plan_images_missing:2/4; plan_images_check_by_eye:2 - tried: text_plan_list=2, range_fallback=2
+- Florence Court - 5 rows via range_fallback - plan_images_missing:4/5; plan_images_check_by_eye:1 - tried: text_plan_list=0, range_fallback=5
+- NorthStar Apartments Dinkytown - 3 rows via range_fallback - page_shows_16_distinct_prices_vs_3_rows; plan_images_missing:2/3; plan_images_check_by_eye:1; layout_qc:page_shows_11_plan_images_rows_have_no_plan_names - tried: text_plan_list=0, range_fallback=3
+- 44 North Apartments - 10 rows via text_plan_list - plan_images_missing:7/10 - tried: gogetter_wc_floorplans=0, entrata_pp=0, text_plan_list=10
+- Brook Avenue Housing Co-op - 3 rows via duda_appfolio_feed - plan_images_missing:3/3 - tried: duda_appfolio_feed=3
+- Five15 on the Park - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 19 27th Ave SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Thomas Place - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 1301 University - 0 rows via None - page_shows_22_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_13_plan_images_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Fourth Street Housing Co-op - 5 rows via duda_appfolio_feed - plan_images_missing:5/5 - tried: duda_appfolio_feed=5
+- Trademark Apartments - 7 rows via appfolio_smart - plan_images_missing:7/7 - tried: appfolio_smart=7
+- Varsity Apartments - 3 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- University Commons - 2 rows via text_plan_list - layout_qc:page_shows_2_plan_images_rows_have_no_plan_names - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=2, no_public_pricing_check=0
+- The Arrow Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Denn Apartments - 1 rows via range_fallback - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, range_fallback=1
+- Redmond Apartments - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1
+- Marcy Park Student Housing Co-op - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- 11 27th Ave SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Endurance - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- College Park Apartments - 2 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- Students' Cooperative - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, buildium_search=0, range_fallback=1
+- Gould Apartments - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: text_plan_list=3, no_public_pricing_check=0
+- Golden Lodge - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Eagle Crossing - 9 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- The Freund Haus - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Seven Corners Apartments - 1 rows via text_rows - rewritten_from_units_2026-12-16 - tried: nothing
+- Max Apartments - 34 rows via range_fallback - plan_images_missing:7/34; plan_images_check_by_eye:1 - tried: text_plan_list=31, rentcafe_fp_detail=0, range_fallback=3
+- Studios at 7 Corners - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 813 University Ave SE - 5 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- Van Cleve Townhomes - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- The Hideaway Apartments - 5 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- Studio 622 4th St SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- Thornton Place Apartments - 7 rows via appfolio_smart - page_shows_20_distinct_prices_vs_7_rows; plan_images_missing:7/7 - tried: duda_appfolio_feed=3, appfolio_smart=7
+- The Station at Malcolm Yards - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Lume Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- The Mason - 37 rows via rentcafe_inline - plan_images_missing:37/37 - tried: sightmap=39, rentcafe_inline=37, jsonld_floorplans=37
+- Tyler Street Stacks - 22 rows via rentcafe_inline - plan_images_missing:22/22 - tried: sightmap=25, rentcafe_inline=22, jsonld_floorplans=22
+- Luna Apartments - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- limeLight Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 800 4th St SE - 6 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- Franklin Housing Cooperative - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- Cozē Flats - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_5_plan_images_rows_0 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- 904 21st Ave S - 13 rows via appfolio_smart - plan_images_missing:13/13 - tried: appfolio_smart=13
+- Oliver & Wendell Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- 3020 on the Rail - 3 rows via range_fallback - page_shows_11_distinct_prices_vs_3_rows; plan_images_missing:2/3; layout_qc:page_shows_2_plan_images_rows_have_no_plan_names - tried: jsonld_offers=0, text_plan_list=0, buildium_search=0, range_fallback=3
+- The Villa Apartments - 2 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- The Pavilion on Berry - 7 rows via text_plan_list - plan_images_missing:7/7 - tried: gogetter_wc_floorplans=0, entrata_pp=0, text_plan_list=7
+- Yale Townhomes - 1 rows via appfolio_smart - page_shows_20_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- 1415 5th St SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Karinsplass Apartments - 2 rows via text_rows - rewritten_from_units_2026-12-16 - tried: nothing
+- The Cluster Dinkytown - 2 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 2618 Essex St SE - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- 2630 Essex St SE - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- 525 Tenth Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 801 University Ave SE - 15 rows via appfolio_smart - plan_images_missing:15/15 - tried: appfolio_smart=15
+- OTTO Apartments Dinkytown - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Riverside Flats - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Yale Place - 1 rows via duda_appfolio_feed - page_shows_20_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- Remington Campus Apartments - 19 rows via appfolio_smart - plan_images_missing:19/19 - tried: appfolio_smart=19
+- 22 on the River - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Como Court - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Spectrum Apartments & Townhomes - 6 rows via appfolio_smart - plan_images_missing:6/6 - tried: duda_appfolio_feed=1, appfolio_smart=6
+- Expo - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- St. Anthony Village Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, no_public_pricing_check=0
+- Neon Flats Apartments - 1 rows via duda_appfolio_feed - plan_images_check_by_eye:1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+- Nordic Court - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Lauderdale Hollows Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Commonwealth Terrace Cooperative - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Accolade Minneapolis - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Como Student Community Cooperative - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_10_plan_images_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- 1409 5th St SE - 3 rows via range_fallback - plan_images_missing:1/3; plan_images_check_by_eye:2 - tried: text_plan_list=2, range_fallback=1
+- 411 12th Ave SE - 2 rows via text_plan_list - plan_images_check_by_eye:2 - tried: text_plan_list=2, no_public_pricing_check=0
+- 624 Huron Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 1503 8th St SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 925 4th St SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Gopher Commons - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Elmwood Apartments - Rollins - 4 rows via range_fallback - plan_images_missing:4/4 - tried: text_plan_list=0, range_fallback=4
+- 600 10th Ave Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 519 10th Ave SE - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: text_plan_list=1, no_public_pricing_check=0
+- 800 University Ave SE - 15 rows via appfolio_smart - plan_images_missing:15/15 - tried: appfolio_smart=15
+- 840 18th Ave SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 712 4th St SE - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: text_plan_list=3, no_public_pricing_check=0
+- 1122 Como Ave SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 818 8th St SE - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Mill & Main - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Bina Apartments - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 318 8th Ave SE - 2 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 718 4th St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 401 8th Ave SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 700 4th St SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 810 8th St SE - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- 814 8th St SE - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- 400 6th Ave SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Local15 Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 525 University Ave SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 1010 15th Ave SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 405 6th Ave SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Moerty Apartments - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- Garfield Apartments - 1 rows via range_fallback - page_shows_33_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- 808 Berry Place Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- NordHaus Apartments - 284 rows via range_fallback - plan_images_missing:4/284 - tried: entrata_pp=0, text_plan_list=0, entrata_fp_cards=0, sightmap=280, range_fallback=4
+- East River Plaza Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Greenway Village Apartments - 3 rows via text_plan_list - plan_images_missing:3/3 - tried: text_plan_list=3
+- City Gables - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- St. Anthony Park Apartments - 3 rows via text_plan_list - plan_images_missing:3/3 - tried: text_plan_list=3
+- 400 14th Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 1215 4th St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- Fulton Townhomes - 2 rows via range_fallback - page_shows_23_distinct_prices_vs_2_rows; plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: text_plan_list=1, range_fallback=1
+- 615 Ontario St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- Campus East Apartments - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 1127 4th St SE - 2 rows via range_fallback - plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: text_plan_list=1, range_fallback=1
+- 417 11th Ave SE - 4 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 11th on Campus - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 1202 7th St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 812 4th St SE - 5 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 1112 8th St SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 616 10th Ave SE - 4 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 806 4th St SE - 5 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 1108 8th St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 1004 7th St SE - 7 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- Bookend on Campus - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- The Burrow - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: jsonld_offers=0, text_plan_list=1, no_public_pricing_check=0
+- 8th on Campus - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 814 11th Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 947 17th Ave SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 707 University Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 326 6th Ave Apartments - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- University Court LLC - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- Breton Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Bridgewater Crossing Apartments - 3 rows via duda_appfolio_feed - plan_images_missing:3/3 - tried: duda_appfolio_feed=3
+- Five Twenty Apartments - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- 425 University Ave SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 427 4th St SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 720 6th Ave SE - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- 501 6th St SE - 5 rows via range_fallback - plan_images_missing:2/5; plan_images_check_by_eye:3 - tried: text_plan_list=3, range_fallback=2
+- Archer Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- UofM Flats - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 418 7th St SE - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1
+- 1115 14th Ave SE - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- The Telemark Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Hennepin Apartments - 6 rows via text_plan_list - page_shows_33_distinct_prices_vs_6_rows; plan_images_missing:4/6; plan_images_check_by_eye:2 - tried: text_plan_list=6
+- 401 8th St SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 9th Street Flats - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- 319 8th St SE - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Brick and Beam Flats - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; page_shows_5_distinct_prices_vs_0_rows; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, appfolio_smart=0, no_public_pricing_check=0
+- 237 Cecil St SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Milton Square - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: webflow_cms_floorplans=0, text_plan_list=0, no_public_pricing_check=0
+- Alden Park Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Brewster Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Green Corner Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 719 7th St SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- Santiago Apartments - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- Ashmore Apartments - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- The Elmroe Apartments - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 409 University Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- The M on Hennepin - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Cole Townhomes Co-op - 1 rows via range_fallback - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, range_fallback=1
+- 301 University Ave SE - 1 rows via range_fallback - page_shows_9_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Park24 Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_15_plan_images_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Priscilla Standish Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 514 5th St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 606 7th St SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 9th Street Lofts - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 415 4th St SE - 2 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 515 5th Ave SE - 2 rows via appfolio_smart - page_shows_126_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: text_plan_list=0, appfolio_smart=2
+- 401 4th St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 327 University Ave SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 4th on Campus - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 621 5th Ave SE - 5 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 3111 4th St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 4th Street - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- 414 7th St SE - 6 rows via appfolio_smart - plan_images_missing:6/6 - tried: appfolio_smart=6
+- 624 4th Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- Park Meadows - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- Maple Oak Apartments - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 330 8th St SE - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- 401 9th St SE - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 310 Lofts - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 115 Bedford St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 319 Saint Anthony Ave - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- River Terrace Apartments - 8 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- Elmwood Apartments - 837 15th Ave - 1 rows via range_fallback - plan_images_check_by_eye:1 - tried: text_plan_list=0, range_fallback=1
+- 1108 4th St SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 1115 4th St SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 315 11th Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 1327 7th St SE - 3 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 616 12th Ave SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 1209 7th St SE - 12 rows via text_plan_list - plan_images_check_by_eye:12 - tried: text_plan_list=12, no_public_pricing_check=0
+- 825 15th Ave SE - 3 rows via appfolio_smart - page_shows_88_distinct_prices_vs_3_rows; plan_images_missing:3/3 - tried: text_plan_list=0, appfolio_smart=3
+- 612 10th Ave SE - 13 rows via range_fallback - page_shows_41_distinct_prices_vs_13_rows; plan_images_missing:5/13; plan_images_check_by_eye:8 - tried: text_plan_list=12, range_fallback=1
+- 18 Arthur Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 1319 Franklin Ave SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 1016 15th Ave SE - 1 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 521 4th St SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- Priscilla Street Apartments - 3 rows via range_fallback - page_shows_11_distinct_prices_vs_3_rows; plan_images_missing:2/3 - tried: jsonld_offers=0, text_plan_list=0, buildium_search=0, range_fallback=3
+- Como Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 330 5th Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 505 University Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 511 University Ave SE - 0 rows via None - rewritten_from_units_2026-12-16 - tried: nothing
+- 3109 4th St SE - 2 rows via appfolio_units - rewritten_from_units_2026-12-16 - tried: nothing
+- 2606 Hennepin Ave E - 1 rows via appfolio_smart - page_shows_81_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, appfolio_smart=1
+- Minnesota Students' Cooperative - 12 rows via text_rows - rewritten_from_units_2026-12-16 - tried: nothing
+
+## No amenity data (site missing / blocked / condo without a page)
+
+- 924 17th Ave SE - no_website - https://happyrentalsmn.com/
+- Campus Apartments - ok - https://www.selainvestments.com/properties/south-east-minneapolis/
+- Thomas Place - ok - https://dmcompanies.appfolio.com/listings/detail/49116df6-c9a2-4eca-82ab-23425a77ccba
+- Varsity Apartments - ok - https://legionprops.appfolio.com/listings/detail/6a186307-0431-48dd-b1e4-f644810bad10
+- College Park Apartments - ok - https://dmcompanies.appfolio.com/listings/detail/2dc745fa-9313-4cca-87b3-66953ae019f2
+- Golden Lodge - ok - https://dinkytownrentals.com/properties/golden-lodge/
+- Eagle Crossing - ok - https://millenniummn.appfolio.com/listings/detail/2dbc2786-5ee6-457b-af42-106cae3c70cf
+- Studios at 7 Corners - ok - https://hartleyproperties.appfolio.com/listings/detail/29d3813f-fe66-441c-8553-fd86b457bec3
+- 813 University Ave SE - ok - https://millenniummn.appfolio.com/listings/detail/db34956e-d014-4d70-ac36-2351cdad20e0
+- Van Cleve Townhomes - no_website - https://happyrentalsmn.com/
+- The Hideaway Apartments - ok - https://millenniummn.appfolio.com/listings/detail/5eeeb453-29da-4b78-b3a8-7cb629b816b5
+- Studio 622 4th St SE - no_website - N/A
+- 800 4th St SE - ok - https://millenniummn.appfolio.com/listings/detail/f0eedb05-dcb6-41bb-a56d-86775ac3428c
+- The Villa Apartments - ok - https://hartleyproperties.appfolio.com/listings/detail/abe484ac-e30e-422a-86a3-bd9f2898411e
+- 1415 5th St SE - ok - https://livecloseminneapolis.com/property-details/?pid=8
+- The Cluster Dinkytown - ok - https://gogopher.appfolio.com/listings/detail/c2d7c3fa-c78f-4bd4-b657-686ad64b44e9
+- 525 Tenth Apartments - ok - http://gophertownrentals.com/
+- Nordic Court - ok - https://mgmmgmt.net/
+- Lauderdale Hollows Apartments - ok - https://mgmmgmt.net/
+- 1409 5th St SE - ok - https://gogopherdinkytown.com/listings/1409-5th-st-se/
+- 1503 8th St SE - ok - https://livecloseminneapolis.com/property-details/?pid=9
+- 925 4th St SE - ok - https://www.propertyss.com/
+- Gopher Commons - ok - https://grandrea.com/
+- 519 10th Ave SE - ok - https://gogopherdinkytown.com/listings/519-10th-ave-se-apartment-2/
+- 1122 Como Ave SE - ok - https://rentpergola.com/properties.aspx?propID=15&rmwebsvc_id=15&rmwebsvc_command=PropertyDetail.aspx&rmwebsvc_corpid=pergola&rmwebsvc_location=2&rmwebsvc_mode=javaScript&rmwebsvc_AvailabilityDate=12/15/2026&rmwebsvc_template=property
+- Bina Apartments - no_website - None
+- 318 8th Ave SE - no_website - None
+- 718 4th St SE - no_website - None
+- 401 8th Ave SE - no_website - https://millenniummn.com/
+- 700 4th St SE - no_website - None
+- 400 6th Ave SE - ok - https://livecloseminneapolis.com/property-details/?pid=30
+- East River Plaza Apartments - ok - http://jrapts.com/
+- 400 14th Ave SE - no_website - None
+- 1215 4th St SE - no_website - https://matcominc.com/available-properties/
+- 615 Ontario St SE - no_website - https://matcominc.com/available-properties/
+- Campus East Apartments - no_website - None
+- 1127 4th St SE - ok - https://gogopherdinkytown.com/listings/1127-4th-st-se/
+- 417 11th Ave SE - ok - https://millenniummn.appfolio.com/listings/detail/65afa7c0-504b-4755-af07-3fe160af6c33
+- 11th on Campus - no_website - None
+- 1202 7th St SE - no_website - https://gogopherdinkytown.com/properties/
+- 812 4th St SE - ok - https://millenniummn.appfolio.com/listings/detail/136c6d64-b5b0-4925-a071-65f9285c6ecc
+- 1112 8th St SE - no_website - None
+- 616 10th Ave SE - ok - https://millenniummn.appfolio.com/listings/detail/d50ef977-3f7d-44e2-9a7c-286873ce243c
+- 806 4th St SE - ok - https://millenniummn.appfolio.com/listings/detail/43540130-584b-49e2-b6d1-624f9a80426e
+- 1108 8th St SE - no_website - https://matcominc.com/available-properties/
+- 1004 7th St SE - ok - https://millenniummn.appfolio.com/listings/detail/87e1df40-e6f6-4635-8b4f-5cbfd58bda5d
+- Bookend on Campus - ok - https://dmcompanies.appfolio.com/listings/detail/96806617-9540-48a4-bc6e-f618c5475376
+- 8th on Campus - no_website - None
+- 814 11th Ave SE - no_website - None
+- 947 17th Ave SE - ok - https://minnesotaapts.appfolio.com/listings/detail/59e4a75f-8db7-4860-ad27-10754a2425ce
+- 707 University Ave SE - no_website - None
+- 326 6th Ave Apartments - no_website - None
+- University Court LLC - no_website - None
+- Bridgewater Crossing Apartments - ok - https://www.qt-propertymanagement.com/
+- Five Twenty Apartments - ok - https://www.dennisinv.com/residential-properties
+- 427 4th St SE - ok - https://livecloseminneapolis.com/property-details/?pid=32
+- Archer Apartments - ok - https://archermpls.com/
+- UofM Flats - ok - https://mosaicpartllc.com/
+- 401 8th St SE - ok - https://livecloseminneapolis.com/property-details/?pid=12
+- 9th Street Flats - ok - https://luminamgt.com/
+- Brick and Beam Flats - ok - https://www.kostmgmt.com/
+- 719 7th St SE - no_website - None
+- Santiago Apartments - no_website - None
+- Ashmore Apartments - no_website - None
+- The Elmroe Apartments - no_website - None
+- 409 University Ave SE - no_website - None
+- 301 University Ave SE - ok - https://livecloseminneapolis.com/property-details/?pid=3
+- 514 5th St SE - no_website - https://millenniummn.com/
+- 606 7th St SE - no_website - None
+- 9th Street Lofts - no_website - None
+- 415 4th St SE - ok - https://millenniummn.appfolio.com/listings/detail/ec23767a-f837-427e-87a5-8b69090c37bd
+- 401 4th St SE - no_website - https://millenniummn.com/
+- 327 University Ave SE - no_website - https://millenniummn.com/
+- 4th on Campus - no_website - None
+- 621 5th Ave SE - ok - https://millenniummn.appfolio.com/listings/detail/31a16147-e515-4c2b-9c96-eb4be2948319
+- 3111 4th St SE - no_website - None
+- 624 4th Ave SE - no_website - None
+- Maple Oak Apartments - no_website - None
+- 401 9th St SE - ok - https://livecloseminneapolis.com/property-details/?pid=4
+- 310 Lofts - no_website - None
+- 115 Bedford St SE - ok - https://matcominc.appfolio.com/listings/detail/f38b7c84-603b-46a5-88b8-aff72d44a7c5
+- 319 Saint Anthony Ave - no_website - https://matcominc.com/available-properties/
+- River Terrace Apartments - ok - https://hornigcompanies.appfolio.com/listings/detail/27ca433f-542b-4c62-8a1c-e80cfff641ad
+- 1108 4th St SE - no_website - None
+- 1115 4th St SE - no_website - https://millenniummn.com/
+- 315 11th Ave SE - no_website - None
+- 1327 7th St SE - no_website - None
+- 616 12th Ave SE - no_website - https://gogopherdinkytown.com/properties/
+- 1209 7th St SE - ok - https://dinkytownrentals.com/rentals/page/4/
+- 18 Arthur Ave SE - no_website - None
+- 1319 Franklin Ave SE - ok - https://gogopher.appfolio.com/listings/detail/8aa7a10f-4b4e-465c-bc14-339afe2d8474
+- 1016 15th Ave SE - no_website - https://millenniummn.com/
+- 521 4th St SE - no_website - None
+- Como Apartments - ok - https://krcapartments.com/property-detail/?propID=543
+- 330 5th Ave SE - no_website - None
+- 505 University Ave SE - no_website - None
+- 511 University Ave SE - no_website - None
+- 3109 4th St SE - ok - https://millenniummn.appfolio.com/listings/detail/150a1c69-10e5-4b70-b291-fc1a34c5b182

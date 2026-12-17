@@ -1,0 +1,15 @@
+corners:
+  South Wright Street x East University Avenue: [40.116375, -88.228968]  (shared node)
+  East University Avenue x North Lincoln Avenue: [40.116428, -88.219387]  (shared node)
+  North Lincoln Avenue x West Pennsylvania Avenue: [40.100626, -88.219132]  (shared node)
+  West Pennsylvania Avenue x South Fourth Street: [40.10053, -88.233365]  (shared node)
+  South Fourth Street x East Armory Avenue: [40.105413, -88.233452]  (shared node)
+  East Armory Avenue x South Wright Street: [40.105502, -88.228828]  (shared node)
+  edge along East University Avenue: 816 m, road within 12 m of the straight edge
+  edge along North Lincoln Avenue: 1747 m, road within 6 m of the straight edge
+  edge along West Pennsylvania Avenue: 1212 m, road within 1 m of the straight edge
+  edge along South Fourth Street: 540 m, road within 1 m of the straight edge
+  edge along East Armory Avenue: 394 m, road within 6 m of the straight edge
+  edge along South Wright Street: 1202 m, road within 4 m of the straight edge
+campuses/<slug>.json center inside: True (the center is only the discovery anchor)
+-> walk_target written to campuses/uiuc.json

@@ -1,0 +1,845 @@
+[
+ {
+  "objectID": "chelsea-lane-apartments",
+  "name": "Chelsea Lane Apartments",
+  "verdict": "identity_question",
+  "url": "https://www.rentnorthfl.com/listings/detail/ee60b2a5-0f5e-4068-82de-4521a9eaeee0",
+  "source_type": "manager",
+  "platform": "AppFolio (rentnorthfl.com / rentgainesville.com)",
+  "address_on_source": "3555 SW 20th Avenue, Gainesville, FL 32607",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Union Properties of Gainesville, Inc.",
+  "new_name": null,
+  "how_to_read": "Listing is JS-rendered; page shows no rent when fetched today (1 bd).",
+  "searched": [
+   "Chelsea Lane search (WebSearch)"
+  ],
+  "notes": "Name Chelsea Lane matches, address 3555 vs our 2675-2979 SW 20th Ave. Directories say 28 one-bedroom units built 1973. Earlier pass saw $1,100; I could not see a rent."
+ },
+ {
+  "objectID": "fairview-apartments",
+  "name": "Fairview Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Saul Silber Properties (DBPR license DBA Fairview Apts; phone 352-240-9001)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Fairview search (WebSearch)"
+  ],
+  "notes": "No Saul Silber page for it; only ILS."
+ },
+ {
+  "objectID": "harbor-cove",
+  "name": "Harbor Cove",
+  "verdict": "priced_source",
+  "url": "https://www.harborcoveapts.com/floor-plans",
+  "source_type": "own_site",
+  "platform": "RealPage (OLL 8830148.onlineleasing.realpage.com), Chrome-rendered widget #floor-plan-widget",
+  "address_on_source": "6815 West University Avenue, Gainesville, FL 32607",
+  "price_samples": [
+   "1 Bdrm 50%: 1 Bed 1 Bath 718 Sqft $975",
+   "1 Bdm 60%: $1,170 (Available Units 3)",
+   "2 Bdrm 50% 990 Sqft $1,170",
+   "2 Bdrm 60% $1,404",
+   "3 Bdrm 50% 1,167 Sqft $1,352",
+   "3 Bdrm 60% $1,623",
+   "4 Bdrm 50% 1,438 Sqft $1,508",
+   "4 Bdrm 60% $1,810"
+  ],
+  "per": "unit",
+  "unit_count": 208,
+  "manager": "The Orbach Group LLC (per directory, unverified)",
+  "new_name": null,
+  "how_to_read": "Render https://www.harborcoveapts.com/floor-plans in a browser; read #floor-plan-widget innerText (plan name, bed/bath, sqft, price, 'Available Units n').",
+  "searched": [
+   "Harbor Cove search (WebSearch)",
+   "opened floor-plans page in Chrome"
+  ],
+  "notes": "INCOME-RESTRICTED: plan names carry 50% and 60% AMI tiers (LIHTC/SAIL; a Florida Housing flyer says family households, no students). Elijah decides whether to display; verdict is priced only."
+ },
+ {
+  "objectID": "linton-oaks",
+  "name": "Linton Oaks",
+  "verdict": "priced_source",
+  "url": "https://www.hollyheightsapartments.com/",
+  "source_type": "own_site",
+  "platform": "AppFolio-powered site (no units listed today)",
+  "address_on_source": "1005 SW 60 Terrace Unit A, Gainesville, Fl 32607 (footer)",
+  "price_samples": [
+   "1-3 beds, 1-2 BATHS, $950-$1500 RENT/MONTH (home page)"
+  ],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": "Holly Heights Apartments",
+  "how_to_read": "curl https://www.hollyheightsapartments.com/ and regex the '$950-$1500 RENT/MONTH' property-details block; /availability shows 0 results today (AppFolio widget).",
+  "searched": [
+   "Linton Oaks search (WebSearch)",
+   "opened Holly Heights availability page"
+  ],
+  "notes": "Settled: hollyheightsapartments.com footer reads '1005 SW 60 Terrace Unit A, Gainesville, Fl 32607' (phones 352-554-4542/4537) and its AppFolio widget uses address 1005 SW 60th Ter, so this is our address under the new name Holly Heights. The 500 SW 69th St / 604-631 SW 70th Terrace addresses came only from directories, not from the site. Directories also call the address 'Tower Oaks and Linton Oaks' (82 units); parcel shows 4 units at 1005 only. AppFolio widget shows 0 units today; the price is the site's '$950-$1500 RENT/MONTH' (1-3 bd, 1-2 ba)."
+ },
+ {
+  "objectID": "oak-glade-apartments",
+  "name": "Oak Glade Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Saul Silber Properties (352-338-1000 / 372-6422)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Oak Glade search (WebSearch)"
+  ],
+  "notes": "Prices exist only on collegerentals (ILS, $499-$649). saulsilber.com has no community page."
+ },
+ {
+  "objectID": "skyglass-apartments",
+  "name": "Skyglass Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": "Lakeshore Towers Apartments",
+  "how_to_read": null,
+  "searched": [
+   "Skyglass / Lakeshore Towers search (WebSearch)"
+  ],
+  "notes": "Name used by every source at 2306 SW 13th St is Lakeshore Towers (116 units, 12 stories, 1962, 352-376-4456); one directory lists independent senior living. No first-party source. (Name and address searched with WebSearch before it ran out; no Bing re-search done.)"
+ },
+ {
+  "objectID": "the-oasis-apartments",
+  "name": "The Oasis Apartments",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Bing in Chrome: \"The Oasis Apartments\" \"3436 SW 42nd Ave\" Gainesville (leads only: ILS + Facebook)"
+  ],
+  "notes": "28 units, 1972 per directories."
+ },
+ {
+  "objectID": "towne-parc-apartments",
+  "name": "Towne Parc Apartments",
+  "verdict": "priced_source",
+  "url": "https://www.towneparc.com/flexfloorplan/3749/7524/S",
+  "source_type": "own_site",
+  "platform": "RentCafe/Yardi student site (Gator Development Corp.)",
+  "address_on_source": "2930 SW 23RD TERRACE, GAINESVILLE, FL 32608",
+  "price_samples": [
+   "1BED 1BATH 600 Sq. Ft. Starting at $1,150 /mo",
+   "1 BED 1 BATH W/D Starting at $1,200 /mo",
+   "2BED 2 BATH 1,160 Sq. Ft. Starting at $1,400 /mo",
+   "2 BED 2 BATH W/D Starting at $1,450 /mo",
+   "3BED 2 BATH 1,160 Sq. Ft. Starting at $1,500 /mo"
+  ],
+  "per": "not stated",
+  "unit_count": 280,
+  "manager": "Gator Development Corp.",
+  "new_name": null,
+  "how_to_read": "Plain curl gets 403 (Cloudflare). In a browser: open /floorplans, select radio input[value=7524] (Move in 2026-2027) and press Confirm, which lands on /flexfloorplan/3749/7524/S; read innerText. Term 7526 = Aug-Dec 2026.",
+  "searched": [
+   "opened own site in Chrome (no WebSearch: budget out)"
+  ],
+  "notes": "Page has a 'Number of leasee' selector 1-8, so the 'Starting at' prices may depend on roommate count; per-person vs per-unit not verified. Earlier locator numbers were per person; these look per unit but are not labelled."
+ },
+ {
+  "objectID": "woodland-villas",
+  "name": "Woodland Villas",
+  "verdict": "identity_question",
+  "url": "https://www.woodlandvillas.com/gainesville/woodland-villas/conventional/",
+  "source_type": "own_site",
+  "platform": "Entrata prospect portal (Chrome-rendered)",
+  "address_on_source": "700 SW 62ND BLVD, Gainesville, FL 32607",
+  "price_samples": [
+   "2a 2 Bed / 2 Bath, 987 sq. ft, From $1,330 /month (15mo lease), 1 unit available",
+   "2a Luxe 2 Bed / 2 Bath, 987 sq. ft, From $1,308 /month, 3 units available",
+   "2b 2 Bed / 2 Bath, 1,070 sq. ft, From $1,234 /month, 1 unit available",
+   "Rent at Woodland Villas ranges from $1,234.00 to $1,585.00 /month"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "not named on page",
+  "new_name": null,
+  "how_to_read": "Plain curl is 403; render in Chrome and read innerText of the Layouts page (plan, sqft, \"From $x /month\", units available).",
+  "searched": [
+   "Bing in Chrome: \"Woodland Villas\" Gainesville FL \"5950 SW 20th\" (leads only; ILS results plus own site)",
+   "opened own site Layouts page in Chrome"
+  ],
+  "notes": "Name matches; site address 700 SW 62nd Blvd vs our 5950 SW 20th Ave. ILS and directories give 5950 SW 20th Ave for Woodland Villas with units 987-1,070 sqft, the same plans, so likely the same community with a second frontage; Elijah decides."
+ },
+ {
+  "objectID": "bellamay-grand-apartments",
+  "name": "Bellamay Grand Apartments",
+  "verdict": "layouts_only",
+  "url": "https://bellamaygrand.com/floorplans.html",
+  "source_type": "own_site",
+  "platform": "static site",
+  "address_on_source": "2625 SW 75th St (earlier pass: phone 352-331-2966)",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Bing in Chrome: \"Bellamay Grand\" Gainesville \"2625 SW 75th\" rent (leads only)",
+   "opened floorplans.html in Chrome (curl returns a 4.5 KB shell)"
+  ],
+  "notes": "4 layouts only (1 bd/1 ba, 1 bd + den/1 ba, 2/2, 3/2); no rent on floorplans page. Earlier pass: leasing-information page says call for pricing, banner 1 Month Free Rent on Select Apartments."
+ },
+ {
+  "objectID": "bivens-lake-estates-north-condominiums",
+  "name": "Bivens Lake Estates North Condominiums",
+  "verdict": "identity_question",
+  "url": "https://knrpropertymanagement.appfolio.com/listings/detail/7c20ba7a-b86c-48d8-bfd3-84488187f6c4",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "2490 SW 14th Drive Unit 32, Gainesville, FL 32608",
+  "price_samples": [
+   "Monthly Rent: $1,300, 1 bd / 1 ba, 548 sqft, Available NOW"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "KNR Property Management",
+  "new_name": null,
+  "how_to_read": "curl https://knrpropertymanagement.appfolio.com/listings, filter '\\d{4} SW 14th Dr' and '25th Pl'.",
+  "searched": [
+   "Bing in Chrome: \"Bivens Lake Estates\" 2554 SW 14th Dr (leads only)",
+   "KNR feed scan"
+  ],
+  "notes": "Our address 2554 SW 14th Dr. Parcel 07332 (252 units) is shared by the names Bivens Lake Estates North / Bivens Forest / Prairiewood and includes 2490 SW 14TH DR (82 units) and 2554 SW 14TH DR, so the unit is probably in the same condo, but the source address differs. Elijah decides. All three AppFolio feeds (URM, Exit, ARS) matched against every parcel address of all 41 buildings: no other hits."
+ },
+ {
+  "objectID": "brandywine-condominiums",
+  "name": "Brandywine Condominiums",
+  "verdict": "priced_source",
+  "url": "https://ars.appfolio.com/listings/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "2811 SW Archer Rd Unit Y226, Gainesville, FL 32608",
+  "price_samples": [
+   "RENT $895, 2 bd / 1 ba, 876 sqft, Available NOW (Holiday special 2 weeks free for December 15 move-in)"
+  ],
+  "per": "unit",
+  "unit_count": 293,
+  "manager": "Associates Realty Services probable (contact emails at associatesrealty.com on sibling listings; not stated on this listing)",
+  "new_name": null,
+  "how_to_read": "GET https://ars.appfolio.com/listings/listings (AppFolio), filter address contains '2811 SW Archer'. Feed has 22 units, 1 here.",
+  "searched": [
+   "Brandywine search (WebSearch)",
+   "ars.appfolio scan"
+  ],
+  "notes": "Exact address. Other leads: University Management Services LLC (universitymgmt.com, 2811 SW Archer Rd office, /rental-search nothing today), TurboTenant listing $1,350 2/2 (platform, unverified), savvygainesville.com (realtor IDX)."
+ },
+ {
+  "objectID": "brighton-park-condominiums",
+  "name": "Brighton Park Condominiums",
+  "verdict": "priced_source",
+  "url": "https://universityrealtyfl.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "4415 SW 34TH ST, Unit 508, Gainesville, FL 32608",
+  "price_samples": [
+   "RENT $1,300, 2 bd / 2.5 ba, 1,172 sqft, Available NOW"
+  ],
+  "per": "unit",
+  "unit_count": 138,
+  "manager": "University Rentals & Management LLC (ufrentals.com, 352-327-9500)",
+  "new_name": null,
+  "how_to_read": "GET https://universityrealtyfl.appfolio.com/listings (AppFolio, server-rendered, no JS); parse .listing-item: .js-listing-address, RENT, bd/ba, sqft, Available; filter by street address; detail page /listings/detail/<uuid>. Feed holds 53 units across ~40 buildings, not yet in listing_config.json. Filter '4415 SW 34'.",
+  "searched": [
+   "Brighton Park search (WebSearch)",
+   "URM AppFolio scan"
+  ],
+  "notes": "Exact address. Local ILS sites show 1,350-1,480 on other units, not used."
+ },
+ {
+  "objectID": "campus-view-north-condominiums",
+  "name": "Campus View North Condominiums",
+  "verdict": "priced_source",
+  "url": "https://universityrealtyfl.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "1142 SW 9th Rd #403, Gainesville, FL 32601",
+  "price_samples": [
+   "RENT $2,850, 3 bd / 3 ba, 1,296 sqft, Available 8/10/27, furnished"
+  ],
+  "per": "unit",
+  "unit_count": 32,
+  "manager": "University Rentals & Management LLC (ufrentals.com, 352-327-9500)",
+  "new_name": null,
+  "how_to_read": "GET https://universityrealtyfl.appfolio.com/listings (AppFolio, server-rendered, no JS); parse .listing-item: .js-listing-address, RENT, bd/ba, sqft, Available; filter by street address; detail page /listings/detail/<uuid>. Feed holds 53 units across ~40 buildings, not yet in listing_config.json. Filter '1142 SW 9th Rd'.",
+  "searched": [
+   "URM AppFolio scan"
+  ],
+  "notes": "Exact address; parcel 15511 = 32 units. Also an 'Campus View 1257/1245/South' set in the same feed belongs to other buildings."
+ },
+ {
+  "objectID": "capstone-quarters-condominiums",
+  "name": "Capstone Quarters Condominiums",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "KNR Property Management; Pepine Property Management",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Capstone Quarters search (WebSearch)",
+   "KNR/Pepine feed scan"
+  ],
+  "notes": "Snippets: Pepine listing 2/2 $1,350 (March 2026, not opened) and KNR unit 4019 (whitneyperkinsteam.com copy shows $1,275, undated). Neither feed lists a Capstone unit today. Recheck knrpropertymanagement.appfolio.com and pepinerealty.appfolio.com."
+ },
+ {
+  "objectID": "charleston-place-condominiums",
+  "name": "Charleston Place Condominiums",
+  "verdict": "priced_source",
+  "url": "https://universityrealtyfl.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "2245 NW 16th Terr, Gainesville, FL 32605 (Charleston Place #2245)",
+  "price_samples": [
+   "RENT $1,545, 3 bd / 3 ba, 1,462 sqft, Available NOW (fully furnished) - URM",
+   "RENT $1,600, 2 bd / 2 ba, 1,100 sqft, Available 2/5/27, 2237 NW 16th Terr - exitrealty.appfolio.com/listings"
+  ],
+  "per": "unit",
+  "unit_count": 72,
+  "manager": "University Rentals & Management LLC (ufrentals.com, 352-327-9500); Exit Realty (exitrealty.appfolio.com)",
+  "new_name": null,
+  "how_to_read": "GET https://universityrealtyfl.appfolio.com/listings (AppFolio, server-rendered, no JS); parse .listing-item: .js-listing-address, RENT, bd/ba, sqft, Available; filter by street address; detail page /listings/detail/<uuid>. Feed holds 53 units across ~40 buildings, not yet in listing_config.json. Also https://exitrealty.appfolio.com/listings, filter address contains 'NW 16th Terr'.",
+  "searched": [
+   "showmetherent company page",
+   "universityrealtyfl.appfolio.com/listings scan",
+   "exitrealty.appfolio.com scan"
+  ],
+  "notes": "Our address 2225 NW 16TH TER; parcel 09009 (72 condo units) lists 2245 and 2237 NW 16TH TER as its own addresses (condo_ranges.json), so identity holds. Filter feeds on '\\d{4} NW 16th Terr' 2211-2295."
+ },
+ {
+  "objectID": "concordia-condominiums",
+  "name": "Concordia Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Concordia search (WebSearch)"
+  ],
+  "notes": "Only ILS/locator rows (rentals.com $1,750 unit B, undated). (Name and address searched with WebSearch before it ran out; no Bing re-search done.)"
+ },
+ {
+  "objectID": "destiny-at-uf-condominiums",
+  "name": "Destiny at UF Condominiums",
+  "verdict": "priced_source",
+  "url": "https://universityrealtyfl.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "1220 SW 1st Ave #101, Gainesville, FL 32603",
+  "price_samples": [
+   "RENT $1,350, 1 bd / 1 ba, 430 sqft, Available 8/10/27, water included",
+   "$1,300/month, #211, 1 bd/1 ba 430 sqft, MLS GC537308, closed 03/11/2026 (Carl Turlington Real Estate via realestategroupcentralflorida.com)"
+  ],
+  "per": "unit",
+  "unit_count": 47,
+  "manager": "University Rentals & Management LLC (ufrentals.com, 352-327-9500)",
+  "new_name": null,
+  "how_to_read": "GET https://universityrealtyfl.appfolio.com/listings (AppFolio, server-rendered, no JS); parse .listing-item: .js-listing-address, RENT, bd/ba, sqft, Available; filter by street address; detail page /listings/detail/<uuid>. Feed holds 53 units across ~40 buildings, not yet in listing_config.json. Filter '1220 SW 1st Ave'.",
+  "searched": [
+   "Destiny at UF search",
+   "URM AppFolio scan"
+  ],
+  "notes": "Exact address; parcel 13235 = 47 units. Realtor closed row is a second dated source."
+ },
+ {
+  "objectID": "gator-park",
+  "name": "Gator Park",
+  "verdict": "manager_known_no_rent",
+  "url": "https://circaproperties.com/gator-park-apartments/",
+  "source_type": "own_site",
+  "platform": "WordPress (Livewire)",
+  "address_on_source": "1600 NW 4th Ave, Gainesville, FL 32603",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 46,
+  "manager": "Circa Properties (111 NW 16th St #A1, 352-376-1111)",
+  "new_name": null,
+  "how_to_read": "Floor plan pages print layouts only (1BR/1BA 400 sqft etc.) and 'Sold Out for Fall 2027'; no rent in HTML or rendered text.",
+  "searched": [
+   "Gator Park search (WebSearch)",
+   "opened floorplan page in Chrome"
+  ],
+  "notes": "Locator prices (1BR $1,025-$1,139) exist but the building has its own site, so a locator is not allowed."
+ },
+ {
+  "objectID": "grantwood-condominiums",
+  "name": "Grantwood Condominiums",
+  "verdict": "priced_source",
+  "url": "https://www.bexrealty.com/FL/Gainesville/2508-35th-place/rental/MFRL4960200",
+  "source_type": "realtor",
+  "platform": "IDX/MLS",
+  "address_on_source": "2508 SW 35th Place S111, Gainesville, FL 32608",
+  "price_samples": [
+   "$1,900/month, listed 03/11/2026, updated 2026-06-29 (listing courtesy Keller Williams Realty Smart 1; BEX Realty page)",
+   "cmprealestate.com/status/for-rent: 2508 SW 35th Place, Unit M75, Leased, $1,600 (date not read)"
+  ],
+  "per": "unit",
+  "unit_count": 275,
+  "manager": "Keller Williams Realty Smart 1 (listing); Chris Martin Properties",
+  "new_name": null,
+  "how_to_read": "curl https://cmprealestate.com/status/for-rent/ (and /page/N/), filter card text '2508 SW 35th'; BEX page per MLS id.",
+  "searched": [
+   "Grantwood search (WebSearch)"
+  ],
+  "notes": "Exact address. BEX/KW is a Florida-wide brokerage, kept as realtor; unit rent asking, status not shown as leased."
+ },
+ {
+  "objectID": "hawthorne-reserve-condominiums",
+  "name": "Hawthorne Reserve Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Hawthorne Reserve search (WebSearch)"
+  ],
+  "notes": "Only #315 at $1,800 on MLS-syndicated pages (about 240 days old) and a 1-bd $1,100 on an ILS; no first-party page. 242 units; savvygainesville.com complex page is the roster website. (Name and address searched with WebSearch before it ran out; no Bing re-search done.)"
+ },
+ {
+  "objectID": "jackson-square-condominiums",
+  "name": "Jackson Square Condominiums",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Jackson Square search (WebSearch)"
+  ],
+  "notes": "Listings under the 'Jackson Square' name with phone (352) 337-9255 appear on ILS only; no first-party page opened. EV Real Estate (evrealestate.com) pages for #206/#306 exist but returned 410 or not opened. Parcel 14838 splits 325 NW 14TH ST (40) from 1320 NW 3RD AVE (102)."
+ },
+ {
+  "objectID": "kensington-south-condominiums",
+  "name": "Kensington South Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Exit Realty (exitrealty.appfolio.com) seen in a snippet",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Kensington South search (WebSearch)"
+  ],
+  "notes": "Source page opened: exitrealty.appfolio.com listing detail for the Kensington South 2/2.5 (found as a Bing lead) now redirects to the feed index, so no rent or date is visible. Not used. All three AppFolio feeds matched against the parcel range 3860-3970 SW 20th Ave: no unit today."
+ },
+ {
+  "objectID": "lionsgate-condominiums",
+  "name": "Lionsgate Condominiums",
+  "verdict": "manager_known_no_rent",
+  "url": null,
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "University Rentals and Management LLC; Bosshardt Property Management; Associates Realty Services (past listings); association Cornerstone Management Services",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Lionsgate search x2 (WebSearch)",
+   "URM/Bosshardt feed scan"
+  ],
+  "notes": "1500 NW 4th Ave: 96 condo units. No unit in URM, Bosshardt or ARS feeds today; ILS snippets showed $1,300-$2,000, not used."
+ },
+ {
+  "objectID": "lofts-at-west-university-condominiums",
+  "name": "Lofts at West University Condominiums",
+  "verdict": "priced_source",
+  "url": "https://universityrealtyfl.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "20 SW 6th St #201, Gainesville, FL 32601",
+  "price_samples": [
+   "RENT $1,300, 1 bd / 1 ba, 673 sqft, Available 1/8/27"
+  ],
+  "per": "unit",
+  "unit_count": 54,
+  "manager": "University Rentals & Management LLC (ufrentals.com, 352-327-9500)",
+  "new_name": null,
+  "how_to_read": "GET https://universityrealtyfl.appfolio.com/listings (AppFolio, server-rendered, no JS); parse .listing-item: .js-listing-address, RENT, bd/ba, sqft, Available; filter by street address; detail page /listings/detail/<uuid>. Feed holds 53 units across ~40 buildings, not yet in listing_config.json. Filter '20 SW 6th St'.",
+  "searched": [
+   "URM AppFolio scan"
+  ],
+  "notes": "Exact address; parcel 12936 = 54 units at 20 SW 6TH ST."
+ },
+ {
+  "objectID": "mallorca-square-condominiums",
+  "name": "Mallorca Square Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "Associates Realty Services (probable)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Mallorca Square search (WebSearch)",
+   "ars.appfolio.com scan"
+  ],
+  "notes": "Source page opened: ars.appfolio.com listing detail for 538 NW 39th Rd Unit 303 (found as a Bing lead) now redirects to the feed index, so no rent or date is visible. Not used. Parcel 06503 = 72 units; ARS/URM/Exit feeds have no 532-542 NW 39th Rd unit today."
+ },
+ {
+  "objectID": "nantucket-walk-condominiums",
+  "name": "Nantucket Walk Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "University Rentals and Management (past #304, listing on showmetherent, undated, about $2,000); CMC Apartments named on RentCafe",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Nantucket Walk search x2 (WebSearch)",
+   "URM feed scan"
+  ],
+  "notes": "No unit in the URM feed today. Parcel 14848 = 80 units at 1440 and 1460 NW 3rd Pl. Dawn Realty (dawnrealtygainesville.com/condos) is on the roster as manager_url; /rental page has no hit for these addresses. (Name and address searched with WebSearch before it ran out; no Bing re-search done.)"
+ },
+ {
+  "objectID": "oakbrook-condominiums",
+  "name": "Oakbrook Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Oakbrook search (WebSearch)"
+  ],
+  "notes": "Nearby 1220 SW 16th Ave #D $1,525 (2025, Weichert, older than 12 months) not used; Oakbrook Walk is a different student complex. (Name and address searched with WebSearch before it ran out; no Bing re-search done.)"
+ },
+ {
+  "objectID": "pickwick-park-condominiums",
+  "name": "Pickwick Park Condominiums",
+  "verdict": "priced_source",
+  "url": "https://firstchoicegainesville.com/properties/4411-sw-34th-st-908-gainesville-fl-us-32608-mfrgc541567",
+  "source_type": "realtor",
+  "platform": "IDX/MLS",
+  "address_on_source": "4411 SW 34th St #908, Gainesville, FL 32608",
+  "price_samples": [
+   "Leased $1,350/month, Date Leased Aug 7 2026, 2 bd / 2.5 ba, 1,168 sqft (First Choice Realty of North Florida)",
+   "Chris Martin Properties (cmprealestate.com/status/for-rent page 2): 4411 SW 34th St, Unit 803, Leased, $1,400 (leased date not read, detail page 403)"
+  ],
+  "per": "unit",
+  "unit_count": 158,
+  "manager": "First Choice Realty of North Florida; Chris Martin Properties",
+  "new_name": null,
+  "how_to_read": "Fetch https://firstchoicegainesville.com/properties/sold (leased rows, filter '4411 SW 34th'); https://cmprealestate.com/status/for-rent/ and /page/2/ (curl ok; text card: price, Leased!/active, address).",
+  "searched": [
+   "Pickwick Park search (WebSearch)"
+  ],
+  "notes": "Exact address; parcel 07242 = 158 units. Dated within 12 months (Aug 2026). Price is closed-lease, not live."
+ },
+ {
+  "objectID": "robinsons-manor",
+  "name": "Robinsons Manor",
+  "verdict": "manager_known_no_rent",
+  "url": "https://robinsonsmanor.com/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": "2001 NW 6th Street, Gainesville",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 11,
+  "manager": "not named; phone 352-318-8050",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Robinsons Manor search (WebSearch)"
+  ],
+  "notes": "Own site: 11 one-bedroom units, no rent. Student.com says from $1,200 (ILS, not used)."
+ },
+ {
+  "objectID": "santa-fe-trace",
+  "name": "Santa Fe Trace",
+  "verdict": "priced_source",
+  "url": "https://www.santafetrace.com/",
+  "source_type": "own_site",
+  "platform": "Duda site + AppFolio (santafetrace.appfolio.com)",
+  "address_on_source": "3310 NW 91st St # 26B, Gainesville, FL 32606 (site); listing 3510 NW 91st Street Apt 165",
+  "price_samples": [
+   "Rent Range: $1000-$1400 (1-2 bd, 1-2 ba)",
+   "RENT $1,350, 2 bd / 2 ba townhouse, 950 sqft, Available NOW (santafetrace.appfolio.com/listings, 3510 NW 91st Street, Apt 165)"
+  ],
+  "per": "unit",
+  "unit_count": null,
+  "manager": "Santa Fe Trace Apartments (on-site, 352-378-1190)",
+  "new_name": null,
+  "how_to_read": "Existing config backend duda_appfolio_feed https://www.santafetrace.com/availability; direct: https://santafetrace.appfolio.com/listings .js-listing-address / RENT.",
+  "searched": [
+   "Santa Fe Trace search (WebSearch)"
+  ],
+  "notes": "Feed is currently empty in listing_config (feed_empty) but the AppFolio host has 1 unit today and the home page prints a range. Complex spans 3310/3410/3510 NW 91st St."
+ },
+ {
+  "objectID": "serenola-pines-apartments",
+  "name": "Serenola Pines Apartments",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.desimonerentals.com/properties-managed/serenola-pines-apartments",
+  "source_type": "manager",
+  "platform": "Squarespace + AppFolio (desimonerentals.appfolio.com)",
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "DeSimone Real Estate Services (office 352-335-0420)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Bing in Chrome: \"Serenola Pines\" Gainesville \"4100 SW 31st\" rent (leads only)",
+   "curl manager page and desimonerentals.appfolio.com/listings (8 units, none in Gainesville)"
+  ],
+  "notes": "Page: 1/1 and 2/1 apartments, no rent. AppFolio feed has no Gainesville unit today."
+ },
+ {
+  "objectID": "somerset-village-condominiums",
+  "name": "Somerset Village Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Somerset Village search (WebSearch)"
+  ],
+  "notes": "No current rental; only an old ILS $1,500. Parcel lists about 81 units under 1602-1686 SW 16th St, not only 1680. (Name and address searched with WebSearch before it ran out; no Bing re-search done.)"
+ },
+ {
+  "objectID": "st-charles-condominiums",
+  "name": "St. Charles Condominiums",
+  "verdict": "not_found",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "St. Charles search (WebSearch)",
+   "dawnrealtygainesville.com/rental scan"
+  ],
+  "notes": "Only ILS and stale (2025, 'leased/expired') rows. 1418 NW 3rd Ave, 30 units. (Name and address searched with WebSearch before it ran out; no Bing re-search done.)"
+ },
+ {
+  "objectID": "the-palms-condominiums",
+  "name": "The Palms Condominiums",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.gainesvillepalms.com/",
+  "source_type": "own_site",
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": "University Realty LLC (352-327-9500, same office as URM)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "The Palms search (WebSearch)",
+   "own site fetch",
+   "URM feed scan"
+  ],
+  "notes": "Own site sells units and prints no rents; URM feed has no 230 SW 2nd Ave unit today. Locators show $1,750-$2,000 (not used)."
+ },
+ {
+  "objectID": "tumblin-creek-condominiums",
+  "name": "Tumblin Creek Condominiums",
+  "verdict": "priced_source",
+  "url": "https://universityrealtyfl.appfolio.com/listings",
+  "source_type": "manager",
+  "platform": "AppFolio",
+  "address_on_source": "1015 SW 9th St, Unit C-23 and Unit C-4, Gainesville, FL 32601",
+  "price_samples": [
+   "Tumblin Creek C-23: RENT $1,250, 1 bd / 1 ba, 576 sqft, Available 8/10/27",
+   "Tumblin Creek #C-4: RENT $1,250, 1 bd / 1 ba, Available 8/10/27"
+  ],
+  "per": "unit",
+  "unit_count": 64,
+  "manager": "University Rentals & Management LLC (ufrentals.com, 352-327-9500)",
+  "new_name": null,
+  "how_to_read": "GET https://universityrealtyfl.appfolio.com/listings (AppFolio, server-rendered, no JS); parse .listing-item: .js-listing-address, RENT, bd/ba, sqft, Available; filter by street address; detail page /listings/detail/<uuid>. Feed holds 53 units across ~40 buildings, not yet in listing_config.json. Filter '1015 SW 9th St'.",
+  "searched": [
+   "URM AppFolio scan"
+  ],
+  "notes": "Our address 1015 SW 9th St; parcel 15635 holds 1015 (64 units) and 1035 SW 9th St (76 units = Campus Point, a different building: 1035 SW 9th St E-1 $1,250 in same feed). Do not mix them."
+ },
+ {
+  "objectID": "williamsburg-village-apartments",
+  "name": "Williamsburg Village Apartments",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "opened wvgainesville.com floor plans in Chrome: layouts text but no floor plans and no rent"
+  ],
+  "notes": "Not searched by name and address. Own site (Entrata, wvgainesville.com) opened in Chrome: layouts text only, no floor plans set up, no rent."
+ },
+ {
+  "objectID": "legacy-at-the-standard",
+  "name": "Legacy at The Standard",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [],
+  "notes": "Not searched (search stopped by coordinator). Earlier pass hint only: Entrata plans, rent hidden."
+ },
+ {
+  "objectID": "midtown-apartments",
+  "name": "Midtown Apartments",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [],
+  "notes": "Not searched (search stopped by coordinator). Earlier pass hint only: Entrata plans, rent hidden."
+ },
+ {
+  "objectID": "southwood",
+  "name": "Southwood",
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.bantaproperties.com/Southwood",
+  "source_type": "manager",
+  "platform": null,
+  "address_on_source": "3904 SW 26th Drive",
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": 16,
+  "manager": "Banta Properties (352-332-5070)",
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [
+   "Bing in Chrome: \"Southwood\" apartments Gainesville \"3904 SW 26th\" Banta Properties (leads only)",
+   "curl bantaproperties.com/Southwood"
+  ],
+  "notes": "Two plans (2 bd/1.5 ba flat and townhouse, 1,000 sqft). Rent literally \"Call the office for latest information\". Parcel: 16 condo units, 12 owned by NOBA LLC."
+ },
+ {
+  "objectID": "ufora-gainesville",
+  "name": "Ufora Gainesville",
+  "verdict": "not_searched",
+  "url": null,
+  "source_type": null,
+  "platform": null,
+  "address_on_source": null,
+  "price_samples": [],
+  "per": "not stated",
+  "unit_count": null,
+  "manager": null,
+  "new_name": null,
+  "how_to_read": null,
+  "searched": [],
+  "notes": "Not searched (search stopped by coordinator). Earlier pass hint only: Entrata plans, rent hidden."
+ }
+]

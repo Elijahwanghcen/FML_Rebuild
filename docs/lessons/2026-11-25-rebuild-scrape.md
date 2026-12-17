@@ -6,7 +6,7 @@ Field notes from running `FML_Data` (`402b54a` + `a953774`) and `FML_Rebuild` (`
 
 ## 1. Quick-Start Checklist for Running a Refresh on the Box
 
-1. **Read repo docs first:** `README.md`, `docs/PARITY_PHASE0.md`, `docs/SUPER_REBUILD_PLAN.md`, `docs/PLAYBOOK_1_DISCOVERY.md`, `docs/PLAYBOOK_2_ENRICHMENT.md`.
+1. **Read repo docs first:** `README.md`, `docs/PARITY_PHASE0.md`, `docs/SUPER_REBUILD_PLAN.md`, `docs/PLAYBOOK.md (Part 1)`, `docs/PLAYBOOK.md (Part 2)`.
 2. **Never run refreshes directly inside your clean reference clone if you want git untouched** (or copy/clone into a scratch working dir like `/workspace/fml-scrape/work-rebuild`), because `refresh_listings.py` writes into `data/<campus>/out/` and `legacy_emit.py` creates `csv outputs/`.
 3. **Set Playwright + non-stalling wait env vars:**
    ```bash
@@ -93,7 +93,7 @@ Field notes from running `FML_Data` (`402b54a` + `a953774`) and `FML_Rebuild` (`
 
 ### 12. Missing `rapidfuzz` on the Box
 - **Symptom:** `common.name_sim()` raises `ModuleNotFoundError: No module named 'rapidfuzz'` if invoked.
-- **Impact:** `refresh_listings.py` and `test_phase0.py` do **not** hit `name_sim()`, so refreshes run cleanly without it. Discovery/matching scripts (`PLAYBOOK_1_DISCOVERY.md`) will need `pip install rapidfuzz` in a venv if run on the box.
+- **Impact:** `refresh_listings.py` and `test_phase0.py` do **not** hit `name_sim()`, so refreshes run cleanly without it. Discovery/matching scripts (`PLAYBOOK.md (Part 1)`) will need `pip install rapidfuzz` in a venv if run on the box.
 
 ### 13. `villas_wp` Version Drift in `FML_Data` vs `FML_Rebuild`
 - **Context from morning baseline:** `FML_Data` `402b54a` had the old `villas_wp` extractor; `a953774` updated `villas_wp` to the LeaseLeads DOM parser (`data-ll-floor-plan-lease-terms`), adding 89 rows across 4 buildings (`Villas on Guadalupe`: 45, `Signature 1909`: 18, `Axis West Campus`: 15, `21 Pearl`: 15 — 93 rows total). `FML_Rebuild` `0e2981b` is synced to `a953774` via `scripts/sync_fml_extractors.py` and matched all 4 `villas_wp` buildings (`93/93` rows) exactly.
@@ -123,8 +123,8 @@ Field notes from running `FML_Data` (`402b54a` + `a953774`) and `FML_Rebuild` (`
 
 ### Completing Texas A&M (`texas_am`) or Onboarding a New Campus
 1. **Campus profile (`campuses/<campus>.json`):** Define `name`, `short`, `city`, `neighbor_cities`, `state`, `center`, `core_radius_m`, `max_radius_m`, `neighborhoods`, `subreddits`, `city_words`, `rcp_urls`, `ocp_base`, `extra_pm_sites`.
-2. **Discovery (`PLAYBOOK_1_DISCOVERY.md`):** Build `roster_final.csv` / `.json`, dedupe by `place_id` / normalized address (beware leasing-office duplicates like `Domain Northgate` / `The Ridge` / `EVER College Station` appearing twice in `texas_am/roster_final.csv`). Notice `texas_am/listing_config.json` currently covers only **113** of **173** roster rows (~59 missing).
-3. **Enrichment (`PLAYBOOK_2_ENRICHMENT.md`):**
+2. **Discovery (`PLAYBOOK.md (Part 1)`):** Build `roster_final.csv` / `.json`, dedupe by `place_id` / normalized address (beware leasing-office duplicates like `Domain Northgate` / `The Ridge` / `EVER College Station` appearing twice in `texas_am/roster_final.csv`). Notice `texas_am/listing_config.json` currently covers only **113** of **173** roster rows (~59 missing).
+3. **Enrichment (`PLAYBOOK.md (Part 2)`):**
    - Resolve first-party websites (`own_site` / `operator_page` / `official_org_page` / `portal`; never ILS/directories).
    - Detect live feed/DOM adapters (`enrich_listings.py`) so `listing_config.json` contains **zero** `text_plan_list` and **zero** `params.html_files` Mac paths.
    - Store any required `headed_rescue` JSONs as repo-relative paths (`data/<campus>/rescues/<slug>.json`), never `/Users/<user>/...`.

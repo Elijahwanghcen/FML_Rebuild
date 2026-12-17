@@ -1,0 +1,224 @@
+{
+ "name": "Purdue University",
+ "short": [
+  "Purdue"
+ ],
+ "city": "West Lafayette",
+ "state": "IN",
+ "center": [
+  40.4259,
+  -86.915
+ ],
+ "core_radius_m": 1800,
+ "max_radius_m": 12000,
+ "neighborhoods": [
+  {
+   "name": "Chauncey Village",
+   "center": [
+    40.4232,
+    -86.908
+   ],
+   "radius_m": 700,
+   "source": "Purdue off-campus guide 2025 (map legend 1. Chauncey Village); offcampushousing.purdue.edu 'East of Campus'; densest directory cell 40.42,-86.91 (43 rows)"
+  },
+  {
+   "name": "New Chauncey",
+   "center": [
+    40.4315,
+    -86.9065
+   ],
+   "radius_m": 900,
+   "source": "New Chauncey Neighborhood (city neighbourhood, homes.com/Zumper name); directory cell 40.43,-86.91"
+  },
+  {
+   "name": "Wabash Landing Levee",
+   "center": [
+    40.4215,
+    -86.9
+   ],
+   "radius_m": 700,
+   "source": "Overture 'Wabash Landing Apartments', 'River Market'; directory cell 40.42,-86.90 (Rambler, Yugo River Market, The Landing)"
+  },
+  {
+   "name": "Discovery Park District",
+   "center": [
+    40.4225,
+    -86.93
+   ],
+   "radius_m": 900,
+   "source": "Purdue's Discovery Park District (campus map; engineering.purdue.edu relocation page names Provenance); directory cell 40.42,-86.93"
+  },
+  {
+   "name": "Lindberg McCormick",
+   "center": [
+    40.4475,
+    -86.942
+   ],
+   "radius_m": 1300,
+   "source": "offcampushousing.purdue.edu 'North/West of Campus'; cells 40.45,-86.94 / -86.95 (Cottages on Lindberg, Station 21, Village West, 231 Flats)"
+  },
+  {
+   "name": "Northwest US 52 Klondike",
+   "center": [
+    40.466,
+    -86.946
+   ],
+   "radius_m": 1500,
+   "source": "directory cells 40.47,-86.95 / -86.94 / 40.46,-86.96 (Lark, Wabash Lofts, The Vibe, Lodge on the Trail, 52 Flats)"
+  },
+  {
+   "name": "Cumberland Salisbury",
+   "center": [
+    40.455,
+    -86.913
+   ],
+   "radius_m": 1300,
+   "source": "directory cells 40.46,-86.91 / 40.45,-86.92 (University Crossing, 2400 Yeager); Purdue guide map Cumberland Ave"
+  },
+  {
+   "name": "Sagamore Yeager Kalberer",
+   "center": [
+    40.472,
+    -86.92
+   ],
+   "radius_m": 1300,
+   "source": "directory cells 40.48,-86.92 / 40.46,-86.93 (Aviada, Odyssey, Peppermill); Purdue Research Park area"
+  },
+  {
+   "name": "Downtown Lafayette",
+   "center": [
+    40.4185,
+    -86.889
+   ],
+   "radius_m": 1100,
+   "source": "Purdue guide 'Arts & Market District'; directory cell 40.42,-86.89 (28 rows)"
+  },
+  {
+   "name": "North Lafayette",
+   "center": [
+    40.429,
+    -86.883
+   ],
+   "radius_m": 1000,
+   "source": "directory cells 40.43,-86.89 / -86.88 / 40.42,-86.88"
+  },
+  {
+   "name": "East Lafayette Creasy",
+   "center": [
+    40.402,
+    -86.84
+   ],
+   "radius_m": 2200,
+   "source": "directory cells 40.40,-86.84 / 40.39,-86.84 / 40.40,-86.83 (Compass Flats, Burberry Place, Anvil 38, Crosspoint)"
+  },
+  {
+   "name": "South Lafayette Teal",
+   "center": [
+    40.388,
+    -86.878
+   ],
+   "radius_m": 2200,
+   "source": "directory cells 40.38,-86.89 / 40.39,-86.91 / 40.39,-86.87 (Redwood, Winfield Farms, Churchwoods)"
+  }
+ ],
+ "subreddits": [
+  "Purdue"
+ ],
+ "city_words": [
+  "west",
+  "lafayette",
+  "indiana",
+  "purdue",
+  "boilermaker",
+  "boilermakers"
+ ],
+ "neighbor_cities": [
+  "Lafayette",
+  "Battle Ground",
+  "Dayton",
+  "Shadeland"
+ ],
+ "ocp_base": "https://offcampushousing.purdue.edu",
+ "walk_target": {
+  "kind": "polygon",
+  "note": "Purdue main campus (West Lafayette): W Stadium Ave (N), Northwestern Ave (NE diagonal), N/S Grant St (E), Harrison St (S), N/S Martin Jischke Dr (W). Chosen from Purdue's campus map (purdue.edu/campus-map, Aug 2026) and OSM buildings 2026-12-15: every general classroom building (Armstrong, WALC, Wetherill, Krannert, Lilly, Nelson, Beering) is inside. Left out: Ross-Ade / Mackey athletics north of Stadium Ave, the residence halls and Discovery Park west of Jischke Dr, Lynn Hall (vet school) and plant buildings south of Harrison, the airport, farms and the Research Park. Corners are OSM intersection nodes; every road stays within 64 m of its straight edge.",
+  "points": [
+   [
+    40.431455,
+    -86.921568
+   ],
+   [
+    40.431375,
+    -86.914044
+   ],
+   [
+    40.427991,
+    -86.910393
+   ],
+   [
+    40.42031,
+    -86.910302
+   ],
+   [
+    40.420573,
+    -86.92166
+   ]
+  ],
+  "edge_names": [
+   "west_stadium_avenue",
+   "northwestern_avenue",
+   "north_grant_street",
+   "harrison_street",
+   "south_martin_jischke_drive"
+  ]
+ },
+ "pm_radius_m": 3500,
+ "ils_hosts": [
+  "offcampushousing.purdue.edu"
+ ],
+ "extra_pm_sites": [
+  "https://weidaapartments.com/",
+  "https://cv-apt.com/",
+  "https://www.rentfromtitan.com/",
+  "https://titanpropertymanagement.co/",
+  "https://pcmproperties.net/",
+  "https://theellsworthapartments.com/",
+  "https://revive318.com/",
+  "https://granitestudentliving.com/",
+  "https://www.muinzer.com/",
+  "http://www.morrisrentals.com/",
+  "http://bkmgmt.com/",
+  "https://evergreencampusrentals.com",
+  "http://www.fratelloproperties.org",
+  "https://www.collegiatecommunities.com",
+  "https://www.sugarhillmgt.com",
+  "https://weidamgmt.appfolio.com/listings",
+  "http://www.village-center.com",
+  "http://www.archesapartments.com/",
+  "http://www.trulivingnow.com",
+  "http://www.lafapts.com/",
+  "https://smartdigs.com",
+  "http://www.rentlafayette.com",
+  "http://mgmtadvantage.com/",
+  "http://www.bwparks.com",
+  "http://www.miruspmg.net/",
+  "http://www.whlong.com/",
+  "http://www.jburgettrentals.com",
+  "https://www.shookpropertymanagement.com/",
+  "https://www.crandall-enterprises.com/",
+  "https://russellteamrentals.com",
+  "https://www.shenandoahprop.com/",
+  "https://sexton-properties.com",
+  "https://www.sorola.net",
+  "http://rentapmproperties.com/",
+  "http://www.place2rent.com",
+  "http://www.simsmanagementllc.com",
+  "http://www.tempesthomes.com",
+  "https://www.junepalms.com",
+  "http://www.twincitypm.com/",
+  "https://www.lafayetteinpropertymanagementinc.com/",
+  "http://www.wiinproperties.com",
+  "https://mysamteam.com/"
+ ],
+ "roster_top_n": 400
+}

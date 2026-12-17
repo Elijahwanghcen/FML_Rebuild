@@ -23,7 +23,7 @@ Work notes; the final numbers are at the end.
   plus only neighbourhoods reaching outside it, 4 main text queries per area, the 4 rare ones once. $6.79 for 687 places.
   Adding the Chambers Road area after the first merge brought it to $7.28 / 730 places.
 
-## Roster review (PLAYBOOK_1 §5a)
+## Roster review (PLAYBOOK Part 1 §5a)
 
 - `select_roster`'s A/B cut was replaced by a hand review of **every** ranked row: `data/ohio_state/gen_resolutions.py`
   writes KEEP / ALIAS_TO / REJECT_PROPERTY_ROW / ADD with a reason per row, and `data/ohio_state/run_osu_roster.sh`
@@ -70,7 +70,7 @@ Work notes; the final numbers are at the end.
   University Commons, 12 small directory-address buildings). Victorian Heritage is income-restricted: dropped.
 - Google: walks + ratings for 156 buildings cost $4.35 (routes 155, details 126, text 30): campus total $12.75.
 
-## Listing layouts (same columns as PLAYBOOK_2 §4 "Layouts seen, no adapter yet")
+## Listing layouts (same columns as PLAYBOOK Part 2 §4 "Layouts seen, no adapter yet")
 
 Built during the OSU run (new backend names only, opt-in by config; `aggregator/listing_adapters_extra.py` +
 3 functions at the end of `listing_adapters.py`). Main can move these into the §4 catalog:

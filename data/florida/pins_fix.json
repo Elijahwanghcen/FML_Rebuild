@@ -1,0 +1,534 @@
+[
+ {
+  "name": "Centro",
+  "backend": "text_rows",
+  "url": "https://circaproperties.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "Location: ",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:|\\$).){0,110}\\$(?P<price>[\\d,]+)/month \\(\\$[\\d,]+/bedroom\\) Location: CENTRO",
+     "label": "{beds} Bed {baths} Bath"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:Sold Out|Full) for Fall 2027 Location: CENTRO",
+     "label": "{beds} Bed {baths} Bath",
+     "note": "sold out for Fall 2027"
+    }
+   ],
+   "basis_unit_match": "."
+  },
+  "note": "One Circa page for seven buildings, split by its Location line; price is for the whole apartment"
+ },
+ {
+  "name": "Stadium Central",
+  "backend": "text_rows",
+  "url": "https://circaproperties.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "Location: ",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:|\\$).){0,110}\\$(?P<price>[\\d,]+)/month \\(\\$[\\d,]+/bedroom\\) Location: STADIUM CENTRAL",
+     "label": "{beds} Bed {baths} Bath"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:Sold Out|Full) for Fall 2027 Location: STADIUM CENTRAL",
+     "label": "{beds} Bed {baths} Bath",
+     "note": "sold out for Fall 2027"
+    }
+   ],
+   "basis_unit_match": "."
+  },
+  "note": "One Circa page for seven buildings, split by its Location line; price is for the whole apartment"
+ },
+ {
+  "name": "The Quad",
+  "backend": "text_rows",
+  "url": "https://circaproperties.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "Location: ",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:|\\$).){0,110}\\$(?P<price>[\\d,]+)/month \\(\\$[\\d,]+/bedroom\\) Location: THE QUAD",
+     "label": "{beds} Bed {baths} Bath"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:Sold Out|Full) for Fall 2027 Location: THE QUAD",
+     "label": "{beds} Bed {baths} Bath",
+     "note": "sold out for Fall 2027"
+    }
+   ],
+   "basis_unit_match": "."
+  },
+  "note": "One Circa page for seven buildings, split by its Location line; price is for the whole apartment"
+ },
+ {
+  "name": "Looking Glass",
+  "backend": "text_rows",
+  "url": "https://circaproperties.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "Location: ",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:|\\$).){0,110}\\$(?P<price>[\\d,]+)/month \\(\\$[\\d,]+/bedroom\\) Location: LOOKING GLASS",
+     "label": "{beds} Bed {baths} Bath"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:).){0,200}Premier: \\$(?P<price>[\\d,]+)/month \\(\\$[\\d,]+/bedroom\\) Location: LOOKING GLASS",
+     "label": "{beds} Bed {baths} Bath Premier"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:Sold Out|Full) for Fall 2027 Location: LOOKING GLASS",
+     "label": "{beds} Bed {baths} Bath",
+     "note": "sold out for Fall 2027"
+    }
+   ],
+   "basis_unit_match": "."
+  },
+  "note": "One Circa page for seven buildings, split by its Location line; price is for the whole apartment"
+ },
+ {
+  "name": "Gator View",
+  "backend": "text_rows",
+  "url": "https://circaproperties.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "Location: ",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:|\\$).){0,110}\\$(?P<price>[\\d,]+)/month \\(\\$[\\d,]+/bedroom\\) Location: GATOR VIEW",
+     "label": "{beds} Bed {baths} Bath"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:|\\$).){0,60}Without Washer/Dryer: \\$(?P<price>[\\d,]+)/month",
+     "label": "{beds} Bed {baths} Bath without washer/dryer"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:).){0,110}Including Washer/Dryer: \\$(?P<price>[\\d,]+)/month",
+     "label": "{beds} Bed {baths} Bath with washer/dryer"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:Sold Out|Full) for Fall 2027 Location: GATOR VIEW",
+     "label": "{beds} Bed {baths} Bath",
+     "note": "sold out for Fall 2027"
+    }
+   ],
+   "basis_unit_match": "."
+  },
+  "note": "One Circa page for seven buildings, split by its Location line; price is for the whole apartment"
+ },
+ {
+  "name": "The Viceroy - College Park at Midtown",
+  "backend": "filtered_source",
+  "url": "https://www.collegeparkatmidtown.com/gainesville/college-park-at-midtown/student/",
+  "params": {
+   "backend": "entrata_pp",
+   "label_match": "Viceroy",
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  }
+ },
+ {
+  "name": "The Heights - College Park at Midtown",
+  "backend": "filtered_source",
+  "url": "https://www.collegeparkatmidtown.com/gainesville/college-park-at-midtown/student/",
+  "params": {
+   "backend": "entrata_pp",
+   "label_match": "Heights",
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  }
+ },
+ {
+  "name": "College Park at Midtown",
+  "backend": "filtered_source",
+  "url": "https://www.collegeparkatmidtown.com/gainesville/college-park-at-midtown/student/",
+  "params": {
+   "backend": "entrata_pp",
+   "label_match": "^(?!.*(?:Viceroy|Heights))",
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  }
+ },
+ {
+  "name": "College Studios",
+  "backend": "filtered_source",
+  "url": "https://www.collegemanor.org/gainesville/college-manor/student/",
+  "params": {
+   "backend": "entrata_pp",
+   "label_match": "College Studios",
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  }
+ },
+ {
+  "name": "College Manor",
+  "backend": "filtered_source",
+  "url": "https://www.collegemanor.org/gainesville/college-manor/student/",
+  "params": {
+   "backend": "entrata_pp",
+   "label_match": "^(?!.*College (?:Studios|View))",
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  }
+ },
+ {
+  "name": "Alsander GNV",
+  "backend": "entrata_pp",
+  "url": "https://entrata.alsandergnv.com/gainesville/alsander-gnv/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "The Enclave",
+  "backend": "entrata_pp",
+  "url": "https://www.theenclavegainesville.com/gainesville/the-enclave/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Oakbrook Walk Condominiums",
+  "backend": "entrata_pp",
+  "url": "https://www.oakbrookwalk.com/gainesville/oakbrook-walk/student/",
+  "params": {
+   "extra_urls": [
+    "https://www.oakbrookwalk.com/gainesville-fl-apartments/oakbrook-walk/student/"
+   ],
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Museum Walk",
+  "backend": "entrata_pp",
+  "url": "https://www.museumwalk.com/gainesville/museum-walk/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "The Landings",
+  "backend": "entrata_pp",
+  "url": "https://www.thelandingsgainesville.com/gainesville/the-landings/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Oxford Manor",
+  "backend": "entrata_pp",
+  "url": "https://www.oxfordmanor.org/gainesville/oxford-manor/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "On20 Apartments",
+  "backend": "entrata_pp",
+  "url": "https://on20.prospectportal.com/gainesville/on20-apartments/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Gainesville Place",
+  "backend": "entrata_pp",
+  "url": "https://www.gainesvilleplace.com/gainesville/gainesville-place/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Spyglass Apartments",
+  "backend": "entrata_pp",
+  "url": "https://www.spyglassapts.com/gainesville/spyglass-apartments/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment",
+   "basis_bed_match": "\\((?:private|shared)"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "LUX13",
+  "backend": "entrata_pp",
+  "url": "https://www.lux13apartments.com/gainesville/lux-13/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment",
+   "basis_bed_match": "\\((?:private|shared)"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Social 28 Apartments",
+  "backend": "entrata_pp",
+  "url": "https://social28.prospectportal.com/gainesville/social-28-apartments/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Frederick Gardens",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.frederickgardens.com/gainesville/frederick-gardens/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Campus Circle Gainesville",
+  "backend": "entrata_pp",
+  "url": "https://www.campuscirclegainesville.com/gainesville-gainesville/campus-circle-gainesville-campus-circle-gainesville/student/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Bel Air/Village West",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.belairvillagewest.com/gainesville/bel-airvillage-west/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Spanish Trace",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.spanishtrace.org/gainesville/spanish-trace/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Mount Vernon Apartments",
+  "backend": "entrata_fp_cards",
+  "url": "https://mountvernon.prospectportal.com/gainesville/mount-vernon-apartments/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Hidden Village",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.hiddenvillageapt.com/gainesville/hidden-village/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Pinetree Gardens",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.pinetreegardens.com/gainesville/pinetree-gardens/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Forest View",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.forestviewapartment.com/gainesville/forest-view-apartments/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Lakewood Villas Apartments",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.lakewoodvillas.com/gainesville/lakewood-villas/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Lake Crossing Apartments",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.lakecrossing.com/gainesville/lake-crossing-apartments/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Hunters Crossing Apartments",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.hunterscrossing.com/gainesville/hunters-crossing/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Huntington Lakes Apartments",
+  "backend": "entrata_fp_cards",
+  "url": "https://www.huntingtonlakes.com/gainesville/huntington-lakes-apartments/conventional/",
+  "params": {
+   "basis_unit_match": "whole unit|entire (?:unit|apartment)|full apartment|whole apartment"
+  },
+  "source_type": "first_party"
+ },
+ {
+  "name": "Woodbury Row",
+  "backend": "appfolio_smart",
+  "url": "http://www.woodburyrow.com/",
+  "params": {
+   "portal": "https://prosperitymgmtcofl.appfolio.com",
+   "names": [
+    "Woodbury Row"
+   ],
+   "lat": 29.646941,
+   "lng": -82.337046,
+   "street": [
+    1128,
+    "sw"
+   ],
+   "basis_unit_match": "."
+  }
+ },
+ {
+  "name": "Wildflower",
+  "backend": "rentcafe_cards",
+  "url": "https://www.wildflowergainesville.com/floorplans",
+  "params": {
+   "basis_unit_match": "."
+  }
+ },
+ {
+  "name": "University Commons",
+  "backend": "appfolio_smart",
+  "url": "https://universitycommonsuf.com/floor-plans/",
+  "params": {
+   "portal": "https://maverickinvests.appfolio.com",
+   "names": [
+    "University Commons"
+   ],
+   "lat": 29.630037,
+   "lng": -82.362543,
+   "street": [
+    2601,
+    "sw"
+   ],
+   "basis_bed_match": "."
+  }
+ },
+ {
+  "name": "North Pointe Villas",
+  "backend": "text_rows",
+  "url": "https://www.thenorthpointevillas.com/floor-plans",
+  "params": {
+   "fetch": "auto",
+   "need": "Starting rent",
+   "patterns": [
+    {
+     "pattern": "(?:a tour|Actions) (?P<name>[A-Z][\\w ]{3,24}?) (?P<beds>Studio|\\d bed) / (?P<baths>[\\d.]+) bath (?P<sqft>\\d{3,4}) \\$(?P<price>[\\d,]+)/mo"
+    }
+   ]
+  },
+  "note": "the detected reader also took the $500 deposit as rent"
+ },
+ {
+  "name": "Gator Park",
+  "backend": "text_rows",
+  "url": "https://circaproperties.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "Location: ",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:|\\$).){0,110}\\$(?P<price>[\\d,]+)/month \\(\\$[\\d,]+/bedroom\\) Location: GATOR PARK",
+     "label": "{beds} Bed {baths} Bath"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:Sold Out|Full) for Fall 2027 Location: GATOR PARK",
+     "label": "{beds} Bed {baths} Bath",
+     "note": "sold out for Fall 2027"
+    }
+   ],
+   "basis_unit_match": "."
+  },
+  "note": "One Circa page for seven buildings, split by its Location line; price is for the whole apartment",
+  "keep": true
+ },
+ {
+  "name": "The Craftsman",
+  "backend": "text_rows",
+  "url": "https://circaproperties.com/floorplans/",
+  "params": {
+   "fetch": "auto",
+   "need": "Location: ",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:(?!Location:|\\$).){0,110}\\$(?P<price>[\\d,]+)/month \\(\\$[\\d,]+/bedroom\\) Location: THE CRAFTSMAN",
+     "label": "{beds} Bed {baths} Bath"
+    },
+    {
+     "pattern": "(?P<beds>\\d|Studio)(?: Bedrooms?| Apartment)?(?:, (?P<baths>[\\d.]+) Bath(?:room)?s?)? (?:Sold Out|Full) for Fall 2027 Location: THE CRAFTSMAN",
+     "label": "{beds} Bed {baths} Bath",
+     "note": "sold out for Fall 2027"
+    }
+   ],
+   "basis_unit_match": "."
+  },
+  "note": "One Circa page for seven buildings, split by its Location line; price is for the whole apartment",
+  "keep": true
+ },
+ {
+  "name": "Alma Gainesville",
+  "backend": "text_rows",
+  "url": "https://livealma.com/floor-plans/",
+  "params": {
+   "fetch": "render",
+   "basis_bed_match": ".",
+   "note": "rent is per room",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d) bed (?P<baths>[\\d.]+) bath (?P<name>Den )?(?P<sqft>[\\d,]+) sq\\. ft\\. Starting at \\$(?P<price>[\\d,]+) per Room",
+     "label": "{beds} Bed {baths} Bath {name}- {sqft} sq ft"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Monarch Gainesville",
+  "backend": "filtered_source",
+  "url": "https://monarch.prospectportal.com/gainesville/monarch/student/",
+  "params": {
+   "backend": "entrata_fp_cards",
+   "label_beds": {
+    "^S": "0",
+    "^B": "2",
+    "^C": "3",
+    "^D": "4",
+    "^E": "5"
+   }
+  },
+  "note": "bed counts from the plan images on the building's own home page"
+ },
+ {
+  "name": "Sweetwater Gainesville",
+  "backend": "filtered_source",
+  "url": "https://sweetwatergainesville.prospectportal.com/gainesville/sweetwater/student/",
+  "params": {
+   "backend": "entrata_pp",
+   "sold_out_label": "Sold-?Out",
+   "basis_unit_match": "Stoneleigh"
+  },
+  "note": "The Stoneleigh price is for 2 bed spaces"
+ }
+]

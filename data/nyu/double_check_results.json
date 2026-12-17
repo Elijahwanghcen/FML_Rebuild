@@ -1,0 +1,2039 @@
+[
+ {
+  "objectID": "the-ashland",
+  "name": "The Ashland",
+  "address_on_source": null,
+  "manager": "Gotham Properties",
+  "searches": [
+   "\"The Ashland\" 250 Ashland Place Brooklyn apartments Gotham rent studio one bedroom availability",
+   "\"The Ashland\" \"250 Ashland Place\" Brooklyn apartments Gotham rent studio one bedroom available"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Its portal is on-site.com, whose terms forbid automatic reading and copying; not read for rent. only listing sites. Held or layouts only: its site shows no rents or layouts; its on-site.com portal forbids automatic reading and copying. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "chelsea-landmark",
+  "name": "Chelsea Landmark",
+  "address_on_source": null,
+  "manager": "Rose Associates",
+  "searches": [
+   "\"Chelsea Landmark\" \"55 West 25th Street\" New York apartments rent availability",
+   "\"Chelsea Landmark\" NYU students apartments",
+   "\"Chelsea Landmark Apartments\" New York leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "barclay-tower",
+  "name": "Barclay Tower",
+  "address_on_source": null,
+  "manager": "Glenwood Management",
+  "searches": [
+   "\"Barclay Tower\" \"10 Barclay Street\" New York apartments rent Glenwood availability",
+   "\"Barclay Tower\" NYU student apartments New York",
+   "\"Barclay Tower Apartments\" New York leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-caroline",
+  "name": "The Caroline",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"The Caroline\" \"60 West 23rd Street\" apartments rent leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Its address leads to panamequities.com, which refused us. only listing sites; a brokerage page we may not use. Held or layouts only: its address leads to panamequities.com, which refused us (403). Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-eagle",
+  "name": "The Eagle",
+  "address_on_source": null,
+  "manager": "Red Apple Group",
+  "searches": [
+   "\"The Eagle\" \"86 Fleet Place\" Brooklyn apartments rent availability",
+   "\"The Eagle\" OR \"The Margo\" OR \"The Giovanni\" Brooklyn NYU Tandon student apartments Red Apple Group",
+   "\"The Eagle Apartments\" Brooklyn Fleet Place leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Red Apple Group's site only links to the blocked sites. only listing sites. owner Red Apple Group confirmed. old brokerage listings, not used. Held or layouts only: eagle86fleet.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "hilary-gardens",
+  "name": "Hilary Gardens",
+  "address_on_source": null,
+  "manager": "Algin Management",
+  "searches": [
+   "\"Hilary Gardens\" \"300 Mercer Street\" apartments rent Algin Management availability",
+   "\"Algin Management\" apartments rentals available units Murray Park Hilary Gardens Townsway Liane website",
+   "\"Hilary Gardens\" \"300 Mercer Street\" New York apartments rent available Algin"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Algin Management's site refused us; only listing sites else. no other Algin site. only listing sites. Held or layouts only: alginny.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "60-water",
+  "name": "60 Water",
+  "address_on_source": null,
+  "manager": "Two Trees Management",
+  "searches": [
+   "\"60 Water Street\" Brooklyn DUMBO apartments Two Trees rent availability \"60 Water\""
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-paxton",
+  "name": "The Paxton",
+  "address_on_source": null,
+  "manager": "Dalan",
+  "searches": [
+   "\"The Paxton\" 540 Fulton Street Brooklyn apartments Dalan rent",
+   "\"The Paxton\" Brooklyn \"540 Fulton Street\" apartments rent Dalan leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Manager Dalan; its portal shows a bot check. Only listing sites else. some of its apartments need an income test; only listing and brokerage sites. Held or layouts only: www.thepaxtonbk.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "broad-exchange-building",
+  "name": "Broad Exchange Building",
+  "address_on_source": null,
+  "manager": "Douglas Elliman Property Management",
+  "searches": [
+   "\"Broad Exchange Building\" \"25 Broad Street\" New York apartments rent leasing office availability",
+   "\"25 Broad Street\" \"Broad Exchange\" New York condo apartments for rent manager leasing student"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Its own site now sells condominiums (from $895,000); owner LCOR has no rentals page. most sources call it a condo building; LCOR named as manager. condo leases on listing sites; LCOR named as manager. Held or layouts only: its own page lists apartments for sale, not for rent. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "800-sixth",
+  "name": "800 Sixth",
+  "address_on_source": "800 6th Ave, New York, NY 10001",
+  "manager": null,
+  "searches": [],
+  "steps_done": [],
+  "notes": "pinned and read",
+  "verdict": "priced_source",
+  "url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+  "platform": "greystar_page",
+  "source_type": "manager",
+  "price_samples": [
+   "from $5,205 base"
+  ]
+ },
+ {
+  "objectID": "485-marin",
+  "name": "485 Marin",
+  "address_on_source": null,
+  "manager": "The KRE Group",
+  "searches": [
+   "\"485 Marin\" Jersey City apartments rent leasing availability KRE Bozzuto",
+   "\"485 Marin\" \"485 Marin Boulevard\" Jersey City apartments rent studio KRE"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Manager lead Kushner Real Estate Group; only listing sites. only listing sites. Held or layouts only: www.485marin.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "found-study-midtown-east",
+  "name": "FOUND Study Midtown East",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "FOUND Study \"Midtown East\" \"569 Lexington Avenue\" student housing price per month",
+   "\"FOUND Study\" \"Midtown East\" NYU students furnished housing fall 2026 spring 2027 rate 569 Lexington"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites and a 2024-25 CUNY table on the operator's site (old). only listing sites and partner college pages. Held or layouts only: layouts pinned, no rent. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "2-washington",
+  "name": "2 Washington",
+  "address_on_source": null,
+  "manager": "Columbus Property Management (Moinian)",
+  "searches": [
+   "\"2 Washington Street\" \"17 Battery Place\" apartments Moinian rent leasing Ocean",
+   "\"2 Washington\" Moinian NYU apartments students Battery Park rentals"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Moinian's residential search loaded empty. Moinian's page for it has no rents or units. Held or layouts only: own site shows no rents and no layouts. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "one-west",
+  "name": "One West",
+  "address_on_source": null,
+  "manager": "Columbus Property Management (Moinian)",
+  "searches": [
+   "\"One West\" \"1 West Street\" New York apartments rent leasing \"liveatonewest\" OR \"One West Street\" Moinian OR \"Bldg Management\"",
+   "\"Aura New York\" OR \"Aura NYC\" leasing apartments Moinian ARIA 7 Platt One West website",
+   "\"One West\" \"One West Street\" New York apartments Financial District rent studio available Moinian"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "notes": "Moinian's residential search loaded empty; own site blocked. no site found for the leasing company. only listing sites. Held or layouts only: www.liveatonewestnyc.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "aqua-house",
+  "name": "Aqua House",
+  "address_on_source": null,
+  "manager": "60G Management",
+  "searches": [
+   "\"Aqua House\" 180 Water Street apartments 60G rent studio",
+   "\"Aqua House\" \"180 Water Street\" New York apartments leasing floor plans rent 60 Guilders"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Only listing sites; own portal shows a bot check. owner 60 Guilders; only listing sites. Held or layouts only: availability is on a securecafe.com portal that shows a bot check. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "pearl-house",
+  "name": "Pearl House",
+  "address_on_source": null,
+  "manager": "Vanbarton Group",
+  "searches": [
+   "\"Pearl House\" 160 Water Street apartments Vanbarton leasing studio rent",
+   "\"160 Water Street\" New York \"Pearl House\" NYU students apartments leasing",
+   "\"Pearl House Apartments\" 160 Water New York leasing office availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Owner Vanbarton Group: no rentals on its site; own site sends visitors to StreetEasy. Leasing broker Living New York (livingny.com): its terms prohibit automated collection, not read. only listing sites. Held or layouts only: availability only on StreetEasy, a listing site we never use. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "tribeca-tower",
+  "name": "Tribeca Tower",
+  "address_on_source": "105 Duane St, New York, NY 10007",
+  "manager": "Related",
+  "searches": [
+   "\"Tribeca Tower\" \"105 Duane Street\" New York apartments rent Related availability",
+   "\"Tribeca Tower\" NYU students apartments Duane Street",
+   "\"Tribeca Tower Apartments\" New York leasing availability"
+  ],
+  "steps_done": [],
+  "notes": "pinned and read",
+  "verdict": "priced_source",
+  "url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/tribeca-battery-park-city/tribeca-tower",
+  "platform": "text_rows",
+  "source_type": "manager",
+  "price_samples": [
+   "Alcove Studio, 1 Bath $5,845 available now"
+  ]
+ },
+ {
+  "objectID": "90-washington",
+  "name": "90 Washington",
+  "address_on_source": "90 Washington St, New York, NY 10006",
+  "manager": "Tri-Hill Management",
+  "searches": [
+   "\"90 Washington Street\" New York 10006 apartments Tri-Hill Management leasing website",
+   "\"90W\" apartments Financial District New York official site availability floor plans TriHill",
+   "\"90 Washington\" NYU apartments students Financial District rent"
+  ],
+  "steps_done": [],
+  "notes": "pinned and read",
+  "verdict": "priced_source",
+  "url": "https://trihill.appfolio.com/listings",
+  "platform": "appfolio_smart",
+  "source_type": "manager",
+  "price_samples": [
+   "6 studios listed today, $3,595 to $4,950; apartment 5K $3,595"
+  ]
+ },
+ {
+  "objectID": "111-worth",
+  "name": "111 Worth",
+  "address_on_source": null,
+  "manager": "LyvWell (Brookfield)",
+  "searches": [
+   "\"111 Worth Street\" New York apartments Lyvwell rent leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "lead: rent.brookfieldproperties.com/property/111-worth. Held or layouts only: layouts pinned, no rent. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "aria",
+  "name": "ARIA",
+  "address_on_source": null,
+  "manager": "Columbus Property Management (Moinian)",
+  "searches": [
+   "\"ARIA\" \"90 John Street\" NYU students apartments",
+   "\"ARIA\" 90 John Street New York apartments official leasing site rent",
+   "\"Aura New York\" OR \"Aura NYC\" leasing apartments Moinian ARIA 7 Platt One West website",
+   "\"100 John Street\" New York ARIA apartments rent leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "notes": "leasing company on listing sites: Aura NYC LLC (Moinian). only listing sites. no site found for the leasing company. Held or layouts only: www.liveatarianyc.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "aria-7-platt",
+  "name": "Aria 7 Platt",
+  "address_on_source": null,
+  "manager": "Columbus Property Management (Moinian)",
+  "searches": [
+   "\"7 Platt Street\" New York apartments leasing",
+   "\"Aura New York\" OR \"Aura NYC\" leasing apartments Moinian ARIA 7 Platt One West website",
+   "\"Aria\" \"7 Platt Street\" New York apartments rent leasing Moinian studio"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "notes": "only listing sites; leasing company Aura New York (Moinian). no site found for the leasing company. listing sites and news. Held or layouts only: www.liveataria7platt.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "21-west-street",
+  "name": "21 West Street",
+  "address_on_source": null,
+  "manager": "Rose Associates",
+  "searches": [
+   "\"21 West Street\" New York apartments Rose Associates rent availability studio one bedroom"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Rose Associates' communities page links only to the blocked site. only listing sites. Held or layouts only: www.21west.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-murray",
+  "name": "The Murray",
+  "address_on_source": null,
+  "manager": "Kahen Properties",
+  "searches": [
+   "\"The Murray\" 509 Third Avenue apartments rent leasing Murray Hill",
+   "\"The Murray\" New York apartments Kahen Properties Murray Hill rent address leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Manager lead Kahen Properties; Corcoran lists it (403). Own site blocked. 509 Third Avenue; only listing sites. Held or layouts only: themurraynyc.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "laurence-towers",
+  "name": "Laurence Towers",
+  "address_on_source": null,
+  "manager": "Algin Management",
+  "searches": [
+   "\"Laurence Towers\" \"200 East 33rd Street\" apartments rent leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: alginny.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-amberly",
+  "name": "The Amberly",
+  "address_on_source": null,
+  "manager": "Amtrust",
+  "searches": [
+   "\"The Amberly\" 120 Nassau Street Brooklyn apartments floor plans rent Amtrust",
+   "\"The Amberly\" \"120 Nassau Street\" Brooklyn Amtrust Realty apartments rent studio availability leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "AmTrust's portfolio page opened: it only links to the building's site. only listing sites. Held or layouts only: own site shows no rents and no layouts. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "independence-plaza",
+  "name": "Independence Plaza",
+  "address_on_source": null,
+  "manager": "Stellar Management",
+  "searches": [
+   "\"Independence Plaza\" \"40 Harrison Street\" OR \"310 Greenwich Street\" New York apartments rent Stellar leasing",
+   "\"Independence Plaza\" Tribeca NYU students apartments",
+   "\"IP Collection\" OR \"Independence Plaza North\" Tribeca apartments leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Stellar Management's availabilities page names the complex, 0 available. a listing site names ipapts.com. Held or layouts only: its page loaded: 0 apartments available today. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "murray-park",
+  "name": "Murray Park",
+  "address_on_source": null,
+  "manager": "Algin Management",
+  "searches": [
+   "\"Murray Park\" \"120 East 34th Street\" New York apartments rent",
+   "\"Algin Management\" apartments rentals available units Murray Park Hilary Gardens Townsway Liane website",
+   "\"Murray Park\" \"120 East 34th Street\" New York Algin Management apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. no other Algin site. Held or layouts only: alginny.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "chelsea-tower",
+  "name": "Chelsea Tower",
+  "address_on_source": null,
+  "manager": "Steinberg & Pokoik",
+  "searches": [
+   "\"Chelsea Tower\" \"100 West 26th Street\" New York apartments rent availability Steinberg",
+   "\"Chelsea Tower\" NYU students apartments 26th Street",
+   "\"Chelsea Tower Apartments\" New York 26th Street leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Manager Steinberg & Pokoik's page has no rents; layouts pinned from the own site. only listing sites. Held or layouts only: layouts pinned, no rent. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "7-dey",
+  "name": "7 DEY",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"7 Dey Street\" New York \"7 DEY\" apartments rent leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Its portal 7deynyc.securecafe.com shows a bot check; its own list prints no valid rent. Douglas Elliman leases it. Held or layouts only: layouts pinned, no rent. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-margo",
+  "name": "The Margo",
+  "address_on_source": null,
+  "manager": "Red Apple Group",
+  "searches": [
+   "\"The Margo\" \"180 Myrtle Avenue\" Brooklyn apartments rent availability",
+   "\"The Eagle\" OR \"The Margo\" OR \"The Giovanni\" Brooklyn NYU Tandon student apartments Red Apple Group",
+   "\"The Margo Apartments\" Brooklyn Myrtle Avenue leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Red Apple Group's site only links to the blocked sites. only listing sites. owner Red Apple Group confirmed. Held or layouts only: www.themargobk.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-giovanni",
+  "name": "The Giovanni",
+  "address_on_source": null,
+  "manager": "Red Apple Group",
+  "searches": [
+   "\"The Giovanni\" \"81 Fleet Place\" Brooklyn apartments rent availability",
+   "\"The Eagle\" OR \"The Margo\" OR \"The Giovanni\" Brooklyn NYU Tandon student apartments Red Apple Group",
+   "\"The Giovanni Apartments\" Brooklyn Fleet Place leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Red Apple Group's site only links to the blocked sites. only listing sites. owner Red Apple Group confirmed. Held or layouts only: www.thegiovanni.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "24-fifth-avenue",
+  "name": "24 Fifth Avenue",
+  "address_on_source": "24 5th Ave, New York, NY 10011",
+  "manager": "ORSID; rentals by Brodsky",
+  "searches": [
+   "\"24 Fifth Avenue\" New York apartments rent Brodsky studio availability"
+  ],
+  "steps_done": [],
+  "notes": "pinned and read",
+  "verdict": "priced_source",
+  "url": "https://www.brodsky.com/rentals/greenwich-village/24-fifth-avenue",
+  "platform": "text_rows",
+  "source_type": "manager",
+  "price_samples": [
+   "Studio 1219 $4,450 from 01/01/27"
+  ]
+ },
+ {
+  "objectID": "7-west-21st",
+  "name": "7 West 21st",
+  "address_on_source": null,
+  "manager": "Rose Associates",
+  "searches": [
+   "\"7 West 21st Street\" New York apartments \"7W21\" OR \"7 West 21\" rent Rose availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "biltmore-plaza",
+  "name": "Biltmore Plaza",
+  "address_on_source": null,
+  "manager": "Ogden CAP Properties",
+  "searches": [
+   "\"Biltmore Plaza\" \"155 East 29th Street\" New York apartments rent Ogden"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: layouts pinned, no rent. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "anagram-nomad",
+  "name": "Anagram NoMad",
+  "address_on_source": "10 E 29th St, New York, NY 10016",
+  "manager": null,
+  "searches": [],
+  "steps_done": [],
+  "notes": "pinned and read",
+  "verdict": "priced_source",
+  "url": "https://www.greystar.com/anagram-nomad-new-york-ny/p_14730",
+  "platform": "greystar_page",
+  "source_type": "manager",
+  "price_samples": [
+   "from $4,794 base"
+  ]
+ },
+ {
+  "objectID": "the-chelsea",
+  "name": "The Chelsea",
+  "address_on_source": "160 W 24th St, New York, NY 10011",
+  "manager": null,
+  "searches": [],
+  "steps_done": [],
+  "notes": "pinned and read",
+  "verdict": "priced_source",
+  "url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+  "platform": "greystar_page",
+  "source_type": "manager",
+  "price_samples": [
+   "from $5,764 base"
+  ]
+ },
+ {
+  "objectID": "heritage-544-union",
+  "name": "Heritage 544 Union",
+  "address_on_source": null,
+  "manager": "Heatherwood",
+  "searches": [
+   "\"Heritage\" \"544 Union Avenue\" OR \"568 Union Avenue\" Brooklyn Williamsburg apartments Heatherwood rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Its portal 544union.securecafe.com shows a bot check; its own page says not available. only listing sites. Held or layouts only: layouts pinned, no rent. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "tribeca-bridge-tower",
+  "name": "Tribeca Bridge Tower",
+  "address_on_source": null,
+  "manager": "Glenwood Management",
+  "searches": [
+   "\"Tribeca Bridge Tower\" \"450 North End Avenue\" New York apartments Glenwood rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-ludlow",
+  "name": "The Ludlow",
+  "address_on_source": null,
+  "manager": "Edison Properties",
+  "searches": [
+   "\"The Ludlow\" \"188 Ludlow Street\" New York apartments rent availability Edison"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Bozzuto's robots.txt shuts out AI crawlers, so its page is not used. only listing sites; Bozzuto leases it, its site does not allow AI readers. Held or layouts only: layouts pinned, no rent. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "220-water",
+  "name": "220 Water",
+  "address_on_source": "220 Water St, Brooklyn, NY 11201",
+  "manager": "GDC Properties",
+  "searches": [
+   "\"220 Water Street\" Brooklyn DUMBO apartments rent \"220 Water\" leasing GDC"
+  ],
+  "steps_done": [],
+  "notes": "pinned and read",
+  "verdict": "priced_source",
+  "url": "https://www.220water.com/Floor-Plans.aspx",
+  "platform": "realpage_cms_site",
+  "source_type": "own_site",
+  "price_samples": [
+   "18 layouts, starting prices $4,525 to $8,995; no unit free today"
+  ]
+ },
+ {
+  "objectID": "the-pierrepont",
+  "name": "The Pierrepont",
+  "address_on_source": null,
+  "manager": "Rose Associates",
+  "searches": [
+   "\"The Pierrepont\" \"146 Pierrepont Street\" Brooklyn apartments rent availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "heritage-568-union",
+  "name": "Heritage 568 Union",
+  "address_on_source": null,
+  "manager": "Heatherwood",
+  "searches": [
+   "\"Heritage\" \"544 Union Avenue\" OR \"568 Union Avenue\" Brooklyn Williamsburg apartments Heatherwood rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Its portal 568union.securecafe.com shows a bot check; its own page says not available. only listing sites. Held or layouts only: layouts pinned, no rent. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "new-york-plaza",
+  "name": "New York Plaza",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"New York Plaza\" \"2 Water Street\" apartments rent studio leasing office"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites; parts of the building are condos. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-adele",
+  "name": "The Adele",
+  "address_on_source": null,
+  "manager": "Kahen Properties",
+  "searches": [
+   "\"The Adele\" 310 East 2nd Street apartments New York rent availability",
+   "\"The Adele\" New York apartments Kahen Properties rent leasing address"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Manager lead: Kahen Properties; kahenproperties.com shows no rentals. Own site blocked. 310 East 2nd Street; only listing sites and news. Held or layouts only: www.adelenyc.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "ehs-301-first",
+  "name": "EHS 301 First",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"301 First Avenue\" New York student housing Educational Housing Services EHS rate per month fall spring"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "EHS itself says it has this building in summer only. Held or layouts only: its page sells summer terms only (May 30 - Aug 7, 2027). All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "261-hudson",
+  "name": "261 Hudson",
+  "address_on_source": null,
+  "manager": "Related",
+  "searches": [
+   "\"261 Hudson\" \"261 Hudson Street\" New York apartments Related rentals available"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Related's own page: no unit available, waitlist. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "echelon-chelsea",
+  "name": "Echelon Chelsea",
+  "address_on_source": null,
+  "manager": "Rose Associates",
+  "searches": [
+   "\"Echelon Chelsea\" \"37 West 21st Street\" New York apartments rent availability",
+   "\"Echelon Chelsea\" NYU students apartments",
+   "\"Echelon Chelsea Apartments\" New York leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "saranac",
+  "name": "Saranac",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"Saranac\" \"95 Worth Street\" New York apartments Manhattan Skyline rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "murray-hill-manor",
+  "name": "Murray Hill Manor",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"Murray Hill Manor\" \"166 East 34th Street\" New York apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "55-thompson",
+  "name": "55 Thompson",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"55 Thompson Street\" New York apartments Manhattan Skyline rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "caesura",
+  "name": "Caesura",
+  "address_on_source": null,
+  "manager": "Rose Associates",
+  "searches": [
+   "\"Caesura\" \"280 Ashland Place\" Brooklyn apartments rent Rose Associates availability",
+   "\"Caesura\" Brooklyn NYU Tandon students apartments",
+   "\"Caesura\" \"280 Ashland Place\" Brooklyn apartments Rose Associates rent studio available"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "developer Jonathan Rose Companies. only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "70-charlton",
+  "name": "70 Charlton",
+  "address_on_source": null,
+  "manager": "Extell",
+  "searches": [
+   "\"70 Charlton\" \"70 Charlton Street\" New York apartments rent Extell leasing",
+   "\"70 Charlton\" \"70 Charlton Street\" New York condo rentals apartment for rent Extell brokerage",
+   "\"70 Charlton\" NYU student apartment rental Hudson Square manager leasing office"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "70-charlton.com is a brokerage page (Highline Residential), not the building's site; condos, some rented by their owners. condo building in most sources. condo leases on brokerage and listing sites only. Held or layouts only: no site of its own found: 70-charlton.com is a brokerage page (Highline Residential) with condo sale and rental listings; the units are condos rented by their owners. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-townsway",
+  "name": "The Townsway",
+  "address_on_source": null,
+  "manager": "Algin Management",
+  "searches": [
+   "\"The Townsway\" \"145 East 27th Street\" New York apartments rent",
+   "\"Algin Management\" apartments rentals available units Murray Park Hilary Gardens Townsway Liane website",
+   "\"The Townsway\" \"145 East 27th Street\" New York Algin Management apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. no other Algin site. Held or layouts only: alginny.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "soho-court",
+  "name": "SoHo Court",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"SoHo Court\" \"301 Elizabeth Street\" New York apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "205-north-9th",
+  "name": "205 North 9th",
+  "address_on_source": null,
+  "manager": "620 MGMT",
+  "searches": [
+   "\"205 North 9th\" Williamsburg apartments 620 MGMT Stockbridge rent availability",
+   "\"205 North 9th Street\" Brooklyn Williamsburg apartments rent leasing",
+   "\"The Driggs\" \"205 North 9th Street\" Williamsburg apartments 620 MGMT availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "notes": "Manager 620 MGMT's page has no rents; a brokerage page (hlres.com) and listing sites not used. a listing site calls it The Driggs; only listing sites. only listing sites under the old name The Driggs. Held or layouts only: availability only on StreetEasy, a listing site we never use. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-howell",
+  "name": "The Howell",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"The Howell\" \"84 William Street\" New York apartments rent leasing",
+   "\"75 West End Avenue\" OR \"The Howell\" \"84 William Street\" New York apartments floor plans rent Living New York available studio"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Its portal thehowellnyc.securecafe.com shows a bot check; its own plan page prints no rent. leased by Living New York; only listing sites else. only listing sites. Held or layouts only: layouts pinned, no rent. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-murray-hill",
+  "name": "The Murray Hill",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"The Murray Hill\" \"115 East 34th Street\" New York apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "225-west-28th",
+  "name": "225 West 28th",
+  "address_on_source": null,
+  "manager": "Greystar",
+  "searches": [
+   "\"225 West 28th Street\" new rental building Chelsea leasing studio rent Greystar",
+   "\"225 West 28th Street\" New York apartments rent leasing Chelsea",
+   "Living New York leasing listings \"Maverick\" Chelsea \"Eleventh and Third\" \"The Howell\" available apartments livingny.com",
+   "\"The Maverick\" \"225 West 28th Street\" apartments leasing floor plans rent official site"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "notes": "Own availability table is empty; Greystar's page says information coming soon; the portal address opens RentCafe's home page. also marketed as Maverick Chelsea; leasing team Living New York; only listing and brokerage sites. only listing sites. Greystar has a page for The Maverick that says information coming soon. Held or layouts only: own site shows no rents and no layouts. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "eleventh-and-third",
+  "name": "Eleventh and Third",
+  "address_on_source": null,
+  "manager": "Livingston Management Services",
+  "searches": [
+   "\"Eleventh and Third\" 200 East 11th Street apartments rent leasing East Village",
+   "\"Eleventh and Third\" New York apartments \"200 East 11th Street\" rent leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Its portal is on-site.com, whose terms forbid automatic reading and copying; the rent printed there is a lead only. leasing team Living New York; only listing sites. Held or layouts only: its rents are on its on-site.com portal, whose terms forbid automatic reading and copying. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "gramercy-park-lofts",
+  "name": "Gramercy Park Lofts",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"Gramercy Park Lofts\" \"270 Park Avenue South\" New York apartments Pan Am Equities rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites and the manager's site, which refuses us. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-grayson",
+  "name": "The Grayson",
+  "address_on_source": null,
+  "manager": "Starpointe Management",
+  "searches": [
+   "\"The Grayson\" \"247 East 28th Street\" apartments rent leasing Starpointe Management",
+   "\"The Grayson\" apartments NYU students New York rent leasing office address",
+   "\"The Grayson\" \"247 East 28th Street\" New York apartments rent manager",
+   "\"The Grayson\" Kips Bay apartments leasing office website \"Second Avenue\" MB Grayson LLC availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "thegraysonnyc.com is an informational website, not the leasing office. Corcoran leases it; corcoran.com answered 403. Listing sites name the owner MB Grayson, LLC. 247 East 28th Street; only listing sites and a brokerage on the stop list. listing sites name MB Grayson LLC and Slate Property Group; only listing and brokerage sites. no website of its own named. Held or layouts only: no site of its own found: thegraysonnyc.com calls itself an informational website that publishes no leasing terms (not the leasing office); its leasing broker corcoran.com refused us (403). Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "81-washington-street",
+  "name": "81 Washington Street",
+  "address_on_source": null,
+  "manager": "Two Trees Management",
+  "searches": [
+   "\"81 Washington Street\" Brooklyn DUMBO Two Trees apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "2-cooper-square",
+  "name": "2 Cooper Square",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"2 Cooper Square\" apartments rent leasing Atlantic Development \"2 Cooper\"",
+   "\"2 Cooper Square\" New York apartments rent leasing NoHo",
+   "\"2 Cooper Square\" apartments Rose Associates leasing \"2cooper.com\" rent studio one bedroom December 2026"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Own site has no list, only a contact form. an old listing page names Rose Associates as manager; only listing sites. nothing from its own site in the results. Held or layouts only: own site shows no rents and no layouts. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "25-washington-street",
+  "name": "25 Washington Street",
+  "address_on_source": null,
+  "manager": "Two Trees Management",
+  "searches": [
+   "\"25 Washington Street\" Brooklyn DUMBO Two Trees apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "60-east-12th",
+  "name": "60 East 12th",
+  "address_on_source": null,
+  "manager": "Stonehenge NYC",
+  "searches": [
+   "\"60 East 12th Street\" New York Stonehenge apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "chelsea-place",
+  "name": "Chelsea Place",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"Chelsea Place\" \"363 West 30th Street\" New York apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "10-downing",
+  "name": "10 Downing",
+  "address_on_source": null,
+  "manager": "Stonehenge NYC",
+  "searches": [
+   "\"10 Downing Street\" New York Stonehenge apartments rent West Village"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-knox",
+  "name": "The Knox",
+  "address_on_source": null,
+  "manager": "Canvas Property Group",
+  "searches": [
+   "\"The Knox\" 49 East 34th Street apartments Canvas Property Group rent",
+   "\"The Knox\" New York apartments Canvas Property Group \"Second Avenue\" rent studio available",
+   "REAL New York \"The Knox\" \"49 East 34th Street\" realnewyork no fee rentals available"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Leads REAL New York (no page for it found on realnewyork.com/buildings) and the owner LLC. search had a wrong street but answered with the right building, 49 East 34th Street; listings by REAL New York; only listing and brokerage sites. only listing sites. Held or layouts only: availability only on StreetEasy, a listing site we never use. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "st-mary-s-residence",
+  "name": "St. Mary's Residence",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"St. Mary's Residence\" \"225 East 72nd Street\" women residence weekly rate"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "old blog of the residence: $280 a week in 2021, not current. Held or layouts only: its site shows no rates. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "298-mulberry",
+  "name": "298 Mulberry",
+  "address_on_source": null,
+  "manager": "Empire State Realty Trust",
+  "searches": [
+   "\"298 Mulberry\" apartments NoHo ESRT leasing rent availability",
+   "\"298 Mulberry\" New York NYU apartments leasing office \"298 Mulberry Street\"",
+   "\"298 Mulberry Apartments\" NoHo New York leasing availability"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Owner ESRT's page links to listings on StreetEasy; the old Greystar page now opens the general search. Greystar p_21036 checked again. Held or layouts only: availability only on StreetEasy, a listing site we never use. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "webster-apartments",
+  "name": "Webster Apartments",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"229 Duffield\" Brooklyn Webster Apartments residence women rates per month",
+   "\"Webster Apartments\" New York women's residence \"419 West 34th Street\" weekly rate"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "News article (not a source we use for rent) says from $2,000 shared; own site blocked. moved to Downtown Brooklyn; NYU off-campus page has no rate. Held or layouts only: site refused us (403) during the crawl. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-habitat",
+  "name": "The Habitat",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"The Habitat\" \"154 East 29th Street\" New York apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "london-terrace-gardens",
+  "name": "London Terrace Gardens",
+  "address_on_source": null,
+  "manager": "Rose Associates",
+  "searches": [
+   "\"London Terrace Gardens\" apartments 435 West 23rd Street rent leasing office Rose Associates",
+   "\"London Terrace Gardens\" \"435 West 23rd Street\" New York Rose Associates apartments rent available"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Rose Associates manages it; its old page rosenyc.com/rentals/london-terrace-gardens now opens the general page, no rent. Own site blocked. manager's own site refuses us; rest are brokerage and listing sites. Held or layouts only: www.londonterrace.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "grove-pointe",
+  "name": "Grove Pointe",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"Grove Pointe\" Jersey City apartments 100 Christopher Columbus Drive rent leasing",
+   "\"Grove Pointe\" \"100 Christopher Columbus Drive\" Jersey City apartments rent available"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Only listing sites and a furnished-stay operator. only listing sites. Held or layouts only: www.grovepointe.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "94-east-4th-street",
+  "name": "94 East 4th Street",
+  "address_on_source": null,
+  "manager": "Bettina Equities",
+  "searches": [
+   "\"94 East 4th Street\" New York Bettina Equities apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: manager's page shows no available apartment of this building. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "40-gold",
+  "name": "40 Gold",
+  "address_on_source": null,
+  "manager": "Werber Management",
+  "searches": [
+   "\"40 Gold Street\" New York \"Forty Gold\" apartments rent availability",
+   "\"40 Gold Street\" New York apartments Werber \"Forty Gold\" rent available"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: layouts pinned, no rent. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "true-north-flatiron-43",
+  "name": "True North Flatiron 43",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"True North\" \"Union Square\" OR \"Gramercy\" OR \"Flatiron\" Pan Am Equities no fee apartments rent leasing site",
+   "\"True North Flatiron\" \"27 West 16th Street\" OR \"43 West 16th Street\" New York apartments Pan Am Equities rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites and Pan Am's own site, which refuses us. only listing and brokerage sites. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "untitled-on-avenue-a",
+  "name": "Untitled on Avenue A",
+  "address_on_source": null,
+  "manager": "Monday Morning Management",
+  "searches": [
+   "\"Untitled\" \"66 Avenue A\" apartments rent leasing East Village no fee",
+   "\"Untitled on Avenue A\" New York apartments Monday Morning Management rent East Village"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Its portal is on www.rentcafe.com, which refused us. only listing sites. Held or layouts only: its rents are on a rentcafe.com portal that refused us. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "cd-280",
+  "name": "CD 280",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"CD 280\" OR \"280 East 2nd Street\" New York apartments Manhattan Skyline rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "true-north-nomad",
+  "name": "True North Nomad",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"True North Nomad\" OR \"80 Madison Avenue\" New York apartments Pan Am Equities rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "manager site refuses us; brokerage and listing sites. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "19-st-marks",
+  "name": "19 St. Marks",
+  "address_on_source": null,
+  "manager": "AKME Property Management",
+  "searches": [
+   "\"19 St. Marks Place\" apartments rent leasing official \"19 St. Marks\" East Village rentals",
+   "\"19 St. Marks Place\" New York apartments AKME rent studio available"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Its portal is on-site.com, whose terms forbid automatic reading and copying. Greystar still has an old building page; rest are listing and brokerage sites. Held or layouts only: its rents are on its on-site.com portal, whose terms forbid automatic reading and copying. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "433-west-21st-street",
+  "name": "433 West 21st Street",
+  "address_on_source": null,
+  "manager": "Urban Associates (Brodsky)",
+  "searches": [
+   "\"433 West 21st Street\" New York Brodsky apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Brodsky's own unit pages are from June and July 2026, not current. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-left-bank",
+  "name": "The Left Bank",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"The Left Bank\" \"77 Perry Street\" OR \"Left Bank\" West Village New York apartments Manhattan Skyline rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "77 West 15th Street; only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "247n7",
+  "name": "247N7",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"247N7\" \"247 North 7th Street\" Brooklyn apartments rent",
+   "\"247N7\" \"247 North 7th Street\" Brooklyn Williamsburg apartments HUBB NYC rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: www.hubbnyc.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "true-north-union-square",
+  "name": "True North Union Square",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"True North\" \"Union Square\" OR \"Gramercy\" OR \"Flatiron\" Pan Am Equities no fee apartments rent leasing site",
+   "\"True North Union Square\" \"127 Fourth Avenue\" New York apartments Pan Am Equities rent",
+   "Mirador Real Estate Pan Am Equities exclusive rentals \"True North\" New York listings"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites and Pan Am's own site, which refuses us. a listing names Mirador Real Estate as broker. a listing site says Mirador Real Estate leases all Pan Am buildings. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "true-north-gramercy",
+  "name": "True North Gramercy",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"True North\" \"Union Square\" OR \"Gramercy\" OR \"Flatiron\" Pan Am Equities no fee apartments rent leasing site",
+   "\"True North Gramercy\" New York apartments Pan Am Equities rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites and Pan Am's own site, which refuses us. 304 East 20th Street; only listing sites. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "true-north-flatiron-27",
+  "name": "True North Flatiron 27",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"True North\" \"Union Square\" OR \"Gramercy\" OR \"Flatiron\" Pan Am Equities no fee apartments rent leasing site",
+   "\"True North Flatiron\" \"27 West 16th Street\" OR \"43 West 16th Street\" New York apartments Pan Am Equities rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites and Pan Am's own site, which refuses us. only listing and brokerage sites. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "true-north-meatpacking",
+  "name": "True North Meatpacking",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"True North Meatpacking\" New York apartments Pan Am Equities rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "manager site refuses us; only listing sites. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "65-washington-street",
+  "name": "65 Washington Street",
+  "address_on_source": null,
+  "manager": "Two Trees Management",
+  "searches": [
+   "\"65 Washington Street\" Brooklyn DUMBO Two Trees apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "anagram-gramercy",
+  "name": "Anagram Gramercy",
+  "address_on_source": null,
+  "manager": "Greystar",
+  "searches": [
+   "\"Anagram Gramercy\" \"51 Irving Place\" New York apartments rent leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Greystar's page loaded, no plan and no unit today. Greystar's page for it lists no unit today. Held or layouts only: www.anagramgramercy.com refused us or showed a bot check; not asked again. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "ehs-east-village-residence",
+  "name": "EHS East Village Residence",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"East Village Residence\" Educational Housing Services New York student housing rate address"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "EHS itself says summer only. Held or layouts only: its page shows no rates. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "456-washington",
+  "name": "456 Washington",
+  "address_on_source": null,
+  "manager": "Related",
+  "searches": [
+   "\"456 Washington Street\" New York Tribeca apartments Related rentals available"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites and Related's own page. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "stonehenge-gardens",
+  "name": "Stonehenge Gardens",
+  "address_on_source": null,
+  "manager": "Stonehenge NYC",
+  "searches": [
+   "\"Stonehenge Gardens\" New York apartments Stonehenge NYC rent available",
+   "\"Stonehenge Gardens\" \"108 West 15th Street\" New York apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "mostly a building of the same name in Albany; ours is 108 West 15th Street. only listing sites. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-liane",
+  "name": "The Liane",
+  "address_on_source": null,
+  "manager": "Algin Management",
+  "searches": [
+   "\"The Liane\" \"315 East 21st Street\" New York apartments rent",
+   "\"Algin Management\" apartments rentals available units Murray Park Hilary Gardens Townsway Liane website"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. no other Algin site. Held or layouts only: alginny.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "351-marin",
+  "name": "351 Marin",
+  "address_on_source": null,
+  "manager": "The KRE Group",
+  "searches": [
+   "\"351 Marin\" Jersey City apartments rent leasing availability manager",
+   "\"351 Marin\" Jersey City apartments KRE rent \"351 Marin Boulevard\""
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "Manager lead Kushner Real Estate Group; only listing sites. only listing sites. Held or layouts only: www.351marinjc.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-alabama",
+  "name": "The Alabama",
+  "address_on_source": null,
+  "manager": "Tri-Hill Management",
+  "searches": [
+   "\"15 East 11th Street\" New York \"The Alabama\" student residence apartments rates",
+   "\"The Alabama\" \"15 East 11th Street\" Tri-Hill Management furnished apartments rent",
+   "\"346 Realty Group\" apartments \"East 11th Street\" Alabama rentals website",
+   "\"The Alabama\" \"15 East 11th Street\" New York furnished student apartments Tri-Hill 346 Realty rent 2026"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Its site answers again: 0 open apartments, 5 layouts pinned; its 'starting at' rents have no date on a site last edited 2021 to 2023, so they are not used. Manager's AppFolio list read, not on it. only listing sites; a listing names a leasing company 346 Realty Group. no site found for 346 Realty Group. own site shows 0 open apartments. Held or layouts only: layouts pinned, no rent. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "true-north-university-place",
+  "name": "True North University Place",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"True North University Place\" New York apartments Pan Am Equities rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "manager site refuses us; only listing sites. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "true-north-astor-place",
+  "name": "True North Astor Place",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"True North Astor Place\" New York apartments Pan Am Equities rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "manager site refuses us; a listing names Mirador Real Estate as broker. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "148-east-30th-street",
+  "name": "148 East 30th Street",
+  "address_on_source": null,
+  "manager": "Algin Management",
+  "searches": [
+   "\"148 East 30th Street\" New York apartments rent Algin"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: alginny.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "530-second-avenue",
+  "name": "530 Second Avenue",
+  "address_on_source": null,
+  "manager": "Algin Management",
+  "searches": [
+   "\"530 Second Avenue\" New York apartments rent Algin leasing"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: alginny.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "the-flag-new-york",
+  "name": "THE FLAG New York",
+  "address_on_source": null,
+  "manager": "Arya Management",
+  "searches": [
+   "\"103 MacDougal Street\" New York THE FLAG student apartments price per month",
+   "\"The Flag\" New York apartments Arya Management Greenwich Village rent available student"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Only listing sites; own page has no rates. own site shows no rent. Held or layouts only: its site shows no rates. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "62-leroy-street",
+  "name": "62 Leroy Street",
+  "address_on_source": null,
+  "manager": "Urban Associates (Brodsky)",
+  "searches": [
+   "\"62 Leroy Street\" New York Brodsky apartments rent West Village"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Brodsky's own page: no apartments available. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "sullivan-mews",
+  "name": "Sullivan Mews",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"Sullivan Mews\" New York apartments \"Sullivan Street\" Manhattan Skyline rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "only listing sites. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "19-21-grove-street",
+  "name": "19-21 Grove Street",
+  "address_on_source": null,
+  "manager": "Urban Associates (Brodsky)",
+  "searches": [
+   "\"19-21 Grove Street\" OR \"19 Grove Street\" New York Brodsky apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites and Brodsky's own page. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "dansar",
+  "name": "Dansar",
+  "address_on_source": null,
+  "manager": null,
+  "searches": [
+   "\"Dansar\" New York apartments Manhattan Skyline rent East Village"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "34 East 22nd Street, Flatiron; manager's page shown, not opened. Held or layouts only: manhattanskyline.com stopped answering on 2026-12-15; read it at the second refresh. Searched, but step 4 waits: manhattanskyline.com stopped answering on 2026-12-15 and is left alone until the second refresh.",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "true-north-soho",
+  "name": "True North Soho",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"True North Soho\" New York apartments Pan Am Equities rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "116 Thompson Street; manager site refuses us. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "320-east-9th-street",
+  "name": "320 East 9th Street",
+  "address_on_source": null,
+  "manager": "Bettina Equities",
+  "searches": [
+   "\"320 East 9th Street\" New York Bettina Equities apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: manager's page shows no available apartment of this building. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "148-west-10th-street",
+  "name": "148 West 10th Street",
+  "address_on_source": null,
+  "manager": "Urban Associates (Brodsky)",
+  "searches": [
+   "\"148 West 10th Street\" New York Brodsky apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Brodsky's own page for apartment 4D, $4,850, not on its list of open apartments on Dec 16. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "66-second-avenue",
+  "name": "66 Second Avenue",
+  "address_on_source": null,
+  "manager": "Bettina Equities",
+  "searches": [
+   "\"66 Second Avenue\" New York Bettina Equities apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: manager's page shows no available apartment of this building. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "213-215-west-13th-street",
+  "name": "213-215 West 13th Street",
+  "address_on_source": null,
+  "manager": "Urban Associates (Brodsky)",
+  "searches": [
+   "\"213-215 West 13th Street\" OR \"215 West 13th Street\" New York Brodsky apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Brodsky's own unit pages, not on its list of open apartments on Dec 16. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "observer-park",
+  "name": "Observer Park",
+  "address_on_source": "51 Garden St, Hoboken, NJ",
+  "manager": null,
+  "searches": [],
+  "steps_done": [],
+  "notes": "pinned and read",
+  "verdict": "priced_source",
+  "url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+  "platform": "greystar_page",
+  "source_type": "manager",
+  "price_samples": [
+   "from $3,790 base"
+  ]
+ },
+ {
+  "objectID": "48-50-greenwich-avenue",
+  "name": "48-50 Greenwich Avenue",
+  "address_on_source": null,
+  "manager": "Urban Associates (Brodsky)",
+  "searches": [
+   "\"48-50 Greenwich Avenue\" OR \"50 Greenwich Avenue\" New York Brodsky apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Brodsky's own page: no apartments available. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "37-39-west-16th-street",
+  "name": "37-39 West 16th Street",
+  "address_on_source": null,
+  "manager": "Pan Am Equities",
+  "searches": [
+   "\"37 West 16th Street\" OR \"39 West 16th Street\" New York Pan Am Equities apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3
+  ],
+  "notes": "manager site refuses us; rest are listing sites. Held or layouts only: www.panamequities.com refused us or showed a bot check; not asked again. Steps 1 to 3 done; the site that would show rent refuses automatic readers.",
+  "verdict": "blocked"
+ },
+ {
+  "objectID": "26-30-greenwich-avenue",
+  "name": "26-30 Greenwich Avenue",
+  "address_on_source": null,
+  "manager": "Urban Associates (Brodsky)",
+  "searches": [
+   "\"26-30 Greenwich Avenue\" New York Brodsky apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Brodsky's pages for 26, 28 and 30 Greenwich Avenue all say no available apartments. Brodsky now has one page each for 26, 28 and 30 Greenwich Avenue. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "231-235-west-13th-street",
+  "name": "231-235 West 13th Street",
+  "address_on_source": null,
+  "manager": "Urban Associates (Brodsky)",
+  "searches": [
+   "\"231-235 West 13th Street\" OR \"235 West 13th Street\" New York Brodsky apartments rent"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "Brodsky's own page, no rent shown. Held or layouts only: own page loaded: no apartment available today, no layouts shown. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "windsor-court",
+  "name": "Windsor Court",
+  "address_on_source": null,
+  "manager": "Ogden CAP Properties",
+  "searches": [
+   "\"Windsor Court\" \"155 East 31st Street\" New York apartments rent Ogden"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: layouts pinned, no rent. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "leonard-pointe",
+  "name": "Leonard Pointe",
+  "address_on_source": null,
+  "manager": "Willow Bridge",
+  "searches": [
+   "\"Leonard Pointe\" \"395 Leonard Street\" Brooklyn apartments rent availability",
+   "\"Leonard Pointe\" \"395 Leonard Street\" Brooklyn apartments Willow Bridge rent floor plans"
+  ],
+  "steps_done": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "notes": "only listing sites. Held or layouts only: layouts pinned, no rent. All steps done.",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "hub",
+  "name": "Hub",
+  "address_on_source": "333 Schermerhorn St, Brooklyn, NY 11217",
+  "manager": null,
+  "searches": [],
+  "steps_done": [],
+  "notes": "pinned and read",
+  "verdict": "priced_source",
+  "url": "https://hubbk.com/availability/",
+  "platform": "text_rows",
+  "source_type": "own_site",
+  "price_samples": [
+   "48R 1 bedroom from $3,478"
+  ]
+ }
+]

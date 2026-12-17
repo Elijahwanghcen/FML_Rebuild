@@ -120,7 +120,7 @@ Mark each finding CONFIRMED (cite file:line or commit) or INFERRED.
    names and buildings people complain about or recommend). Listing aggregators (apartments.com, Zillow,
    HotPads, Zumper, HousingScout) and the university's off-campus directory (RentCollegePads / CoStar) are
    NOT scraping destinations for any fact about a building; at most the directory is a lead list of
-   names and addresses (docs/PLAYBOOK_1_DISCOVERY.md Source 4).
+   names and addresses (docs/PLAYBOOK.md (Part 1) Source 4).
 2. Record which source(s) found each building. Save as `ut_blind_roster.csv`.
 3. Only now compare against the 143-building roster (+ any other repo catalogs). Report:
    recall (roster buildings you missed), extras (found but not in the roster: are they valid?),
@@ -148,12 +148,12 @@ floor, the source breakdown, and the condo/realtor sources found. Enrich a sampl
 buildings with Playbook 2 and list what broke. Save `tamu_roster.csv`.
 
 ## Deliverables (in ~/FML_rebuild/)
-1. `PLAYBOOK_1_DISCOVERY.md`: campus-agnostic process to find all qualifying buildings:
+1. `PLAYBOOK.md (Part 1)`: campus-agnostic process to find all qualifying buildings:
    defining neighborhoods, sources in priority order, Places query/grid strategy, Reddit
    mining, realtor/condo hunting, dedupe + alias resolution, inclusion/exclusion rules,
    completeness checks, and the stop condition. Include UT blind-test metrics + miss analysis
    and TAMU pilot results as evidence.
-2. `PLAYBOOK_2_ENRICHMENT.md`: how to get exact location, aliases, amenities, and listing/rent
+2. `PLAYBOOK.md (Part 2)`: how to get exact location, aliases, amenities, and listing/rent
    data for each building: per-platform recipes, the 3-state amenity rule, rent-basis rules,
    anti-bot fallbacks, QC checklist per building, and the target schema. Include Phase A
    findings + Phase C accuracy table.

@@ -1,5 +1,5 @@
 """OSU Off-Campus and Commuter Student Engagement housing search (offcampus.osu.edu/myoffcampus) -> lead list.
-LEAD LIST ONLY (PLAYBOOK_1 Source 4): names, addresses, coordinates, owner. Never rent, photos, amenities or website.
+LEAD LIST ONLY (PLAYBOOK Part 1 Source 4): names, addresses, coordinates, owner. Never rent, photos, amenities or website.
 Plain HTTP works (no bot wall, 2026-12-14). The map view of page 1 carries every marker (lat/lng, type, property id);
 each in-network owner's detail page lists its property ids. Output: cache/ocp_rows.txt (discover_ocp.py format) and
 cache/osu_dir_rows.json (with owner)."""

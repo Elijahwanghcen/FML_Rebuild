@@ -1,0 +1,73 @@
+
+
+# iHomefinder IDX rental report of a local brokerage (Dawn Realty Gainesville, UF 2026-12-15)
+_IHF_FEED = {}
+_IHF_LOCK = _threading.Lock()
+
+
+def _ihf_feed(url, max_pages=40, delay_s=1.0):
+    """Every card of a paged iHomefinder report (`/listing-report/Rental/<id>/?pg=N`, 24 cards a page), read once per
+    process. The pager has no last-page number and a page past the end repeats page 1, so the scan stops at the first
+    page that brings no new listing number. A page that fails twice raises."""
+    import lxml.html
+    base = re.sub(r"[?&]pg=\d+", "", url).rstrip("?&")
+    with _IHF_LOCK:
+        hit = _IHF_FEED.get(base)
+        if hit and _time.time() - hit[0] < _SIERRA_TTL_S:
+            return hit[1]
+        cards, seen = [], set()
+        for pg in range(1, max_pages + 1):
+            for attempt in (0, 1):
+                try:
+                    h = HX.fetch(f"{base}?pg={pg}")
+                    break
+                except Exception:
+                    if attempt:
+                        raise
+                    _time.sleep(5)
+            new = 0
+            root = lxml.html.fromstring(h) if (h or "").strip() else None
+            for c in root.xpath("//div[@data-ihf-listing-number]") if root is not None else []:
+                mls = c.get("data-ihf-listing-number")
+                if mls in seen:
+                    continue
+                seen.add(mls)
+                new += 1
+                info = {}
+                for d in c.xpath(".//div[contains(@class,'ihf-grid-result-basic-info-item')]"):
+                    m = re.match(r"([\d.,]+)(?:\s*\|\s*(\d+))?\s*(Beds?|Baths?|SqFt)", _t(d), re.I)
+                    if m:
+                        info[m.group(3).lower().rstrip("s")] = (m.group(1).replace(",", ""), m.group(2) or "")
+                cards.append({"addr": c.get("data-ihf-listing-address") or "", "price": c.get("data-ihf-listing-price") or "",
+                              "rental": "(rental)" in _t(_first(c, f".//*[{_cls('ihf-grid-result-price')}]")).lower(),
+                              "info": info, "mls": mls})
+            if not new:
+                break
+            _time.sleep(delay_s)
+        _IHF_FEED[base] = (_time.time(), cards)
+        return cards
+
+
+def ihf_idx_feed(url, params):
+    """iHomefinder rental report (MLS rentals of every brokerage in the county), split by params.address_match (street
+    prefixes, as sierra_idx_feed). Only cards marked "(Rental)". One listed_unit row per MLS unit; a half bath is the
+    second number of "2 | 1". Opt-in by config; no match -> one "(no active listings)" row."""
+    cards = _ihf_feed(url, int(params.get("max_pages") or 40))
+    rows = []
+    for c in cards:
+        if not c["rental"] or not _addr_matches(c["addr"], params.get("address_match")):
+            continue
+        full, half = c["info"].get("bath", ("", ""))
+        price = _num_or_blank(c["price"])
+        rows.append(HX._row(unit_or_floorplan_label=_addr_label(c["addr"]), beds=c["info"].get("bed", ("",))[0],
+                            baths=f"{full}.5" if half and half != "0" else full, sqft=c["info"].get("sqft", ("",))[0],
+                            base_rent=price, price_basis="listed_unit" if price != "" else "",
+                            availability="; ".join(x for x in ["listed unit (price for this unit only)", f"MLS {c['mls']}",
+                                                                params.get("note") or ""] if x),
+                            price_status="listed" if price != "" else "not_publicly_listed"))
+    if not rows and cards:
+        rows = [_no_listings(f"realtor feed loaded ({len(cards)} cards); no unit of this building is listed for rent today")]
+    return rows
+
+
+HX.EXTRACTORS.setdefault("ihf_idx_feed", ihf_idx_feed)

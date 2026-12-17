@@ -1,0 +1,319 @@
+[
+ {
+  "objectID": "farmer-avenue-lofts",
+  "name": "Farmer Avenue Lofts",
+  "website": "https://the-farmeravelofts.com/",
+  "pages": [
+   [
+    "https://the-farmeravelofts.com/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "regatta-pointe",
+  "name": "Regatta Pointe",
+  "website": "https://regattapointecondos.com/",
+  "pages": [
+   [
+    "https://regattapointecondos.com/",
+    0
+   ],
+   [
+    "https://regattapointecondos.com/floorplans/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "layouts_only"
+ },
+ {
+  "objectID": "tremezzo-on-the-lake",
+  "name": "Tremezzo on the Lake",
+  "website": "http://www.tremezzoonthelake.com/",
+  "pages": [
+   [
+    "http://www.tremezzoonthelake.com/",
+    0
+   ],
+   [
+    "http://www.tremezzoonthelake.com/floor-plans",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [
+   "tremezzoonthelakeapts.prospectportal.com"
+  ],
+  "n_rents": 0,
+  "status": "feed, no rent in text",
+  "verdict": "priced_source"
+ },
+ {
+  "objectID": "venture-on-wilson",
+  "name": "Venture on Wilson",
+  "website": "https://ventureresidences.com/",
+  "pages": [
+   [
+    "https://ventureresidences.com/",
+    8
+   ],
+   [
+    "https://www.ventureresidences.com/",
+    8
+   ],
+   [
+    "https://ventureresidences.com/availability",
+    19
+   ]
+  ],
+  "rents": [
+   {
+    "rent": 2249,
+    "text": "PORTAL LOG IN Newest Listings 201 S Elden St - 11 Flagstaff, AZ 86001 $2,249 TOTAL MONTHLY PRICE Total Monthly Price",
+    "page": "https://ventureresidences.com/"
+   },
+   {
+    "rent": 2023,
+    "text": "View Details Apply Now 3395 East Lockett Road - 4 Flagstaff, AZ 86004 $2,023 TOTAL MONTHLY PRICE Total Monthly Price",
+    "page": "https://ventureresidences.com/"
+   },
+   {
+    "rent": 1681,
+    "text": "Available NOW View Details Apply Now 6315 N 16th St Phoenix, AZ 85016 $1,681 TOTAL MONTHLY PRICE Total Monthly Price",
+    "page": "https://ventureresidences.com/"
+   },
+   {
+    "rent": 1649,
+    "text": "lable NOW View Details Apply Now 3432 N 12th Pl - 9 Phoenix, AZ 85014 $1,649 / MONTH 2 beds 1 bath 800 sqft. OK OK R",
+    "page": "https://ventureresidences.com/"
+   },
+   {
+    "rent": 1649,
+    "text": "able NOW View Details Apply Now 3432 N 12th Pl - 10 Phoenix, AZ 85014 $1,649 / MONTH 2 beds 1 bath 800 sqft. OK OK R",
+    "page": "https://ventureresidences.com/"
+   },
+   {
+    "rent": 1599,
+    "text": "able NOW View Details Apply Now 3432 N 12th Pl - 25 Phoenix, AZ 85014 $1,599 / MONTH 2 beds 1 bath 800 sqft. OK OK R",
+    "page": "https://ventureresidences.com/"
+   },
+   {
+    "rent": 1594,
+    "text": "e NOW View Details Apply Now 5245 E Thomas Rd - D25 Phoenix, AZ 85018 $1,594 / MONTH 1 bed 1 bath 582 sqft. OK OK Mo",
+    "page": "https://ventureresidences.com/"
+   },
+   {
+    "rent": 1594,
+    "text": "e NOW View Details Apply Now 5245 E Thomas Rd - D51 Phoenix, AZ 85018 $1,594 / MONTH 1 bed 1 bath 493 sqft. OK OK Fa",
+    "page": "https://ventureresidences.com/"
+   },
+   {
+    "rent": 2249,
+    "text": "PORTAL LOG IN Newest Listings 201 S Elden St - 11 Flagstaff, AZ 86001 $2,249 TOTAL MONTHLY PRICE Total Monthly Price",
+    "page": "https://www.ventureresidences.com/"
+   },
+   {
+    "rent": 2023,
+    "text": "View Details Apply Now 3395 East Lockett Road - 4 Flagstaff, AZ 86004 $2,023 TOTAL MONTHLY PRICE Total Monthly Price",
+    "page": "https://www.ventureresidences.com/"
+   },
+   {
+    "rent": 1681,
+    "text": "Available NOW View Details Apply Now 6315 N 16th St Phoenix, AZ 85016 $1,681 TOTAL MONTHLY PRICE Total Monthly Price",
+    "page": "https://www.ventureresidences.com/"
+   },
+   {
+    "rent": 1649,
+    "text": "lable NOW View Details Apply Now 3432 N 12th Pl - 9 Phoenix, AZ 85014 $1,649 / MONTH 2 beds 1 bath 800 sqft. OK OK R",
+    "page": "https://www.ventureresidences.com/"
+   }
+  ],
+  "feeds": [
+   "cdn.appfolio.com",
+   "neighborhoodmgmt.appfolio.com",
+   "www.appfolio.com"
+  ],
+  "n_rents": 35,
+  "status": "rent on page",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "willowbrook-apartments",
+  "name": "Willowbrook Apartments",
+  "website": "http://www.willowbrookapartmentstempe.com/",
+  "pages": [
+   [
+    "http://www.willowbrookapartmentstempe.com/",
+    0
+   ],
+   [
+    "https://www.willowbrookapartmentstempe.com/available-rentals/",
+    1
+   ]
+  ],
+  "rents": [
+   {
+    "rent": 1600,
+    "text": "athrooms, there is plenty of room to make this home your own. At just $1,600 per month, this is an opportunity you w",
+    "page": "https://www.willowbrookapartmentstempe.com/available-rentals/"
+   }
+  ],
+  "feeds": [],
+  "n_rents": 1,
+  "status": "no rent seen",
+  "verdict": "priced_source"
+ },
+ {
+  "objectID": "papago-park-village",
+  "name": "Papago Park Village",
+  "website": "http://papagoparkvillagetempe.com/",
+  "pages": [],
+  "rents": [],
+  "feeds": [],
+  "status": "robots",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "element-at-tempe-north-apartments",
+  "name": "Element at Tempe North Apartments",
+  "website": "https://www.elementtempenorth.com/?utm_knock=gmb",
+  "pages": [
+   [
+    "https://www.elementtempenorth.com/?utm_knock=gmb",
+    "empty"
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "vue-nineteen-01",
+  "name": "Vue Nineteen 01",
+  "website": "http://www.vuenineteen01.com/",
+  "pages": [
+   [
+    "http://www.vuenineteen01.com/",
+    0
+   ],
+   [
+    "http://www.vuenineteen01.com/floorplans.aspx",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [
+   "vuenineteen01.securecafe.com"
+  ],
+  "n_rents": 0,
+  "status": "feed, no rent in text",
+  "verdict": "layouts_only"
+ },
+ {
+  "objectID": "parkview-on-5th",
+  "name": "Parkview on 5th",
+  "website": "https://www.parkviewon5th.com/",
+  "pages": [
+   [
+    "https://www.parkviewon5th.com/",
+    "empty"
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "lyndon-lane-apartments",
+  "name": "Lyndon Lane Apartments",
+  "website": "http://www.lyndonlaneapts.com/",
+  "pages": [
+   [
+    "http://www.lyndonlaneapts.com/",
+    "empty"
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "the-atrium",
+  "name": "The Atrium",
+  "website": "https://liveatatriumtempe.com",
+  "pages": [
+   [
+    "https://liveatatriumtempe.com",
+    "empty"
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "del-toro-apartments",
+  "name": "Del Toro Apartments",
+  "website": "http://www.goldenresourcesgroup.com/id15.html",
+  "pages": [
+   [
+    "http://www.goldenresourcesgroup.com/id15.html",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-residences-on-ash",
+  "name": "The Residences on Ash",
+  "website": "https://www.theresidencesonash.com/",
+  "pages": [
+   [
+    "https://www.theresidencesonash.com/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "freight-tempe",
+  "name": "FREIGHT Tempe",
+  "website": "http://www.liveinfreight.com/",
+  "pages": [
+   [
+    "http://www.liveinfreight.com/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "manager_known_no_rent"
+ }
+]

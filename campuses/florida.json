@@ -1,0 +1,222 @@
+{
+ "name": "University of Florida",
+ "short": [
+  "Florida",
+  "UF"
+ ],
+ "city": "Gainesville",
+ "neighbor_cities": [
+  "Alachua",
+  "Archer",
+  "Newberry",
+  "Micanopy"
+ ],
+ "state": "FL",
+ "center": [
+  29.6475,
+  -82.344
+ ],
+ "core_radius_m": 2600,
+ "max_radius_m": 13000,
+ "pm_radius_m": 10000,
+ "neighborhoods": [
+  {
+   "name": "Midtown",
+   "center": [
+    29.6535,
+    -82.341
+   ],
+   "radius_m": 700
+  },
+  {
+   "name": "Downtown",
+   "center": [
+    29.6515,
+    -82.327
+   ],
+   "radius_m": 1000
+  },
+  {
+   "name": "Sorority Row SW 13th Street",
+   "center": [
+    29.634,
+    -82.339
+   ],
+   "radius_m": 1200
+  },
+  {
+   "name": "SW 13th Street South",
+   "center": [
+    29.6165,
+    -82.343
+   ],
+   "radius_m": 1500
+  },
+  {
+   "name": "Archer Road SW 23rd Terrace",
+   "center": [
+    29.6265,
+    -82.364
+   ],
+   "radius_m": 1300
+  },
+  {
+   "name": "SW 35th Place SW 27th Street",
+   "center": [
+    29.6165,
+    -82.365
+   ],
+   "radius_m": 1300
+  },
+  {
+   "name": "Butler Plaza Windmeadows",
+   "center": [
+    29.626,
+    -82.382
+   ],
+   "radius_m": 1400
+  },
+  {
+   "name": "SW 20th Avenue",
+   "center": [
+    29.635,
+    -82.383
+   ],
+   "radius_m": 1400
+  },
+  {
+   "name": "SW 34th Street",
+   "center": [
+    29.6475,
+    -82.374
+   ],
+   "radius_m": 1200
+  },
+  {
+   "name": "Williston Road",
+   "center": [
+    29.602,
+    -82.37
+   ],
+   "radius_m": 1600
+  },
+  {
+   "name": "Newberry Road Oaks Mall",
+   "center": [
+    29.656,
+    -82.411
+   ],
+   "radius_m": 1800
+  },
+  {
+   "name": "Tower Road",
+   "center": [
+    29.63,
+    -82.42
+   ],
+   "radius_m": 2200
+  },
+  {
+   "name": "NW 13th Street",
+   "center": [
+    29.674,
+    -82.339
+   ],
+   "radius_m": 1700
+  },
+  {
+   "name": "NW 34th Street",
+   "center": [
+    29.68,
+    -82.37
+   ],
+   "radius_m": 2300
+  },
+  {
+   "name": "NW 43rd Street Millhopper",
+   "center": [
+    29.698,
+    -82.388
+   ],
+   "radius_m": 2200
+  },
+  {
+   "name": "East Gainesville",
+   "center": [
+    29.648,
+    -82.302
+   ],
+   "radius_m": 2000
+  }
+ ],
+ "subreddits": [
+  "ufl",
+  "GNV"
+ ],
+ "city_words": [
+  "gainesville",
+  "gnv",
+  "uf",
+  "fl"
+ ],
+ "rcp_urls": [
+  "https://www.rentcollegepads.com/off-campus-housing/university-of-florida/search"
+ ],
+ "ocp_base": "https://housing.offcampus.ufl.edu",
+ "extra_pm_sites": [
+  "https://www.trimarkproperties.com/",
+  "https://colliercompanies.com/",
+  "https://www.cmcapt.com/",
+  "https://www.swamprentals.com/",
+  "https://gore-rabell.com/",
+  "https://www.bosshardtpm.com/",
+  "https://www.rentfloridarealty.com/",
+  "https://www.rentnorthfl.com/",
+  "https://saulsilber.com/",
+  "https://gatorrentals.com/",
+  "https://www.cmsflorida.com/"
+ ],
+ "walk_target": {
+  "kind": "polygon",
+  "note": "Main campus = classroom core: West University Avenue (N), Southwest 13th Street (E), Archer Road (S), Gale Lemerand Drive (W). UF's Campus Framework Plan places academic and research facilities east of Gale Lemerand Drive, along the north-south Academic Walk from the historic core to the south edge of UF Health. Left out: O'Connell Center / athletics west of Gale Lemerand, Lake Alice, the agricultural and research land to SW 34th St, the law school (Village Dr), Lake Wauburg, East Campus. Corners are OSM intersection nodes (campus_geofence.py, 2026-12-15); Archer Rd bends 124 m off the straight edge, so its bend (OSM carriageway midpoint) is a fifth corner added by hand.",
+  "points": [
+   [
+    29.652098,
+    -82.349696
+   ],
+   [
+    29.652061,
+    -82.339343
+   ],
+   [
+    29.642138,
+    -82.339368
+   ],
+   [
+    29.63962,
+    -82.342
+   ],
+   [
+    29.636783,
+    -82.350198
+   ]
+  ],
+  "edge_names": [
+   "west_university_avenue",
+   "southwest_13th_street",
+   "archer_road",
+   "archer_road",
+   "gale_lemerand_drive"
+  ]
+ },
+ "neighborhood_sources": {
+  "note": "UF Off Campus Life Housing Locator (housing.offcampus.ufl.edu, lead list) own neighbourhood tags: Midtown, 13th Street, Archer Road, Downtown, Newberry Road, NW Gainesville (2026-12-15). SW 20th Avenue, SW 34th Street, SW 35th Place / SW 27th Street, Butler Plaza / Windmeadows, Williston Road, Tower Road, SW 13th Street South, NW 34th / 43rd Street and East Gainesville: street clusters in the 402 in-range directory rows, named by street. Sorority Row: local manager area name (swamprentals.com, trimarkproperties.com)."
+ },
+ "roster_top_n": 400,
+ "ils_hosts": [
+  "bexrealty.com",
+  "condosingainesville.com",
+  "dawnrealtygainesville.com",
+  "savvygainesville.com"
+ ]
+}

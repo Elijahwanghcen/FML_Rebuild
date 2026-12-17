@@ -1,0 +1,401 @@
+# University of Florida - QC report (2026-12-16)
+
+- buildings: **332**  by type: {'student_housing': 84, 'apartment': 181, 'condo': 66, 'co_op': 1}
+- by area: {'Sorority Row SW 13th Street': 31, 'Midtown': 56, 'Downtown': 30, 'Archer Road SW 23rd Terrace': 48, 'SW 13th Street South': 22, 'SW 20th Avenue': 5, 'SW 34th Street': 7, 'SW 35th Place SW 27th Street': 3, None: 38, 'Butler Plaza Windmeadows': 24, 'Newberry Road Oaks Mall': 23, 'NW 13th Street': 28, 'NW 34th Street': 8, 'NW 43rd Street Millhopper': 4, 'Tower Road': 3, 'East Gainesville': 2}
+- coord methods: {'nad_address+footprint_centroid': 256, 'places_pin+footprint_centroid': 34, 'nad_address_point': 3, 'pin_unverified': 4, 'parcel_centroid': 1, 'census_geocoder': 34}
+- with amenities: 228  (median 8)
+- price status: {'not_publicly_listed': 124, 'listed': 195, 'not_scraped': 13}  unit rows: 3385
+- with aliases: 224
+- held back from publishing (publish_hold): 50
+
+## Coordinates needing a manual right-click check
+
+- The Enclave (3000 SW 35th Place, Gainesville, FL) - nad_address+footprint_centroid
+- The Standard at Gainesville (1360 West University Avenue, Gainesville, FL) - nad_address+footprint_centroid
+- Oakbrook Walk Condominiums (1331 SW 13th St, Gainesville, FL) - nad_address+footprint_centroid
+- Sweetwater Gainesville (1225 West University Avenue, Gainesville, FL) - nad_address+footprint_centroid
+- The Wynwood (3461 SW 2nd Ave, Gainesville, FL) - nad_address+footprint_centroid
+- Hideaway Gainesville (2800 SW Williston Rd, Gainesville, FL) - nad_address+footprint_centroid
+- Legacy at Fort Clarke (1505 Fort Clarke Blvd, Gainesville, FL) - nad_address+footprint_centroid
+- University Commons (2601 SW Archer Rd, Gainesville, FL) - nad_address+footprint_centroid
+- Countryside at the University Condominiums (4000 SW 23RD ST, Gainesville, FL) - nad_address+footprint_centroid
+- Windsor Park Condominiums (3705 SW 27TH ST, Gainesville, FL) - nad_address+footprint_centroid
+- Spyglass Apartments (701 SW 62nd Blvd, Gainesville, FL) - nad_address+footprint_centroid
+- The Hammocks Off Newberry (7301 W University Ave, Gainesville, FL) - nad_address+footprint_centroid
+- Aqua at Windmeadows (3700 Windmeadows Blvd, Gainesville, FL) - nad_address+footprint_centroid
+- Canopy Apartments (4400 SW 20th Ave, Gainesville, FL) - nad_address+footprint_centroid
+- Diamond Village (1498 Diamond Rd, Gainesville, FL 32603, USA) - nad_address+footprint_centroid
+- Oxford Terrace Condominiums (835 SW 9th St, Gainesville, FL) - nad_address+footprint_centroid
+- The Craftsman (405 NW 19th St, Gainesville, FL 32603) - nad_address+footprint_centroid
+- The Bartram Apartments (2337 SW Archer Rd, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Treehouse Village Condominiums (109 SE 16TH AVE, Gainesville, FL) - nad_address+footprint_centroid
+- Tanglewood Village (2901 SW 13th St, Gainesville, FL) - nad_address+footprint_centroid
+- Arbor Apartments (2411 SW 35th Place, Gainesville, FL) - nad_address+footprint_centroid
+- Treebecka Park Apartments (6400 SW 20th Avenue, Gainesville, FL) - nad_address+footprint_centroid
+- Mount Vernon Apartments (2370 SW Archer Rd, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Bivens Cove (3301 SW 13th St., Gainesville, FL) - nad_address+footprint_centroid
+- Hidden Village (2725 SW 27th Avenue, Gainesville, FL) - nad_address+footprint_centroid
+- Bridgelight Apartments (3006 SW 23rd Street, Gainesville, FL) - nad_address+footprint_centroid
+- Casablanca East Condominiums (2635 SW 35TH PL, Gainesville, FL) - nad_address+footprint_centroid
+- Eagle Trace Townhomes (1581 NW 29TH RD, Gainesville, FL) - nad_address+footprint_centroid
+- Chase Hollow Condominiums (2942 SW 35TH PL, Gainesville, FL) - nad_address+footprint_centroid
+- Casablanca West (2735 SW 35th Place, Gainesville, FL) - nad_address+footprint_centroid
+- Kensington North Condominiums (3930 SW 20th Ave, Gainesville, FL) - nad_address+footprint_centroid
+- Hunter's Run Apartments (2600 SW Williston Rd, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Stoneridge Apartments (3800 SW 34th St, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Centric on 34th (3415 SW 39 Blvd, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Greenwich Green (3515 SW 39th Boulevard, Gainesville, FL) - nad_address+footprint_centroid
+- Uptown Village Apartments (3780 NW 24th Blvd, Gainesville, FL 32605, USA) - nad_address+footprint_centroid
+- The Laurels (4455 SW 34th St., Gainesville, FL) - nad_address+footprint_centroid
+- Forest View (1000 SW 62nd Blvd, Gainesville, FL) - nad_address+footprint_centroid
+- The Collective at Archer (7000 SW 91 St, Gainesville, FL) - pin_unverified
+- Noble on Newberry (658 NW 120th Ter, Gainesville, FL) - pin_unverified
+- Silver Creek Apartments (3009 SW Archer Rd, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- The Carson Apartments (2340 SW 32 Pl, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Grantwood Condominiums (2508 SW 35TH PL, Gainesville, FL) - nad_address+footprint_centroid
+- Hickory Place Apartments (2323 SW 35th Pl, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Foxmoor Condominiums (3600 SW 19TH AVE, Gainesville, FL) - nad_address+footprint_centroid
+- Arbor East Apartments (2335 SW 35th Pl, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- The Polos of Gainesville (2330 SW Williston Rd, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Pointe 23 (740 NE 23rd Ave, Gainesville, FL 32609, USA) - nad_address+footprint_centroid
+- Aspen Ridge Apartments (3813 SW 34th St, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Mill Run Condominiums (2127 SW 39TH DR, Gainesville, FL) - nad_address+footprint_centroid
+- Addison Lane Apartments (4117 SW 20th Ave, Gainesville, FL 32607, USA) - nad_address+footprint_centroid
+- Marchwood Condominiums (4431 SW 21ST LN, Gainesville, FL) - nad_address+footprint_centroid
+- Whisperwood Apartments (4100 NW 28th Ln, Gainesville, FL 32606, USA) - nad_address+footprint_centroid
+- Reserve At Kanapaha (4440 SW Archer Rd, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- Lakewood Villas Apartments (700 SW 62nd Blvd, Gainesville, FL 32607, USA) - nad_address+footprint_centroid
+- Pinewood I (4400 NW 39th Ave, Gainesville, FL 32606, USA) - nad_address+footprint_centroid
+- Lake Crossing Apartments (4000 NW 51st St, Gainesville, FL 32606, USA) - nad_address+footprint_centroid
+- North Pointe Villas (6535 NW 25th Terrace, Gainesville, FL) - pin_unverified
+- Bellamay Grand Apartments (2625 SW 75th St, Gainesville, FL 32608, USA) - nad_address+footprint_centroid
+- MAA Steeplegate (1105 Fort Clarke Blvd, Gainesville, FL 32606, USA) - nad_address+footprint_centroid
+- Brookwood Terrace Apartments (2601 NW 23rd Blvd, Gainesville, FL 32605, USA) - nad_address+footprint_centroid
+- Woodland Villas (5950 SW 20th Ave, Gainesville, FL 32607, USA) - nad_address+footprint_centroid
+- Natura by Murbeck (6255 SW 12th Circle, Gainesville, FL) - pin_unverified
+- Pinewood II (4151 NW 43rd St, Gainesville, FL 32606, USA) - nad_address+footprint_centroid
+- Residences at Markets West (7400 SW 13th Rd, Gainesville, FL 32607, USA) - nad_address+footprint_centroid
+- Creeks Edge Condominiums (1810 NW 23RD BLVD, Gainesville, FL) - nad_address+footprint_centroid
+- Oak Gate Condominiums (669 NW 29th Ave, Gainesville, FL 32609, USA) - nad_address+footprint_centroid
+- Madison Cove (5500 SW Archer Rd, Gainesville, FL) - nad_address+footprint_centroid
+- Lockwood Villas (900 SW 62nd Blvd, Gainesville, FL 32607, USA) - nad_address+footprint_centroid
+
+## Listings likely undercounted (feed platform with no adapter rows, or page shows more prices than rows)
+
+listing source per building: {'none': 95, 'text_plan_list': 73, 'entrata_pp': 42, 'appfolio_smart': 27, 'range_fallback': 19, 'sightmap': 19, 'entrata_fp_cards': 12, 'rentcafe_fp_detail': 10, 'rentcafe_cards': 8, 'jsonld_offers': 4, 'rentcafe_inline': 4, 'jonah_detail_json': 4, 'landmark': 3, 'acc_lightning': 3, 'ion_wp': 2, 'gogetter_wc_floorplans': 2, 'duda_appfolio_feed': 2, 'repli360_feed': 1, 'leaseleads_embed': 1, 'g5_sniff': 1}
+
+- College Park at Midtown - 17 rows via entrata_pp - page_shows_72_distinct_prices_vs_17_rows - tried: jsonld_floorplans=0, jsonld_offers=0, entrata_pp=17
+- Nine31 Apartments - 15 rows via range_fallback - plan_images_check_by_eye:6 - tried: jsonld_floorplans=0, jsonld_offers=0, entrata_pp=9, text_plan_list=0, range_fallback=6
+- Hub University - 414 rows via sightmap - adapter_rows_unpriced_but_page_shows_prices - tried: sightmap=414, jsonld_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=0, sightmap=414, sightmap=414, no_public_pricing_check=0
+- Hub 3rd Ave. - 661 rows via sightmap - adapter_rows_unpriced_but_page_shows_prices - tried: sightmap=661, jsonld_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=0, sightmap=661, sightmap=661, sightmap=661, sightmap=661, no_public_pricing_check=0
+- Lark Gainesville - 2 rows via ion_wp - page_shows_9_distinct_prices_vs_2_rows - tried: jsonld_floorplans=0, jsonld_offers=0, ion_wp=2
+- Alight Gainesville - 5 rows via text_plan_list - plan_images_missing:1/5 - tried: jsonld_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=5
+- The Continuum - 1 rows via text_plan_list - page_shows_8_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: jsonld_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=1
+- Looking Glass - 45 rows via text_plan_list - plan_images_missing:16/45; plan_images_check_by_eye:26 - tried: appfolio_smart=0, jsonld_floorplans=0, jsonld_offers=0, text_plan_list=45
+- Highbranch Gainesville - 10 rows via text_plan_list - plan_images_missing:9/10 - tried: entrata_pp=0, text_plan_list=10
+- The Metropolitan Gainesville - 14 rows via landmark - page_shows_34_distinct_prices_vs_14_rows - tried: landmark=14
+- Midtown Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_2_plan_images_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Sweetwater Gainesville - 15 rows via entrata_pp - page_shows_42_distinct_prices_vs_15_rows - tried: entrata_pp=15
+- Campus View Condominiums - 0 rows via text_plan_list - plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: text_plan_list=2, no_public_pricing_check=0
+- Nantucket Walk Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Griffin - 18 rows via range_fallback - plan_images_missing:7/18 - tried: entrata_pp=0, text_plan_list=11, range_fallback=7
+- Seagle Building - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Palms Condominiums - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: appfolio_smart=0, jsonld_floorplans=0, jsonld_offers=0, text_plan_list=1, no_public_pricing_check=0
+- Campus Edge Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Country Village - 4 rows via text_plan_list - plan_images_missing:4/4 - tried: jsonld_floorplans=0, jsonld_offers=0, text_plan_list=4, no_public_pricing_check=0
+- Hideaway Gainesville - 0 rows via None - feed_platform_but_no_adapter_rows:entrata,jsonld_floorplan; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_floorplans=0, jsonld_offers=0, entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- Cabana Beach - 11 rows via text_plan_list - plan_images_missing:11/11 - tried: jsonld_floorplans=11, jsonld_offers=0, entrata_pp=0, text_plan_list=11
+- The Row - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,entrata,jsonld_floorplan; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: jsonld_floorplans=0, jsonld_offers=0, entrata_pp=0, realpage_sniff=0, realpage_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- St. Charles Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- University Commons - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- Camelot Apartments - 7 rows via appfolio_smart - plan_images_missing:7/7 - tried: jonah_detail_json=5, jsonld_floorplans=5, entrata_pp=0, text_plan_list=7, appfolio_smart=7, appfolio_smart=7, jonah_detail_json=0, jonah_detail_json=0, jonah_detail_json=0, jonah_detail_json=0
+- Countryside at the University Condominiums - 0 rows via text_plan_list - plan_images_missing:7/7 - tried: text_plan_list=7, no_public_pricing_check=0
+- Windsor Park Condominiums - 0 rows via text_plan_list - plan_images_check_by_eye:9 - tried: text_plan_list=10, no_public_pricing_check=0
+- University Terrace West Condominiums - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- The Hammocks on 20th - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: jonah_detail_json=1, jsonld_floorplans=1, jsonld_offers=0, entrata_pp=0, text_plan_list=1, appfolio_smart=2, appfolio_smart=2
+- The Hammocks on 34th - 1 rows via appfolio_smart - plan_images_check_by_eye:1 - tried: jonah_detail_json=1, jsonld_floorplans=1, jsonld_offers=0, entrata_pp=0, text_plan_list=1, appfolio_smart=1, appfolio_smart=1
+- The Hammocks Off Newberry - 3 rows via appfolio_smart - plan_images_check_by_eye:3 - tried: jonah_detail_json=3, jsonld_floorplans=3, entrata_pp=0, text_plan_list=6, appfolio_smart=3, appfolio_smart=3
+- Windsor Hall Dorms - 11 rows via range_fallback - plan_images_missing:1/11 - tried: jsonld_floorplans=10, jsonld_offers=0, entrata_pp=0, text_plan_list=0, range_fallback=1
+- Magnolia Street Residences - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Anthem House - 4 rows via text_plan_list - plan_images_missing:2/4; plan_images_check_by_eye:2 - tried: entrata_pp=0, text_plan_list=4, no_public_pricing_check=0
+- Alma Gainesville - 8 rows via text_plan_list - plan_images_check_by_eye:8 - tried: jsonld_floorplans=0, jsonld_offers=0, text_plan_list=8
+- Ridgemar Commons - 5 rows via range_fallback - plan_images_missing:1/5; plan_images_check_by_eye:1 - tried: jsonld_floorplans=3, text_plan_list=2, range_fallback=2
+- Aqua at Windmeadows - 3 rows via text_plan_list - plan_images_check_by_eye:3 - tried: g5_sniff=20, text_plan_list=3
+- Madison on 20th Apartments - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Campus View South Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Row on 3rd - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, realpage_sniff=0, realpage_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- Diamond Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: university_rates=0, text_plan_list=0, no_public_pricing_check=0
+- Woodbury Row - 10 rows via appfolio_smart - plan_images_missing:10/10 - tried: appfolio_smart=10, jsonld_floorplans=0, jsonld_offers=0
+- The Row on 7th - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, realpage_sniff=0, realpage_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- Oxford Terrace Condominiums - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Summit House Condominiums - 0 rows via text_plan_list - plan_images_missing:6/6 - tried: text_plan_list=6, no_public_pricing_check=0
+- The Hammocks off 6th - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: jonah_detail_json=3, jsonld_floorplans=3, entrata_pp=0, text_plan_list=3, appfolio_smart=2, appfolio_smart=2
+- The Hammocks by Butler - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: jonah_detail_json=2, jsonld_floorplans=2, entrata_pp=0, text_plan_list=1, appfolio_smart=2, appfolio_smart=2, jonah_detail_json=1
+- RISE 34th - 4 rows via text_plan_list - plan_images_missing:2/4; plan_images_check_by_eye:1 - tried: entrata_pp=0, text_plan_list=4, no_public_pricing_check=0
+- University Terrace Condominiums - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- StadiumHouse - 14 rows via range_fallback - plan_images_missing:6/14 - tried: entrata_pp=0, text_plan_list=8, range_fallback=6
+- Ufora Gainesville - 15 rows via text_plan_list - layout_qc:page_shows_17_plan_images_rows_have_no_plan_names - tried: entrata_pp=0, text_plan_list=15, no_public_pricing_check=0
+- Cooperative Living Organization - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- The Row on 5th - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, realpage_sniff=0, realpage_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- Centro - 45 rows via text_plan_list - plan_images_missing:16/45; plan_images_check_by_eye:26 - tried: appfolio_smart=0, text_plan_list=45
+- Destiny at UF Condominiums - 0 rows via text_plan_list - plan_images_missing:2/2 - tried: text_plan_list=2, no_public_pricing_check=0
+- The Quad - 45 rows via text_plan_list - plan_images_missing:16/45; plan_images_check_by_eye:26 - tried: appfolio_smart=0, jsonld_floorplans=0, jsonld_offers=0, text_plan_list=45
+- Gator View - 45 rows via text_plan_list - plan_images_missing:15/45; plan_images_check_by_eye:27 - tried: appfolio_smart=0, text_plan_list=45
+- Third Place at Midtown - 3 rows via text_plan_list - plan_images_missing:3/3 - tried: jsonld_floorplans=1, jsonld_offers=0, text_plan_list=3
+- Gator Park - 45 rows via text_plan_list - plan_images_missing:15/45; plan_images_check_by_eye:27 - tried: appfolio_smart=0, text_plan_list=45
+- Upper Westside - 22 rows via text_plan_list - plan_images_missing:13/22 - tried: jsonld_floorplans=0, jsonld_offers=0, rentcafe_ysi=0, text_plan_list=22
+- Old Row at Ivy House - 36 rows via entrata_pp - plan_images_missing:10/36 - tried: entrata_pp=0, entrata_pp=36
+- The Craftsman - 45 rows via text_plan_list - plan_images_missing:16/45; plan_images_check_by_eye:26 - tried: appfolio_smart=0, text_plan_list=45
+- Campus Walk Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Campus Point Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Somerset Village Condominiums - 0 rows via text_plan_list - plan_images_missing:2/3 - tried: text_plan_list=3, no_public_pricing_check=0
+- Corry Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: university_rates=0, text_plan_list=0, no_public_pricing_check=0
+- Union Street Station Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Treehouse Village Condominiums - 0 rows via None - feed_platform_but_no_adapter_rows:knock,realpage,g5; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_3_plan_images_rows_0 - tried: g5_sniff=0, entrata_pp=0, realpage_sniff=0, g5_sniff=0, knock_doorway=0, text_plan_list=0, no_public_pricing_check=0
+- Tanglewood Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: university_rates=0, text_plan_list=0, no_public_pricing_check=0
+- Liv Apartments - 4 rows via duda_appfolio_feed - plan_images_missing:4/4 - tried: duda_appfolio_feed=4, appfolio_smart=4, jsonld_floorplans=0, jsonld_offers=0
+- Redpoint Gainesville - 4 rows via ion_wp - layout_qc:page_shows_6_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=0, jsonld_offers=0, ion_wp=4
+- City Place at Celebration Pointe Apartments - 7 rows via jsonld_offers - plan_images_missing:7/7 - tried: jonah_detail_json=5, jsonld_floorplans=5, jsonld_offers=7
+- Bentwood Apartments - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Rockwood Villas Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Roberts Stadium Club - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Old Row on 12th - 12 rows via entrata_pp - plan_images_missing:4/12 - tried: jsonld_floorplans=4, jsonld_offers=0, entrata_pp=0, entrata_pp=12
+- Bella Vista Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Gator Palms Apartments - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- The Heights - College Park at Midtown - 17 rows via entrata_pp - page_shows_72_distinct_prices_vs_17_rows - tried: entrata_pp=17
+- Jackson Square Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Lionsgate Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Parkside Apartments - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Colony 33 - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- St. Croix Apartments - 0 rows via text_plan_list - plan_images_missing:3/3 - tried: text_plan_list=3
+- Ansley Terrace Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Reef - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Madison Manor Apartments - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- The Osler Apartments - 2 rows via appfolio_smart - page_shows_9_distinct_prices_vs_2_rows; plan_images_missing:2/2 - tried: appfolio_smart=2
+- University Park Studios - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Palm Bay Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Williamsburg Village Apartments - 0 rows via text_plan_list - plan_images_missing:3/3 - tried: text_plan_list=3, no_public_pricing_check=0
+- The Commons - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2, jsonld_floorplans=2, jsonld_offers=2
+- Skyglass Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Georgetown Apartments - 1 rows via range_fallback - plan_images_check_by_eye:1; layout_qc:page_shows_2_plan_images_rows_have_no_plan_names - tried: text_plan_list=0, range_fallback=1
+- Villa Ravine Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_3_plan_images_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Bivens Lake Estates South Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Lofts Oasis Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Casablanca East Condominiums - 0 rows via text_plan_list - plan_images_missing:2/6; plan_images_check_by_eye:4 - tried: text_plan_list=6, no_public_pricing_check=0
+- Eagle Trace Townhomes - 0 rows via text_plan_list - plan_images_missing:4/4 - tried: text_plan_list=4, no_public_pricing_check=0
+- Chase Hollow Condominiums - 0 rows via text_plan_list - plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: text_plan_list=2, no_public_pricing_check=0
+- Casablanca West - 3 rows via text_plan_list - plan_images_missing:3/3; layout_qc:page_shows_2_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=3, jsonld_offers=0, text_plan_list=3
+- Victoria Station Condominiums - 0 rows via text_plan_list - plan_images_missing:2/2 - tried: text_plan_list=2, no_public_pricing_check=0
+- The Ridge - 6 rows via range_fallback - plan_images_missing:3/6; layout_qc:page_shows_3_plan_images_rows_have_no_plan_names - tried: webflow_cms_floorplans=0, jsonld_floorplans=3, jsonld_offers=0, entrata_pp=0, text_plan_list=0, range_fallback=3
+- Kensington North Condominiums - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Hunter's Run Apartments - 6 rows via text_plan_list - plan_images_missing:4/6; plan_images_check_by_eye:2 - tried: g5_sniff=2, text_plan_list=6
+- Cottage Grove at Gainesville - 12 rows via text_plan_list - plan_images_check_by_eye:12 - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=12
+- Centric on 34th - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: jonah_detail_json=3, appfolio_smart=3
+- Uptown Village Apartments - 47 rows via sightmap - plan_images_missing:1/47 - tried: sightmap=47, knock_doorway=0, repli360_feed=17
+- The Gardens - 9 rows via text_plan_list - plan_images_missing:9/9; layout_qc:page_shows_26_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=9, jsonld_offers=0, entrata_pp=0, text_plan_list=9
+- The Collective at Archer - 1 rows via range_fallback - plan_images_missing:1/1; layout_qc:page_shows_6_plan_images_rows_have_no_plan_names - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- Gertner Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Galen Apartments - 2 rows via range_fallback - plan_images_missing:1/2 - tried: appfolio_smart=0, entrata_pp=0, text_plan_list=1, appfolio_smart=0, range_fallback=1
+- Center Court Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Cottages at Depot Park - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Square One Apartment Homes - 2 rows via rentcafe_cards - layout_qc:page_shows_5_plan_images_rows_have_no_plan_names - tried: knock_doorway=0, rentcafe_cards=2, rentcafe_inline=2, jsonld_floorplans=2
+- Charleston Place Condominiums - 0 rows via text_plan_list - plan_images_missing:5/5 - tried: text_plan_list=5, no_public_pricing_check=0
+- Towne Parc Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Capstone Quarters Condominiums - 0 rows via text_plan_list - plan_images_missing:1/6; plan_images_check_by_eye:5 - tried: text_plan_list=6, no_public_pricing_check=0
+- The Lofts - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3, jsonld_floorplans=2, jsonld_offers=2
+- Silver Creek Apartments - 6 rows via appfolio_smart - plan_images_missing:6/6 - tried: appfolio_smart=6
+- The Carson Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Grantwood Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hickory Place Apartments - 4 rows via rentcafe_fp_detail - plan_images_missing:4/4 - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=4
+- Foxmoor Condominiums - 0 rows via text_plan_list - plan_images_missing:1/3; plan_images_check_by_eye:2 - tried: text_plan_list=3, no_public_pricing_check=0
+- Isabella Park Condominiums - 0 rows via text_plan_list - plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: text_plan_list=2, no_public_pricing_check=0
+- Pinnacle Point - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: jsonld_floorplans=1, jsonld_offers=0, text_plan_list=1
+- The Park - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4, jsonld_floorplans=3, jsonld_offers=3
+- The Point Apartments - 21 rows via appfolio_smart - plan_images_missing:21/21 - tried: appfolio_smart=21, jsonld_floorplans=5, jsonld_offers=5
+- Plaza Royale - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Pointe 23 - 2 rows via text_plan_list - plan_images_missing:2/2; layout_qc:page_shows_2_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=2, jsonld_offers=0, text_plan_list=2
+- Villas of Mill Run - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: jsonld_floorplans=1, jsonld_offers=0, text_plan_list=1
+- Oak Glade Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Mallorca Square Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Cypress Glen Apartments - 5 rows via range_fallback - plan_images_missing:3/5; plan_images_check_by_eye:2 - tried: text_plan_list=3, range_fallback=2
+- Aspen Ridge Apartments - 4 rows via range_fallback - plan_images_missing:3/4; plan_images_check_by_eye:1; layout_qc:page_shows_2_plan_images_rows_have_no_plan_names - tried: entrata_pp=0, text_plan_list=0, range_fallback=4
+- Mill Run Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Silver Springs Apartments - 3 rows via appfolio_smart - page_shows_12_distinct_prices_vs_3_rows; plan_images_missing:2/3; plan_images_check_by_eye:1 - tried: appfolio_smart=3
+- Brighton Park Condominiums - 0 rows via text_plan_list - plan_images_missing:6/6 - tried: text_plan_list=6, no_public_pricing_check=0
+- Marchwood Condominiums - 0 rows via text_plan_list - plan_images_missing:3/3 - tried: text_plan_list=3, no_public_pricing_check=0
+- Southfork Oaks Condominiums - 0 rows via text_plan_list - plan_images_missing:3/3 - tried: text_plan_list=3, no_public_pricing_check=0
+- Whisperwood Apartments - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Reserve At Kanapaha - 6 rows via text_plan_list - plan_images_missing:3/6; plan_images_check_by_eye:3 - tried: g5_sniff=2, text_plan_list=6
+- Pinewood I - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Pinewood Terrace - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Oaks Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Villas at Ashton Square - 5 rows via appfolio_smart - plan_images_missing:4/5 - tried: appfolio_smart=5, jsonld_offers=0
+- North Pointe Villas - 16 rows via text_plan_list - plan_images_missing:14/16 - tried: appfolio_smart=0, jsonld_floorplans=0, jsonld_offers=0, text_plan_list=16
+- Bellamay Grand Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Brick House Villas - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Centerpoint Apartments - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- The Seaboard Apartments - 2 rows via range_fallback - plan_images_missing:1/2; plan_images_check_by_eye:1 - tried: appfolio_smart=0, entrata_pp=0, text_plan_list=1, appfolio_smart=0, appfolio_smart=0, range_fallback=1
+- Brandywine Condominiums - 0 rows via text_plan_list - plan_images_missing:4/4 - tried: text_plan_list=4, no_public_pricing_check=0
+- Hammocks at Camelot - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: jsonld_floorplans=1, text_plan_list=0, appfolio_smart=2, appfolio_smart=2
+- Garland Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hamlet Cove Apartments - 1 rows via text_plan_list - adapter_rows_unpriced_but_page_shows_prices - tried: text_plan_list=1, no_public_pricing_check=0
+- Brookwood Terrace Apartments - 5 rows via range_fallback - plan_images_missing:1/5 - tried: text_plan_list=4, range_fallback=1
+- Cypress Villas - 7 rows via appfolio_smart - plan_images_missing:7/7 - tried: appfolio_smart=7
+- Chelsea Lane Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Greenbriar Terrace Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Woodsedge South Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hawthorne Reserve Condominiums - 0 rows via text_plan_list - plan_images_missing:4/4 - tried: text_plan_list=4, no_public_pricing_check=0
+- Magnolia Manor - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Southern Pines Apartments - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Serenola Pines Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, appfolio_smart=0, no_public_pricing_check=0
+- The Oasis Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Woodland Villas - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Linton Oaks - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Pinewood II - 1 rows via range_fallback - plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- MAA Magnolia Parke - 13 rows via sightmap - plan_images_missing:1/13 - tried: sightmap=13, jsonld_offers=0
+- Holly Heights - 0 rows via text_plan_list - plan_images_missing:3/3 - tried: text_plan_list=3, no_public_pricing_check=0
+- Tower 24 Apartments - 1 rows via range_fallback - plan_images_missing:1/1; layout_qc:page_shows_5_plan_images_rows_have_no_plan_names - tried: text_plan_list=0, range_fallback=1
+- Prairiewood Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Bailey Village - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Seventh Street Station Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Creeks Edge Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Robinsons Manor - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Third Avenue Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Wilbury Apartments - 1 rows via appfolio_smart - page_shows_10_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: appfolio_smart=1
+- Oak Gate Condominiums - 1 rows via appfolio_smart - page_shows_10_distinct_prices_vs_1_rows; plan_images_check_by_eye:1 - tried: appfolio_smart=1
+- Concordia Condominiums - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1
+- Southwood - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Lenox Corner - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Fairview Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Metro 39 Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_6_plan_images_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Fairmont Oaks - 0 rows via text_plan_list - plan_images_missing:1/1 - tried: text_plan_list=1
+- Rustic Springs Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Gator Place Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Creekside Villas Condo - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Bel Air Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hickory Hills Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Hailey Gardens Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Tower Oaks Glen Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Stadium Central - 45 rows via text_plan_list - plan_images_missing:16/45; plan_images_check_by_eye:26 - tried: appfolio_smart=0, text_plan_list=45
+- The Elizabeth Apartments - 2 rows via appfolio_smart - page_shows_10_distinct_prices_vs_2_rows; plan_images_check_by_eye:2 - tried: appfolio_smart=2
+- Lockwood Villas - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Old Row at Ansley's Way - 18 rows via range_fallback - plan_images_missing:6/18 - tried: jsonld_floorplans=4, entrata_pp=0, entrata_pp=12, text_plan_list=2, entrata_fp_cards=0, range_fallback=6
+- Old Row at Eastwood - 14 rows via range_fallback - plan_images_missing:4/14 - tried: entrata_pp=0, entrata_pp=12, text_plan_list=1, entrata_fp_cards=0, range_fallback=2
+- Kensington South Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Campus View North Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Tumblin Creek Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Oakbrook Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Pickwick Park Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Regents Park Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Lofts at West University Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Bivens Forest Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Bivens Lake Estates North Condominiums - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Katherine Apartments - 4 rows via appfolio_smart - plan_images_missing:3/4; plan_images_check_by_eye:1 - tried: appfolio_smart=4
+- Santa Fe Trace - 1 rows via duda_appfolio_feed - plan_images_missing:1/1 - tried: duda_appfolio_feed=1, appfolio_smart=1
+
+## No amenity data (site missing / blocked / condo without a page)
+
+- Campus View Condominiums - ok - None
+- Nantucket Walk Condominiums - not_crawled - None
+- St. Charles Condominiums - not_crawled - None
+- Countryside at the University Condominiums - ok - None
+- Windsor Park Condominiums - ok - None
+- University Terrace West Condominiums - ok - https://gideonpropertyservices.com/university-terrace-west/
+- Magnolia Street Residences - not_crawled - None
+- Campus View South Condominiums - not_crawled - None
+- Oxford Terrace Condominiums - ok - None
+- Summit House Condominiums - ok - None
+- University Terrace Condominiums - ok - None
+- Destiny at UF Condominiums - ok - None
+- Taylor Square Condominiums - ok - None
+- Campus Walk Apartments - ok - None
+- Campus Point Condominiums - not_crawled - None
+- Somerset Village Condominiums - ok - None
+- Union Street Station Condominiums - ok - None
+- Rockwood Villas Condominiums - not_crawled - None
+- Bella Vista Apartments - not_crawled - None
+- Jackson Square Condominiums - not_crawled - None
+- Lionsgate Condominiums - not_crawled - None
+- Parkside Apartments - ok - https://floorplans.collegemanor.org/
+- Colony 33 - not_crawled - None
+- St. Croix Apartments - ok - None
+- Ansley Terrace Apartments - not_crawled - None
+- The Reef - not_crawled - None
+- Madison Manor Apartments - ok - None
+- University Park Studios - not_crawled - None
+- Williamsburg Village Apartments - ok - https://www.wvgainesville.com/?switch_cls[id]=91631
+- Skyglass Apartments - ok - None
+- Bivens Lake Estates South Condominiums - ok - None
+- Lofts Oasis Condominiums - not_crawled - None
+- Casablanca East Condominiums - ok - None
+- Eagle Trace Townhomes - ok - None
+- Chase Hollow Condominiums - ok - None
+- Casablanca West - ok - None
+- Victoria Station Condominiums - ok - None
+- Kensington North Condominiums - ok - None
+- Gertner Apartments - not_crawled - None
+- Center Court Apartments - not_crawled - None
+- Cottages at Depot Park - ok - None
+- Charleston Place Condominiums - ok - None
+- Capstone Quarters Condominiums - ok - None
+- The Carson Apartments - no_website - https://www.thecarson.apartments/
+- Grantwood Condominiums - not_crawled - None
+- Foxmoor Condominiums - ok - None
+- Isabella Park Condominiums - ok - None
+- Pinnacle Point - ok - None
+- Plaza Royale - not_crawled - None
+- Pointe 23 - ok - None
+- Villas of Mill Run - ok - None
+- Oak Glade Apartments - not_crawled - None
+- Mallorca Square Condominiums - not_crawled - None
+- Mill Run Condominiums - ok - None
+- Brighton Park Condominiums - ok - None
+- Marchwood Condominiums - ok - None
+- Southfork Oaks Condominiums - ok - None
+- Oaks Condominiums - not_crawled - None
+- Brick House Villas - not_crawled - None
+- Centerpoint Apartments - ok - None
+- Brandywine Condominiums - ok - None
+- Garland Condominiums - not_crawled - None
+- Chelsea Lane Apartments - not_crawled - None
+- Greenbriar Terrace Condominiums - not_crawled - None
+- Woodsedge South Condominiums - not_crawled - None
+- Hawthorne Reserve Condominiums - ok - None
+- Magnolia Manor - ok - None
+- Southern Pines Apartments - ok - None
+- The Oasis Apartments - not_crawled - None
+- Woodland Villas - ok - None
+- Linton Oaks - no_website - https://www.hollyheightsapartments.com/
+- Holly Heights - ok - None
+- Prairiewood Condominiums - not_crawled - None
+- Bailey Village - not_crawled - None
+- Seventh Street Station Condominiums - not_crawled - None
+- Creeks Edge Condominiums - not_crawled - None
+- Third Avenue Apartments - not_crawled - None
+- Concordia Condominiums - ok - None
+- Fairview Apartments - not_crawled - None
+- Fairmont Oaks - ok - None
+- Rustic Springs Condominiums - not_crawled - None
+- Gator Place Condominiums - not_crawled - None
+- Creekside Villas Condo - not_crawled - None
+- Bel Air Apartments - not_crawled - None
+- Hickory Hills Apartments - not_crawled - None
+- Hailey Gardens Condominiums - not_crawled - None
+- Tower Oaks Glen Apartments - not_crawled - None
+- Lockwood Villas - not_crawled - None
+- Kensington South Condominiums - not_crawled - None
+- Campus View North Condominiums - not_crawled - None
+- Tumblin Creek Condominiums - not_crawled - None
+- Oakbrook Condominiums - not_crawled - None
+- Regents Park Condominiums - not_crawled - None
+- Lofts at West University Condominiums - not_crawled - None
+- Bivens Forest Condominiums - not_crawled - None
+- Bivens Lake Estates North Condominiums - not_crawled - None
+- The Mayfair - ok - https://mayfairgainesville.com/
+- Seasons at Midtown - not_crawled - None
+- Deerwood Apartments - not_crawled - None
+- The Grande at Gainesville - not_crawled - None
+- Asbury Park Apartments - not_crawled - None
+- Park 16th Apartments - not_crawled - None
+- Hayes House Apartments - not_crawled - None
+- Oak Ridge Apartments - not_crawled - None

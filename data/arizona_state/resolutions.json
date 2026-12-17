@@ -1,5 +1,5 @@
 {
- "_comment": "ASU Tempe identity decisions, 2026-12-14 (Claude, PLAYBOOK_1 5a). Website titles checked by plain HTTP; University Pointe location pages read for addresses. Same status codes as texas_am.",
+ "_comment": "ASU Tempe identity decisions, 2026-12-14 (Claude, PLAYBOOK Part 1 5a). Website titles checked by plain HTTP; University Pointe location pages read for addresses. Same status codes as texas_am.",
  "resolutions": [
   {
    "original_name": "Palo Verde East",
@@ -268,7 +268,7 @@
    "original_name": "Echo Tempe",
    "status": "KEEP",
    "website_url": null,
-   "reason": "evernest.co home page is the manager's generic site; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "reason": "evernest.co home page is the manager's generic site; URL cleared (PLAYBOOK Part 2 2a generic_page)",
    "floorplans_url": "https://www.zendoor.com/our-properties/echo-tempe",
    "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: Zendoor (manager) property page prints 'Rent Range $1395 - $1650' and 2BR/1BA 726 sf; one advertised-range row, not a unit. Its availability widget showed 0 units."
   },
@@ -276,7 +276,7 @@
    "original_name": "Moda Tempe",
    "status": "KEEP",
    "website_url": null,
-   "reason": "evernest.co home page is the manager's generic site; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "reason": "evernest.co home page is the manager's generic site; URL cleared (PLAYBOOK Part 2 2a generic_page)",
    "floorplans_url": "https://www.zendoor.com/our-properties/moda-tempe",
    "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: Zendoor property page 'Rent Range $1445 - $1845' for 1-2BR, 650-900 sf (20 units); one advertised-range row covering both bed types."
   },
@@ -284,14 +284,14 @@
    "original_name": "Roosevelt Place Apartments",
    "status": "KEEP",
    "website_url": null,
-   "reason": "cochranstevens.rent is the manager's generic home page; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "reason": "cochranstevens.rent is the manager's generic home page; URL cleared (PLAYBOOK Part 2 2a generic_page)",
    "publish_hold": "Not displayed yet: manager Arizona Investment & Management (site behind Cloudflare) has no unit listed (checked 2026-12-14); recheck later. Held 2026-12-15 (Elijah: leave off, deal later)."
   },
   {
    "original_name": "Greenhouse Apartments",
    "status": "KEEP",
    "website_url": null,
-   "reason": "trifecta-pm.com is the manager's generic home page; old name College Town Tempe's domain is for sale; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "reason": "trifecta-pm.com is the manager's generic home page; old name College Town Tempe's domain is for sale; URL cleared (PLAYBOOK Part 2 2a generic_page)",
    "floorplans_url": "https://www.kennethjamesrealty.com/tempe-condos-for-rent/",
    "listing_note": "Priced source found on the 2026-12-14 realtor pass: sierra_idx_feed (local_realtor). Realtor pass 2026-12-14: Kenneth James Realty Tempe condos-for-rent feed (Sierra IDX, ~17 pages, sale + rent cards; one shared scan per run), rent cards at 950 S Terrace Rd (exact roster address); unit-owner rentals. One listed_unit row per unit listed today; units come and go; none listed -> '(no active listings)' row."
   },
@@ -299,7 +299,7 @@
    "original_name": "The Modern Near ASU",
    "status": "KEEP",
    "website_url": null,
-   "reason": "madhern.com is a generic company page; URL cleared (PLAYBOOK_2 2a generic_page)",
+   "reason": "madhern.com is a generic company page; URL cleared (PLAYBOOK Part 2 2a generic_page)",
    "floorplans_url": "https://www.zendoor.com/our-properties/the%20modern",
    "listing_note": "Priced source found on the 2026-12-14 second pass: text_rows (first_party). Second pass 2026-12-14: Zendoor property page 'Rent Range $1225 - $1625', 2BR/1BA 810-860 sf; own site themoderntempe.com shows no open homes. One advertised-range row."
   },

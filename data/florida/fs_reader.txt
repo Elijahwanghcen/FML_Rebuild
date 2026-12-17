@@ -1,0 +1,15 @@
+
+
+def filtered_source(url, params):
+    """One building's plans out of a portal that mixes sister buildings (The Row on 5th and on 7th share one Entrata
+    portal; plan names start "R5-" / "R7-", UF 2026-12-15). Runs params.backend (DOM or HTTP) on url with
+    params.source_params and keeps the rows whose label matches the regex params.label_match. Opt-in by config."""
+    import listing_adapters as LA
+    r = LA._run({"backend": params["backend"], "url": url, "params": params.get("source_params") or {}})
+    rows, status = r if isinstance(r, tuple) else (r, "")
+    if not rows:
+        raise RuntimeError(f"{params['backend']}: {status or 'no rows'}")
+    return [x for x in rows if re.search(params["label_match"], x.get("unit_or_floorplan_label") or "")]
+
+
+HX.EXTRACTORS.setdefault("filtered_source", filtered_source)

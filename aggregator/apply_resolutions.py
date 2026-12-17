@@ -1,7 +1,7 @@
 """Apply hand-verified identity decisions to the roster (runs after select_roster, before enrichment).
 
 data/<campus>/resolutions.json holds one entry per problem building, written by a person or a research agent
-following docs/PLAYBOOK_1_DISCOVERY.md section 5b. Status codes:
+following docs/PLAYBOOK.md (Part 1) section 5b. Status codes:
   KEEP                 real community; set canonical name / website / addresses as given
   KEEP_UNIT_SOURCE     real community whose only source is one unit listing (broker, manager portal)
   ALIAS_TO             row describes another roster building: merge its names and URLs into that one, drop the row
@@ -36,6 +36,8 @@ def apply(cfg, roster, res, log):
     out, seen = [], {}
     for b in roster:
         r = by.get(b["canonical_name"])
+        if r and r["status"] == "REJECT_PROPERTY_ROW" and b.get("resolution_status") == "ADD" and b.get("entity_type") == "condo_community":
+            r = None        # a reviewed condo row that got its everyday name must not fall to the old rejection of a raw candidate (FIU 2026-12-16)
         if r:
             st = r["status"]
             b["resolution"] = {k: v for k, v in r.items() if k not in ("original_name",)}

@@ -1,0 +1,80 @@
+# Local managers pass: 16 AppFolio portals, RentManager feed (Live Close), 5 Duda feeds, GoGopher ShowMojo list (54 listings), Dinkytown Rentals pricing sheet (27 units), read in full and matched by address
+
+76 buildings, {'no_manager_feed': 43, 'manager_feed_read_no_vacancy': 33}
+
+- 924 17th Ave SE: no_manager_feed
+- Marcy Park Student Housing Co-op: manager_feed_read_no_vacancy
+- The Endurance: manager_feed_read_no_vacancy
+- Van Cleve Townhomes: no_manager_feed
+- Studio 622 4th St SE: no_manager_feed
+- Franklin Housing Cooperative: manager_feed_read_no_vacancy
+- Cozē Flats: no_manager_feed
+- 525 Tenth Apartments: no_manager_feed
+- 801 University Ave SE: manager_feed_read_no_vacancy
+- Yale Place: manager_feed_read_no_vacancy
+- St. Anthony Village Apartments: no_manager_feed
+- Nordic Court: no_manager_feed
+- Lauderdale Hollows Apartments: no_manager_feed
+- 925 4th St SE: no_manager_feed
+- Gopher Commons: no_manager_feed
+- 519 10th Ave SE: manager_feed_read_no_vacancy
+- 1122 Como Ave SE: no_manager_feed
+- Bina Apartments: no_manager_feed
+- 718 4th St SE: manager_feed_read_no_vacancy
+- 401 8th Ave SE: manager_feed_read_no_vacancy
+- 700 4th St SE: no_manager_feed
+- 1010 15th Ave SE: manager_feed_read_no_vacancy
+- 405 6th Ave SE: manager_feed_read_no_vacancy
+- 400 14th Ave SE: no_manager_feed
+- 1215 4th St SE: manager_feed_read_no_vacancy
+- 615 Ontario St SE: manager_feed_read_no_vacancy
+- Campus East Apartments: no_manager_feed
+- 11th on Campus: manager_feed_read_no_vacancy
+- 1202 7th St SE: manager_feed_read_no_vacancy
+- 1112 8th St SE: no_manager_feed
+- 1108 8th St SE: manager_feed_read_no_vacancy
+- The Burrow: manager_feed_read_no_vacancy
+- 8th on Campus: manager_feed_read_no_vacancy
+- 814 11th Ave SE: no_manager_feed
+- 707 University Ave SE: no_manager_feed
+- 326 6th Ave Apartments: no_manager_feed
+- University Court LLC: no_manager_feed
+- Five Twenty Apartments: manager_feed_read_no_vacancy
+- Archer Apartments: no_manager_feed
+- UofM Flats: no_manager_feed
+- Hennepin Apartments: manager_feed_read_no_vacancy
+- 9th Street Flats: no_manager_feed
+- Brick and Beam Flats: no_manager_feed
+- 237 Cecil St SE: manager_feed_read_no_vacancy
+- Milton Square: no_manager_feed
+- Alden Park Apartments: manager_feed_read_no_vacancy
+- 719 7th St SE: no_manager_feed
+- Santiago Apartments: no_manager_feed
+- Ashmore Apartments: no_manager_feed
+- The Elmroe Apartments: no_manager_feed
+- 409 University Ave SE: no_manager_feed
+- 301 University Ave SE: manager_feed_read_no_vacancy
+- Priscilla Standish Apartments: no_manager_feed
+- 514 5th St SE: manager_feed_read_no_vacancy
+- 606 7th St SE: no_manager_feed
+- 9th Street Lofts: no_manager_feed
+- 327 University Ave SE: manager_feed_read_no_vacancy
+- 4th on Campus: manager_feed_read_no_vacancy
+- 4th Street: manager_feed_read_no_vacancy
+- 624 4th Ave SE: no_manager_feed
+- Park Meadows: manager_feed_read_no_vacancy
+- Maple Oak Apartments: no_manager_feed
+- 330 8th St SE: manager_feed_read_no_vacancy
+- 310 Lofts: no_manager_feed
+- 319 Saint Anthony Ave: manager_feed_read_no_vacancy
+- 1108 4th St SE: no_manager_feed
+- 1115 4th St SE: manager_feed_read_no_vacancy
+- 315 11th Ave SE: no_manager_feed
+- 616 12th Ave SE: manager_feed_read_no_vacancy
+- 18 Arthur Ave SE: no_manager_feed
+- 1016 15th Ave SE: manager_feed_read_no_vacancy
+- 521 4th St SE: no_manager_feed
+- Como Apartments: manager_feed_read_no_vacancy
+- 330 5th Ave SE: no_manager_feed
+- 505 University Ave SE: no_manager_feed
+- 511 University Ave SE: no_manager_feed

@@ -1,0 +1,76 @@
+[
+ {
+  "name": "Aspen Ridge Apartments",
+  "backend": "text_rows",
+  "url": "https://apartmentsingainesville.com/apartments/aspen-ridge/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<name>Alpine|Belmont) (?P<beds>\\d) Bedrooms? (?P<baths>[\\d.]+) bath (?P<sqft>[\\d,]+) sq ft From \\$(?P<price>[\\d,]+)/mo"
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Continuum",
+  "backend": "text_rows",
+  "url": "https://continuumuf.com/floor-plans/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<beds>\\d)BR/(?P<baths>\\d)BA from \\$(?P<price>[\\d,]+) per bed",
+     "label": "{beds} Bed {baths} Bath"
+    },
+    {
+     "pattern": "(?P<name>Studios?) from \\$(?P<price>[\\d,]+)",
+     "beds": "0"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Third Place at Midtown",
+  "backend": "text_rows",
+  "url": "http://www.thirdplaceatmidtown.com/",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?P<beds>\\d) Bedrooms?) From \\$(?P<price>[\\d,]+) / month"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Highbranch Gainesville",
+  "backend": "filtered_source",
+  "url": "https://yugo.com/en-us/global/united-states-of-america/gainesville-fl/highbranch",
+  "params": {
+   "backend": "text_plan_live",
+   "source_params": {},
+   "label_match": "^(?!\\d bed / )"
+  }
+ },
+ {
+  "name": "Alight Gainesville",
+  "backend": "filtered_source",
+  "url": "https://alight-gainesville.com/rates-floorplans",
+  "params": {
+   "backend": "text_plan_live",
+   "source_params": {},
+   "label_match": "^(?!\\d bed / )"
+  }
+ },
+ {
+  "name": "Canopy Apartments",
+  "backend": "filtered_source",
+  "url": "https://canopygville.com/floor-plans/",
+  "params": {
+   "backend": "text_plan_live",
+   "source_params": {},
+   "label_match": "^(?!\\d bed / )"
+  }
+ }
+]

@@ -1,0 +1,4 @@
+{"decision": "Elijah approved the listing-site photo pile (Google Images, 1 search + 1 click + 1 copy) on 2026-12-17 in chat.",
+ "scope": "all 9 new campuses, data/<campus>/private/photos_listing_pile.json + round-3 listing picks",
+ "how": "fold into photos_wide.json with listing_site: true kept on every photo; transfer to the live site is a separate later step",
+ "still_not_allowed": "listing sites remain off-limits for rent, amenities, website"}

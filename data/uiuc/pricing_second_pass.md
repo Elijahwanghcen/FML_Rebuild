@@ -1,0 +1,112 @@
+# UIUC second pricing pass (2026-12-15)
+
+Counts: manager_source_no_openings 39, found_prices 25, manager_source_leased 23, leased_last_price_2026-09-24 10, layouts_no_rent_printed 9 (106 buildings).
+
+103 buildings were checked one by one (deep_pass_a.json, deep_pass_b.json); 411 East Park and four held ones were not searched. Most no-rent verdicts rest on the manager's own site and feed, not on a search by building name. A later refresh prices them when units open.
+
+- Yugo Champaign South 3rd Lofts: found_prices. own ProspectPortal found by search https://yugochampaignsouth3rdlofts.prospectportal.com/champaign/yugo-champaign-south-3rd-lofts
+- The Courtyard on Randolph: found_prices. Neves Group public rental list https://nevesgroup.managebuilding.com/Resident/public/rentals
+- 306 W Hill St: found_prices. Neves Group public rental list https://nevesgroup.managebuilding.com/Resident/public/rentals
+- 2006-2008 Vawter St: found_prices. Neves Group public rental list https://nevesgroup.managebuilding.com/Resident/public/rentals
+- Seven07: found_prices. own ProspectPortal link in the page https://liveseven07.prospectportal.com/champaign/seven07
+- Hub on Campus Champaign: found_prices. own ProspectPortal link in the page https://hubchampaign.prospectportal.com/champaign/hub-champaign
+- Parkside Apartments: found_prices. RentCafe page linked by M2 https://cuparkside.securecafe.com/onlineleasing/parkside-9/floorplans.aspx
+- Stone Ridge Square Apartments: found_prices. RentCafe page linked by M2 https://stoneridgesquare.securecafe.com/onlineleasing/stone-ridge-square/floorplans.aspx
+- Baytowne Apartments: found_prices. own Entrata snippet page https://entrata.baytowne.net/champaign/baytowne-apartments-llc/?is_responsive_snippet=1&snippet_type=website&occupancy_type=1
+- Westgate Apartments: found_prices. own Entrata snippet page https://entrata.westgateapts.net/champaign/westgate-apartments-llc/?is_responsive_snippet=1&snippet_type=website&occupancy_type=1
+- Presby Hall: found_prices. own rates page https://presbyhall.com/rates/
+- Bromley Hall: found_prices. own rates page https://bromleyhall.com/rooms-rates/
+- Hendrick House: found_prices. own rates page https://www.hendrickhouse.com/
+- Armory House: found_prices. own rates page https://www.armoryhouse.com/living-options/rates-availability
+- 75 Armory: found_prices. manager feed https://ugroupcu.com/property-details/75-e-armory-champaign
+- Yugo Urbana Illinois: found_prices. own rooms page https://yugo.com/en-us/global/united-states-of-america/urbana-il/yugo-urbana-illinois/rooms
+- Legacy202: found_prices. own plan pages https://legacy202.com/floorplans/
+- Maywood Apartments: found_prices. own plan pages https://maywoodapts.com/floorplans/
+- 112 E Green St: found_prices. manager property search (range) https://bankierapartments.com/wp-admin/admin-ajax.php?action=propertysearch
+- 202 E John St: found_prices. manager property search (range) https://bankierapartments.com/wp-admin/admin-ajax.php?action=propertysearch
+- Skyline Tower: found_prices. manager property search (range) https://bankierapartments.com/wp-admin/admin-ajax.php?action=propertysearch
+- Skyline West: found_prices. manager property search (range) https://bankierapartments.com/wp-admin/admin-ajax.php?action=propertysearch
+- 406 E Green St: found_prices. manager property search (range) https://bankierapartments.com/wp-admin/admin-ajax.php?action=propertysearch
+- 408 E Green St: found_prices. manager property search (range) https://bankierapartments.com/wp-admin/admin-ajax.php?action=propertysearch
+- 410 E Green St: found_prices. manager property search (range) https://bankierapartments.com/wp-admin/admin-ajax.php?action=propertysearch
+- Green Street Towers: leased_last_price_2026-09-24. Leased, was $975 per person on 2026-09-24 (source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/130567
+- 508 E Healey St: manager_source_no_openings. no available units https://jsmliving.com/node/130179
+- 201 E Healey St: leased_last_price_2026-09-24. Leased, was $735 per person on 2026-09-24 (source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/129504
+- 308 E Armory Ave: manager_source_no_openings. no available units https://jsmliving.com/node/129709
+- 306 E Armory Ave: leased_last_price_2026-09-24. Leased, was $860-$875 per person on 2026-09-24 (advertised range $860-$875; source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/129630
+- 307-309 E Healey St: manager_source_leased. leased https://ugroupcu.com/property-details/307-e-healey-champaign
+- Armory Towers: manager_source_no_openings. no available units https://jsmliving.com/node/129458
+- 104 E Armory Ave: manager_source_leased. leased https://ugroupcu.com/property-details/104-e-armory-champaign
+- 608 E Green St: manager_source_no_openings. no available units https://jsmliving.com/node/130561
+- 501 E Healey St: leased_last_price_2026-09-24. Leased, was $850 per person on 2026-09-24 (source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/130041
+- 1007 S First St: manager_source_leased. leased https://ugroupcu.com/property-details/1007-s-first-champaign
+- 411 East Park: layouts_no_rent_printed. plan listed with no price; site prints no rent https://www.411park.net/apartments.html
+- 502 E John St: manager_source_no_openings. no available units https://jsmliving.com/node/130077
+- Johnstowne Apartments: manager_source_no_openings. no available units https://jsmliving.com/node/130211
+- 608 S Sixth St: leased_last_price_2026-09-24. Leased, was $860 per person on 2026-09-24 (source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/130564
+- 505 E Healey St: leased_last_price_2026-09-24. Leased, was $850 per person on 2026-09-24 (source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/130144
+- 509 Bash Ct: manager_source_leased. leased https://ugroupcu.com/property-details/509-bash-ct-champaign
+- 316 E Healey St: manager_source_leased. leased https://ugroupcu.com/property-details/316-e-healey-champaign
+- 507 S Fourth St: manager_source_no_openings. manager listings page loaded (300 cards); none is for this building today https://fairlawn.appfolio.com/listings
+- 601-603 E Clark St: manager_source_leased. leased https://ugroupcu.com/property-details/601-603-e-clark-champaign
+- 109 E Chalmers St: manager_source_leased. leased https://ugroupcu.com/property-details/109-e-chalmers-champaign
+- 105 E Chalmers St: leased_last_price_2026-09-24. Leased, was $900-$960 per unit on 2026-09-24 (advertised range $900-$960; source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/129370
+- 107 E Chalmers St: manager_source_no_openings. no available units https://jsmliving.com/node/129444
+- Busey Court: manager_source_no_openings. manager listings page loaded (300 cards); none is for this building today https://fairlawn.appfolio.com/listings
+- 601 W Green St: manager_source_no_openings. manager listings page loaded (300 cards); none is for this building today https://fairlawn.appfolio.com/listings
+- 511 W Nevada Ave: manager_source_no_openings. plan listed with no price; no unit is available today https://cmtapartments.com/511nevada
+- 806 S Third St: manager_source_no_openings. manager listings page loaded (300 cards); none is for this building today https://fairlawn.appfolio.com/listings
+- 303 S Wright St: manager_source_no_openings. no available units https://jsmliving.com/node/129611
+- 1006 W Springfield Ave: layouts_no_rent_printed. plan listed with no price https://baileyapartments.com/apartment/1006-w-springfield/
+- 907 S Second St: manager_source_leased. plan listed with no price; leased https://ram.appfolio.com/listings
+- 905 S Second St: manager_source_leased. plan listed with no price; leased https://ram.appfolio.com/listings
+- 403 E White St: leased_last_price_2026-09-24. Leased, was $845 per person on 2026-09-24 (source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/129910
+- 302 S Fourth St: leased_last_price_2026-09-24. Leased, was $845 per person on 2026-09-24 (source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/129594
+- 107 E Daniel St: manager_source_leased. plan listed with no price; leased https://ram.appfolio.com/listings
+- 105 E Daniel St: manager_source_leased. leased https://ugroupcu.com/property-details/105-e-daniel-champaign
+- 604 E Clark St: leased_last_price_2026-09-24. Leased, was $760 per person on 2026-09-24 (source: archived copy of the manager's page, web.archive.org/web/20260924170303) https://jsmliving.com/node/130494
+- 802 W Iowa Ave: manager_source_leased. plan listed with no price; leased https://ram.appfolio.com/listings
+- 1012 S First St: manager_source_leased. plan listed with no price; leased https://ram.appfolio.com/listings
+- 406 E Clark St: manager_source_no_openings. no available units https://jsmliving.com/node/129954
+- 311 E Clark St: manager_source_no_openings. page is live; no price is listed today https://www.mhmproperties.com/property/311-e-clark-street/
+- 904 W Stoughton St: manager_source_leased. leased https://ugroupcu.com/property-details/904-w-stoughton-urbana
+- 106 E Healey St: manager_source_no_openings. manager listings page loaded (300 cards); none is for this building today https://fairlawn.appfolio.com/listings
+- 312 W Springfield Ave: manager_source_leased. plan listed with no price; leased https://ram.appfolio.com/listings
+- 711 S Randolph St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/711-s-randolph
+- The Hickory Street Apartments: manager_source_leased. plan listed with no price; leased https://rdi.properties/uptown-on-columbia
+- The Lodge on Hill: manager_source_leased. plan listed with no price; leased; site says August 2027 availability is posted in February 2027 https://www.lodgeonhill.com/apartments/
+- 803 W Springfield Ave: layouts_no_rent_printed. plan listed with no price; no rent or opening on the page https://moissonproperties.managebuilding.com/Resident/public/rentals
+- Garden Court Apartments: manager_source_no_openings. manager listings page loaded (108 cards); none is for this building today https://jsjproperty.appfolio.com/listings
+- 610 E Springfield Ave: manager_source_no_openings. manager listings page loaded (300 cards); none is for this building today https://fairlawn.appfolio.com/listings
+- 611 S State St: manager_source_no_openings. manager listings page loaded (108 cards); none is for this building today https://jsjproperty.appfolio.com/listings
+- 404 S Prairie St: layouts_no_rent_printed. plan listed with no price; no rent or opening on the page https://moissonproperties.managebuilding.com/Resident/public/rentals
+- Clark Street Apartments: manager_source_no_openings. manager listings page loaded (40 cards); none is for this building today https://roysebrinkmeyer.appfolio.com/listings
+- 403 W White St: manager_source_no_openings. building page is live; it shows no rent or opening https://moissonproperties.managebuilding.com/Resident/public/rentals
+- 312 W Clark St: manager_source_no_openings. manager listings page loaded (40 cards); none is for this building today https://roysebrinkmeyer.appfolio.com/listings
+- 306 N State St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/306-n-state
+- Clarkside: manager_source_leased. plan listed with no price; leased https://wamplerapartments.com/listings/clarkside-1-bedroom/
+- 202 W Columbia Ave: manager_source_leased. plan listed with no price; leased https://ram.appfolio.com/listings
+- Healey Gardens: manager_source_no_openings. manager listings page loaded (40 cards); none is for this building today https://roysebrinkmeyer.appfolio.com/listings
+- 606 W Healey St: layouts_no_rent_printed. plan listed with no price; no rent or opening on the page https://moissonproperties.managebuilding.com/Resident/public/rentals
+- 205 S Lynn St: layouts_no_rent_printed. plan listed with no price; no rent or opening on the page https://moissonproperties.managebuilding.com/Resident/public/rentals
+- 616 W Healey St: manager_source_leased. plan listed with no price; leased https://ram.appfolio.com/listings
+- 618 W Healey St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/618-w-healey
+- 406 W Washington St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/406-w-washington
+- 500 E Michigan Ave: manager_source_no_openings. manager listings page loaded (64 cards); none is for this building today https://campuspm.appfolio.com/listings
+- 708 W Springfield Ave: layouts_no_rent_printed. plan listed with no price; no rent or opening on the page https://moissonproperties.managebuilding.com/Resident/public/rentals
+- 503 W Columbia Ave: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/503-w-columbia
+- 515 W Washington St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/515-w-washington
+- 1010 S Anderson Ave: manager_source_no_openings. page is live; the manager says no units are available https://cmtapartments.com/1010anderson
+- 705 W Church St: manager_source_leased. leased https://ugroupcu.com/property-details/705-w-church-champaign
+- Southwest Place: manager_source_leased. plan listed with no price; leased https://ram.appfolio.com/listings
+- Nevada Stakes: manager_source_leased. plan listed with no price; leased https://wamplerapartments.com/listings/nevada-stakes-1-bedroom/
+- 511 W Oregon Ave: manager_source_no_openings. manager portal is live; no unit of this building is listed today https://nevesgroup.managebuilding.com/Resident/public/rentals
+- 108 W Charles St: layouts_no_rent_printed. plan listed with no price; no rent or opening on the page https://moissonproperties.managebuilding.com/Resident/public/rentals
+- 311 W Springfield Ave: layouts_no_rent_printed. plan listed with no price; no rent or opening on the page https://moissonproperties.managebuilding.com/Resident/public/rentals
+- 111 W Washington St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/111-w-washington
+- 201 W Washington St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/201-w-washington
+- 205 W Columbia Ave: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/205-w-columbia
+- 408 W Hill St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/408-w-hill
+- 402 W Washington St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/402-w-washington
+- 412 W Hill St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/412-w-hill
+- 811 W Hill St: manager_source_no_openings. building page is live; no opening is listed today https://www.tltproperties.com/properties/811-w-hill

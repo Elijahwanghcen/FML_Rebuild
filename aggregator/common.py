@@ -30,7 +30,7 @@ def load_env():
 ILS_HOSTS = re.compile(
     r"(^|\.)(rentcollegepads|zillow|redfin|realtor|trulia|hotpads|zumper|apartments|apartmentfinder|apartmentguide|apartmentlist|"
     r"forrent|rent|rentable|padmapper|apartmentratings|rentals|homes|loopnet|costar|uloop|collegerentals|housingscout|"
-    r"studentrentals|airbnb|vrbo)\.(com|net|co|org)$|"
+    r"studentrentals|streeteasy|airbnb|vrbo)\.(com|net|co|org)$|"
     r"(^|\.)(housing\.offcampus|offcampus|offcampushousing|aggiesearch)\.[a-z.]+$|^housing\.offcampus\.", re.I)
 
 
@@ -57,7 +57,7 @@ def is_ils(url, cfg=None):
 # Local apartment locators (Elijah, 2026-12-15): allowed ONLY as the last fallback, when the building has no site of its own
 # (no own website, manager page or portal). They are not listing sites (is_ils stays False), but every ranking step puts
 # them after any other source and their pins say source_type "locator". National portals stay in ILS_HOSTS.
-LOCATOR_HOSTS = {"407apartments.com"}       # curated; add a host when a pass records a new local locator
+LOCATOR_HOSTS = {"407apartments.com", "swamprentals.com", "gatorrentals.com", "realvista.com"}       # curated; add a host when a pass records a new local locator
 LOCATOR_HOST_RX = re.compile(r"apartment-?locat|apt-?locat|locating\.|locators?\.|apartmentfinders|aptfinders|apartment-?hunters", re.I)
 LOCATOR_NAME_RX = re.compile(r"\b(?:apartment|apt|housing|rental)s? (?:locators?|locating|finders|hunters)\b|\blocating service\b", re.I)
 

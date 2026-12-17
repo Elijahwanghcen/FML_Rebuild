@@ -22,8 +22,11 @@ def fetch_html(url, cache_dir, render="auto"):
         out = cache_dir / (hashlib.sha1(("pw" + url).encode()).hexdigest()[:20] + ".html")
         if not out.exists():
             npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
-            subprocess.run(["node", str(HERE / "render.js"), url, str(out)], capture_output=True, timeout=120,
-                           env={**os.environ, "NODE_PATH": npm_root})
+            try:
+                subprocess.run(["node", str(HERE / "render.js"), url, str(out)], capture_output=True, timeout=120,
+                               env={**os.environ, "NODE_PATH": npm_root})
+            except subprocess.TimeoutExpired:   # one hanging site must not end a whole run
+                pass
         if out.exists():
             h = out.read_text(errors="replace")
     return h

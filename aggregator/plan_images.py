@@ -52,8 +52,9 @@ def _src(el, base):
                     s = ss
         best = best or s
     if el.tag != "img":   # element with an inline background image
-        m = re.search(r"url\(\s*['\"]?([^'\")]+)", el.get("style") or "")
-        s = m.group(1) if m else ""
+        # a quoted URL may hold ")": RentCafe's "C_(3D)_2_FloorPlan.jpg" was cut to a 404 (Purdue 2026-12-15)
+        m = re.search(r"""url\(\s*(?:(["'])(.+?)\1|([^'")]+))""", el.get("style") or "")
+        s = (m.group(2) or m.group(3)) if m else ""
     s = s.strip()
     if not s or s.startswith("data:"):
         return ""

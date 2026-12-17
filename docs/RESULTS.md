@@ -7,7 +7,7 @@ All numbers come from the scripts in `aggregator/` and the files in `data/<campu
 - **Policy change 2026-11-18:** aggregators and campus directories (RentCollegePads, CoStar, Zillow, Zumper) are no longer a source for
   rent, floor plans, amenities, photos or websites. The measurements below that mention directory rows, directory features or a listing-
   site photo fallback are historical (UT: 255 directory rows over 47 buildings, 709 A&M directory rows, 'directory features' in the
-  amenity table) and no longer reproducible. See docs/PLAYBOOK_1_DISCOVERY.md Source 4.
+  amenity table) and no longer reproducible. See docs/PLAYBOOK.md (Part 1) Source 4.
 
 - Photo review with vision is not built. Captions and alt text only. Property photos were collected once by hand
   (`reference/photo_pass/`); the visual check was done by the agent, not by a scripted model call.

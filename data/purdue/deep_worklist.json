@@ -1,0 +1,763 @@
+[
+ {
+  "objectID": "leslie-manor",
+  "name": "Leslie Manor",
+  "aliases": [
+   "Leslie Apartments"
+  ],
+  "address": "422 Vine St, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.428304,
+  "lng": -86.907939,
+  "units": null,
+  "manager": "BK Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://bkmgmt.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://www.bk-management.com/vacancies",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "hub-state-street",
+  "name": "Hub State Street",
+  "aliases": [
+   "HUB On Campus"
+  ],
+  "address": "111 S Salisbury St, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.422388,
+  "lng": -86.906133,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "sightmap",
+   "url": "https://huboncampus.com/west-lafayette-state-street/floor-plans/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "url": "https://huboncampus.com/west-lafayette-state-street/?utm_source=GoogleMyBusiness&utm_medium=organic&utm_campaign=GMB&switch_cls[id]=66734",
+    "notes": "first-party source publishes no rent"
+   }
+  }
+ },
+ {
+  "objectID": "crestview-i",
+  "name": "Crestview I",
+  "aliases": [
+   "Crestview II - 242 S Salisbury St"
+  ],
+  "address": "439 S River Rd, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.417354,
+  "lng": -86.907969,
+  "units": null,
+  "manager": "Crestview Apartments",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://cvapt.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://www.cv-apt.com/crestview-i",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "the-fairway-apartments",
+  "name": "The Fairway Apartments",
+  "aliases": [],
+  "address": "1304 Palmer Drive, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.452474,
+  "lng": -86.929197,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "appfolio_smart",
+   "url": "https://www.fairway-apartments.com/floor-plans",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "url": "https://www.fairway-apartments.com/",
+    "notes": "first-party source publishes no rent"
+   }
+  }
+ },
+ {
+  "objectID": "brampton-apartments",
+  "name": "Brampton Apartments",
+  "aliases": [
+   "Ly-Pham Property Rentals"
+  ],
+  "address": "3600 Brampton Dr, Lafayette, IN 47905",
+  "city": null,
+  "lat": 40.389293,
+  "lng": -86.835975,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: searched 2026-12-15 (own site, renamed site, local managers and their portals, county parcel): no first-party rent or floor plans, only listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "not_found",
+    "notes": "no website of the building or of the company found"
+   },
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "local managers' sites and portals crawled in step 5 (granite, evergreen, BK, Weida, Muinzer, Sorola, Accurate, Titan, Management Advantage, Core) do not list it"
+   },
+   "third_pass": {
+    "verdict": "hold",
+    "notes": "no website of the building or of the company found",
+    "manager": "Responsive Asset Management, LLC"
+   }
+  }
+ },
+ {
+  "objectID": "ironwood-apartments",
+  "name": "Ironwood Apartments",
+  "aliases": [],
+  "address": "261 W Wood St, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.421872,
+  "lng": -86.909927,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: searched 2026-12-15 (own site, renamed site, local managers and their portals, county parcel): no first-party rent or floor plans, only listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "not_found",
+    "notes": "261 W Wood St is called The Parker on a sale page; not on the portal today: QUESTIONS #9"
+   },
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "local managers' sites and portals crawled in step 5 (granite, evergreen, BK, Weida, Muinzer, Sorola, Accurate, Titan, Management Advantage, Core) do not list it"
+   },
+   "third_pass": {
+    "verdict": "hold",
+    "notes": "261 W Wood St is called The Parker on a sale page; not on the portal today: QUESTIONS #9",
+    "manager": "Muinzer (former, unconfirmed)"
+   }
+  }
+ },
+ {
+  "objectID": "historic-downtown-apartments-ii",
+  "name": "Historic Downtown Apartments II",
+  "aliases": [],
+  "address": "1123 Main St, Lafayette, IN 47901",
+  "city": null,
+  "lat": 40.418863,
+  "lng": -86.88406,
+  "units": null,
+  "manager": "B.W. Parks Property Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its manager's listing page (bwparks.com) is locked as source but lists no unit at 1123 Main St on 2026-12-15; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://bwparks.com/property/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://bwparks.com/property/",
+    "notes": "found through the Google place name at the pin"
+   },
+   "realtor_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://bwparks.com/property/",
+    "notes": "found through the Google place name at the pin"
+   },
+   "third_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://bwparks.com/property/",
+    "notes": "found through the Google place name at the pin",
+    "manager": "B.W. Parks Property Management"
+   }
+  }
+ },
+ {
+  "objectID": "emerald-pines",
+  "name": "Emerald Pines",
+  "aliases": [],
+  "address": "10 Emerald Pines Ct, Lafayette, IN 47905",
+  "city": null,
+  "lat": 40.402705,
+  "lng": -86.837187,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: searched 2026-12-15 (own site, renamed site, local managers and their portals, county parcel): no first-party rent or floor plans, only listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "not_found",
+    "notes": "no website of the building or of the company found"
+   },
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "local managers' sites and portals crawled in step 5 (granite, evergreen, BK, Weida, Muinzer, Sorola, Accurate, Titan, Management Advantage, Core) do not list it"
+   },
+   "third_pass": {
+    "verdict": "hold",
+    "notes": "no website of the building or of the company found",
+    "manager": "Responsive Asset Management, LLC"
+   }
+  }
+ },
+ {
+  "objectID": "crosspoint-apartments",
+  "name": "Crosspoint Apartments",
+  "aliases": [],
+  "address": "3974 Amelia Ave, Lafayette, IN 47905",
+  "city": null,
+  "lat": 40.398589,
+  "lng": -86.832039,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: searched 2026-12-15 (own site, renamed site, local managers and their portals, county parcel): no first-party rent or floor plans, only listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "not_found",
+    "notes": "same complex as 3951-3959 Amelia: QUESTIONS #5"
+   },
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "local managers' sites and portals crawled in step 5 (granite, evergreen, BK, Weida, Muinzer, Sorola, Accurate, Titan, Management Advantage, Core) do not list it"
+   },
+   "third_pass": {
+    "verdict": "merge_candidate",
+    "notes": "same complex as 3951-3959 Amelia: QUESTIONS #5",
+    "manager": "Sorola Properties (3951-3959 Amelia)"
+   }
+  }
+ },
+ {
+  "objectID": "windemere-apartments",
+  "name": "Windemere Apartments",
+  "aliases": [],
+  "address": "1900 Windemere Dr, Lafayette, IN 47905",
+  "city": null,
+  "lat": 40.388773,
+  "lng": -86.837202,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: searched 2026-12-15 (own site, renamed site, local managers and their portals, county parcel): no first-party rent or floor plans, only listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "not_found",
+    "notes": "18 units at 1900 Windemere Dr; not Briarwood (1750, income restricted) nor Deerfield Commons (1725 Windemere Ct)"
+   },
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "local managers' sites and portals crawled in step 5 (granite, evergreen, BK, Weida, Muinzer, Sorola, Accurate, Titan, Management Advantage, Core) do not list it"
+   },
+   "third_pass": {
+    "verdict": "hold",
+    "notes": "18 units at 1900 Windemere Dr; not Briarwood (1750, income restricted) nor Deerfield Commons (1725 Windemere Ct)",
+    "manager": "Responsive Asset Management, LLC"
+   }
+  }
+ },
+ {
+  "objectID": "331-northwestern",
+  "name": "331 Northwestern",
+  "aliases": [
+   "331 Northwe"
+  ],
+  "address": "331 Northwestern Ave, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.42654,
+  "lng": -86.909352,
+  "units": null,
+  "manager": "Weida Apartments",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://weidamgmt.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://www.weidaapartments.com/331-northwestern-ave-photos",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "329-w-lutz",
+  "name": "329 W Lutz",
+  "aliases": [],
+  "address": "329 W Lutz Ave, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.428712,
+  "lng": -86.909713,
+  "units": null,
+  "manager": "Weida Apartments",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://weidamgmt.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://www.weidaapartments.com/329-w-lutz-street-photos",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "the-standard-at-west-lafayette",
+  "name": "The Standard at West Lafayette",
+  "aliases": [],
+  "address": "350 E State St Ste b, West Lafayette, IN 47906, USA",
+  "city": null,
+  "lat": 40.421348,
+  "lng": -86.90101,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "landmark",
+   "url": "https://www.thestandardwestlafayette.com/floorplans/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "url": "https://www.thestandardwestlafayette.com/",
+    "notes": "first-party source publishes no rent"
+   }
+  }
+ },
+ {
+  "objectID": "419-vine-morris-rentals",
+  "name": "419 Vine (Morris Rentals)",
+  "aliases": [
+   "Morris Rentals"
+  ],
+  "address": "419 Vine St, West Lafayette, IN 47906, USA",
+  "city": null,
+  "lat": 40.428186,
+  "lng": -86.908484,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "http://www.morrisrentals.com/bedrooms-2",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "http://www.morrisrentals.com",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "the-gibson",
+  "name": "The Gibson",
+  "aliases": [],
+  "address": "530 Main St, Lafayette, IN 47901, USA",
+  "city": null,
+  "lat": 40.419381,
+  "lng": -86.890967,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "http://thegibsononmain.com/residences",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "url": "http://thegibsononmain.com/",
+    "notes": "first-party source publishes no rent"
+   }
+  }
+ },
+ {
+  "objectID": "fulton-place",
+  "name": "Fulton Place",
+  "aliases": [],
+  "address": "1510 N 10th St, Lafayette, IN 47904, USA",
+  "city": null,
+  "lat": 40.432464,
+  "lng": -86.886241,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://titanmanagementgroup.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://titanpropertymanagement.co/properties/fulton-place/",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "the-manhattan",
+  "name": "The Manhattan",
+  "aliases": [],
+  "address": "1422 Main St, Lafayette, IN 47901",
+  "city": null,
+  "lat": 40.418603,
+  "lng": -86.880048,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://titanmanagementgroup.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://titanpropertymanagement.co/properties/the-manhattan/",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "highland-court-apartments",
+  "name": "Highland Court Apartments",
+  "aliases": [
+   "The High Land"
+  ],
+  "address": "2349 Yeager Rd, West Lafayette, IN 47906, USA",
+  "city": null,
+  "lat": 40.451312,
+  "lng": -86.925474,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: searched 2026-12-15 (own site, renamed site, local managers and their portals, county parcel): no first-party rent or floor plans, only listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "not_found",
+    "notes": "probably part of Yeager Road Apartments: QUESTIONS #8"
+   },
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "local managers' sites and portals crawled in step 5 (granite, evergreen, BK, Weida, Muinzer, Sorola, Accurate, Titan, Management Advantage, Core) do not list it"
+   },
+   "third_pass": {
+    "verdict": "merge_candidate",
+    "notes": "probably part of Yeager Road Apartments: QUESTIONS #8",
+    "manager": "Accurate Property Management (neighbours 2339/2345/2353 Yeager)"
+   }
+  }
+ },
+ {
+  "objectID": "pine-manor",
+  "name": "Pine Manor",
+  "aliases": [],
+  "address": "2367 Yeager Rd, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.452344,
+  "lng": -86.925125,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: searched 2026-12-15 (own site, renamed site, local managers and their portals, county parcel): no first-party rent or floor plans, only listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "not_found",
+    "notes": "2367 Yeager Rd by county parcel and directory; no manager named"
+   },
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "local managers' sites and portals crawled in step 5 (granite, evergreen, BK, Weida, Muinzer, Sorola, Accurate, Titan, Management Advantage, Core) do not list it"
+   },
+   "third_pass": {
+    "verdict": "hold",
+    "notes": "2367 Yeager Rd by county parcel and directory; no manager named"
+   }
+  }
+ },
+ {
+  "objectID": "john-purdue-block",
+  "name": "John Purdue Block",
+  "aliases": [],
+  "address": "22 N 2nd St, Lafayette, IN 47901, USA",
+  "city": null,
+  "lat": 40.418042,
+  "lng": -86.895754,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: its own site is blocked by this network's filter (QUESTIONS #7); rent not read",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "blocked",
+    "url": "https://www.johnpurdueblock.com/?utm_medium=organic&utm_source=google&utm_campaign=gbp-website-button",
+    "notes": "own site exists but this network's filter blocks it; not bypassed: QUESTIONS #7"
+   },
+   "third_pass": {
+    "verdict": "hold",
+    "notes": "own site exists but this network's filter blocks it; not bypassed: QUESTIONS #7"
+   }
+  }
+ },
+ {
+  "objectID": "cityview-apartments",
+  "name": "Cityview Apartments",
+  "aliases": [],
+  "address": "518 Jefferson St",
+  "city": null,
+  "lat": 40.405015,
+  "lng": -86.900051,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://titanmanagementgroup.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://titanpropertymanagement.co/properties/cityview-apartments/",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "richfield-of-west-lafayette",
+  "name": "Richfield of West Lafayette",
+  "aliases": [],
+  "address": "2300 Yeager Rd, West Lafayette, IN 47906, USA",
+  "city": null,
+  "lat": 40.45073,
+  "lng": -86.922306,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://www.richfieldwestlafayette.com/floorplans",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "url": "https://www.richfieldwestlafayette.com/",
+    "notes": "first-party source publishes no rent"
+   }
+  }
+ },
+ {
+  "objectID": "raymer-historic-1115-brown",
+  "name": "Raymer Historic - 1115 Brown",
+  "aliases": [
+   "Raymer Historic Apartments"
+  ],
+  "address": "1115 Brown St, Lafayette, IN 47904, USA",
+  "city": null,
+  "lat": 40.421424,
+  "lng": -86.883841,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://raymerhistoricapartments.com/upcoming-availables",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://raymerhistoricapartments.com/our-buildings",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "presidential-villa",
+  "name": "Presidential Villa",
+  "aliases": [],
+  "address": "3507 Cortez Dr, West Lafayette, IN 47906, USA",
+  "city": null,
+  "lat": 40.468687,
+  "lng": -86.943029,
+  "units": null,
+  "manager": null,
+  "website": null,
+  "state": "nothing",
+  "publish_hold": "Not displayed yet: searched 2026-12-15 (own site, renamed site, local managers and their portals, county parcel): no first-party rent or floor plans, only listing sites",
+  "current_source": null,
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "not_found",
+    "notes": "3507 Cortez Dr; no manager named"
+   },
+   "realtor_pass": {
+    "verdict": "not_found",
+    "notes": "local managers' sites and portals crawled in step 5 (granite, evergreen, BK, Weida, Muinzer, Sorola, Accurate, Titan, Management Advantage, Core) do not list it"
+   },
+   "third_pass": {
+    "verdict": "hold",
+    "notes": "3507 Cortez Dr; no manager named"
+   }
+  }
+ },
+ {
+  "objectID": "227-w-wood",
+  "name": "227 W Wood",
+  "aliases": [
+   "Wood St. Apartments"
+  ],
+  "address": "227 W Wood St, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.421911,
+  "lng": -86.908796,
+  "units": null,
+  "manager": "BK Management",
+  "website": null,
+  "state": "feed_empty",
+  "publish_hold": "Not displayed yet: its own source is locked but lists nothing on 2026-12-15 and shows no floor plans in rows; remove the hold when a refresh finds rows",
+  "current_source": {
+   "backend": "appfolio_units",
+   "url": "https://bkmgmt.appfolio.com/listings",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "source_locked_empty_today",
+    "url": "https://www.bk-management.com/vacancies",
+    "notes": "locked pin; nothing listed on 2026-12-15"
+   }
+  }
+ },
+ {
+  "objectID": "state-street-commons",
+  "name": "State Street Commons",
+  "aliases": [],
+  "address": "120 Andrew Pl, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.42431,
+  "lng": -86.908902,
+  "units": null,
+  "manager": "Fratello Properties",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://fratelloproperties.org/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "url": "https://fratelloproperties.org/floor-plans",
+    "notes": "first-party source publishes no rent"
+   }
+  }
+ },
+ {
+  "objectID": "andrew-place-commons",
+  "name": "Andrew Place Commons",
+  "aliases": [],
+  "address": "132 Andrew Pl, West Lafayette, IN 47906",
+  "city": null,
+  "lat": 40.425214,
+  "lng": -86.908917,
+  "units": null,
+  "manager": "Fratello Properties",
+  "website": null,
+  "state": "layouts_no_rent",
+  "publish_hold": null,
+  "current_source": {
+   "backend": "text_rows",
+   "url": "https://fratelloproperties.org/",
+   "note": null
+  },
+  "earlier_passes": {
+   "pricing_second_pass": {
+    "verdict": "layouts_only",
+    "url": "https://fratelloproperties.org/floor-plans",
+    "notes": "first-party source publishes no rent"
+   }
+  }
+ }
+]

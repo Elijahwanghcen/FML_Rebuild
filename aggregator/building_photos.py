@@ -8,8 +8,8 @@ of that kit, run over data/<campus>/raw/<objectID>/{home,gallery*,amenities*}.ht
      (lazy srcset / data-src / CSS backgrounds handled by plan_images._imgs). Never from a listing site (is_ils).
   2. dropped by name: logos, icons, plan-like names (plan_images.BAD_IMG / STRONG / PLANISH).
   3. downloaded and checked (plan_images.image_gate): must be photo_like (a flat border = plan or render), at least
-     500x300, aspect 1:1.6 to 3.2:1 (PLAYBOOK_2 5c). Same image at two sizes kept once.
-  4. up to 5 per building (PLAYBOOK_2 5e), an exterior first as the cover; caption from alt text, else from words in the file name, else "<name> photo".
+     500x300, aspect 1:1.6 to 3.2:1 (PLAYBOOK Part 2 5c). Same image at two sizes kept once.
+  4. no cap per building: every true photo (Elijah, 2026-12-16 later; was 10, before that 5), an exterior first as the cover; caption from alt text, else from words in the file name, else "<name> photo".
 
 Writes data/<campus>/out/photos.json: {objectID: {"cover": url, "gallery": [{src, title, source_page, w, h}]}}.
 Every photo still needs a look by eye before it is published (reference/photo_pass/sheet.py makes contact sheets);
@@ -27,13 +27,13 @@ from common import campus, is_ils
 import plan_images as PI
 import listing_adapters as LA
 
-MIN_W, MIN_H = 500, 300          # PLAYBOOK_2 5c (small condo sites top out near 450-600 px)
+MIN_W, MIN_H = 500, 300          # PLAYBOOK Part 2 5c (small condo sites top out near 450-600 px)
 CAPTIONS = [(r"pool", "Pool"), (r"fitness|gym|weight", "Fitness center"), (r"kitchen", "Apartment kitchen"),
             (r"living", "Living room"), (r"bedroom|bed[-_ ]?room", "Bedroom"), (r"bath", "Bathroom"),
             (r"clubhouse|lounge|lobby", "Resident lounge"), (r"study", "Study room"), (r"courtyard|patio", "Courtyard"),
             (r"roof|sky", "Rooftop"), (r"aerial|drone", "Aerial view"), (r"exterior|building|facade|outside|front", "Building exterior")]
 PAGE_ORDER = [r"^gallery", r"^photos?", r"^home$", r"^amenit"]
-# not the place (PLAYBOOK_2 5a): the campus, landmarks, maps, team shots, promo graphics, AI-generated images
+# not the place (PLAYBOOK Part 2 5a): the campus, landmarks, maps, team shots, promo graphics, AI-generated images
 # (base44 "*_generated_*"), a realtor home page's slider. Names only; the eye check decides.
 NOT_PLACE = re.compile(r"ut[-_]?tower|stadium|capitol|skyline|downtown|campus[-_]?map|[-_]map[-_.]|neighborhood|"
                        r"team|staff|headshot|award|promo|special|move[-_]?in[-_]?special|apply[-_]?now|opengraph[-_]default|"
@@ -88,7 +88,7 @@ def candidates(rd, meta, website, live=None):
 def pick(oid, b, rd, cap):
     mp = rd / "meta.json"
     meta = json.loads(mp.read_text()) if mp.exists() else {}
-    cands = [c for c in candidates(rd, meta, b.get("website_url")) if c[0].startswith(("http://", "https://"))][:30]
+    cands = [c for c in candidates(rd, meta, b.get("website_url")) if c[0].startswith(("http://", "https://"))][:300]  # was [:30]; no cap on photos (2026-12-16) so read every candidate
     got, sizes, dead, relive = [], set(), 0, False
     i = 0
     while i < len(cands):
@@ -106,7 +106,7 @@ def pick(oid, b, rd, cap):
                         pass
             if live:
                 fresh = [c for c in candidates(rd, meta, b.get("website_url"), live)
-                         if c[0].startswith(("http://", "https://")) and c[0] not in {x[0] for x in cands}][:30]
+                         if c[0].startswith(("http://", "https://")) and c[0] not in {x[0] for x in cands}][:300]
                 cands = cands[:i] + fresh
 
         if len(got) >= cap:
@@ -134,7 +134,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("campus")
     ap.add_argument("--only")
-    ap.add_argument("--max", type=int, default=5)   # PLAYBOOK_2 5e: 4 to 5, cover first
+    ap.add_argument("--max", type=int, default=999)   # no cap, every true photo, cover first (Elijah, 2026-12-16 later; was 10, before that 5)
     a = ap.parse_args()
     cfg = campus(a.campus)
     bl = json.loads((cfg["dir"] / "out" / "buildings.json").read_text())

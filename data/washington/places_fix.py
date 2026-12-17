@@ -1,0 +1,14 @@
+"""Blank Google ratings that are not this building (every match read by eye 2026-12-16). Old value kept as rejected_match. Re-run after places_enrich.py."""
+import json
+from pathlib import Path
+P = Path(__file__).resolve().parent / "private/places_enrich.json"; d = json.loads(P.read_text())
+REJ = {"campus-heights-apartments": ("University Housing", "a generic listing, not this building"), "lee-plaza": ("Lee & Associates Management LLC", "the manager's office"), "sun-property-apartments": ("Live Brooklyn Apartments", "a neighbour"),
+ "4222-apartments": ("Huang Apartments", "a neighbour"), "university-plaza": ("University Court", "a neighbour"), "ravenna-park-vista-apartments": ("Ravenna Park", "the city park"), "narvik-apartments": ("Varsity Treehouse Apartment", "a neighbour"),
+ "4536-apartments": ("Washington Square Apartments", "a neighbour"), "4542-18th-ave-ne-apartments": ("Lavender Apartments", "a neighbour"), "4704-22nd-ave-ne-apartments": ("Mark Twain Apartments", "49 m away, not proven the same"),
+ "5219-university-way-ne-apartments": ("University Court", "a neighbour"), "university-apartments": ("HST University Apartments", "a neighbour"), "park-ravenna": ("Ravenna Park Apartments", "387 m away")}
+REJ.update({'la-paz-apartments': ("Professional Copy 'n' Print", 'a shop'), 'cowen-park-apartments': ('Cowen Park', 'the city park'), '4721-19th-avenue-apartments': ('Clara Apartments', 'a neighbour'), '4315-lofts': ('WPIMicroApartments', 'not proven the same'), 'willet-apartments': ('Westwood Apartments', 'a neighbour'), 'penthouse-apartments': ('Varsity Treehouse Apartment', 'a neighbour'), 'monarch-apartments': ('Brooklyn Apartments', 'a neighbour'), 'totem-apartments': ('IRO Apartments', 'a neighbour'), 'university-court-apartments-on-15th': ('University Flats', 'a neighbour'), 'locke-apartments': ('Echo Apartments', 'a neighbour'), 'uw-pacific-apartments': ('Ori on the Ave Apartments', 'a neighbour'), 'university-view-apartments-5236-22nd-ave-ne': ('University View Apartments', 'the listing sits at 5226 22nd Ave NE'), 'montlake-house-apartments': ('Montlake Villas', 'another name, not proven the same'), 'university-way-apartments-5620-university-way-ne': ('University Park Apartments', 'a neighbour')})
+for k, (gn, why) in REJ.items():
+    v = d.get(k)
+    if v and v.get("google_name") == gn:
+        v["rejected_match"] = {x: v.pop(x) for x in ("google_name", "google_rating", "google_rating_count", "place_id", "rating_match") if x in v}; v["rejected_match"]["why"] = why; v["google_rating"] = v["google_rating_count"] = None
+P.write_text(json.dumps(d, indent=1, ensure_ascii=False)); print("rejected", sum(1 for v in d.values() if v.get("rejected_match")), "| rated", sum(1 for v in d.values() if v.get("google_rating") is not None), "| walks", sum(1 for v in d.values() if v.get("walk_min") is not None), "of", len(d))

@@ -1,14 +1,14 @@
 # Photo pass: working scripts from the first hand-run (reference, not wired into `run_campus.sh`)
 
 These are the scripts used once to fill property photos for a campus. They are kept so the next run
-does not start from nothing. Method and rules: `docs/PLAYBOOK_2_ENRICHMENT.md` section 5.
+does not start from nothing. Method and rules: `docs/PLAYBOOK.md (Part 2)` section 5.
 
 Input: `targets.json`, a list of `{id, name, website}` for buildings that lack property photos.
 
 | Step | File | What it does |
 |---|---|---|
 | 1 | `crawl.py` | Plain-HTTP read of each site's home page plus gallery/photo/amenity links; writes `crawl/crawl.json` |
-| 1b | `browser_collect_images.js` + `recv_window_name.py` | Last fallback (PLAYBOOK_2 §5b ladder step 4), in Claude in Chrome, for sites that block every headless route. Replace `__ID__` with the building id. Reads lazy-loaded images, CSS backgrounds, script JSON and fetches the site's own gallery links. Collects URLs only: steps 2-5 download them by script (image hosts are not bot-checked) |
+| 1b | `browser_collect_images.js` + `recv_window_name.py` | Last fallback (PLAYBOOK Part 2 §5b ladder step 4), in Claude in Chrome, for sites that block every headless route. Replace `__ID__` with the building id. Reads lazy-loaded images, CSS backgrounds, script JSON and fetches the site's own gallery links. Collects URLs only: steps 2-5 download them by script (image hosts are not bot-checked) |
 | 1c | ~~`browser_collect_listing_site.js`~~ | Withdrawn 2026-11-18: listing aggregators (Zumper etc.) are not a photo source. Do not run it |
 | 2 | `dl.py [ids]` | Downloads candidates, drops small and odd-shaped images, makes thumbnails; writes `crawl/cands.json` |
 | 3 | `filt.py` | Drops images that are mostly white or black (floor plans, logos) |

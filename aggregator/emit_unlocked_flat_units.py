@@ -75,7 +75,7 @@ def main():
                         "occupancy": occupancy(x["unit_label"]), "base_rent": x.get("base_rent"),
                         "price_status": "advertised" if x.get("base_rent") else "not_publicly_listed",
                         "availability": x.get("availability") or ("Available" if x.get("base_rent") else None),
-                        "layout_image_url": x.get("layout_image_url"), "source_type": "first_party_site",
+                        "layout_image_url": x.get("layout_image_url"), "source_type": x.get("source_type") or "first_party_site",
                         "source_url": x.get("source_url"), "scraped_ts": rows[0].get("scraped_at") if rows else None})
     f = d / "out" / f"flat_units_new_{day}.json"
     f.write_text(json.dumps(out, indent=1))

@@ -1,0 +1,284 @@
+# Purdue University - QC report (2026-12-15)
+
+- buildings: **296**  by type: {'apartment': 270, 'student_housing': 26}
+- by area: {'Chauncey Village': 139, 'Discovery Park District': 3, 'New Chauncey': 11, 'Lindberg McCormick': 21, 'Northwest US 52 Klondike': 23, 'Cumberland Salisbury': 11, 'East Lafayette Creasy': 14, 'Wabash Landing Levee': 26, 'campus_core': 1, 'South Lafayette Teal': 7, 'North Lafayette': 3, None: 10, 'Downtown Lafayette': 25, 'Sagamore Yeager Kalberer': 2}
+- coord methods: {'county_parcel+footprint_centroid': 136, 'nad_address+footprint_centroid': 102, 'directory_pin+footprint_centroid': 10, 'places_pin+footprint_centroid': 13, 'nad_address_point': 8, 'directory_pin': 1, 'county_parcel': 17, 'nad_address': 3, 'pin_unverified': 2, 'county_parcel_between': 1, 'osm_address_point': 2, 'google_pin': 1}
+- with amenities: 272  (median 8)
+- price status: {'listed': 150, 'not_scraped': 30, 'not_publicly_listed': 116}  unit rows: 1590
+- with aliases: 111
+- held back from publishing (publish_hold): 24
+
+## Coordinates needing a manual right-click check
+
+- The Landing Apartments (325 Brown St, West Lafayette, IN 47906) - nad_address+footprint_centroid
+- Provenance (1501 Mitch Daniels Blvd, West Lafayette, IN 47906) - nad_address+footprint_centroid
+- Hub Chauncey (135 S Chauncey Ave, West Lafayette, IN 47906) - nad_address+footprint_centroid
+- Wabash Village Apartments (320 Brown St, West Lafayette, IN 47906) - nad_address+footprint_centroid
+- Lark West Lafayette (3800 Campus Suites Blvd, West Lafayette, IN 47906) - nad_address+footprint_centroid
+- The Lodge on the Trail (2101 Cumberland Avenue, West Lafayette, IN 47906) - nad_address+footprint_centroid
+- Riverwyn on the Wabash (400 N River Rd, West Lafayette, IN 47906) - nad_address+footprint_centroid
+- Brampton Apartments (3600 Brampton Dr, Lafayette, IN 47905) - nad_address+footprint_centroid
+- Beau Jardin Apartments (2550 Yeager Rd #22, West Lafayette, IN 47906, USA) - nad_address+footprint_centroid
+- Franklin Park (2407 Neil Armstrong Dr, West Lafayette, IN 47906, USA) - nad_address+footprint_centroid
+- The W (2500 Commonside Way, West Lafayette, IN 47906) - pin_unverified
+- Ashley Oaks (3770 Ashley Oaks Dr, Lafayette, IN 47905, USA) - nad_address+footprint_centroid
+- Reserve at Madison Flatts (3225 Majestic Ln, Lafayette, IN 47909, USA) - nad_address+footprint_centroid
+- District 1869 (2550 Cumberland Ave, West Lafayette, IN 47906, USA) - pin_unverified
+- Willow Bend Townhomes (3864 Amber Ln, West Lafayette, IN 47906, USA) - nad_address+footprint_centroid
+- Cypress Square Apartments (301 Ravenwood Ln, Lafayette, IN 47909, USA) - nad_address+footprint_centroid
+
+## Listings likely undercounted (feed platform with no adapter rows, or page shows more prices than rows)
+
+listing source per building: {'none': 124, 'appfolio_smart': 50, 'range_fallback': 43, 'text_plan_list': 38, 'duda_appfolio_feed': 10, 'jsonld_offers': 10, 'jsonld_floorplans': 5, 'wp_entrata_json': 3, 'rentcafe_inline': 3, 'jonah_detail_json': 3, 'fp_units_modal_v2': 2, 'entrata_fp_cards': 1, 'lv_fp_ajax': 1, 'ion_wp': 1, 'sightmap': 1, 'g5_sniff': 1}
+
+- Hi Vine Apartments - 6 rows via appfolio_smart - page_shows_17_distinct_prices_vs_6_rows; plan_images_missing:6/6 - tried: duda_appfolio_feed=1, appfolio_smart=6, jsonld_offers=19
+- North by Northwest - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Grant Street Station - 8 rows via wp_entrata_json - layout_qc:page_shows_7_plan_images_rows_have_no_plan_names - tried: wp_entrata_json=8
+- Crestview North - 14 rows via duda_appfolio_feed - plan_images_missing:14/14 - tried: duda_appfolio_feed=14
+- The Landing Apartments - 12 rows via text_plan_list - page_shows_30_distinct_prices_vs_12_rows - tried: entrata_pp=0, text_plan_list=12
+- Weida on Waldron - 7 rows via duda_appfolio_feed - plan_images_missing:7/7 - tried: duda_appfolio_feed=7, appfolio_smart=7, jsonld_offers=19
+- Hub Chauncey - 1 rows via range_fallback - plan_images_missing:1/1; layout_qc:page_shows_21_plan_images_rows_have_no_plan_names - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- Fuse Apartments - 1 rows via range_fallback - page_shows_8_distinct_prices_vs_1_rows; plan_images_missing:1/1 - tried: text_plan_list=0, range_fallback=1
+- Rise on Chauncey - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, entrata_fp_cards=0, no_public_pricing_check=0
+- Hub State Street - 609 rows via range_fallback - plan_images_missing:1/609 - tried: sightmap=608, entrata_pp=0, text_plan_list=0, sightmap=608, range_fallback=1
+- University Terrace - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: duda_appfolio_feed=3, appfolio_smart=4
+- Blackbird Farms - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Station 21 - 8 rows via range_fallback - plan_images_check_by_eye:3 - tried: entrata_pp=0, text_plan_list=5, range_fallback=3
+- Chauncey Square - 1 rows via range_fallback - page_shows_25_distinct_prices_vs_1_rows; plan_images_missing:1/1; layout_qc:page_shows_21_plan_images_rows_have_no_plan_names - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=0, entrata_fp_cards=0, range_fallback=1
+- Southfork Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Wabash Village Apartments - 5 rows via duda_appfolio_feed - page_shows_16_distinct_prices_vs_5_rows; plan_images_missing:5/5 - tried: duda_appfolio_feed=5, appfolio_smart=5
+- Village West - 6 rows via range_fallback - plan_images_missing:1/6; plan_images_check_by_eye:2 - tried: entrata_pp=0, text_plan_list=3, range_fallback=3
+- The Cottages on Lindberg - 5 rows via jsonld_floorplans - adapter_rows_unpriced_but_page_shows_prices; layout_qc:page_shows_5_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=5, entrata_pp=0, text_plan_list=5, entrata_fp_cards=0, no_public_pricing_check=0
+- Lark West Lafayette - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- Monterey - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: duda_appfolio_feed=1, appfolio_smart=4
+- Collegiate Communities - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- Ananda Apartments - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Faith West Apartments - 4 rows via text_plan_list - plan_images_missing:4/4 - tried: entrata_pp=0, text_plan_list=4
+- The Fairway Apartments - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1, rentcafe_ysi=0, text_plan_list=16, appfolio_smart=1, no_public_pricing_check=0
+- University Crossing - 13 rows via text_plan_list - plan_images_missing:13/13 - tried: text_plan_list=13, no_public_pricing_check=0
+- The Lodge on the Trail - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: jsonld_offers=0, entrata_pp=0, text_plan_list=1, no_public_pricing_check=0
+- Burberry Place Apartments - 6 rows via text_plan_list - plan_images_missing:2/6 - tried: jsonld_floorplans=3, rentcafe_ysi=0, text_plan_list=6
+- Village Center - 14 rows via duda_appfolio_feed - plan_images_missing:14/14 - tried: duda_appfolio_feed=14, appfolio_smart=14
+- Leslie Manor - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- South Street Station - 8 rows via wp_entrata_json - layout_qc:page_shows_4_plan_images_rows_have_no_plan_names - tried: wp_entrata_json=8
+- Cypress Apartments - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: duda_appfolio_feed=1, appfolio_smart=4
+- Kylee Kove - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- Linwood - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: duda_appfolio_feed=1, appfolio_smart=3
+- Morningside Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Park Place on Chauncey - 10 rows via appfolio_smart - plan_images_missing:8/10; plan_images_check_by_eye:2 - tried: appfolio_smart=10
+- Continuum - 8 rows via range_fallback - plan_images_missing:8/8 - tried: text_plan_list=5, range_fallback=3
+- NOVA - 19 rows via appfolio_smart - plan_images_missing:19/19 - tried: duda_appfolio_feed=13, appfolio_smart=19
+- Happy Hollow Apartments - 13 rows via text_plan_list - plan_images_missing:13/13 - tried: text_plan_list=13, no_public_pricing_check=0
+- The Ivy Towns + Flats - 8 rows via range_fallback - plan_images_missing:2/8; layout_qc:page_shows_41_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=0, entrata_pp=0, text_plan_list=5, entrata_fp_cards=0, range_fallback=3
+- Alight West Lafayette - 10 rows via text_plan_list - plan_images_missing:1/10 - tried: entrata_pp=0, text_plan_list=10
+- 4UP - 14 rows via appfolio_smart - plan_images_missing:14/14 - tried: appfolio_smart=0, appfolio_smart=0, appfolio_smart=14
+- 209 North Street - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 120 Flats - 6 rows via jsonld_floorplans - plan_images_missing:6/6 - tried: jsonld_floorplans=6, rentcafe_ysi=0, text_plan_list=3, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Crestview Riverbend - 1 rows via duda_appfolio_feed - plan_images_missing:1/1; layout_qc:page_shows_2_plan_images_rows_0 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- Odyssey Apartments - 9 rows via appfolio_smart - plan_images_missing:9/9 - tried: duda_appfolio_feed=1, appfolio_smart=9
+- Riverwyn on the Wabash - 4 rows via rentcafe_inline - layout_qc:page_shows_17_plan_images_rows_have_no_plan_names - tried: rentcafe_cards=0, rentcafe_inline=4, jsonld_floorplans=4
+- The Muinzer Building - 6 rows via range_fallback - plan_images_missing:5/6 - tried: entrata_pp=0, text_plan_list=0, range_fallback=6
+- Stratford II - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Evergreen Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Crosswalk Commons - 4 rows via text_plan_list - plan_images_missing:4/4; layout_qc:page_shows_4_plan_images_rows_have_no_plan_names - tried: text_plan_list=4
+- The Ellsworth - 17 rows via appfolio_smart - plan_images_missing:17/17 - tried: duda_appfolio_feed=1, appfolio_smart=17
+- WestRidge Flats - 8 rows via appfolio_smart - plan_images_missing:7/8 - tried: duda_appfolio_feed=1, appfolio_smart=8, appfolio_smart=0
+- Anvil 38 Apartments - 41 rows via appfolio_smart - plan_images_missing:41/41 - tried: appfolio_smart=41, appfolio_smart=0, webflow_cms_floorplans=0
+- Brampton Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Varsity - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- Global Village Apartments - 2 rows via jsonld_offers - plan_images_missing:2/2 - tried: jsonld_offers=2, text_plan_list=0, no_public_pricing_check=0
+- Crossing at Chauncey Hill - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- Crestview IV - 1 rows via duda_appfolio_feed - plan_images_missing:1/1; layout_qc:page_shows_2_plan_images_rows_0 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- Salisbury Place - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Windridge - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- The Lumen - 0 rows via None - feed_platform_but_no_adapter_rows:realpage,rentcafe,entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_2_plan_images_rows_0 - tried: jsonld_offers=0, entrata_pp=0, realpage_sniff=0, text_plan_list=0, no_public_pricing_check=0
+- Lindberg Lofts - 1 rows via jsonld_floorplans - plan_images_check_by_eye:1; layout_qc:page_shows_2_plan_images_rows_have_no_plan_names - tried: jsonld_floorplans=1, rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Redpoint West Lafayette - 2 rows via ion_wp - page_shows_11_distinct_prices_vs_2_rows - tried: ion_wp=2
+- The Oasis - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Sagamore Winds - 21 rows via appfolio_smart - plan_images_missing:21/21 - tried: duda_appfolio_feed=1, appfolio_smart=21, appfolio_smart=0
+- Compass Flats - 3 rows via text_plan_list - plan_images_missing:2/3 - tried: jsonld_floorplans=3, rentcafe_ysi=0, text_plan_list=3
+- Ironwood Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- 318 W Lutz - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:named_plans_on_page_2_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Pierce Pines - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- 221 W Wood - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The U (Chauncey Pointe) - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- Harrison Ridge - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- 350 S Grant - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- 140 S Salisbury - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 350 S Chauncey - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 224 S Salisbury - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- State Street Towers - 6 rows via appfolio_smart - plan_images_missing:6/6 - tried: appfolio_smart=6
+- 271 S River Road - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:named_plans_on_page_2_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Nichols Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 231 Flats - 4 rows via text_plan_list - plan_images_check_by_eye:2 - tried: jsonld_floorplans=7, rentcafe_ysi=0, text_plan_list=4
+- Churchwood Apartments - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Salem Courthouse - 5 rows via jsonld_offers - plan_images_missing:5/5 - tried: jonah_detail_json=4, jsonld_floorplans=4, jsonld_offers=5
+- Element 26 Apartments - 8 rows via appfolio_smart - plan_images_missing:8/8 - tried: appfolio_smart=0, appfolio_smart=0, appfolio_smart=8
+- West Heights Townhomes - 6 rows via appfolio_smart - plan_images_missing:6/6 - tried: duda_appfolio_feed=1, appfolio_smart=6
+- The Vibe at Paramount - 19 rows via appfolio_smart - plan_images_missing:19/19 - tried: appfolio_smart=19
+- Revive 318 - 8 rows via appfolio_smart - plan_images_missing:8/8 - tried: duda_appfolio_feed=1, appfolio_smart=8
+- The Icon - 2 rows via range_fallback - plan_images_missing:2/2 - tried: entrata_pp=0, text_plan_list=0, range_fallback=2
+- Grant Flats - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- 217 Sheetz - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 442-454 N Grant - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:named_plans_on_page_2_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- The Collins - 2 rows via range_fallback - plan_images_missing:2/2 - tried: entrata_pp=0, text_plan_list=0, range_fallback=2
+- Ashley Manor - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Vintage - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Escher - 19 rows via appfolio_smart - plan_images_missing:19/19 - tried: duda_appfolio_feed=1, appfolio_smart=19
+- The Mason - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- 238 S Grant - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Pickwick Place - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- The Landon - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- 411 Harrison - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:named_plans_on_page_2_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- 111 Wiggins - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Columbia Pointe - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Pointe - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- 110 E Columbia - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Chauncey Ridge - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Woodbury - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- Waterford Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 99 E Wood - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Granger - 2 rows via range_fallback - plan_images_missing:2/2 - tried: entrata_pp=0, text_plan_list=0, range_fallback=2
+- Verde View - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 152 E Stadium - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Standard at West Lafayette - 44 rows via text_plan_list - plan_images_missing:21/44 - tried: landmark=24, text_plan_list=44
+- 500 N River Road - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:named_plans_on_page_3_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Lahr Apartments - 9 rows via duda_appfolio_feed - plan_images_missing:9/9 - tried: duda_appfolio_feed=9, appfolio_smart=9
+- Luna Flats - 5 rows via appfolio_smart - plan_images_missing:5/5 - tried: appfolio_smart=5
+- Southridge Commons - 6 rows via g5_sniff - adapter_rows_unpriced_but_page_shows_prices - tried: g5_sniff=6, text_plan_list=0, no_public_pricing_check=0
+- 52 Flats - 61 rows via appfolio_smart - plan_images_missing:61/61 - tried: duda_appfolio_feed=1, appfolio_smart=61, appfolio_smart=0
+- Historic Downtown Apartments II - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Redwood Lafayette - 6 rows via range_fallback - plan_images_missing:4/6 - tried: jsonld_floorplans=5, jsonld_offers=0, rentcafe_ysi=0, text_plan_list=5, rentcafe_fp_detail=4, rentcafe_fp_detail=0, range_fallback=1
+- Emerald Pines - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Crosspoint Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Windemere Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Fowler Pointe - 1 rows via range_fallback - plan_images_missing:1/1 - tried: entrata_pp=0, text_plan_list=0, range_fallback=1
+- 331 Northwestern - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:page_shows_2_plan_images_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Melrose Place - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Twin View - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- 224 Sheetz - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 241-253 Sheetz - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 220 South Street - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Towne Centre - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- Harrison Commons - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Lhotse - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- 230 Harrison - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Harrison Corner - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- University View - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Ardent Woods - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Stratford I - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Monon Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Schultz Lofts - 10 rows via appfolio_smart - plan_images_missing:10/10 - tried: appfolio_smart=10
+- River Cross Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Vantage Pointe Apartments - 6 rows via appfolio_smart - plan_images_missing:6/6 - tried: duda_appfolio_feed=1, appfolio_smart=6, appfolio_smart=0, appfolio_smart=0
+- The Century at Purdue Research Park - 8 rows via range_fallback - plan_images_missing:8/8 - tried: rentcafe_inline=4, rentcafe_ysi=0, text_plan_list=0, range_fallback=4
+- 419 Vine (Morris Rentals) - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 411 N Salisbury - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- MARQ - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- Uptown West - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Fowler Apartments - 4 rows via rentcafe_inline - plan_images_missing:3/4 - tried: rentcafe_cards=1, rentcafe_inline=4, jsonld_floorplans=4
+- Haywood Lofts - 13 rows via appfolio_smart - plan_images_missing:13/13 - tried: appfolio_smart=13
+- Reifer - 10 rows via appfolio_smart - plan_images_missing:10/10 - tried: appfolio_smart=10
+- Ivory Peak - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Gibson - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Pullman Station Apartments - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- Tippecanoe Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Fulton Place - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- Valley Tower - 6 rows via range_fallback - plan_images_missing:1/6 - tried: jsonld_floorplans=5, jsonld_offers=5, rentcafe_ysi=0, entrata_pp=0, text_plan_list=0, rentcafe_fp_detail=0, range_fallback=1
+- The Pines - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 2330 Northwestern - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Sycamore Place - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- The Manhattan - 2 rows via text_plan_list - plan_images_missing:2/2 - tried: appfolio_smart=0, text_plan_list=2
+- West View Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:named_plans_on_page_3_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- Scholar Place - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Shai Lynn - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Pine Manor - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- Pearl Circle - 2 rows via text_plan_list - plan_images_missing:2/2 - tried: appfolio_smart=0, text_plan_list=2
+- 226 S Grant - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 302-310 N Chauncey - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 427 N Chauncey - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 418 S Grant - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 715 N 4th - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 1001 Fannon - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Row - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: appfolio_smart=3
+- Wall Street - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Centennial Vista - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Barcelona - 12 rows via appfolio_smart - plan_images_missing:12/12 - tried: appfolio_smart=12
+- High Point - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Cincinnati Place - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Embassy Square - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Slate - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Falley - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- 425 Romig - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Brown Street Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Lauffer - 4 rows via appfolio_smart - plan_images_missing:4/4 - tried: appfolio_smart=4
+- Cityview Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- Richfield of West Lafayette - 3 rows via rentcafe_inline - plan_images_missing:1/3 - tried: rentcafe_inline=3, jsonld_floorplans=3, rentcafe_ysi=3, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+- Apple Apartments - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- Qube Apartments - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, no_public_pricing_check=0
+- The Crossings Apartments - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: duda_appfolio_feed=1, appfolio_smart=3, appfolio_smart=0, appfolio_smart=0
+- Greenbush Apartments - 7 rows via appfolio_smart - plan_images_missing:7/7 - tried: duda_appfolio_feed=4, appfolio_smart=7, appfolio_smart=0, appfolio_smart=0
+- District 1869 - 0 rows via None - feed_platform_but_no_adapter_rows:entrata; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: entrata_pp=0, text_plan_list=0, no_public_pricing_check=0
+- Winfield Farms - 7 rows via appfolio_smart - plan_images_missing:7/7 - tried: appfolio_smart=7
+- 2911-2915 Horizon - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Derbyshire Court Apartments - 3 rows via appfolio_smart - plan_images_missing:3/3 - tried: duda_appfolio_feed=1, appfolio_smart=3, appfolio_smart=0, appfolio_smart=0
+- Willow Bend Townhomes - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Edelweiss - 1 rows via text_plan_list - plan_images_missing:1/1 - tried: appfolio_smart=0, text_plan_list=1
+- 3951-3959 Amelia - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 234 Marsteller - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 609 Dodge - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- The Josie - 1 rows via appfolio_smart - plan_images_missing:1/1 - tried: appfolio_smart=1
+- Zia's Place - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: appfolio_smart=0, text_plan_list=0, appfolio_smart=0, no_public_pricing_check=0
+- 165 Littleton - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Aberdeen - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: appfolio_smart=0, text_plan_list=1
+- Boniface - 2 rows via appfolio_smart - plan_images_missing:2/2 - tried: appfolio_smart=2
+- 1190 Windsor - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 1106 Brown - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Raymer Historic - 1115 Brown - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 1302 Columbia - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Presidential Villa - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: nothing
+- The Pointe 2 - 2 rows via range_fallback - plan_images_missing:2/2 - tried: entrata_pp=0, text_plan_list=0, range_fallback=2
+- Sunrise II - 2 rows via range_fallback - plan_images_missing:2/2 - tried: entrata_pp=0, text_plan_list=0, range_fallback=2
+- 122 Pierce - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 128 Pierce - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 231 Sheetz - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 2400 Yeager - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 211 Wiggins - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 232 Pierce - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue); layout_qc:named_plans_on_page_2_rows_0 - tried: text_plan_list=0, no_public_pricing_check=0
+- 351 S Chauncey - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 518 N River Road - 0 rows via None - feed_platform_but_no_adapter_rows:appfolio; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 227 W Wood - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 128 Andrew Place - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Yeager Road Apartments - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- 248 Marsteller - 0 rows via None - needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: text_plan_list=0, no_public_pricing_check=0
+- Crestview II - 1 rows via duda_appfolio_feed - plan_images_missing:1/1; layout_qc:page_shows_2_plan_images_rows_0 - tried: duda_appfolio_feed=1, text_plan_list=0, no_public_pricing_check=0
+- State Street Commons - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: text_plan_list=1, no_public_pricing_check=0
+- Andrew Place Commons - 1 rows via text_plan_list - plan_images_check_by_eye:1 - tried: text_plan_list=1, no_public_pricing_check=0
+- McCormick Manor - 0 rows via None - feed_platform_but_no_adapter_rows:rentcafe; needs_case_by_case: no extractor rows (run with --llm, add an adapter, or save a rescue) - tried: rentcafe_ysi=0, text_plan_list=0, rentcafe_fp_detail=0, no_public_pricing_check=0
+
+## No amenity data (site missing / blocked / condo without a page)
+
+- Yugo West Lafayette River Market - blocked_or_empty - https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map
+- Leslie Manor - no_website - https://www.bk-management.com/vacancies
+- Brampton Apartments - no_website - None
+- Ironwood Apartments - no_website - None
+- 329 W Lutz - ok - https://www.weidaapartments.com/329-w-lutz-street-photos
+- Hemingway - ok - https://granitestudentliving.com/listings/hemingway/
+- Georgetown South - no_website - https://www.georgetownoflafayette.com/
+- Historic Downtown Apartments II - no_website - https://bwparks.com/
+- Emerald Pines - no_website - None
+- Crosspoint Apartments - no_website - None
+- Windemere Apartments - no_website - None
+- 331 Northwestern - ok - https://www.weidaapartments.com/331-northwestern-ave-photos
+- Park Place (230 Marstellar) - ok - https://granitestudentliving.com/listings/park-place/
+- Stonecrest Apartments - not_crawled - None
+- 419 Vine (Morris Rentals) - ok - http://www.morrisrentals.com
+- Fulton Place - ok - https://titanpropertymanagement.co/properties/fulton-place/
+- Trinity Flatts - not_crawled - None
+- Pine Manor - no_website - None
+- John Purdue Block - no_website - https://www.johnpurdueblock.com/?utm_medium=organic&utm_source=google&utm_campaign=gbp-website-button
+- Cityview Apartments - ok - https://titanpropertymanagement.co/properties/cityview-apartments/
+- Edelweiss - ok - https://granitestudentliving.com/listings/edelweiss/
+- Raymer Historic - 1115 Brown - ok - https://raymerhistoricapartments.com/our-buildings
+- Presidential Villa - no_website - None
+- 227 W Wood - no_website - https://www.bk-management.com/vacancies

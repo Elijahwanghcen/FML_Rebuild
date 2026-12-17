@@ -12,7 +12,7 @@ a site never says "we have no sauna", so absence is only ever recorded from an e
 import html as H, json, re, sys, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from common import campus
+from common import campus, is_locator
 from webtext import to_text
 from llm import ask_json
 
@@ -61,6 +61,8 @@ def extract(cfg, b_slug, extra=None):
         return json.loads(out_p.read_text())
     found, texts = {}, []
     for kind, url in meta["pages"].items():
+        if is_locator(url):      # a locator page prints its whole search-filter list (UF: "Golf Simulator" on 97 of 98 buildings)
+            continue
         if kind.startswith("gallery") and len(meta["pages"]) > 2:
             pass
         h = (rd / f"{kind}.html").read_text(errors="replace")

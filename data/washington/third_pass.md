@@ -1,0 +1,149 @@
+# Third pass: managing company from the Seattle rental registration (RRIO), then its portal or site. People's names are not stored
+
+145 buildings, {'manager_feed_read_no_vacancy': 66, 'blocked': 36, 'own_page_no_rent': 9, 'no_manager_found': 8, 'registry_contact_only_no_listing_page': 26}
+
+- The Accolade: manager_feed_read_no_vacancy
+- Nordheim Court: manager_feed_read_no_vacancy
+- Campus View Apartments: blocked
+- Helix-Ellipse Apartments: blocked
+- The Parsonage: manager_feed_read_no_vacancy
+- Sundodger Apartments: blocked
+- Radford Court: manager_feed_read_no_vacancy
+- Allegro Apartments: own_page_no_rent
+- Husky Place: blocked
+- Cedar Apartments: blocked
+- TraVigne on Eleventh Avenue: blocked
+- U Place Urban Apartments By Sweetome: own_page_no_rent
+- Malloy Apartment Homes: blocked
+- Cosmopolitan Apartments: blocked
+- The Corydon: blocked
+- Nors: manager_feed_read_no_vacancy
+- Kulle Urban Living: blocked
+- Echo Apartments: blocked
+- Goss Apartments: blocked
+- Shannon Apartments 7th Ave: manager_feed_read_no_vacancy
+- Barclay Apartments: manager_feed_read_no_vacancy
+- 47+7 Apartments: manager_feed_read_no_vacancy
+- Corner 63: blocked
+- Identity Seattle Building D: no_manager_found
+- Husky Court: manager_feed_read_no_vacancy
+- The Maverick: manager_feed_read_no_vacancy
+- Villa Camini: manager_feed_read_no_vacancy
+- Silver Apartments: manager_feed_read_no_vacancy
+- Forde Apartments: blocked
+- Escolier: manager_feed_read_no_vacancy
+- Roberta Carol Apartments: manager_feed_read_no_vacancy
+- Bayview West: manager_feed_read_no_vacancy
+- Alder Apartments: blocked
+- The Courtyard: own_page_no_rent
+- Badger Apartments: blocked
+- Blue Lake Apartments: blocked
+- Dry Creek Apartments: blocked
+- Mondrian Apartments: manager_feed_read_no_vacancy
+- Village Vista: manager_feed_read_no_vacancy
+- STB Apartments: manager_feed_read_no_vacancy
+- Adria Northstar Apartments: manager_feed_read_no_vacancy
+- Barbi Apartments: manager_feed_read_no_vacancy
+- Blakeley Commons: blocked
+- Outrigger Apartments: manager_feed_read_no_vacancy
+- Roost on Roosevelt: manager_feed_read_no_vacancy
+- Roosevelt Station Apartments: blocked
+- Circa Green Lake Apartments: blocked
+- Soleil Apartments: blocked
+- North Court Apartments: own_page_no_rent
+- La Paz Apartments: registry_contact_only_no_listing_page
+- Casa Del Rey Apartments: registry_contact_only_no_listing_page
+- Normandy Apartments: manager_feed_read_no_vacancy
+- University View Apartments: manager_feed_read_no_vacancy
+- Vista Apartments: blocked
+- Canterbury Court: blocked
+- 4718 Apartments: manager_feed_read_no_vacancy
+- University Cliff Apartments: manager_feed_read_no_vacancy
+- Norman Arms Apartments: manager_feed_read_no_vacancy
+- Court Lee: manager_feed_read_no_vacancy
+- Koru Court Apartments: manager_feed_read_no_vacancy
+- 5241 15th Ave Apartments: manager_feed_read_no_vacancy
+- Ravenna Park Vista Apartments: manager_feed_read_no_vacancy
+- Roost on 57th: manager_feed_read_no_vacancy
+- REO Flats: blocked
+- Copperleaf Northgate: blocked
+- Luxe at Meridian: blocked
+- Prism: blocked
+- Bucklin Apartments: registry_contact_only_no_listing_page
+- Levere Apartments: manager_feed_read_no_vacancy
+- Catherine Court: registry_contact_only_no_listing_page
+- 4541 Brooklyn Ave NE: no_manager_found
+- Avalon Apartments: registry_contact_only_no_listing_page
+- Varsity Treehouse Apartments: registry_contact_only_no_listing_page
+- University Way Apartments (4750 University Way NE): no_manager_found
+- Trailwood Apartments: registry_contact_only_no_listing_page
+- Camden Apartments: manager_feed_read_no_vacancy
+- Sagamore Building: manager_feed_read_no_vacancy
+- University Park Apartments on 15th: registry_contact_only_no_listing_page
+- Shuksan Apartment: manager_feed_read_no_vacancy
+- University View Apartments (5236 22nd Ave NE): manager_feed_read_no_vacancy
+- Twin Oaks Apartments: manager_feed_read_no_vacancy
+- Coda Apartments: manager_feed_read_no_vacancy
+- 1113 NE 42nd St: blocked
+- Avenue Apartments: manager_feed_read_no_vacancy
+- 4536 Apartments: own_page_no_rent
+- Husky Urban Living: own_page_no_rent
+- Davidson Apartments: manager_feed_read_no_vacancy
+- Tanya Lynn Apartments: manager_feed_read_no_vacancy
+- The U Building: blocked
+- Laurel Apartments: manager_feed_read_no_vacancy
+- Strada 67 Apartments: manager_feed_read_no_vacancy
+- Rowan Apartments: manager_feed_read_no_vacancy
+- North Towne Manor: manager_feed_read_no_vacancy
+- Handel: manager_feed_read_no_vacancy
+- Meridian Terrace Apartments: manager_feed_read_no_vacancy
+- Modera Northgate: blocked
+- 4234 University Way NE: no_manager_found
+- 4046 8th Ave NE: manager_feed_read_no_vacancy
+- 2221 NE 46th St: registry_contact_only_no_listing_page
+- 4059 8th Ave NE: registry_contact_only_no_listing_page
+- Willet Apartments: no_manager_found
+- Montlake House Apartments: manager_feed_read_no_vacancy
+- Penthouse Apartments: registry_contact_only_no_listing_page
+- 4731 12th Ave NE: registry_contact_only_no_listing_page
+- 4523 8th Ave NE: no_manager_found
+- Monarch Apartments: registry_contact_only_no_listing_page
+- Zodiac Apartments: manager_feed_read_no_vacancy
+- Village Green Apartments: manager_feed_read_no_vacancy
+- Totem Apartments: registry_contact_only_no_listing_page
+- Jackson Building: registry_contact_only_no_listing_page
+- Sandsprings: manager_feed_read_no_vacancy
+- University Court Apartments on 15th: registry_contact_only_no_listing_page
+- 5307 Ravenna Pl NE: manager_feed_read_no_vacancy
+- Ravenna Place: manager_feed_read_no_vacancy
+- Kennedy Manor: manager_feed_read_no_vacancy
+- Ponderay: manager_feed_read_no_vacancy
+- White House Apartments: manager_feed_read_no_vacancy
+- Park Ravenna: manager_feed_read_no_vacancy
+- Wallingford Garden Apartments: manager_feed_read_no_vacancy
+- Acton Apartments: manager_feed_read_no_vacancy
+- Kale Studios: own_page_no_rent
+- The Ryder: blocked
+- The Chesapeake Apartments at Greenlake: own_page_no_rent
+- Greenlake Park Place Apartments: blocked
+- Violett Apartments on Melrose: blocked
+- 2907 NE 52nd St: registry_contact_only_no_listing_page
+- Robertson Apartments: manager_feed_read_no_vacancy
+- Hearthstone Apartments: no_manager_found
+- 5608 University Way NE: registry_contact_only_no_listing_page
+- 5612 University Way NE: registry_contact_only_no_listing_page
+- 1009 NE 56th St: no_manager_found
+- University Way Apartments (5620 University Way NE): registry_contact_only_no_listing_page
+- Weedin Place Apartments: registry_contact_only_no_listing_page
+- Hilltop Apartments: registry_contact_only_no_listing_page
+- Meridian Place Apartments: blocked
+- 5037 Brooklyn Ave NE: registry_contact_only_no_listing_page
+- Collegiate Court (5256 11th Ave NE): manager_feed_read_no_vacancy
+- 7101 Roosevelt Way NE: manager_feed_read_no_vacancy
+- Bradford House: own_page_no_rent
+- U-710 Apartments: blocked
+- 52nd Street Apartments: manager_feed_read_no_vacancy
+- Ravenna Cottages: registry_contact_only_no_listing_page
+- Galbraith Apartments: registry_contact_only_no_listing_page
+- 5235 17th Ave NE: manager_feed_read_no_vacancy
+- Fairlane Apartments: registry_contact_only_no_listing_page

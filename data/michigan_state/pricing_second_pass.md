@@ -1,0 +1,111 @@
+# Second pass, every building without a rent (Michigan State, 2026-12-15/16)
+
+Run inline by the campus agent, not by a helper. Made from double_check_results.json.
+
+{'not_found': 15, 'not_searched': 2, 'layouts_only': 65, 'blocked': 19, 'manager_known_no_rent': 4}
+
+- Albert Place Condominiums: not_found. Each unit has its own owner, so there is no building manager. No unit here in the lists of Campus Community Management, Hagan, Hudgins, Cron and Prime Housing (read 2026-12-15) or the MTH and First Choice Real Estate feeds (read 2026-12-16). Search results were listing sites and units for sale. Step 6 only partly done: First Choice is the one local realtor whose rental feed was read; other realtors' rental pages were not opened.
+- 220 MAC Condominiums: not_found. Each unit has its own owner, so there is no building manager. No unit here in the lists of Campus Community Management, Hagan, Hudgins, Cron and Prime Housing (read 2026-12-15) or the MTH and First Choice Real Estate feeds (read 2026-12-16). Search results were listing sites and units for sale. Step 6 only partly done: First Choice is the one local realtor whose rental feed was read; other realtors' rental pages were not opened.
+- Wedgewood Apartments: not_searched. Only listing sites and directories came up (leads only, nothing taken from them). County record: the owner is a private person, so no search on the owner's name was run. That is the only step left.
+- Oakwood Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). Owner Nature Way Properties LLC searched: no site.
+- College Park Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). Owner Accord Properties LLC searched: no site.
+- River Glen Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). No site of the building or of River Glen Apartments LLC found.
+- Coolidge Arms Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). Owner GM Property II LLC searched: no site. An article reports the building was sold in 2021.
+- River House Apartments: not_searched. Only listing sites came up, and they list 204 River St without a name or manager. County record: the owner is a private person, so no search on the owner's name was run. That is the only step left.
+- Trowbridge Manor Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). Owner Spartan Apartment LLC searched: no site.
+- Milford Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). They call it Millford Arms, 122-126 Milford St. JM Management has no site that could be found.
+- Wilshire Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). They disagree on the manager: MTH Management or ETP Management. MTH's whole portal was read (no ad for it); ETP has no site that could be found.
+- Union Place Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). Owner GRPB LLC searched: no site.
+- Cedar East Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). 124-140 Cedar St. Owner Cedar East Apartments LLC searched: no site. An earlier note said the county names no owner; it does, at 124 Cedar.
+- Montie House: not_found. Independent co-op with no site of its own. Spartan Housing Cooperative lists it under other co-ops and says the only way to reach it is in person. Other mentions are old articles.
+- Jack Larson Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). Owner K & D Affiliates searched: no site. Morleigh's whole portfolio was read: it has Kimberly House at 1111 Kimberly, not this building.
+- SkyVue: layouts_only. Own or manager site read in full today: 9 layout or unit rows, no rent printed.
+- Hub on Campus East Lansing: blocked. Its floor plan page prints a rent per person for Fall 2027, but the site's terms ban robots and scrapers, so no rent was taken: Elijah decides (off_limits_sites.json). The earlier note 'no rent printed' was wrong: only its unit map had been read. Layouts are pinned from that map.
+- Hannah Lofts and Townhomes: layouts_only. Own site: layouts, 'call for pricing'. Its lease portal (hannahloftstownhomes.prospectportal.com) showed a bot check to one plain request 2026-12-16; not retried, so a rent may exist there.
+- The Vista at the Heights: layouts_only. Own or manager site read in full today: 8 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Campus Village: layouts_only. Own or manager site read in full today: 5 layout or unit rows, no rent printed.
+- Motor Wheel Lofts: blocked. Its Entrata portal (motorwheellofts.prospectportal.com) showed a bot check to one plain request 2026-12-16; not retried. Its own page loads but prints one undated range, $1,450 to $3,250, and no layouts: a lead, price_is_current false.
+- The Tower: blocked. Searched once for another first-party source: none found. Own site showed a bot check to one plain request; not retried or opened another way.
+- 300 Grand: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Riverwalk: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- The Gates: blocked. Searched once for another first-party source: none found. Own site showed a bot check to one plain request; not retried or opened another way.
+- Woodmar Apartments: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed.
+- The Venue: manager_known_no_rent. The Gillespie Company's site and portfolio page were read again 2026-12-16: they name it but print no layouts or rent, and the only links go to a listing site. It has no portal of its own.
+- Trappers Cove Apartments: blocked. Searched once for another first-party source: none found. Own site showed a bot check to one plain request; not retried or opened another way.
+- University Terrace: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Provident Place: manager_known_no_rent. The Gillespie Company's site and portfolio page were read again 2026-12-16: they name it but print no layouts or rent, and the only links go to a listing site. It has no portal of its own.
+- Beechwood Apartments: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- 1016 Chester: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Haslett Arms Apartments: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- The Pines: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Waters Edge Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- The Linden: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Holiday Townhomes: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Cedar Greens: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Burnt Tree: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Woodmere Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Ashton Lake Apartments: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- Stoddard Student Living Center: blocked. Searched once for another first-party source: none found. Own site showed a bot check to one plain request; not retried or opened another way.
+- Durand Apartments: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed.
+- Delta Arms Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Stoneridge: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Andrea Hills Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed.
+- Treehouse South: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed.
+- Okemos Village Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Americana Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Studio House Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Nemoke Trails Apartments: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- Appletree Apartments: layouts_only. Own or manager site read in full today: 4 layout or unit rows, no rent printed.
+- The Lodges: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- MRD Apartments: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- Countryway East Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- West Village: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Avenue Flats: manager_known_no_rent. The Gillespie Company's site and portfolio page were read again 2026-12-16: they name it but print no layouts or rent, and the only links go to a listing site. It has no portal of its own.
+- North Pointe Apartments: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Beal Street Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed.
+- Campus View Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- East Knolls: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Oakridge Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Ambassador Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Masonic Temple Apartments: layouts_only. Own or manager site read in full today: 10 layout or unit rows, no rent printed.
+- Okemos Grand Reserve: layouts_only. Own or manager site read in full today: 4 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Raleigh House Apartments: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- Tammany Hills Apartments: manager_known_no_rent. Mulder's site, floor-plan page ('Floor plans coming soon'), application and resident pages were read 2026-12-16: no rent and no layouts. Residents' payment portal only.
+- Arbor Forest Apartments: not_found. Only listing sites and directories came up (leads only, nothing taken from them). Its web address now shows GoDaddy's parking page (opened 2026-12-16), so it has no website. Owner and Lambrecht Associates searched: no site.
+- Castle Pointe Apartments: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- The Quarters East Lansing: layouts_only. Site read in full 2026-12-15: layouts, no rent. Its robots.txt does not allow ClaudeBot, so it is not read again (off_limits_sites.json).
+- Cambria Townhomes: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Coolidge Place: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- Albert Townhomes: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed.
+- Cedar Street Apartments: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Courtyard Flatlets Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Eastpoint Townlets: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- 421 Abbot: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed.
+- Brookport Apartments: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Albert Apartments: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Hidden Tree Apartments: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- 911 E Grand River: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed.
+- Kimberly Square Apartments: layouts_only. Manager's page: 2 bedroom, 1.5 bath. It prints $1,200, but the page was last changed 2025-09-19 (sitemap), over 12 months ago: a lead, price_is_current false.
+- 225 Division Street Apartments: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed.
+- Pine Lane: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Treehouse West: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed.
+- The Cottages East Lansing: layouts_only. Site read in full 2026-12-15: layouts, no rent. Its robots.txt does not allow ClaudeBot, so it is not read again (off_limits_sites.json).
+- Hamilton Trace Apartments: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- Montgomery Court Apartments: layouts_only. Own site: layouts. It prints $750 to $1,000 for the property on a page last changed 2026-05-28, but its live availability page says 'We don't currently have vacancies' and the manager's whole AppFolio feed (3 ads) has none here: a lead, price_is_current false.
+- Olde Farm Apartments: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- BLVD West Apartments: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- 129 Gunson Street Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed.
+- Old Canton Apartments: layouts_only. Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Hillcrest Village: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- Woodside Apartments: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- The Manor: blocked. Searched once for another first-party source: none found. Own site showed a bot check to one plain request; not retried or opened another way.
+- Valley Forge: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Homestead Apartments: blocked. Searched once for another first-party source: none found. Own site showed a bot check to one plain request; not retried or opened another way.
+- Peppertree Park Townhomes: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed.
+- Eastwind: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Beech Townhomes: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.
+- Cedarwood Townhomes: not_found. Only listing sites and directories came up (leads only, nothing taken from them). 2158-2198 Regency Dr. Owner and Sustain Management searched: no site. The MTH address in our roster was wrong: MTH's whole portal (208 ads) has nothing on Regency Dr.
+- Lake of the Hills Apartments: layouts_only. Its page names 1 and 2 bedroom apartments and 3 bedroom townhomes (pinned as layouts). It prints one undated range for the whole property, $1,145 to $1,575, and lists no open unit: a lead, price_is_current false.
+- 136 Durand: layouts_only. Own or manager site read in full today: 2 layout or unit rows, no rent printed.
+- Pacific Flatz Apartments: blocked. No search was answered for it (budget used up). Own site showed a bot check to one plain request; not retried or opened another way.
+- Auburn Place: layouts_only. Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.

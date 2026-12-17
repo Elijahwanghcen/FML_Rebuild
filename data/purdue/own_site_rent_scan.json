@@ -1,0 +1,237 @@
+[
+ {
+  "objectID": "308-north-street",
+  "name": "308 North Street",
+  "website": "https://www.308northstreet.com/",
+  "pages": [
+   [
+    "https://www.308northstreet.com/",
+    1
+   ]
+  ],
+  "rents": [
+   {
+    "rent": 5000,
+    "text": "hef-prepared meals are all included: about 18 meals a week (roughly a $5,000 annual value). Ideal for freshmen, tran",
+    "page": "https://www.308northstreet.com/"
+   }
+  ],
+  "feeds": [],
+  "n_rents": 1,
+  "status": "no rent seen",
+  "verdict": "priced_source"
+ },
+ {
+  "objectID": "the-standard-at-west-lafayette",
+  "name": "The Standard at West Lafayette",
+  "website": "https://www.thestandardwestlafayette.com/",
+  "pages": [
+   [
+    "https://www.thestandardwestlafayette.com/",
+    0
+   ],
+   [
+    "https://www.thestandardwestlafayette.com/floorplans/",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [
+   "thestandardwestlafayette.prospectportal.com"
+  ],
+  "n_rents": 0,
+  "status": "feed, no rent in text",
+  "verdict": "identity_question",
+  "decision": "rejected, no rent",
+  "decision_reason": "Prospect portal answers a Cloudflare \"Just a moment\" bot check (403): not passed; no rent in site text."
+ },
+ {
+  "objectID": "georgetown-south",
+  "name": "Georgetown South",
+  "website": "https://www.georgetownoflafayette.com/",
+  "pages": [
+   [
+    "https://www.georgetownoflafayette.com/",
+    "empty"
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "historic-downtown-apartments-ii",
+  "name": "Historic Downtown Apartments II",
+  "website": "https://bwparks.com/",
+  "pages": [
+   [
+    "https://bwparks.com/",
+    5
+   ]
+  ],
+  "rents": [
+   {
+    "rent": 1400,
+    "text": "(opens in new tab) 835 Main St. #12, Lafayette, IN 47901 Monthly Rent $1,400 Available NOW 1 Bed/1 Bath - Furnished",
+    "page": "https://bwparks.com/"
+   },
+   {
+    "rent": 1100,
+    "text": "y (opens in new tab) 1416A South St, Lafayette, IN 47901 Monthly Rent $1,100 Available NOW 2 story duplex: 2 bedroom",
+    "page": "https://bwparks.com/"
+   },
+   {
+    "rent": 1300,
+    "text": "(opens in new tab) 835 Main St. #10, Lafayette, IN 47901 Monthly Rent $1,300 Available NOW Downtown Lafayette Apartm",
+    "page": "https://bwparks.com/"
+   },
+   {
+    "rent": 2295,
+    "text": "s in new tab) 2645 S. River Rd, West Lafayette, IN 47906 Monthly Rent $2,295 Available NOW Right on the Wabash River",
+    "page": "https://bwparks.com/"
+   },
+   {
+    "rent": 1300,
+    "text": "(opens in new tab) 835 Main St. #7, Lafayette, IN 47901 Monthly Rent $1,300 Available NOW 1 Bed/1 Bath unit in Down",
+    "page": "https://bwparks.com/"
+   }
+  ],
+  "feeds": [
+   "bwparks.appfolio.com",
+   "cdn.appfolio.com"
+  ],
+  "n_rents": 5,
+  "status": "rent on page",
+  "verdict": "manager_known_no_rent",
+  "decision": "rejected",
+  "decision_reason": "bwparks.com lists 835 Main St #7/#10/#12, 1416A South St and 2645 S River Rd: other buildings; none at 1123 Main St (bwparks AppFolio feed 11 ads, same)."
+ },
+ {
+  "objectID": "419-vine-morris-rentals",
+  "name": "419 Vine (Morris Rentals)",
+  "website": "http://www.morrisrentals.com",
+  "pages": [],
+  "rents": [],
+  "feeds": [],
+  "status": "robots",
+  "verdict": "manager_known_no_rent"
+ },
+ {
+  "objectID": "the-gibson",
+  "name": "The Gibson",
+  "website": "http://thegibsononmain.com/",
+  "pages": [
+   [
+    "http://thegibsononmain.com/",
+    0
+   ],
+   [
+    "http://thegibsononmain.com/residences",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "layouts_only"
+ },
+ {
+  "objectID": "reserve-at-madison-flatts",
+  "name": "Reserve at Madison Flatts",
+  "website": "https://www.livereserveatmadisonflatts.com/",
+  "pages": [
+   [
+    "https://www.livereserveatmadisonflatts.com/",
+    0
+   ],
+   [
+    "https://www.livereserveatmadisonflatts.com/floor-plans",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [
+   "commoncf.entrata.com"
+  ],
+  "n_rents": 0,
+  "status": "feed, no rent in text",
+  "verdict": "layouts_only",
+  "decision": "rejected, no rent",
+  "decision_reason": "Own floor-plans page has plan text but no rent (Entrata, client-side); no rent in text."
+ },
+ {
+  "objectID": "john-purdue-block",
+  "name": "John Purdue Block",
+  "website": "https://www.johnpurdueblock.com/?utm_medium=organic&utm_source=google&utm_campaign=gbp-website-button",
+  "pages": [
+   [
+    "https://www.johnpurdueblock.com/?utm_medium=organic&utm_source=google&utm_campaign=gbp-website-button",
+    "empty"
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "not_searched"
+ },
+ {
+  "objectID": "richfield-of-west-lafayette",
+  "name": "Richfield of West Lafayette",
+  "website": "https://www.richfieldwestlafayette.com/",
+  "pages": [
+   [
+    "https://www.richfieldwestlafayette.com/",
+    0
+   ],
+   [
+    "https://www.richfieldwestlafayette.com/floorplans",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [
+   "richfieldwestlafayette.securecafe.com"
+  ],
+  "n_rents": 0,
+  "status": "feed, no rent in text",
+  "verdict": "layouts_only",
+  "decision": "rejected, no rent",
+  "decision_reason": "SecureCafe portal answers a bot check (403): not passed; no rent in site text."
+ },
+ {
+  "objectID": "state-street-commons",
+  "name": "State Street Commons",
+  "website": "https://fratelloproperties.org/floor-plans",
+  "pages": [
+   [
+    "https://fratelloproperties.org/floor-plans",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "layouts_only"
+ },
+ {
+  "objectID": "andrew-place-commons",
+  "name": "Andrew Place Commons",
+  "website": "https://fratelloproperties.org/floor-plans",
+  "pages": [
+   [
+    "https://fratelloproperties.org/floor-plans",
+    0
+   ]
+  ],
+  "rents": [],
+  "feeds": [],
+  "n_rents": 0,
+  "status": "no rent seen",
+  "verdict": "layouts_only"
+ }
+]

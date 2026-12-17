@@ -1,0 +1,1550 @@
+{
+ "_note": "Everyday names from the 2026-12-16 condo search turn; renamed only where two independent results (listing sites, building pages, MLS subdivision fields) tie the name to our address. Plat name stays an alias.",
+ "renames": {
+  "International Manors (1121 SW 105th Ave)": {
+   "name": "Tamiami Village Condominium (1121 SW 105th Ave)",
+   "merge": [
+    "International Manors (840 SW 105th Ave)"
+   ],
+   "alias": [
+    "Tamiami Village Condo",
+    "Tamiami Village",
+    "International Manors"
+   ],
+   "sources": [
+    "zillow.com building page",
+    "hellocondo.com",
+    "bexrealty.com Tamiami Village page",
+    "subdivisions.com"
+   ]
+  },
+  "Sweetwater Groves (550 SW 115th Ave)": {
+   "name": "Sweetwater Creek Condominium",
+   "alias": [
+    "Sweetwater Creek",
+    "Sweetwater Creek Condo",
+    "Sweetwater Groves"
+   ],
+   "sources": [
+    "compass.com building page",
+    "apartments.com",
+    "bogatovrealty.com",
+    "redfin.com"
+   ]
+  },
+  "Sweetwater Groves (11195 SW 1st St)": {
+   "name": "Agua Dulce Condominium",
+   "alias": [
+    "Agua Dulce",
+    "Agua Dulce Condo",
+    "Sweetwater Groves"
+   ],
+   "sources": [
+    "coordinator's search lead",
+    "apartments.com / forrent.com listings"
+   ]
+  },
+  "Emerado Subdivision (11715 SW 18th St)": {
+   "name": "Florida 2001 Condominium",
+   "alias": [
+    "Florida 2001 Condo",
+    "Florida 2001",
+    "Emerado"
+   ],
+   "sources": [
+    "bhsusa.com subdivision field",
+    "hellocondo.com"
+   ]
+  },
+  "Fontainebleau Park Subdivision Section 7 (9375 Fontainebleau Blvd)": {
+   "name": "The Beach Club at Fontainebleau Park",
+   "alias": [
+    "Beach Club Fontainebleau",
+    "The Beach Club"
+   ],
+   "sources": [
+    "compass.com building page",
+    "bhsusa.com subdivision field",
+    "bogatovrealty.com"
+   ]
+  },
+  "Century Park (8826 W Flagler St)": {
+   "name": "Century Park Condominium No 2",
+   "alias": [
+    "Century Park Condo",
+    "Century Parc",
+    "Century Park"
+   ],
+   "sources": [
+    "bhsusa.com subdivision field",
+    "brickellsold.com / hellocondo.com"
+   ]
+  },
+  "Crystal Colony (120 SW 109th Ave)": {
+   "name": "Crystal Colony Condominium",
+   "alias": [
+    "Crystal Colony Condo",
+    "Crystal Colony"
+   ],
+   "sources": [
+    "county plat name",
+    "bexrealty.com"
+   ]
+  },
+  "Lizbeth (11750 SW 18th St)": {
+   "name": "International Park I Condominium",
+   "alias": [
+    "International Park",
+    "Lizbeth"
+   ],
+   "sources": [
+    "hellocondo.com",
+    "brickellsold.com (INTERNATIONAL PARK I COND)"
+   ]
+  },
+  "Segovia Lakes (1221 SW 122nd Ave)": {
+   "name": "Segovia Condominium",
+   "alias": [
+    "Segovia Condo",
+    "Segovia",
+    "Segovia Lakes"
+   ],
+   "sources": [
+    "bexrealty.com community field",
+    "compass.com building page"
+   ]
+  },
+  "Bristol Park Ii (312 NW 114th Ave)": {
+   "name": "The Villas at Bristol Park",
+   "alias": [
+    "Villas at Bristol Park",
+    "Bristol Park"
+   ],
+   "sources": [
+    "bexrealty.com",
+    "compass.com building page",
+    "apartments.com"
+   ]
+  },
+  "Westbird Villas (3581 SW 117th Ave)": {
+   "name": "Westbird Village Condominium (3581 SW 117th Ave)",
+   "alias": [
+    "Westbird Village",
+    "Westbird Village Condo",
+    "Westbird Villas"
+   ],
+   "sources": [
+    "apartments.com",
+    "bexrealty.com",
+    "zfc.com",
+    "MLS subdivision field"
+   ]
+  },
+  "Flagler Lake Apartments Section One (250 NW 107th Ave)": {
+   "name": "Laguna Club East Condominium",
+   "alias": [
+    "Laguna Club East",
+    "Flagler Lake Apartments"
+   ],
+   "sources": [
+    "MLS subdivision field LAGUNA CLUB EAST CONDO",
+    "hellocondo / listing sites (1974 building)"
+   ]
+  },
+  "Patios West (11133 NW 7th St)": {
+   "name": "Patio West One Condominium",
+   "alias": [
+    "Patios West One",
+    "Patio West One",
+    "Patios West"
+   ],
+   "sources": [
+    "compass.com building page",
+    "MLS association field Patios West One Condo Asso"
+   ]
+  },
+  "La Arboleda (701 NW 105th Pl)": {
+   "name": "La Arboleda Village Condominium",
+   "alias": [
+    "La Arboleda Village",
+    "La Arboleda"
+   ],
+   "sources": [
+    "estately.com tax legal description",
+    "county association record via listing",
+    "compass.com"
+   ]
+  },
+  "Amended Plat Of Lizbeth (2055 SW 122nd Ave)": {
+   "name": "International Towers Condominium",
+   "alias": [
+    "International Towers",
+    "International Towers Condo"
+   ],
+   "sources": [
+    "compass.com building page",
+    "MLS subdivision field INTERNATIONAL TOWERS COND",
+    "apartment listing site"
+   ]
+  },
+  "Fontainebleau Park Subdivision Section 3 (8810 Fontainebleau Blvd)": {
+   "name": "San Marco at Fontainebleau Condominium",
+   "alias": [
+    "San Marco Condo",
+    "San Marco at Fountainebleau"
+   ],
+   "sources": [
+    "county permit record (SAN MARCO AT FOUNTAINEBLEAU CONDO)",
+    "blockshopper.com"
+   ]
+  },
+  "Amended Plat Of Lizbeth (11800 SW 18th St)": {
+   "name": "International Park Condominium (11800 SW 18th St)",
+   "alias": [],
+   "sources": [
+    "compass.com building page",
+    "hellocondo.com",
+    "MLS listing INTERNATIONAL PARK CONDO"
+   ]
+  },
+  "Fontainebleau Park West Section 18 (9731 Fontainebleau Blvd)": {
+   "name": "Soleil at Fontainebleau Condominium",
+   "alias": [
+    "Soleil at Fontainebleau",
+    "Soleil Fontainebleau"
+   ],
+   "sources": [
+    "coldwellbankerhomes.com subdivision field",
+    "bhsusa.com",
+    "hellocondo.com"
+   ]
+  },
+  "Versailles Gardens Subdivision (9401 SW 4th St)": {
+   "name": "Versailles Gardens I Condominium",
+   "alias": [
+    "Versailles Gardens I",
+    "Versaille Gardens I"
+   ],
+   "sources": [
+    "bexrealty.com community field",
+    "compass.com",
+    "brickellsold.com"
+   ]
+  },
+  "Fontainebleau Park Subdivision Section 9 (9455 W Flagler St)": {
+   "name": "Castillian Club Condominium",
+   "alias": [
+    "Castillian Club",
+    "Castilan Club"
+   ],
+   "sources": [
+    "two listing sites (spelling differs)"
+   ]
+  },
+  "Fontainebleau Park West Section 8 (10288 NW 9th Street Cir)": {
+   "name": "Indian Lake Village Condominium",
+   "alias": [
+    "Indian Lake Village",
+    "Indian Lake Village Phase 1",
+    "Indian Lake Village II"
+   ],
+   "sources": [
+    "bexrealty.com",
+    "hellocondo.com",
+    "compass.com building page"
+   ]
+  },
+  "Versailles Gardens Subdivision (9410 W Flagler St)": {
+   "name": "Versailles Gardens II Condominium",
+   "alias": [
+    "Versailles Gardens II",
+    "Versialles Gardens II"
+   ],
+   "sources": [
+    "compass.com",
+    "joshdotoligroup.com subdivision field",
+    "brickellsold.com"
+   ]
+  },
+  "Fountainebleau Park West Section 6 (9907 NW 9th Street Cir)": {
+   "name": "Windsong Lakes Condominium",
+   "alias": [
+    "Windsong Lakes",
+    "Windsong Lakes Condo",
+    "Windsong Lakes Village"
+   ],
+   "sources": [
+    "bexrealty.com community field",
+    "MLS subdivision field",
+    "movewithmomentum.com"
+   ]
+  },
+  "Galloway Lakes Section 2 (675 NW 85th Ct)": {
+   "name": "Coral Pointe Condominium (675 NW 85th Ct)",
+   "alias": [
+    "Coral Pointe",
+    "Coral Pointe Townhomes"
+   ],
+   "sources": [
+    "several listing sites (bexrealty.com, hellocondo.com, listing page)"
+   ]
+  },
+  "Cevi Subdivision Section 3 (8440 SW 8th St)": {
+   "name": "Tuscany Pointe Villas Condominium",
+   "alias": [
+    "Tuscany Pointe Villas",
+    "Tuscany Pointe Villas Con"
+   ],
+   "sources": [
+    "compass.com building page",
+    "hellocondo.com",
+    "bexrealty.com community field"
+   ]
+  },
+  "Fontainebleau Park Subdivision Section 8 (20 NW 87th Ave)": {
+   "name": "Park East Condominium",
+   "alias": [
+    "Park East Condo",
+    "Park East"
+   ],
+   "sources": [
+    "bexrealty.com community field",
+    "hellocondo.com (220 NW 87th Ave, same name)"
+   ]
+  },
+  "Parkview Subdivision (9210 Fontainebleau Blvd)": {
+   "name": "Parkview Condominium No 1 (9210 Fontainebleau Blvd)",
+   "alias": [
+    "Parkview Condo No 1",
+    "Parkview Condo"
+   ],
+   "sources": [
+    "MLS declaration reference Parkview Condo No 1",
+    "compass.com building page"
+   ]
+  },
+  "The Pineside Subdivision (8889 Fontainebleau Blvd)": {
+   "name": "Pineside No 2 Condominium",
+   "alias": [
+    "Pineside No 2",
+    "Pineside No 2 Condo"
+   ],
+   "sources": [
+    "MLS subdivision field PINESIDE NO 2 CONDO",
+    "compass.com building page",
+    "bexrealty.com"
+   ]
+  },
+  "Bleau Grotto Villas (9440 Fontainebleau Blvd)": {
+   "name": "Bleau Grotto Condominium",
+   "alias": [
+    "Bleau Grotto",
+    "Blue Grotto"
+   ],
+   "sources": [
+    "compass.com building page",
+    "hellocondo.com"
+   ]
+  },
+  "Fontainbleau West (10012 NW 7th St)": {
+   "name": "Las Sevillas Condominium",
+   "alias": [
+    "Las Sevillas",
+    "Fontainebleau Lakes Courtyards"
+   ],
+   "sources": [
+    "several listing sites (Las Sevillas gated community)",
+    "MLS field FONTAINBLEAU LAKES COURTY"
+   ]
+  },
+  "Vista/Paseos (12209 SW 14th Ln)": {
+   "name": "Vista Del Lago Condominium (12209 SW 14th Ln)",
+   "alias": [
+    "Vista Del Lago Condo"
+   ],
+   "sources": [
+    "compass.com building page",
+    "hellocondo.com",
+    "MLS subdivision field VISTA DEL LAGO CONDO"
+   ]
+  },
+  "Parkwoods Subdivision (9350 Fontainebleau Blvd)": {
+   "name": "The Fountains at Fontainebleau Park (9350 Fontainebleau Blvd)",
+   "alias": [
+    "The Fountains at Fontaine",
+    "Fountains at Fontainebleau Park"
+   ],
+   "sources": [
+    "waterfront-properties.com subdivision field",
+    "brickellsold.com / movewithmomentum.com / bexrealty.com"
+   ]
+  },
+  "Fontainebleau Park West Section 13 (10315 NW 9th Street Cir)": {
+   "name": "Caribbean Springs Village Condominium",
+   "alias": [
+    "Caribbean Springs Village",
+    "Caribbean Spring Village"
+   ],
+   "sources": [
+    "hellocondo.com",
+    "MLS subdivision field CARIBBEAN SPRINGS VILLAGE"
+   ]
+  },
+  "Gardens Of International (1101 SW 122nd Ave)": {
+   "name": "Garden Lake Towers Condominium",
+   "alias": [
+    "Garden Lake Towers",
+    "Garden Lake Towers Condo"
+   ],
+   "sources": [
+    "compass.com building page",
+    "bexrealty.com community field",
+    "MLS subdivision field"
+   ]
+  },
+  "Cristie's Place Subdivision (12015 SW 14th St)": {
+   "name": "Christy's Place Villas",
+   "alias": [
+    "Christy Place Villas",
+    "Christy's Place Villas",
+    "Christy's Place Villas & Townhomes Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 12025 SW 14 St, 60 units",
+    "estately / prevu listings"
+   ]
+  },
+  "Caserta (1405 SW 122nd Ave)": {
+   "name": "International Princess Condominium (1405 SW 122nd Ave)",
+   "alias": [
+    "International Princess 2"
+   ],
+   "sources": [
+    "hellocondo.com",
+    "zillow.com building page",
+    "Florida condo registry (DBPR): 65 units; same unit count and year in the county record"
+   ]
+  },
+  "Caserta (12015 SW 18th St)": {
+   "name": "International Princess Condominium (12015 SW 18th St)",
+   "alias": [
+    "International Princess 6"
+   ],
+   "sources": [
+    "estately.com",
+    "Florida condo registry (DBPR): 81 units; same unit count and year in the county record"
+   ]
+  },
+  "Lizbeth (12010 SW 18th Ter)": {
+   "name": "Les Chateaux at International Gardens",
+   "alias": [
+    "Les Chateaux Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): SW 122nd Ave and 18th St, 273 units; same unit count and year in the county record",
+    "compass.com building page (12015 SW 18th Ter)"
+   ]
+  },
+  "Century Park West (290 NW 109th Ave)": {
+   "name": "Century Park West Condominium",
+   "alias": [
+    "Century Park West Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 200 NW 109 Ave, 135 units",
+    "cervera / century21 listings"
+   ]
+  },
+  "Paseos Castellanos (12205 SW 16th Ter)": {
+   "name": "Paseos Castellanos Condominium",
+   "alias": [
+    "Paseos Castellanos Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 64 units",
+    "listing community field"
+   ]
+  },
+  "Paseos Castellanos (12229 SW 16th Ter)": {
+   "name": "New Paseos Castellanos Condominium",
+   "alias": [
+    "New Paseos"
+   ],
+   "sources": [
+    "compass.com building page",
+    "zillow.com building page / cervera listing"
+   ]
+  },
+  "Peninsula At International Gardens (1300 SW 122nd Ave)": {
+   "name": "The Peninsula at International Gardens",
+   "alias": [
+    "Peninsula Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): SW 122 Ave, 196 units",
+    "hellocondo.com / prevu",
+    "Overture map place at the exact address"
+   ]
+  },
+  "Flagler Lake Apartments Section One (322 NW 107th Ave)": {
+   "name": "Laguna Club Condominium",
+   "alias": [
+    "Laguna Club Condo"
+   ],
+   "sources": [
+    "county permit record naming 322 and 500 NW 107 Ave",
+    "apartment listing",
+    "Florida condo registry (DBPR): 261 units; same unit count and year in the county record"
+   ]
+  },
+  "Laguan Club West Condo (315 NW 109th Ave)": {
+   "name": "Laguna Club West Condominium (315 NW 109th Ave)",
+   "alias": [
+    "Laguna Club West"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 215 NW 109 Ave, 96 units",
+    "county plat name",
+    "hellocondo.com community page"
+   ]
+  },
+  "Fontainebleau Park West Section 12 (281 W Park Dr)": {
+   "name": "Indian Summer Village",
+   "alias": [
+    "Indian Summer Village Condo"
+   ],
+   "sources": [
+    "hellocondo.com",
+    "listing community field",
+    "Florida condo registry (DBPR): 185 units; same unit count and year in the county record"
+   ]
+  },
+  "Fontainebleau Park West Section 12 (240 W Park Dr)": {
+   "name": "Park Lake Village",
+   "alias": [
+    "Park Lake Village Condo"
+   ],
+   "sources": [
+    "MLS subdivision field (240 W Park Dr)",
+    "Florida condo registry (DBPR): West Park Drive, 132 units; same unit count and year in the county record"
+   ]
+  },
+  "Fontainebleau Park West Section 16 (660 W Park Dr)": {
+   "name": "West Gardens Village",
+   "alias": [
+    "West Gardens Village Condo"
+   ],
+   "sources": [
+    "MLS subdivision field (660 W Park Dr)",
+    "hellocondo.com (650 W Park Dr)",
+    "Florida condo registry (DBPR): 64 units"
+   ]
+  },
+  "Glamar Estates (9520 SW 8th St)": {
+   "name": "La Fuente Condominium",
+   "alias": [
+    "La Fuente",
+    "La Fuente Condo"
+   ],
+   "sources": [
+    "compass.com building page",
+    "prevu",
+    "Florida condo registry (DBPR): exact address, 53 units"
+   ]
+  },
+  "Fontainebleau Park West Section Seventeen (10227 NW 9th Street Cir)": {
+   "name": "West Fontaine Condominium",
+   "alias": [
+    "West Fontaine",
+    "West Fontaine Condo"
+   ],
+   "sources": [
+    "compass.com / zillow building pages",
+    "Florida condo registry (DBPR): NW 9th Street Circle, 301 units"
+   ]
+  },
+  "Fontainebleau Park West Section 13 (10145 NW 9th Street Cir)": {
+   "name": "Las Brisas Village Condominium",
+   "alias": [
+    "Las Brisas Village"
+   ],
+   "sources": [
+    "MLS subdivision field",
+    "prevu",
+    "Florida condo registry (DBPR): NW 9th Street Circle, 125 units; same unit count and year in the county record"
+   ]
+  },
+  "Fontainebleau Park Subdivision Section 9 (9682 Fontainebleau Blvd)": {
+   "name": "Golfview Club at Fontainebleau 1",
+   "alias": [],
+   "sources": [
+    "houzeo.com / hellocondo.com",
+    "Florida condo registry (DBPR): exact address, 91 units"
+   ]
+  },
+  "Fontainebleau Park Subdivision Section 9 (9688 Fontainebleau Blvd)": {
+   "name": "Golfview Club at Fontainebleau 4",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 77 units",
+    "Overture map place at the exact address"
+   ]
+  },
+  "Parkwoods Subdivision (9310 Fontainebleau Blvd)": {
+   "name": "The Fountains at Fontainebleau No. 1",
+   "alias": [],
+   "sources": [
+    "apartments.com / hellocondo.com building pages",
+    "Florida condo registry (DBPR): exact address, 87 units"
+   ]
+  },
+  "Parkwoods Subdivision (9320 Fontainebleau Blvd)": {
+   "name": "The Fountains at Fontainebleau No. 2",
+   "alias": [],
+   "sources": [
+    "bhsusa.com subdivision field / hellocondo.com",
+    "Florida condo registry (DBPR): exact address, 87 units"
+   ]
+  },
+  "Parkwoods Subdivision (9360 Fontainebleau Blvd)": {
+   "name": "The Fountains at Fontainebleau No. 4",
+   "alias": [],
+   "sources": [
+    "hellocondo.com",
+    "county record naming the association",
+    "Florida condo registry (DBPR): exact address, 87 units"
+   ]
+  },
+  "Keystone Courts (9300 Fontainebleau Blvd)": {
+   "name": "Keystone Courts Condominium",
+   "alias": [
+    "Keystone Courts Condo"
+   ],
+   "sources": [
+    "compass.com building page",
+    "blockshopper.com",
+    "Florida condo registry (DBPR): 9340, 154 units"
+   ]
+  },
+  "Parkview Subdivision (9170 Fontainebleau Blvd)": {
+   "name": "Parkview Condominium No. 2",
+   "alias": [
+    "Parkwood Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 145 units, association Parkwood; same unit count and year in the county record",
+    "county plat name",
+    "hellocondo.com (Parkwood)"
+   ]
+  },
+  "Blue Fontaine (9447 Fontainebleau Blvd)": {
+   "name": "Bleau Fontaine Condominium One",
+   "alias": [
+    "Bleau Fontaine"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 196 units; same unit count and year in the county record",
+    "listing lead from the earlier search turn"
+   ]
+  },
+  "Blue Fontaine (9403 Fontainebleau Blvd)": {
+   "name": "Bleau Fontaine Condominium Two",
+   "alias": [
+    "Bleau Fontaine Condo 2"
+   ],
+   "sources": [
+    "hellocondo.com (9403)",
+    "compass.com building page (9405)",
+    "Florida condo registry (DBPR): 224 units"
+   ]
+  },
+  "Blue Fontaine (9427 Fontainebleau Blvd)": {
+   "name": "Bleau Fontaine Condominium Three",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 196 units; same unit count and year in the county record",
+    "sister buildings at 9403 and 9405: hellocondo, compass"
+   ]
+  },
+  "Parkside Subdivision (9120 Fontainebleau Blvd)": {
+   "name": "Parkside at Fontainebleau I",
+   "alias": [
+    "Parkside I"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 79 units; same unit count and year in the county record",
+    "county plat name"
+   ]
+  },
+  "Parkside Subdivision (9150 Fontainebleau Blvd)": {
+   "name": "Parkside at Fontainebleau II",
+   "alias": [
+    "Parkside II"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 80 units; same unit count and year in the county record",
+    "county plat name"
+   ]
+  },
+  "The Oakview Subdivision (9143 Fontainebleau Blvd)": {
+   "name": "Oakview Condominium (9143 Fontainebleau Blvd)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 9131-9175 Fontainebleau Blvd",
+    "county plat name"
+   ]
+  },
+  "The Oakview Subdivision (9155 Fontainebleau Blvd)": {
+   "name": "Oakview Condominium (9155 Fontainebleau Blvd)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 9131-9175 Fontainebleau Blvd",
+    "county plat name"
+   ]
+  },
+  "Century Park (8964 W Flagler St)": {
+   "name": "Century Park Condominium",
+   "alias": [
+    "Century Park Condo No 1"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): W Flagler St, 318 units, 2001; same unit count and year in the county record",
+    "county plat name",
+    "association parcel in the county record"
+   ]
+  },
+  "The Pineside Subdivision (8881 Fontainebleau Blvd)": {
+   "name": "Pine Lake Village",
+   "alias": [
+    "Pine Lake Village Condo"
+   ],
+   "sources": [
+    "Overture map place at 8879 Fontainebleau Blvd",
+    "Florida condo registry (DBPR): 198 units, 1980; same unit count and year in the county record"
+   ]
+  },
+  "The Pineside Subdivision (8895 Fontainebleau Blvd)": {
+   "name": "Pineside Condominium No. 1",
+   "alias": [
+    "Pineside I"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 8889 Fontainebleau Blvd, 125 units; same unit count and year in the county record",
+    "Overture map place at 8889",
+    "county plat name"
+   ]
+  },
+  "The Pecanwoods Subdivision (502 NW 87th Ave)": {
+   "name": "Fernwoods Condominium",
+   "alias": [
+    "Fernwoods Condo 4"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 66 units",
+    "Overture map place at 402 NW 87 Ave (ours)"
+   ]
+  },
+  "The Pinebark Subdivision (820 NW 87th Ave)": {
+   "name": "Pinebark Condominium",
+   "alias": [
+    "Pinebark Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address",
+    "Overture map place at the exact address",
+    "county plat name"
+   ]
+  },
+  "The Pinebark Subdivision (802 NW 87th Ave)": {
+   "name": "Sandalwood Condominium",
+   "alias": [
+    "Sandalwood Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address",
+    "listing lead from the earlier search turn"
+   ]
+  },
+  "Key Development (995 SW 84th Ave)": {
+   "name": "Westchester Point Condominium",
+   "alias": [
+    "Westchester Point"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 112 units",
+    "Overture map place at the exact address"
+   ]
+  },
+  "Summit Chase (8615 NW 8th St)": {
+   "name": "Fox Chase Condominium 1",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 96 units",
+    "Overture map place at 8605 NW 8 St",
+    "county record naming Fox Chase"
+   ]
+  },
+  "Summit Chase (8625 NW 8th St)": {
+   "name": "Fox Chase Condominium 2",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 96 units",
+    "Overture map place at 8605 NW 8 St",
+    "county record naming Fox Chase"
+   ]
+  },
+  "Summit Chase (8635 NW 8th St)": {
+   "name": "Fox Chase Condominium 3",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 96 units",
+    "Overture map place at 8605 NW 8 St",
+    "county record naming Fox Chase"
+   ]
+  },
+  "Summit Chase (8501 NW 8th St)": {
+   "name": "Summit Chase Condominium",
+   "alias": [
+    "Summit Chase Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 220 units",
+    "Overture map place at 8503 NW 8 St",
+    "county plat name"
+   ]
+  },
+  "Sunset Villas At Midway (8340 NW 8th St)": {
+   "name": "Fountain Blue Townhouses",
+   "alias": [
+    "Fountainblue Townhomes"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address",
+    "Overture map place at the exact address"
+   ]
+  },
+  "Sunset Villas At Midway (8320 NW 8th St)": {
+   "name": "Flamingo Court Condominium (8320 NW 8th St)",
+   "alias": [
+    "Flamingo Court"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address",
+    "Overture map place at 8321 NW 7 St (ours)"
+   ]
+  },
+  "Sunset Villas At Midway (8251 NW 8th St)": {
+   "name": "Azul at Fontainebleau Condominium",
+   "alias": [
+    "Azul Condo",
+    "Azul at Fontainebleau"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address",
+    "Overture map place at the exact address",
+    "association parcel in the county record"
+   ]
+  },
+  "Secret Garden (8360 NW 10th St)": {
+   "name": "Secret Gardens Condominium",
+   "alias": [
+    "Secret Garden Condo",
+    "Secret Gardens"
+   ],
+   "sources": [
+    "Overture map place at 8330 NW 10 St, 5 m",
+    "county plat name"
+   ]
+  },
+  "Flagler Park Plaza (431 NW 82nd Ave)": {
+   "name": "Chateaubleau Villas at Midway",
+   "alias": [
+    "Chateaubleau Villas at Midway Central"
+   ],
+   "sources": [
+    "Overture map place at 471 NW 82 Ave (ours)",
+    "Florida condo registry (DBPR): Chateaubleau Villas at Midway Central, 72 units; same unit count and year in the county record"
+   ]
+  },
+  "Chateaubleu Villas Subdivision (3820 SW 107th Ave)": {
+   "name": "Chateaubleau Villas Condominium (3820 SW 107th Ave)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 58 units, 1979; same unit count and year in the county record",
+    "county plat name"
+   ]
+  },
+  "Homes Of Versailles (3 SW 96th Ave A)": {
+   "name": "Homes of Versailles Condominium",
+   "alias": [
+    "Homes of Versailles Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 3-5 SW 96 Ave, 32 duplex condos, 64 units",
+    "county plat name"
+   ]
+  },
+  "Grand Canal Homes Section 2 (404 SW 96th Ct)": {
+   "name": "Grand Canal Homes (404 SW 96th Ct)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): Grand Canal Homes duplex condos",
+    "county plat name"
+   ]
+  },
+  "Grand Canal Homes Section I (9533 SW 4th St)": {
+   "name": "Grand Canal Homes (9533 SW 4th St)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): Grand Canal Homes duplex condos",
+    "county plat name"
+   ]
+  },
+  "Las Palmas Section Two (1305 SW 104th Ct)": {
+   "name": "Las Palmas Condominium (1305 SW 104th Ct)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): exact addresses",
+    "county plat name"
+   ]
+  },
+  "Las Palmas Section 1 (10377 SW 8th Ter)": {
+   "name": "Las Palmas Condominium (10377 SW 8th Ter)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): exact addresses",
+    "county plat name"
+   ]
+  },
+  "University Trail Subdivision (800 SW 129th Pl)": {
+   "name": "University Trail Condominium (800 SW 129th Pl)",
+   "alias": [
+    "University Trail",
+    "University Trail Condo"
+   ],
+   "sources": [
+    "Overture map place at 830 SW 129 Pl with its own website",
+    "Florida condo registry (DBPR): 830 SW 129 Pl",
+    "county plat name"
+   ]
+  },
+  "Villa Venezia (1331 SW 124th Ct)": {
+   "name": "Villa Venezia Condominium",
+   "alias": [
+    "Villa Venezia Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): 1261 SW 124 Ct, 164 units; same unit count and year in the county record",
+    "county plat name"
+   ]
+  },
+  "Florida 2000 (8566 NW 8th St)": {
+   "name": "Florida 2000 Condominium",
+   "alias": [
+    "Florida 2000 Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): NW 8th St and 87 Ave, 67 units; same unit count and year in the county record",
+    "county plat name"
+   ]
+  },
+  "Sweetwater Groves (500 NW 114th Ave)": {
+   "name": "Soleil Lake Condominium (500 NW 114th Ave)",
+   "alias": [
+    "Soleil Lake",
+    "Soleil Lake Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 240 units",
+    "Overture map place at 540 NW 114 Ave, 12 m"
+   ]
+  },
+  "Amended Plat Of Lizbeth (2075 SW 122nd Ave)": {
+   "name": "Coral Towers Condominium",
+   "alias": [
+    "Coral Towers",
+    "Coral Towers Condo"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): exact address, 155 units",
+    "Overture map place at the exact address"
+   ]
+  },
+  "Sweetwater Groves (10851 SW 2nd St)": {
+   "name": "West Flagler Heritage Condominium",
+   "alias": [
+    "West Flagler Heritage",
+    "West Flagler Heritage Number Two"
+   ],
+   "sources": [
+    "compass.com building page",
+    "listing community field",
+    "Florida condo registry (DBPR): 110 SW 108 Ave (ours)"
+   ]
+  },
+  "Flagler West Gardens (9300 W Flagler St)": {
+   "name": "Southwinds Condominium",
+   "alias": [
+    "Southwinds Condo"
+   ],
+   "sources": [
+    "Overture map place Southwinds Condominium Association East at 9330 W Flagler St",
+    "Florida condo registry (DBPR): 9330 W Flagler St, 224 units; same unit count and year in the county record"
+   ]
+  },
+  "La Arboleda 1St Addition (750 NW 106th Ave)": {
+   "name": "La Arboleda II Condominium",
+   "alias": [
+    "La Arboleda II"
+   ],
+   "sources": [
+    "Florida condo registry (DBPR): NW 106 Ave, 90 units, 1983; same unit count and year in the county record",
+    "county plat name"
+   ]
+  },
+  "Royale Green Condos 1-12 (12800 SW 43rd Dr)": {
+   "name": "Royale Green Condominium (12800 SW 43rd Dr)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 12800-12860 SW 43 Dr",
+    "Overture map place at 12762-12800 SW 43 Dr",
+    "county plat name",
+    "association parcel in the county record"
+   ]
+  },
+  "Royale Green Condos 1-12 (12810 SW 43rd Dr)": {
+   "name": "Royale Green Condominium (12810 SW 43rd Dr)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 12800-12860 SW 43 Dr",
+    "Overture map place at 12762-12800 SW 43 Dr",
+    "county plat name",
+    "association parcel in the county record"
+   ]
+  },
+  "Royale Green Condos 1-12 (12811 SW 43rd Dr)": {
+   "name": "Royale Green Condominium (12811 SW 43rd Dr)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 12800-12860 SW 43 Dr",
+    "Overture map place at 12762-12800 SW 43 Dr",
+    "county plat name",
+    "association parcel in the county record"
+   ]
+  },
+  "Royale Green Condos 1-12 (12820 SW 43rd Dr)": {
+   "name": "Royale Green Condominium (12820 SW 43rd Dr)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 12800-12860 SW 43 Dr",
+    "Overture map place at 12762-12800 SW 43 Dr",
+    "county plat name",
+    "association parcel in the county record"
+   ]
+  },
+  "Royale Green Condos 1-12 (12830 SW 43rd Dr)": {
+   "name": "Royale Green Condominium (12830 SW 43rd Dr)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 12800-12860 SW 43 Dr",
+    "Overture map place at 12762-12800 SW 43 Dr",
+    "county plat name",
+    "association parcel in the county record"
+   ]
+  },
+  "Royale Green Condos 1-12 (12840 SW 43rd Dr)": {
+   "name": "Royale Green Condominium (12840 SW 43rd Dr)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 12800-12860 SW 43 Dr",
+    "Overture map place at 12762-12800 SW 43 Dr",
+    "county plat name",
+    "association parcel in the county record"
+   ]
+  },
+  "Royale Green Condos 1-12 (12850 SW 43rd Dr)": {
+   "name": "Royale Green Condominium (12850 SW 43rd Dr)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 12800-12860 SW 43 Dr",
+    "Overture map place at 12762-12800 SW 43 Dr",
+    "county plat name",
+    "association parcel in the county record"
+   ]
+  },
+  "Royale Green Condos 1-12 (12860 SW 43rd Dr)": {
+   "name": "Royale Green Condominium (12860 SW 43rd Dr)",
+   "alias": [],
+   "sources": [
+    "Florida condo registry (DBPR): 12800-12860 SW 43 Dr",
+    "Overture map place at 12762-12800 SW 43 Dr",
+    "county plat name",
+    "association parcel in the county record"
+   ]
+  },
+  "Richardson Kellett Co. Plat (1923 SW 107th Ave)": {
+   "name": "Villas at University Square",
+   "alias": [
+    "Villas University Square",
+    "Richardson Kellett Co. Plat (1923 SW 107th Ave)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Sweetwater Groves (10850 W Flagler St)": {
+   "name": "West Flagler Heritage Number One",
+   "alias": [
+    "Sweetwater Groves (10850 W Flagler St)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Fontainebelau Park West Section 5 (561 NW 107th Ave)": {
+   "name": "West Lake Village",
+   "alias": [
+    "Fontainebelau Park West Section 5 (561 NW 107th Ave)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Fontainebleau Park West Section 2 (10090 NW 6th Ln)": {
+   "name": "Spring Lakes Village II",
+   "alias": [
+    "Fontainebleau Park West Section 2 (10090 NW 6th Ln)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Fontainebleau Park West Section 10 (10000 NW 9th Street Cir)": {
+   "name": "Indian Lake Village II",
+   "alias": [
+    "Fontainebleau Park West Section 10 (10000 NW 9th Street Cir)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Fontainebleau Park West Section 5 (650 NW 98th Ct)": {
+   "name": "East Wind Lake Village",
+   "alias": [
+    "Fontainebleau Park West Section 5 (650 NW 98th Ct)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Flagler West Gardens (9390 W Flagler St)": {
+   "name": "Southwinds West",
+   "alias": [
+    "Flagler West Gardens (9390 W Flagler St)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "John A Campbells Little Farms (8990 SW 24th St)": {
+   "name": "Westchester Luxury",
+   "alias": [
+    "John A Campbells Little Farms (8990 SW 24th St)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Fontainebleau Park Subdivision Section 3 (210 Fontainebleau Blvd)": {
+   "name": "The Greens",
+   "alias": [
+    "The Greens Condo",
+    "Fontainebleau Park Subdivision Section 3 (210 Fontainebleau Blvd)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Mirador Revised (900 SW 84th Ave)": {
+   "name": "Marbella Apartments Condo",
+   "alias": [
+    "Mirador Revised (900 SW 84th Ave)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "The Pinebark Subdivision (870 NW 87th Ave)": {
+   "name": "Pinebark",
+   "alias": [
+    "The Pinebark Subdivision (870 NW 87th Ave)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "The Pecanwoods Subdivision (706 NW 87th Ave)": {
+   "name": "Fernwoods Condo 3",
+   "alias": [
+    "The Pecanwoods Subdivision (706 NW 87th Ave)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Galloway Lakes Section.1 (8575 NW 5th Ter)": {
+   "name": "Gables III Townhomes",
+   "alias": [
+    "Galloway Lakes Section.1 (8575 NW 5th Ter)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Galloway Lakes Section.1 (8530 NW 3rd Ln)": {
+   "name": "Gables II Townhomes",
+   "alias": [
+    "Galloway Lakes Section.1 (8530 NW 3rd Ln)"
+   ],
+   "sources": [
+    "RealVista building name or alias already on file; approved by Elijah 2026-12-16"
+   ]
+  },
+  "Port Subdivision (800 SW 104th Ct)": {
+   "name": "Trail Heights Gardens Condominium",
+   "alias": [
+    "Trail Heights Gardens"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "International Gardens Section 5 Part 2 (11790 SW 16th St A)": {
+   "name": "Twin Chalets at International Gardens",
+   "alias": [
+    "Twin Chalets",
+    "International Park"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Caserta (11765 SW 18th St)": {
+   "name": "International Princess Condominium (11765 SW 18th St)",
+   "alias": [
+    "International Princess 5"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Caserta (11789 SW 18th St)": {
+   "name": "International Princess Condominium (11789 SW 18th St)",
+   "alias": [
+    "International Princess 4"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Caserta (11841 SW 18th St)": {
+   "name": "International Princess Condominium (11841 SW 18th St)",
+   "alias": [
+    "International Princess 3"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Caserta (1615 SW 122nd Ave)": {
+   "name": "International Princess Condominium (1615 SW 122nd Ave)",
+   "alias": [
+    "International Princess 1"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Sweetwater Groves (11570 SW 2nd St)": {
+   "name": "Los Patios of Snapper Creek",
+   "alias": [
+    "Los Patios Snapper Creek",
+    "Los Patios"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Flagler Lake Apartments Section 4 (355 NW 109th Ave)": {
+   "name": "Villas del Alhambra Condominium",
+   "alias": [
+    "Villas del Alhambra"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Sweetwater Groves (11400 NW 4th Ter)": {
+   "name": "International Villas Condominium",
+   "alias": [
+    "International Villas"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Sweetwater Groves (610 NW 109th Ave)": {
+   "name": "Patio Grande II-B Townhomes",
+   "alias": [
+    "Patio Grande II-B"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Sweetwater Groves (10904 NW 7th St)": {
+   "name": "Patio Grande Townhomes",
+   "alias": [
+    "Patio Grande"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "International Townhomes Tract (2200 SW 122nd Ave)": {
+   "name": "Lake Village at International Lake",
+   "alias": [
+    "Lake Village at International Lake Townhomes"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Fontainebleau Park West Section 15 (515 W Park Dr)": {
+   "name": "Indian Summer Village II",
+   "alias": [],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Los Paseos (3402 SW 112th Ave)": {
+   "name": "The Park Townhomes",
+   "alias": [
+    "Park Townhomes Condo"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Fontainebleau Park West Section 2 (9915 NW 6th Ln)": {
+   "name": "Spring Lakes Village I",
+   "alias": [
+    "Spring Lakes Village",
+    "Spring Lakes Village Phase I"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Rage Subdivision (3901 SW 112th Ave)": {
+   "name": "Villas of West Bird Condominium",
+   "alias": [
+    "Villas of West Bird"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Fontainebleau Park Subdivision Section 9 (9678 Fontainebleau Blvd)": {
+   "name": "Golfview Club at Fontainebleau 2",
+   "alias": [
+    "Golfview Club at Fontainebleau Park 2"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Lake Pointe Section 5 (1020 NW 123rd Ct)": {
+   "name": "Marina Real Condo No. 3",
+   "alias": [
+    "Marina Real",
+    "Marina Real 3"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Lake Pointe Section 5 (12330 NW 11th Ln)": {
+   "name": "Marina Real Condo No. 1",
+   "alias": [
+    "Marina Real",
+    "Marina Real 1"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Villas Of Bonanza (3859 SW 99th Ave)": {
+   "name": "The Courts of Birdwood",
+   "alias": [
+    "Courts of Birdwood"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Imperial Shores (12400 NW 11th Ln)": {
+   "name": "Puerto Bello Condo No. 1",
+   "alias": [
+    "Puerto Bello 1"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Imperial Shores (12500 NW 11th Trl)": {
+   "name": "Villa Real Condo No. 4",
+   "alias": [
+    "Villa Real",
+    "Villa Real 4"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Imperial Shores (1110 NW 125th Path)": {
+   "name": "Villa Real Condo No. 7",
+   "alias": [
+    "Villa Real",
+    "Villa Real 7"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Tamiami Lakes Plaza (13229 SW 17th Ln)": {
+   "name": "Playa Lago Condominium",
+   "alias": [
+    "Playa Lago"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Oakside Subdivision (9187 Fontainebleau Blvd)": {
+   "name": "Oakview Condo No. 5",
+   "alias": [
+    "The Oakview Condo No. 5",
+    "Oakview 5"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Oakside Subdivision (9167 Fontainebleau Blvd)": {
+   "name": "Oakview Condo No. 4",
+   "alias": [
+    "The Oakview Condo No. 4",
+    "Oakview 4"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Fontainebleau Park Subdivision Section 6 (8775 Park Blvd)": {
+   "name": "Fernwoods Condo 1",
+   "alias": [
+    "Fernwoods Condo No. 1"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "The Pecanwoods Subdivision (506 NW 87th Ave)": {
+   "name": "Fernwoods Condo 2",
+   "alias": [
+    "Fernwoods Condo No. 2",
+    "Pecanwoods"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Galloway Lakes Section.1 (8631 NW 4th Ter)": {
+   "name": "The Riviera at Coral Lakes",
+   "alias": [
+    "Riviera at Coral Lakes"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Galloway Lakes Section.1 (365 NW 85th Ct)": {
+   "name": "Gables I Townhomes",
+   "alias": [],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Sunset Villas At Midway (8517 NW 7th St)": {
+   "name": "Visions at Fountainbleau Park I",
+   "alias": [
+    "Visions at Fountainbleau",
+    "Visions at Fontainebleau Park I"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Sunset Villas At Midway (8401 NW 8th St)": {
+   "name": "Visions at Fountainbleau Park II",
+   "alias": [
+    "Visions at Fountainbleau",
+    "Visions at Fontainebleau Park II"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Midway Point Subdivision (8245 NW 6th Ter)": {
+   "name": "Mira Villas Condominium",
+   "alias": [
+    "Mira Villas"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Flagler Park Plaza (351 NW 82nd Ave)": {
+   "name": "Chateaubleau Villas at Midway South",
+   "alias": [],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  },
+  "Goro Subdivision (8209 NW 7th St)": {
+   "name": "Midway Gardens Condominium",
+   "alias": [
+    "Midway Gardens"
+   ],
+   "sources": [
+    "MLS subdivision field on rental records, contactplatinum.com (approved by Elijah 2026-12-16)"
+   ]
+  }
+ },
+ "aliases_only": {
+  "Sweetwater Groves (100 SW 110th Ave)": [
+   "Paradise Villas"
+  ],
+  "Cossios Subdivision No 1 (2405 SW 112th Ave I)": [
+   "Westbrooke Twin Homes"
+  ],
+  "Sunset Villas At Midway (8430 NW 8th St)": [
+   "Midway Forest"
+  ],
+  "Fontainebleau Park Subdivision Section 9 (9686 Fontainebleau Blvd)": [
+   "Golfview Club at Fontainebleau Park 3"
+  ]
+ },
+ "_note_turn5": "2026-12-16 (turn 5): more from the state condo registry (condo_registry.py), saved Overture places, county records and 21 searches. A name whose only tie to our address is the registry (or a unit-count match) is in aliases_only. aliases_only added this turn = registry only (one source)."
+}

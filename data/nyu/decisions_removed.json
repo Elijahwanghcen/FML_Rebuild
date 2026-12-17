@@ -1,0 +1,100 @@
+{
+ "broad-exchange-building": {
+  "why": "condos for sale only",
+  "record": {
+   "objectID": "broad-exchange-building",
+   "canonical_name": "Broad Exchange Building",
+   "aliases": [
+    "25 Broad"
+   ],
+   "address": "25 Broad St, New York, NY 10004",
+   "lat": 40.705895,
+   "lng": -74.01077,
+   "coord_method": "nad_address+footprint_centroid",
+   "coord_review": false,
+   "property_type": "apartment",
+   "area": "Financial District",
+   "dist_campus_m": 2883,
+   "units_est": 698,
+   "floors_est": 29,
+   "website_url": "https://www.broadexchangebuilding.com/",
+   "management_company": null,
+   "site_platform": [
+    "squarespace"
+   ],
+   "site_status": "ok",
+   "photos": [],
+   "student_score": 1.5,
+   "tier": "C",
+   "reddit_threads": 0,
+   "source_families": [
+    "manual"
+   ],
+   "source_urls": [
+    "https://www.broadexchangebuilding.com/",
+    "https://www.broadexchangebuilding.com/",
+    "https://www.broadexchangebuilding.com/amenities",
+    "https://www.broadexchangebuilding.com/amenities",
+    "https://www.broadexchangebuilding.com/availability",
+    "https://www.broadexchangebuilding.com/availability",
+    "https://www.broadexchangebuilding.com/contact",
+    "https://www.broadexchangebuilding.com/contact"
+   ],
+   "n_amenities": 0,
+   "entity_type": "community",
+   "identity_status": "KEEP",
+   "needs_review": false,
+   "website_source_type": null,
+   "property_status": "open",
+   "leasing_office_address": null,
+   "price_status": "not_scraped",
+   "publish_hold": "its own page lists apartments for sale, not for rent",
+   "verifiedAt": "2026-12-16"
+  }
+ },
+ "ehs-301-first": {
+  "why": "summer terms only",
+  "record": {
+   "objectID": "ehs-301-first",
+   "canonical_name": "EHS 301 First",
+   "aliases": [],
+   "address": "301 1st Ave, New York, NY 10003",
+   "lat": 40.733647,
+   "lng": -73.981429,
+   "coord_method": "nad_address+footprint_centroid",
+   "coord_review": false,
+   "property_type": "student_housing",
+   "area": "East Village",
+   "dist_campus_m": 1353,
+   "units_est": 182,
+   "floors_est": 21,
+   "website_url": "https://www.studenthousing.org/buildings/301-first/",
+   "management_company": null,
+   "site_platform": [],
+   "site_status": "ok",
+   "photos": [],
+   "student_score": 4.5,
+   "tier": "A",
+   "reddit_threads": 0,
+   "source_families": [
+    "manual"
+   ],
+   "source_urls": [
+    "https://www.studenthousing.org/buildings/301-first/",
+    "https://www.studenthousing.org/buildings/301-first/",
+    "https://www.studenthousing.org/buildings/301-first/undefined/",
+    "https://www.studenthousing.org/buildings/301-first/undefined/"
+   ],
+   "n_amenities": 17,
+   "entity_type": "community",
+   "identity_status": "KEEP",
+   "needs_review": false,
+   "website_source_type": null,
+   "property_status": "open",
+   "leasing_office_address": null,
+   "price_status": "not_scraped",
+   "publish_hold": "its page sells summer terms only (May 30 - Aug 7, 2027)",
+   "verifiedAt": "2026-12-16"
+  }
+ }
+}

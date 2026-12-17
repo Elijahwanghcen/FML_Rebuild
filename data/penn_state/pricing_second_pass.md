@@ -1,0 +1,86 @@
+# Penn State second pricing pass (2026-12-15)
+
+Counts: not_found 17, layout_no_price 15, site_refused_bot_check 13, manager_source_no_openings 9, manager_portfolio_price_only 9, found_prices 3, manager_source_no_price 3, robots_disallow 3, duplicate_of 3, manager_known_no_rent 2, identity_question 2, member_coop 1 (80 buildings).
+
+Every building without a listed rent after the refresh, with the reason.
+
+- The Villas at Happy Valley: found_prices. own site found by search
+- 309 W Beaver Ave: found_prices. manager Hendricks Investments, found through a Reddit name
+- Marvin Gardens: found_prices. manager Hendricks Investments, found through a Reddit name
+- Park Hill Apartments: layout_no_price. the site or manager prints layouts without a rent
+- Alexander Court at The Canyon: layout_no_price. the site or manager prints layouts without a rent
+- Lions Gate: layout_no_price. the site or manager prints layouts without a rent
+- Toftrees: site_refused_bot_check. its site refused our browser (bot check), so nothing was read
+- Beaver Hill at The Canyon: layout_no_price. the site or manager prints layouts without a rent
+- Riviera Apartments: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- The Pad: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- Parkview Apartments: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- Hampshire Apartments: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- Cedarbrook at The Canyon: layout_no_price. the site or manager prints layouts without a rent
+- Houseasaurus: member_coop. member co-op: monthly charge and layout not published
+- 123 W Nittany Ave: layout_no_price. the site or manager prints layouts without a rent
+- 126 E Nittany Ave: layout_no_price. the site or manager prints layouts without a rent
+- 131 W Park Ave: not_found. Only the university directory ad, which is a lead list. Owner is a private person. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- The Towers: not_found. Condominiums (Towers Condo Association). Only listing sites and one sold unit. Continental's office is in this building (suite 206), but its property list and portal show no flat here. University Towers is another building (458 E College Ave). (5 web searches)
+- 318 W Nittany Ave: manager_known_no_rent. A listing site names Continental Real Estate Management. Its whole portal (43 units) was read: none here today, so the manager is a lead, not confirmed. Listing sites also call it Nittany Terrace. Continental's own property list does not name it. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (4 web searches)
+- Falport 1215: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- Garner Court at The Canyon: layout_no_price. the site or manager prints layouts without a rent
+- Beaver Gardens: layout_no_price. the site or manager prints layouts without a rent
+- Fraser Centre Apartments: not_found. County owner is Fraser Centre Retail LLC; the homes above are separate condominium parcels. No rental page found. A sale listing says the Fraser Centre has 26 private residences; the county's 481 is not a flat count. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- Diplomat at The Canyon: layout_no_price. the site or manager prints layouts without a rent
+- College Court: manager_source_no_price. the manager's site shows no rent or layout for this building
+- 235 E Fairmount: manager_source_no_openings. the manager's list shows no unit here today
+- The Sanderling: manager_source_no_openings. the manager's list shows no unit here today
+- University Court: not_found. Also written 619-625 S Pugh St. Owner is a private person; a listing site names a private contact, no manager site. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- Paramont Circle: robots_disallow. the manager's robots.txt does not allow reading its pages
+- Kensington Court: robots_disallow. the manager's robots.txt does not allow reading its pages
+- Parkgate: site_refused_bot_check. its site refused our browser (bot check), so nothing was read
+- 101 E Beaver Ave: not_found. Mixed-use parcel. Nothing shows flats are let here: may not be a rental. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- 108 W Beaver Ave: not_found. Mixed-use parcel. Nothing shows flats are let here: may not be a rental. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- 241 E Nittany Ave: manager_source_no_openings. the manager's list shows no unit here today
+- 333 S Allen St: not_found. Condominiums, 24 units, single owners. One unit for sale with a brokerage; no local rental page. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- 501 W College Ave: not_found. Owner Nittany Valley Rentals LLC: no page. Only listing sites (14 units). Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- 507 W College Ave: manager_portfolio_price_only. the manager prints one price range for all its buildings, not a rent for this one
+- 130 W Nittany Ave: manager_source_no_price. the manager's page shows no rent or layout
+- 126 E Fairmount Ave: layout_no_price. the site or manager prints layouts without a rent
+- 703-707 S Allen St: not_found. Owner Hamilton Ave LLC: no page. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- 623 W Nittany Ave: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- 117 E McCormick Ave: manager_portfolio_price_only. the manager prints one price range for all its buildings, not a rent for this one
+- 725 S Atherton St: not_found. Owner WP Global Investments LLC: no page; only listing sites. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- 164 E McCormick Ave: layout_no_price. the site or manager prints layouts without a rent
+- 1006-1007 Golfview Ave: manager_known_no_rent. A listing site names Nittany Property Management for 1007. Its whole portal was read (2 houses, none here). (3 web searches)
+- Manorway: not_found. Owner is a private person; a listing site shows 524-554 Easterly Pkwy, 20 units. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- Villa Court: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- CSJV Townhouses: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- Paramont Woods: robots_disallow. the manager's robots.txt does not allow reading its pages
+- 1210 N Atherton St: layout_no_price. the site or manager prints layouts without a rent
+- Twin Towers: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- 255 S Corl St: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- Duckpond Apartments: not_found. The county layer does not name the owner. The county layer leaves the owner blank, so there was no owner name to search for; the owner search was made by building name. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- Towneview: layout_no_price. the site or manager prints layouts without a rent
+- 129 Locust Lane: not_found. Rooming house (Silent Moon building). Only listing sites and the university directory. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- Corl West: site_refused_bot_check. the manager's site refused our browser (bot check), so nothing was read
+- 406-420 S Corl St: duplicate_of. Corl West (Brickwork Properties): the directory lists '406 and 420 Corl West' beside '407 and 419/421 Corl West'. (1 web searches)
+- Teaberry Ridge: layout_no_price. the site or manager prints layouts without a rent
+- Imperial Townhomes: duplicate_of. Very likely the townhome part of South View Apartments and Townhomes: that site (old name Imperial Towers) rents townhomes, and the county shows Imperial Towers LLC and Imperial Townhomes LLC both sold on 17 and 18 Feb 2026. (3 web searches)
+- 950 W Aaron Dr: identity_question. Probably part of Park Forest Villas (PMI), 144 m away: a review site puts 1000 W Aaron in that complex. PMI's page prints no street address. (3 web searches)
+- 1000 W Aaron Dr: identity_question. A review site lists Park Forest Villas apartment J-04 at this address; a commercial site shows offices. PMI's page prints no street address; its photo names show a building H. (2 web searches)
+- 870-940 Cricklewood Dr: duplicate_of. Very likely part of Toftrees Apartments: a directory lists its plans as Hillside, Highwoods, Cricklewood and Parkgate, and the county shows the same sale date (23 Dec 2010) as the Toftrees parcels at 700-770 and 501-521 Toftrees Ave. toftrees.net shows a bot check. (3 web searches)
+- 425 W College Ave: manager_portfolio_price_only. the manager prints one price range for all its buildings, not a rent for this one
+- The G: manager_source_no_price. the manager's page shows no rent or layout
+- 316 S Allen St: manager_portfolio_price_only. the manager prints one price range for all its buildings, not a rent for this one
+- 248-256 S Burrowes St: manager_source_no_openings. the manager's list shows no unit here today
+- 231 S Atherton St: manager_portfolio_price_only. the manager prints one price range for all its buildings, not a rent for this one
+- 400-406 S Allen St: manager_source_no_openings. the manager's list shows no unit here today
+- 513 W College Ave: manager_portfolio_price_only. the manager prints one price range for all its buildings, not a rent for this one
+- 512 W College Ave: manager_portfolio_price_only. the manager prints one price range for all its buildings, not a rent for this one
+- 529 W College Ave: not_found. Owner is a private person; only listing sites. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- 224-226 S Barnard St: manager_source_no_openings. the manager's list shows no unit here today
+- 124 N Gill St: manager_source_no_openings. the manager's list shows no unit here today
+- 234-240 S Barnard St: manager_source_no_openings. the manager's list shows no unit here today
+- 639 W College Ave: manager_source_no_openings. the manager's list shows no unit here today
+- 706 W College Ave: manager_portfolio_price_only. the manager prints one price range for all its buildings, not a rent for this one
+- 720-728 W College Ave: not_found. Owner is a private person; only listing sites. A listing site calls it Keystone Building and names private managers; the Keystone Building on PMI's site is another one, in Bellefonte. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (4 web searches)
+- 203-225 W Hamilton Ave: not_found. Owner McWhirter Real Estate LP: no page. Only a listing site (221-229). Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)
+- 134 N Patterson St: manager_portfolio_price_only. the manager prints one price range for all its buildings, not a rent for this one
+- The Willows: not_found. Owner is a private person; 1728-1758 Blue Course Dr, 24 units. Step 4 also: looked for the address and name in all 907 manager pages and portal lists read for this campus (cache/step4_portfolio.json): nothing. (3 web searches)

@@ -1,0 +1,142 @@
+[
+ {
+  "name": "The Crossing at Santa Fe",
+  "backend": "text_rows",
+  "url": "https://www.thecrossinggainesville.com/floor-plans/",
+  "params": {
+   "fetch": "http",
+   "section": [
+    "Today's Rates",
+    "No floorplans match"
+   ],
+   "patterns": [
+    {
+     "pattern": "(?P<name>(?:\\d[-/]\\d\\w* )?(?:The Santa Fe|Jewel)[A-Za-z /]*?) (?P<beds>\\d) Bed \\| (?P<baths>\\d) Bath \\| (?P<sqft>[\\d,]+) sq\\. ft\\. Starting at \\$(?P<price>[\\d,]+)/mo"
+    }
+   ],
+   "basis_bed_match": ".",
+   "note": "by the bedroom, furnished"
+  }
+ },
+ {
+  "name": "Oak Isle Cottages",
+  "backend": "text_rows",
+  "url": "https://www.liveoakisle.com/floorplans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "#(?P<name>\\d{4,6}-\\d+) Available (?:Now|[\\d/]+|\\w+ \\d+(?:, \\d{4})?) (?P<beds>\\d) bed (?P<baths>[\\d.]+) bath (?P<sqft>[\\d,]+) sq\\. ft\\. Floorplan layout: (?P<plan>[A-Z]+) Starting at \\$(?P<price>[\\d,]+)",
+     "label": "{plan} #{name}",
+     "price_basis": "listed_unit"
+    }
+   ],
+   "basis_unit_match": "."
+  }
+ },
+ {
+  "name": "Creekwood Apartments",
+  "backend": "text_rows",
+  "url": "https://www.creekwoodaptsgainesville.com/apartments/fl/gainesville/floor-plans",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "(?P<name>\\d Bedroom / \\d Bath) (?P<beds>\\d) Beds? (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) Sq\\.Ft Starting at: \\$(?P<price>[\\d,]+)"
+    }
+   ],
+   "basis_unit_match": "."
+  }
+ },
+ {
+  "name": "The Carson Apartments",
+  "backend": "appfolio_units",
+  "url": "https://aligncommunities.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "2340 SW 32nd Place",
+    "2340 SW 32nd Pl"
+   ],
+   "split_listings": true
+  },
+  "source_type": "manager_portal",
+  "note": "Align Communities markets it as Cypress Villas; units at this address only"
+ },
+ {
+  "name": "Oak Gate Condominiums",
+  "backend": "text_rows",
+  "url": "https://www.oakgate.apartments/availability",
+  "params": {
+   "fetch": "render",
+   "patterns": [
+    {
+     "pattern": "\\$(?P<price>[\\d,]+) \u2013 \\$(?P<price_hi>[\\d,]+) /mo (?P<name>New Renovated \\d Bedroom Town home)! 669 NW 29th Ave, Gainesville, FL 32609 View Map Bed / Bath (?P<beds>\\d) bd / (?P<baths>[\\d.]+) ba Square Feet (?P<sqft>[\\d,]+)"
+    }
+   ],
+   "basis_unit_match": "."
+  }
+ },
+ {
+  "name": "Seagle Building",
+  "backend": "text_rows",
+  "url": "https://www.trimarkproperties.com/gainesville/seagle-building/luxury-apartments/units/2br-2ba-w-wood-floors/",
+  "params": {
+   "fetch": "http",
+   "urls": [
+    "https://www.trimarkproperties.com/gainesville/seagle-building/luxury-apartments/units/2br-2ba-w-wood-floors/",
+    "https://www.trimarkproperties.com/gainesville/seagle-building/luxury-apartments/units/1br-plus-office-w-wood-floors/"
+   ],
+   "patterns": [
+    {
+     "pattern": "AVAILABLE NOW \u276e \u276f (?P<beds>\\d) (?P<baths>\\d) (?P<sqft>[\\d,]+) SF (?P<name>(?:(?!\\$).){4,70}?) \\$(?P<price>[\\d,]+)/MO",
+     "price_basis": "listed_unit",
+     "note": "available now"
+    },
+    {
+     "pattern": "SOLD OUT \u276e \u276f (?P<beds>\\d) (?P<baths>\\d) (?P<sqft>[\\d,]+) SF (?P<name>(?:(?!\\$).){4,70}?) \\$(?P<price>[\\d,]+)/MO",
+     "price_basis": "listed_unit",
+     "note": "sold out"
+    }
+   ],
+   "basis_unit_match": "."
+  },
+  "source_type": "manager_portal"
+ },
+ {
+  "name": "Santa Fe Trace",
+  "backend": "appfolio_units",
+  "url": "https://santafetrace.appfolio.com/listings",
+  "params": {
+   "address_match": [
+    "3510 NW 91st Street",
+    "3310 NW 91st Street",
+    "3410 NW 91st Street",
+    "3510 NW 91st St",
+    "3310 NW 91st St",
+    "3410 NW 91st St"
+   ],
+   "split_listings": true
+  },
+  "source_type": "manager_portal"
+ },
+ {
+  "name": "Pickwick Park Condominiums",
+  "backend": "text_rows",
+  "url": "https://firstchoicegainesville.com/properties/4411-sw-34th-st-908-gainesville-fl-us-32608-mfrgc541567",
+  "params": {
+   "fetch": "http",
+   "patterns": [
+    {
+     "pattern": "Leased (?P<name>4411 SW 34TH ST #908) .{0,80}?\\$(?P<price>[\\d,]+)/month",
+     "beds": "2",
+     "baths": "2.5",
+     "price_basis": "listed_unit",
+     "note": "leased 8/7/2026, not available now; recorded rent of this unit"
+    }
+   ],
+   "basis_unit_match": "."
+  },
+  "source_type": "local_realtor",
+  "note": "beds/baths/sqft and the lease date are on the same page"
+ }
+]

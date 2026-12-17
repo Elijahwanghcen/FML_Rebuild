@@ -1,0 +1,199 @@
+{
+ "name": "Pennsylvania State University, University Park",
+ "short": [
+  "PSU",
+  "Penn State"
+ ],
+ "city": "State College",
+ "state": "PA",
+ "center": [
+  40.7965,
+  -77.8628
+ ],
+ "core_radius_m": 1800,
+ "max_radius_m": 12000,
+ "neighborhoods": [
+  {
+   "name": "Downtown",
+   "center": [
+    40.7955,
+    -77.8585
+   ],
+   "radius_m": 900,
+   "source": "livingoffcampus.psu.edu neighbourhood 'Downtown'; Centre County address points (gissites4.centrecountypa.gov OpenData): Beaver Hill, Penn Tower, Cedarbrook, The Rise, Yugo Echelon"
+  },
+  {
+   "name": "Highlands",
+   "center": [
+    40.7905,
+    -77.856
+   ],
+   "radius_m": 800,
+   "source": "State College Borough neighbourhood 'Highlands'; Centre County address points (gissites4.centrecountypa.gov OpenData): University Court, Hampshire, Nicholas Tower, Crestmont"
+  },
+  {
+   "name": "Holmes-Foster",
+   "center": [
+    40.7885,
+    -77.87
+   ],
+   "radius_m": 900,
+   "source": "State College Borough neighbourhood 'Holmes-Foster'; Centre County address points (gissites4.centrecountypa.gov OpenData): Palmerton, Beaver Plaza, Haus, Westside Village"
+  },
+  {
+   "name": "East College Ave Garner",
+   "center": [
+    40.8005,
+    -77.8485
+   ],
+   "radius_m": 800,
+   "source": "Centre County address points (gissites4.centrecountypa.gov OpenData): Meridian 1/2/3, University Gateway, Beaver Twin, East Side, Lexington House"
+  },
+  {
+   "name": "South Allen Pugh Nittany",
+   "center": [
+    40.786,
+    -77.8535
+   ],
+   "radius_m": 900,
+   "source": "Centre County address points (gissites4.centrecountypa.gov OpenData): Allen Park, Marvin Gardens, Sutton Court, University Terrace, Nittany View"
+  },
+  {
+   "name": "Waupelani Southgate",
+   "center": [
+    40.7785,
+    -77.8585
+   ],
+   "radius_m": 1300,
+   "source": "Centre County address points (gissites4.centrecountypa.gov OpenData): Lions Gate, Briarwood, Executive, South View, Southgate, The Phoenix/445 Waupelani"
+  },
+  {
+   "name": "Blue Course Dr North",
+   "center": [
+    40.8005,
+    -77.8865
+   ],
+   "radius_m": 900,
+   "source": "Centre County address points (gissites4.centrecountypa.gov OpenData): Alight, College Court, The Willows, Haus; Ferguson Township"
+  },
+  {
+   "name": "Vairo Blvd",
+   "center": [
+    40.8145,
+    -77.8875
+   ],
+   "radius_m": 1000,
+   "source": "Centre County address points (gissites4.centrecountypa.gov OpenData): Vairo Village, The Pointe, Tremont, The Bryn; Patton/Ferguson Township"
+  },
+  {
+   "name": "Toftrees",
+   "center": [
+    40.8235,
+    -77.89
+   ],
+   "radius_m": 1300,
+   "source": "Centre County address points (gissites4.centrecountypa.gov OpenData): The View, The Valley, Turtle Creek, Parkgate; Patton Township"
+  },
+  {
+   "name": "Waddle Rd Martin St Aaron Dr",
+   "center": [
+    40.818,
+    -77.899
+   ],
+   "radius_m": 1200,
+   "source": "task brief (Waddle Rd); Centre County address points (gissites4.centrecountypa.gov OpenData): Park Crest Terrace, Oakwood Ave"
+  },
+  {
+   "name": "Squirrel Dr E College Ave",
+   "center": [
+    40.8075,
+    -77.834
+   ],
+   "radius_m": 1200,
+   "source": "Centre County address points (gissites4.centrecountypa.gov OpenData): Aspen Apartments (250-350 Squirrel Dr), Parkway Plaza, Paramont; College Township"
+  },
+  {
+   "name": "W College Ave Farmstead",
+   "center": [
+    40.7885,
+    -77.9
+   ],
+   "radius_m": 1300,
+   "source": "Centre County address points (gissites4.centrecountypa.gov OpenData): Farmstead Ln Apartments and Townhomes, The Willows; Ferguson Township"
+  }
+ ],
+ "subreddits": [
+  "PennStateUniversity"
+ ],
+ "city_words": [
+  "state",
+  "college",
+  "pennsylvania",
+  "penn",
+  "psu"
+ ],
+ "neighbor_cities": [
+  "Ferguson Township",
+  "Patton Township",
+  "College Township",
+  "Harris Township",
+  "Lemont",
+  "Boalsburg",
+  "Houserville",
+  "Pine Grove Mills",
+  "Bellefonte",
+  "University Park",
+  "Port Matilda"
+ ],
+ "ocp_base": "https://livingoffcampus.psu.edu",
+ "pm_radius_m": 7000,
+ "ils_hosts": [
+  "livingoffcampus.psu.edu"
+ ],
+ "address_named_stock": true,
+ "extra_pm_sites": [
+  "https://www.arpm.com/",
+  "https://www.apartmentstore.com/",
+  "https://www.gnrealty.com/",
+  "https://calibreresidential.com/"
+ ],
+ "walk_target": {
+  "kind": "polygon",
+  "note": "main campus edges: North Atherton Street, West Park Avenue, Bigler Road, Pollock Road, Shortlidge Road, East College Avenue; corners are OpenStreetMap intersection nodes (aggregator/campus_geofence.py, 2026-12-15)",
+  "points": [
+   [
+    40.791752,
+    -77.865189
+   ],
+   [
+    40.796783,
+    -77.872456
+   ],
+   [
+    40.805919,
+    -77.864598
+   ],
+   [
+    40.802518,
+    -77.857854
+   ],
+   [
+    40.79995,
+    -77.86031
+   ],
+   [
+    40.797972,
+    -77.856928
+   ]
+  ],
+  "edge_names": [
+   "north_atherton_street",
+   "west_park_avenue",
+   "bigler_road",
+   "pollock_road",
+   "shortlidge_road",
+   "east_college_avenue"
+  ]
+ },
+ "roster_top_n": 400
+}

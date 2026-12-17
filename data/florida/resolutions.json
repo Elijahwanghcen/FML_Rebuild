@@ -1,0 +1,2559 @@
+{
+ "resolutions": [
+  {
+   "original_name": "College Park Midtown",
+   "status": "KEEP",
+   "reason": "collegeparkatmidtown.com; 303 NW 17th St leasing office",
+   "canonical_name": "College Park at Midtown"
+  },
+  {
+   "original_name": "Theory Gainesville",
+   "status": "KEEP",
+   "reason": "Google and the UF directory both give 1210 NW 5th Ave; roster had NW 5th Street",
+   "property_address": "1210 NW 5th Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "The Standard Private Room",
+   "status": "KEEP",
+   "reason": "directory ad title; 1360 W University Ave = thestandardgainesville.landmark-properties.com",
+   "canonical_name": "The Standard at Gainesville"
+  },
+  {
+   "original_name": "Highbranch 3x3 Sublet",
+   "status": "KEEP",
+   "reason": "UF directory lists Highbranch at 1007 SW 16th Ave and \"The Retreat\" at the same community; yugo.com",
+   "canonical_name": "Highbranch Gainesville",
+   "aliases_add": [
+    "The Retreat",
+    "The Retreat at Gainesville",
+    "Yugo Highbranch"
+   ],
+   "property_address": "1007 SW 16th Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Sublease - Midtown Apartments",
+   "status": "KEEP",
+   "reason": "directory ad title; livemidtownapts.com",
+   "canonical_name": "Midtown Apartments"
+  },
+  {
+   "original_name": "Sweetwater Gainesville Apartments, Very Close to Campus",
+   "status": "KEEP",
+   "reason": "directory ad title; sweetwatergainesville.com, 1225 W University Ave",
+   "canonical_name": "Sweetwater Gainesville"
+  },
+  {
+   "original_name": "Campus View South - by Sorority Row",
+   "status": "KEEP",
+   "reason": "separate condo, 1185 SW 9th Rd, 93 units on the parcel record",
+   "canonical_name": "Campus View South Condominiums"
+  },
+  {
+   "original_name": "The Palms",
+   "status": "KEEP",
+   "reason": "230 SW 2nd Ave",
+   "canonical_name": "The Palms Condominiums",
+   "aliases_add": [
+    "Gainesville Palms",
+    "The Palms"
+   ],
+   "publish_hold": "Not displayed yet: manager University Realty LLC publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "University Heights, One Bedroom Apartment Near Campus",
+   "status": "KEEP",
+   "reason": "1100 SW 8th Ave, 40 units; Trimark sold it, now a Haven building; Reddit merge: 1100 SW 8th Ave",
+   "canonical_name": "Haven at University Heights",
+   "website_url": "https://havenatuniversityheights.prospectportal.com/",
+   "manager": "Hackberry Lane (Haven)",
+   "aliases_add": [
+    "University Heights",
+    "University Heights on 8th Ave",
+    "University Heights on 8th"
+   ]
+  },
+  {
+   "original_name": "Ashton lane phase 2",
+   "status": "KEEP",
+   "reason": "Trimark sold it; new portal prints 1008 SW 5th Ave",
+   "canonical_name": "Old Row at Ashton Lane",
+   "aliases_add": [
+    "Ashton Lane",
+    "Ashton Lane Luxury Apartments",
+    "Ashton Lane Phase 2"
+   ],
+   "website_url": "https://oldrowashtonlane.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "property_address": "1008 SW 5th Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Estates at Sorority Row Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Estates at Old Row",
+   "website_url": "https://estatesatoldrow.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Estates at Sorority Row"
+   ],
+   "property_address": "825 SW 11th St, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Royale Palms Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row at Royale Palms",
+   "website_url": "https://oldrowroyalepalms.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Royale Palms"
+   ],
+   "property_address": "1015 SW 7th Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Archstone Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row at Archstone",
+   "website_url": "https://oldrowatarchstone.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Archstone"
+   ],
+   "property_address": "1116 SW 1st Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Stratford Court Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row at Stratford Court",
+   "website_url": "https://oldrowatstratfordcourt.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Stratford Court"
+   ],
+   "property_address": "1007 SW 6th Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Deco '39 Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row at Deco 39",
+   "website_url": "https://oldrowdeco39.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Deco '39",
+    "Deco 39"
+   ],
+   "property_address": "320 SW 10th St, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Heritage Oaks Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row at Heritage Oaks",
+   "website_url": "https://oldrowheritageoaks.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Heritage Oaks"
+   ],
+   "property_address": "110 NW 12th Terrace, Gainesville, FL 32603"
+  },
+  {
+   "original_name": "Greystone Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row at Greystone",
+   "website_url": "https://oldrowgreystone.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Greystone"
+   ],
+   "property_address": "909 SW 6th Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Tuscana Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row at Tuscana",
+   "website_url": "https://oldrowtuscana.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Tuscana"
+   ],
+   "property_address": "811 SW 8th St, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Union Street Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row on Union Street",
+   "website_url": "https://oldrowunionstreet.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Union Street Historic Apartments",
+    "Union Street Apartments"
+   ],
+   "property_address": "1202 SW 1st Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Latitude 29°",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row at Latitude 29",
+   "website_url": "https://oldrowlatitude29.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Latitude 29"
+   ],
+   "property_address": "1016 SW 8th Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Sabal Palms",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); same address on the new portal, linked from hackberrylane.com/old-row",
+   "canonical_name": "Old Row at Sabal Palms",
+   "website_url": "https://oldrowsabalpalms.prospectportal.com/",
+   "manager": "Hackberry Lane (Old Row)",
+   "aliases_add": [
+    "Sabal Palms"
+   ],
+   "property_address": "1013 SW 7th Ave, Gainesville, FL 32601"
+  },
+  {
+   "original_name": "Cascades Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); now a Haven building, linked from hackberrylane.com/locations",
+   "canonical_name": "Haven at Cascades",
+   "website_url": "https://havenatcascades.prospectportal.com/",
+   "manager": "Hackberry Lane (Haven)",
+   "aliases_add": [
+    "Cascades",
+    "Cascades Luxury Apartments"
+   ]
+  },
+  {
+   "original_name": "Savion Park Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); now a Haven building, linked from hackberrylane.com/locations",
+   "canonical_name": "Haven at Savion Park",
+   "website_url": "https://havenatsavionpark.prospectportal.com/",
+   "manager": "Hackberry Lane (Haven)",
+   "aliases_add": [
+    "Savion Park"
+   ]
+  },
+  {
+   "original_name": "Camden Court Luxury Apartments",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); now a Haven building, linked from hackberrylane.com/locations",
+   "canonical_name": "Haven at Camden Court",
+   "website_url": "https://havencamdencourt.prospectportal.com/",
+   "manager": "Hackberry Lane (Haven)",
+   "aliases_add": [
+    "Camden Court"
+   ]
+  },
+  {
+   "original_name": "Arbor Lofts",
+   "status": "KEEP",
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); now a Haven building, linked from hackberrylane.com/locations",
+   "canonical_name": "Haven at Arbor Lofts",
+   "website_url": "https://havenarborlofts.prospectportal.com/",
+   "manager": "Hackberry Lane (Haven)",
+   "aliases_add": [
+    "Arbor Lofts"
+   ]
+  },
+  {
+   "original_name": "Old Row at Solaria",
+   "canonical_name": "Old Row at Solaria",
+   "status": "ADD",
+   "property_address": "1024 SW 7th Ave, Gainesville, FL 32601",
+   "lat": 29.645222,
+   "lng": -82.337063,
+   "reason": "Trimark sold its student housing portfolio (notice on trimarkproperties.com, read 2026-12-15); new portal",
+   "website_url": "https://oldrowsolaria.prospectportal.com/",
+   "aliases_add": [
+    "Solaria",
+    "Solaria Luxury Apartments",
+    "Solaria North"
+   ],
+   "building_type": "student_housing",
+   "miss_cause": "missing_from_merge",
+   "manager": "Hackberry Lane (Old Row)"
+  },
+  {
+   "original_name": "Old Row at Rosemary",
+   "status": "KEEP",
+   "reason": "own site prints 711 NW 10th St",
+   "canonical_name": "Old Row at Rosemary Square",
+   "website_url": "https://www.oldrowatrosemarysquare.com/",
+   "aliases_add": [
+    "Rosemary Square"
+   ],
+   "manager": "Hackberry Lane (Old Row)"
+  },
+  {
+   "original_name": "Old Row",
+   "status": "KEEP",
+   "reason": "own site prints 304 SW 12th St, four priced plans",
+   "canonical_name": "Old Row on 12th",
+   "website_url": "https://www.oldrowon12th.com/",
+   "manager": "Hackberry Lane (Old Row)"
+  },
+  {
+   "original_name": "Old Row at Ivy House",
+   "status": "KEEP",
+   "reason": "own site prints 1005 SW 8th Ave; formerly the Trimark Ivy House",
+   "aliases_add": [
+    "Ivy House"
+   ],
+   "manager": "Hackberry Lane (Old Row)"
+  },
+  {
+   "original_name": "Old Row at Freddie's Garden",
+   "canonical_name": "Old Row at Freddie's Garden",
+   "status": "ADD",
+   "property_address": "636 NW 10th St, Gainesville, FL 32601",
+   "lat": 29.657064,
+   "lng": -82.335077,
+   "reason": "own site, 3BR cottages",
+   "website_url": "https://www.oldrowatfreddiesgarden.com/",
+   "aliases_add": [
+    "Freddie's Garden"
+   ],
+   "building_type": "student_housing",
+   "miss_cause": "missing_from_merge",
+   "manager": "Hackberry Lane (Old Row)"
+  },
+  {
+   "original_name": "Old Row at Carver's Corner",
+   "canonical_name": "Old Row at Carver's Corner",
+   "status": "ADD",
+   "property_address": "1211 NW 7th Ave, Gainesville, FL 32601",
+   "lat": 29.657492,
+   "lng": -82.33748,
+   "reason": "own site, student houses",
+   "website_url": "https://www.oldrowatcarverscorner.com/",
+   "aliases_add": [
+    "Carver's Corner"
+   ],
+   "building_type": "student_housing",
+   "miss_cause": "missing_from_merge",
+   "manager": "Hackberry Lane (Old Row)"
+  },
+  {
+   "original_name": "Old Row at Ansley's Way",
+   "canonical_name": "Old Row at Ansley's Way",
+   "status": "ADD",
+   "property_address": "1326 NW 5th Ave, Gainesville, FL 32603",
+   "lat": 29.655813,
+   "lng": -82.340206,
+   "reason": "own site, student townhomes; not Ansley Terrace (110 NW 9th Ter, still Alligator Realty)",
+   "website_url": "https://www.oldrowatansleysway.com/",
+   "aliases_add": [
+    "Ansley's Way"
+   ],
+   "building_type": "student_housing",
+   "miss_cause": "missing_from_merge",
+   "manager": "Hackberry Lane (Old Row)"
+  },
+  {
+   "original_name": "Old Row at Eastwood",
+   "canonical_name": "Old Row at Eastwood",
+   "status": "ADD",
+   "property_address": "1111 NW 6th Pl, Gainesville, FL 32601",
+   "lat": 29.656874,
+   "lng": -82.336356,
+   "reason": "own site: eight houses on NW 6th Ave, NW 6th Pl, NW 7th Ave and SW 7th Ave; pin on the NW cluster",
+   "website_url": "https://www.oldrowateastwood.com/",
+   "aliases_add": [
+    "Eastwood"
+   ],
+   "building_type": "student_housing",
+   "miss_cause": "missing_from_merge",
+   "manager": "Hackberry Lane (Old Row)"
+  },
+  {
+   "original_name": "Gertner Apartments",
+   "status": "KEEP",
+   "reason": "1103 SW 4th Ave and 1008 SW 5th Ave, 13 units on the parcel record",
+   "publish_hold": "Not displayed yet: rent found ($1,250) for a one-bedroom house at 1111 SW 4th Ave, roster address 1103, QUESTIONS 3 (checked 2026-12-15)"
+  },
+  {
+   "original_name": "The Row on 3rd",
+   "status": "KEEP",
+   "reason": "therowuf.com/the-row-on-3rd/; 61 units, owner THE ROW ON 3RD LLC",
+   "website_url": "https://therowuf.com/the-row-on-3rd/",
+   "aliases_add": [
+    "Lyncourt Square"
+   ]
+  },
+  {
+   "original_name": "Looking Glass Apartments - Stadium Central",
+   "status": "KEEP",
+   "reason": "Circa Properties building page, 105 NW 19th St",
+   "canonical_name": "Stadium Central",
+   "website_url": "https://circaproperties.com/stadium-central/",
+   "property_address": "105 NW 19th St, Gainesville, FL 32603"
+  },
+  {
+   "original_name": "The Craftsman",
+   "status": "KEEP",
+   "reason": "Circa luxury townhomes; Google 405 NW 19th St",
+   "canonical_name": "The Craftsman",
+   "website_url": "https://circaproperties.com/the-craftsman-luxury-townhomes/",
+   "property_address": "405 NW 19th St, Gainesville, FL 32603",
+   "aliases_remove": [
+    "Houses Near UF"
+   ]
+  },
+  {
+   "original_name": "Cooperative Living",
+   "status": "KEEP",
+   "reason": "student co-op, 117 NW 15th St, land held by the state; cloliving.org",
+   "canonical_name": "Cooperative Living Organization",
+   "website_url": "https://cloliving.org/",
+   "aliases_add": [
+    "CLO",
+    "Collegiate Living Organization"
+   ]
+  },
+  {
+   "original_name": "Zaya",
+   "status": "KEEP",
+   "reason": "zayagainesville.com: building at 3552 SW 20th Ave, leasing office 1404 W University Ave, opens Fall 2027",
+   "canonical_name": "Zaya Gainesville",
+   "website_url": "https://zayagainesville.com/",
+   "property_address": "3552 SW 20th Ave, Gainesville, FL 32607",
+   "leasing_office_address": "1404 W University Ave Ste 60, Gainesville, FL 32603"
+  },
+  {
+   "original_name": "Hammocks off Newberry",
+   "status": "KEEP",
+   "reason": "hammocksoffnewberry.com; formerly Hampton Forest",
+   "canonical_name": "The Hammocks Off Newberry",
+   "website_url": "https://www.hammocksoffnewberry.com/",
+   "aliases_add": [
+    "Hampton Forest"
+   ]
+  },
+  {
+   "original_name": "Hammocks at Camelot",
+   "status": "KEEP",
+   "reason": "328 SW 34th St; formerly Village 34",
+   "website_url": "https://www.hammocksatcamelot.com/",
+   "aliases_add": [
+    "Village 34"
+   ]
+  },
+  {
+   "original_name": "Arbors at Tumblin Creek",
+   "status": "KEEP",
+   "reason": "own site spells it Arbours",
+   "canonical_name": "Arbours at Tumblin Creek"
+  },
+  {
+   "original_name": "Redpoint Gainesville",
+   "status": "KEEP",
+   "reason": "5120 SW 13th Pl; formerly The Woodlands"
+  },
+  {
+   "original_name": "MAA",
+   "status": "KEEP",
+   "reason": "1105 Fort Clarke Blvd; formerly The Paddock Club",
+   "canonical_name": "MAA Steeplegate",
+   "aliases_add": [
+    "Steeplegate",
+    "The Paddock Club"
+   ],
+   "aliases_remove": [
+    "MAA"
+   ]
+  },
+  {
+   "original_name": "Skyglass Apartments",
+   "status": "KEEP",
+   "reason": "2306 SW 13th St, 116 units; formerly Lakeshore Towers",
+   "publish_hold": "Not displayed yet: possibly senior housing (Lakeshore Towers), QUESTIONS 4 (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Parkside II Apartments",
+   "status": "KEEP",
+   "reason": "Collier; 951 SW 11th St (28) and 1020 SW Depot Ave (12)",
+   "canonical_name": "Parkside Apartments",
+   "aliases_add": [
+    "Parkside I",
+    "Parkside II"
+   ]
+  },
+  {
+   "original_name": "Seagle Building",
+   "status": "KEEP",
+   "reason": "408 W University Ave; residential condos above the offices (17 on the parcel record)",
+   "aliases_remove": [
+    "Office Space for Lease"
+   ]
+  },
+  {
+   "original_name": "Bivens Cove",
+   "status": "KEEP",
+   "reason": "3301 SW 13th St; row had been merged with Tivoli",
+   "website_url": "https://www.bivenscove.com/"
+  },
+  {
+   "original_name": "Tivoli Apartments",
+   "canonical_name": "Tivoli Apartments",
+   "status": "ADD",
+   "property_address": "2841 SW 13th St, Gainesville, FL 32608",
+   "lat": 29.6243,
+   "lng": -82.3389,
+   "reason": "tivoligainesville.com; split from Bivens Cove",
+   "website_url": "https://www.tivoligainesville.com/",
+   "aliases_add": [
+    "Tivoli Apartments in Gainesville",
+    "Tivoli Gainesville"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Kensington South Condominiums",
+   "canonical_name": "Kensington South Condominiums",
+   "status": "ADD",
+   "property_address": "3901 SW 20th Ave, Gainesville, FL 32607",
+   "lat": 29.633568,
+   "lng": -82.381695,
+   "reason": "separate condo phase; split from Kensington North",
+   "website_url": null,
+   "aliases_add": [
+    "Kensington South"
+   ],
+   "building_type": "condo",
+   "miss_cause": "missing_from_merge",
+   "publish_hold": "Not displayed yet: manager Exit Realty publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Campus View North Condominiums",
+   "canonical_name": "Campus View North Condominiums",
+   "status": "ADD",
+   "property_address": "1142 SW 9th Rd, Gainesville, FL 32601",
+   "lat": 29.64289,
+   "lng": -82.337421,
+   "reason": "32 units on the parcel record",
+   "website_url": null,
+   "aliases_add": [
+    "Campus View North"
+   ],
+   "building_type": "condo",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Tumblin Creek Condominiums",
+   "canonical_name": "Tumblin Creek Condominiums",
+   "status": "ADD",
+   "property_address": "1015 SW 9th St, Gainesville, FL 32601",
+   "lat": 29.642874,
+   "lng": -82.332482,
+   "reason": "64 units on the parcel record",
+   "website_url": null,
+   "aliases_add": [
+    "Tumblin Creek"
+   ],
+   "building_type": "condo",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Oakbrook Condominiums",
+   "canonical_name": "Oakbrook Condominiums",
+   "status": "ADD",
+   "property_address": "1208 SW 16th Ave, Gainesville, FL 32601",
+   "lat": 29.637142,
+   "lng": -82.337933,
+   "reason": "132 units on the parcel record; not Oakbrook Walk",
+   "website_url": null,
+   "aliases_add": [
+    "Oakbrook"
+   ],
+   "building_type": "condo",
+   "miss_cause": "missing_from_merge",
+   "publish_hold": "Not displayed yet: no first-party or manager page with a rent found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Pickwick Park Condominiums",
+   "canonical_name": "Pickwick Park Condominiums",
+   "status": "ADD",
+   "property_address": "4411 SW 34th St, Gainesville, FL 32608",
+   "lat": 29.61271,
+   "lng": -82.370884,
+   "reason": "112 units on the parcel record",
+   "website_url": null,
+   "aliases_add": [
+    "Pickwick Park"
+   ],
+   "building_type": "condo",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Regents Park Condominiums",
+   "canonical_name": "Regents Park Condominiums",
+   "status": "ADD",
+   "property_address": "335 NE 2nd Ave, Gainesville, FL 32601",
+   "lat": 29.6533265,
+   "lng": -82.3223684,
+   "reason": "52 units on the parcel record",
+   "website_url": null,
+   "aliases_add": [
+    "Regents Park"
+   ],
+   "building_type": "condo",
+   "miss_cause": "missing_from_merge",
+   "publish_hold": "Not displayed yet: association run by AMJ Group; no unit in the manager feeds today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Lofts at West University Condominiums",
+   "canonical_name": "Lofts at West University Condominiums",
+   "status": "ADD",
+   "property_address": "20 SW 6th St, Gainesville, FL 32601",
+   "lat": 29.65143,
+   "lng": -82.331102,
+   "reason": "54 units on the parcel record; a unit is in the UF directory",
+   "website_url": null,
+   "aliases_add": [
+    "Lofts at W University Ave",
+    "Lofts at West University"
+   ],
+   "building_type": "condo",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Bivens Forest Condominiums",
+   "canonical_name": "Bivens Forest Condominiums",
+   "status": "ADD",
+   "property_address": "1430 SW 25th Pl, Gainesville, FL 32608",
+   "lat": 29.62908,
+   "lng": -82.340953,
+   "reason": "about 50 units by Bivens Arm; goldenrule HOA list",
+   "website_url": null,
+   "aliases_add": [
+    "Bivens Forest"
+   ],
+   "building_type": "condo",
+   "miss_cause": "missing_from_merge",
+   "publish_hold": "Not displayed yet: no unit listed today in the manager feeds checked; recheck on the next refresh (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Bivens Lake Estates North Condominiums",
+   "canonical_name": "Bivens Lake Estates North Condominiums",
+   "status": "ADD",
+   "property_address": "2554 SW 14th Dr, Gainesville, FL 32608",
+   "lat": 29.627393,
+   "lng": -82.341431,
+   "reason": "87 units on the parcel record",
+   "website_url": null,
+   "aliases_add": [
+    "Bivens Lake Estates North"
+   ],
+   "building_type": "condo",
+   "miss_cause": "missing_from_merge",
+   "publish_hold": "Not displayed yet: no unit listed today in the manager feeds checked; recheck on the next refresh (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Sweetwater on 16th",
+   "canonical_name": "Sweetwater on 16th",
+   "status": "ADD",
+   "property_address": "205 SE 16th Ave, Gainesville, FL 32601",
+   "lat": 29.6286764,
+   "lng": -82.3245018,
+   "reason": "Google listing with 206 ratings dropped by the merge",
+   "website_url": "http://www.sweetwateron16th.net/",
+   "aliases_add": [
+    "Aviara",
+    "In The Pines Apartments"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "The Katherine Apartments",
+   "canonical_name": "The Katherine Apartments",
+   "status": "ADD",
+   "property_address": "4203 NE 2nd Way, Gainesville, FL 32609",
+   "lat": 29.69217,
+   "lng": -82.324519,
+   "reason": "same owner family as The Wilbury and The Elizabeth",
+   "website_url": "https://thekatherine.apartments/",
+   "aliases_add": [
+    "Pine Forest Homes"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Bivens Lake Estates South Condominiums",
+   "status": "KEEP",
+   "reason": "147 units on the parcel record",
+   "property_address": "2720 SW 14th Dr, Gainesville, FL 32608",
+   "publish_hold": "Not displayed yet: manager Watson Property Management publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Brandywine Apartments",
+   "status": "KEEP",
+   "reason": "2811 SW Archer Rd",
+   "canonical_name": "Brandywine Condominiums",
+   "property_address": "2811 SW Archer Rd, Gainesville, FL 32608"
+  },
+  {
+   "original_name": "Brickhouse Villas",
+   "status": "KEEP",
+   "reason": "UF directory, 1024-1026 SW 1st Ave, 12 units",
+   "canonical_name": "Brick House Villas",
+   "property_address": "1026 SW 1st Ave, Gainesville, FL 32601",
+   "publish_hold": "Not displayed yet: searched; only listing sites carry it (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Madison Cove",
+   "status": "KEEP",
+   "reason": "5500 SW Archer Rd"
+  },
+  {
+   "original_name": "Avanath Fairmont Oaks",
+   "status": "KEEP",
+   "reason": "316 SW 62nd Blvd; Avanath is the former owner, alias Savannah Place",
+   "canonical_name": "Fairmont Oaks",
+   "publish_hold": "Not displayed yet: possibly income-restricted, no current source, QUESTIONS 5 (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Linton Oaks",
+   "status": "KEEP",
+   "reason": "1005 SW 60th Ter, about 34 units; website in Google now serves gambling spam, so it is cleared; Reddit merge: hollyheightsapartments.com footer: 1005 SW 60 Terrace",
+   "website_url": "https://www.hollyheightsapartments.com/",
+   "aliases_add": [
+    "Holly Heights Apartments"
+   ],
+   "publish_hold": "Not displayed yet: its own site (hollyheightsapartments.com) gives only a building-wide range, $950 to $1,500, and lists no unit (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Oasis Apartments",
+   "status": "KEEP",
+   "reason": "3436 SW 42nd Ave, 28 units; Google website redirects to an Arizona property, cleared",
+   "canonical_name": "The Oasis Apartments",
+   "website_url": null,
+   "publish_hold": "Not displayed yet: no website or manager found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Holly Heights Apartments",
+   "status": "KEEP",
+   "reason": "SW 67th-70th Ter fourplexes run as one community (UF directory \"2252 - Holly Heights\")",
+   "canonical_name": "Holly Heights",
+   "publish_hold": "Not displayed yet: address near-miss open (QUESTIONS 3); no current source (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Dream Gainesville",
+   "status": "KEEP",
+   "reason": "own site, priced plans, 2-4BR rental homes",
+   "website_url": "https://dreamgainesville.com/"
+  },
+  {
+   "original_name": "MADISON MANOR APARTMENTS",
+   "status": "KEEP",
+   "reason": "case",
+   "canonical_name": "Madison Manor Apartments"
+  },
+  {
+   "original_name": "Magnolia Place",
+   "status": "KEEP",
+   "reason": "5075 NW 43rd Ave",
+   "canonical_name": "Magnolia Place Townhomes"
+  },
+  {
+   "original_name": "Robinson's Manor Apartments",
+   "status": "KEEP",
+   "reason": "own site spelling",
+   "canonical_name": "Robinsons Manor"
+  },
+  {
+   "original_name": "Hawthorne Reserve Apartments",
+   "status": "KEEP",
+   "reason": "186 units on the parcel record",
+   "canonical_name": "Hawthorne Reserve Condominiums"
+  },
+  {
+   "original_name": "Concordia Condos Apartments",
+   "status": "KEEP",
+   "reason": "68 units on the parcel record",
+   "canonical_name": "Concordia Condominiums",
+   "publish_hold": "Not displayed yet: no first-party or manager page with a rent found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "UFORA Gainesville",
+   "status": "KEEP",
+   "reason": "liveufora.com",
+   "canonical_name": "Ufora Gainesville"
+  },
+  {
+   "original_name": "The Viceroy - College Park at Midtown",
+   "status": "KEEP",
+   "reason": "College Park building at 310 NW 15th St"
+  },
+  {
+   "original_name": "The Heights - College Park",
+   "status": "KEEP",
+   "reason": "College Park building at 1880 NW 3rd Ave; Reddit merge: word order",
+   "canonical_name": "The Heights - College Park at Midtown",
+   "aliases_add": [
+    "College Park at Midtown The Heights"
+   ]
+  },
+  {
+   "original_name": "Millhopper Pines",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "55+ housing by its own site (Elijah, 2026-12-15)"
+  },
+  {
+   "original_name": "Harbor Cove",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted housing by its own site (Elijah, 2026-12-15)"
+  },
+  {
+   "original_name": "Harbor Cove Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted housing by its own site (Elijah, 2026-12-15)"
+  },
+  {
+   "original_name": "Residences at Oakview",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "income-restricted housing by its own site (Elijah, 2026-12-15)"
+  },
+  {
+   "original_name": "Legacy at The Standard",
+   "status": "KEEP",
+   "reason": "own site and county parcel print 1305 NW 5th Ave, owner LEGACY AT THE STANDARD LLC; Google says 1309 NW 4th Pl (Elijah, 2026-12-15)",
+   "property_address": "1305 NW 5th Ave, Gainesville, FL 32603"
+  },
+  {
+   "original_name": "Liv+ Gainesville",
+   "status": "ALIAS_TO",
+   "alias_to": "Alsander GNV",
+   "reason": "parcel owner of 1900 SW 13th St is MCI-LIV INVESTORS LLC; the old livplusgainesville.com domain now serves gambling spam"
+  },
+  {
+   "original_name": "Prairiewood condominium",
+   "status": "KEEP",
+   "reason": "82 units on the parcel record, 2490 SW 14th Dr",
+   "canonical_name": "Prairiewood Condominiums"
+  },
+  {
+   "original_name": "University Commons",
+   "status": "KEEP",
+   "reason": "source check 2026-12-15: own site, address matches",
+   "website_url": "https://universitycommonsuf.com/"
+  },
+  {
+   "original_name": "The Quarters",
+   "status": "KEEP",
+   "reason": "source check 2026-12-15: own site, address matches; Reddit merge: UF off-campus listing has both names on one property id at 4000 SW 37th Blvd; The Niche was its earlier name",
+   "website_url": "https://www.thequartersgainesville.com/",
+   "aliases_add": [
+    "BLVD Gainesville",
+    "The BLVD",
+    "The Blvd",
+    "The Niche",
+    "BLVD on 37th"
+   ]
+  },
+  {
+   "original_name": "The Hammocks off 6th",
+   "status": "KEEP",
+   "reason": "source check 2026-12-15: own site, address matches",
+   "website_url": "https://hammocksoff6th.com/"
+  },
+  {
+   "original_name": "The Hammocks by Butler",
+   "status": "KEEP",
+   "reason": "source check 2026-12-15: own site, address matches",
+   "website_url": "https://hammocksbybutler.com/"
+  },
+  {
+   "original_name": "Evergreen Westside",
+   "status": "KEEP",
+   "reason": "source check 2026-12-15: own site, address matches",
+   "website_url": "https://www.evergreenwestsideapartments.com/"
+  },
+  {
+   "original_name": "The Collective at Archer",
+   "status": "KEEP",
+   "reason": "source check 2026-12-15: own site, address matches",
+   "website_url": "https://www.thecollectiveatarcher.com/"
+  },
+  {
+   "original_name": "Noble on Newberry",
+   "status": "KEEP",
+   "reason": "source check 2026-12-15: own site, address matches; Reddit merge: spelling; only Noble in the roster",
+   "website_url": "https://nobleonnewberry.com/",
+   "aliases_add": [
+    "Noble"
+   ]
+  },
+  {
+   "original_name": "The Carson Apartments",
+   "status": "KEEP",
+   "reason": "source check 2026-12-15: own site, address matches",
+   "website_url": "https://www.thecarson.apartments/"
+  },
+  {
+   "original_name": "Park Lane",
+   "canonical_name": "Park Lane",
+   "status": "ADD",
+   "property_address": "5900 SW 76th Ct, Gainesville, FL 32608",
+   "lat": 29.599552,
+   "lng": -82.424876,
+   "reason": "source check 2026-12-15: own site, address matches",
+   "website_url": "http://www.parklaneapts.com/",
+   "aliases_add": [],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Eagle Point Villas",
+   "canonical_name": "Eagle Point Villas",
+   "status": "ADD",
+   "property_address": "9003 NW 18th Pl, Gainesville, FL 32606",
+   "lat": 29.669843,
+   "lng": -82.43837,
+   "reason": "source check 2026-12-15: own site, address matches; Contemporary Management Concepts",
+   "website_url": "https://www.eaglepointvillas.com/",
+   "aliases_add": [],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge",
+   "manager": "Contemporary Management Concepts"
+  },
+  {
+   "original_name": "88th Street Cottages",
+   "canonical_name": "88th Street Cottages",
+   "status": "ADD",
+   "property_address": "7058 SW 88th St, Gainesville, FL 32608",
+   "lat": 29.589931,
+   "lng": -82.43622,
+   "reason": "source check 2026-12-15: own site, address matches; Contemporary Management Concepts",
+   "website_url": "https://www.88thstreetcottages.com/",
+   "aliases_add": [],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge",
+   "manager": "Contemporary Management Concepts"
+  },
+  {
+   "original_name": "Santa Fe Trace",
+   "canonical_name": "Santa Fe Trace",
+   "status": "ADD",
+   "property_address": "3310 NW 91st St, Gainesville, FL 32606",
+   "lat": 29.683594,
+   "lng": -82.439018,
+   "reason": "source check 2026-12-15: own site, address matches",
+   "website_url": "https://www.santafetrace.com/",
+   "aliases_add": [],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Majestic Oaks Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Oak Park Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "mobile home park"
+  },
+  {
+   "original_name": "Summer 2027 UF Hub on 3rd Relet Private Room + Bathroom Near Campus Summer C",
+   "status": "ALIAS_TO",
+   "alias_to": "Hub 3rd Ave.",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Lark Gainesville 4x4",
+   "status": "ALIAS_TO",
+   "alias_to": "Lark Gainesville",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Wildflower Appartments",
+   "status": "ALIAS_TO",
+   "alias_to": "Wildflower",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Steps from Shands. Ready for Rotations. Medical Students.",
+   "status": "ALIAS_TO",
+   "alias_to": "Summit House Condominiums",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "The Continuum - Studio Relet",
+   "status": "ALIAS_TO",
+   "alias_to": "The Continuum",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Centro Luxury Apartments, Apartment Close to Campus, Good Quality",
+   "status": "ALIAS_TO",
+   "alias_to": "Centro",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "The Quad Luxury Studio, built in 2019, two blocks from campus, washer & dryer (Lease takeover)",
+   "status": "ALIAS_TO",
+   "alias_to": "The Quad",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Spring + Summer Sublease Greystone Available Now Near UF – Flexible Move-In, Ends July 2027",
+   "status": "ALIAS_TO",
+   "alias_to": "Greystone Luxury Apartments",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Monarch (close to campus)",
+   "status": "ALIAS_TO",
+   "alias_to": "Monarch Gainesville",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Rithu Apartment",
+   "status": "ALIAS_TO",
+   "alias_to": "Monarch Gainesville",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Cottage Grove at Gainesville 3x3 Sublet 😊",
+   "status": "ALIAS_TO",
+   "alias_to": "Cottage Grove at Gainesville",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Lyons Corner Townhomes",
+   "status": "ALIAS_TO",
+   "alias_to": "Lyons Corner",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Residences at Magnolia St",
+   "status": "ALIAS_TO",
+   "alias_to": "Magnolia Street Residences",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Treehouse Villages, 81 SE 16th Avenue,",
+   "status": "ALIAS_TO",
+   "alias_to": "Treehouse Village Condominiums",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Newly remodeled apartment, close to campus, Campus Edge",
+   "status": "ALIAS_TO",
+   "alias_to": "Campus Edge Condominiums",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "University Club Apartments",
+   "status": "ALIAS_TO",
+   "alias_to": "University Club",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Y-227 2811 S.W. Archer Rd.",
+   "status": "ALIAS_TO",
+   "alias_to": "Brandywine Apartments",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Brandywine",
+   "status": "ALIAS_TO",
+   "alias_to": "Brandywine Apartments",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Nice two bed one bath condo with private yard close to UF/Shands",
+   "status": "ALIAS_TO",
+   "alias_to": "Gator Place Condominiums",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "The Enclave 3x3 Lease Takeover",
+   "status": "ALIAS_TO",
+   "alias_to": "The Enclave",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "The Enclave Apartments, Building N",
+   "status": "ALIAS_TO",
+   "alias_to": "The Enclave",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Campus Circle",
+   "status": "ALIAS_TO",
+   "alias_to": "Campus Circle Gainesville",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "The Ridge Spring Sublease, Private Room + Bath in 4x4 Townhouse, Jan to May",
+   "status": "ALIAS_TO",
+   "alias_to": "The Ridge",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Hideaway",
+   "status": "ALIAS_TO",
+   "alias_to": "Hideaway Gainesville",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "The Quarters Gainesville",
+   "status": "ALIAS_TO",
+   "alias_to": "The Quarters",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Redpoint Private Room & Bath Available. Move in Anytime",
+   "status": "ALIAS_TO",
+   "alias_to": "Redpoint Gainesville",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Cabana Beach 4x4 Premium - Private Bedroom Lease Takeover, Fall 2027",
+   "status": "ALIAS_TO",
+   "alias_to": "Cabana Beach",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Lux13 Apartments",
+   "status": "ALIAS_TO",
+   "alias_to": "LUX13",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Bivens Cove Apartments",
+   "status": "ALIAS_TO",
+   "alias_to": "Bivens Cove",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Yugo Highbranch",
+   "status": "ALIAS_TO",
+   "alias_to": "Highbranch 3x3 Sublet",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Village Park Apartments",
+   "status": "ALIAS_TO",
+   "alias_to": "Highbranch 3x3 Sublet",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Cascades Apt - full",
+   "status": "ALIAS_TO",
+   "alias_to": "Cascades Luxury Apartments",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "The Polos",
+   "status": "ALIAS_TO",
+   "alias_to": "The Polos of Gainesville",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "The Polos Apartments",
+   "status": "ALIAS_TO",
+   "alias_to": "The Polos of Gainesville",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Countryside at the University",
+   "status": "ALIAS_TO",
+   "alias_to": "Countryside at the University Condominiums",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Forest View Apartments",
+   "status": "ALIAS_TO",
+   "alias_to": "Forest View",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Will’s Place",
+   "status": "ALIAS_TO",
+   "alias_to": "Uptown Village Apartments",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Whispering Pines",
+   "status": "ALIAS_TO",
+   "alias_to": "Cypress Villas",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Stoneridge Apartments Building A",
+   "status": "ALIAS_TO",
+   "alias_to": "Stoneridge Apartments",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Lexington Crossing Apartments Phase 2",
+   "status": "ALIAS_TO",
+   "alias_to": "Lexington Crossing",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Holly Heights North",
+   "status": "ALIAS_TO",
+   "alias_to": "Holly Heights Apartments",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Residences Market West",
+   "status": "ALIAS_TO",
+   "alias_to": "Residences at Markets West",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Reflections Apartments",
+   "status": "ALIAS_TO",
+   "alias_to": "Reflections",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Kensington Park",
+   "status": "ALIAS_TO",
+   "alias_to": "Kensington North Condominiums",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "1595 NW 29TH RD",
+   "status": "ALIAS_TO",
+   "alias_to": "Eagle Trace Townhomes",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "1852 NW 34th Street",
+   "status": "ALIAS_TO",
+   "alias_to": "Greenbriar Terrace Condominiums",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "University of Florida: Beaty Towers",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "UF Housing and Residence Life",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "Honors Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "University of Florida: Keys Residential Complex",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "University of Florida: Springs Residential Complex",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "J. Wayne Reitz Union",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "Murphree Commons Building",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "University of Florida: Lakeside Complex",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "Juanita's Dorm",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "Mack Tyner Scholarship House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "university residence hall, dining or office; not a rental"
+  },
+  {
+   "original_name": "Swamp Rentals",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "a manager's or locator's office, not a building"
+  },
+  {
+   "original_name": "Apartments Near UF",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "a manager's or locator's office, not a building"
+  },
+  {
+   "original_name": "The Collier Companies",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "a manager's or locator's office, not a building"
+  },
+  {
+   "original_name": "AMJ Group office (502 NW 16th Ave)",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "a manager's or locator's office, not a building"
+  },
+  {
+   "original_name": "NextHome South Pointe - Gainesville",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "a manager's or locator's office, not a building"
+  },
+  {
+   "original_name": "SwampStays",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "a manager's or locator's office, not a building"
+  },
+  {
+   "original_name": "10 Reasons to Hire a Professional Property Manager",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "a manager's or locator's office, not a building"
+  },
+  {
+   "original_name": "City of Gainesville",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Butler Center ::: Building a Capsule Wardrobe for Effortless Everyday Style",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Celebration Pointe Announces Second Building of Class-A Office Space Fully Leased",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Oaks Square",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Scottrade",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Office of Equal Opport",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Millhopper Square",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Tower Center",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Markets West at Tower Road",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "4881 Condo Association",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Wellerson Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Oak - Gainesville",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "The Social at Midtown",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "commercial, government or blog row"
+  },
+  {
+   "original_name": "Archer Place Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "for sale, not for rent"
+  },
+  {
+   "original_name": "Choreograph Gainesville",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior, assisted or 55+ housing"
+  },
+  {
+   "original_name": "Trustwell Living at Hunters Crossing Place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior, assisted or 55+ housing"
+  },
+  {
+   "original_name": "Oak Hammock",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior, assisted or 55+ housing"
+  },
+  {
+   "original_name": "Atrium at Gainesville",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior, assisted or 55+ housing"
+  },
+  {
+   "original_name": "Pine Grove Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior, assisted or 55+ housing"
+  },
+  {
+   "original_name": "The 400 Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior, assisted or 55+ housing"
+  },
+  {
+   "original_name": "Harpers Pointe",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "senior, assisted or 55+ housing"
+  },
+  {
+   "original_name": "Satellite Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Carver Gardens Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Gardenia Garden Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Village Crossing Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Choice Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Meridian Supervised Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Jessie's Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Banyan Hammock Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Royal Park Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Grove at Sweetwater Preserve",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Sunshine Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Pine Meadow Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "4 Lux Kings Independent Living (non-medical)",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Sunrise Residence Inn",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Lake Terrace",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Tiger Bay Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "subsidized, income-restricted or supervised housing"
+  },
+  {
+   "original_name": "Hidden Oaks MHP",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "mobile home park"
+  },
+  {
+   "original_name": "Hidden Oaks",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "mobile home park"
+  },
+  {
+   "original_name": "Duplex 3 blocks from Stadium",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Toonvile",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "The Gainesville Retreat – Comfortable Living Near UF",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Private tiny house close to campus",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Townhome close to campus",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "RECENTLY UPDATED 4/2 House with in Pine Estates - Available August",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Furnished Private Suite Near UF: Spring 2027 Sublease",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "KAISER CENTER STUDIO APARTMENT",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Apartment 32",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "The Wasp Nest",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Val's Flat",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Upstairs of duplex",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "SPRING/SUMMER 2027 SUBLEASE - furnished, next to Fraternity Row",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "2707 NW 4th Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Casa Martha Scholars' Residence: Rm. for summer 2027 in quiet, 1 mile north of UF",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "BRAND NEW CONSTRUCTION / PLEASANT PARK",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "320 SE 3rd ST Building A",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "1307 NW 6th St Apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Spyglass apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "2348 SW 34th Place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "4877 NW 42ND ROAD",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Mile Run PH II",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "MAGNOLIA PLACE TWNHMS",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "230 NW 76th Drive",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "6907 SW 44TH AVENUE",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "DEER RRUNS/D PH I",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Furnished Fabulous Victorian",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Apartment by Associates Realty",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Haystacks",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Shell Rock Villas",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Grand Oaks Tower",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Sarah's Condo Glissando",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Gina's house",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Lenora McGowan apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Tower Village Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Sterling Place",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Reid’s House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "1040 SW 4th Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Tipton Terrace Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Orange & Blue House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "The Rat Canyon",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Holiday Garden Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "204 NW 3rd St",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "3312 W UNIVERSITY AVE",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "gainesville apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Brookwood",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Shannon's House",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Maddux residence",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Preserve",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Elizabeth Gardens",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Wood River Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Williston Pointe Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Phoenix Villas",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Azalea Park",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Abbington Oaks",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Bailey Estates",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Bella Vista Village",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "The Sanders House & Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Graduate II Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Gazebo Gardens",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "single house, duplex, personal map pin or one ad; no building behind it"
+  },
+  {
+   "original_name": "Alligator Alley Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "plex under about 5 units on the parcel record"
+  },
+  {
+   "original_name": "Woodcrest",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "plex under about 5 units on the parcel record"
+  },
+  {
+   "original_name": "Little Pines Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "plex under about 5 units on the parcel record"
+  },
+  {
+   "original_name": "Robert O'Brian Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "plex under about 5 units on the parcel record"
+  },
+  {
+   "original_name": "Suburban Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "under 20 units, no leasing site, only a pin or a directory name"
+  },
+  {
+   "original_name": "Mossy Oaks Townhomes",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "under 20 units, no leasing site, only a pin or a directory name"
+  },
+  {
+   "original_name": "Five Oaks Apartment",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "under 20 units, no leasing site, only a pin or a directory name"
+  },
+  {
+   "original_name": "McCoy Apartments",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "under 20 units, no leasing site, only a pin or a directory name"
+  },
+  {
+   "original_name": "Victoria Apartments of Gainesville",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "under 20 units, no leasing site, only a pin or a directory name"
+  },
+  {
+   "original_name": "Creek Forest",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "under 20 units, no leasing site, only a pin or a directory name"
+  },
+  {
+   "original_name": "Sparrow Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos or fee-simple townhomes over 6 km out, no manager site, not in the UF directory"
+  },
+  {
+   "original_name": "Woodside Villas",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos or fee-simple townhomes over 6 km out, no manager site, not in the UF directory"
+  },
+  {
+   "original_name": "Cricket Club II",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos or fee-simple townhomes over 6 km out, no manager site, not in the UF directory"
+  },
+  {
+   "original_name": "The Gables Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos or fee-simple townhomes over 6 km out, no manager site, not in the UF directory"
+  },
+  {
+   "original_name": "Mill Pond",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos or fee-simple townhomes over 6 km out, no manager site, not in the UF directory"
+  },
+  {
+   "original_name": "Mill Pond and Monticello Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos or fee-simple townhomes over 6 km out, no manager site, not in the UF directory"
+  },
+  {
+   "original_name": "Madison Square at Millpond",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos or fee-simple townhomes over 6 km out, no manager site, not in the UF directory"
+  },
+  {
+   "original_name": "Hailey Forest Condominiums",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos or fee-simple townhomes over 6 km out, no manager site, not in the UF directory"
+  },
+  {
+   "original_name": "Pebble Creek Villas",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "individually owned condos or fee-simple townhomes over 6 km out, no manager site, not in the UF directory"
+  },
+  {
+   "original_name": "1717 NW 23rd Ave",
+   "status": "REJECT_PROPERTY_ROW",
+   "reason": "unit listing for a 68-unit condo whose name no source gives"
+  },
+  {
+   "original_name": "Highbranch Gainesville",
+   "status": "ALIAS_TO",
+   "alias_to": "Highbranch 3x3 Sublet",
+   "reason": "directory or Google duplicate of the same address"
+  },
+  {
+   "original_name": "Lexington Crossing",
+   "status": "KEEP",
+   "reason": "Reddit merge: one Lexington only; the notes name its campus shuttle",
+   "aliases_add": [
+    "Lexington Cross",
+    "Lexington"
+   ]
+  },
+  {
+   "original_name": "Oxford Terrace Condominiums",
+   "status": "KEEP",
+   "reason": "Reddit merge: phase I under another spelling",
+   "aliases_add": [
+    "Oxford Terrace 1"
+   ],
+   "publish_hold": "Not displayed yet: manager University Rentals and Management publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Hub 3rd Ave.",
+   "status": "KEEP",
+   "reason": "Reddit merge: 1258 NW 3rd Ave",
+   "aliases_add": [
+    "Hub on 3rd",
+    "The Hub on 3rd"
+   ]
+  },
+  {
+   "original_name": "Monarch Gainesville",
+   "status": "KEEP",
+   "reason": "Reddit merge: 505 NW 13th St",
+   "aliases_add": [
+    "Monarch on 13th Street"
+   ]
+  },
+  {
+   "original_name": "The Landings",
+   "status": "KEEP",
+   "reason": "Reddit merge: short for The Landings at Bivens Arm, already on the row",
+   "aliases_add": [
+    "The Landings on Bivens"
+   ]
+  },
+  {
+   "original_name": "23West",
+   "status": "KEEP",
+   "reason": "Reddit merge: spacing",
+   "aliases_add": [
+    "23 West"
+   ]
+  },
+  {
+   "original_name": "Third Place at Midtown",
+   "status": "KEEP",
+   "reason": "Reddit merge: Reddit: 4x4 at about $675 in Midtown; the row is at 1740 NW 3rd Pl",
+   "aliases_add": [
+    "Third Place"
+   ]
+  },
+  {
+   "original_name": "Somerset Village Condominiums",
+   "status": "KEEP",
+   "reason": "Reddit merge: Reddit spelling; condo, 5 minutes to Shands = 1680 SW 16th St",
+   "aliases_add": [
+    "Sommerset Village",
+    "Somerset Village"
+   ],
+   "publish_hold": "Not displayed yet: no first-party or manager page with a rent found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Centric on 34th",
+   "status": "KEEP",
+   "reason": "Reddit merge: The Nook and Centric share 3415 SW 39th Blvd; a Reddit resident says it was renamed",
+   "aliases_add": [
+    "The Nook",
+    "The Nook Apartments",
+    "The Centric"
+   ]
+  },
+  {
+   "original_name": "2nd Avenue Centre",
+   "status": "KEEP",
+   "reason": "Reddit merge: same name at 505 SW 2nd Ave",
+   "aliases_add": [
+    "2nd Ave Apartments",
+    "Jefferson 2nd Ave",
+    "Jefferson 2nd Avenue",
+    "Second Avenue Center",
+    "2nd Avenue Center",
+    "2nd Ave Centre"
+   ]
+  },
+  {
+   "original_name": "Forest View",
+   "status": "KEEP",
+   "reason": "Reddit merge: spelling of the former name already on the row, 1000 SW 62nd Blvd",
+   "aliases_add": [
+    "The Pavilion on 62nd",
+    "Pavilion on 62nd"
+   ]
+  },
+  {
+   "original_name": "Alight Gainesville",
+   "status": "KEEP",
+   "reason": "Reddit merge: two Reddit threads: University House on 13th, now Alight, 725 NW 13th St",
+   "aliases_add": [
+    "University House",
+    "UHouse",
+    "Alight"
+   ]
+  },
+  {
+   "original_name": "LUX13",
+   "status": "KEEP",
+   "reason": "Reddit merge: spelling",
+   "aliases_add": [
+    "The Lux",
+    "Lux 13"
+   ]
+  },
+  {
+   "original_name": "Aero on 24th",
+   "status": "KEEP",
+   "reason": "Reddit merge: spelling",
+   "aliases_add": [
+    "Aero",
+    "Aero 24",
+    "Aero on 24"
+   ]
+  },
+  {
+   "original_name": "RISE 34th",
+   "status": "KEEP",
+   "reason": "Reddit merge: spelling",
+   "aliases_add": [
+    "Rise 34",
+    "Rise on 34th"
+   ]
+  },
+  {
+   "original_name": "On20 Apartments",
+   "status": "KEEP",
+   "reason": "Reddit merge: Reddit \"West20/On20\"; West 20 already an alias",
+   "aliases_add": [
+    "West 20 Apartments",
+    "West20",
+    "On20"
+   ]
+  },
+  {
+   "original_name": "Lark Gainesville",
+   "status": "KEEP",
+   "reason": "Reddit merge: Reddit \"The Nine Apartment (or Lark Gainesville)\", 1245 SW 11th Ave",
+   "aliases_add": [
+    "The Nine",
+    "The Nine Gainesville",
+    "The Nine at Gainesville"
+   ]
+  },
+  {
+   "original_name": "Countryside at the University Condominiums",
+   "status": "KEEP",
+   "reason": "Reddit merge: same name, 4000 SW 23rd St",
+   "aliases_add": [
+    "Countryside",
+    "Countryside at the University"
+   ]
+  },
+  {
+   "original_name": "Century Town Center",
+   "status": "KEEP",
+   "reason": "Reddit merge: former name already on the row",
+   "aliases_add": [
+    "Integra 24",
+    "Integra Twenty Four"
+   ]
+  },
+  {
+   "original_name": "Wildflower",
+   "status": "KEEP",
+   "reason": "Reddit merge: 1210 SW 11th Ave",
+   "aliases_add": [
+    "Wildflower on 11th"
+   ]
+  },
+  {
+   "original_name": "Hub University",
+   "status": "KEEP",
+   "reason": "Reddit merge: spelling",
+   "aliases_add": [
+    "Hub on University"
+   ]
+  },
+  {
+   "original_name": "MAA Magnolia Parke",
+   "status": "KEEP",
+   "reason": "Reddit merge: same address 4170 NW 50th Terrace",
+   "aliases_add": [
+    "The Retreat at Magnolia Parke",
+    "Retreat at Magnolia Parke"
+   ]
+  },
+  {
+   "original_name": "The Earl Apartments",
+   "status": "KEEP",
+   "reason": "Reddit merge: spelling",
+   "aliases_add": [
+    "The Earl"
+   ]
+  },
+  {
+   "original_name": "Varsity House",
+   "status": "KEEP",
+   "reason": "Reddit merge: spelling",
+   "aliases_add": [
+    "The Varsity"
+   ]
+  },
+  {
+   "original_name": "Oak Gate Condominiums",
+   "status": "KEEP",
+   "reason": "Reddit merge: own site oakgate.apartments, 669 NW 29th Ave",
+   "aliases_add": [
+    "Oak Gate Apartments",
+    "Oakgate Apartments"
+   ],
+   "website_url": "https://www.oakgate.apartments/"
+  },
+  {
+   "original_name": "Treehouse Village Condominiums",
+   "status": "KEEP",
+   "reason": "Reddit merge: spelling",
+   "aliases_add": [
+    "Treehouse Village",
+    "Treehouse"
+   ]
+  },
+  {
+   "original_name": "The Crossing at Santa Fe",
+   "canonical_name": "The Crossing at Santa Fe",
+   "status": "ADD",
+   "property_address": "3205 NW 83rd St, Gainesville, FL 32606",
+   "lat": 29.682678,
+   "lng": -82.430234,
+   "reason": "Reddit 14 threads; own site gives the address; lost because the local address index lacks it",
+   "website_url": "https://www.thecrossinggainesville.com/",
+   "aliases_add": [
+    "Santa Fe Crossing",
+    "The Crossing",
+    "The Crossings",
+    "The Crossing Gainesville",
+    "Crossing at Santa Fe"
+   ],
+   "building_type": "student_housing",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Park Avenue",
+   "canonical_name": "Park Avenue",
+   "status": "ADD",
+   "property_address": "3800 NW 79th Ter, Gainesville, FL 32606",
+   "lat": 29.687283,
+   "lng": -82.42733,
+   "reason": "Reddit 4 threads; own site gives the address",
+   "website_url": "https://www.liveparkave.com/",
+   "aliases_add": [
+    "Park Avenue Apartments",
+    "Park Avenue at Santa Fe",
+    "Park Ave"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "The Mayfair",
+   "canonical_name": "The Mayfair",
+   "status": "ADD",
+   "property_address": "6001 SW 75th Ter, Gainesville, FL 32608",
+   "lat": 29.59852,
+   "lng": -82.423957,
+   "reason": "Reddit 3 threads; own site gives the address; pin = county parcel 6001 SW 75TH TER, 120 units, 2018",
+   "website_url": "https://mayfairgainesville.com/",
+   "aliases_add": [
+    "The Mayfair Apartments",
+    "Mayfair Gainesville",
+    "Mayfair"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge",
+   "publish_hold": "Not displayed yet: the floor plan and availability pages of its own site return 404 (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Oak Isle Cottages",
+   "canonical_name": "Oak Isle Cottages",
+   "status": "ADD",
+   "property_address": "6499 SW 44th Way, Gainesville, FL 32608",
+   "lat": 29.614901,
+   "lng": -82.390514,
+   "reason": "Reddit 2 threads; pin from the manager page (willowbridgepc.com)",
+   "website_url": "https://www.liveoakisle.com/",
+   "aliases_add": [
+    "Oak Isle"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Seasons at Midtown",
+   "canonical_name": "Seasons at Midtown",
+   "status": "ADD",
+   "property_address": "102 NW 15th St, Gainesville, FL 32603",
+   "lat": 29.652707,
+   "lng": -82.341847,
+   "reason": "manager Alligator Realty lists units at 102 NW 15th Street under this name",
+   "website_url": "https://alligator.appfolio.com/listings",
+   "aliases_add": [],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Deerwood Apartments",
+   "canonical_name": "Deerwood Apartments",
+   "status": "ADD",
+   "property_address": "2220 NW 55th Blvd, Gainesville, FL 32653",
+   "lat": 29.705832,
+   "lng": -82.354758,
+   "reason": "county parcel 2220 NW 55TH BLVD, 40 units, 1977; next to Creekwood; was in unresolved_candidates.json",
+   "website_url": null,
+   "aliases_add": [],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Creekwood Apartments",
+   "canonical_name": "Creekwood Apartments",
+   "status": "ADD",
+   "property_address": "2056 NW 55th Blvd, Gainesville, FL 32653",
+   "lat": 29.704977,
+   "lng": -82.35168,
+   "reason": "Reddit 1 thread; own site and manager SDMC give the address",
+   "website_url": "https://www.creekwoodaptsgainesville.com/",
+   "aliases_add": [
+    "Creekwood"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Chelsea Apartments",
+   "canonical_name": "Chelsea Apartments",
+   "status": "ADD",
+   "property_address": "2510 NE 9th St, Gainesville, FL 32609",
+   "lat": 29.674988,
+   "lng": -82.316234,
+   "reason": "Reddit 2 threads give this address; own site agrees. Not Chelsea Lane (SW 20th Ave)",
+   "website_url": "https://www.chelsealivingfl.com/",
+   "aliases_add": [
+    "Chelsea Living"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "The Grande at Gainesville",
+   "canonical_name": "The Grande at Gainesville",
+   "status": "ADD",
+   "property_address": "6315 SW 13th St, Gainesville, FL 32608",
+   "lat": 29.61018,
+   "lng": -82.341348,
+   "reason": "Reddit 1 thread (\"Grande on 13th\"); manager Atrium per listing pages",
+   "website_url": null,
+   "aliases_add": [
+    "The Grande",
+    "Grande on 13th",
+    "The Grande @ Gainesville"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Asbury Park Apartments",
+   "canonical_name": "Asbury Park Apartments",
+   "status": "ADD",
+   "property_address": "5333 SW 75th St, Gainesville, FL 32608",
+   "lat": 29.603921,
+   "lng": -82.422602,
+   "reason": "Reddit 2 threads; one asks whether \"Ashbury Lane\" is Asbury Park at this address",
+   "website_url": null,
+   "aliases_add": [
+    "Asbury Park",
+    "Ashbury Lane"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge"
+  },
+  {
+   "original_name": "Park 16th Apartments",
+   "canonical_name": "Park 16th Apartments",
+   "status": "ADD",
+   "property_address": "1111 SW 16th Ave, Gainesville, FL 32601",
+   "lat": 29.636451,
+   "lng": -82.336545,
+   "reason": "manager list lead lost by the address index; 1.4 km from campus centre",
+   "website_url": null,
+   "aliases_add": [
+    "Park 16th"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge",
+   "publish_hold": "Not displayed yet: searched; listing sites call the address The Retreat, no site of its own found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Hayes House Apartments",
+   "canonical_name": "Hayes House Apartments",
+   "status": "ADD",
+   "property_address": "1212 SW 5th Ave, Gainesville, FL 32601",
+   "lat": 29.64765,
+   "lng": -82.337227,
+   "reason": "lead lost by the address index; across from Norman Hall",
+   "website_url": null,
+   "aliases_add": [
+    "Hayes House"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge",
+   "publish_hold": "Not displayed yet: searched; 10 units, only listing sites carry it (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Oak Ridge Apartments",
+   "canonical_name": "Oak Ridge Apartments",
+   "status": "ADD",
+   "property_address": "1120 NW 45th Ave, Gainesville, FL 32609",
+   "lat": 29.69588,
+   "lng": -82.337973,
+   "reason": "lead lost by the address index; built 1972",
+   "website_url": null,
+   "aliases_add": [
+    "Oak Ridge"
+   ],
+   "building_type": "apartment",
+   "miss_cause": "missing_from_merge",
+   "publish_hold": "Not displayed yet: searched; 64 units, no manager or own site found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Colony 33",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager Cross Keys Realty publishes rentals only on Zillow; address near-miss open (QUESTIONS 3) (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Williamsburg Village Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: searched; no site of its own, no current source (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Oak Glade Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager Saul Silber has no page for it (checked 2026-12-15)"
+  },
+  {
+   "original_name": "The Seaboard Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: rent found ($1,199 to $1,299) but the listing card says 814 SE Fifth Ave, QUESTIONS 3 (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Chelsea Lane Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: rent found ($1,100) at 3555 SW 20th Ave, address near-miss, QUESTIONS 3 (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Woodland Villas",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: rent found (from $1,234) but the site address is 700 SW 62nd Blvd, QUESTIONS 3 (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Magnolia Manor",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager BHHS Florida Realty; its last unit was for June 2026, none is listed today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Fairview Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager Saul Silber has no page for it (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Bel Air Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: searched; only listing sites carry it, not confirmed as part of Bel Air/Village West (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Hickory Hills Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: searched; no page of its own or of a manager found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Tower Oaks Glen Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: searched; only listing sites carry it (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Cottages at Depot Park",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: rent found ($875) at 737 SE 5th Ave, roster address 717, QUESTIONS 3 and 8 (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Kensington North Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: rents appear only on an MLS search page (savvygainesville.com) whose robots.txt blocks AI crawlers (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Roberts Stadium Club",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: own site shows layouts without rents; rents appear only on an MLS search page (savvygainesville.com) whose robots.txt blocks AI crawlers (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Pointe 23",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: rent only on a local locator, needs a phone check (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Villas of Mill Run",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: rent only on a local locator, needs a phone check (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Centerpoint Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: no current source (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Southern Pines Apartments",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: no current source (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Nantucket Walk Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager University Rentals and Management publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "St. Charles Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: no first-party or manager page with a rent found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Union Street Station Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager University Rentals & Management publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Jackson Square Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: no first-party or manager page with a rent found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Lionsgate Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager University Rentals and Management LLC publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Capstone Quarters Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager KNR Property Management publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Mallorca Square Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager Associates Realty Services publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Garland Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager Associates Realty Services publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Greenbriar Terrace Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: manager Cornerstone Management publishes no rent for it today (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Seventh Street Station Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: no first-party or manager page with a rent found (checked 2026-12-15)"
+  },
+  {
+   "original_name": "Rustic Springs Condominiums",
+   "status": "KEEP",
+   "reason": "hold only",
+   "publish_hold": "Not displayed yet: no first-party or manager page with a rent found (checked 2026-12-15)"
+  }
+ ]
+}

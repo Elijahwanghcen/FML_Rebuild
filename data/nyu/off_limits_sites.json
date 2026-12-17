@@ -1,0 +1,586 @@
+{
+ "campus": "nyu",
+ "date": "2026-12-16",
+ "rule": "Elijah 2026-12-16: look whether it is possible, then Elijah decides. No data from these sites is in our files.",
+ "unpriced_buildings_total": 109,
+ "unpriced_buildings_behind_these_sites": 58,
+ "sites": [
+  {
+   "host": "miradorrealestate.com",
+   "kind": "terms",
+   "reason": "Listing notice, home page and terms page: \"Retransmission, redistribution or copying of this listing information is strictly prohibited except in connection with a consumer's consideration of the purchase and/or sale of an individual property.\" More than a personal-use notice. Its general terms have no scraping clause and robots.txt allows /properties.",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "yes",
+   "unpriced_buildings_covered": 13,
+   "buildings": [
+    "The Caroline",
+    "New York Plaza",
+    "Gramercy Park Lofts",
+    "True North Flatiron 43",
+    "True North Nomad",
+    "True North Union Square",
+    "True North Gramercy",
+    "True North Flatiron 27",
+    "True North Meatpacking",
+    "True North University Place",
+    "True North Astor Place",
+    "True North Soho",
+    "37-39 West 16th Street"
+   ],
+   "other_source": null,
+   "visited": "2026-12-16, home page and terms page",
+   "note": "Home page links to current listings in 6 of the 13: True North Union Square, True North Flatiron 27, True North Astor Place, Gramercy Park Lofts, The Caroline, New York Plaza. The other 7 are expected because the same owner is leased there, not confirmed. No rent was read. This is the RLS's standard text, so a yes to it would also open other RLS pages whose own terms add nothing."
+  },
+  {
+   "host": "livingny.com",
+   "kind": "terms",
+   "reason": "Terms: \"Automated collection of listing information (for example by scraping, crawling or bots) is prohibited.\"",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "not on its page for The Maverick; search results not opened",
+   "unpriced_buildings_covered": 4,
+   "buildings": [
+    "225 West 28th",
+    "Pearl House",
+    "Eleventh and Third",
+    "The Howell"
+   ],
+   "other_source": null,
+   "visited": "page for The Maverick during the double check, before its terms were read; 2026-12-16 home, leasing and terms pages",
+   "note": "It names The Maverick (225 West 28th) and Pearl House among its exclusive projects; the other two come from search results that name it as leasing team. Nothing from it is in our data."
+  },
+  {
+   "host": "www.on-site.com",
+   "kind": "terms",
+   "reason": "Terms: no \"automatic device (such as a 'spider' or 'robot') or any manual process to monitor or copy our web pages\".",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "yes",
+   "unpriced_buildings_covered": 6,
+   "buildings": [
+    "The Ashland",
+    "Eleventh and Third",
+    "19 St. Marks",
+    "Chelsea Landmark",
+    "7 West 21st",
+    "Echelon Chelsea"
+   ],
+   "other_source": "The buildings' own sites show no rent",
+   "visited": "2026-12-16, three apply pages before the terms were read"
+  },
+  {
+   "host": "www.realnewyork.com",
+   "kind": "terms",
+   "reason": "Terms, section 4: \"Not reproduce, copy, distribute, scrape\".",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "yes",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Knox"
+   ],
+   "other_source": null,
+   "visited": "2026-12-16, four pages before the terms were read"
+  },
+  {
+   "host": "www.hlres.com",
+   "kind": "terms",
+   "reason": "Terms: \"you will not access the Data through automated or high-volume means\", and no scraping or harvesting. 70-charlton.com is its page and links to the same terms.",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "yes",
+   "unpriced_buildings_covered": 3,
+   "buildings": [
+    "70 Charlton",
+    "205 North 9th",
+    "Gramercy Park Lofts"
+   ],
+   "other_source": null,
+   "visited": "2026-12-16, terms only",
+   "note": "70 Charlton is a condominium building."
+  },
+  {
+   "host": "www.elliman.com",
+   "kind": "terms",
+   "reason": "Terms of service: no \"robot, spider, scraper or other automated means\" to extract data.",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "not checked",
+   "unpriced_buildings_covered": 6,
+   "buildings": [
+    "7 DEY",
+    "225 West 28th",
+    "The Grayson",
+    "70 Charlton",
+    "Broad Exchange Building",
+    "40 Gold"
+   ],
+   "other_source": null,
+   "visited": "2026-12-16, terms only",
+   "note": "Buildings from search results only; current listings not checked. Two are condominiums."
+  },
+  {
+   "host": "www.nestseekers.com",
+   "kind": "terms",
+   "reason": "Terms: \"You may not use any robot, spider, scraper or other automated means\".",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "not checked",
+   "unpriced_buildings_covered": 0,
+   "buildings": [],
+   "other_source": null,
+   "visited": "2026-12-16, terms only",
+   "note": "Cover not counted: the listings were not opened."
+  },
+  {
+   "host": "www.compass.com",
+   "kind": "terms",
+   "reason": "Terms of service forbid to \"crawl\", \"spider\", harvest or scrape any page or content.",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "not checked",
+   "unpriced_buildings_covered": 0,
+   "buildings": [],
+   "other_source": null,
+   "visited": "2026-12-16, terms only",
+   "note": "Cover not counted."
+  },
+  {
+   "host": "serhant.com",
+   "kind": "terms",
+   "reason": "Terms: no \"robot, spider, scraper, or other automated means to access or collect data\" without written permission.",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "not checked",
+   "unpriced_buildings_covered": 0,
+   "buildings": [],
+   "other_source": null,
+   "visited": "2026-12-16, terms only",
+   "note": "Cover not counted."
+  },
+  {
+   "host": "www.coldwellbankerhomes.com",
+   "kind": "terms",
+   "reason": "Terms: no \"robot, spider, intelligent agent, other automatic device, or manual process to search, monitor or copy\".",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "not checked",
+   "unpriced_buildings_covered": 0,
+   "buildings": [],
+   "other_source": null,
+   "visited": "2026-12-16, terms only",
+   "note": "Cover not counted."
+  },
+  {
+   "host": "www.manhattanresidentialnyc.com",
+   "kind": "terms",
+   "reason": "Terms: apart from whole, unedited articles \"you may not copy, reproduce, distribute, modify, display\" its content without written permission.",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "not checked",
+   "unpriced_buildings_covered": 3,
+   "buildings": [
+    "London Terrace Gardens",
+    "37-39 West 16th Street",
+    "True North Soho"
+   ],
+   "other_source": null,
+   "visited": "2026-12-16, terms only",
+   "note": "Buildings from search results; current listings not checked."
+  },
+  {
+   "host": "www.kwnyc.com",
+   "kind": "terms",
+   "reason": "Listing notice: \"Retransmission, redistribution or copying of this listing information is strictly prohibited\" (same RLS text as Mirador).",
+   "opens_normally_in_browser": "yes",
+   "rents_visibly_shown": "not checked",
+   "unpriced_buildings_covered": 0,
+   "buildings": [],
+   "other_source": null,
+   "visited": "2026-12-16, terms only",
+   "note": "Cover not counted."
+  },
+  {
+   "host": "www.raveis.com",
+   "kind": "refused",
+   "reason": "403 block page on the first request.",
+   "opens_normally_in_browser": "no: block page to our reader",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 0,
+   "buildings": [],
+   "other_source": null,
+   "visited": "2026-12-16, refused; not asked again"
+  },
+  {
+   "host": "www.panamequities.com",
+   "kind": "refused",
+   "reason": "403 / bot check.",
+   "opens_normally_in_browser": "no: refused in the browser too",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 13,
+   "buildings": [
+    "The Caroline",
+    "New York Plaza",
+    "Gramercy Park Lofts",
+    "True North Flatiron 43",
+    "True North Nomad",
+    "True North Union Square",
+    "True North Gramercy",
+    "True North Flatiron 27",
+    "True North Meatpacking",
+    "True North University Place",
+    "True North Astor Place",
+    "True North Soho",
+    "37-39 West 16th Street"
+   ],
+   "other_source": "miradorrealestate.com (off-limits, see above)",
+   "visited": null
+  },
+  {
+   "host": "www.corcoran.com",
+   "kind": "refused",
+   "reason": "403.",
+   "opens_normally_in_browser": "not known",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Grayson"
+   ],
+   "other_source": null,
+   "visited": null,
+   "note": "It is the leasing broker of The Grayson."
+  },
+  {
+   "host": "www.bhsusa.com",
+   "kind": "refused",
+   "reason": "403 with a bot check page.",
+   "opens_normally_in_browser": "not known",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 0,
+   "buildings": [],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "alginny.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "no: refused in the browser too",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 7,
+   "buildings": [
+    "Hilary Gardens",
+    "Laurence Towers",
+    "Murray Park",
+    "The Townsway",
+    "The Liane",
+    "148 East 30th Street",
+    "530 Second Avenue"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "eagle86fleet.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Eagle"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "themurraynyc.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "no: refused in the browser too",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Murray"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.21west.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "21 West Street"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.351marinjc.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "351 Marin"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.485marin.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "485 Marin"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.adelenyc.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "no: refused in the browser too",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Adele"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.anagramgramercy.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Anagram Gramercy"
+   ],
+   "other_source": "a Greystar page, no rent on it today",
+   "visited": null
+  },
+  {
+   "host": "www.grovepointe.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Grove Pointe"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.hubbnyc.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "247N7"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.liveataria7platt.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Aria 7 Platt"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.liveatarianyc.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "ARIA"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.liveatonewestnyc.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "One West"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.londonterrace.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "London Terrace Gardens"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.thegiovanni.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Giovanni"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.themargobk.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Margo"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.thepaxtonbk.com",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Paxton"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.websterapartments.org",
+   "kind": "refused",
+   "reason": "403 or bot check.",
+   "opens_normally_in_browser": "no: refused in the browser too",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Webster Apartments"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "aquahousenyc.securecafe.com",
+   "kind": "bot check",
+   "reason": "403 with a bot check page (RentCafe portal).",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Aqua House"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "7deynyc.securecafe.com",
+   "kind": "bot check",
+   "reason": "403 with a bot check page (RentCafe portal).",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "7 DEY"
+   ],
+   "other_source": "own site: layouts, no rent",
+   "visited": null
+  },
+  {
+   "host": "thehowellnyc.securecafe.com",
+   "kind": "bot check",
+   "reason": "403 with a bot check page (RentCafe portal).",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Howell"
+   ],
+   "other_source": "own site: layouts, no rent",
+   "visited": null
+  },
+  {
+   "host": "544union.securecafe.com",
+   "kind": "bot check",
+   "reason": "403 with a bot check page (RentCafe portal).",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Heritage 544 Union"
+   ],
+   "other_source": "own site: layouts, no rent",
+   "visited": null
+  },
+  {
+   "host": "568union.securecafe.com",
+   "kind": "bot check",
+   "reason": "403 with a bot check page (RentCafe portal).",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Heritage 568 Union"
+   ],
+   "other_source": "own site: layouts, no rent",
+   "visited": null
+  },
+  {
+   "host": "www.rentcafe.com",
+   "kind": "bot check",
+   "reason": "403 with a bot check page (RentCafe portal).",
+   "opens_normally_in_browser": "not known; our reader was refused",
+   "rents_visibly_shown": "not seen",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "Untitled on Avenue A"
+   ],
+   "other_source": null,
+   "visited": null
+  },
+  {
+   "host": "www.theludlownyc.com (Bozzuto)",
+   "kind": "robots",
+   "reason": "Bozzuto's robots.txt shuts out AI crawlers.",
+   "opens_normally_in_browser": "not checked",
+   "rents_visibly_shown": "not checked",
+   "unpriced_buildings_covered": 1,
+   "buildings": [
+    "The Ludlow"
+   ],
+   "other_source": "own site: layouts, no rent",
+   "visited": null
+  }
+ ]
+}
