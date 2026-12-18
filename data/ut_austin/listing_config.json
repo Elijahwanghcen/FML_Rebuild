@@ -1786,6 +1786,13 @@
   {
    "objectID": "1883-at-cameron-house",
    "property_name": "1883 at Cameron House",
+   "aliases": [
+    "1883 at Cameron & Montgomery House",
+    "1883 at Montgomery House",
+    "1883 Cameron & Montgomery House",
+    "1883 at Cameron",
+    "1883 at Montgomery"
+   ],
    "address": "2707 Rio Grande Street, Austin, TX 78705",
    "building_type": "student_housing",
    "source_id": "src_28",
@@ -1793,10 +1800,10 @@
    "extractor_type": "dom",
    "url": "https://www.1883atx.com/austin/1883-at-cameron/student/",
    "params": {},
-   "note": "2026-12-18: Montgomery House merged into this building (site title 1883 at Cameron & Montgomery House). This URL is the surviving floor-plans page. Curl from the VM gets Cloudflare 'Just a moment' (403), so the price fix is not in this change. The 2026-12-13 DOM read found the plan cards (A1, A2, ...) with beds, baths, sqft and images but blank rents: the cards now show 'Total Monthly Leasing Price', which entrata_pp variant A does not read.",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "fml_data_properties_config"
+   "locked_from": "fml_data_properties_config",
+   "note": "2026-12-18: the operator merged 1883 at Montgomery House into this community. https://www.1883atx.com/austin/1883-at-montgomery/student/ is 404. Official name is 1883 at Cameron & Montgomery House at 2707 Rio Grande (https://www.1883atx.com/). property_name stays 1883 at Cameron House so this pin's objectID stays 1883-at-cameron-house, the live listing id. catalog_object_ids.json pins the new canonical name to that same id. Retired source_id b4_18. Do not add a second building. Listing rows are combined by the scrape, not here. The student URL still answers curl with Cloudflare 'Just a moment' (403). The 2026-12-13 DOM read had the plan cards and blank rents; the cards now show Total Monthly Leasing Price, which entrata_pp variant A does not read. entrata.1883atx.com fails TLS, and 1883atx.prospectportal.com is the same challenge."
   },
   {
    "objectID": "2400-nueces",
@@ -2444,24 +2451,6 @@
    "locked_from": "fml_data_properties_config"
   },
   {
-   "objectID": "1883-at-montgomery-house",
-   "property_name": "1883 at Montgomery House",
-   "address": "Austin, TX 78705",
-   "building_type": "student_housing",
-   "source_id": "b4_18",
-   "backend": "no_public_pricing",
-   "extractor_type": "http",
-   "url": "https://www.1883atx.com/austin/1883-at-montgomery/student/",
-   "params": {
-    "reason": "Merged into 1883 at Cameron House (1883 at Cameron & Montgomery House). This /1883-at-montgomery/student/ path 404s. Rents live on the cameron pin. Not published separately."
-   },
-   "source_type": "first_party",
-   "locked": false,
-   "locked_from": "fml_data_properties_config",
-   "duplicate_of": "1883-at-cameron-house",
-   "note": "2026-12-18: unlocked and marked duplicate_of 1883-at-cameron-house. no_public_pricing does not request the dead URL."
-  },
-  {
    "objectID": "village-at-east-riverside",
    "property_name": "Village at East Riverside",
    "address": "Austin, TX 78741",
@@ -2913,16 +2902,20 @@
    "address": "926 E. Dean Keeton, Austin, TX 78705",
    "building_type": "apartment",
    "source_id": "src_63",
-   "backend": "rentable_units",
+   "backend": "appfolio_listings",
    "extractor_type": "http",
-   "url": "https://www.rentable.co/austin-tx/926-e-dean-keeton",
+   "url": "https://eqre.appfolio.com/listings",
    "params": {
-    "owner_ok": "Elijah 2026-12-18",
-    "reason": "Previously no_public_pricing: eqrealestate.appfolio.com 302s away and eqre.appfolio.com lists 924 E. Dean Keeton only. Elijah asked for the unit rows on this one rentable.co page. The host stays in is_ils."
+    "portal": "https://eqre.appfolio.com",
+    "address_match": [
+     "926 e. dean keeton"
+    ],
+    "reason": "2026-12-18: rentable.co is not a website or a rent source. eq-realestate.com has no page that names 926 or Tower View. EQ Real Estate, LLC lists one vacant unit on eqre.appfolio.com (1 bd / 1 ba, 550 sqft, $1495, available 2027-01-01). address_match keeps 924 E Dean Keeton (Red River Place Apartments) off this pin. Rented units seen only on rentable are not stored. The AppFolio marker has no floor-plan image. Property photos are still missing."
    },
-   "source_type": "third_party_directory",
+   "source_type": "managing_broker_site",
    "locked": true,
-   "locked_from": "fml_data_properties_config"
+   "locked_from": "fml_data_properties_config",
+   "manager": "EQ Real Estate, LLC"
   },
   {
    "objectID": "preservation-square",

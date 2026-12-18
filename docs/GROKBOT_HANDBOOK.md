@@ -152,7 +152,7 @@ rule in rate-my-rent `shared/plan-names.ts` plus a test, never a data edit. Then
 
 This is for one (or a few) buildings on a campus that already has extractors and fingerprints. It is not new-campus discovery.
 
-1. **Confirm it is actually new.** Search `data/<campus>/listing_config.json` and `roster_final.csv` by name, address, and website. Do not alias two distinct pins just because they share a leasing office (UT examples: 1883 at Cameron House vs 1883 at Montgomery House; the four Quarters houses).
+1. **Confirm it is actually new.** Search `data/<campus>/listing_config.json` and `roster_final.csv` by name, address, and website. Do not alias two distinct pins just because they share a leasing office (UT example: the four Quarters houses). 1883 at Cameron House and 1883 at Montgomery House were that example until 2026-12-18, when the operator merged them: the Montgomery URL 404s and the community is `1883 at Cameron & Montgomery House`. The live listing id stays `1883-at-cameron-house`.
 2. **Official website only.** The building's own site or its local PM / realtor page. Never Apartments.com, Zillow, RentCollegePads, or a campus directory. If the site is unknown:
    ```bash
    cd aggregator
@@ -268,7 +268,9 @@ configs with `rmr_listing_id`), so `emit_flat_units.py` (locked buildings only) 
 one and are never published on their own.
 
 Names resolve through `data/ut_austin/publish/properties.csv` and `price_name_aliases.json` (copied from FML_Data):
-a name that does not resolve stops the conversion, so add the building or an alias there first. Send Elijah
+a name that does not resolve stops the conversion, so add the building or an alias there first. UT has no
+`rmr_ids.json`. The live listing id is the slug of the canonical name unless `catalog_object_ids.json` pins that
+name to an existing id (a rename must not show up as a new building). Send Elijah
 `runs/<date>/review.md`. Stop. Do not apply.
 
 **Apply one building** (only after he approved that building):
@@ -344,7 +346,7 @@ python3 -u places_enrich.py ut_austin --buildings ../tools/rmr-discrepancy-updat
 | `g5_sniff` looks like a mismatch against an identical baseline | Compare as a multiset, or sort by label, rent, and availability. Do not require the same array order. |
 | `ModuleNotFoundError: rapidfuzz` | A refresh does not need it. Install `rapidfuzz` only before name-matching / discovery scripts. |
 | Box cannot `git push` / `gh` not logged in | Commit from the Mac clone (`git pull --rebase`, commit, `git push origin main`) or hand files to a cloud agent. Stage transfers under `~/fml-migration/`, not `/tmp`. Include `HEAD` when making a git bundle. |
-| Villas on 26th HTTP 403; Texan 26 placeholder; 1883 Montgomery `no_rows`; A&M Sierra Condos / Canyon Village HTTP 500 | Known live failures. Leave last-good archive rows; do not invent rents; do not "fix" them inside a refresh. Montgomery stays its own listing, distinct from Cameron House. |
+| Villas on 26th HTTP 403; Texan 26 placeholder; A&M Sierra Condos / Canyon Village HTTP 500 | Known live failures. Leave last-good archive rows; do not invent rents; do not "fix" them inside a refresh. 1883 at Montgomery House is not a separate pin as of 2026-12-18 (page 404, merged into Cameron; live id stays `1883-at-cameron-house`). |
 | Many buildings fail at once with `nodename nor servname`, `ERR_INTERNET_DISCONNECTED` or `Remote end closed connection` | The network dropped mid-run (2026-11-30: 34 UT buildings). `refresh_listings.py <campus> --retry-failed`. Do not touch the configs. |
 | A host drops Python but curl gets a 200 | User-Agent. Use a full 4-part Chrome version (`Chrome/126.0.0.0`): `Chrome/130.0` is refused by some WordPress hosts (403) and Chrome 130 is dropped by the Ion / Lark Austin hosts. `plan_images.image_gate` also retries once with curl. |
 | `emit_flat_units.py` stops with unresolved names | Add the building to `data/<campus>/publish/properties.csv` or an alias to `price_name_aliases.json`. Never publish an unresolved name. |

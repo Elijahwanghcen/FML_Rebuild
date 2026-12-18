@@ -8,7 +8,9 @@ Rules kept from that script (they are load-bearing for the updater and the site)
   * canonical name: data/<campus>/publish/price_name_aliases.json first (value = list; one scrape -> many buildings),
     then the name without its trailing "(...)"; it must be a canonical_name in data/<campus>/publish/properties.csv.
     Any name that does not resolve stops the run: nothing unresolved is ever published.
-  * property_objectID = slug of the canonical name (= the live listing id).
+  * property_objectID = slug of the canonical name (= the live listing id), unless
+    data/<campus>/publish/catalog_object_ids.json pins that canonical name to an existing live id.
+    UT has no rmr_ids.json. A new slug is a new building, so a rename stays on the old listing id.
   * unit objectID = <property>__<label-slug>[-<sqft>], ties broken by image then rent (content, never source order).
   * base_rent < 300 -> dropped to the .dropped file (parse error); academic-year label or > 6000 -> rent nulled, row kept.
   * occupancy from the label only: shared / private / unknown.
@@ -94,6 +96,11 @@ def main():
     with (pub / "properties.csv").open() as f:
         master = {r["canonical_name"].strip() for r in csv.DictReader(f)}
     aliases = json.loads((pub / "price_name_aliases.json").read_text()) if (pub / "price_name_aliases.json").exists() else {}
+    pinned_ids = {}
+    ids_path = pub / "catalog_object_ids.json"
+    if ids_path.exists():
+        pinned_ids = {k: v for k, v in json.loads(ids_path.read_text()).items()
+                      if not str(k).startswith("_") and isinstance(v, str) and v}
     props = json.loads(scrape.read_text())
 
     def targets(name):
@@ -112,7 +119,7 @@ def main():
     units, dropped, notes = [], [], []
     for p in props:
         for cname in targets(p["property_name"]):
-            slug = slugify(cname)
+            slug = pinned_ids.get(cname) or slugify(cname)
             base = {"property_objectID": slug, "canonical_name": cname, "address": p.get("address"),
                     "source_type": p.get("source_type"), "source_url": p.get("source_url"),
                     "scraped_ts": p.get("scraped_ts")}
