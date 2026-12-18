@@ -380,11 +380,12 @@ def repo_rel(path):
 
 
 def _abs_params(params):
-    """Resolve repo-relative params.file / params.html_files against ROOT.
+    """Resolve repo-relative params.file / params.page_file / params.html_files against ROOT.
 
     Configs store repo-relative paths. A path copied from Elijah's Mac
     (`/Users/elijahwangchen/FML_rebuild/...`) is rewritten onto this checkout
-    so a Linux run does not treat the file as missing."""
+    so a Linux run does not treat the file as missing. page_file is the single-file
+    form of a checked-in chrome_pages capture (realpage_oll); html_files is the list form."""
     from listing_post import resolve_repo_file
     params = dict(params or {})
     if isinstance(params.get("file"), str):

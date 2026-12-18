@@ -2601,16 +2601,20 @@
    "building_type": "apartment",
    "backend": "realpage_oll",
    "url": "https://oll-leasing.loftliving.com/oll/?siteId=4021219#!/oll/search-floorplan",
-   "params": {},
+   "params": {
+    "html_files": [
+     "data/ohio_state/chrome_pages/the-deco.html"
+    ]
+   },
    "detected_rows": 11,
    "detected_priced": 11,
-   "detected_at": "2026-12-14",
+   "detected_at": "2026-12-18",
    "locked": true,
-   "extractor_type": "playwright",
+   "extractor_type": "http",
    "source_type": "property_site",
    "locked_from": "ohio_state_deco_oll_verified_2026-12-14",
-   "lock_note": "Elijah pointed to the RealPage OLL page (Loft Living) 2026-12-14; livethedeco.com itself shows a DataDome CAPTCHA, the OLL app passes it in the shared scrape Chrome",
-   "note": "RealPage Online Leasing floor-plan search: 11 plans, '$X*' / '$X - $Y*' for the default move-in date (advertised_from / advertised_range), '(N) Available' or 'Check Availability', plan images from capi.myleasestar.com (1000x1000). Slow app: dom_realpage_oll.js waits up to 90 s.",
+   "lock_note": "Elijah pointed to the RealPage OLL page (Loft Living) 2026-12-14; livethedeco.com itself shows a DataDome CAPTCHA. 2026-12-18: oll-leasing.loftliving.com is Akamai 403 from this box. Box Chrome captured the OLL floor-plan page with no interactive CAPTCHA (11 plans, $1,389–$2,194). realpage_oll reads data/ohio_state/chrome_pages/the-deco.html and does not request the live URL.",
+   "note": "RealPage Online Leasing floor-plan search: 11 plans, '$X*' / '$X - $Y*' for the default move-in date (advertised_from / advertised_range), '(N) Available' or 'Check Availability', plan images from capi.myleasestar.com (1000x1000). params.html_files is the checked-in Chrome capture. params.page_file is the one-file form of that path. A realpage_oll pin with no capture still uses dom_realpage_oll.js.",
    "source_id": "src_68dc8d8b"
   },
   {

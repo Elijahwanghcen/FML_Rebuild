@@ -8,6 +8,7 @@ repo-relative chrome_pages path, including when the config still says
 """
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -191,6 +192,122 @@ def test_north40_portable_chrome_page():
     assert pin["backend"] == "rentcafe_inline" and pin["extractor_type"] == "http"
     assert pin["params"]["html_files"] == [rel]
     assert not saved_html_banned(pin)
+
+
+DECO_PLANS = [
+    ("The Irene", "0", "1", "609", 1389, "advertised_from", "1 available", "44274670"),
+    ("The Betty Jo", "1", "1", "782", 1629, "advertised_range", "3 available", "44274677"),
+    ("The Georgia A", "2", "2", "1015", 1829, "advertised_from", "2 available", "45576159"),
+    ("The Georgia", "2", "2", "1003", 1859, "advertised_from", "1 available", "44275464"),
+    ("The Dorothy", "1", "1", "1001", 2139, "advertised_from", "2 available", "44274871"),
+    ("The Irene A", "1", "1", "674", 1394, "advertised_from", "no unit open", "45576128"),
+    ("The Lydia", "1", "2", "1116", 1934, "advertised_range", "no unit open", "44275262"),
+    ("The Georgia B", "2", "2", "1106", 1964, "advertised_range", "no unit open", "45576113"),
+    ("The Lydia A", "1", "2", "1145", 1984, "advertised_range", "no unit open", "45576156"),
+    ("The Lydia B", "1", "2", "1177", 2104, "advertised_range", "no unit open", "45576153"),
+    ("The Lucille", "2", "2", "1139", 2194, "advertised_from", "no unit open", "44275475"),
+]
+
+
+def _assert_deco_rows(rows):
+    assert len(rows) == 11
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {name for name, *_ in DECO_PLANS}
+    highs = []
+    for name, beds, baths, sqft, rent, basis, avail, img in DECO_PLANS:
+        r = by[name]
+        assert r["beds"] == beds and r["baths"] == baths and r["sqft"] == sqft
+        assert r["base_rent"] == rent and r["price_basis"] == basis and r["price_status"] == "listed"
+        assert avail in r["availability"]
+        assert r["layout_image_url"] == f"https://capi.myleasestar.com/v2/dimg/{img}/1000x1000/{img}.jpg"
+        highs.append(rent)
+        span = re.search(r"\$(\d+)-(\d+)", r["availability"])
+        if span:
+            highs.append(int(span.group(2)))
+    assert min(r["base_rent"] for r in rows) == 1389
+    assert max(highs) == 2194
+
+
+def test_the_deco_chrome_page_when_live_is_akamai_403():
+    """The OLL host 403s. The checked-in capture is the source, and the browser is not opened."""
+    import subprocess
+    from locked_scrape import scrape_property
+    rel = "data/ohio_state/chrome_pages/the-deco.html"
+    mac = "/Users/elijahwangchen/FML_rebuild/" + rel
+    url = "https://oll-leasing.loftliving.com/oll/?siteId=4021219#!/oll/search-floorplan"
+    assert (ROOT / rel).is_file()
+    assert is_checked_in_chrome_page(rel) and is_checked_in_chrome_page(mac)
+    assert not saved_html_banned({"backend": "realpage_oll", "params": {"html_files": [rel]}})
+    resolved = LA._abs_params({"page_file": mac, "html_files": [rel]})
+    assert resolved["page_file"] == str(ROOT / rel)
+    assert resolved["html_files"] == [str(ROOT / rel)]
+    calls = []
+    real_run = subprocess.run
+
+    def boom(*args, **kwargs):
+        calls.append(args)
+        raise AssertionError("live browser")
+
+    subprocess.run = boom
+    try:
+        via_files = LA.HX.EXTRACTORS["realpage_oll"](url, {"html_files": [mac]})
+        via_page = LA.HX.EXTRACTORS["realpage_oll"](url, {"page_file": rel})
+    finally:
+        subprocess.run = real_run
+    assert calls == []
+    _assert_deco_rows(via_files)
+    _assert_deco_rows(via_page)
+    cfg = json.loads((ROOT / "data/ohio_state/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "the-deco")
+    assert pin["backend"] == "realpage_oll" and pin["extractor_type"] == "http"
+    assert pin["params"]["html_files"] == [rel]
+    assert not saved_html_banned(pin)
+    rows, status, ok = scrape_property(pin)
+    assert status == "ok" and ok
+    _assert_deco_rows(rows)
+
+
+def test_realpage_oll_without_a_capture_still_opens_the_browser():
+    import subprocess
+    seen = []
+    real_run = subprocess.run
+
+    def fake(cmd, **kwargs):
+        seen.append(list(cmd))
+        class R:
+            stdout = ""
+            stderr = ""
+        r = R()
+        if cmd[0] == "npm":
+            r.stdout = "/tmp/node_modules\n"
+            return r
+        r.stdout = json.dumps([{
+            "name": "Live Plan",
+            "info": "1 Bed | 1 Bath | 700 sq ft",
+            "price": "$1,500*",
+            "avail": "(2) Available",
+            "img": "https://capi.myleasestar.com/v2/dimg/9/320x320/9.jpg",
+        }])
+        return r
+
+    subprocess.run = fake
+    try:
+        rows = LA.HX.EXTRACTORS["realpage_oll"]("https://oll-leasing.example/oll/?siteId=1", {})
+        missing = LA.HX.EXTRACTORS["realpage_oll"](
+            "https://oll-leasing.example/oll/?siteId=2",
+            {"page_file": "data/ohio_state/chrome_pages/missing-deco.html"},
+        )
+    finally:
+        subprocess.run = real_run
+    assert any(c[0] == "node" and str(c[1]).endswith("dom_realpage_oll.js") and str(c[2]).endswith("siteId=1") for c in seen)
+    assert any(str(c[2]).endswith("siteId=2") for c in seen if c and c[0] == "node")
+    assert len(rows) == 1 and len(missing) == 1
+    live = rows[0]
+    assert live["unit_or_floorplan_label"] == "Live Plan"
+    assert live["beds"] == "1" and live["baths"] == "1" and live["sqft"] == "700"
+    assert live["base_rent"] == 1500 and live["price_basis"] == "advertised_from" and live["price_status"] == "listed"
+    assert live["layout_image_url"] == "https://capi.myleasestar.com/v2/dimg/9/1000x1000/9.jpg"
+    assert "2 available" in live["availability"]
 
 
 OLENTANGY_HTML = """<!DOCTYPE html><body>
