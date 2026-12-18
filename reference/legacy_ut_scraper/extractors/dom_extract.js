@@ -158,9 +158,54 @@ const PARSERS = {
       });
     });
     if (rows.length) return { variant: 'D', rows, splash, splashImgUrl };
-    // variant C: .floorplan-item list with inline text
-    // "Studio Style 1 Iconic View Sold-Out Studio, 1 Bath - $2,459 Lease term: 12 Month (...)"
+    // variant C: .floorplan-item list.
+    // Newer Entrata student cards (1883 at Cameron, 2026-12-18) are structured, not one inline sentence:
+    // .unit-title-text "A1", .unit-bed-bath "1 Bed, 1 Bath, 529 SqFt",
+    // .pp-tmlp-pricing-row "Total Monthly Leasing Price $1,729". The old " - $2,459" regex
+    // misses that price and keeps a 60-character glued label with no rent.
+    // The inline sentence form is unchanged: "Studio Style 1 ... Studio, 1 Bath - $2,459 Lease term: ..."
+    const seenFp = new Set();
     document.querySelectorAll('.floorplan-item').forEach((li) => {
+      // Favorites drawer repeats every plan under is-hidden. The visible card is the one to keep.
+      if (/\bis-hidden\b/.test(li.className || '')) return;
+      // Card layout uses .unit-title-text / .unit-bed-bath. The same plans are repeated in a
+      // grid (.fp-title / .fp-bed-bath / .fp-sqft) that does not match the old " - $price" sentence.
+      const titleEl = li.querySelector('.unit-title-text') || li.querySelector('.fp-title');
+      const priceEl = li.querySelector('.pp-tmlp-pricing-row')
+        || li.querySelector('.unit-price .fee-transparency-text')
+        || li.querySelector('.fp-price .fee-transparency-text');
+      const bedEl = li.querySelector('.unit-bed-bath') || li.querySelector('.fp-bed-bath');
+      if (titleEl && (priceEl || bedEl)) {
+        const idAttr = li.querySelector('[data-floorplan-id]');
+        const id = (idAttr && idAttr.getAttribute('data-floorplan-id'))
+          || ((li.className || '').match(/(?:^| )floorplan-item-(\d+)/) || [])[1]
+          || '';
+        const priceText = txt(priceEl);
+        const bedbath = txt(bedEl);
+        const sqftText = txt(li.querySelector('.fp-sqft'));
+        const key = id || [txt(titleEl), priceText, bedbath, sqftText].join('|');
+        if (seenFp.has(key)) return;
+        seenFp.add(key);
+        const saysTotal = /total monthly/i.test(priceText);
+        const avail = txt(li.querySelector('.unit-floor-plan-count, .unit-floor-plan'));
+        const form = li.querySelector('form[action]');
+        rows.push({
+          label: txt(titleEl),
+          bedbath,
+          sqft: sqftText,
+          option: '',
+          rent: saysTotal ? '' : priceText,
+          total: saysTotal ? priceText : '',
+          rentLabel: saysTotal ? 'Total Monthly Leasing Price' : '',
+          lease: txt(li.querySelector('.lease-term-name')),
+          special: '',
+          soldOut: /sold[\s-]?out/i.test((li.className || '') + ' ' + avail) ? 'Sold-Out' : '',
+          avail,
+          img: imgUrl(li.querySelector('.carousel-image img, img')),
+          href: form ? (form.getAttribute('action') || '') : '',
+        });
+        return;
+      }
       const text = txt(li);
       if (!text) return;
       const img = imgUrl(li.querySelector('img'));
@@ -600,6 +645,7 @@ function normalize(backend, data) {
                      : (leaseLabel ? `Available — ${leaseLabel}` : 'Available')
         ),
         layout_image_url: r.img || '',
+        source_url: r.href || '',
         // splash promos are image-only popups; attach the image when the splash is the row's concession
         concessions_image_url: !r.special && data.splash && data.splashImgUrl ? data.splashImgUrl : '',
         price_status: (baseRent !== '' || totalRent !== '') ? 'listed' : 'not_publicly_listed',

@@ -380,13 +380,17 @@ def repo_rel(path):
 
 
 def _abs_params(params):
-    """Resolve repo-relative params.file / params.html_files against ROOT (configs store them relative)."""
+    """Resolve repo-relative params.file / params.html_files against ROOT.
+
+    Configs store repo-relative paths. A path copied from Elijah's Mac
+    (`/Users/elijahwangchen/FML_rebuild/...`) is rewritten onto this checkout
+    so a Linux run does not treat the file as missing."""
+    from listing_post import resolve_repo_file
     params = dict(params or {})
-    fix = lambda f: f if os.path.isabs(f) else str(ROOT / f)
     if isinstance(params.get("file"), str):
-        params["file"] = fix(params["file"])
+        params["file"] = resolve_repo_file(params["file"])
     if params.get("html_files"):
-        params["html_files"] = [fix(f) for f in params["html_files"]]
+        params["html_files"] = [resolve_repo_file(f) for f in params["html_files"]]
     return params
 
 
@@ -601,8 +605,10 @@ def rentcafe_inline(url, params):
     MinRent, MaxRent, AvailableCount) and ysi.unitsList. Found 2026-11-17 on Willow Oaks through the Chrome extension.
     The page is often behind Cloudflare, so a copy the crawler already saved (params.html_file) is read first;
     a live fetch is the fallback. No browser, no LLM."""
+    from listing_post import resolve_repo_file
     h = None
     for f in params.get("html_files") or []:
+        f = resolve_repo_file(f)
         if os.path.exists(f):
             t = open(f, errors="replace").read()
             if "floorplansList" in t or "show-inclusive-fee-button" in t or 'id="fp-container-' in t or \

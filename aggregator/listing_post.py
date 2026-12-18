@@ -5,7 +5,11 @@ and the decision to keep explicit unlisted placeholders such as
 `(no public pricing on site)`. Those placeholders start with "(" and Rebuild's
 discovery filter used to drop them.
 """
+import os
 import re
+from pathlib import Path
+
+from common import ROOT
 
 LABEL_TAIL_RE = re.compile(
     r"\s+(?:Studio,|\d+\s*Beds?,|\d+\s*Bed\b|Call for Pricing|\d+\s*Space Option).*$",
@@ -14,6 +18,52 @@ LABEL_TAIL_RE = re.compile(
 
 # Production refresh must not re-parse a build machine's saved HTML.
 SAVED_HTML_BACKENDS = {"text_plan_list"}
+
+# Checkouts on Elijah's Mac store absolute paths. The same file in this repo is
+# data/<campus>/... A Linux run rewrites the prefix instead of treating the path
+# as missing and falling through to a plain HTTP fetch (RentCafe answers that with 403).
+MAC_REPO_PREFIXES = (
+    "/Users/elijahwangchen/FML_rebuild/",
+    "/Users/elijahwangchen/FML_Rebuild/",
+    "/Users/elijahwangchen/fml-migration/FML_Rebuild/",
+    "/Users/elijahwangchen/fml-migration/FML_rebuild/",
+)
+
+# Checked-in Chrome captures (rescue_from_page.py input). Raw snapshots under
+# data/<campus>/raw/ stay banned: they are a build machine's HTML, not a capture
+# that travels with the repo.
+_CHROME_PAGE_REL = re.compile(r"data/[^/]+/chrome_pages/[^/]+\.html\Z")
+
+
+def resolve_repo_file(path):
+    """Absolute Mac checkout path -> this checkout. Repo-relative paths join ROOT.
+    Any other absolute path is left alone."""
+    raw = str(path or "")
+    norm = raw.replace("\\", "/")
+    for prefix in MAC_REPO_PREFIXES:
+        if norm.startswith(prefix):
+            return str(ROOT / norm[len(prefix):])
+    if os.path.isabs(raw):
+        return raw
+    return str(ROOT / raw)
+
+
+def _chrome_page_rel(path):
+    norm = str(path or "").replace("\\", "/")
+    for prefix in MAC_REPO_PREFIXES:
+        if norm.startswith(prefix):
+            return norm[len(prefix):]
+    if norm.startswith("/"):
+        try:
+            return Path(norm).resolve().relative_to(ROOT).as_posix()
+        except ValueError:
+            return norm
+    return norm.lstrip("/")
+
+
+def is_checked_in_chrome_page(path):
+    """True for data/<campus>/chrome_pages/<file>.html, including a Mac absolute form of that path."""
+    return bool(_CHROME_PAGE_REL.fullmatch(_chrome_page_rel(path)))
 
 
 def clean_dedupe_rows(rows):
@@ -45,11 +95,18 @@ def clean_dedupe_rows(rows):
 
 
 def saved_html_banned(prop):
-    """True when a production run would be reading a frozen HTML snapshot."""
+    """True when a production run would be reading a frozen HTML snapshot.
+
+    A checked-in chrome_pages capture is the Linux-portable form of a Chrome save
+    (rescue_from_page.py). It is not the gitignored raw HTML a Mac path used to
+    point at, so a config whose html_files are only those captures still runs.
+    """
     if prop.get("backend") in SAVED_HTML_BACKENDS:
         return True
-    params = prop.get("params") or {}
-    return bool(params.get("html_files"))
+    files = (prop.get("params") or {}).get("html_files") or []
+    if not files:
+        return False
+    return not all(is_checked_in_chrome_page(f) for f in files)
 
 
 def is_explicit_placeholder(row):
