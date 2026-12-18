@@ -2481,19 +2481,41 @@
    "property_name": "Cedar Village Apartments",
    "address": "1000 Village Dr, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.cedarvillage.com/availability",
+   "backend": "text_rows",
+   "url": "https://cedarvillage.securecafe.com/onlineleasing/cedar-village-apartments/floorplans.aspx",
    "params": {
-    "embed": "gow3ogz1w2m",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "html_files": [
+     "data/michigan_state/chrome_pages/cedar-village-apartments.html"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+(?:\\.\\d+)?) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "basis_bed_match": "per person",
+    "note": "SecureCafe floor plans page (DTN Management)",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
    "extractor_type": "http",
-   "source_type": "first_party_site",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_e78a7b41"
+   "locked_from": "michigan_state_securecafe_chrome_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_0c1e7af6",
+   "source_note": "2026-12-18: SightMap show_pricing is false and every unit price is null. The SecureCafe floor-plans page is the priced source. Plain HTTP is 403 and headless Chrome stays on the interstitial. text_rows reads the checked-in Chrome capture. A plan name that says per person is that resident's rent; other plans are the whole apartment.",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.cedarvillage.com/availability",
+    "params": {
+     "embed": "gow3ogz1w2m",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_e78a7b41",
+    "extractor_type": "http",
+    "source_type": "first_party_site"
+   }
   },
   {
    "objectID": "river-park-apartments",
@@ -2575,57 +2597,123 @@
    "property_name": "The Oaks Apartments",
    "address": "136 Reniger Ct, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.oaksmsu.com/availability",
+   "backend": "text_rows",
+   "url": "https://oaksmsu.securecafe.com/onlineleasing/the-oaks-apartments-2/floorplans.aspx",
    "params": {
-    "embed": "r5v56ok3pny",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "html_files": [
+     "data/michigan_state/chrome_pages/the-oaks-apartments.html"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+(?:\\.\\d+)?) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "basis_bed_match": "per person",
+    "note": "SecureCafe floor plans page (DTN Management)",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
    "extractor_type": "http",
-   "source_type": "first_party_site",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_7fccf28f"
+   "locked_from": "michigan_state_securecafe_chrome_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_cd886b9e",
+   "source_note": "2026-12-18: SightMap show_pricing is false and every unit price is null. The SecureCafe floor-plans page is the priced source. Plain HTTP is 403 and headless Chrome stays on the interstitial. text_rows reads the checked-in Chrome capture. A plan name that says per person is that resident's rent; other plans are the whole apartment.",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.oaksmsu.com/availability",
+    "params": {
+     "embed": "r5v56ok3pny",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_7fccf28f",
+    "extractor_type": "http",
+    "source_type": "first_party_site"
+   }
   },
   {
    "objectID": "capitol-villa-apartments",
    "property_name": "Capitol Villa Apartments",
    "address": "1700 E Grand River Ave, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.capitolvillaapartments.com/availability",
+   "backend": "text_rows",
+   "url": "https://capitolvillaapartments.securecafe.com/onlineleasing/capitol-villa-apartments/floorplans.aspx",
    "params": {
-    "embed": "rxwj5rk0v1e",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "html_files": [
+     "data/michigan_state/chrome_pages/capitol-villa-apartments.html"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+(?:\\.\\d+)?) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "basis_bed_match": "per person",
+    "note": "SecureCafe floor plans page (DTN Management)",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
    "extractor_type": "http",
-   "source_type": "first_party_site",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_bf61fd13"
+   "locked_from": "michigan_state_securecafe_chrome_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_97d95ef8",
+   "source_note": "2026-12-18: SightMap show_pricing is false and every unit price is null. The SecureCafe floor-plans page is the priced source. Plain HTTP is 403 and headless Chrome stays on the interstitial. text_rows reads the checked-in Chrome capture. A plan name that says per person is that resident's rent; other plans are the whole apartment.",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.capitolvillaapartments.com/availability",
+    "params": {
+     "embed": "rxwj5rk0v1e",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_bf61fd13",
+    "extractor_type": "http",
+    "source_type": "first_party_site"
+   }
   },
   {
    "objectID": "collingwood-apartments",
    "property_name": "Collingwood Apartments",
    "address": "2771 Northwind Dr, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.collingwoodapartments.com/availability",
+   "backend": "text_rows",
+   "url": "https://collingwoodapartments.securecafe.com/onlineleasing/collingwood-apartments/floorplans.aspx",
    "params": {
-    "embed": "10pdq0nlw2z",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "html_files": [
+     "data/michigan_state/chrome_pages/collingwood-apartments.html"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+(?:\\.\\d+)?) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "basis_bed_match": "per person",
+    "note": "SecureCafe floor plans page (DTN Management)",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
    "extractor_type": "http",
-   "source_type": "first_party_site",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_02b87fb6"
+   "locked_from": "michigan_state_securecafe_chrome_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_a79b49f5",
+   "source_note": "2026-12-18: SightMap show_pricing is false and every unit price is null. The SecureCafe floor-plans page is the priced source. Plain HTTP is 403 and headless Chrome stays on the interstitial. text_rows reads the checked-in Chrome capture. A plan name that says per person is that resident's rent; other plans are the whole apartment.",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.collingwoodapartments.com/availability",
+    "params": {
+     "embed": "10pdq0nlw2z",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_02b87fb6",
+    "extractor_type": "http",
+    "source_type": "first_party_site"
+   }
   },
   {
    "objectID": "berrytree",
@@ -2692,19 +2780,41 @@
    "property_name": "Abbott Pointe",
    "address": "204 E Pointe Ln, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.abbottpointeapartments.com/availability",
+   "backend": "text_rows",
+   "url": "https://abbottpointeapartments.securecafe.com/onlineleasing/abbott-pointe-apartments/floorplans.aspx",
    "params": {
-    "embed": "y8px8ldmv19",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "html_files": [
+     "data/michigan_state/chrome_pages/abbott-pointe.html"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+(?:\\.\\d+)?) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "basis_bed_match": "per person",
+    "note": "SecureCafe floor plans page (DTN Management)",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
    "extractor_type": "http",
-   "source_type": "first_party_site",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_1f44f1d7"
+   "locked_from": "michigan_state_securecafe_chrome_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_ae4b6d19",
+   "source_note": "2026-12-18: SightMap show_pricing is false and every unit price is null. The SecureCafe floor-plans page is the priced source. Plain HTTP is 403 and headless Chrome stays on the interstitial. text_rows reads the checked-in Chrome capture. A plan name that says per person is that resident's rent; other plans are the whole apartment.",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.abbottpointeapartments.com/availability",
+    "params": {
+     "embed": "y8px8ldmv19",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_1f44f1d7",
+    "extractor_type": "http",
+    "source_type": "first_party_site"
+   }
   },
   {
    "objectID": "riverwalk",
@@ -2746,19 +2856,41 @@
    "property_name": "Glenwood",
    "address": "4632 Hagadorn Rd, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.liveglenwoodapartments.com/availability",
+   "backend": "text_rows",
+   "url": "https://liveglenwoodapartments.securecafe.com/onlineleasing/glenwood-apartments/floorplans.aspx",
    "params": {
-    "embed": "n9w634zjw71",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "html_files": [
+     "data/michigan_state/chrome_pages/glenwood.html"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+(?:\\.\\d+)?) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "basis_bed_match": "per person",
+    "note": "SecureCafe floor plans page (DTN Management)",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
    "extractor_type": "http",
-   "source_type": "first_party_site",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_8f5bb72b"
+   "locked_from": "michigan_state_securecafe_chrome_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_0a33dd8a",
+   "source_note": "2026-12-18: SightMap show_pricing is false and every unit price is null. The SecureCafe floor-plans page is the priced source. Plain HTTP is 403 and headless Chrome stays on the interstitial. text_rows reads the checked-in Chrome capture. A plan name that says per person is that resident's rent; other plans are the whole apartment.",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.liveglenwoodapartments.com/availability",
+    "params": {
+     "embed": "n9w634zjw71",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_8f5bb72b",
+    "extractor_type": "http",
+    "source_type": "first_party_site"
+   }
   },
   {
    "objectID": "woodbrook-village",
@@ -2784,39 +2916,83 @@
    "property_name": "Campus Hill Apartments",
    "address": "4965 Campus Hill Dr, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.livecampushillapartments.com/availability",
+   "backend": "text_rows",
+   "url": "https://livecampushillapartments.securecafe.com/onlineleasing/campus-hill-apartments/floorplans.aspx",
    "params": {
-    "embed": "9zw4zz99v87",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment",
-    "plan_match": "^(?!TEMP)"
+    "html_files": [
+     "data/michigan_state/chrome_pages/campus-hill-apartments.html"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+(?:\\.\\d+)?) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "basis_bed_match": "per person",
+    "note": "SecureCafe floor plans page (DTN Management)",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
    "extractor_type": "http",
-   "source_type": "first_party_site",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_b037a55e"
+   "locked_from": "michigan_state_securecafe_chrome_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_0c04d3c9",
+   "source_note": "2026-12-18: SightMap show_pricing is false and every unit price is null. The SecureCafe floor-plans page is the priced source. Plain HTTP is 403 and headless Chrome stays on the interstitial. text_rows reads the checked-in Chrome capture. A plan name that says per person is that resident's rent; other plans are the whole apartment.",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.livecampushillapartments.com/availability",
+    "params": {
+     "embed": "9zw4zz99v87",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment",
+     "plan_match": "^(?!TEMP)"
+    },
+    "source_id": "src_b037a55e",
+    "extractor_type": "http",
+    "source_type": "first_party_site"
+   }
   },
   {
    "objectID": "carriage-hill-east",
    "property_name": "Carriage Hill East",
    "address": "6080 Carriage Hill Dr, East Lansing, MI 48823",
    "building_type": "condo",
-   "backend": "sightmap_shared",
-   "url": "https://www.carriagehilleast.com/availability",
+   "backend": "text_rows",
+   "url": "https://carriagehilleast.securecafe.com/onlineleasing/carriage-hill-east/floorplans.aspx",
    "params": {
-    "embed": "yjp2dgd9vxl",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "html_files": [
+     "data/michigan_state/chrome_pages/carriage-hill-east.html"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+(?:\\.\\d+)?) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "basis_bed_match": "per person",
+    "note": "SecureCafe floor plans page (DTN Management)",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
    "extractor_type": "http",
-   "source_type": "first_party_site",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_69552d51"
+   "locked_from": "michigan_state_securecafe_chrome_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_6019e331",
+   "source_note": "2026-12-18: SightMap show_pricing is false and every unit price is null. The SecureCafe floor-plans page is the priced source. Plain HTTP is 403 and headless Chrome stays on the interstitial. text_rows reads the checked-in Chrome capture. A plan name that says per person is that resident's rent; other plans are the whole apartment.",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.carriagehilleast.com/availability",
+    "params": {
+     "embed": "yjp2dgd9vxl",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_69552d51",
+    "extractor_type": "http",
+    "source_type": "first_party_site"
+   }
   },
   {
    "objectID": "the-vista-at-the-heights",
@@ -2880,19 +3056,41 @@
    "property_name": "Arbor Glen Apartments",
    "address": "295 Arbor Glen Dr, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.arborglenapartments.com/availability",
+   "backend": "text_rows",
+   "url": "https://arborglenapartments.securecafe.com/onlineleasing/arbor-glen-apartments/floorplans.aspx",
    "params": {
-    "embed": "rkwn1d1epd2",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "html_files": [
+     "data/michigan_state/chrome_pages/arbor-glen-apartments.html"
+    ],
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+(?:\\.\\d+)?) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "basis_bed_match": "per person",
+    "note": "SecureCafe floor plans page (DTN Management)",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
    "extractor_type": "http",
-   "source_type": "first_party_site",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_3078b354"
+   "locked_from": "michigan_state_securecafe_chrome_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_ce8e6cdf",
+   "source_note": "2026-12-18: SightMap show_pricing is false and every unit price is null. The SecureCafe floor-plans page is the priced source. Plain HTTP is 403 and headless Chrome stays on the interstitial. text_rows reads the checked-in Chrome capture. A plan name that says per person is that resident's rent; other plans are the whole apartment.",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.arborglenapartments.com/availability",
+    "params": {
+     "embed": "rkwn1d1epd2",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_3078b354",
+    "extractor_type": "http",
+    "source_type": "first_party_site"
+   }
   },
   {
    "objectID": "haslett-arms-apartments",

@@ -704,6 +704,19 @@ def _linked_pdf(page_url, rx):
     return ""
 
 
+def _saved_html(params):
+    """First existing params.html_files page. Repo-relative and Mac checkout paths resolve here.
+    A missing file returns None so the caller uses the live fetch. Checked-in chrome_pages captures
+    are how a SecureCafe floor-plans page is read when plain HTTP is 403 and headless Chrome stays
+    on the interstitial (DTN, Michigan State, 2026-12-18)."""
+    from listing_post import resolve_repo_file
+    for f in params.get("html_files") or []:
+        path = resolve_repo_file(f)
+        if _os.path.exists(path):
+            return open(path, errors="replace").read()
+    return None
+
+
 def _page_text(u, params):
     from webtext import to_text
     mode = params.get("fetch") or "http"
@@ -711,7 +724,10 @@ def _page_text(u, params):
         return _pdf_ocr_text(u, params.get("pdf_first_page"), params.get("pdf_last_page")), ""
     if mode == "pdf_text":         # third pass 2026-12-14: PDF with a text layer (OCR only when it has none)
         return " ".join(_pdf_text(u, params.get("pdf_first_page"), params.get("pdf_last_page")).split()), ""
-    if mode == "render":
+    saved = _saved_html(params)
+    if saved is not None:
+        h = saved
+    elif mode == "render":
         h = _rendered(u)
     elif mode == "clean":          # one plain load through render_clean.js (no saved cookies); a refusal or bot check raises (FIU 2026-12-16)
         h = _clean_page(u)
@@ -761,6 +777,9 @@ def text_rows(url, params):
     price_hi / concession, run over the page text with whitespace collapsed), plus what those sources needed:
       params.fetch        "http" (default), "render" (shared browser), "auto" (HTTP, rendered page on 403 or when
                           params.need is missing) or "pdf_ocr" (pdftoppm + tesseract on a PDF with no text layer)
+      params.html_files   checked-in HTML (data/<campus>/chrome_pages/<slug>.html). When a file exists it is
+                          read and the live fetch is skipped. RentCafe SecureCafe floor plans 403 a plain
+                          request, and headless Chrome can stay on the interstitial (DTN, 2026-12-18)
       params.keep_links   keep markdown links in the text, so a pattern can anchor on a card's href
       params.urls         several pages (one plan per page); params.section = [start, end] cuts the text
       pattern.label       format string over the groups ("{name} — Upgrade"); pattern.beds/baths/name fill blanks
