@@ -151,6 +151,58 @@ def test_locked_pins_skip_the_refresh_fallback():
     assert range_fallback_mode({"backend": "x"}, [{"unit_or_floorplan_label": "A1", "base_rent": 900}], "ok") is None
 
 
+def test_westside_page_drops_stub_and_reads_gallery():
+    import http_extractors as HX
+    import listing_adapters_extra as X
+    items = ["1195/Month (1BR/1BA)", "Full Unit", "450 Sq Ft", "1350/Month (1BR/1BA)", "Furnished", "450 Sq Ft"]
+    assert X._westside_descriptor(items, 1350, "1") == "Furnished"
+    html = (
+        '<a href="https://www.westsidegroup.com/wp-content/uploads/hyde-park-court-1br-floor-tour.webp">'
+        '<a href="https://www.westsidegroup.com/wp-content/uploads/hyde-park-court-2br-floor-tour.webp">'
+        '<a href="https://www.westsidegroup.com/wp-content/uploads/elementor/thumbs/hyde-park-court-1br-floor-tour.webp">'
+    )
+    plans = X._westside_plan_images(html)
+    assert plans == [
+        "https://www.westsidegroup.com/wp-content/uploads/hyde-park-court-1br-floor-tour.webp",
+        "https://www.westsidegroup.com/wp-content/uploads/hyde-park-court-2br-floor-tour.webp",
+    ]
+    assert "1br" in X._westside_plan_for(plans, "1")
+    page = """
+    <section class="floor-plan-group-item">
+      <div class="floor-plan-info-container">
+        <div class="floor-plan-title">1 Bed • 1 Bath</div>
+        <div>550 ft<sup>2</sup></div>
+      </div>
+      <div class="floor-plan-table-unit-row">
+        <div class="flex-7"><div class="flex-row">
+          <div class="floor-plan-table-unit-col">Furnished One Bedroom</div>
+          <div class="floor-plan-table-unit-col">$1,495</div>
+          <div class="floor-plan-table-unit-col">Available Jan 1st, 2027</div>
+        </div></div>
+      </div>
+      <div class="floor-plan-table-unit-row inactive">
+        <div class="flex-7"><div class="flex-row">
+          <div class="floor-plan-table-unit-col">926 E. Dean Keeton</div>
+          <div class="floor-plan-table-unit-col">$1,095</div>
+          <div class="floor-plan-table-unit-col">Rented</div>
+        </div></div>
+      </div>
+    </section>
+    """
+    url = "https://example.test/tower"
+    HX._FETCH_CACHE[url] = page
+    try:
+        assert X.rentable_units(url, {}) == [] or False
+    except RuntimeError as e:
+        assert "owner_ok" in str(e)
+    rows = X.rentable_units(url, {"owner_ok": "test"})
+    assert [(r["unit_or_floorplan_label"], r["base_rent"], r["sqft"], r["availability"], r["price_status"]) for r in rows] == [
+        ("Furnished One Bedroom", 1495, "550", "Available Jan 1st, 2027", "listed"),
+        ("926 E. Dean Keeton", 1095, "550", "Rented", "not_publicly_listed"),
+    ]
+    assert rows[0]["layout_image_url"] == ""
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0

@@ -378,28 +378,22 @@
    "objectID": "envoy-apartments-west-campus",
    "property_name": "Envoy Apartments West Campus",
    "address": "2108 San Gabriel St, Austin, TX 78705,",
-   "building_type": "student_housing",
+   "building_type": "apartment",
    "source_id": "src_da35a6d9",
-   "backend": "appfolio_smart",
-   "url": "https://www.westsidegroup.com/",
+   "backend": "westside_page",
+   "extractor_type": "http",
+   "url": "https://www.westsidegroup.com/envoy-apartments/",
    "params": {
     "portal": "https://westsidegroup.appfolio.com",
-    "names": [
-     "Envoy Apartments West Campus",
-     "Envoy Apartments"
-    ],
-    "lat": 30.285395,
-    "lng": -97.74857,
-    "street": [
-     2108,
-     "san"
+    "address_match": [
+     "envoy"
     ]
    },
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18",
+   "detected_at": "2026-12-18",
    "duplicate_of": "envoy-apartments",
-   "note": "2026-12-03: same building as the locked config/catalog listing envoy-apartments; not published separately"
+   "note": "2026-12-03: same building as the locked config/catalog listing envoy-apartments; not published separately. 2026-12-18: the homepage pin (appfolio_smart on westsidegroup.com/) returned a placeholder; the dedicated page is the source."
   },
   {
    "objectID": "the-block-on-28th",
@@ -851,7 +845,7 @@
    "address": "302 W 38th St, Austin, TX 78705",
    "building_type": "apartment",
    "source_id": "b4_20",
-   "backend": "westside_prose",
+   "backend": "westside_page",
    "extractor_type": "http",
    "url": "https://www.westsidegroup.com/hyde-park-court/",
    "params": {
@@ -862,7 +856,8 @@
    },
    "source_type": "managing_broker_site",
    "locked": true,
-   "locked_from": "fml_data_properties_config"
+   "locked_from": "fml_data_properties_config",
+   "note": "2026-12-18: westside_page. Drops the AppFolio '(no public pricing found)' stub when the page already has a price, and attaches the gallery floor-plan file (1br / 2br). Live: 4 priced rows."
   },
   {
    "objectID": "yugo-austin-nueces",
@@ -1499,7 +1494,7 @@
    "detected_rows": 1,
    "detected_priced": 1,
    "detected_at": "2026-11-30",
-   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand) - headless gets the RentCafe wall; needs a Chrome rescue or profile solve",
+   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand) - headless gets the RentCafe wall; needs a Chrome rescue or profile solve. 2026-12-18: curl with the current Chrome UA still gets Cloudflare 'Just a moment' (403) on / and /floorplans. The card on the live page is 'North 40 - 2 Bed 1 Bath', 850 sqft, Starting at $899, image on resource.rentcafe.com. rentcafe_cards already parses that markup once the HTML is in hand. Not changed here.",
    "rmr_listing_id": "north-40"
   },
   {
@@ -1798,6 +1793,7 @@
    "extractor_type": "dom",
    "url": "https://www.1883atx.com/austin/1883-at-cameron/student/",
    "params": {},
+   "note": "2026-12-18: Montgomery House merged into this building (site title 1883 at Cameron & Montgomery House). This URL is the surviving floor-plans page. Curl from the VM gets Cloudflare 'Just a moment' (403), so the price fix is not in this change. The 2026-12-13 DOM read found the plan cards (A1, A2, ...) with beds, baths, sqft and images but blank rents: the cards now show 'Total Monthly Leasing Price', which entrata_pp variant A does not read.",
    "source_type": "first_party",
    "locked": true,
    "locked_from": "fml_data_properties_config"
@@ -2333,7 +2329,7 @@
    "address": "2108 San Gabriel St, Austin, TX 78705",
    "building_type": "apartment",
    "source_id": "b4_08",
-   "backend": "westside_prose",
+   "backend": "westside_page",
    "extractor_type": "http",
    "url": "https://www.westsidegroup.com/envoy-apartments/",
    "params": {
@@ -2344,7 +2340,8 @@
    },
    "source_type": "managing_broker_site",
    "locked": true,
-   "locked_from": "fml_data_properties_config"
+   "locked_from": "fml_data_properties_config",
+   "note": "2026-12-18: westside_page on the dedicated page. One row, 1 bed / 1 bath, 425 sqft, $1175, floor-plan file envoy-1br-floor-dimension.png. The AppFolio stub is dropped."
   },
   {
    "objectID": "east-campus-graduate-apartments",
@@ -2452,13 +2449,17 @@
    "address": "Austin, TX 78705",
    "building_type": "student_housing",
    "source_id": "b4_18",
-   "backend": "entrata_pp",
-   "extractor_type": "dom",
+   "backend": "no_public_pricing",
+   "extractor_type": "http",
    "url": "https://www.1883atx.com/austin/1883-at-montgomery/student/",
-   "params": {},
+   "params": {
+    "reason": "Merged into 1883 at Cameron House (1883 at Cameron & Montgomery House). This /1883-at-montgomery/student/ path 404s. Rents live on the cameron pin. Not published separately."
+   },
    "source_type": "first_party",
-   "locked": true,
-   "locked_from": "fml_data_properties_config"
+   "locked": false,
+   "locked_from": "fml_data_properties_config",
+   "duplicate_of": "1883-at-cameron-house",
+   "note": "2026-12-18: unlocked and marked duplicate_of 1883-at-cameron-house. no_public_pricing does not request the dead URL."
   },
   {
    "objectID": "village-at-east-riverside",
@@ -2912,11 +2913,12 @@
    "address": "926 E. Dean Keeton, Austin, TX 78705",
    "building_type": "apartment",
    "source_id": "src_63",
-   "backend": "no_public_pricing",
+   "backend": "rentable_units",
    "extractor_type": "http",
    "url": "https://www.rentable.co/austin-tx/926-e-dean-keeton",
    "params": {
-    "reason": "No live AppFolio units. eqrealestate.appfolio.com 302s to the AppFolio corporate page-not-found. https://eqre.appfolio.com/listings currently lists 924 E. Dean Keeton (Red River Place Apartments) only, not 926 / Tower View. Rentable shows units rented / not accepting tenants. Listings scrape deferred pending a real public pricing source."
+    "owner_ok": "Elijah 2026-12-18",
+    "reason": "Previously no_public_pricing: eqrealestate.appfolio.com 302s away and eqre.appfolio.com lists 924 E. Dean Keeton only. Elijah asked for the unit rows on this one rentable.co page. The host stays in is_ils."
    },
    "source_type": "third_party_directory",
    "locked": true,

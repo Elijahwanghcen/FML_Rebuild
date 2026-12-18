@@ -2820,3 +2820,125 @@ def realvista_rentals(url, params):
 
 
 HX.EXTRACTORS["realvista_rentals"] = realvista_rentals
+
+
+_PRICE_LI = re.compile(
+    r"^\$?\s*([\d,]{3,6})\s*/\s*Month(?:\s*\(\s*(\d+)\s*BR\s*/\s*([\d\.]+)\s*BA\s*\))?$", re.I)
+_SKIP_DESC = re.compile(r"sq\.?\s*ft|^\d+\s*bed|parking included|application|deposit|\bfee\b", re.I)
+
+
+def _westside_icon_items(html):
+    return [re.sub(r"\s+", " ", x).strip()
+            for x in re.findall(r'elementor-icon-list-text">\s*([^<]{1,80}?)\s*<', html or "")]
+
+
+def _westside_descriptor(items, rent, beds):
+    """The line under a price that names the unit ('Furnished', 'Full Unit') when the legacy parser left it off."""
+    want = str(beds).split(".")[0] if beds not in ("", None) else ""
+    for i, item in enumerate(items):
+        m = _PRICE_LI.match(item)
+        if not m or HX._num(m.group(1)) != HX._num(rent):
+            continue
+        if m.group(2) and want and m.group(2) != want:
+            continue
+        for nxt in items[i + 1:i + 5]:
+            if _PRICE_LI.match(nxt):
+                break
+            if nxt and not _SKIP_DESC.search(nxt):
+                return nxt
+    return ""
+
+
+def _westside_plan_images(html):
+    """Floor-plan files in the Elementor gallery. They sit on the <a href>, not on an <img>, so westside_prose misses them."""
+    found, seen = [], set()
+    for u in re.findall(r'(?:href|data-thumbnail|data-src|src)="(https://www\.westsidegroup\.com/wp-content/uploads/[^"]+)"', html or ""):
+        if u in seen or "/elementor/thumbs/" in u:
+            continue
+        if re.search(r"floor|plan|dimension", u, re.I):
+            seen.add(u)
+            found.append(u)
+    return found
+
+
+def _westside_plan_for(urls, beds):
+    if not urls:
+        return ""
+    b = str(beds).split(".")[0] if beds not in ("", None) else ""
+    if b:
+        hit = next((u for u in urls if re.search(rf"(?:^|[^0-9]){b}\s*br|{b}-?br|{b}-?bed", u, re.I)), "")
+        if hit:
+            return hit
+    return urls[0] if len(urls) == 1 else ""
+
+
+def westside_page(url, params):
+    """Westside Group property page (westside_prose) plus two fixes seen on Envoy and Hyde Park Court (UT, 2026-12-18).
+
+    The legacy parser always appends an AppFolio '(no public pricing found)' stub when that portal has no vacancy,
+    even after the page's own icon list already priced the building. Drop that stub when a real row exists.
+    Gallery floor plans are anchor hrefs (`hyde-park-court-1br-floor-tour.webp`); attach one per bed count when the
+    row has no image. A following icon-list line such as 'Furnished' replaces the generic 'advertised unit' label.
+    """
+    rows = HX.westside_prose(url, params)
+    html = HX.fetch(url)
+    items = _westside_icon_items(html)
+    plans = _westside_plan_images(html)
+    real = [r for r in rows if (r.get("base_rent") not in ("", None)) and not str(r.get("unit_or_floorplan_label") or "").startswith("(")]
+    out = []
+    for r in rows:
+        lab = r.get("unit_or_floorplan_label") or ""
+        if real and lab.startswith("(no public pricing"):
+            continue
+        if lab.lower().startswith("advertised unit"):
+            desc = _westside_descriptor(items, r.get("base_rent"), r.get("beds"))
+            if desc:
+                r = dict(r, unit_or_floorplan_label=(desc + lab[len("advertised unit"):]).strip())
+        if not r.get("layout_image_url"):
+            img = _westside_plan_for(plans, r.get("beds"))
+            if img:
+                r = dict(r, layout_image_url=img)
+        out.append(r)
+    return out
+
+
+HX.EXTRACTORS["westside_page"] = westside_page
+
+RENTABLE_NOTICE = "rentable.co is a listing site; this building's unit rows were requested by Elijah 2026-12-18. The host stays in is_ils, so detect() will not select it."
+
+
+def rentable_units(url, params):
+    """One rentable.co building page (Tower View, UT 2026-12-18). Opt-in: params.owner_ok must be set.
+
+    Each `.floor-plan-table-unit-row` is one listing. Rented rows stay, with 'Rented' in availability and
+    price_status not_publicly_listed. The card's slide.jpeg is a listing photo, not a floor plan, so no image.
+    """
+    if not params.get("owner_ok"):
+        raise RuntimeError("rentable_units is off unless the pin sets params.owner_ok (rentable.co is an ILS host)")
+    import lxml.html
+    root = lxml.html.fromstring(HX.fetch(url))
+    rows = []
+    for sec in root.xpath(f"//section[{_cls('floor-plan-group-item')}]"):
+        title = _t(_first(sec, f".//*[{_cls('floor-plan-title')}]"))
+        header = _t(_first(sec, f".//*[{_cls('floor-plan-info-container')}]"))
+        beds, baths = _beds(title), _baths(title)
+        sq = re.search(r"([\d,]{3,5})\s*ft", header, re.I)
+        sqft = sq.group(1).replace(",", "") if sq else ""
+        for unit in sec.xpath(f".//div[{_cls('floor-plan-table-unit-row')}]"):
+            cols = [_t(c) for c in unit.xpath(f"./div[{_cls('flex-7')}]//div[{_cls('floor-plan-table-unit-col')}]")]
+            cols = [c for c in cols if c and c.lower() != "view"]
+            if len(cols) < 2:
+                continue
+            name, price_s, status = cols[0], cols[1], cols[2] if len(cols) > 2 else ""
+            price = _price(price_s)
+            rented = bool(re.search(r"\brented\b", status, re.I))
+            rows.append(HX._row(
+                unit_or_floorplan_label=name, beds=beds, baths=baths, sqft=sqft, base_rent=price,
+                price_basis="listed_unit" if price != "" else "",
+                availability=status or ("Rented" if rented else ""),
+                price_status="not_publicly_listed" if rented or price == "" else "listed",
+                source_url=url, source_type="third_party_directory", source_notice=RENTABLE_NOTICE))
+    return rows
+
+
+HX.EXTRACTORS["rentable_units"] = rentable_units
