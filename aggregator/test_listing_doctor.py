@@ -2078,6 +2078,109 @@ def test_crossing_named_cards_and_lenox_sizes():
     assert "377-1633" not in str(one[0]["base_rent"])
 
 
+def test_past_rentals_rebuilds_a_missing_platinum_cache():
+    """A fresh clone has no gitignored data/fiu/cache/platinum/area.json. The miss rebuilds once and the next building reuses it."""
+    import listing_adapters_extra as X
+    X._PAST.clear()
+    X._PAST_ERR.clear()
+    X._PAST_BUILDING.clear()
+    calls = {"n": 0}
+
+    def rebuild(dest, delay=10, post=None, guest=None):
+        calls["n"] += 1
+        data = {"read": "2026-12-18", "listing_url": X.PLATINUM_LISTING_URL, "rows": [{
+            "status": "Rented/Leased", "close_date": "06/01/2026", "address": "1121 SW 105th Ave 308",
+            "price": 1800, "sqft": 900, "halfbaths": 0, "bathrooms": 2, "bedrooms": 2,
+            "orig_mls_number": "A1", "city": "Miami"},
+            {"status": "Rented/Leased", "close_date": "06/01/2026", "price": 7000, "city": "Sweetwater"}]}
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(json.dumps(data))
+        return data
+
+    orig_path, orig_rebuild = X._history_path, X.rebuild_platinum_area
+    folder = Path(tempfile.mkdtemp()) / "platinum"
+    try:
+        X._history_path = lambda rel: folder / "area.json"
+        X.rebuild_platinum_area = rebuild
+        want = {X.addr_key("1121 SW 105 AVE")}
+        rows = X.past_rentals(want, "data/fiu/cache/platinum/area.json")
+        assert calls["n"] == 1 and len(rows) == 1
+        assert rows[0]["base_rent"] == 1800 and rows[0]["price_status"] == "past_rent"
+        assert "not available now" in rows[0]["availability"]
+        assert (folder / "area.json").is_file()
+        again = X.past_rentals(want, "data/fiu/cache/platinum/area.json")
+        assert calls["n"] == 1 and again[0]["base_rent"] == 1800
+    finally:
+        X._history_path = orig_path
+        X.rebuild_platinum_area = orig_rebuild
+        X._PAST.clear()
+        X._PAST_ERR.clear()
+        X._PAST_BUILDING.clear()
+
+
+def test_rebuild_platinum_area_keeps_facts_and_drops_agent_fields():
+    import listing_adapters_extra as X
+    dest = Path(tempfile.mkdtemp()) / "area.json"
+    seen = []
+
+    def post(uuid, token, body):
+        seen.append((uuid, token, body["page"]))
+        assert token == "guest-token"
+        return {"total": 1, "results": [{
+            "address": "840 SW 105th Ave 318", "city": "Miami", "status": "Rented/Leased", "sale_type": "Sold",
+            "price": 1600, "bedrooms": 1, "bathrooms": 1, "halfbaths": 0, "sqft": 700, "close_date": "03/01/2026",
+            "orig_mls_number": "A11500932", "image": "https://images.example/a.jpg",
+            "listing_agent": "Do Not Store", "description": "Do Not Store", "listing_office_phone": "555"}]}
+
+    data = X.rebuild_platinum_area(dest, delay=0, post=post, guest=lambda: ("uuid-1", "guest-token"))
+    assert seen == [("uuid-1", "guest-token", 1)]
+    row = data["rows"][0]
+    assert row["orig_mls_number"] == "A11500932" and row["price"] == 1600
+    assert "listing_agent" not in row and "description" not in row and "listing_office_phone" not in row
+    assert data["listing_url"] == X.PLATINUM_LISTING_URL
+    assert json.loads(dest.read_text())["rows"] == data["rows"]
+
+
+def test_platinum_history_splits_a_box_over_400():
+    """The sold search stops paging a box after about nine pages. A total over 400 is split, and the short file is not the cache."""
+    import listing_adapters_extra as X
+    dest = Path(tempfile.mkdtemp()) / "area.json"
+    calls = []
+
+    def post(uuid, token, body):
+        calls.append(body["bounds"])
+        n, w, s, e = (float(x) for x in body["bounds"].split(","))
+        full = abs((n - s) - (X.PLATINUM_BOX[2] - X.PLATINUM_BOX[0])) < 1e-6
+        if full:
+            return {"total": 800, "results": [{"address": "root", "orig_mls_number": "ROOT", "status": "Sold", "price": 1}]}
+        return {"total": 1, "results": [{
+            "address": "1121 SW 105th Ave", "city": "Miami", "status": "Rented/Leased", "price": 1500,
+            "orig_mls_number": body["bounds"], "close_date": "06/01/2026", "sqft": 800, "bedrooms": 2, "bathrooms": 1}]}
+
+    data = X.rebuild_platinum_area(dest, delay=0, post=post, guest=lambda: ("u", "t"))
+    assert len(calls) == 5   # the full box, then four quadrants
+    assert all(r["orig_mls_number"] != "ROOT" for r in data["rows"])
+    assert len(data["rows"]) == 4
+
+
+def test_inventory_models_image_base_uses_myrazz():
+    """Razz /models cards name ucarecdn uuids. That host 404s; the page's own host is images.myrazz.com (Valencia, Landmark)."""
+    html = ('<script>"models":[{"id":"a1_p1","label":"A1 Phase 1","beds":1,"baths":1,'
+            '"sqft":{"min":680},"rent":{"min":2196,"max":2196},'
+            '"images":[{"uuid":"ad79c5c4-5b41-46eb-a564-58797b87c196"}]}]</script>')
+    orig = LA.HX.fetch
+    try:
+        LA.HX.fetch = lambda url: html
+        rows = LA.HX.EXTRACTORS["inventory_models"](
+            "https://www.thelandmarksouth.com/models",
+            {"image_base": "https://images.myrazz.com/uc-image/"})
+    finally:
+        LA.HX.fetch = orig
+    assert len(rows) == 1
+    assert rows[0]["base_rent"] == 2196
+    assert rows[0]["layout_image_url"] == "https://images.myrazz.com/uc-image/ad79c5c4-5b41-46eb-a564-58797b87c196/"
+    assert "ucarecdn.com" not in rows[0]["layout_image_url"]
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0
