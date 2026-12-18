@@ -465,11 +465,11 @@
    "backend": "text_rows",
    "url": "https://irp.cdn-website.com/359d2136/files/uploaded/2026+Colony+Club+Brochure.pdf",
    "params": {
-    "fetch": "pdf_ocr",
+    "fetch": "pdf_text",
     "pdf_first_page": 2,
     "pdf_last_page": 2,
     "price_basis": "advertised_range",
-    "note": "brochure PDF 'Floorplans & Pricing' (read by OCR); range for the layout, not a specific unit",
+    "note": "brochure PDF page 2 Floorplans & Pricing; range for the layout, not a specific unit",
     "prefer": {
      "backend": "duda_appfolio_feed",
      "url": "https://www.colonyclubohio.com/availability",
@@ -508,7 +508,7 @@
    "source_type": "first_party_site",
    "locked": true,
    "locked_from": "ohio_state_second_pass_verified_2026-12-14",
-   "note": "Second pass 2026-12-14: brochure PDF page 2 'Floorplans & Pricing' has no text layer; read by OCR (pdftoppm + tesseract, installed via Homebrew): One Bedroom $940-$1225, Two Bedroom $1085-$1395. Prefers the AppFolio feed when it lists priced units; falls back to the home page 'RENT RANGE | $940 - $1395' when OCR is unavailable."
+   "note": "Brochure page 2 still prints three layouts (One Bedroom $940-$1225 / 600 sq ft, Two Bedroom Breakfast Bar $1085-$1395 / 800, Two Bedroom Open $1085-$1395 / 800). fetch pdf_ocr skipped that text layer and, without tesseract, fell through to the home-page 'RENT RANGE' one row (2026-12-18). pdf_text reads the text layer (pdftotext, or the in-process reader when poppler is absent) and OCRs only when the layer is empty. The AppFolio feed still wins when it lists a priced unit; it currently marks rent as the word RENT with an empty total."
   },
   {
    "objectID": "iron-works-at-jeffrey-park",
@@ -1148,8 +1148,11 @@
    "building_type": "apartment",
    "source_id": "src_05347802",
    "backend": "text_plan_live",
-   "url": "http://www.olentangyvillage.com/",
-   "params": {},
+   "url": "https://www.olentangyvillage.com/olentangy-village-apartments-columbus-oh",
+   "params": {
+    "card_facts": true
+   },
+   "note": "2026-12-18: http://www.olentangyvillage.com/ closed the connection on a refresh (Remote end closed connection without response). The site 301s to this HTTPS path, which is the same floor-plan section (17 plans). card_facts reads the size line and a Starting At range ($879-999), and attaches the 1023x768 plan drawing. Studios have no drawing (missing.png), so those rows stay without an image.",
    "locked": true,
    "source_type": "first_party_site",
    "locked_from": "ohio_state_live_verified_2026-12-14",
@@ -1426,7 +1429,10 @@
    "backend": "entrata_pp",
    "extractor_type": "dom",
    "url": "https://entrata.statehousecolumbus.com/columbus/statehouse-varsity/student/",
-   "params": {},
+   "params": {
+    "lease_window": "Annual"
+   },
+   "note": "2026-12-18: the student page's first Lease Term is Spring Semester (01/09/2027-07/31/2027) and that HTML contains one plan (3BR/3BA - 3.2, $1,475). Annual (08/20/2027-07/31/2028) is the next option and is the 13 plans from 2026-12-14, same rents. lease_window reads the option value (22889 on this date) and loads ?lease_start_window_id=. The marketing host statehousecolumbus.com is Cloudflare 403 from this VM; the entrata host answers 200.",
    "locked": true,
    "detected_rows": 13,
    "detected_priced": 13,
