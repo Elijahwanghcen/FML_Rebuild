@@ -2725,24 +2725,198 @@ def _rv_listing(url):
 
 
 _PAST = {}
+_PAST_ERR = {}
+_PAST_BUILDING = {}
+_PAST_LOCK = _threading.Lock()
+
+# contactplatinum.com public ShowcaseIDX "Sold" search. showcaseidx.com robots.txt allows the site and asks for a 10s
+# crawl-delay. The guest lead token is read from the search page at rebuild time and is never written to disk.
+# Box is the 165 FIU condo pins (buildings.json, 2026-12-18) padded ~2 km: south, west, north, east.
+PLATINUM_SEARCH = "https://contactplatinum.com/florida-search/"
+PLATINUM_LISTING_URL = "https://contactplatinum.com/properties/listing/SEF/{mls}/{city}/{slug}"
+PLATINUM_BOX = (25.7064, -80.4323, 25.8019, -80.3080)
+_SIDX_KEEP = ("address", "unit_number", "city", "zip", "subdivision", "building", "status", "sale_type", "property_type",
+              "price", "bedrooms", "bathrooms", "halfbaths", "sqft", "year_built", "latitude", "longitude", "close_date",
+              "orig_mls_number", "public_mls_id", "image", "images_total")
+
+
+def _history_path(history_file):
+    from pathlib import Path
+    return Path(__file__).resolve().parent.parent / history_file
+
+
+def _platinum_guest():
+    """website_uuid and the page's guest lead token. The token is a public page value, not a secret we store."""
+    page = HX.fetch(PLATINUM_SEARCH)
+    uuid = re.search(r"website_uuid = '([^']+)'", page or "")
+    token = re.search(r"lead_token\s*=\s*'([^']+)'", page or "")
+    if not (uuid and token):
+        raise RuntimeError("contactplatinum search page did not publish a ShowcaseIDX guest session")
+    return uuid.group(1), token.group(1)
+
+
+def _sidx_search(uuid, token, body):
+    import urllib.request
+    import urllib.parse
+    import urllib.error
+    q = urllib.parse.urlencode({"website_uuid": uuid, "lead_token": token})
+    req = urllib.request.Request("https://search.showcaseidx.com/api/search/results?" + q,
+                                 data=json.dumps(body).encode(),
+                                 headers={"User-Agent": HX.UA, "Content-Type": "application/json", "Accept": "application/json",
+                                          "Origin": "https://contactplatinum.com", "Referer": PLATINUM_SEARCH})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode("utf-8", "replace"))
+    except urllib.error.HTTPError as e:
+        # the request URL carries the guest token; do not put that URL in the error
+        if e.code in (401, 403, 429):
+            raise RuntimeError(f"showcaseidx search refused HTTP {e.code}; not retried") from None
+        raise RuntimeError(f"showcaseidx search HTTP {e.code}") from None
+
+
+def rebuild_platinum_area(dest, delay=10, post=None, guest=None):
+    """Write the gitignored past-rent cache showcaseidx_area.js used to leave on disk.
+
+    One public sold-search of the FIU condo box. The search answers at most about nine pages for one box
+    (page 10 came back empty on 2026-12-18 while total was still 7,473), so a box over 400 is split in four,
+    the same way showcaseidx_area.js does. Facts and image links only (that script's field list): no agent,
+    office, phone, email or remarks. Pages are 10 seconds apart. A refusal or a short page stops the run.
+    The file is written only after every box finishes, so a failed run leaves the cache absent."""
+    import datetime as _dt
+    post = post or _sidx_search
+    uuid, token = (guest or _platinum_guest)()
+    south, west, north, east = PLATINUM_BOX
+    kept, sent = {}, {"n": 0}
+
+    def ask(bounds, page):
+        if sent["n"] and delay:
+            _time.sleep(delay)
+        n, w, s, e = bounds
+        body = {"page": page, "sale_type": "Sold", "max_price": 7000, "bounds": f"{n},{w},{s},{e}",
+                "use_bounds": True, "map_center": {"lat": (n + s) / 2, "lng": (e + w) / 2, "lon": (e + w) / 2},
+                "map_zoom": 14, "status": []}
+        last = None
+        for attempt in range(4):
+            try:
+                data = post(uuid, token, body)
+                break
+            except OSError as e:
+                last = e
+            except RuntimeError as e:
+                # 403 / 429 is a refusal and is not retried. A 502/503/504 is a gateway blip.
+                if not any(f"HTTP {c}" in str(e) for c in (502, 503, 504)):
+                    raise
+                last = e
+            if attempt == 3:
+                raise last
+            print(f"    platinum history retry {attempt + 1} after {type(last).__name__}", flush=True)
+            if delay:
+                _time.sleep(delay)
+        sent["n"] += 1
+        return data
+
+    def absorb(batch):
+        for x in batch:
+            key = (x.get("orig_mls_number") or x.get("address") or "") + str(x.get("status") or "")
+            if key in kept:
+                continue
+            kept[key] = {k: x[k] for k in _SIDX_KEEP if k in x and x[k] not in (None, "")}
+
+    def walk(bounds, depth):
+        data = ask(bounds, 1)
+        batch = data.get("results") or []
+        total = int(data.get("total") or 0)
+        n, w, s, e = bounds
+        print(f"    platinum history depth {depth} {n:.3f},{w:.3f} total {total} kept {len(kept)}", flush=True)
+        if total > 400 and depth < 5:
+            cy, cx = (n + s) / 2, (e + w) / 2
+            for q in ((n, w, cy, cx), (n, cx, cy, e), (cy, w, s, cx), (cy, cx, s, e)):
+                walk(q, depth + 1)
+            return
+        absorb(batch)
+        got, page = len(batch), 1
+        while batch and total and got < total and page < 40:
+            page += 1
+            data = ask(bounds, page)
+            batch = data.get("results") or []
+            if not batch:
+                raise RuntimeError(f"platinum history page {page} empty at {got}/{total}; cache not written")
+            absorb(batch)
+            got += len(batch)
+            print(f"    platinum history page {page}: {got}/{total} kept {len(kept)}", flush=True)
+        if total and got < total:
+            raise RuntimeError(f"platinum history stopped at {got} of {total}; cache not written")
+
+    walk((north, west, south, east), 0)
+    if not kept:
+        raise RuntimeError("platinum history returned no rows; cache not written")
+    payload = {"source": PLATINUM_SEARCH, "listing_url": PLATINUM_LISTING_URL,
+               "box": [south, west, north, east], "read": _dt.datetime.now().isoformat(timespec="seconds"),
+               "rows": list(kept.values())}
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(dest.suffix + ".tmp")
+    tmp.write_text(json.dumps(payload))
+    tmp.replace(dest)
+    return payload
+
+
+def load_past_history(history_file):
+    """The past-rent file, or a live rebuild when the gitignored platinum cache is not on this clone.
+
+    One rebuild per process. Later buildings wait for it instead of each starting a search. A failed rebuild is
+    remembered so the rest of the run fails fast with the same error instead of scraping the sold search again."""
+    f = _history_path(history_file)
+    key = str(f)
+    with _PAST_LOCK:
+        if key in _PAST:
+            return _PAST[key]
+        if key in _PAST_ERR:
+            raise _PAST_ERR[key]
+        if f.is_file():
+            _PAST[key] = json.loads(f.read_text())
+            return _PAST[key]
+        if key in _PAST_BUILDING:
+            ev, owner = _PAST_BUILDING[key], False
+        else:
+            ev, owner = _threading.Event(), True
+            _PAST_BUILDING[key] = ev
+    if not owner:
+        ev.wait()
+        with _PAST_LOCK:
+            if key in _PAST:
+                return _PAST[key]
+            raise _PAST_ERR.get(key) or FileNotFoundError(history_file)
+    try:
+        if "platinum" in f.parts and f.name == "area.json":
+            data = rebuild_platinum_area(f)
+        else:
+            raise FileNotFoundError(f"past-rent history is not on disk and has no live rebuild: {history_file}")
+    except Exception as e:
+        with _PAST_LOCK:
+            _PAST_ERR[key] = e
+            _PAST_BUILDING.pop(key, None)
+            ev.set()
+        raise
+    with _PAST_LOCK:
+        _PAST[key] = data
+        _PAST_BUILDING.pop(key, None)
+        ev.set()
+    return data
 
 
 def past_rentals(want, history_file, months=24):
     """Rents of units already rented, from the local file written by showcaseidx_area.js (a brokerage's public "Sold" search, which marks rentals
-    Rented/Leased and dates them). One row per bed/bath type at the wanted addresses: lowest and highest rent of the last 12 months, or of the last
+    Rented/Leased and dates them). A fresh clone has no gitignored cache: the FIU platinum file is fetched and written on that miss
+    (`load_past_history`). One row per bed/bath type at the wanted addresses: lowest and highest rent of the last 12 months, or of the last
     `months` when that has none, how many units and the latest date. The availability text always says the units are not available now.
     Rooms and oddities are dropped (under $800, or rent outside $1.20-$5.00 a sq ft). Unit numbers are not kept. No ZIP check:
     the file covers one map box, and agents often type a neighbour ZIP."""
     import datetime as _dt
-    from pathlib import Path
-    f = Path(__file__).resolve().parent.parent / history_file
-    if str(f) not in _PAST:
-        _PAST[str(f)] = json.loads(f.read_text())
-    d = _PAST[str(f)]
+    d = load_past_history(history_file)
     read = _dt.date.fromisoformat(d["read"][:10])
     types = {}
     for r in d["rows"]:
-        if r.get("status") != "Rented/Leased" or not r.get("close_date"):
+        if r.get("status") != "Rented/Leased" or not r.get("close_date") or not r.get("address"):
             continue
         k = addr_key(r["address"])
         if not any(k == w or (k.startswith(w + " ") and k[len(w):].split()[0] not in _STREET_TYPES) for w in want):

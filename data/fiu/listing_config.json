@@ -287,9 +287,9 @@
    "property_name": "Valencia at Doral",
    "address": "10000 NW 45th Ter, Miami, FL 33178",
    "building_type": "apartment",
-   "source_id": "src_d7dc10f6",
+   "source_id": "src_81e12e8d",
    "backend": "inventory_models",
-   "url": "http://www.valenciaatdoral.com/models",
+   "url": "https://www.valenciaatdoral.com/models",
    "params": {
     "image_base": "https://images.myrazz.com/uc-image/"
    },
@@ -376,7 +376,7 @@
    "address": "11365 NW 7th St, Miami, FL 33172",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "http://legacypalmisle.com/",
+   "url": "https://legacypalmisle.com/",
    "params": {
     "patterns": [
      {
@@ -387,7 +387,7 @@
    },
    "extractor_type": "http",
    "source_type": "first_party",
-   "source_id": "src_5bb198de",
+   "source_id": "src_87f9ebff",
    "locked": true,
    "locked_from": "fiu_live_verified_2026-12-15"
   },
@@ -842,10 +842,12 @@
    "property_name": "The Landmark South",
    "address": "6055 NW 105th Ct, Doral, FL 33178, USA",
    "building_type": "apartment",
-   "source_id": "src_d638fcc8",
+   "source_id": "src_9b81364c",
    "backend": "inventory_models",
-   "url": "http://www.thelandmarksouth.com/models",
-   "params": {},
+   "url": "https://www.thelandmarksouth.com/models",
+   "params": {
+    "image_base": "https://images.myrazz.com/uc-image/"
+   },
    "detected_rows": 31,
    "detected_priced": 31,
    "detected_at": "2026-12-16",
@@ -1233,14 +1235,12 @@
    "property_name": "Sunset Way Apartments",
    "address": "15385 SW 73rd Terrace Cir, Miami, FL 33193, USA",
    "building_type": "apartment",
-   "source_id": "src_b46c869d",
-   "backend": "range_fallback",
-   "url": "https://www.harborgroupmanagement.com/apartments/fl/miami/sunset-way",
+   "source_id": "src_e99c0853",
+   "backend": "knock_doorway",
+   "url": "https://www.harborgroupmanagement.com/apartments/fl/miami/sunset-way/floor-plans",
    "params": {
-    "urls": [
-     "https://www.harborgroupmanagement.com/apartments/fl/miami/sunset-way",
-     "https://www.harborgroupmanagement.com/apartments/fl/miami/sunset-way/the-hampton/listing"
-    ]
+    "property_id": 2011847,
+    "note": "Knock dniId 2511eb5ec587ccd9 on the Harbor Group page is property 2011847, (SNS) Sunset Way. Same lookup as 275 Fontaine Parc. The home page range fallback is not the feed."
    },
    "detected_rows": 12,
    "detected_priced": 3,
@@ -1697,9 +1697,9 @@
    "property_name": "800 Capri",
    "address": "800 Capri St, Coral Gables, FL 33134, USA",
    "building_type": "apartment",
-   "source_id": "src_376e9359",
+   "source_id": "src_937bb3b1",
    "backend": "text_plan_live",
-   "url": "http://800capri.com/apartments/",
+   "url": "https://800capri.com/apartments/",
    "params": {},
    "detected_rows": 4,
    "detected_priced": 4,
@@ -1997,9 +1997,9 @@
    "property_name": "Imperial At Kendall",
    "address": "7788 SW 90th St, Miami, FL 33156, USA",
    "building_type": "apartment",
-   "source_id": "src_a940b0ee",
+   "source_id": "src_2fb5e409",
    "backend": "text_plan_live",
-   "url": "http://www.imperialatkendall.com/",
+   "url": "https://www.imperialatkendall.com/",
    "params": {},
    "detected_rows": 3,
    "detected_priced": 3,
@@ -2113,9 +2113,9 @@
    "property_name": "The Upland at Hialeah- Luxury Apartments",
    "address": "445 Hialeah Dr, Hialeah, FL 33010, USA",
    "building_type": "apartment",
-   "source_id": "src_78188ac8",
+   "source_id": "src_62b31894",
    "backend": "fp_units_modal_v2",
-   "url": "http://www.theuplandliving.com/residences/",
+   "url": "https://theuplandliving.com/residences/",
    "params": {},
    "detected_rows": 12,
    "detected_priced": 12,
@@ -2213,11 +2213,12 @@
    "backend": "resman_portal",
    "url": "https://pmiflorida.myresman.com/Portal/Applicants/Availability?a=1536&p=49ece7de-efec-4135-82eb-b03d6d83486d",
    "params": {
-    "no_page_images": true
+    "no_page_images": true,
+    "note": "2026-12-18: PMI's property page still links this exact portal. The page says there are no available units, so 0 rows is an empty list."
    },
    "extractor_type": "http",
    "source_type": "first_party",
-   "source_id": "src_72286b57",
+   "source_id": "src_493f7639",
    "locked": true,
    "locked_from": "fiu_live_verified_2026-12-15"
   },

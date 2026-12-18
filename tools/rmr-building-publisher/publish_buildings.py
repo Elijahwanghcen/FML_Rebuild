@@ -70,6 +70,24 @@ def sha(o):
     return hashlib.sha256(json.dumps(o, sort_keys=True).encode()).hexdigest()
 
 
+_MERGED = re.compile(r"\bmerged\b", re.I)
+
+
+def fetch_profile(m, campus, bid):
+    """get_building for a plan or apply step.
+
+    A building id that the site has already merged into another raises RuntimeError. That one building is skipped
+    (the message is the diagnostic). Any other error still raises, so a blip does not skip the rest of the campus
+    by looking like a merge."""
+    try:
+        return m.call("get_building", {"campus": campus, "id": bid}), None
+    except RuntimeError as e:
+        msg = str(e)
+        if _MERGED.search(msg):
+            return None, msg
+        raise
+
+
 # ------------------------------------------------------------------ 1. map
 def held(d):
     """objectIDs that build_json marked publish_hold (resolutions.json): kept in the data, never published."""
@@ -396,7 +414,10 @@ def cmd_plan(a):
             continue
         if not bid or (oid not in rows and not (photos.get(oid) or {}).get("gallery")):
             continue
-        g = m.call("get_building", {"campus": rmr, "id": bid})
+        g, merged = fetch_profile(m, rmr, bid)
+        if merged:
+            review.append(f"- skipped, merged building: {oid} (id {bid}): {merged[:300]}")
+            continue
         prof = g.get("profile") or {}
         live = prof.get("floorPlans") or {}
         live_state = {"floorPlans": live, "gallery": prof.get("gallery") or [], "image": prof.get("image")}
@@ -469,7 +490,9 @@ def cmd_apply(a):
     if appr.get("objectID") != a.only or appr.get("batch_sha256") != b["batch_sha256"] or not appr.get("approved_by"):
         sys.exit("approval file does not match this building's batch (objectID, batch_sha256, approved_by)")
     m = mcp()
-    g = m.call("get_building", {"campus": plan["rmr_campus"], "id": b["id"]})
+    g, merged = fetch_profile(m, plan["rmr_campus"], b["id"])
+    if merged:
+        sys.exit(f"{a.only}: building {b['id']} was merged, not applied: {merged[:300]}")
     prof = g.get("profile") or {}
     live = {"floorPlans": prof.get("floorPlans") or {}, "gallery": prof.get("gallery") or [], "image": prof.get("image")}
     if sha(live) != b["live_sha"]:

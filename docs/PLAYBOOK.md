@@ -1423,7 +1423,9 @@ the refresh reads that pin.
   also lists rentals as `Rented/Leased`, with rent, date, beds, baths, size, MLS subdivision name and first photo. `aggregator/showcaseidx_area.js <search page>
   <south,west,north,east> <out.json>` reads one map box (max 60 a page, boxes over 400 split in four, 10 s apart as its robots.txt asks, stops at 2 years). FIU:
   contactplatinum.com, 4,980 records. `past_rentals()` in listing_adapters_extra.py turns them into one row per bed/bath type; `realvista_rentals` uses it
-  (`params.history_file`) only when nothing is for rent. Rows say "rented, not available now", `price_status: past_rent`. Bathrooms in the feed include half
+  (`params.history_file`) only when nothing is for rent. The file is gitignored. A clone that does not have it rebuilds
+  `data/fiu/cache/platinum/area.json` from the public sold search (10s crawl-delay, guest token read from the search page and not stored) and then reuses that file.
+  Rows say "rented, not available now", `price_status: past_rent`. Bathrooms in the feed include half
   baths. Other brokerages with the same widget cover other states' MLS feeds; check robots.txt and terms first. We Rent Brickell (werentbrickell.com) opens any
   Miami MLS number as /miami-properties/<slug>-mls-<number>-1/, closed rentals too, but has no list.
 - A building link found by street number can be in another city (Marquesa, Pembroke Pines, for a Sweetwater condo): check the city in the link.
