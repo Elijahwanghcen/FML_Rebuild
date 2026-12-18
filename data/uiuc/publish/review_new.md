@@ -1,7 +1,7 @@
 # uiuc → uiuc: 570 buildings to create
 
 - with map pin 570, address 570, website 570, cover 570, gallery 570
-- amenities 543, floor plans 543 bldgs / 1777 plans, priced 500, aliases 174
+- amenities 559, floor plans 543 bldgs / 1777 plans, priced 500, aliases 174
 - held (not created): 0
 
 ## Notes

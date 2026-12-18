@@ -1,7 +1,7 @@
-# michigan_state → msu: 194 buildings to create
+# michigan_state → msu: 198 buildings to create
 
-- with map pin 194, address 194, website 194, cover 189, gallery 189
-- amenities 176, floor plans 194 bldgs / 707 plans, priced 128, aliases 89
+- with map pin 198, address 198, website 198, cover 194, gallery 194
+- amenities 196, floor plans 198 bldgs / 745 plans, priced 167, aliases 92
 - held (not created): 0
 
 ## Notes

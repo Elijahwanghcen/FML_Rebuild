@@ -1,7 +1,7 @@
 # ucf → ucf: 132 buildings to create
 
-- with map pin 132, address 131, website 129, cover 127, gallery 127
-- amenities 123, floor plans 132 bldgs / 856 plans, priced 129, aliases 33
+- with map pin 132, address 131, website 129, cover 129, gallery 129
+- amenities 128, floor plans 132 bldgs / 856 plans, priced 129, aliases 33
 - held (not created): 0
 
 ## Notes

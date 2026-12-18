@@ -198,7 +198,9 @@ def build(campus, google_pins=True):
             ch["floorPlans"] = plans
         facts = {}
         if b.get("management_company"):
-            facts["Management"] = str(b["management_company"])[:200]
+            # A condo's association manager runs the building, not the leases: say so (management_role, 12-17).
+            label = "Condo association" if b.get("management_role") == "association" else "Management"
+            facts[label] = str(b["management_company"])[:200]
         priced = [p["base_rent"] for p in plans.values() if p.get("base_rent")]
         if priced and b.get("verifiedAt"):
             facts["Listed rents checked"] = b["verifiedAt"]
@@ -341,6 +343,10 @@ def load(campus, limit=None):
                             continue
                         raise
             log({"objectID": oid, "id": bid, "status": "done", "fields": sorted(b["changes"])})
+            snap_f, loaded = _loaded(campus)    # so a later diff/update sees what this building got
+            snap_f.parent.mkdir(exist_ok=True)
+            loaded[oid] = b["changes"]
+            snap_f.write_text(json.dumps(loaded))
             n["done"] += 1
         except Exception as e:            # one building's error never stops the campus; the log keeps it for a rerun
             log({"objectID": oid, "id": ids.get(oid), "status": "error", "why": str(e)[:500]})
@@ -348,9 +354,114 @@ def load(campus, limit=None):
     print(f"{campus:15} {site:7} {n}")
 
 
+# ---- updates to buildings already loaded ---------------------------------------------------------------------------
+# private/loaded_profiles.json is what each loaded building last got (git-ignored: it holds Google pins). A rebuild
+# that changes a loaded building is sent as a patch of only its changed fields: `diff` shows them, `update` sends them.
+
+def _loaded(campus):
+    f = ROOT / "data" / campus / "private" / "loaded_profiles.json"
+    return f, (json.loads(f.read_text()) if f.exists() else {})
+
+
+def patch_of(old, new):
+    """The update_building changes that turn `old` into `new`; merge-patch fields (facts, floorPlans) send only the
+    keys that changed, with null for removed ones. Aliases only ever add."""
+    out = {}
+    for f in sorted(set(old) | set(new)):
+        a, b = old.get(f), new.get(f)
+        if a == b:
+            continue
+        if f in ("facts", "floorPlans"):
+            a, b = a or {}, b or {}
+            d = {k: b.get(k) for k in set(a) | set(b) if a.get(k) != b.get(k)}
+            if d:
+                out[f] = d
+        elif f == "aliases":
+            add = [x for x in (b or []) if x not in (a or [])]
+            if add:
+                out[f] = add
+        elif f in ("lat", "lng", "locationAccuracy"):
+            out.update({k: new.get(k) for k in ("lat", "lng", "locationAccuracy") if k in new})
+        elif b is not None:              # a field the rebuild no longer has is left as it is on the site
+            out[f] = b
+    return out
+
+
+def plan_updates(campus):
+    pub = ROOT / "data" / campus / "publish"
+    plan = json.loads((pub / "new_profiles.json").read_text())
+    ids = json.loads((pub / "rmr_ids.json").read_text())
+    _, loaded = _loaded(campus)
+    todo = []
+    for b in plan["buildings"]:
+        oid = b["objectID"]
+        if not ids.get(oid) or oid not in loaded:
+            continue
+        p = patch_of(loaded[oid], b["changes"])
+        if p:
+            todo.append((b, ids[oid], p))
+    return plan, todo
+
+
+def diff(campus):
+    plan, todo = plan_updates(campus)
+    fields = Counter(f for _, _, p in todo for f in p)
+    lines = [f"# {campus} ({plan['campus']}): {len(todo)} loaded buildings change", "",
+             "Fields: " + ", ".join(f"{f} {n}" for f, n in fields.most_common()), ""]
+    for b, bid, p in todo:
+        lines.append(f"- {b['create']['name']} (#{bid}): " + "; ".join(
+            f"{f} {len(v) if isinstance(v, (list, dict)) else v!r}"[:160] for f, v in p.items()))
+    (ROOT / "data" / campus / "publish" / "update_review.md").write_text("\n".join(lines) + "\n")
+    print(f"{campus:15} {plan['campus']:7} {len(todo)} buildings change: {dict(fields)}")
+
+
+def update(campus):
+    if os.environ.get(CONFIRM_ENV[0]) != CONFIRM_ENV[1]:
+        sys.exit(f"set {CONFIRM_ENV[0]}={CONFIRM_ENV[1]} after the campus is approved")
+    pub = ROOT / "data" / campus / "publish"
+    raw = (pub / "new_profiles.json").read_bytes()
+    appr = json.loads((pub / "approval_new.json").read_text())
+    if appr.get("new_profiles_sha256") != hashlib.sha256(raw).hexdigest() or not appr.get("approved_by"):
+        sys.exit(f"{campus}: approval_new.json does not match new_profiles.json: approve again")
+    plan, todo = plan_updates(campus)
+    site = plan["campus"]
+    snap_f, loaded = _loaded(campus)
+    log_f = pub / "new_updates.jsonl"
+    m = mcp()
+    reason = f"FML_Rebuild gap fill (verified {dt.date.today().isoformat()}), approved by {appr['approved_by']}"
+    n = Counter()
+    for b, bid, p in todo:
+        rec = {"at": dt.datetime.now().isoformat(timespec="seconds"), "objectID": b["objectID"], "id": bid}
+        try:
+            for attempt in range(3):
+                g = m.call("get_building", {"campus": site, "id": bid})
+                try:
+                    retrying(m, "update_building", {"campus": site, "id": bid, "expectedRevision": g["revision"],
+                                                    "reason": reason, "sourceUrls": b["sourceUrls"], "changes": p}, tries=4)
+                    break
+                except RuntimeError as e:
+                    if "CONFLICT" in str(e) and attempt < 2:
+                        time.sleep(2)
+                        continue
+                    if "alias" in str(e).lower() and "aliases" in p:
+                        p.pop("aliases")
+                        continue
+                    raise
+            loaded[b["objectID"]] = b["changes"]
+            snap_f.write_text(json.dumps(loaded))
+            rec.update(status="done", fields=sorted(p))
+            n["done"] += 1
+        except Exception as e:
+            rec.update(status="error", why=str(e)[:500])
+            n["error"] += 1
+        with log_f.open("a") as f:
+            f.write(json.dumps(rec) + "\n")
+    print(f"{campus:15} {site:7} {dict(n)}")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["build", "approve", "load"])
+    ap.add_argument("cmd", choices=["build", "approve", "load", "diff", "update"])
     ap.add_argument("campus")
     ap.add_argument("--no-google-pins", action="store_true")
     ap.add_argument("--by")
@@ -362,6 +473,9 @@ def main():
             continue
         if a.cmd == "load":
             load(campus, a.limit)
+            continue
+        if a.cmd in ("diff", "update"):
+            (diff if a.cmd == "diff" else update)(campus)
             continue
         site, out, held = build(campus, not a.no_google_pins)
         pub = ROOT / "data" / campus / "publish"

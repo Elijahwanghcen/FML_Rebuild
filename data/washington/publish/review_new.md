@@ -1,7 +1,7 @@
-# washington → uw: 235 buildings to create
+# washington → uw: 240 buildings to create
 
-- with map pin 235, address 235, website 201, cover 235, gallery 235
-- amenities 226, floor plans 235 bldgs / 1574 plans, priced 214, aliases 79
+- with map pin 240, address 240, website 206, cover 240, gallery 240
+- amenities 234, floor plans 240 bldgs / 1608 plans, priced 219, aliases 81
 - held (not created): 0
 
 ## Notes

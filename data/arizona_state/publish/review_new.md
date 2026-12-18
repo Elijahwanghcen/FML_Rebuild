@@ -1,7 +1,7 @@
 # arizona_state → asu: 185 buildings to create
 
-- with map pin 185, address 185, website 169, cover 163, gallery 163
-- amenities 140, floor plans 185 bldgs / 1454 plans, priced 173, aliases 49
+- with map pin 185, address 185, website 174, cover 176, gallery 176
+- amenities 161, floor plans 185 bldgs / 1454 plans, priced 173, aliases 49
 - held (not created): 0
 
 ## Notes

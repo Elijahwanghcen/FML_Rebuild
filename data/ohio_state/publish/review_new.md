@@ -1,6 +1,6 @@
 # ohio_state → osu: 141 buildings to create
 
-- with map pin 141, address 136, website 141, cover 128, gallery 128
+- with map pin 141, address 136, website 141, cover 138, gallery 138
 - amenities 131, floor plans 141 bldgs / 1496 plans, priced 128, aliases 34
 - held (not created): 0
 

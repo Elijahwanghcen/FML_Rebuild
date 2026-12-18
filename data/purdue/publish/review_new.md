@@ -1,7 +1,7 @@
 # purdue → purdue: 275 buildings to create
 
-- with map pin 275, address 275, website 272, cover 274, gallery 274
-- amenities 270, floor plans 275 bldgs / 1395 plans, priced 267, aliases 101
+- with map pin 275, address 275, website 272, cover 275, gallery 275
+- amenities 271, floor plans 275 bldgs / 1395 plans, priced 267, aliases 101
 - held (not created): 0
 
 ## Notes

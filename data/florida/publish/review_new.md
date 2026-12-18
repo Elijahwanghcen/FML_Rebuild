@@ -1,7 +1,7 @@
 # florida → uf: 282 buildings to create
 
-- with map pin 282, address 282, website 227, cover 280, gallery 280
-- amenities 225, floor plans 282 bldgs / 1478 plans, priced 271, aliases 198
+- with map pin 282, address 282, website 230, cover 281, gallery 281
+- amenities 226, floor plans 282 bldgs / 1478 plans, priced 271, aliases 198
 - held (not created): 0
 
 ## Notes
