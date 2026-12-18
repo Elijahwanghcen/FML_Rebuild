@@ -5124,8 +5124,9 @@
    "backend": "text_rows",
    "url": "https://www.flatsatuofm.com/sisterpropertiesdetailedview",
    "params": {
-    "fetch": "render",
-    "render_selector": ".property-box",
+    "html_files": [
+     "data/minnesota/chrome_pages/600-10th-ave-apartments.html"
+    ],
     "patterns": [
      {
       "pattern": "\\(img: 600 10th Ave Apartments property image\\) Apartment 600 10th Ave Apartments 0-2 Beds \\$(?P<price>[\\d,]+) to - \\$(?P<price_hi>[\\d,]+)",

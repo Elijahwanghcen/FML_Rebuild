@@ -1563,7 +1563,12 @@ def test_minnesota_gogetter_keeps_the_current_installment():
     card = "(img: 600 10th Ave Apartments property image) Apartment 600 10th Ave Apartments 0-2 Beds $1,360 to - $1,563"
     got = re.search(tenth["patterns"][0]["pattern"], card)
     assert got.group("price") == "1,360" and got.group("price_hi") == "1,563"
-    assert tenth["render_selector"] == ".property-box"
+    assert tenth["html_files"] == ["data/minnesota/chrome_pages/600-10th-ave-apartments.html"]
+    assert "fetch" not in tenth
+    import listing_adapters_extra as LX
+    rows = LX.text_rows(by["600-10th-ave-apartments"]["url"], tenth)
+    assert len(rows) == 1 and rows[0]["base_rent"] == 1360
+    assert "1360" in rows[0]["availability"] and "1563" in rows[0]["availability"]
 
 
 if __name__ == "__main__":
