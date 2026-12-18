@@ -6722,23 +6722,26 @@
    "backend": "text_rows",
    "url": "https://www.aviadaapts.com/floor-plans/",
    "params": {
-    "fetch": "render",
+    "html_files": [
+     "data/purdue/chrome_pages/aviada.html"
+    ],
     "patterns": [
      {
-      "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?: \\d+ Available)? Starting at \\$(?P<price>[\\d,]+)"
+      "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d+|Studio)(?: Bed)? \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?: \\d+ Available)? Starting at \\$(?P<price>[\\d,]+)"
      },
      {
-      "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?! \\d+ Available| Starting)",
+      "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d+|Studio)(?: Bed)? \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?! \\d+ Available| Starting)",
       "price_basis": "base"
      }
     ],
     "price_basis": "advertised_from"
    },
-   "detected_at": "2026-12-15",
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party_site",
    "locked": true,
-   "locked_from": "purdue_live_verified_2026-12-15"
+   "locked_from": "purdue_chrome_capture_2026-12-18",
+   "source_note": "2026-12-18: plain HTTP is 429 and headless Chrome stops on Confirm you are human. Box Chrome loaded https://aviadaapts.com/floor-plans/ with no CAPTCHA and no checkbox. text_rows reads data/purdue/chrome_pages/aviada.html and does not fetch. RentPress prints Studio | 1 Bath for the four studios (beds 0). Starting at is advertised_from."
   },
   {
    "objectID": "redwood-lafayette",

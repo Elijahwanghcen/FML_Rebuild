@@ -1023,24 +1023,22 @@
    "address": "71 Broadway, New York, NY 10006",
    "building_type": "apartment",
    "source_id": "src_8407d18c",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/financial-district/71-broadway-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/71-broadway.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "parc-east",
@@ -1048,24 +1046,22 @@
    "address": "240 E 27th St, New York, NY 10016",
    "building_type": "apartment",
    "source_id": "src_1c1177fc",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/gramercy-park-murray-hill/parc-east-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/parc-east.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "600-washington",
@@ -1073,24 +1069,22 @@
    "address": "600 Washington St, New York, NY 10014",
    "building_type": "apartment",
    "source_id": "src_e82098af",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/west-village/600-washington-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/600-washington.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "777-6th-avenue",
@@ -1098,24 +1092,22 @@
    "address": "777 6th Ave, New York, NY 10001",
    "building_type": "apartment",
    "source_id": "src_fd3ad1c4",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/chelsea/777-6th-avenue-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/777-6th-avenue.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "beatrice",
@@ -1123,24 +1115,22 @@
    "address": "105 W 29th St, New York, NY 10001",
    "building_type": "apartment",
    "source_id": "src_35408052",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/chelsea/beatrice-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/beatrice.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "prism-at-park-avenue-south",
@@ -1148,24 +1138,22 @@
    "address": "50 E 28th St, New York, NY 10016",
    "building_type": "apartment",
    "source_id": "src_d0b6e0a1",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/nomad/prism-at-park-avenue-south-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/prism-at-park-avenue-south.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "the-brooklyner",
@@ -1173,24 +1161,22 @@
    "address": "111 Lawrence St, Brooklyn, NY 11201",
    "building_type": "apartment",
    "source_id": "src_bee60aed",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/brooklyn/the-brooklyner-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/the-brooklyner.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "180-montague",
@@ -1198,24 +1184,22 @@
    "address": "180 Montague St, Brooklyn, NY 11201",
    "building_type": "apartment",
    "source_id": "src_dc8620cf",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/brooklyn-heights/180-montague-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/180-montague.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "atelier",
@@ -1223,24 +1207,22 @@
    "address": "239 N 9th St, Brooklyn, NY 11211",
    "building_type": "apartment",
    "source_id": "src_4de1f283",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york/brooklyn/atelier-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/atelier.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "the-pier",
@@ -1248,24 +1230,22 @@
    "address": "1 Harborside Pl, Jersey City, NJ",
    "building_type": "apartment",
    "source_id": "src_30892379",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/jersey-city/the-pier-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/the-pier.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "70-greene",
@@ -1273,24 +1253,22 @@
    "address": "70 Greene St, Jersey City, NJ",
    "building_type": "apartment",
    "source_id": "src_b9bebfa3",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/new-york-city/jersey-city/70-greene-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Beds? / (?P<baths>[\\d.]+) Baths? (?P<sqft>[\\d,]+) sq\\.ft\\. / (?P<fl>Floor \\w+) Available [\\d/]+(?:(?!\\$|\\(img).)*\\(img: (?P<name>[^)]+)\\)",
-      "beds": "0",
-      "label": "{name} - {fl}"
-     }
+    "html_files": [
+     "data/nyu/chrome_pages/70-greene.html"
     ],
     "price_basis": "listed_unit",
+    "note": "one apartment on the Equity Residential page",
     "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Equity Residential building page, one row per available apartment"
+   "note": "Equity Residential building page, one row per available apartment. 2026-12-18: plain HTTP is Cloudflare 403. equity_units reads the checked-in Chrome capture and does not request the live URL.",
+   "source_note": "2026-12-18: www.equityapartments.com is Cloudflare Just a moment (HTTP 403) from this box. Box Chrome rendered the property page with no CAPTCHA and no interactive challenge. The shown span.pricing is the rent; a struck-through span is the previous rent; the furnished block's $0 is not a rent."
   },
   {
    "objectID": "avalon-west-chelsea",
@@ -4499,13 +4477,21 @@
      "https://hericollny.com/apartments/studio-w3/"
     ],
     "note": "from price, Sep 2027-May 2028, only when paid upfront (monthly billing costs more)",
-    "no_page_images": true
+    "no_page_images": true,
+    "html_files": [
+     "data/nyu/chrome_pages/heritage-133-west-3rd.html"
+    ],
+    "section": [
+     "Share",
+     "Other apartments"
+    ]
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Heritage Collection room pages of this building"
+   "note": "Heritage Collection room page of this building. 2026-12-18: plain HTTP is SiteGround HTTP 202. text_rows reads the checked-in Chrome capture and does not request hericollny.com.",
+   "source_note": "2026-12-18: hericollny.com is HTTP 202, a SiteGround /.well-known/sgcaptcha/ meta-refresh. Box Chrome rendered the apartment page with no CAPTCHA and no interactive challenge. The room bar is Four Bedroom at 133 West 3rd Street, 340 sq ft, from $12,000/month. The URL slug still says two-bedroom. The page also prints Summer 27 from $13,600; the row is the room-bar figure. Related neighborhood cards are not rows."
   },
   {
    "objectID": "heritage-176-bleecker",
@@ -4788,14 +4774,22 @@
      "https://hericollny.com/apartments/private-room-e7/",
      "https://hericollny.com/apartments/studio-e7/"
     ],
-    "note": "from price, Sep 2027-May 2028, only when paid upfront (monthly billing costs more)",
-    "no_page_images": true
+    "note": "from price, Summer 27 (June 1, 2027 - August 21, 2027), only when paid upfront (monthly billing costs more)",
+    "no_page_images": true,
+    "html_files": [
+     "data/nyu/chrome_pages/heritage-35-east-7th.html"
+    ],
+    "section": [
+     "Share",
+     "Other apartments"
+    ]
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Heritage Collection room pages of this building"
+   "note": "Heritage Collection room page of this building. 2026-12-18: plain HTTP is SiteGround HTTP 202. text_rows reads the checked-in Chrome capture and does not request hericollny.com.",
+   "source_note": "2026-12-18: hericollny.com is HTTP 202, a SiteGround /.well-known/sgcaptcha/ meta-refresh. Box Chrome rendered the apartment page with no CAPTCHA and no interactive challenge. The room bar is Two Bedroom at 35 East 7th Street, 295 sq ft, from $6,600/month. The only term on the page is Summer 27 (June 1, 2027 - August 21, 2027). Related neighborhood cards are not rows."
   },
   {
    "objectID": "heritage-152-west-15th",
@@ -4962,13 +4956,21 @@
      "https://hericollny.com/apartments/studio-e39/"
     ],
     "note": "from price, Sep 2027-May 2028, only when paid upfront (monthly billing costs more)",
-    "no_page_images": true
+    "no_page_images": true,
+    "html_files": [
+     "data/nyu/chrome_pages/heritage-111-east-39th.html"
+    ],
+    "section": [
+     "Share",
+     "Other apartments"
+    ]
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Heritage Collection room pages of this building"
+   "note": "Heritage Collection room page of this building. 2026-12-18: plain HTTP is SiteGround HTTP 202. text_rows reads the checked-in Chrome capture and does not request hericollny.com.",
+   "source_note": "2026-12-18: hericollny.com is HTTP 202, a SiteGround /.well-known/sgcaptcha/ meta-refresh. Box Chrome rendered the apartment page with no CAPTCHA and no interactive challenge. The room bar is Two Bedroom at 111 East 39th Street, 380 sq ft, from $5,400/month. The page also prints Summer 27 from $7,600; the row is the room-bar figure. Related neighborhood cards are not rows."
   },
   {
    "objectID": "heritage-143-east-36th",
