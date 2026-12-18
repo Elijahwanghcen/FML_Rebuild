@@ -1457,7 +1457,7 @@
    "building_type": "apartment",
    "source_id": "src_de15b0e0",
    "backend": "text_rows",
-   "url": "http://www.50throosevelt.com/",
+   "url": "https://www.50throosevelt.com/",
    "params": {
     "patterns": [
      {
@@ -1521,7 +1521,7 @@
    "building_type": "apartment",
    "source_id": "src_2a1732f0",
    "backend": "text_rows",
-   "url": "http://www.murielslanding.com/floorplans/",
+   "url": "https://www.murielslanding.com/floorplans/",
    "params": {
     "patterns": [
      {
@@ -1600,14 +1600,11 @@
    "address": "1020 NE 63rd ST, Seattle, WA 98115",
    "building_type": "apartment",
    "source_id": "src_9554b3b4",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/seattle/roosevelt/square-one-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Bed / (?P<baths>[\\d.]+) Bath (?P<sqft>\\d+) sq\\.ft\\. / Floor (?P<floor>\\d+) Available (?P<date>\\d+/\\d+/\\d{4})(?! (?:(?:Photos|Video|3D|Floorplan|Special Offer|Virtual Tour) )*\\(img: [^)]*ncome)",
-      "label": "{beds} bed, {sqft} sq ft, floor {floor}, {date}"
-     }
+    "html_files": [
+     "data/washington/chrome_pages/square-one-apartments.html"
     ],
     "price_basis": "listed_unit",
     "note": "listed unit"
@@ -2728,7 +2725,7 @@
    "building_type": "apartment",
    "source_id": "src_b0ea9818",
    "backend": "text_rows",
-   "url": "http://savannaseattle.com/",
+   "url": "https://savannaseattle.com/",
    "params": {
     "patterns": [
      {
@@ -3291,14 +3288,11 @@
    "address": "10720 5th Ave NE, Seattle, WA 98125",
    "building_type": "apartment",
    "source_id": "src_5ca012be",
-   "backend": "text_rows",
+   "backend": "equity_units",
    "url": "https://www.equityapartments.com/seattle/north-seattle/lane-apartments",
    "params": {
-    "patterns": [
-     {
-      "pattern": "\\$(?P<price>[\\d,]+) \\d+ mo (?P<beds>\\d) Bed / (?P<baths>[\\d.]+) Bath (?P<sqft>\\d+) sq\\.ft\\. / Floor (?P<floor>\\d+) Available (?P<date>\\d+/\\d+/\\d{4})(?! (?:(?:Photos|Video|3D|Floorplan|Special Offer|Virtual Tour) )*\\(img: [^)]*ncome)",
-      "label": "{beds} bed, {sqft} sq ft, floor {floor}, {date}"
-     }
+    "html_files": [
+     "data/washington/chrome_pages/lane-apartments.html"
     ],
     "price_basis": "listed_unit",
     "note": "listed unit"
@@ -3385,7 +3379,7 @@
    "building_type": "apartment",
    "source_id": "src_4e46dc4f",
    "backend": "text_rows",
-   "url": "http://www.lavenderapartments.com/floorplans.html",
+   "url": "https://www.lavenderapartments.com/floorplans.html",
    "params": {
     "patterns": [
      {
@@ -5520,7 +5514,7 @@
    "building_type": "apartment",
    "source_id": "src_cbcac5ea",
    "backend": "text_rows",
-   "url": "http://www.violaseattle.com/floorplans.html",
+   "url": "https://www.violaseattle.com/floorplans.html",
    "params": {
     "patterns": [
      {
@@ -5582,7 +5576,7 @@
    "building_type": "apartment",
    "source_id": "src_e26d0f56",
    "backend": "text_rows",
-   "url": "http://lavitaapartments.com/floor_plans/index.html",
+   "url": "https://lavitaapartments.com/floor_plans/index.html",
    "params": {
     "patterns": [
      {
@@ -5833,15 +5827,16 @@
    "building_type": "apartment",
    "source_id": "src_84ae59dc",
    "backend": "text_rows",
-   "url": "http://acaciaseattle.com/",
+   "url": "https://acaciaseattle.com/",
    "params": {
+    "insecure_tls": true,
     "urls": [
-     "http://acaciaseattle.com/apartments/floor-plans/style-a/",
-     "http://acaciaseattle.com/apartments/floor-plans/style-b-2-bed/",
-     "http://acaciaseattle.com/apartments/floor-plans/style-c/",
-     "http://acaciaseattle.com/apartments/floor-plans/style-c-plus/",
-     "http://acaciaseattle.com/apartments/floor-plans/style-d/",
-     "http://acaciaseattle.com/apartments/floor-plans/style-e/"
+     "https://acaciaseattle.com/apartments/floor-plans/style-a/",
+     "https://acaciaseattle.com/apartments/floor-plans/style-b-2-bed/",
+     "https://acaciaseattle.com/apartments/floor-plans/style-c/",
+     "https://acaciaseattle.com/apartments/floor-plans/style-c-plus/",
+     "https://acaciaseattle.com/apartments/floor-plans/style-d/",
+     "https://acaciaseattle.com/apartments/floor-plans/style-e/"
     ],
     "patterns": [
      {
@@ -7173,7 +7168,7 @@
    "building_type": "apartment",
    "source_id": "src_4d891039",
    "backend": "text_rows",
-   "url": "http://www.roofield.com/heatherfield-available",
+   "url": "https://www.roofield.com/heatherfield-available",
    "params": {
     "no_page_images": true,
     "empty_label": "owner's page lists no open unit",
@@ -7526,21 +7521,25 @@
    "building_type": "student_housing",
    "source_id": "src_0b37fc5b",
    "backend": "text_rows",
-   "url": "https://www.udistrictstudenthousing.com/floor-plan-pages/lakeview---floor-plans",
+   "url": "https://www.thegilmanseattle.com/floorplans",
    "params": {
     "patterns": [
      {
-      "pattern": "Lakeview: (?P<name>(?P<beds>\\d) x \\d ?[A-Za-z]?)\\W+\\d Bedrooms?\\W+(?P<baths>\\d) Bathrooms?\\W+(?P<sqft>\\d+) SqFt\\W*\\$(?P<price>[\\d,]+)",
-      "label": "{name}"
+      "pattern": "Starting at \\$(?P<price>[\\d,]+) (?P<a>\\d+)x(?P<b>\\d+) (?P<c>[A-Za-z]) (?P<beds>\\d+) Bed . (?P<baths>[\\d.]+) Bath . (?P<sqft>\\d+) Sqft",
+      "label": "{a} x {b} {c}"
      },
      {
-      "pattern": "Lakeview: (?P<name>Studio [AB])\\W+Studio\\W+(?P<baths>\\d) Bathroom\\W+(?P<sqft>\\d+) SqFt\\W*\\$(?P<price>[\\d,]+)",
+      "pattern": "Starting at \\$(?P<price>[\\d,]+) (?P<a>\\d+)x(?P<b>\\d+) (?P<beds>\\d+) Bed . (?P<baths>[\\d.]+) Bath . (?P<sqft>\\d+) Sqft",
+      "label": "{a} x {b}"
+     },
+     {
+      "pattern": "Starting at \\$(?P<price>[\\d,]+) (?P<name>Studio [AB]) Studio . (?P<baths>[\\d.]+) Bath . (?P<sqft>\\d+) Sqft",
       "label": "{name}",
       "beds": "0"
      }
     ],
     "no_page_images": true,
-    "note": "per person, individual lease; price printed on the group's floor plan page"
+    "note": "per person, individual lease; price printed on the property's floor plan page"
    },
    "extractor_type": "http",
    "source_type": "first_party_site",
