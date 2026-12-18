@@ -193,6 +193,139 @@ def test_north40_portable_chrome_page():
     assert not saved_html_banned(pin)
 
 
+JONAH_UNIT = {
+    "floorplan_title": "Cambridge", "apartment_number": "08-206", "title": "#08-206",
+    "bedrooms": "3", "bathrooms": "2", "square_feet": "1306",
+    "rent_min": "2037.75", "rent_max": "2037.75",
+    "permalink": "/floorplans/unit-abc/",
+    "available_display": "Available Now",
+    "thumbnail": {"src": "https://elmhurstvillage-apts.com/assets/images/cambridge_single2.svg"},
+    "price_entity": {
+        "date": "2026-06-01", "termDisplay": "15 months", "pricingReflectFees": True,
+        "adjusted": {"low_no_fees": "1994"},
+    },
+}
+JONAH_PLAN = {
+    "title": "Sterling", "slug": "sterling", "bedrooms": "1", "bathrooms": "1", "square_feet": "846",
+    "rent_min": "1447.75", "availability_count": 7,
+    "price_entity": {
+        "date": "2026-09-30", "termDisplay": "16 months", "pricingReflectFees": True,
+        "adjusted": {"low_no_fees": "1404"},
+    },
+}
+
+
+def _jonah_page(payload):
+    return '<html><script id="jd-fp-data-script-app" type="application/json">%s</script></html>' % json.dumps(payload)
+
+
+def test_jonah_app_json_reads_priced_units():
+    url = "https://elmhurst.test/floorplans/"
+    LA.HX._FETCH_CACHE[url] = _jonah_page({"units": [JONAH_UNIT], "floorplans": [JONAH_PLAN]})
+    rows = LA.jonah_app_json(url, {})
+    assert len(rows) == 1  # available units, not a second plan-level row
+    r = rows[0]
+    assert r["unit_or_floorplan_label"] == "Cambridge — #08-206"
+    assert r["beds"] == "3" and r["baths"] == "2" and r["sqft"] == "1306"
+    assert r["base_rent"] == 1994 and r["total_price_with_mandatory_fees"] == 2037.75
+    assert r["price_basis"] == "total" and r["price_status"] == "listed"
+    assert r["availability"] == "Available Now — move-in 2026-06-01 — term: 15 months"
+    assert r["layout_image_url"].endswith("/cambridge_single2.svg")
+    assert r["source_url"] == "https://elmhurst.test/floorplans/unit-abc/"
+    conv = LA.convert(r, {"backend": "jonah_app_json", "url": url}, lambda *a: "per_unit", "apartment")
+    assert conv["beds"] == 3 and conv["baths"] == 2 and conv["sqft"] == 1306
+    assert conv["price_min"] == 1994 and conv["total_price_with_mandatory_fees"] == 2037.75
+    assert conv["price_basis"] == "total"
+    assert conv["layout_image_url"].endswith("/cambridge_single2.svg")
+    missing = "https://elmhurst.test/missing/"
+    LA.HX._FETCH_CACHE[missing] = "<html>no script</html>"
+    assert LA.jonah_app_json(missing, {}) == []
+
+
+def test_jonah_app_json_floorplans_when_no_units():
+    url = "https://elmhurst.test/floorplans/plans-only/"
+    LA.HX._FETCH_CACHE[url] = _jonah_page({"units": [], "floorplans": [JONAH_PLAN]})
+    rows = LA.jonah_app_json(url, {})
+    assert len(rows) == 1
+    r = rows[0]
+    assert r["unit_or_floorplan_label"] == "Sterling"
+    assert r["beds"] == "1" and r["baths"] == "1" and r["sqft"] == "846"
+    assert r["base_rent"] == 1404 and r["total_price_with_mandatory_fees"] == 1447.75
+    assert r["price_basis"] == "total"
+    assert "7 available" in r["availability"] and "move-in 2026-09-30" in r["availability"]
+    assert r["source_url"] == "https://elmhurst.test/floorplans/sterling/"
+
+
+def test_inventory_models_image_base_and_ucf_pins():
+    url = "https://knights.test/models/"
+    LA.HX._FETCH_CACHE[url] = (
+        '{"$inventory":{"saas_id":"x"},"models":[{"id":"2x2D","label":"2 Bedroom, 2 Bathroom",'
+        '"beds":2,"baths":2,"sqft":{"min":1000,"max":1000},"rent":{"min":1516,"max":1516},'
+        '"images":[{"uuid":"31815b84-cb04-4bd0-882f-ff7277f3228b"}],"disabled":false,"special":""}]}'
+    )
+    rows = LA.inventory_models(url, {"image_base": "https://images.myrazz.com/uc-image/"})
+    assert len(rows) == 1
+    r = rows[0]
+    assert r["unit_or_floorplan_label"] == "2x2D (2 Bedroom, 2 Bathroom)"
+    assert r["beds"] == "2" and r["baths"] == "2" and r["sqft"] == "1000"
+    assert r["base_rent"] == 1516 and r["price_basis"] == "base" and r["price_status"] == "listed"
+    assert r["layout_image_url"] == "https://images.myrazz.com/uc-image/31815b84-cb04-4bd0-882f-ff7277f3228b/"
+    cfg = json.loads((ROOT / "data/ucf/listing_config.json").read_text())
+    elm = next(p for p in cfg["properties"] if p["objectID"] == "elmhurst-village")
+    kn = next(p for p in cfg["properties"] if p["objectID"] == "knights-landing-apartments")
+    assert elm["backend"] == "jonah_app_json"
+    assert elm["url"] == "https://elmhurstvillage-apts.com/floorplans/"
+    assert elm["extractor_type"] == "http" and elm["locked"] is True
+    assert kn["backend"] == "inventory_models"
+    assert kn["url"] == "https://knightslanding.pmiflorida.com/models/"
+    assert kn["params"]["image_base"] == "https://images.myrazz.com/uc-image/"
+    hunters = next(p for p in cfg["properties"] if p["objectID"] == "hunters-reserve")
+    assert hunters.get("backend") != "jonah_app_json"
+
+
+def test_cmd_plan_does_not_shadow_held():
+    import argparse
+    import importlib.util
+    path = ROOT / "tools" / "rmr-building-publisher" / "publish_buildings.py"
+    spec = importlib.util.spec_from_file_location("publish_buildings_plan_shadow", path)
+    PB = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(PB)
+    tmp = Path(tempfile.mkdtemp())
+    data = tmp / "data" / "ucf"
+    (data / "out").mkdir(parents=True)
+    (data / "publish").mkdir(parents=True)
+    (data / "out" / "buildings.json").write_text(json.dumps([
+        {"objectID": "held-one", "publish_hold": "publish_hold"},
+    ]))
+    (data / "publish" / "rmr_ids.json").write_text(json.dumps({"held-one": 1, "oak": 2}))
+    units = data / "out" / "units_2026-12-18.json"
+    units.write_text(json.dumps([{
+        "property_objectID": "oak", "name": "A1", "beds": 1, "baths": 1, "sqft": 500,
+        "price_min": 1200, "price_max": 1200, "availability": "Available",
+        "source_url": "https://example.com/floorplans",
+        "layout_image_url": "https://example.com/a1.png",
+    }]))
+    live = {f"p{i}": {"unit_label": f"Plan {i}", "beds": 2, "baths": 1, "sqft": 800,
+                      "base_rent": 1400, "availability": "Available"} for i in range(10)}
+
+    class FakeMCP:
+        def call(self, name, args):
+            assert name == "get_building"
+            return {"building": {"name": "Oak Hall"}, "revision": 1,
+                    "profile": {"floorPlans": live, "gallery": [], "image": None}}
+
+    PB.ROOT = tmp
+    PB.HERE = tmp / "publisher"
+    PB.campus_ids = lambda campus: ("ucf", data)
+    PB.mcp = lambda: FakeMCP()
+    PB.time.sleep = lambda _s: None
+    PB.cmd_plan(argparse.Namespace(campus="ucf", units=str(units), only=None, no_photos=True))
+    review = (PB.HERE / "runs" / "ucf" / "2026-12-18" / "review.md").read_text()
+    assert "held, not published: held-one (publish_hold)" in review
+    assert "HELD: too_many_flips" in review
+    assert PB.held(data) == {"held-one": "publish_hold"}
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0
