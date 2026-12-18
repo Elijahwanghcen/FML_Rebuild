@@ -537,6 +537,25 @@ def jonah_paced(url, params):
 HX.EXTRACTORS["jonah_paced"] = jonah_paced
 
 
+def _jonah_card_starting_prices(html):
+    """Map a Jonah card title to the 'Starting at $X' printed on that card.
+
+    The app JSON can list the plan with a blank rent_min while the card in the same
+    document still shows the advertised start. A sitewide 'as low as $609' banner
+    is not a card, so only this title/facts/price block counts."""
+    out = {}
+    pat = re.compile(
+        r'jd-fp-card-info__title">([^<]+)</p>\s*<p class="jd-fp-card-info__text">\s*.*?</p>\s*'
+        r'<p class="jd-fp-card-info__text"><span><b>([^<]+)</b>',
+        re.S)
+    for title, price in pat.findall(html or ""):
+        amt = HX._num(price)
+        name = re.sub(r"\s+", " ", title).strip()
+        if name and amt != "" and amt >= HX.MIN_PLAUSIBLE_RENT:
+            out[name] = amt
+    return out
+
+
 def jonah_app_json(url, params):
     """Jonah floor-plans page that embeds the inventory in <script id="jd-fp-data-script-app">.
 
@@ -611,6 +630,7 @@ def jonah_app_json(url, params):
             source_url=page or url,
             price_status="listed" if base_rent != "" or total != "" else "not_publicly_listed")
 
+    card_start = _jonah_card_starting_prices(html)
     units = [u for u in (data.get("units") or []) if isinstance(u, dict)]
     if units:
         rows = []
@@ -637,7 +657,20 @@ def jonah_app_json(url, params):
                 sm = re.search(r'(?:data-src|src)="([^"]+)"', tag.group(0))
                 img = abs_url(sm.group(1)) if sm else ""
         page = abs_url(f"/floorplans/{slug}/") if slug else url
-        rows.append(one(fp, title, img, page))
+        row = one(fp, title, img, page)
+        # Sterling College Station (2026-12-18): the app JSON lists every plan with
+        # rent_min blank and availability_count 0, while the same HTML prints
+        # "Starting at $1,209" on the card. Use that figure only when the JSON has
+        # no rent, so a plan that already carries rent_min (Elmhurst) is unchanged.
+        if row["base_rent"] in ("", None) and row["total_price_with_mandatory_fees"] in ("", None):
+            shown = card_start.get(title)
+            if shown not in ("", None) and shown >= HX.MIN_PLAUSIBLE_RENT:
+                row["base_rent"] = shown
+                row["price_basis"] = "base"
+                row["price_status"] = "listed"
+                note = "starting at, printed on the floor plan card"
+                row["availability"] = (row["availability"] + " — " + note).strip(" —") if row["availability"] else note
+        rows.append(row)
     return rows
 
 
@@ -1534,13 +1567,84 @@ JUNK_NAME = re.compile(r"^\(img|^img\b|floor ?plan|view |coming soon|available|c
 HX.EXTRACTORS["text_plan_list"] = text_plan_list
 
 
+def _vanilla_rent_rows(html, page_url):
+    """Label/value floor-plan tables (Saddlewood Club, 2026-12-18).
+
+    Each plan is four pairs, the value in <p align="right">:
+        Bedrooms 1 / Bathrooms 1 / Sq. Ft.* 806 / Rent $899
+    text_plan_live's line reader matches '1 Bedroom / 1 Bath' and then looks only
+    three lines ahead, so the rent (four lines later, after Bedrooms / Bathrooms /
+    Sq. Ft.) comes back empty. A page without a <p>Rent</p> pair is left to that reader.
+    """
+    import html as _html
+    from urllib.parse import urljoin
+    if not html or not re.search(r"<p>\s*Rent\s*</p>", html, re.I):
+        return []
+    pairs = _VANILLA_PAIR.findall(html)
+    plans, cur = [], None
+
+    def clean(s):
+        return re.sub(r"\s+", " ", _html.unescape(s or "")).strip()
+
+    for lab, val in pairs:
+        key = clean(lab).rstrip("*").strip().lower()
+        val = clean(val)
+        if key.startswith("bedroom"):
+            if cur and cur.get("rent") not in ("", None):
+                plans.append(cur)
+            cur = {"beds": re.sub(r"[^\d]", "", val), "baths": "", "sqft": "", "rent": ""}
+        elif cur is None:
+            continue
+        elif key.startswith("bathroom"):
+            cur["baths"] = re.sub(r"[^\d.]", "", val)
+        elif key.startswith("sq"):
+            cur["sqft"] = re.sub(r"[^\d]", "", val)
+        elif key == "rent":
+            cur["rent"] = HX._num(val)
+            plans.append(cur)
+            cur = None
+    if not any(p.get("rent") not in ("", None) for p in plans):
+        return []
+    imgs = re.findall(r'href="([^"]*floorplans/[^"]+)"[^>]*>([^<]{0,90})</a>', html, re.I)
+    used = set()
+    rows = []
+    for p in plans:
+        img = ""
+        for i, (href, cap) in enumerate(imgs):
+            if i in used:
+                continue
+            sm = re.search(r"(\d[\d,]*)\s*sq", cap, re.I)
+            cap_sq = re.sub(r"[^\d]", "", sm.group(1)) if sm else ""
+            if p["sqft"] and cap_sq == p["sqft"]:
+                img = urljoin(page_url, href.strip())
+                used.add(i)
+                break
+        price = p["rent"] if p["rent"] != "" and p["rent"] >= HX.MIN_PLAUSIBLE_RENT else ""
+        rows.append(HX._row(
+            unit_or_floorplan_label=f"{p['beds']} bed / {p['baths']} bath",
+            beds=p["beds"], baths=p["baths"], sqft=p["sqft"],
+            base_rent=price, price_basis="base" if price != "" else "",
+            availability="price as printed on the floor-plans page" if price != "" else "page lists the plan with no price",
+            layout_image_url=img,
+            price_status="listed" if price != "" else "not_publicly_listed"))
+    return rows
+
+
+_VANILLA_PAIR = re.compile(
+    r"<p>\s*([^<]{1,40}?)\s*</p>[\s\S]{0,600}?<p align=\"right\">\s*([^<]{1,24}?)\s*</p>", re.I)
+
+
 def text_plan_live(url, params):
     """text_plan_list on the LIVE page: fetch params.urls (or url) with the pipeline's HTTP client and read printed plan
     lines. Production-safe replacement for text_plan_list, which reads saved HTML and is refused in refresh runs.
     Added 2026-11-25: 19 A&M sites gave the same rows live as from their saved copies."""
     # params.render (opt-in, ASU 2026-12-14): the plan cards are drawn by script, so read the headless-rendered page.
     get = _rendered if params.get("render") else HX.fetch
-    pages = (get(u) for u in (params.get("urls") or [url]) if u)
+    pages = [get(u) for u in (params.get("urls") or [url]) if u]
+    if pages and not params.get("render"):
+        vanilla = _vanilla_rent_rows(pages[0], (params.get("urls") or [url])[0])
+        if vanilla:
+            return vanilla
     return _text_plan_rows(pages, PLAN_LINE_STUDIO if params.get("studio_lines") else None)
 
 
@@ -1639,7 +1743,6 @@ def lv_fp_ajax(url, params):
     cards back as HTML. Each .floorplan-listing__card has the name (h3), 'N BR | N BA', 'N SF', 'Starting at $X'
     and the plan image. Plain HTTP, no browser."""
     import urllib.request, urllib.parse
-    from lxml import html as LH
     u = urllib.parse.urlparse(url)
     endpoint = f"{u.scheme}://{u.netloc}/wp-admin/admin-ajax.php"
     body = urllib.parse.urlencode({"action": "fp_submit_search", "sort": "", "order": ""}).encode()
@@ -1648,7 +1751,12 @@ def lv_fp_ajax(url, params):
         "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8", "Referer": url})
     with urllib.request.urlopen(req, timeout=30) as r:
         h = r.read().decode("utf-8", errors="replace")
-    if "floorplan-listing__card" not in h:
+    return lv_fp_rows(h)
+
+
+def lv_fp_rows(h):
+    from lxml import html as LH
+    if "floorplan-listing__card" not in (h or ""):
         return []
     doc = LH.fromstring(h)
     out = []
@@ -1658,6 +1766,9 @@ def lv_fp_ajax(url, params):
         if not name:
             continue
         bb = re.search(r"(\d+|studio)\s*BR\s*\|?\s*([\d.]+)\s*BA", det, re.I)
+        if not bb:
+            # The Jay (2026-12-18) prints studios as "Studio | 1 BA", with no "BR".
+            bb = re.search(r"\b(studio)\b\s*\|?\s*([\d.]+)\s*BA", det, re.I)
         sf = re.search(r"([\d,]+)\s*SF", det)
         pm = re.search(r"\$\s?([\d,]+)", det)
         price = HX._num(pm.group(1)) if pm else ""
@@ -1674,6 +1785,90 @@ def lv_fp_ajax(url, params):
 
 
 HX.EXTRACTORS["lv_fp_ajax"] = lv_fp_ajax
+
+
+def _webflow_fs_rows(html, url):
+    """Finsweet/Webflow CMS floor-plan cards (The Lofts at Wolf Pen Creek, 2026-12-18).
+
+    Each w-dyn-item prints the plan name, 'N Bedroom', bath, sqft, then one or two
+    rents as a label ('Classic $' / 'Renovated $') beside a numeric Room field.
+    The prospect portal for this community is a Cloudflare 403 from this VM; these
+    figures are on the marketing floor-plans page. A card that is not this shape
+    is skipped, so other Webflow collections are not read by accident.
+    """
+    rows = []
+    for it in re.split(r'<div role="listitem" class="w-dyn-item">', html or "")[1:]:
+        if "floorplan_item" not in it[:2000] and "heading-style-h4" not in it[:4000]:
+            continue
+        name_m = re.search(r"<h3[^>]*>([^<]+)</h3>", it)
+        if not name_m:
+            continue
+        name = re.sub(r"\s+", " ", name_m.group(1)).strip()
+        fields = [(k, v.strip()) for k, v in re.findall(r'fs-cmsfilter-field="([^"]+)"[^>]*>\s*([^<]*)', it)]
+        room = next((v for k, v in fields if k == "Room" and re.search(r"bed", v, re.I)), "")
+        bath = next((v for k, v in fields if k == "Bath"), "")
+        sqft = re.sub(r"[^\d]", "", next((v for k, v in fields if k.upper() == "SQFT"), ""))
+        flags = [v for k, v in fields if k.lower() == "available" and v.strip()]
+        available = flags[-1].lower() == "true" if flags else True
+        bm = re.search(r"(\d+)\s*Bedroom", room, re.I)
+        beds = bm.group(1) if bm else ("0" if re.search(r"studio", room, re.I) else "")
+        prices = [v for k, v in fields if k == "Room" and re.fullmatch(r"[\d,]+", v.strip())]
+        tiers = [re.sub(r"\s+", " ", t).strip().rstrip("$").strip()
+                 for t in re.findall(r'class="text-block-2[^"]*">\s*([^<]*\$)\s*<', it)]
+        img_m = re.search(r'<img\b[^>]*\bsrc="([^"]+)"[^>]*\bclass="floorplan_image"', it)
+        if not img_m:
+            img_m = re.search(r'<img\b[^>]*\bclass="floorplan_image"[^>]*\bsrc="([^"]+)"', it)
+        img = img_m.group(1) if img_m else ""
+        bed_note = room if re.search(r"\d+\s*Beds\b", room) else ""
+        state = "available" if available else "not available"
+        if not prices:
+            rows.append(HX._row(
+                unit_or_floorplan_label=name, beds=beds, baths=bath, sqft=sqft,
+                availability=(f"{bed_note} — {state}" if bed_note else state),
+                layout_image_url=img, price_status="not_publicly_listed"))
+            continue
+        for i, raw in enumerate(prices):
+            tier = tiers[i] if i < len(tiers) else ""
+            price = HX._num(raw)
+            ok = price != "" and price >= HX.MIN_PLAUSIBLE_RENT
+            avail = f"{bed_note} — {state}" if bed_note else state
+            rows.append(HX._row(
+                unit_or_floorplan_label=f"{name} ({tier})" if tier else name,
+                beds=beds, baths=bath, sqft=sqft,
+                base_rent=price if ok else "", price_basis="base" if ok else "",
+                availability=avail, layout_image_url=img,
+                price_status="listed" if ok else "not_publicly_listed"))
+    return rows
+
+
+def webflow_fs_floorplans(url, params):
+    return _webflow_fs_rows(HX.fetch(url), url)
+
+
+HX.EXTRACTORS["webflow_fs_floorplans"] = webflow_fs_floorplans
+
+
+_wp_entrata_json = HX.wp_entrata_json
+
+
+def wp_entrata_json(url, params):
+    """GMH / theme entrata categories, with an opt-in to drop a generic rate label.
+
+    The synced reader appends every rate label, so a feed whose only label is
+    'Starting at' stores 'S1 (Starting at)'. params.drop_generic_rate_label keeps
+    the plan name. Other pins do not set it, and their labels stay as the synced
+    reader wrote them."""
+    rows = _wp_entrata_json(url, params)
+    if not (params or {}).get("drop_generic_rate_label"):
+        return rows
+    for r in rows:
+        r["unit_or_floorplan_label"] = re.sub(
+            r" \((?:Starting at|From)\)$", "", r.get("unit_or_floorplan_label") or "")
+    return rows
+
+
+HX.wp_entrata_json = wp_entrata_json
+HX.EXTRACTORS["wp_entrata_json"] = wp_entrata_json
 
 
 def leaseleads_embed(url, params):
