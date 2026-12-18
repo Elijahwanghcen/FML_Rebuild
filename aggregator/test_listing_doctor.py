@@ -632,9 +632,21 @@ def test_arizona_state_campus_and_fixed_pins():
     alight = by["alight-tempe"]
     assert alight["backend"] == "ion_wp_rates" and alight["params"]["render"] is True
     assert alight["params"]["name_from"] == "big_label"
+    uh = by["university-house-tempe"]
+    rel = "data/arizona_state/chrome_pages/university-house-tempe.html"
+    assert uh["backend"] == "ion_wp_rates" and uh["extractor_type"] == "http"
+    assert uh["url"] == "https://uhtempe.com/rates-floorplans"
+    assert uh["params"]["html_files"] == [rel]
+    assert (ROOT / rel).is_file()
+    assert not saved_html_banned(uh)
+    rows = LA.ion_wp_rates(uh["url"], LA._abs_params(uh["params"]))
+    rents = [r["base_rent"] for r in rows if r.get("base_rent") not in ("", None)]
+    assert len(rows) == 17 and len(rents) == 17
+    assert min(rents) == 675 and max(rents) == 1525
+    assert rows[0]["unit_or_floorplan_label"] == "5 Bedroom 3 Bath (Standard)"
+    assert rows[-1]["unit_or_floorplan_label"] == "1 Bedroom 1 Bath"
+    assert "was $1625" in rows[-1]["concessions_raw"]
     # left alone
-    assert by["university-house-tempe"]["backend"] == "ion_wp"
-    assert by["university-house-tempe"]["url"] == "https://uhtempe.com/rates-floorplans"
     assert by["suncadia-apartments"]["backend"] == "stacked_plan_lines"
     assert "505-west" in by["suncadia-apartments"]["url"]
     assert by["venture-on-wilson"]["backend"] == "appfolio_smart"
