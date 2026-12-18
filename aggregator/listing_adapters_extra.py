@@ -797,10 +797,16 @@ def equity_units(url, params):
             if label in labels:
                 label = f"{label}, unit {unit.get('UnitId')}"
             labels.add(label)
+            img = str(unit.get("Floorplan") or unit.get("UNITFLOORPLAN") or "").strip()
+            if not img.startswith("http"):
+                photos = unit.get("Photos") or []
+                if photos and isinstance(photos[0], dict):
+                    img = str(photos[0].get("ImageUrl") or "").strip()
             rows.append(HX._row(
                 unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=price,
                 price_basis=basis if price != "" else "",
                 availability=note if price != "" else "plan listed with no price",
+                layout_image_url=img if img.startswith("http") else "",
                 price_status="listed" if price != "" else "not_publicly_listed"))
     return rows
 
@@ -819,7 +825,8 @@ def _page_text(u, params):
     if saved is not None:
         h = saved
     elif mode == "render":
-        h = _rendered(u)
+        import listing_adapters as LA
+        h = LA._rendered(u, params.get("render_selector") or None, int(params.get("render_wait_ms") or 0))
     elif mode == "clean":          # one plain load through render_clean.js (no saved cookies); a refusal or bot check raises (FIU 2026-12-16)
         h = _clean_page(u)
     elif mode == "auto":           # plain HTTP, the rendered page when the fetch fails (403) or lacks params.need

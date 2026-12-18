@@ -13,7 +13,17 @@ const os = require('os'), path = require('path');
 const SHARED = process.env.FML_SHARED_BROWSER !== '0';
 const PORT = process.env.FML_SHARED_PORT || '9335';
 const PROFILE = process.env.FML_SHARED_PROFILE || path.join(os.homedir(), '.fml_scrape_profile');
-const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+// A normal Chrome, not Playwright's automated headless build. SiteGround's proof-of-work finishes here and
+// falls through to /.well-known/captcha/ under --enable-automation. Mac path first, then the Linux box.
+const CHROME_CANDIDATES = [
+  '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  '/usr/bin/google-chrome-stable',
+  '/usr/bin/google-chrome',
+];
+function chromeBin() {
+  const fs = require('fs');
+  return CHROME_CANDIDATES.find((p) => fs.existsSync(p)) || '';
+}
 
 function install(pw) {
   const bt = pw && pw.chromium;
@@ -25,16 +35,18 @@ function install(pw) {
     const cdp = 'http://127.0.0.1:' + PORT;
     let b = await bt.connectOverCDP(cdp, { timeout: 70000 }).catch(() => null);
     const fs = require('fs');
-    if (!b && fs.existsSync(CHROME)) {
+    const bin = chromeBin();
+    if (!b && bin) {
       // Several workers race here on a cold start: only the one that takes the spawn lock starts Chrome, the rest wait
       // and attach. A lock older than 60 s is stale (its owner died) and is taken over.
       const lock = PROFILE + '.spawnlock';
       try { if (Date.now() - fs.statSync(lock).mtimeMs > 60000) fs.rmdirSync(lock); } catch (e) { /* no lock */ }
       let mine = false;
       try { fs.mkdirSync(lock); mine = true; } catch (e) { /* another worker is starting it */ }
-      if (mine) require('child_process').spawn(CHROME, ['--user-data-dir=' + PROFILE, '--remote-debugging-port=' + PORT,
-        '--no-first-run', '--no-default-browser-check', '--window-size=1440,900', 'about:blank'],
-        { detached: true, stdio: 'ignore' }).unref();
+      const args = ['--user-data-dir=' + PROFILE, '--remote-debugging-port=' + PORT,
+        '--no-first-run', '--no-default-browser-check', '--window-size=1440,900', 'about:blank'];
+      if (process.platform !== 'darwin') args.unshift('--no-sandbox', '--disable-dev-shm-usage');
+      if (mine) require('child_process').spawn(bin, args, { detached: true, stdio: 'ignore' }).unref();
       for (let i = 0; i < 60 && !b; i++) {
         await new Promise(r => setTimeout(r, 500));
         b = await bt.connectOverCDP(cdp, { timeout: 70000 }).catch(() => null);

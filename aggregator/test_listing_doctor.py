@@ -1538,6 +1538,39 @@ def test_penn_state_campus_and_fixed_pins():
         assert slug not in holds
 
 
+def test_minnesota_gogetter_keeps_the_current_installment():
+    cfg = json.loads((ROOT / "data/minnesota/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    campus = json.loads((ROOT / "campuses/minnesota.json").read_text())
+    assert campus["rmr_campus"] == "umn"
+    pat = by["stadium-village-flats"]["params"]["patterns"][0]["pattern"]
+    struck = "(img: 2 BEDROOM, 2 BATH (4 RESIDENTS)) 2 BEDROOM, 2 BATH (4 RESIDENTS)* 2 Bed 2 Bath $ 599 $ 499 per installment"
+    one = "(img: 4 BEDROOM, 4 BATH) 4 BEDROOM, 4 BATH* 4 Bed 4 Bath $ 629 per installment"
+    assert re.search(pat, struck, re.I).group("price") == "499"
+    assert re.search(pat, one, re.I).group("price") == "629"
+    for slug in ("44-north-apartments", "stadium-village-flats", "the-pavilion-on-berry", "venue-at-dinkytown"):
+        assert by[slug]["params"]["fetch"] == "render"
+        assert by[slug]["params"]["render_selector"] == ".floorplan-title"
+        assert "installment" in by[slug]["params"]["note"]
+    link = by["the-link-minneapolis"]["params"]
+    assert link["urls"][0].endswith("/the-residences-at-link-minneapolis/conventional/")
+    assert link["urls"][1].endswith("/the-link-minneapolis/student/")
+    low = link["patterns"][1]["pattern"]
+    glued = "Apply Now Sx1 B Bed / Bath Studio Room Type Private Total Monthly Leasing Price $1,330 x Sq. Ft 494"
+    assert re.search(low, glued).group("name") == "Sx1 B"
+    assert re.search(low, glued).group("price") == "1,330"
+    tenth = by["600-10th-ave-apartments"]["params"]
+    card = "(img: 600 10th Ave Apartments property image) Apartment 600 10th Ave Apartments 0-2 Beds $1,360 to - $1,563"
+    got = re.search(tenth["patterns"][0]["pattern"], card)
+    assert got.group("price") == "1,360" and got.group("price_hi") == "1,563"
+    assert tenth["html_files"] == ["data/minnesota/chrome_pages/600-10th-ave-apartments.html"]
+    assert "fetch" not in tenth
+    import listing_adapters_extra as LX
+    rows = LX.text_rows(by["600-10th-ave-apartments"]["url"], tenth)
+    assert len(rows) == 1 and rows[0]["base_rent"] == 1360
+    assert "1360" in rows[0]["availability"] and "1563" in rows[0]["availability"]
+
+
 LYRIC_HEADINGS = """
 One Bedroom A4 - 1 Bed - 1 Bath - 539 Sq. Ft. 4 Available One bedroom apartment. Starting at $2,281.00
 Studio A1 - Studio - 1 Bath - 475- to 491 Sq. Ft. 2 Available Starting at $1,645.00

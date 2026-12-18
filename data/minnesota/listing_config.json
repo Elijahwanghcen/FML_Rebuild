@@ -100,12 +100,14 @@
    "backend": "text_rows",
    "url": "https://venueatdinkytown.com/rates-floorplans",
    "params": {
+    "fetch": "render",
+    "render_selector": ".floorplan-title",
     "patterns": [
      {
-      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath \\$ ?(?P<price>[\\d,]+) per installment"
+      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?:\\$ ?[\\d,]+ )?\\$ ?(?P<price>[\\d,]+) per installment"
      }
     ],
-    "note": "per person, per installment (12 monthly installments), 2027-28 academic year"
+    "note": "per person, per installment (12 monthly installments), 2027-28 academic year; the current rate when the card also prints a struck price"
    },
    "extractor_type": "http",
    "source_type": "official_site",
@@ -159,12 +161,14 @@
    "backend": "text_rows",
    "url": "https://stadiumvillageflats.com/rates-floorplans",
    "params": {
+    "fetch": "render",
+    "render_selector": ".floorplan-title",
     "patterns": [
      {
-      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath \\$ ?(?P<price>[\\d,]+) per installment"
+      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?:\\$ ?[\\d,]+ )?\\$ ?(?P<price>[\\d,]+) per installment"
      }
     ],
-    "note": "per person, per installment (12 monthly installments), 2027-28 academic year"
+    "note": "per person, per installment (12 monthly installments), 2027-28 academic year; the current rate when the card also prints a struck price"
    },
    "extractor_type": "http",
    "source_type": "official_site",
@@ -999,23 +1003,23 @@
    "url": "https://www.linkliving.com/availability",
    "params": {
     "urls": [
-     "https://tower.linkliving.com/minneapolis/the-link-minneapolis-tower/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=1&locale_code=en_US&is_collapsed=1&include_paragraph_content=1",
-     "https://lowrise.linkliving.com/minneapolis/the-link-minneapolis-low-rise/student?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=1&include_paragraph_content=1"
+     "https://tower.linkliving.com/minneapolis/the-residences-at-link-minneapolis/conventional/",
+     "https://lowrise.linkliving.com/minneapolis/the-link-minneapolis/student/"
     ],
     "basis_unit_match": "Tower",
     "patterns": [
      {
-      "pattern": "(?:Now|Details|Plan\\)) (?P<name>(?!Reserve|Apply)\\d?[A-Z]?x?[\\w.-]+(?: [A-Z0-9][\\w.-]*){0,3}?) (?:\\d+ Available )?Bed / Bath (?:(?P<beds>\\d) bd|Studio)(?: / (?P<baths>[\\d.]+) ba)? Rent (?:Total Monthly Leasing Price )?(?:Starting from )?\\$(?P<price>[\\d,]+) .{0,110}?Sq\\. Ft (?P<sqft>[\\d,]+)",
+      "pattern": "(?<![A-Za-z])(?P<name>(?:Sx\\d|[1-4]x[1-4])(?: [A-Z][A-Za-z]*)?) (?:\\d+ Available )?Bed / Bath (?:(?P<beds>\\d) bd|Studio)(?: / (?P<baths>[\\d.]+) ba)? Rent (?:Total Monthly Leasing Price )?(?:Starting from )?\\$ ?(?P<price>[\\d,]+) .{0,250}?Sq\\. Ft (?P<sqft>[\\d,]+)",
       "beds": "0",
       "label": "{name} (Tower)"
      },
      {
-      "pattern": "(?:Now|Details|Plan\\)) (?P<name>(?!Reserve|Apply)\\d?[A-Z]?x?[\\w.-]+(?: [A-Z0-9][\\w.-]*){0,3}?) (?:\\d+ Available )?Bed / Bath (?:(?P<beds>\\d) bd|Studio)(?: / (?P<baths>[\\d.]+) ba)? Room Type \\w+ (?:Total Monthly Leasing Price )?(?:Starting from )?\\$(?P<price>[\\d,]+) .{0,110}?Sq\\. Ft (?P<sqft>[\\d,]+)",
+      "pattern": "(?<![A-Za-z])(?P<name>(?:Sx\\d|[1-4]x[1-4])(?: [A-Z][A-Za-z]*)?) (?:\\d+ Available )?Bed / Bath (?:(?P<beds>\\d) bd|Studio)(?: / (?P<baths>[\\d.]+) ba)? Room Type \\w+ (?:Total Monthly Leasing Price )?(?:Starting from )?\\$ ?(?P<price>[\\d,]+) .{0,500}?Sq\\. Ft (?P<sqft>[\\d,]+)",
       "beds": "0",
       "label": "{name} (Low-Rise)"
      }
     ],
-    "note": "total monthly leasing price; tower and low-rise availability widgets",
+    "note": "total monthly leasing price; tower is The Residences at Link Minneapolis (conventional) and the low-rise is the student page",
     "drop_images": [
      "*"
     ],
@@ -1025,7 +1029,7 @@
    "source_type": "official_site",
    "locked": true,
    "locked_from": "minnesota_live_verified_2026-12-15",
-   "note": "Entrata widgets (tower, low-rise) embedded on the community's availability page"
+   "note": "Entrata pages: tower conventional (The Residences at Link Minneapolis) and the low-rise student page"
   },
   {
    "objectID": "the-mason",
@@ -1325,12 +1329,14 @@
    "backend": "text_rows",
    "url": "https://44northapartments.com/rates-floorplans",
    "params": {
+    "fetch": "render",
+    "render_selector": ".floorplan-title",
     "patterns": [
      {
-      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath \\$ ?(?P<price>[\\d,]+) per installment"
+      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?:\\$ ?[\\d,]+ )?\\$ ?(?P<price>[\\d,]+) per installment"
      }
     ],
-    "note": "per person, per installment (12 monthly installments), 2027-28 academic year"
+    "note": "per person, per installment (12 monthly installments), 2027-28 academic year; the current rate when the card also prints a struck price"
    },
    "extractor_type": "http",
    "source_type": "official_site",
@@ -2177,12 +2183,14 @@
    "backend": "text_rows",
    "url": "https://pavilion-berry.com/rates-floorplans",
    "params": {
+    "fetch": "render",
+    "render_selector": ".floorplan-title",
     "patterns": [
      {
-      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath \\$ ?(?P<price>[\\d,]+) per installment"
+      "pattern": "\\(img: [^)]*(?:\\([^)]*\\)[^)]*)?\\) (?P<name>[A-Z0-9][A-Z0-9 ,()a-z\\u2013-]*?)\\* (?P<beds>\\d) Bed (?P<baths>[\\d.]+) Bath (?:\\$ ?[\\d,]+ )?\\$ ?(?P<price>[\\d,]+) per installment"
      }
     ],
-    "note": "per person, per installment (12 monthly installments), 2027-28 academic year"
+    "note": "per person, per installment (12 monthly installments), 2027-28 academic year; the current rate when the card also prints a struck price"
    },
    "extractor_type": "http",
    "source_type": "official_site",
@@ -5116,10 +5124,12 @@
    "backend": "text_rows",
    "url": "https://www.flatsatuofm.com/sisterpropertiesdetailedview",
    "params": {
-    "fetch": "render",
+    "html_files": [
+     "data/minnesota/chrome_pages/600-10th-ave-apartments.html"
+    ],
     "patterns": [
      {
-      "pattern": "600 10th Avenue, Minneapolis.{0,60}?Beds: 0 - to 2 Sq\\. Ft\\.: (?P<sqft>\\d+) - to \\d+ .{0,120}?\\$(?P<price>[\\d,]+) to - \\$(?P<price_hi>[\\d,]+)",
+      "pattern": "\\(img: 600 10th Ave Apartments property image\\) Apartment 600 10th Ave Apartments 0-2 Beds \\$(?P<price>[\\d,]+) to - \\$(?P<price_hi>[\\d,]+)",
       "name": "Studio to 2 bedroom (advertised range)"
      }
     ],
