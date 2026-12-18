@@ -326,6 +326,87 @@ def test_cmd_plan_does_not_shadow_held():
     assert PB.held(data) == {"held-one": "publish_hold"}
 
 
+UP_HTML = """<!DOCTYPE html><html><body>
+<dialog class="floorplan-modal ground-light" id="fpm-2b-flat" data-plan="2b-flat">
+  <h2 class="floorplan-modal__name">2b-Flat</h2>
+  <p class="floorplan-modal__spec">2 Bed | 2 Bath</p>
+  <p class="floorplan-modal__price"><span class="fprate__label">Starting at</span><strong class="fprate__now">$1,055</strong></p>
+  <ul class="fpopts"><li class="fpopts__row"><span class="fpopts__name">Private</span><span class="fpopts__price">$1,055</span></li></ul>
+  <img class="floorplan-modal__plan" src="https://www.redcedarflats.com/wp-content/uploads/2026/11/2b-flat.webp">
+</dialog>
+<dialog class="floorplan-modal ground-light floorplan-modal--sold" id="fpm-1bhc" data-plan="1bhc">
+  <h2 class="floorplan-modal__name">1bhc</h2>
+  <p class="floorplan-modal__spec">1 Bed | 1 Bath</p>
+  <p class="floorplan-modal__price"><span class="fprate__soldout">Sold Out</span></p>
+  <img class="floorplan-modal__plan" src="https://www.redcedarflats.com/wp-content/uploads/2026/11/1bhc.jpg">
+</dialog>
+</body></html>"""
+
+LAKEVIEW_TEXT = (
+    "The Studio 1 room/ 1 bathroom (300-400 sq. feet) Starting from $850 "
+    "The Geneva 1 bedroom/1 bathroom (700 sq. feet) Starting from $925 "
+    "The Chalet 2 bedrooms/1 bathroom (900 sq. feet) Starting from $925 "
+    "The Alpine 2 bedrooms/1 bathroom (900 sq. feet) Starting from $925 "
+    "The St. Moritz 2 bedrooms/1 bathroom (990 sq. feet) Starting from $1075 "
+    "The Aspen 2 bedrooms/1.5 bathrooms (1,100 sq. feet) Starting from $1100"
+)
+ANDREA_TEXT = (
+    "Upcoming Availability.... 2 Bed, Feb 1, 2027, $1000 "
+    "Spacious floorpans. One and two bedroom apartments."
+)
+
+
+def test_university_partners_floorplan_modals():
+    import listing_adapters_extra as X
+    from enrich_listings import basis
+    rows = X.university_partners_rows(UP_HTML, "https://www.redcedarflats.com/floor-plans/",
+                                      {"note": "per person/per bed"})
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"2b-Flat (Private)", "1bhc"}
+    flat = by["2b-Flat (Private)"]
+    assert flat["beds"] == "2" and flat["baths"] == "2"
+    assert flat["base_rent"] == 1055 and flat["price_basis"] == "base" and flat["price_status"] == "listed"
+    assert flat["layout_image_url"].endswith("/2b-flat.webp")
+    assert "Starting at" in flat["availability"] and "per person/per bed" in flat["availability"]
+    sold = by["1bhc"]
+    assert sold["beds"] == "1" and sold["baths"] == "1" and sold["base_rent"] == ""
+    assert sold["price_status"] == "not_publicly_listed" and "Sold Out" in sold["availability"]
+    cand = {"backend": "university_partners_plans", "url": "https://www.redcedarflats.com/floor-plans/",
+            "params": {"basis_bed_match": r"\(Private\)", "note": "per person/per bed"}}
+    conv = LA.convert(flat, cand, basis, "apartment")
+    assert conv["name"] == "2b-Flat (Private)" and conv["price_min"] == 1055 and conv["rent_basis"] == "per_bed"
+    try:
+        X.university_partners_rows("<html><body><p>no plans</p></body></html>", "https://x/", {})
+    except ValueError as e:
+        assert "floorplan-modal" in str(e)
+    else:
+        raise AssertionError("missing dialogs should fail loudly")
+
+
+def test_michigan_state_url_and_campus_pins():
+    import re
+    cfg = json.loads((ROOT / "data/michigan_state/listing_config.json").read_text())
+    campus = json.loads((ROOT / "campuses/michigan_state.json").read_text())
+    assert campus["rmr_campus"] == "msu"
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    rc = by["red-cedar-flats"]
+    assert rc["backend"] == "university_partners_plans"
+    assert rc["url"] == "https://www.redcedarflats.com/floor-plans/"
+    assert rc["params"]["basis_bed_match"] == r"\(Private\)"
+    assert "wp-json/theme/entrata" not in json.dumps(rc["params"])
+    lv = by["lakeview-apartments"]
+    assert lv["url"].startswith("https://") and lv["backend"] == "text_rows"
+    hits = []
+    for pat in lv["params"]["patterns"]:
+        hits.extend(re.findall(pat["pattern"], LAKEVIEW_TEXT))
+    assert len(hits) == 6
+    an = by["andrea-hills-apartments"]
+    assert an["url"] == "https://andreahillsapartments.com/"
+    priced = [m.groupdict() for m in re.finditer(an["params"]["patterns"][0]["pattern"], ANDREA_TEXT)]
+    assert priced == [{"beds": "2", "when": "Feb 1, 2027", "price": "1000"}]
+    assert re.search(an["params"]["patterns"][1]["pattern"], ANDREA_TEXT)
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0

@@ -2942,3 +2942,64 @@ def rentable_units(url, params):
 
 
 HX.EXTRACTORS["rentable_units"] = rentable_units
+
+
+def university_partners_rows(html, url, params):
+    """Parse a University Partners 2026 floor-plans page. One dialog per plan."""
+    import lxml.html
+    root = lxml.html.fromstring(html or "")
+    dialogs = root.xpath("//dialog[contains(@class,'floorplan-modal')]")
+    if not dialogs:
+        raise ValueError("University Partners floor-plans page has no floorplan-modal")
+    note = params.get("note") or ""
+    rows = []
+    for dlg in dialogs:
+        code = _t(_first(dlg, ".//*[contains(@class,'floorplan-modal__name')]"))
+        spec = _t(_first(dlg, ".//*[contains(@class,'floorplan-modal__spec')]"))
+        bm = re.search(r"(\d+)\s*Bed(?:room)?s?\s*\|\s*([\d.]+)\s*Bath", spec, re.I)
+        beds = bm.group(1) if bm else ""
+        baths = bm.group(2) if bm else ""
+        img_el = _first(dlg, ".//img[contains(@class,'floorplan-modal__plan')]")
+        img = (img_el.get("src") or "").strip() if img_el is not None else ""
+        sold = "floorplan-modal--sold" in (dlg.get("class") or "")
+        opts = []
+        for li in dlg.xpath(".//li[contains(@class,'fpopts__row')]"):
+            oname = _t(_first(li, ".//*[contains(@class,'fpopts__name')]"))
+            oprice = _num_or_blank(_t(_first(li, ".//*[contains(@class,'fpopts__price')]")))
+            if oname or oprice != "":
+                opts.append((oname, oprice))
+        if not opts:
+            start = _num_or_blank(_t(_first(dlg, ".//*[contains(@class,'fprate__now')]")))
+            if start != "":
+                opts = [("", start)]
+        if not opts:
+            rows.append(HX._row(
+                unit_or_floorplan_label=code, beds=beds, baths=baths, layout_image_url=img,
+                availability="; ".join(x for x in ["Sold Out" if sold else "plan listed with no price", note] if x),
+                price_status="not_publicly_listed"))
+            continue
+        for oname, price in opts:
+            label = f"{code} ({oname})" if oname else code
+            head = "Sold Out" if sold and price == "" else ("Starting at" if price != "" else "plan listed with no price")
+            rows.append(HX._row(
+                unit_or_floorplan_label=label, beds=beds, baths=baths, layout_image_url=img,
+                base_rent=price, price_basis="base" if price != "" else "",
+                availability="; ".join(x for x in [head, note] if x),
+                price_status="listed" if price != "" else "not_publicly_listed"))
+    return rows
+
+
+def university_partners_plans(url, params):
+    """University Partners 2026 WordPress theme (Red Cedar Flats, 2026-12-18).
+
+    `/wp-json/theme/entrata/v1/floor-plans` is HTTP 404 `rest_no_route`, and `/wp-json/`
+    itself is 404, while the floor-plans page is server-rendered. Each plan is a
+    `<dialog class="floorplan-modal">`: plan code, "N Bed | N Bath", a Starting-at
+    price, an Options & Pricing row (Private), and the layout image. A sold plan
+    uses `floorplan-modal--sold` and prints no dollar. The card fine print says
+    rates are per person/per bed; the pin puts that in `params.note`. Plain HTTP.
+    """
+    return university_partners_rows(HX.fetch(url), url, params)
+
+
+HX.EXTRACTORS["university_partners_plans"] = university_partners_plans

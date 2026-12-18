@@ -5303,18 +5303,27 @@
    "property_name": "Red Cedar Flats",
    "address": "2875 Northwind Dr, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "wp_entrata_json",
-   "url": "https://www.redcedarflats.com/",
+   "backend": "university_partners_plans",
+   "url": "https://www.redcedarflats.com/floor-plans/",
    "params": {
-    "api_url": "https://www.redcedarflats.com/wp-json/theme/entrata/v1/floor-plans",
-    "basis_bed_match": "^[2-9] Bed.*\\(Private\\)"
+    "note": "per person/per bed",
+    "basis_bed_match": "\\(Private\\)"
    },
    "extractor_type": "http",
    "source_type": "first_party_site",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_27ea3137"
+   "locked_from": "michigan_state_live_verified_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_e4cb5abd",
+   "replaced_pin": {
+    "backend": "wp_entrata_json",
+    "url": "https://www.redcedarflats.com/",
+    "params": {
+     "api_url": "https://www.redcedarflats.com/wp-json/theme/entrata/v1/floor-plans",
+     "basis_bed_match": "^[2-9] Bed.*\\(Private\\)"
+    },
+    "source_id": "src_27ea3137"
+   }
   },
   {
    "objectID": "solo-msu",
@@ -6075,15 +6084,37 @@
    "property_name": "Lakeview Apartments",
    "address": "5984 Bois Ile Dr #1b, Haslett, MI 48840",
    "building_type": "apartment",
-   "backend": "text_plan_live",
-   "url": "http://www.lakeviewapartmentshaslett.com/layouts",
-   "params": {},
+   "backend": "text_rows",
+   "url": "https://www.lakeviewapartmentshaslett.com/layouts",
+   "params": {
+    "fetch": "http",
+    "patterns": [
+     {
+      "pattern": "The Studio \\d+ rooms?/ ?(?P<baths>[\\d.]+) bathrooms? \\((?P<sqft>[\\d,]+(?:-[\\d,]+)?) sq\\. feet\\) Starting from \\$(?P<price>[\\d,]+)",
+      "name": "The Studio",
+      "label": "The Studio",
+      "beds": 0
+     },
+     {
+      "pattern": "The (?P<name>Geneva|Chalet|Alpine|St\\. Moritz|Aspen) (?P<beds>\\d+) bedrooms?/ ?(?P<baths>[\\d.]+) bathrooms? \\((?P<sqft>[\\d,]+(?:-[\\d,]+)?) sq\\. feet\\) Starting from \\$(?P<price>[\\d,]+)",
+      "label": "The {name}"
+     }
+    ],
+    "note": "starting rent; water, sewage, and trash included",
+    "price_basis": "advertised_from"
+   },
    "extractor_type": "http",
    "source_type": "first_party_site",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_5fd94689"
+   "locked_from": "michigan_state_live_verified_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_a81addee",
+   "replaced_pin": {
+    "backend": "text_plan_live",
+    "url": "http://www.lakeviewapartmentshaslett.com/layouts",
+    "params": {},
+    "source_id": "src_5fd94689"
+   }
   },
   {
    "objectID": "kimberly-square-apartments",
@@ -6294,32 +6325,54 @@
    "address": "2417 Kerry St, Lansing, MI 48912",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "http://andreahillsapartments.com/",
+   "url": "https://andreahillsapartments.com/",
    "params": {
     "fetch": "http",
     "patterns": [
+     {
+      "pattern": "Upcoming Availability\\.+ (?P<beds>\\d+) Bed, (?P<when>[A-Za-z]+ \\d{1,2}, \\d{4}), \\$(?P<price>[\\d,]+)",
+      "label": "{beds} Bedroom, available {when}"
+     },
      {
       "pattern": "One and two bedroom apartments",
       "name": "1 Bedroom",
       "label": "1 Bedroom",
       "beds": 1
-     },
-     {
-      "pattern": "One and two bedroom apartments",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2
      }
     ],
-    "note": "site prints no rent",
+    "note": "the dated line is the published availability; the 1-bedroom layout is named with no rent",
     "price_basis": "base"
    },
    "extractor_type": "http",
    "source_type": "first_party_site",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
-   "detected_at": "2026-12-15",
-   "source_id": "src_87cfb019"
+   "locked_from": "michigan_state_live_verified_2026-12-18",
+   "detected_at": "2026-12-18",
+   "source_id": "src_cf796619",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "http://andreahillsapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "One and two bedroom apartments",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1
+      },
+      {
+       "pattern": "One and two bedroom apartments",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2
+      }
+     ],
+     "note": "site prints no rent",
+     "price_basis": "base"
+    },
+    "source_id": "src_87cfb019"
+   }
   },
   {
    "objectID": "masonic-temple-apartments",
