@@ -1141,6 +1141,96 @@ def test_arizona_state_campus_and_fixed_pins():
     assert by["venture-on-wilson"]["backend"] == "appfolio_smart"
 
 
+HENDRICKS_AND_TROUT = """<html><body>
+<!-- <tr><td>1210 N Atherton St #108</td><td>$775.00</td><td>4</td><td>2</td><td>1</td></tr> -->
+<table><tr><td>309 W Beaver Ave #1 (June)</td><td>$2,000.00</td><td>4</td><td>2</td><td>1</td></tr></table>
+<!-- <!-- <div>The Porch 234 - 240 East Foster Avenue July 21, 2027 to July 7, 2028 $17520 inclusive Beds 12 Baths 8</div> --> -->
+<p>Completely rented for 2027 to 2028</p>
+</body></html>"""
+
+
+def _rows_from_html(html, params):
+    import http_extractors as HX
+    real = HX.fetch
+    HX.fetch = lambda url, timeout=30: html
+    try:
+        return HX.EXTRACTORS["text_rows"]("http://example.test/page.html", params)
+    finally:
+        HX.fetch = real
+
+
+def test_strip_comments_drops_hidden_hendricks_and_trout_rents():
+    patterns = [
+        {"pattern": r"309 W Beaver Ave (?P<name>#\d) \((?P<m>June|July|August)\) \$(?P<price>[\d,]+)\.00 \d (?P<beds>\d) (?P<baths>[\d.]+)",
+         "label": "Unit {name} (from {m})"},
+        {"pattern": r"1210 N Atherton St #\d+ \$(?P<price>[\d,]+)\.00", "label": "1210 commented unit"},
+        {"pattern": r"The Porch 234 - 240 East Foster Avenue .*?\$(?P<price>\d+) inclusive", "label": "Porch commented price"},
+        {"pattern": r"Completely rented for (?P<term>20\d\d to 20\d\d)", "label": "The Porch (completely rented {term})"},
+    ]
+    hidden = _rows_from_html(HENDRICKS_AND_TROUT, {"patterns": patterns})
+    assert any(r["base_rent"] == 17520 for r in hidden)
+    assert any(r["base_rent"] == 775 for r in hidden)
+    shown = _rows_from_html(HENDRICKS_AND_TROUT, {"strip_comments": True, "patterns": patterns})
+    rents = [r["base_rent"] for r in shown]
+    assert 2000 in rents and 17520 not in rents and 775 not in rents
+    porch = next(r for r in shown if str(r["unit_or_floorplan_label"]).startswith("The Porch"))
+    assert porch["base_rent"] == "" and porch["price_status"] == "not_publicly_listed"
+    assert "2027 to 2028" in porch["unit_or_floorplan_label"]
+    beaver = next(r for r in shown if r["unit_or_floorplan_label"] == "Unit #1 (from June)")
+    assert beaver["beds"] == "2" and beaver["baths"] == "1" and beaver["base_rent"] == 2000
+
+
+def test_yugo_rsc_null_price_stays_unpriced():
+    import http_extractors as HX
+    sold = ('{"id":"547763","name":"The Soho - Studio","bedroomCount":0,"bathroomCount":1,'
+            '"priceFrom":null,"available":false,"cmsPriceValueFrom":"$undefined"}')
+    priced = ('{"id":"2","name":"Beech Deluxe - 2 Bed, 3 Bath","bedroomCount":2,"bathroomCount":3,'
+              '"priceFrom":{"amountMinor":189900,"currency":"USD"},"available":true,"cmsPriceValueFrom":"$undefined"}')
+    html = "<script>self.__next_f.push([1," + json.dumps(sold + priced) + "])</script>"
+    real = HX.fetch
+    HX.fetch = lambda url, timeout=30: html
+    try:
+        rows = LA.yugo_rsc("https://yugo.com/en-us/example/rooms", {})
+    finally:
+        HX.fetch = real
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    soho = by["The Soho - Studio"]
+    assert soho["base_rent"] == "" and soho["availability"] == "SOLD OUT"
+    assert soho["price_status"] == "not_publicly_listed" and soho["beds"] == 0
+    beech = by["Beech Deluxe - 2 Bed, 3 Bath"]
+    assert beech["base_rent"] == 1899 and beech["availability"] == "Available"
+    assert beech["price_status"] == "listed" and beech["beds"] == 2
+
+
+def test_penn_state_campus_and_fixed_pins():
+    sys.path.insert(0, str(ROOT / "tools" / "rmr-building-publisher"))
+    from publish_buildings import campus_ids
+    assert campus_ids("penn_state")[0] == "psu"
+    cfg = json.loads((ROOT / "data/penn_state/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    for slug in ("1210-n-atherton-st", "123-w-nittany-ave", "126-e-fairmount-ave"):
+        assert by[slug]["url"] == "http://www.noahsarkinvestments.com/properties.html"
+        assert by[slug]["params"]["strip_comments"] is True
+        assert by[slug]["backend"] == "text_rows"
+    for slug in ("309-w-beaver-ave", "marvin-gardens"):
+        assert by[slug]["url"] == "http://www.noahsarkinvestments.com/availability.html"
+        assert by[slug]["params"]["strip_comments"] is True
+    assert by["beaver-gardens"]["url"] == "http://beavergardens.com/Rates.html"
+    assert by["beaver-gardens"]["backend"] == "text_rows"
+    porch = by["the-porch"]
+    assert porch["url"] == "https://trouthousing.com/index.html"
+    assert porch["params"]["strip_comments"] is True
+    assert porch["params"]["patterns"][0]["pattern"].startswith("Completely rented for")
+    yugo = by["yugo-pinnacle-state-college"]
+    assert yugo["backend"] == "yugo_rsc"
+    assert yugo["url"] == "https://yugo.com/en-us/global/united-states-of-america/state-college-pa/pinnacle/rooms"
+    holds = json.loads((ROOT / "data/penn_state/holds.json").read_text())
+    assert len(holds) == 62
+    for slug in ("1210-n-atherton-st", "123-w-nittany-ave", "126-e-fairmount-ave", "309-w-beaver-ave",
+                 "marvin-gardens", "beaver-gardens", "the-porch", "yugo-pinnacle-state-college"):
+        assert slug not in holds
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0
