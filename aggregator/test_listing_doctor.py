@@ -750,6 +750,120 @@ def test_michigan_state_url_and_campus_pins():
     assert re.search(an["params"]["patterns"][1]["pattern"], ANDREA_TEXT)
 
 
+def test_howell_pin_reads_jonah_units_as_base_rent():
+    url = "https://howell.test/floorplans/"
+    unit = {
+        "floorplan_title": "S6", "apartment_number": "HOWE10F", "title": "#HOWE10F",
+        "bedrooms": "Studio", "bathrooms": "1", "square_feet": "520",
+        "rent_min": "3631", "available_display": "Available Now",
+        "thumbnail": {"src": "https://thehowellnyc.com/assets/images/s6.svg"},
+        "permalink": "/floorplans/unit-x/",
+        "price_entity": {"date": "2026-08-25", "pricingReflectFees": False,
+                         "adjusted": {"low_no_fees": "3631"}},
+    }
+    LA.HX._FETCH_CACHE[url] = _jonah_page({"units": [unit], "floorplans": [{"title": "S1"}]})
+    rows = LA.jonah_app_json(url, {})
+    assert len(rows) == 1
+    r = rows[0]
+    assert r["unit_or_floorplan_label"] == "S6 — #HOWE10F"
+    assert r["beds"] == "0" and r["baths"] == "1" and r["sqft"] == "520"
+    assert r["base_rent"] == 3631 and r["total_price_with_mandatory_fees"] == ""
+    assert r["price_basis"] == "base" and r["price_status"] == "listed"
+    assert r["availability"] == "Available Now — move-in 2026-08-25"
+    cfg = json.loads((ROOT / "data/nyu/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "the-howell")
+    assert pin["backend"] == "jonah_app_json" and pin["params"] == {}
+    assert pin["source_id"] == "src_fd19fcfa"
+    assert pin["url"] == "https://thehowellnyc.com/floorplans/"
+
+
+DIME_CSV = """id  ,name ,line,type,floor,currentState ,currentSubState  ,meshId  ,bedrooms,bathrooms,sqft,affordable, leaseStartDate,rent,description,recurringCharges,available,features,images
+18H,18H,H,,18,LEASE,Publish,apt_18h,2,2,875,Market,05/30/2025,7800,,70,8/10/26,,
+6A,6A,A,,6,LEASE,Publish,apt_6a,2,2,851,Market,05/23/2025,8150,,50,10/6/26,Private Terrace,
+OCC,OCC,X,,1,LEASE,Occupied,apt_occ,1,1,100,Market,,9999,,1,1/1/26,,
+BLANK,BLANK,X,,1,LEASE,Publish,apt_b,1,1,100,Market,,,,,1/1/26,,
+"""
+
+
+def test_livelease_csv_and_dime_pin():
+    import listing_adapters_extra as X
+    rows = X.livelease_rows_from_csv(DIME_CSV)
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"Unit 18H", "Unit 6A"}
+    h = by["Unit 18H"]
+    assert h["beds"] == "2" and h["baths"] == "2" and h["sqft"] == "875"
+    assert h["base_rent"] == 7800 and h["price_basis"] == "listed_unit"
+    assert h["availability"] == "available 8/10/26"
+    assert by["Unit 6A"]["base_rent"] == 8150 and "Private Terrace" in by["Unit 6A"]["availability"]
+    page, bundle = "https://livelease.test/", "https://livelease.test/assets/index-TEST.js"
+    LA.HX._FETCH_CACHE[page] = '<html><script type="module" src="/assets/index-TEST.js"></script></html>'
+    LA.HX._FETCH_CACHE[bundle] = "const SW=`" + DIME_CSV + "`;"
+    got = X.livelease_csv(page, {})
+    assert [r["unit_or_floorplan_label"] for r in got] == ["Unit 18H", "Unit 6A"]
+    cfg = json.loads((ROOT / "data/nyu/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "the-dime")
+    assert pin["backend"] == "livelease_csv" and pin["source_id"] == "src_820b05af"
+    assert pin["url"] == "https://livelease-dime.web.app/"
+
+
+def test_sightmap_priced_and_ludlow_pin():
+    import listing_adapters_extra as X
+    orig = LA.HX.sightmap
+    try:
+        LA.HX.sightmap = lambda url, params: [
+            LA.HX._row(unit_or_floorplan_label="APT 10A", base_rent="", price_status="not_publicly_listed"),
+            LA.HX._row(unit_or_floorplan_label="APT 10B", base_rent=4500, price_status="listed", price_basis="base"),
+        ]
+        priced = X.sightmap_priced("https://ludlow.test/", {"api_url": "x"})
+        assert [r["unit_or_floorplan_label"] for r in priced] == ["APT 10B"]
+        LA.HX.sightmap = lambda url, params: [
+            LA.HX._row(unit_or_floorplan_label="APT 10A", base_rent="", price_status="not_publicly_listed"),
+        ]
+        empty = X.sightmap_priced("https://ludlow.test/", {"api_url": "x", "empty_label": "none today"})
+        assert len(empty) == 1 and empty[0]["unit_or_floorplan_label"].startswith("(")
+        assert empty[0]["availability"] == "none today" and empty[0]["price_status"] == "not_publicly_listed"
+    finally:
+        LA.HX.sightmap = orig
+    cfg = json.loads((ROOT / "data/nyu/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "the-ludlow")
+    assert pin["backend"] == "sightmap_priced" and pin["source_id"] == "src_7ee7df97"
+    assert pin["url"] == "https://www.bozzuto.com/apartments-for-rent/ny/new-york/the-ludlow/floor-plans"
+    assert pin["params"]["api_url"] == "https://sightmap.com/app/api/v1/jlw0nrjrp2y/sightmaps/121179"
+
+
+def test_icon_222_link_between_address_and_bed():
+    import re
+    import listing_adapters_extra as X
+    cfg = json.loads((ROOT / "data/nyu/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "222-east-12th-street")
+    assert pin["source_id"] == "src_baf1a48f"
+    old = "222 East 12th Street East Village Studio $5,200/mo"
+    assert re.search(pin["params"]["patterns"][0]["pattern"], old).group("price") == "5,200"
+    hit = "https://icon.test/222-hit"
+    LA.HX._FETCH_CACHE[hit] = (
+        "<html><body>"
+        "<a href=\"https://iconrealtymgmt.com/listing/x\">222 East 12th Street</a>"
+        "<div>East Village</div><div>Studio convertible One Bedroom</div><div>$4,250/mo.</div>"
+        "<a href=\"https://iconrealtymgmt.com/listing/y\">222 East 12th Street</a>"
+        "<div>East Village</div><div>One Bedroom</div><div>$4,100/mo.</div>"
+        "</body></html>"
+    )
+    rows = X.text_rows(hit, pin["params"])
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"Studio convertible One Bedroom", "One Bedroom"}
+    assert by["Studio convertible One Bedroom"]["base_rent"] == 4250 and by["Studio convertible One Bedroom"]["beds"] == "0"
+    assert by["One Bedroom"]["base_rent"] == 4100 and by["One Bedroom"]["beds"] == "1"
+    miss = "https://icon.test/222-miss"
+    LA.HX._FETCH_CACHE[miss] = (
+        "<html><body><p>1 - 36 of 36 listings</p>"
+        "<a href=\"https://iconrealtymgmt.com/listing/z\">441 East 9th Street</a>"
+        "<div>East Village</div><div>One Bedroom</div><div>$4,500/mo.</div></body></html>"
+    )
+    gone = X.text_rows(miss, pin["params"])
+    assert len(gone) == 1 and gone[0]["unit_or_floorplan_label"] == "(no active listings)"
+    assert gone[0]["price_status"] == "not_publicly_listed"
+
+
 ALIGHT_CARD = """<div id="floorplan-1" class="floorplan margin-pad">
   <div class="big-label">4B</div>
   <h2><span class="nobreak">4 Bedroom</span>, 4 Bath*</h2>

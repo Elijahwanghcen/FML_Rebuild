@@ -32,26 +32,18 @@
    "property_name": "The Ludlow",
    "address": "188 Ludlow St, New York, NY 10002",
    "building_type": "apartment",
-   "source_id": "src_25678da5",
-   "backend": "text_rows",
-   "url": "https://www.theludlownyc.com/floorplans/",
+   "source_id": "src_7ee7df97",
+   "backend": "sightmap_priced",
+   "url": "https://www.bozzuto.com/apartments-for-rent/ny/new-york/the-ludlow/floor-plans",
    "params": {
-    "patterns": [
-     {
-      "pattern": "(?P<name>Studio-[A-Z]|(?P<beds>\\d) Bed (?P<baths>\\d) Bath- ?[A-Z])\\b",
-      "beds": "0"
-     }
-    ],
-    "price_basis": "base",
-    "fetch": "render",
-    "empty_label": "page loaded; no apartment of this building is listed today",
-    "note": "0 available today"
+    "api_url": "https://sightmap.com/app/api/v1/jlw0nrjrp2y/sightmaps/121179",
+    "empty_label": "SightMap loaded; no unit is listed with a rent today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Building's own floor-plan page; nothing available today"
+   "note": "theludlownyc.com has no DNS address (SOA only, 2026-12-18). Bozzuto floor-plans page embeds this SightMap. Priced units only; an unpriced unit stack is one empty row."
   },
   {
    "objectID": "the-essex",
@@ -4177,29 +4169,29 @@
    "property_name": "222 East 12th Street",
    "address": "222 E 12th St, New York, NY 10003",
    "building_type": "apartment",
-   "source_id": "src_e33cdf91",
+   "source_id": "src_baf1a48f",
    "backend": "text_rows",
    "url": "https://iconrealtymgmt.com/search?visible=1&start=0&all=1",
    "params": {
     "patterns": [
      {
-      "pattern": "222 East\\ 12th\\ Street [A-Z][A-Za-z ]+? (?P<name>Studio(?: convertible One Bedroom)?) \\$(?P<price>[\\d,]+)/mo",
+      "pattern": "222 East\\ 12th\\ Street(?:\\]\\([^)]*\\))? [A-Z][A-Za-z ]+? (?P<name>Studio(?: convertible One Bedroom)?) \\$(?P<price>[\\d,]+)/mo",
       "beds": "0"
      },
      {
-      "pattern": "222 East\\ 12th\\ Street [A-Z][A-Za-z ]+? (?P<name>One Bedroom) \\$(?P<price>[\\d,]+)/mo",
+      "pattern": "222 East\\ 12th\\ Street(?:\\]\\([^)]*\\))? [A-Z][A-Za-z ]+? (?<![Cc]onvertible )(?P<name>One Bedroom) \\$(?P<price>[\\d,]+)/mo",
       "beds": "1"
      },
      {
-      "pattern": "222 East\\ 12th\\ Street [A-Z][A-Za-z ]+? (?P<name>Two Bedroom) \\$(?P<price>[\\d,]+)/mo",
+      "pattern": "222 East\\ 12th\\ Street(?:\\]\\([^)]*\\))? [A-Z][A-Za-z ]+? (?P<name>Two Bedroom) \\$(?P<price>[\\d,]+)/mo",
       "beds": "2"
      },
      {
-      "pattern": "222 East\\ 12th\\ Street [A-Z][A-Za-z ]+? (?P<name>Three Bedroom) \\$(?P<price>[\\d,]+)/mo",
+      "pattern": "222 East\\ 12th\\ Street(?:\\]\\([^)]*\\))? [A-Z][A-Za-z ]+? (?P<name>Three Bedroom) \\$(?P<price>[\\d,]+)/mo",
       "beds": "3"
      },
      {
-      "pattern": "222 East\\ 12th\\ Street [A-Z][A-Za-z ]+? (?P<name>Four Bedroom) \\$(?P<price>[\\d,]+)/mo",
+      "pattern": "222 East\\ 12th\\ Street(?:\\]\\([^)]*\\))? [A-Z][A-Za-z ]+? (?P<name>Four Bedroom) \\$(?P<price>[\\d,]+)/mo",
       "beds": "4"
      }
     ],
@@ -4211,7 +4203,7 @@
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Icon Realty's own listings, rows at this address"
+   "note": "Icon Realty search, rows at this address. 2026-12-18 the page says 1-36 of 36 and this address is not among them. Patterns allow the markdown link the cards now put between the address and the bed type."
   },
   {
    "objectID": "128-second-avenue",
@@ -6339,26 +6331,15 @@
    "property_name": "The Howell",
    "address": "84 William St, New York, NY 10038",
    "building_type": "apartment",
-   "source_id": "src_6c0087d7",
-   "backend": "text_rows",
+   "source_id": "src_fd19fcfa",
+   "backend": "jonah_app_json",
    "url": "https://thehowellnyc.com/floorplans/",
-   "params": {
-    "patterns": [
-     {
-      "pattern": "View Floorplan (?P<name>\\w+) (?:(?P<beds>\\d) beds?|Studio) (?P<baths>[\\d.]+) baths? (?P<sqft>[\\d,]+) sq",
-      "beds": "0"
-     }
-    ],
-    "price_basis": "base",
-    "fetch": "render",
-    "empty_label": "page loaded; no apartment of this building is listed today",
-    "note": "no rent on the page"
-   },
+   "params": {},
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Building's own floor-plan page; no rents shown"
+   "note": "Jonah jd-fp-data-script-app on the floor-plans page. Available units carry rent_min; pricingReflectFees is false, so that figure is the base rent."
   },
   {
    "objectID": "anagram-nomad",
@@ -6380,26 +6361,17 @@
    "property_name": "The Dime",
    "address": "275 S 5th St, Brooklyn, NY 11211",
    "building_type": "apartment",
-   "source_id": "src_8f808b30",
-   "backend": "text_rows",
+   "source_id": "src_820b05af",
+   "backend": "livelease_csv",
    "url": "https://livelease-dime.web.app/",
    "params": {
-    "patterns": [
-     {
-      "pattern": "(?P<name>Unit \\w+) \\$(?P<price>[\\d,]+) (?:(?P<beds>\\d) Beds?|Studio) \\(img: bath\\) (?P<baths>[\\d.]+) Bath",
-      "beds": "0"
-     }
-    ],
-    "price_basis": "listed_unit",
-    "fetch": "render",
-    "empty_label": "page loaded; no apartment of this building is listed today",
-    "no_page_images": true
+    "empty_label": "page loaded; no apartment of this building is listed today"
    },
    "extractor_type": "http",
    "source_type": "official_site",
    "locked": true,
    "locked_from": "nyu_live_verified_2026-12-15",
-   "note": "Availability widget embedded on the building's own site (residences.thedime.com/rental-availabilities)"
+   "note": "UrbanMix LiveLease shell. The unit CSV is in the /assets/index-*.js module the page loads. Rent is the shown price; recurringCharges is not added."
   },
   {
    "objectID": "7-dey",

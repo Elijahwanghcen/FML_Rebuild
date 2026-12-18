@@ -94,6 +94,10 @@ DOM backends (`entrata_pp` and the other names in `DOM_BACKENDS`) go through `no
 | Saddlewood Club (`saddlewood-club`) | `text_plan_live` returned 3 unpriced rows. The rents ($899, $999, $1,149) are still on the page. | Rent-pair reader inside `text_plan_live`. |
 | Sterling College Station (`sterling-college-station`) | `jonah_detail_json` stored `rent_min` blank and "0 available" for every plan. The list page prints Starting at $1,209 and the other ten starts. | `jonah_app_json`. Card price fills a blank JSON rent only. |
 | University Trails (`university-trails`) | Scrape has plans and no prices. | Confirmed removed. `data-price-max="0"` on every card. Detail pages say Call for Pricing. No dollar amount on the floor-plans page. Pin stays `villas_wp`. No rent invented. |
+| The Howell (`the-howell`, NYU) | `text_rows` on `thehowellnyc.com/floorplans/` matched plan names and stored them unpriced (`note`: no rent on the page). The same HTML now embeds Jonah `jd-fp-data-script-app` with a `units` array. `pricingReflectFees` is false. `rent_min` equals `adjusted.low_no_fees`. | Pin `jonah_app_json` (the Elmhurst reader). 2026-12-18, six available units, `price_basis: base`. S6 — #HOWE10F, studio, 1 ba, 520 sqft, $3,631, Available Now, move-in 2026-08-25. S3 — #801, studio, 1 ba, 473, $3,812, move-in 2026-11-02. B4 — #504, 2/2, 1037, $7,085, move-in 2026-11-11. S7 — #903, studio, 1 ba, 559, $3,900, move-in 2026-11-20. A5 — #1402, 1/1, 747, $4,000, Available Dec 31. A5 — #1502, 1/1, 747, $5,262, Available Dec 31. Floor-plan SVGs on `thehowellnyc.com/assets/images/Greystar_TheHowell_*.svg`. `thehowellnyc.securecafe.com` stays a recorded bot-check host and was not requested. |
+| The Dime (`the-dime`, NYU) | `https://livelease-dime.web.app/` is HTTP 200 and is an empty `<div id="root">`. `text_rows` with `fetch: render` had nothing to read. The module `/assets/index-*.js` (building id `thedime`) bakes the unit table into a CSV template. The UI price is the `rent` column. `recurringCharges` is not added. `currentSubState` Occupied is hidden. | `livelease_csv` fetches the shell, then that module, and parses the CSV. 2026-12-18: Unit 18H 2/2 875 sqft $7,800 available 8/10/26; Unit 16F 1/1 562 $5,000 available 9/6/26; Unit 6B 1/1 580 $5,200 available 9/6/26; Unit 17B 1/1 575 $5,000 available 9/19/26; Unit 6A 2/2 851 $8,150 available 10/6/26, Private Terrace; Unit 10E 1/1 539 $5,250 available 10/9/26; Unit 18I 1/1 616 $5,425 available 10/22/26. `price_basis: listed_unit`. The favorites webhook on `chareny.n8n.urbanmix.tech` is a POST that emails a list. It was not called. |
+| The Ludlow (`the-ludlow`, NYU) | `www.theludlownyc.com` is NXDOMAIN. `theludlownyc.com` has an SOA (`ns09.gcd-dns.com`, serial `2026121703`) and no A record, on this resolver and on 8.8.8.8 and 1.1.1.1. The old `text_rows` pin cannot connect. | Bozzuto's floor-plans page is HTTP 200 and client-renders "Loading floorplans...". It embeds `https://sightmap.com/embed/1ywy8xq0vq0`, API `https://sightmap.com/app/api/v1/jlw0nrjrp2y/sightmaps/121179`, asset name The Ludlow, created 2026-12-18. 34 floor plans, 253 units. `show_pricing` is true and `price`, `display_price`, `display_full_price`, `total_price`, `total_display_price`, `available_on`, and `leasing_price_url` are null on every unit. `sightmap_priced` keeps priced units only. Today that is one row: `(no active listings)`, availability "SightMap loaded; no unit is listed with a rent today". |
+| 222 East 12th Street (`222-east-12th-street`, NYU) | Still `text_rows` on `https://iconrealtymgmt.com/search?visible=1&start=0&all=1`, which is HTTP 200 and says "1 - 36 of 36 listings". The address is not in the HTML. Cards now read `Address](listing url) Neighborhood Bed type $price/mo.`, so the old pattern, which wanted letters between the address and the bed type, would miss a unit that comes back. | Patterns allow an optional `](url)` after the address. "Studio convertible One Bedroom" does not also match the One Bedroom pattern. Live run 2026-12-18: one `(no active listings)` row. The other Icon pins were not edited. |
 
 ### The Deco — headers from this VM (2026-12-18, America/Chicago morning)
 
@@ -133,6 +137,52 @@ Body title `Access Denied` (a spinner page, not `Just a moment`).
 
 Box Chrome capture for the current parser: save the rendered OLL page as `data/ohio_state/chrome_pages/the-deco.html` and run `aggregator/rescue_from_page.py ohio_state the-deco realpage_oll`. Do not click a challenge.
 
+## NYU batch, 2026-12-18 (America/Chicago)
+
+Plain HTTP with `common.UA`. No challenge was solved. `alginny.com` and every other `publish_hold` building were not requested and were not edited. `*.securecafe.com` hosts already recorded as bot-check pages were not requested.
+
+### Equity Residential — box Chrome HTML capture
+
+All 11 property pages are HTTP 403 from this VM. `Server: cloudflare`, `cf-mitigated: challenge`, title `Just a moment...`. There is no off-portal unit feed on a host this VM can read.
+
+- `https://www.equityapartments.com/robots.txt` is HTTP 200 and only disallows `/roommates/profile`, `/roommates/matches`, and `/guestcard`.
+- `https://www.equityapartments.com/sitemap.xml` is the same HTTP 403 challenge.
+- `https://api.eqr.com/` is HTTP 403, body "The requested URL was rejected" (an F5 block page, not a unit catalog).
+
+Capture each rendered property page in box Chrome. Do not click the challenge.
+
+| Building | URL |
+|---|---|
+| 71 Broadway | `https://www.equityapartments.com/new-york-city/financial-district/71-broadway-apartments` |
+| Parc East | `https://www.equityapartments.com/new-york-city/gramercy-park-murray-hill/parc-east-apartments` |
+| 600 Washington | `https://www.equityapartments.com/new-york-city/west-village/600-washington-apartments` |
+| 777 6th Avenue | `https://www.equityapartments.com/new-york-city/chelsea/777-6th-avenue-apartments` |
+| Beatrice | `https://www.equityapartments.com/new-york-city/chelsea/beatrice-apartments` |
+| Prism at Park Avenue South | `https://www.equityapartments.com/new-york-city/nomad/prism-at-park-avenue-south-apartments` |
+| The Brooklyner | `https://www.equityapartments.com/new-york-city/brooklyn/the-brooklyner-apartments` |
+| 180 Montague | `https://www.equityapartments.com/new-york-city/brooklyn-heights/180-montague-apartments` |
+| Atelier | `https://www.equityapartments.com/new-york/brooklyn/atelier-apartments` |
+| The Pier | `https://www.equityapartments.com/new-york-city/jersey-city/the-pier-apartments` |
+| 70 Greene | `https://www.equityapartments.com/new-york-city/jersey-city/70-greene-apartments` |
+
+### Heritage Collection — hard SiteGround CAPTCHA
+
+Each of these is HTTP 202, `Content-Type: text/html`, `Server: nginx`, body a meta refresh to `/.well-known/sgcaptcha/?r=<path>` plus a `y=` challenge parameter. `https://hericollny.com/.well-known/sgcaptcha/?r=%2Fapartments%2Ftwo-bedroom-w3%2F` is HTTP 200, `noindex`, and a `<noscript>` refresh to `/.well-known/captcha/?r=...`. That is an interactive SiteGround captcha. It was not solved. `www.hericollny.com` is the same HTTP 202. `https://hericollny.com/wp-json/wp/v2/pages?per_page=1`, `/feed/`, and `/sitemap.xml` are HTTP 202 to the same captcha. There is no unblocked feed.
+
+| Building | URL | Status |
+|---|---|---|
+| Heritage 133 West 3rd | `https://hericollny.com/apartments/two-bedroom-w3/` | HTTP 202 → `/.well-known/sgcaptcha/?r=%2Fapartments%2Ftwo-bedroom-w3%2F` |
+| Heritage 35 East 7th | `https://hericollny.com/apartments/two-bedroom-e7/` | HTTP 202 → `/.well-known/sgcaptcha/?r=%2Fapartments%2Ftwo-bedroom-e7%2F` |
+| Heritage 111 East 39th | `https://hericollny.com/apartments/two-bedroom-e39/` | HTTP 202 → `/.well-known/sgcaptcha/?r=%2Fapartments%2Ftwo-bedroom-e39%2F` |
+
+A box Chrome capture only helps if that Chrome is not shown the captcha. An interactive check stops the property.
+
+### Journal Squared — origin HTTP 500, not a challenge
+
+`https://journalsquared.com/availabilities/` is HTTP 301 to `https://www.journalsquared.com/availabilities/`. That URL is HTTP 500. The body is the WordPress critical-error page (`wp-die-message`, "There has been a critical error on this website"), title still "Availabilities - Journal Squared". The homepage is HTTP 200 with the same UA. `https://www.journalsquared.com/wp-json/` is HTTP 200 and has no unit route (`availability_category` only). Page id 127 (`slug` `availabilities`) returns id, slug, title, and excerpt; `content` is HTTP 500. `/availabilities/unit/` is HTTP 500. `/property/00j1/`, `/property/00j2/`, and `/property/00j3/` are HTTP 200 and contain no `$` prices. `journalsquared.securecafe.com` is already in `blocked_hosts.json` as a bot-check page and was not requested.
+
+This is not a Cloudflare challenge and not a SiteGround captcha. A box Chrome capture has unit HTML only if that Chrome renders the unit list. If it shows the same WordPress critical error, there is nothing to capture. The pin stays on `text_rows` at `https://journalsquared.com/availabilities/`.
+
 ## Patterns
 
 - **Jonah app JSON (`jonah_app_json`).** A Jonah redesign can keep a `/floorplans/` path and drop RealPage. If the listing HTML contains `id="jd-fp-data-script-app"` and a `units` array, read that document. One request, no 2-second hop per plan. Leave `jonah_detail_json` on sites whose prices exist only in `jd-fp-data-script-resource` on each plan page. When `pricingReflectFees` is true, store `rent_min` as `total_price_with_mandatory_fees` (`price_basis: total`) and `adjusted.low_no_fees` as `base_rent`.
@@ -152,3 +202,8 @@ Box Chrome capture for the current parser: save the rendered OLL page as `data/o
 - **apts247 http reset.** Sierra Condos and Canyon Village answer on `https://www.<host>/floorplans/` (JSON-LD offers, HTTP 200). The cleartext URL is what the refresh reported as `Remote end closed connection`. Pin the https URL the host redirects to. From this VM, Python followed the http 301 and got 200 once; the pins no longer depend on that hop.
 - **SiteGround `sgcaptcha` is not an empty floor-plan page.** Cherry Street `https://cherrystreetapts.com/rates-floorplans/` is HTTP 202, a meta refresh to `/.well-known/sgcaptcha/`. There is no `.floorplan-cards` in that body. Real Chrome clears that background JS check on its own, with no interactive CAPTCHA. The rendered page is `data/texas_am/chrome_pages/cherry-street.html`. `gogetter_wc_floorplans` with `params.page_file` (or a checked-in `html_files` entry) parses that capture when plain HTTP returns the 202 shell, and still opens the live page when SiteGround serves the cards. Do not solve the check.
 - **LeaseLeads `data-price-max="0"` plus "Call for Pricing".** University Trails' floor-plan cards and the 1x1 / 2x2 / 3x3 / 4x4 detail pages have no dollar amount. The rents were taken off the public page. Leave the pin on `villas_wp` and do not invent a price.
+- **LiveLease CSV (`livelease_csv`).** `livelease-*.web.app` returns HTTP 200 and an empty `#root`. The unit table is a CSV template literal in the `/assets/index-*.js` module the shell loads (`id,name,line,...,rent,...,available,features`). `rent` is the price the UI shows. Do not add `recurringCharges`. Skip `currentSubState` Occupied and a blank rent. The building id in The Dime's bundle is `thedime`. Do not POST the n8n favorites webhook.
+- **SightMap with `show_pricing: true` and every price null (`sightmap_priced`).** Different from the DTN case above: the payload can say `show_pricing: true` and still leave `price`, `display_price`, `display_full_price`, `total_price`, `total_display_price`, and `leasing_price_url` null, with `available_on` null too. That is the whole unit stack, not a priced vacancy list. `sightmap_priced` returns priced units only, or one `(no active listings)` row. Do not emit one unpriced row per unit.
+- **Icon search cards.** `to_text` now puts a markdown link between the street and the neighborhood: `222 East 12th Street](https://iconrealtymgmt.com/listing/...) East Village Studio $5,200/mo`. Allow an optional `](...)` after the address. A "Studio convertible One Bedroom" line must not also match the One Bedroom pattern (`(?<![Cc]onvertible )`).
+- **Equity Residential from a cloud VM.** `www.equityapartments.com` property pages and `sitemap.xml` are Cloudflare `Just a moment` (HTTP 403, `cf-mitigated: challenge`). `robots.txt` is HTTP 200 and names no unit API. `api.eqr.com` rejects unauthenticated requests. There is no public JSON feed. Capture the rendered property page in box Chrome. Do not solve the challenge.
+- **SiteGround `sgcaptcha`.** HTTP 202 with a meta refresh to `/.well-known/sgcaptcha/?r=<path>` is an interactive captcha (the captcha URL itself is HTTP 200 and points `<noscript>` at `/.well-known/captcha/`). WordPress `/wp-json/`, `/feed/`, and `/sitemap.xml` on the same host get the same 202. Stop. Do not solve it.

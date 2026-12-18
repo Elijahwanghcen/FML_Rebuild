@@ -37,7 +37,9 @@ Third pass (ASU / UCF / OSU, 2026-12-14):
 | mri_prospectconnect | MRI ProspectConnect availability search (POST /Search/Search): unit types, monthly rent range, plan image |
 | text_rows (added) | fetch "pdf_text" (PDF text layer, OCR fallback) and params.pdf_link (follow the site's link to the PDF) |
 """
+import csv
 import html as _html
+import io
 import json
 import re
 
@@ -3040,6 +3042,84 @@ def rentable_units(url, params):
 
 
 HX.EXTRACTORS["rentable_units"] = rentable_units
+
+
+def livelease_rows_from_csv(text):
+    """Rows from the unit table baked into a LiveLease bundle.
+
+    The Dime widget (livelease-dime.web.app, 2026-12-18) does not render prices into the HTML shell.
+    The Vite bundle holds one CSV template: rent is the number the UI shows, currentSubState Occupied is
+    hidden, and recurringCharges is not added to that rent. Header cells are trimmed the same way the
+    bundle's CSV parser trims them."""
+    reader = csv.reader(io.StringIO((text or "").strip()))
+    try:
+        header = [h.strip() for h in next(reader)]
+    except StopIteration:
+        return []
+    rows = []
+    for rec in reader:
+        if not any(c.strip() for c in rec):
+            continue
+        d = {header[i]: (rec[i].strip() if i < len(rec) else "") for i in range(len(header))}
+        if d.get("currentSubState", "").lower() == "occupied":
+            continue
+        rent = _num_or_blank(d.get("rent"))
+        if rent == "":
+            continue
+        name = d.get("name") or d.get("id") or ""
+        avail = d.get("available") or ""
+        feat = d.get("features") or ""
+        note = "; ".join(x for x in [f"available {avail}" if avail else "", feat] if x)
+        rows.append(HX._row(
+            unit_or_floorplan_label=f"Unit {name}",
+            beds=_bed_norm(d.get("bedrooms") or ""),
+            baths=d.get("bathrooms") or "",
+            sqft=(d.get("sqft") or "").replace(",", ""),
+            base_rent=rent, price_basis="listed_unit",
+            availability=note or "listed unit",
+            price_status="listed"))
+    return rows
+
+
+def _livelease_csv_text(js):
+    m = re.search(r"`(id\s*,name\s*,line,type,floor,currentState[\s\S]*?)`", js or "")
+    if not m:
+        raise RuntimeError("livelease bundle has no unit CSV")
+    return m.group(1)
+
+
+def livelease_csv(url, params):
+    """UrbanMix LiveLease shell (The Dime). Fetch the HTML, then the /assets/index-*.js module it points at,
+    and read the unit CSV in that module. One plain HTTP pair. No browser."""
+    from urllib.parse import urljoin
+    html = HX.fetch(url)
+    m = re.search(r'src="([^"]*?/assets/index-[^"]+\.js)"', html or "")
+    if not m:
+        raise RuntimeError(f"livelease page has no bundle: {url}")
+    js = HX.fetch(urljoin(url, m.group(1)))
+    rows = livelease_rows_from_csv(_livelease_csv_text(js))
+    if not rows:
+        return [_no_listings(params.get("empty_label") or "page loaded; no apartment of this building is listed today")]
+    return rows
+
+
+HX.EXTRACTORS["livelease_csv"] = livelease_csv
+
+
+def sightmap_priced(url, params):
+    """SightMap units that actually carry a rent.
+
+    The Ludlow's map (2026-12-18) lists the whole unit stack with price, display_price, and available_on
+    null on every unit. The stock sightmap reader would emit one unpriced row per unit. Keep priced units
+    only; when none have a rent, one '(no active listings)' row."""
+    rows = HX.sightmap(url, params)
+    priced = [r for r in rows if r.get("price_status") == "listed" and r.get("base_rent") not in ("", None)]
+    if priced:
+        return priced
+    return [_no_listings(params.get("empty_label") or "feed loaded; no apartment is listed with a rent today")]
+
+
+HX.EXTRACTORS["sightmap_priced"] = sightmap_priced
 
 
 def university_partners_rows(html, url, params):
