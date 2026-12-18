@@ -1538,6 +1538,89 @@ def test_penn_state_campus_and_fixed_pins():
         assert slug not in holds
 
 
+LYRIC_HEADINGS = """
+One Bedroom A4 - 1 Bed - 1 Bath - 539 Sq. Ft. 4 Available One bedroom apartment. Starting at $2,281.00
+Studio A1 - Studio - 1 Bath - 475- to 491 Sq. Ft. 2 Available Starting at $1,645.00
+Townhome TH5 - 2 Bed - 2.25 Bath - 1,145 Sq. Ft. Call for details
+One Bedroom A4 $2,281.00 to-$3,403.00/ month
+"""
+
+
+def test_lyric_heading_cards_and_empty_dom_stdout():
+    rows = LA.rentcafe_heading_rows(LYRIC_HEADINGS)
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"One Bedroom A4", "Studio A1", "Townhome TH5"}
+    a4 = by["One Bedroom A4"]
+    assert a4["beds"] == "1" and a4["baths"] == "1" and a4["sqft"] == "539"
+    assert a4["base_rent"] == 2281 and a4["price_status"] == "listed"
+    assert a4["availability"] == "4 available"
+    studio = by["Studio A1"]
+    assert studio["beds"] == "0" and studio["sqft"] == "475" and studio["base_rent"] == 1645
+    th5 = by["Townhome TH5"]
+    assert th5["beds"] == "2" and th5["baths"] == "2.25" and th5["sqft"] == "1145"
+    assert th5["base_rent"] == "" and th5["price_status"] == "not_publicly_listed"
+    assert LA.rentcafe_heading_rows("Performing security verification Just a moment") == []
+    empty = LA._dom_json("", "Cannot find module 'playwright'")
+    assert empty["rows"] == [] and empty["status"].startswith("error:")
+    assert "playwright" in empty["status"]
+    parsed = LA._dom_json('noise\n{"status":"no_rows","rows":[],"text":"One Bedroom A4 1 Bed 1 Bath 539 Sq. Ft. 1 Available Starting at $2,281.00"}', "")
+    assert parsed["status"] == "no_rows" and "One Bedroom A4" in parsed["text"]
+
+
+def test_washington_campus_and_fixed_pins():
+    import ssl
+    sys.path.insert(0, str(ROOT / "tools" / "rmr-building-publisher"))
+    from publish_buildings import campus_ids
+    assert campus_ids("washington")[0] == "uw"
+    cfg = json.loads((ROOT / "data/washington/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    https = {
+        "50th-roosevelt": "https://www.50throosevelt.com/",
+        "muriel-s-landing": "https://www.murielslanding.com/floorplans/",
+        "savanna-apartments": "https://savannaseattle.com/",
+        "lavender-apartments": "https://www.lavenderapartments.com/floorplans.html",
+        "viola-apartments": "https://www.violaseattle.com/floorplans.html",
+        "lavita-apartments": "https://lavitaapartments.com/floor_plans/index.html",
+        "heatherfield-apartments": "https://www.roofield.com/heatherfield-available",
+    }
+    for oid, url in https.items():
+        assert by[oid]["url"] == url and by[oid]["url"].startswith("https://")
+        assert by[oid]["backend"] == "text_rows"
+    acacia = by["acacia-court-apartments"]
+    assert acacia["url"] == "https://acaciaseattle.com/"
+    assert acacia["params"]["insecure_tls"] is True
+    assert all(u.startswith("https://acaciaseattle.com/apartments/floor-plans/") for u in acacia["params"]["urls"])
+    assert len(acacia["params"]["urls"]) == 6
+    # a private unverified context does not change the process default
+    private = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    private.check_hostname = False
+    private.verify_mode = ssl.CERT_NONE
+    assert ssl.create_default_context().verify_mode == ssl.CERT_REQUIRED
+    assert private.verify_mode == ssl.CERT_NONE
+    gilman = by["gilman-apartments-u-district-student-housing-lakeview"]
+    assert gilman["url"] == "https://www.thegilmanseattle.com/floorplans"
+    assert "udistrictstudenthousing.com" not in gilman["url"]
+    for oid, rel in (
+        ("square-one-apartments", "data/washington/chrome_pages/square-one-apartments.html"),
+        ("lane-apartments", "data/washington/chrome_pages/lane-apartments.html"),
+    ):
+        pin = by[oid]
+        assert pin["backend"] == "equity_units" and pin["extractor_type"] == "http"
+        assert pin["params"]["html_files"] == [rel]
+        assert (ROOT / rel).is_file()
+        assert not saved_html_banned(pin)
+    sq = LA.HX.EXTRACTORS["equity_units"](by["square-one-apartments"]["url"], LA._abs_params(by["square-one-apartments"]["params"]))
+    lane = LA.HX.EXTRACTORS["equity_units"](by["lane-apartments"]["url"], LA._abs_params(by["lane-apartments"]["params"]))
+    sq_prices = sorted(r["base_rent"] for r in sq)
+    lane_prices = sorted(r["base_rent"] for r in lane)
+    assert len(sq) == 5 and sq_prices == [1695, 1883, 1995, 2039, 2559]
+    assert all("Income" not in r["unit_or_floorplan_label"] for r in sq)
+    assert sq[0]["price_basis"] == "listed_unit" and sq[0]["beds"] in ("0", "1", "2")
+    assert len(lane) == 11 and lane_prices[0] == 1325 and lane_prices[-1] == 2890
+    assert 1502 not in lane_prices  # MFTE studio
+    assert all(r["price_status"] == "listed" for r in sq + lane)
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0

@@ -363,12 +363,29 @@ def _dom(cand, env_extra):
     npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
     script = REBUILD_DOM_JS.get(cand["backend"], DOM_JS)
     # ua_preload.js swaps the byte-copied dom_extract.js's Chrome/126 UA for common.UA (FML_UA)
-    out = subprocess.run(["node", "--require", str(Path(__file__).resolve().parent / "ua_preload.js"), str(script),
-                          cand["backend"], cand["url"], json.dumps(cand["params"])],
-                         capture_output=True, text=True, timeout=480,
-                         env={**os.environ, "NODE_PATH": npm_root, **env_extra}).stdout
-    j = json.loads(out.strip().splitlines()[-1])
-    return j.get("rows", []), j.get("status", "ok")
+    proc = subprocess.run(["node", "--require", str(Path(__file__).resolve().parent / "ua_preload.js"), str(script),
+                           cand["backend"], cand["url"], json.dumps(cand["params"])],
+                          capture_output=True, text=True, timeout=480,
+                          env={**os.environ, "NODE_PATH": npm_root, **env_extra})
+    j = _dom_json(proc.stdout, proc.stderr)
+    rows = j.get("rows") or []
+    if not rows and cand.get("backend") == "rentcafe_cards" and j.get("text") and j.get("status") != "blocked_bot_wall":
+        rows = rentcafe_heading_rows(j["text"])
+        if rows:
+            j["status"] = "ok"
+    return rows, j.get("status", "ok")
+
+
+def _dom_json(stdout, stderr):
+    """Last JSON line from a DOM script. Empty stdout is a crashed node process, not a parse of floor plans."""
+    lines = [ln for ln in (stdout or "").splitlines() if ln.strip()]
+    if not lines:
+        err = " ".join((stderr or "").split())
+        return {"status": f"error: {(err or 'no output')[:180]}", "rows": []}
+    try:
+        return json.loads(lines[-1])
+    except json.JSONDecodeError:
+        return {"status": f"error: {lines[-1][:180]}", "rows": []}
 
 
 def repo_rel(path):
@@ -1023,6 +1040,48 @@ def rentcafe_cards(h):
                             availability="starting price on the card" if rent != "" else "card shows no price (call for details)",
                             layout_image_url=img.group(1) if img else "",
                             price_status="listed" if rent != "" else "not_publicly_listed"))
+    return rows
+
+
+def rentcafe_heading_rows(text):
+    """RentCafe heading cards (The Lyric, 2026-12-18): the oculus data-floorplan-* anchors are gone.
+
+    Collapsed text is ``One Bedroom A4 1 Bed 1 Bath 539 Sq. Ft. 4 Available ... Starting at $2,281.00``
+    or ``Studio A1 Studio 1 Bath 475- to 491 Sq. Ft. ... Starting at $1,645.00`` or ``Call for details``.
+    The first number of a sqft range is stored. A later copy of the same plan name is dropped.
+    A missing price is not_publicly_listed. This does not run on a Cloudflare challenge page."""
+    t = " ".join((text or "").split())
+    if re.search(r"just a moment|performing security verification|cf-challenge", t[:500], re.I):
+        return []
+    rx = re.compile(
+        r"(?P<name>Studio [A-Z]\d+|One Bedroom(?: Den)? [A-Z]\d+|Two Bedroom(?: -)? [A-Z0-9][\w \-+]*?|Townhome TH\d+(?: \+ Den)?)"
+        r"\s+-?\s*(?P<beds>\d+|Studio)(?: Bed)?"
+        r"\s+-?\s*(?P<baths>[\d.]+) Bath"
+        r"\s+-?\s*(?P<sqft>[\d,]+)(?:- to [\d,]+)? Sq\. Ft\."
+        r"(?: (?P<avail>\d+) Available)?"
+        r"(?:(?!Starting at|Call for details).){0,700}?"
+        r"(?:Starting at \$(?P<price>[\d,]+\.\d\d)|Call for details)")
+    rows, seen = [], set()
+    for m in rx.finditer(t):
+        name = re.sub(r"\s+", " ", m.group("name")).strip(" -")
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        beds = "0" if m.group("beds").lower() == "studio" else m.group("beds")
+        price = HX._num(m.group("price")) if m.group("price") else ""
+        if price != "" and price < HX.MIN_PLAUSIBLE_RENT:
+            price = ""
+        avail = []
+        if m.group("avail"):
+            avail.append(f"{m.group('avail')} available")
+        if price == "":
+            avail.append("card shows no price (call for details)")
+        rows.append(HX._row(
+            unit_or_floorplan_label=name, beds=beds, baths=m.group("baths"),
+            sqft=m.group("sqft").replace(",", ""),
+            base_rent=price, price_basis="base" if price != "" else "",
+            availability="; ".join(avail),
+            price_status="listed" if price != "" else "not_publicly_listed"))
     return rows
 
 

@@ -4,7 +4,14 @@
 // carry data-floorplan-name / -size (beds) / -sqft ("696 -711") / -price ("1530 -1700").
 // Plain HTTP gets a 403 bot wall; headless Chromium loads the page. Same launch options as dom_extract.js
 // (DOM_PROFILE / DOM_HEADED / DOM_CHALLENGE_WAIT_S). Usage: node dom_rentcafe_cards.js <backend> <url> [paramsJSON]
-// Prints one JSON line: {"status": ..., "rows": [...]}.
+// Prints one JSON line: {"status": ..., "rows": [...], "text": ...}.
+// A crash still prints that line. Python used to read stdout.splitlines()[-1] and report
+// "list index out of range" when node died before printing (missing playwright, a thrown
+// price split). The heading-card text is included when the oculus attributes are absent.
+process.on('uncaughtException', (e) => {
+  console.log(JSON.stringify({ status: `error: ${String(e && e.message || e).slice(0, 180)}`, rows: [] }));
+  process.exit(0);
+});
 require('./shared_browser');   // attach to the one long-lived scrape Chrome (FML_SHARED_BROWSER=0: off)
 const { chromium } = require('playwright');
 
@@ -69,10 +76,17 @@ function row(kw) {
       return res;
     });
     for (const c of cards) {
-      const [lo, hi] = c.price.split('-').map((x) => parseFloat(x.replace(/[^\d.]/g, ''))).filter((x) => !Number.isNaN(x));
+      // "1645-1848", "$1,645.00 to-$1,848.00", and a missing attribute are all one low rent.
+      // "475- to 491" keeps the low sqft. A null attribute used to throw and, when node
+      // printed nothing, the Python side reported "list index out of range".
+      const rawPrice = String(c.price == null ? '' : c.price);
+      const nums = rawPrice.split(/-|–|—/).map((x) => parseFloat(String(x).replace(/[^\d.]/g, ''))).filter((x) => !Number.isNaN(x));
+      const lo = nums.length ? nums[0] : undefined;
+      const hi = nums.length > 1 ? nums[1] : undefined;
       const priced = lo !== undefined && lo >= 100;
+      const sqRaw = String(c.sqft == null ? '' : c.sqft);
       out.rows.push(row({
-        unit_or_floorplan_label: c.name, beds: c.beds, baths: c.baths, sqft: c.sqft.split('-')[0].trim(),
+        unit_or_floorplan_label: c.name, beds: c.beds, baths: c.baths, sqft: sqRaw.split('-')[0].replace(/[^\d]/g, ''),
         base_rent: priced ? lo : '', price_basis: priced ? 'base' : '',
         concessions_raw: c.banner,
         availability: [c.avail ? `${c.avail} available` : '', hi && hi !== lo ? `up to $${hi}` : ''].filter(Boolean).join(' — '),
@@ -80,7 +94,14 @@ function row(kw) {
         price_status: priced ? 'listed' : 'not_publicly_listed',
       }));
     }
-    if (!out.rows.length) out.status = 'no_rows';
+    if (!out.rows.length) {
+      // Newer RentCafe theme (The Lyric, 2026-12): headings and "Starting at $X" / "Call for details",
+      // no data-floorplan-* anchors. Python rentcafe_heading_rows reads this text.
+      out.status = 'no_rows';
+      try {
+        out.text = await page.evaluate(() => (document.body && document.body.innerText || '').slice(0, 200000));
+      } catch (e) { /* attribute pass already produced no rows */ }
+    }
   } catch (e) {
     out = { status: `error: ${String(e.message || e).slice(0, 200)}`, rows: [] };
   }
