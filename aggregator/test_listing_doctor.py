@@ -665,6 +665,95 @@ def test_icon_222_link_between_address_and_bed():
     assert gone[0]["price_status"] == "not_publicly_listed"
 
 
+ALIGHT_CARD = """<div id="floorplan-1" class="floorplan margin-pad">
+  <div class="big-label">4B</div>
+  <h2><span class="nobreak">4 Bedroom</span>, 4 Bath*</h2>
+  <h4 class="rate"><del class="rate-strikethrough"><sup>$</sup>705<span class="not-bold">*</span></del>
+    <span class="special-rates"><sup>$</sup>605<span class="not-bold">*</span></span></h4>
+  <span class="tier-contracts"> LIMITED SPACES</span>
+  <img src="https://alight-tempe.com/plan-4.jpg">
+</div>
+<div id="floorplan-1" class="floorplan margin-pad">
+  <div class="big-label">4B</div>
+  <h2><span class="nobreak">4 Bedroom</span>, 4 Bath*</h2>
+  <h4 class="rate"><del class="rate-strikethrough"><sup>$</sup>705</del> <span class="special-rates"><sup>$</sup>605</span></h4>
+</div>"""
+
+LARK_CARD = """<div id="floorplan-9" class="floorplan">
+  <h2>2 Bedroom<br>2 Bath*</h2>
+  <h4 class="rate"><del class="rate-strikethrough">$979</del> <span class="special-rates">$879</span></h4>
+  <span class="tier-contracts">LIMITED</span>
+</div>"""
+
+AIRO_JS = (
+    'plans:[{id:"plan-1b1b",name:"1-Bedroom, 1-Bath",badge:"All-Inclusive",'
+    'tagline:"Spacious 1-Bedroom, 1-Bath | All-Inclusive Utilities Included",price:"$1,455",'
+    'lease:"12-Month Lease",priceNote:"x",floorPlanImage:"/airo-assets/images/pages/floor-plans/1bed-1bath",'
+    'included:[{id:"inc1",item:"Water"}]},{id:"plan-2b2b",name:"2-Bedroom, 2-Bath",badge:"All-Inclusive",'
+    'tagline:"Spacious 2-Bedroom, 2-Bath | All-Inclusive Utilities Included",price:"$1,855",'
+    'lease:"12-Month Lease",priceNote:"x",floorPlanImage:"/airo-assets/images/pages/floor-plans/2bed-2bath"}]'
+)
+
+
+def test_ion_wp_rates_special_beats_struck_price():
+    rows = LA._ion_wp_rate_rows(ALIGHT_CARD + LARK_CARD, {"name_from": "big_label"})
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"4B", "2 Bedroom 2 Bath"}
+    four = by["4B"]
+    assert four["beds"] == "4" and four["baths"] == "4" and four["base_rent"] == 605
+    assert four["price_basis"] == "base" and "was $705" in four["concessions_raw"]
+    assert four["layout_image_url"].endswith("/plan-4.jpg")
+    assert "LIMITED SPACES" in four["availability"] and "per bed" in four["availability"]
+    two = by["2 Bedroom 2 Bath"]
+    assert two["beds"] == "2" and two["base_rent"] == 879 and "was $979" in two["concessions_raw"]
+    assert LA._bot_challenge("<html><title>Robot Challenge Screen</title>complete the captcha</html>")
+    assert LA.ion_wp_rates("https://uhtempe.com/rates-floorplans", {"html_files": [_write_challenge()]}) == []
+
+
+def _write_challenge():
+    p = Path(tempfile.mkdtemp()) / "challenge.html"
+    p.write_text("<html><title>Robot Challenge Screen</title>Please complete the captcha below</html>")
+    return str(p)
+
+
+def test_airo_bundle_plans():
+    rows = LA._airo_plans_from_js(AIRO_JS, "https://www.apacherock.com/floor-plans")
+    assert [(r["unit_or_floorplan_label"], r["beds"], r["baths"], r["base_rent"]) for r in rows] == [
+        ("Spacious 1-Bedroom, 1-Bath", "1", "1", 1455),
+        ("Spacious 2-Bedroom, 2-Bath", "2", "2", 1855),
+    ]
+    assert rows[0]["layout_image_url"] == "https://www.apacherock.com/airo-assets/images/pages/floor-plans/1bed-1bath"
+    assert "12-Month Lease" in rows[0]["availability"] and "all-inclusive" in rows[0]["availability"]
+    assert LA._airo_bundle_rows("https://example.test/", "<html><title>Ordinary</title></html>") is None
+
+
+def test_arizona_state_campus_and_fixed_pins():
+    sys.path.insert(0, str(ROOT / "tools" / "rmr-building-publisher"))
+    from publish_buildings import campus_ids
+    assert campus_ids("arizona_state")[0] == "asu"
+    cfg = json.loads((ROOT / "data/arizona_state/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    assert by["west-6th"]["url"] == "https://www.west6th.com/floor-plans/"
+    assert by["the-howe-apartments"]["url"] == "https://thehoweapartments.com/floorplans"
+    assert by["hayden-lane-apartments"]["url"] == "https://www.haydenlaneapts.com/floorplans/"
+    assert by["red-sea-grove-apartments"]["url"] == "https://redseagrove.com/availability/"
+    assert by["apache-rock-apartments"]["url"] == "https://www.apacherock.com/floor-plans"
+    assert by["apache-rock-apartments"]["backend"] == "hyphen_plan_lines"
+    for slug in ("volta-on-broadway", "the-retreat-at-rio-salado", "riverside"):
+        assert by[slug]["backend"] == "g5_graphql_floorplans"
+        assert by[slug]["params"]["location_urn"].startswith("g5-cl-")
+        assert "api_url" not in by[slug]["params"]
+    alight = by["alight-tempe"]
+    assert alight["backend"] == "ion_wp_rates" and alight["params"]["render"] is True
+    assert alight["params"]["name_from"] == "big_label"
+    # left alone
+    assert by["university-house-tempe"]["backend"] == "ion_wp"
+    assert by["university-house-tempe"]["url"] == "https://uhtempe.com/rates-floorplans"
+    assert by["suncadia-apartments"]["backend"] == "stacked_plan_lines"
+    assert "505-west" in by["suncadia-apartments"]["url"]
+    assert by["venture-on-wilson"]["backend"] == "appfolio_smart"
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0
