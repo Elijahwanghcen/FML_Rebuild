@@ -2615,7 +2615,8 @@ def ion_wp_rates(url, params):
     in concessions_raw. The DOM ion_wp parser reads only plans with options and takes the struck price. Per bed.
     params.html_files reads a checked-in capture. params.render reads the page after scripts (SiteGround's
     non-interactive check). params.name_from "big_label" uses the short code in .big-label (4B) as the plan name.
-    An interactive "complete the captcha" page returns no rows."""
+    An interactive "complete the captcha" page returns no rows. A page that already has floor-plan cards is
+    the rates page: SiteGround's cleared check leaves "sgcaptcha" in tracking-pixel referrers, and that is not a wall."""
     pages = [open(f, errors="replace").read() for f in (params.get("html_files") or []) if os.path.exists(f)]
     if pages:
         h = pages[0]
@@ -2623,9 +2624,18 @@ def ion_wp_rates(url, params):
         h = _rendered(url, selector=".floorplan h4.rate, .floorplan .fp-option-rates", wait_ms=25000)
     else:
         h = HX.fetch(url)
-    if _bot_challenge(h):
+    if _bot_challenge(h) and 'id="floorplan-' not in (h or ""):
         return []
     return _ion_wp_rate_rows(h, params)
+
+
+def _ion_baths(name):
+    """'4 Bath' -> '4', '4½ Bath' / '4 1/2 Bath' -> '4.5'. The heading uses U+00BD, not a decimal."""
+    m = re.search(r"(\d(?:\.\d+)?)(\s*(?:½|&frac12;|1/2))?\s*Bath", name or "", re.I)
+    if not m:
+        return ""
+    n = float(m.group(1)) + (0.5 if m.group(2) else 0)
+    return str(int(n)) if n.is_integer() else f"{n:g}"
 
 
 def _ion_wp_rate_rows(h, params):
@@ -2651,20 +2661,22 @@ def _ion_wp_rate_rows(h, params):
         shown = clean(big.group(1)) if params.get("name_from") == "big_label" and big and clean(big.group(1)) else name
         bb = re.search(r"(\d+)\s*Bed", name, re.I)
         beds = "0" if re.search(r"studio", name, re.I) else (bb.group(1) if bb else "")
-        ba = re.search(r"([\d.]+)\s*Bath", name, re.I)
+        baths = _ion_baths(name)
         scope = part[part.find("floorplan-images"):] if "floorplan-images" in part else part
         img = re.search(r'<img[^>]+src="([^"]+)"', scope)
         opts = re.findall(r'<div class="fp-option">(.*?)</div>\s*<div class="fp-option-rates">(.*?)</div>\s*</div>', part, re.S)
         status = re.search(r'tier-contracts[^"]*">([^<]*)<', part)
-        items = [(f"{shown} ({clean(o)})", r) for o, r in opts] or [(shown, (re.search(r'<h4 class="rate">(.*?)</h4>', part, re.S) or [None, ""])[1])]
+        # class is "rate" or "rate double-line" (struck price stacked under the special). Not "rate-select-title".
+        rate_h = re.search(r'<h4 class="rate(?:\s[^"]*)?">(.*?)</h4>', part, re.S)
+        items = [(f"{shown} ({clean(o)})", r) for o, r in opts] or [(shown, rate_h.group(1) if rate_h else "")]
         for label, block in items:
             cur, was = rate_of(block)
             st = re.search(r'tier-contracts[^"]*">([^<]*)<', block) or status
-            key = (label, beds, ba.group(1) if ba else "", cur)
+            key = (label, beds, baths, cur)
             if key in seen:          # the same list is printed again for the narrow layout
                 continue
             seen.add(key)
-            rows.append(HX._row(unit_or_floorplan_label=label, beds=beds, baths=ba.group(1) if ba else "",
+            rows.append(HX._row(unit_or_floorplan_label=label, beds=beds, baths=baths,
                                 base_rent=cur, price_basis="base" if cur != "" else "",
                                 concessions_raw=f"was ${int(was)} (struck through on the page)" if was != "" and cur != "" and was > cur else "",
                                 concessions_type="other" if was != "" and cur != "" and was > cur else "",
