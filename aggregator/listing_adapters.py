@@ -389,9 +389,67 @@ def _abs_params(params):
     params = dict(params or {})
     if isinstance(params.get("file"), str):
         params["file"] = resolve_repo_file(params["file"])
+    if isinstance(params.get("page_file"), str):
+        params["page_file"] = resolve_repo_file(params["page_file"])
     if params.get("html_files"):
         params["html_files"] = [resolve_repo_file(f) for f in params["html_files"]]
     return params
+
+
+def _checked_in_page(params):
+    """Repo chrome_pages path from params.page_file or params.html_files, if the file is on disk."""
+    from listing_post import is_checked_in_chrome_page, resolve_repo_file
+    params = params or {}
+    cands = []
+    if params.get("page_file"):
+        cands.append(params["page_file"])
+    cands.extend(params.get("html_files") or [])
+    for raw in cands:
+        if not is_checked_in_chrome_page(raw):
+            continue
+        path = raw if os.path.isabs(str(raw)) else resolve_repo_file(raw)
+        if os.path.isfile(path):
+            return path
+    return ""
+
+
+def _jsdom_node_path():
+    dest = os.environ.get("FML_JSDOM_PATH") or "/tmp/fml-jsdom/node_modules"
+    if (Path(dest) / "jsdom").is_dir():
+        return dest
+    root = "/tmp/fml-jsdom"
+    subprocess.check_call(["npm", "install", "--prefix", root, "jsdom@25", "--silent"])
+    return root + "/node_modules"
+
+
+def _parse_saved_dom(backend, html_path, page_url):
+    """Same parser dom_extract.js runs in the browser, against a checked-in capture. No Chrome."""
+    runner = Path(__file__).resolve().parent / "fixtures" / "run_dom_html.js"
+    env = {k: v for k, v in os.environ.items() if k != "NODE_OPTIONS"}
+    env["NODE_PATH"] = _jsdom_node_path()
+    out = subprocess.check_output(
+        ["node", str(runner), backend, str(html_path), page_url or ""],
+        env=env, text=True)
+    return json.loads(out).get("rows") or []
+
+
+def _siteground_captcha(url):
+    """True when plain HTTP gets SiteGround's 202 sgcaptcha shell (no interactive check was solved)."""
+    import urllib.error
+    import urllib.request
+    from common import UA
+    if not url:
+        return False
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            code, body = r.status, r.read(4096)
+    except urllib.error.HTTPError as e:
+        code, body = e.code, (e.read(4096) if e.fp else b"")
+    except Exception:
+        return False
+    text = body.decode("utf-8", "replace")
+    return code == 202 and "sgcaptcha" in text
 
 
 def _apply_lease_window(url, params):
@@ -425,6 +483,14 @@ def _run(cand):
     cand = dict(cand, params=_abs_params(cand.get("params")))
     if backend == "entrata_pp" and (cand.get("params") or {}).get("lease_window"):
         cand = dict(cand, url=_apply_lease_window(cand.get("url") or "", cand.get("params")))
+    # Gogetter on SiteGround: plain HTTP is a 202 /.well-known/sgcaptcha/ shell with no cards.
+    # A checked-in chrome_pages capture (the page after Chrome's own non-interactive check)
+    # is parsed with the same gogetter reader. The captcha is not solved here.
+    if backend == "gogetter_wc_floorplans":
+        cap = _checked_in_page(cand.get("params"))
+        if cap and _siteground_captcha(cand.get("url") or ""):
+            rows = _parse_saved_dom(backend, cap, cand.get("url") or "")
+            return rows, "ok" if rows else "no_rows"
     try:
         if backend in DOM_BACKENDS:
             rows, status = [], "not_run"

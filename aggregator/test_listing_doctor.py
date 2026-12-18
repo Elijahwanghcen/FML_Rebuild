@@ -460,6 +460,40 @@ EASTMARK = """<!DOCTYPE html><html><body>
 </body></html>"""
 
 
+def test_cherry_street_capture_prices_the_three_plans():
+    rel = "data/texas_am/chrome_pages/cherry-street.html"
+    page = ROOT / rel
+    assert page.is_file() and page.stat().st_size > 100000
+    url = "https://cherrystreetapts.com/rates-floorplans/"
+    rows = LA._parse_saved_dom("gogetter_wc_floorplans", str(page), url)
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"2 Bedroom, 2 Bath", "1 Bedroom, 1 Bath", "1 Bedroom, 1 Bath Deluxe"}
+    assert by["2 Bedroom, 2 Bath"]["beds"] == "2" and by["2 Bedroom, 2 Bath"]["baths"] == "2"
+    assert by["2 Bedroom, 2 Bath"]["base_rent"] == 779
+    assert by["1 Bedroom, 1 Bath"]["base_rent"] == 1299
+    assert by["1 Bedroom, 1 Bath Deluxe"]["base_rent"] == 1379
+    assert all(r["price_status"] == "listed" and r["price_basis"] == "base" for r in by.values())
+    cfg = json.loads((ROOT / "data/texas_am/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "cherry-street")
+    assert pin["backend"] == "gogetter_wc_floorplans"
+    assert pin["params"]["page_file"] == rel
+    assert not saved_html_banned(pin)
+    real = LA._siteground_captcha
+    LA._siteground_captcha = lambda _url: True
+    try:
+        from locked_scrape import scrape_property
+        got, status, ok = scrape_property(pin)
+    finally:
+        LA._siteground_captcha = real
+    assert status == "ok" and ok
+    names = {r["unit_or_floorplan_label"]: r["base_rent"] for r in got}
+    assert names == {
+        "2 Bedroom, 2 Bath": 779,
+        "1 Bedroom, 1 Bath": 1299,
+        "1 Bedroom, 1 Bath Deluxe": 1379,
+    }
+
+
 def test_eastmark_card_price_without_option_rows():
     parsed = entrata_rows(EASTMARK)
     assert parsed["variant"] == "A"
