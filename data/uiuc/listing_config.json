@@ -240,11 +240,15 @@
    "property_name": "Latitude",
    "address": "608 E University Ave, Champaign, IL",
    "building_type": "student_housing",
-   "source_id": "src_0df166ec",
-   "backend": "gogetter_wc_floorplans",
+   "source_id": "src_e972ca78",
+   "backend": "gogetter_wc_rates",
    "url": "https://latitude-champaign.com/rates-floorplans/",
-   "params": {},
-   "extractor_type": "dom",
+   "params": {
+    "html_files": [
+     "data/uiuc/chrome_pages/latitude.html"
+    ]
+   },
+   "extractor_type": "http",
    "locked": true,
    "source_type": "first_party_site",
    "locked_from": "uiuc_live_verified_2026-12-15"
@@ -6371,23 +6375,45 @@
    "property_name": "1006 W Springfield Ave",
    "address": "1006 W Springfield Ave, Urbana, IL",
    "building_type": "apartment",
-   "source_id": "src_d837734d",
+   "source_id": "src_8acb9928",
    "backend": "text_rows",
    "url": "https://baileyapartments.com/apartment/1006-w-springfield/",
    "params": {
     "fetch": "http",
+    "delay_s": 4,
     "no_page_images": true,
+    "section": [
+     "Property Layouts",
+     "Unit Details"
+    ],
     "patterns": [
      {
-      "pattern": "(?P<name>(?P<beds>\\d) bdrm / (?P<baths>\\d) bath)"
+      "pattern": "Unit Floorplan (?P<name>(?P<beds>\\d) bdrm / (?P<baths>\\d) bath)(?! [\u2013-] 1st)",
+      "note": "building page floor plan; the 2025-2026 price table lists this address Available with no monthly rent"
      }
-    ]
+    ],
+    "prefer": {
+     "backend": "text_rows",
+     "url": "https://baileyapartments.com/amenities/",
+     "params": {
+      "fetch": "http",
+      "delay_s": 4,
+      "patterns": [
+       {
+        "pattern": "1006 W Springfield (?P<beds>Efficiency|\\d) (?P<baths>Efficiency|[\\d.]+) \\$(?P<price>[\\d,]+)(?: - \\$(?P<price_hi>[\\d,]+))?",
+        "label": "{beds} Bedroom / {baths} Bath",
+        "price_basis": "advertised_range",
+        "note": "from the manager price table headed 2025-2026"
+       }
+      ]
+     }
+    }
    },
    "extractor_type": "http",
    "locked": true,
    "source_type": "first_party_site",
    "locked_from": "uiuc_live_verified_2026-12-15",
-   "evidence_note": "one-by-one check 2026-12-15: manager page prints layouts without a rent"
+   "evidence_note": "2026-12-18: the building page prints one floor plan, 1 bdrm / 1 bath, and no rent. The amenities price table lists 1006 as 1 bedroom / Efficiency, Available, with no monthly rent; a priced table row is used when one is printed. The page's floorplan file is 1010-W-Springfield-2-Bedroom, so it is not attached."
   },
   {
    "objectID": "205-e-healey-st",
