@@ -363,12 +363,29 @@ def _dom(cand, env_extra):
     npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
     script = REBUILD_DOM_JS.get(cand["backend"], DOM_JS)
     # ua_preload.js swaps the byte-copied dom_extract.js's Chrome/126 UA for common.UA (FML_UA)
-    out = subprocess.run(["node", "--require", str(Path(__file__).resolve().parent / "ua_preload.js"), str(script),
-                          cand["backend"], cand["url"], json.dumps(cand["params"])],
-                         capture_output=True, text=True, timeout=480,
-                         env={**os.environ, "NODE_PATH": npm_root, **env_extra}).stdout
-    j = json.loads(out.strip().splitlines()[-1])
-    return j.get("rows", []), j.get("status", "ok")
+    proc = subprocess.run(["node", "--require", str(Path(__file__).resolve().parent / "ua_preload.js"), str(script),
+                           cand["backend"], cand["url"], json.dumps(cand["params"])],
+                          capture_output=True, text=True, timeout=480,
+                          env={**os.environ, "NODE_PATH": npm_root, **env_extra})
+    j = _dom_json(proc.stdout, proc.stderr)
+    rows = j.get("rows") or []
+    if not rows and cand.get("backend") == "rentcafe_cards" and j.get("text") and j.get("status") != "blocked_bot_wall":
+        rows = rentcafe_heading_rows(j["text"])
+        if rows:
+            j["status"] = "ok"
+    return rows, j.get("status", "ok")
+
+
+def _dom_json(stdout, stderr):
+    """Last JSON line from a DOM script. Empty stdout is a crashed node process, not a parse of floor plans."""
+    lines = [ln for ln in (stdout or "").splitlines() if ln.strip()]
+    if not lines:
+        err = " ".join((stderr or "").split())
+        return {"status": f"error: {(err or 'no output')[:180]}", "rows": []}
+    try:
+        return json.loads(lines[-1])
+    except json.JSONDecodeError:
+        return {"status": f"error: {lines[-1][:180]}", "rows": []}
 
 
 def repo_rel(path):
@@ -1024,6 +1041,147 @@ def rentcafe_cards(h):
                             layout_image_url=img.group(1) if img else "",
                             price_status="listed" if rent != "" else "not_publicly_listed"))
     return rows
+
+
+def rentcafe_heading_rows(text):
+    """RentCafe heading cards (The Lyric, 2026-12-18): the oculus data-floorplan-* anchors are gone.
+
+    Collapsed text is ``One Bedroom A4 1 Bed 1 Bath 539 Sq. Ft. 4 Available ... Starting at $2,281.00``
+    or ``Studio A1 Studio 1 Bath 475- to 491 Sq. Ft. ... Starting at $1,645.00`` or ``Call for details``.
+    The first number of a sqft range is stored. A later copy of the same plan name is dropped.
+    A missing price is not_publicly_listed. This does not run on a Cloudflare challenge page."""
+    t = " ".join((text or "").split())
+    if re.search(r"just a moment|performing security verification|cf-challenge", t[:500], re.I):
+        return []
+    rx = re.compile(
+        r"(?P<name>Studio [A-Z]\d+|One Bedroom(?: Den)? [A-Z]\d+|Two Bedroom(?: -)? [A-Z0-9][\w \-+]*?|Townhome TH\d+(?: \+ Den)?)"
+        r"\s+-?\s*(?P<beds>\d+|Studio)(?: Bed)?"
+        r"\s+-?\s*(?P<baths>[\d.]+) Bath"
+        r"\s+-?\s*(?P<sqft>[\d,]+)(?:- to [\d,]+)? Sq\. Ft\."
+        r"(?: (?P<avail>\d+) Available)?"
+        r"(?:(?!Starting at|Call for details).){0,700}?"
+        r"(?:Starting at \$(?P<price>[\d,]+\.\d\d)|Call for details)")
+    rows, seen = [], set()
+    for m in rx.finditer(t):
+        name = re.sub(r"\s+", " ", m.group("name")).strip(" -")
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        beds = "0" if m.group("beds").lower() == "studio" else m.group("beds")
+        price = HX._num(m.group("price")) if m.group("price") else ""
+        if price != "" and price < HX.MIN_PLAUSIBLE_RENT:
+            price = ""
+        avail = []
+        if m.group("avail"):
+            avail.append(f"{m.group('avail')} available")
+        if price == "":
+            avail.append("card shows no price (call for details)")
+        rows.append(HX._row(
+            unit_or_floorplan_label=name, beds=beds, baths=m.group("baths"),
+            sqft=m.group("sqft").replace(",", ""),
+            base_rent=price, price_basis="base" if price != "" else "",
+            availability="; ".join(avail),
+            price_status="listed" if price != "" else "not_publicly_listed"))
+    return rows
+
+
+_FP_CONTAINER = re.compile(r'<div\b[^>]*\bid="fp-container-\d+"[^>]*>', re.I)
+_DIV_TOKEN = re.compile(r"<div\b|</div>", re.I)
+
+
+def _fp_container_blocks(h):
+    """Each #fp-container-N element. Div depth closes the card so the last one does not swallow the footer."""
+    blocks = []
+    for start in _FP_CONTAINER.finditer(h or ""):
+        depth = 0
+        for tok in _DIV_TOKEN.finditer(h, start.start()):
+            if tok.group(0).lower().startswith("<div"):
+                depth += 1
+            else:
+                depth -= 1
+                if depth == 0:
+                    blocks.append(h[start.start():tok.end()])
+                    break
+    return blocks
+
+
+def _saved_capture(params):
+    """First existing params.html_files page. None when the pin lists no files.
+
+    "" when it lists files and none are on disk: that is not a reason to open the
+    live URL. The Lyric's host answers Cloudflare 403, and headless Chrome stays
+    on Performing security verification."""
+    from listing_post import resolve_repo_file
+    files = (params or {}).get("html_files") or []
+    if not files:
+        return None
+    for f in files:
+        path = resolve_repo_file(f)
+        if os.path.exists(path):
+            return open(path, errors="replace").read()
+    return ""
+
+
+def rentcafe_shown_cards(url, params):
+    """RentCafe floor-plan cards from a box Chrome capture (The Lyric, 2026-12-18).
+
+    The rent is the visible bold line (`Starting at $1,650.00`). A card that says
+    `Call for details` stays unpriced: `setGA4Cookie(...)` and `data-floorplan-price`
+    on that card are not the public rent. Sqft `475- to 491` keeps 475. When
+    params.html_files is set, the live URL is not requested, including when the
+    path is missing.
+    """
+    import html as _h
+    page = _saved_capture(params)
+    if not page:
+        return []
+    title = re.search(r"<title>([^<]*)", page, re.I)
+    head = ((title.group(1) if title else "") + " " + page[:1500])
+    if re.search(r"just a moment|performing security verification|cf-challenge|attention required", head, re.I):
+        return []
+    rows = []
+    for block in _fp_container_blocks(page):
+        nm = re.search(r'<h2[^>]*class="[^"]*card-title[^"]*"[^>]*>([\s\S]*?)</h2>', block, re.I)
+        if not nm:
+            continue
+        name = re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", nm.group(1)))).strip()
+        if not name:
+            continue
+        bed = re.search(r'class="[^"]*\bnu-bed\b[^"]*"[^>]*>\s*</span>\s*(?:(\d+)|Studio)\b', block, re.I)
+        baths = re.search(r'class="[^"]*\bnu-bathroom\b[^"]*"[^>]*>\s*</span>\s*([\d.]+)', block, re.I)
+        sq = re.search(
+            r'class="[^"]*\bnu-area\b[^"]*"[^>]*>\s*</span>\s*([\d,]+)'
+            r'(?:\s*-\s*(?:<span[^>]*>\s*to\s*</span>\s*)?[\d,]+)?\s*Sq',
+            block, re.I)
+        shown = re.search(r'class="font-weight-bold\s+mb-1 text-md"[^>]*>\s*([^<]+)', block, re.I)
+        shown_txt = (shown.group(1) if shown else "").strip()
+        price = HX._num(shown_txt) if "$" in shown_txt else ""
+        if price != "" and price < HX.MIN_PLAUSIBLE_RENT:
+            price = ""
+        avail_n = re.search(r'class="fp-availability"[^>]*>\s*(\d+)\s*Available', block, re.I)
+        if price == "":
+            availability = "card shows no price (call for details)"
+        elif avail_n:
+            availability = f"{avail_n.group(1)} available"
+        else:
+            availability = "starting price on the card"
+        img = re.search(r'<img[^>]+src="(https://resource\.rentcafe\.com/[^"]+)"', block, re.I)
+        if bed and bed.group(1):
+            beds = bed.group(1)
+        elif bed or re.search(r"\bstudio\b", name, re.I):
+            beds = "0"
+        else:
+            beds = ""
+        rows.append(HX._row(
+            unit_or_floorplan_label=name, beds=beds, baths=baths.group(1) if baths else "",
+            sqft=sq.group(1).replace(",", "") if sq else "",
+            base_rent=price, price_basis="base" if price != "" else "",
+            availability=availability, layout_image_url=img.group(1) if img else "",
+            price_status="listed" if price != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["rentcafe_shown_cards"] = rentcafe_shown_cards
 
 
 def rentcafe_fee_buttons(h):
@@ -2687,6 +2845,77 @@ def _ion_wp_rate_rows(h, params):
 
 
 HX.EXTRACTORS["ion_wp_rates"] = ion_wp_rates
+
+
+def gogetter_wc_rates(url, params):
+    """Gogetter / WooCommerce floorplan cards over plain HTTP.
+
+    Same cards as the DOM backend ``gogetter_wc_floorplans`` (``.floorplan-cards``,
+    ``.floorplan-title``, ``.current-price``, ``.fp-card-term-date``). Latitude
+    (UIUC, 2026-12-18): SiteGround sends those cards, prices as ``&#36;969``, to
+    the shared Chrome UA. ``/wp-json`` answers with an sgcaptcha redirect, and the
+    DOM backend needs headless Chrome. The HTML already has the rows, so this
+    reader does not open a browser. ``params.html_files`` is a checked-in capture;
+    otherwise the live page is fetched. A "Contact us for rate" card stays unpriced.
+    """
+    import lxml.html
+    from urllib.parse import urljoin
+    parts = []
+    for f in (params or {}).get("html_files") or []:
+        try:
+            parts.append(open(f, errors="replace").read())
+        except OSError:
+            pass
+    raw = "\n".join(parts) if parts else HX.fetch(url)
+    root = lxml.html.fromstring(raw)
+
+    def token(cls):
+        return f"contains(concat(' ', normalize-space(@class), ' '), ' {cls} ')"
+
+    def text_of(node, cls):
+        hit = node.xpath(f".//*[{token(cls)}]")
+        return re.sub(r"\s+", " ", hit[0].text_content()).strip() if hit else ""
+
+    rows, seen = [], set()
+    for card in root.xpath(f"//div[{token('floorplan-cards')}]"):
+        name = text_of(card, "floorplan-title").rstrip("*").strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        beds_t, baths_t = text_of(card, "bed-count"), text_of(card, "bath-count")
+        price = text_of(card, "current-price") or text_of(card, "price-section")
+        term = text_of(card, "fp-card-term-date")
+        imgs = card.xpath(f".//img[{token('floorplan-image')}]") or card.xpath(
+            f".//*[{token('floorplan-cards-header')}]//img")
+        img = ""
+        if imgs:
+            img = imgs[0].get("data-src") or ""
+            if not img or str(img).startswith("data:"):
+                src = imgs[0].get("src") or ""
+                img = "" if src.startswith("data:") else src
+            if img:
+                img = urljoin(url, img)
+        blob = f"{beds_t} {baths_t} {name}"
+        beds = "0" if re.search(r"studio", blob, re.I) else ""
+        mb = re.search(r"(\d+)\s*(?:bed|br|bd|bedroom)", blob, re.I)
+        if mb:
+            beds = mb.group(1)
+        ma = re.search(r"(\d+(?:\.\d+)?)\s*(?:bath|bathroom)", blob, re.I)
+        baths = ma.group(1) if ma else ""
+        contact = bool(re.search(r"contact us for rate|call for|\bn/?a\b", price or "", re.I))
+        rent = "" if contact else HX._num(price)
+        if rent != "" and rent < HX.MIN_PLAUSIBLE_RENT:
+            rent = ""
+        rows.append(HX._row(
+            unit_or_floorplan_label=name, beds=beds, baths=baths, base_rent=rent,
+            price_basis="base" if rent != "" else "",
+            availability="; ".join(x for x in [term, price if contact else ""] if x),
+            layout_image_url=img,
+            price_status="listed" if rent != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["gogetter_wc_rates"] = gogetter_wc_rates
 
 
 # Network fingerprint fallback (legacy scripts/fingerprint.js): XHR URL pattern -> adapter

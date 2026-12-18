@@ -36,6 +36,9 @@ Second-pass priced sources (ASU / UCF / Ohio State, 2026-12-14; bottom of this f
 Third pass (ASU / UCF / OSU, 2026-12-14):
 | mri_prospectconnect | MRI ProspectConnect availability search (POST /Search/Search): unit types, monthly rent range, plan image |
 | text_rows (added) | fetch "pdf_text" (PDF text layer, OCR fallback) and params.pdf_link (follow the site's link to the PDF) |
+| equity_units | Equity Residential property page (ea5-unit cards). The shown rent is the unfurnished span.pricing
+|              | with ng-show="true". A struck span and the furnished $0 are not the rent. params.html_files is a
+|              | checked-in chrome_pages capture; when that file exists the live URL is not requested (Cloudflare 403). |
 """
 import csv
 import html as _html
@@ -706,15 +709,109 @@ def _linked_pdf(page_url, rx):
 
 def _saved_html(params):
     """First existing params.html_files page. Repo-relative and Mac checkout paths resolve here.
-    A missing file returns None so the caller uses the live fetch. Checked-in chrome_pages captures
-    are how a SecureCafe floor-plans page is read when plain HTTP is 403 and headless Chrome stays
-    on the interstitial (DTN, Michigan State, 2026-12-18)."""
+    None when the pin lists no files, so a live fetch can still run. "" when it lists files and
+    none of them are on disk: that is not a reason to open the live URL (Aviada answers 429 and
+    then an "I am human" checkbox; SecureCafe answers 403). Checked-in chrome_pages captures are
+    how those floor-plans pages are read (DTN, Michigan State, Aviada, 2026-12-18)."""
     from listing_post import resolve_repo_file
-    for f in params.get("html_files") or []:
+    files = params.get("html_files") or []
+    if not files:
+        return None
+    for f in files:
         path = resolve_repo_file(f)
         if _os.path.exists(path):
             return open(path, errors="replace").read()
-    return None
+    return ""
+
+
+def _fetch_html(url, insecure_tls=False):
+    """GET a page. insecure_tls builds a one-request context that does not check the
+    certificate. The process default context is left verifying. Used for Acacia Court,
+    whose only certificate is self-signed for acaciaseattle.com and www (2026-12-18)."""
+    from common import require_enabled, UA
+    require_enabled(url)
+    if not insecure_tls:
+        return HX.fetch(url)
+    import ssl
+    import urllib.request
+    ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30, context=ctx) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+_EQ_RESTRICTED = re.compile(r"income|affordable|\bmfte\b", re.I)
+
+
+def _equity_restricted(unit):
+    """Income-restricted / MFTE Equity units. The AFFORDABLE flag alone is not enough:
+    Lane's top-floor A.10 is flagged Y and its card does not say income or MFTE."""
+    bits = [str(unit.get("FloorplanName") or ""), str(unit.get("Description") or "")]
+    for amenity in unit.get("Amenities") or []:
+        if isinstance(amenity, dict):
+            bits.append(" ".join(str(amenity.get(k) or "") for k in ("Name", "DisplayName", "AmenityName", "Description")))
+        else:
+            bits.append(str(amenity))
+    return bool(_EQ_RESTRICTED.search(" ".join(bits)))
+
+
+def equity_units(url, params):
+    """Equity Residential availability (ea5.unitAvailability JSON in the rendered page).
+
+    Plain HTTP from this VM is Cloudflare 403. A checked-in chrome_pages file
+    (params.html_files) is the page box Chrome already rendered with no CAPTCHA.
+    When that list is set, the live URL is not requested. Income-restricted units
+    are dropped. One listed_unit row per remaining available unit at BestTerm.Price."""
+    html = _saved_html(params)
+    if html is None:
+        html = _fetch_html(url, insecure_tls=bool(params.get("insecure_tls")))
+    if html == "":
+        return []
+    if re.search(r"just a moment|performing security verification|cf-challenge", (html or "")[:4000], re.I):
+        raise RuntimeError("cloudflare challenge")
+    mark = re.search(r"ea5\.unitAvailability\s*=\s*", html or "")
+    if not mark:
+        raise RuntimeError("no ea5.unitAvailability on the page")
+    data, _ = json.JSONDecoder().raw_decode(html, mark.end())
+    basis = params.get("price_basis") or "listed_unit"
+    note = params.get("note") or "listed unit"
+    rows, labels = [], set()
+    for group in data.get("BedroomTypes") or []:
+        for unit in group.get("AvailableUnits") or []:
+            if _equity_restricted(unit):
+                continue
+            price = _num_or_blank((unit.get("BestTerm") or {}).get("Price"))
+            beds = "" if unit.get("Bed") is None else str(unit.get("Bed"))
+            baths = "" if unit.get("Bath") is None else str(unit.get("Bath"))
+            if baths.endswith(".0"):
+                baths = baths[:-2]
+            sqft = str(unit.get("SqFt") or "").replace(",", "")
+            floor_m = re.search(r"(\d+)", str(unit.get("Floor") or ""))
+            floor = floor_m.group(1) if floor_m else str(unit.get("Floor") or "")
+            date = str(unit.get("AvailableDate") or "")
+            label = f"{beds} bed, {sqft} sq ft, floor {floor}, {date}".strip(" ,")
+            if not label:
+                continue
+            if label in labels:
+                label = f"{label}, unit {unit.get('UnitId')}"
+            labels.add(label)
+            img = str(unit.get("Floorplan") or unit.get("UNITFLOORPLAN") or "").strip()
+            if not img.startswith("http"):
+                photos = unit.get("Photos") or []
+                if photos and isinstance(photos[0], dict):
+                    img = str(photos[0].get("ImageUrl") or "").strip()
+            rows.append(HX._row(
+                unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=price,
+                price_basis=basis if price != "" else "",
+                availability=note if price != "" else "plan listed with no price",
+                layout_image_url=img if img.startswith("http") else "",
+                price_status="listed" if price != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["equity_units"] = equity_units
 
 
 def _page_text(u, params):
@@ -728,13 +825,14 @@ def _page_text(u, params):
     if saved is not None:
         h = saved
     elif mode == "render":
-        h = _rendered(u)
+        import listing_adapters as LA
+        h = LA._rendered(u, params.get("render_selector") or None, int(params.get("render_wait_ms") or 0))
     elif mode == "clean":          # one plain load through render_clean.js (no saved cookies); a refusal or bot check raises (FIU 2026-12-16)
         h = _clean_page(u)
     elif mode == "auto":           # plain HTTP, the rendered page when the fetch fails (403) or lacks params.need
         h = _fetch_or_render(u, params.get("need") or "<")
     else:
-        h = HX.fetch(u)
+        h = _fetch_html(u, insecure_tls=bool(params.get("insecure_tls")))
     if params.get("strip_comments"):
         # Visitors do not see <!-- -->. Hendricks and Trout Housing keep old unit tables there.
         h = re.sub(r"<!--.*?-->", " ", h or "", flags=re.S)
@@ -823,9 +921,10 @@ def text_rows(url, params):
     price_hi / concession, run over the page text with whitespace collapsed), plus what those sources needed:
       params.fetch        "http" (default), "render" (shared browser), "auto" (HTTP, rendered page on 403 or when
                           params.need is missing) or "pdf_ocr" (pdftoppm + tesseract on a PDF with no text layer)
-      params.html_files   checked-in HTML (data/<campus>/chrome_pages/<slug>.html). When a file exists it is
-                          read and the live fetch is skipped. RentCafe SecureCafe floor plans 403 a plain
-                          request, and headless Chrome can stay on the interstitial (DTN, 2026-12-18)
+      params.html_files   checked-in HTML (data/<campus>/chrome_pages/<slug>.html). The live URL is not
+                          fetched, including when every listed path is missing. RentCafe SecureCafe floor
+                          plans 403 a plain request, and Aviada 429s into an "I am human" checkbox
+                          (DTN and Aviada, 2026-12-18)
       params.keep_links   keep markdown links in the text, so a pattern can anchor on a card's href
       params.urls         several pages (one plan per page); params.section = [start, end] cuts the text
       pattern.label       format string over the groups ("{name} — Upgrade"); pattern.beds/baths/name fill blanks
@@ -1200,8 +1299,110 @@ def krg_units(url, params):
     return rows
 
 
+def _equity_attr(tag, name):
+    m = re.search(rf'\b{name}="([^"]*)"', tag or "", re.I)
+    return " ".join((m.group(1) if m else "").split())
+
+
+def _equity_visible_price(block):
+    """Shown rent on one ea5-unit card, and the struck previous rent when the page prints one.
+
+    The unfurnished block is `<p class="pricing-container">` (not ng-hide). Inside it, the figure
+    on the page is `<span ng-show="true" class="pricing">`. The strikethrough span is the old rent.
+    The furnished block is ng-hide and its `$0` is not a rent."""
+    for m in re.finditer(r"<p\b([^>]*)>([\s\S]*?)</p>", block, re.I):
+        attrs, body = m.group(1), m.group(2)
+        if "pricing-container" not in attrs or re.search(r"\bng-hide\b", attrs):
+            continue
+        shown, struck = "", ""
+        for sm in re.finditer(r"<span\b([^>]*)>\s*(\$[\d,]+)\s*</span>", body, re.I):
+            a, val = sm.group(1), sm.group(2)
+            cls = _equity_attr(f"<span {a}>", "class")
+            if "strikethrough" in cls and not struck:
+                struck = val
+            elif 'ng-show="true"' in a and "pricing" in cls and "strikethrough" not in cls and not shown:
+                shown = val
+        if shown:
+            return shown, struck
+    return "", ""
+
+
+def _equity_special(block):
+    m = re.search(r'<div class="special-offer"(?![^>]*\bng-hide\b)[^>]*>([\s\S]*?)<p class="fine-print">', block, re.I)
+    if not m:
+        return ""
+    bits = []
+    for raw in re.findall(r"<p\b[^>]*>([\s\S]*?)</p>", m.group(1), re.I):
+        t = " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", raw)).split())
+        if t:
+            bits.append(t)
+    return "; ".join(bits)
+
+
+def equity_units(url, params):
+    """One Equity Residential property page, one row per rendered apartment (NYU, 2026-12-18).
+
+    Plain HTTP to www.equityapartments.com is Cloudflare 403. A checked-in
+    data/<campus>/chrome_pages/<slug>.html capture (params.html_files) is the page box Chrome
+    already drew. When that file exists it is parsed and the live URL is not requested.
+    Each `<ea5-unit>` card is one apartment: plan name is the floor-plan image alt, unit number
+    is the Apply link's unit_number, beds/baths/sqft and the floor word (`Floor 16`, `Penthouse`,
+    or none) come from the specs column. The rent is the shown pricing span, not a struck-through
+    previous rent and not the hidden furnished `$0`. A struck rent higher than the shown rent is
+    `was $N` on the row. A deposit special printed on the card stays in availability; it is not
+    subtracted from the rent."""
+    h = _saved_html(params)
+    if h is None:
+        h = HX.fetch(url)
+    title = re.search(r"<title>([^<]*)", h or "", re.I)
+    if title and re.search(r"just a moment|attention required|captcha|robot challenge", title.group(1), re.I):
+        raise RuntimeError("equity page is a bot check, not a unit list")
+    if re.search(r"cf-mitigated|sgcaptcha", (h or "")[:2500], re.I):
+        raise RuntimeError("equity page is a bot check, not a unit list")
+    rows, seen = [], set()
+    note = params.get("note") or ""
+    for block in re.findall(r"<ea5-unit\b[\s\S]*?</ea5-unit>", h or "", re.I):
+        uidm = re.search(r"unit_number=([^&\"']+)", block)
+        uid = _html.unescape(uidm.group(1)) if uidm else ""
+        shown, struck = _equity_visible_price(block)
+        specm = re.search(r'class="col-4 specs"([\s\S]*?)class="col-5', block, re.I)
+        spec = " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", specm.group(1) if specm else "")).split())
+        bedm = re.search(r"(\d+)\s+Beds?\s*/\s*([\d.]+)\s+Baths?", spec, re.I)
+        sqm = re.search(r"([\d,]+)\s*sq\.\s*ft\.\s*/\s*(?:(.*?)\s+)?Available\b", spec, re.I)
+        datem = re.search(r"Available\s+(\d{1,2}/\d{1,2}/\d{4})", spec)
+        imgm = re.search(r'<img\b[^>]*class="[^"]*floorplan-img[^"]*"[^>]*>', block, re.I)
+        alt = _equity_attr(imgm.group(0) if imgm else "", "alt")
+        src = _equity_attr(imgm.group(0) if imgm else "", "data-src") or _equity_attr(imgm.group(0) if imgm else "", "src")
+        if "nofloorplan" in src:
+            src = ""
+        beds = bedm.group(1) if bedm else ""
+        baths = bedm.group(2) if bedm else ""
+        sqft = (sqm.group(1).replace(",", "") if sqm else "")
+        floor = (sqm.group(2) or "").strip() if sqm else ""
+        price = _num_or_blank(shown)
+        was = _num_or_blank(struck)
+        name = alt or (f"{beds} Bed" if beds else "Apartment")
+        label = " - ".join(x for x in [name, floor, uid] if x)
+        key = uid or (label, price)
+        if not label or key in seen:
+            continue
+        seen.add(key)
+        was_note = f"was ${int(was)} (struck through on the page)" if was != "" and price != "" and was > price else ""
+        special = _equity_special(block)
+        date = datem.group(1) if datem else ""
+        rows.append(HX._row(
+            unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=price,
+            price_basis="listed_unit" if price != "" else "",
+            concessions_raw=was_note, concessions_type="other" if was_note else "",
+            availability="; ".join(x for x in [f"Available {date}" if date else "", "listed unit", special, note] if x),
+            layout_image_url=src, price_status="listed" if price != "" else "not_publicly_listed"))
+    if not rows and (h or "").strip() and params.get("empty_label"):
+        rows = [_no_listings(params["empty_label"])]
+    return rows
+
+
 for _f in (text_rows, sierra_idx_listings, weichert_listings, realtor_unit_pages, udr_floorplans, resman_portal,
-           rates_table_rows, krg_units):
+           rates_table_rows, krg_units, equity_units):
     HX.EXTRACTORS.setdefault(_f.__name__, _f)
 
 
