@@ -6173,11 +6173,13 @@
    "property_name": "Lark West Lafayette",
    "address": "3800 Campus Suites Blvd, West Lafayette, IN 47906",
    "building_type": "student_housing",
-   "source_id": "src_00e5df90",
+   "source_id": "src_20f38d3b",
    "backend": "ion_wp_rates",
    "url": "https://larkwestlafayette.com/rates-floorplans/",
-   "params": {},
-   "detected_at": "2026-12-15",
+   "params": {
+    "render": true
+   },
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party_site",
    "locked": true,
@@ -6203,11 +6205,13 @@
    "property_name": "Redpoint West Lafayette",
    "address": "2900 Snowdrop Drive, West Lafayette, IN 47906, USA",
    "building_type": "student_housing",
-   "source_id": "src_2c4a4622",
+   "source_id": "src_ddc2d587",
    "backend": "ion_wp_rates",
    "url": "https://redpoint-westlafayette.com/rates-floorplans/",
-   "params": {},
-   "detected_at": "2026-12-15",
+   "params": {
+    "render": true
+   },
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party_site",
    "locked": true,
@@ -6445,7 +6449,7 @@
    "property_name": "Campus Edge on Pierce",
    "address": "134 Pierce St, West Lafayette, IN 47906",
    "building_type": "student_housing",
-   "source_id": "src_aaa02116",
+   "source_id": "src_6803c88b",
    "backend": "text_rows",
    "url": "https://www.americancampus.com/student-apartments/in/west-lafayette/campus-edge-on-pierce/floor-plans",
    "params": {
@@ -6454,11 +6458,15 @@
     "note": "per installment / person",
     "patterns": [
      {
-      "pattern": "\\(img: [^)]+floorplan image\\) (?P<name>(?:(?P<beds>\\d) Bed|Studio)[ -]+(?P<baths>[\\d.]+) Bath[^$]{0,30}?) Empty heading \\$(?P<price>[\\d,]+)(?:-\\$(?P<price_hi>[\\d,]+))?"
+      "pattern": "\\(img: [^)]*?floorplan image\\) (?P<name>(?P<beds>\\d) Bed - (?P<baths>[\\d.]+) Bath(?: [A-Za-z][\\w.]*)?) \\$(?P<price>[\\d,]+)(?:-\\$(?P<price_hi>[\\d,]+))? Per Installment"
+     },
+     {
+      "pattern": "\\(img: [^)]*?floorplan image\\) (?P<name>(?:Efficiency|Studio) [A-Z]) \\$(?P<price>[\\d,]+)(?:-\\$(?P<price_hi>[\\d,]+))? Per Installment",
+      "beds": "0"
      }
     ]
    },
-   "detected_at": "2026-12-15",
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party_site",
    "locked": true,
@@ -6714,23 +6722,26 @@
    "backend": "text_rows",
    "url": "https://www.aviadaapts.com/floor-plans/",
    "params": {
-    "fetch": "render",
+    "html_files": [
+     "data/purdue/chrome_pages/aviada.html"
+    ],
     "patterns": [
      {
-      "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?: \\d+ Available)? Starting at \\$(?P<price>[\\d,]+)"
+      "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d+|Studio)(?: Bed)? \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?: \\d+ Available)? Starting at \\$(?P<price>[\\d,]+)"
      },
      {
-      "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d) Bed \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?! \\d+ Available| Starting)",
+      "pattern": "(?:(?<=Date )|(?<=Ft\\. )|(?<=Ft )|(?<=Available )|(?<=Availability )|(?<=aitlist )|(?<=Now )|(?<=\\d ))(?P<name>(?:(?!\\$|Availab|Starting|Date|Sq|SORT|Sort|\\*per|Max|apply)\\S+ ){1,6}?)(?:\\*per Lease Price )?(?P<beds>\\d+|Studio)(?: Bed)? \\| (?P<baths>[\\d.]+) Bath (?P<sqft>[\\d,]+)(?: - [\\d,]+)? Sq\\. Ft(?:\\.|(?=\\s|$))(?! \\d+ Available| Starting)",
       "price_basis": "base"
      }
     ],
     "price_basis": "advertised_from"
    },
-   "detected_at": "2026-12-15",
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party_site",
    "locked": true,
-   "locked_from": "purdue_live_verified_2026-12-15"
+   "locked_from": "purdue_chrome_capture_2026-12-18",
+   "source_note": "2026-12-18: plain HTTP is 429 and headless Chrome stops on Confirm you are human. Box Chrome loaded https://aviadaapts.com/floor-plans/ with no CAPTCHA and no checkbox. text_rows reads data/purdue/chrome_pages/aviada.html and does not fetch. RentPress prints Studio | 1 Bath for the four studios (beds 0). Starting at is advertised_from."
   },
   {
    "objectID": "redwood-lafayette",
@@ -7195,9 +7206,9 @@
    "property_name": "River Walk Apartments",
    "address": "1732 N 9th St Rd, Lafayette, IN 47904, USA",
    "building_type": "apartment",
-   "source_id": "src_2da924cc",
+   "source_id": "src_79973b7a",
    "backend": "text_rows",
-   "url": "http://www.riverwalkapartmenthomes.com/floorplans/",
+   "url": "https://www.riverwalkapartmenthomes.com/floorplans/",
    "params": {
     "fetch": "auto",
     "need": "sq ft",
@@ -7218,9 +7229,9 @@
    "property_name": "Beau Jardin Apartments",
    "address": "2550 Yeager Rd #22, West Lafayette, IN 47906, USA",
    "building_type": "apartment",
-   "source_id": "src_0199a891",
+   "source_id": "src_d038037a",
    "backend": "text_rows",
-   "url": "http://www.beaujardinapartments.com/floorplans/",
+   "url": "https://www.beaujardinapartments.com/floorplans/",
    "params": {
     "fetch": "auto",
     "need": "sq ft",
@@ -7246,9 +7257,9 @@
    "property_name": "Nobb Hill Apartments",
    "address": "1200 Happy Hollow Road, West Lafayette, IN 47906",
    "building_type": "apartment",
-   "source_id": "src_50c7e3da",
+   "source_id": "src_0368cae5",
    "backend": "text_rows",
-   "url": "http://www.nobbhillapartments.com/floorplans/",
+   "url": "https://www.nobbhillapartments.com/floorplans/",
    "params": {
     "fetch": "auto",
     "need": "sq ft",
@@ -7292,9 +7303,9 @@
    "property_name": "Peppermill Village Apartments",
    "address": "3303 Peppermill Dr, West Lafayette, IN 47906",
    "building_type": "apartment",
-   "source_id": "src_7b266980",
+   "source_id": "src_927e2543",
    "backend": "text_rows",
-   "url": "http://www.peppermillvillageapartments.com/floorplans/",
+   "url": "https://www.peppermillvillageapartments.com/floorplans/",
    "params": {
     "fetch": "auto",
     "need": "sq ft",
@@ -7315,9 +7326,9 @@
    "property_name": "South Street Lofts",
    "address": "6 S 4th St, Lafayette, IN 47901, USA",
    "building_type": "apartment",
-   "source_id": "src_897a25ce",
+   "source_id": "src_85551331",
    "backend": "text_rows",
-   "url": "http://southstreetlofts.com/floorplans/",
+   "url": "https://www.southstreetlofts.com/floorplans/",
    "params": {
     "fetch": "auto",
     "need": "sq ft",

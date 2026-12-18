@@ -269,7 +269,9 @@ def per_person_by_rents(scraped):
 
 
 def building_ops(oid, live_plans, scraped, failed, vacancy_list=False, hand=None):
-    ops, notes, held = {}, [], None
+    # hold_reason, not `held`: cmd_plan also calls the module function held() (publish_hold pins).
+    # A local named held makes that call raise UnboundLocalError.
+    ops, notes, hold_reason = {}, [], None
     if failed:
         return {}, [f"scrape failed ({failed}): left as is"], "scrape_failed"
     live_tagged = any(PER_PERSON in (lp.get("unit_label") or "") for lp in live_plans.values())
@@ -362,7 +364,7 @@ def building_ops(oid, live_plans, scraped, failed, vacancy_list=False, hand=None
     unit_rows = [k for k in flips if re.match(r"\s*(unit|apt\.?)\s*#?\d", live_plans[k].get("unit_label") or "", re.I)]
     n_flip = len(flips) - len(unit_rows)        # one open unit that was rented is normal churn, not a sign of a bad scrape
     if n_flip and (n_flip > FLIP_CAP_ABS or n_flip > FLIP_CAP_FRAC * max(1, len(live_plans) - len(unit_rows))):
-        held = "too_many_flips"
+        hold_reason = "too_many_flips"
         notes.append(f"{len(flips)} of {len(live_plans)} live plans would become '{NLA}'; flips and adds held")
         ops = {k: v for k, v in ops.items() if k in live_plans}
     else:
@@ -382,7 +384,7 @@ def building_ops(oid, live_plans, scraped, failed, vacancy_list=False, hand=None
         meds = [statistics.median(v) for _, v in sorted(by.items())]
         if all(x > y for x, y in zip(meds, meds[1:])):
             notes.append("rent falls as beds rise but plans are not tagged per person: check the basis before approving")
-    return ops, notes, held
+    return ops, notes, hold_reason
 
 
 def cmd_plan(a):
@@ -432,8 +434,8 @@ def cmd_plan(a):
         tagged = sum(PER_PERSON in (lp.get("unit_label") or "") for lp in live.values()) > len(live) / 2
         live_cores = {core(clean_label(lp.get("unit_label"))) for lp in live.values()} | {core(k) for k in hand.get(oid) or {}}
         vac = sum(bool(ADDR_UNIT.search(clean_label(r.get("name")))) for r in rows[oid]) > len(rows[oid]) / 2
-        ops, notes, held = building_ops(oid, live, scraped_plans(rows[oid], tagged, live_cores), failed.get(oid), vac,
-                                        hand.get(oid)) \
+        ops, notes, hold_reason = building_ops(oid, live, scraped_plans(rows[oid], tagged, live_cores), failed.get(oid), vac,
+                                               hand.get(oid)) \
             if rows[oid] else ({}, [], None)
         name = (g.get("building") or {}).get("name") or oid
         if ops or photo_ch:
@@ -452,7 +454,7 @@ def cmd_plan(a):
         dups = [k for k, v in ops.items() if v is None]
         review.append(f"## {name} (`{oid}`, id {bid}): {len(adds)} add, {len(ops) - len(adds) - len(flips) - len(dups)} update, "
                       + (f"{len(dups)} duplicate removed, " if dups else "") + 
-                      f"{len(flips)} no longer advertised" + (f" — HELD: {held}" if held else ""))
+                      f"{len(flips)} no longer advertised" + (f" — HELD: {hold_reason}" if hold_reason else ""))
         for k in adds:
             p = ops[k]
             review.append(f"- **Add** {p['unit_label']}: {p.get('beds')} bd / {p.get('baths')} ba, {p.get('sqft')} sqft, "

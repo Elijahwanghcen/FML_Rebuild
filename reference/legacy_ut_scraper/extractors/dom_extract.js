@@ -71,7 +71,27 @@ const PARSERS = {
         const img = imgUrl(card.querySelector('img'));
         const optRows = card.querySelectorAll('.fp-options-table .option-row:not(.title)');
         if (!optRows.length) {
-          rows.push({ label: title, bedbath, rent: '', lease: '', option: '', special, soldOut, img });
+          // Eastmark (2026-12-18): the conventional card has no .option-row. Beds, sqft,
+          // and the advertised rent sit on the card itself:
+          // .dynamic-text-before "1 Bed / 1 Bath", .dynamic-text-after "533 sq. ft",
+          // .current-discounted-price "$850", .lease-term-name "13mo lease".
+          // A card that does have option rows (the base-rent table) does not use this branch.
+          const detailBefore = txt(card.querySelector('.fp-details .dynamic-text-before'));
+          const detailSqft = txt(card.querySelector('.fp-details .dynamic-text-after'));
+          const detailPrice = txt(card.querySelector('.fp-details .current-discounted-price'))
+            || txt(card.querySelector('.fp-details .fee-transparency-text'));
+          const detailLease = txt(card.querySelector('.lease-term-name'));
+          rows.push({
+            label: title,
+            bedbath: bedbath || detailBefore,
+            sqft: detailSqft,
+            option: '',
+            rent: detailPrice,
+            lease: detailLease,
+            special,
+            soldOut,
+            img,
+          });
         }
         optRows.forEach((r) => {
           rows.push({

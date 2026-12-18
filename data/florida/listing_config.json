@@ -12273,9 +12273,9 @@
    "property_name": "Cottage Grove at Gainesville",
    "address": "4600 SW 13th St, Gainesville, FL 32608, USA",
    "building_type": "student_housing",
-   "source_id": "src_95c53525",
+   "source_id": "src_e5693107",
    "backend": "text_plan_live",
-   "url": "http://cottagegroveatgainesville.com/floorplans/",
+   "url": "https://www.cottagegroveatgainesville.com/floorplans/",
    "params": {
     "drop_images": [
      "swamprentals.com",
@@ -12300,8 +12300,8 @@
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "florida_live_verified_2026-12-15",
-   "note": ""
+   "locked_from": "florida_live_verified_2026-12-18",
+   "note": "2026-12-18: the cleartext URL closed the connection. https://www is the same floor-plans page."
   },
   {
    "objectID": "stoneridge-apartments",
@@ -14782,13 +14782,15 @@
    "property_name": "Sweetwater Gainesville",
    "address": "1225 West University Avenue, Gainesville, FL",
    "building_type": "student_housing",
-   "source_id": "src_cb4638d2",
-   "backend": "filtered_source",
-   "url": "https://sweetwatergainesville.prospectportal.com/gainesville/sweetwater/student/",
+   "source_id": "src_b3b20212",
+   "backend": "text_rows",
+   "url": "https://sweetwatergainesville.com/",
    "params": {
-    "backend": "entrata_pp",
-    "sold_out_label": "Sold-?Out",
-    "basis_unit_match": "Stoneleigh",
+    "fetch": "http",
+    "strip_comments": true,
+    "card_head": "(?P<name>The [A-Z][a-z]+) (?P<beds>\\d) BR • (?P<baths>\\d) BA (?P<sqft>[\\d,]+) SF (?P<status>Starting at \\$(?P<price>[\\d,]+)|Sold Out)",
+    "card_option": "(?P<name>The [A-Z][a-z]+) (?P<option>Signature(?:, [^$]{1,80})?|2 Bed Spaces) \\$(?P<price>[\\d,]+)",
+    "basis_unit_match": "2 Bed Spaces",
     "drop_images": [
      "swamprentals.com",
      "gatorrentals.com",
@@ -14799,12 +14801,12 @@
      "87341_100107441_51655_100004578_62be04ce2027f8.66961785886.png"
     ]
    },
-   "detected_at": "2026-12-15",
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "florida_live_verified_2026-12-15",
-   "note": "The Stoneleigh price is for 2 bed spaces"
+   "locked_from": "florida_live_verified_2026-12-18",
+   "note": "Floor-plans index redirects to a temporarily-unavailable page. The homepage prints the featured cards. The prospect portal is Cloudflare 403. A 2 Bed Spaces row is the whole apartment; the other tiers are per bed."
   },
   {
    "objectID": "aspen-ridge-apartments",
@@ -14878,32 +14880,32 @@
    "property_name": "Third Place at Midtown",
    "address": "1740 NW 3rd Place, Gainesville, FL",
    "building_type": "apartment",
-   "source_id": "src_80017b62",
-   "backend": "text_rows",
-   "url": "http://www.thirdplaceatmidtown.com/",
+   "source_id": "src_b54b15e5",
+   "backend": "appfolio_units",
+   "url": "https://alligator.appfolio.com/listings",
    "params": {
-    "fetch": "http",
-    "patterns": [
-     {
-      "pattern": "(?P<name>(?P<beds>\\d) Bedrooms?) From \\$(?P<price>[\\d,]+) / month"
-     }
+    "address_match": [
+     "1740 NW 3rd Place",
+     "1740 NW 3rd Pl"
     ],
+    "split_listings": true,
+    "per_person_match": "\\bR(?:oo)?m \\d|Bedroom \\d\\s*,|\\bshared\\b|1/1 in (?:a )?\\d/\\d|private bed(?:room)?\\b|room for rent|by the bedroom|\\bCSU \\d",
+    "pages": 1,
     "drop_images": [
      "swamprentals.com",
      "gatorrentals.com",
      "condosingainesville.com",
      "savvygainesville.com",
      "dawnrealtygainesville.com",
-     "bexrealty.com",
-     "Third%20Place%20Floor%20Plan.png"
+     "bexrealty.com"
     ]
    },
-   "detected_at": "2026-12-15",
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
-   "source_type": "first_party",
+   "source_type": "manager_portal",
    "locked": true,
-   "locked_from": "florida_live_verified_2026-12-15",
-   "note": ""
+   "locked_from": "florida_live_verified_2026-12-18",
+   "note": "thirdplaceatmidtown.com redirects to swamprentals.com, which is off limits. Alligator Realty's own listings page has the vacant townhome."
   },
   {
    "objectID": "highbranch-gainesville",
@@ -14938,13 +14940,12 @@
    "property_name": "Alight Gainesville",
    "address": "725 NW 13th St, Gainesville, FL",
    "building_type": "student_housing",
-   "source_id": "src_18cffd0c",
-   "backend": "filtered_source",
+   "source_id": "src_8c53ed93",
+   "backend": "ion_wp_rates",
    "url": "https://alight-gainesville.com/rates-floorplans",
    "params": {
-    "backend": "text_plan_live",
-    "source_params": {},
-    "label_match": "^(?!\\d bed / )",
+    "render": true,
+    "name_from": "big_label",
     "drop_images": [
      "swamprentals.com",
      "gatorrentals.com",
@@ -14954,12 +14955,12 @@
      "bexrealty.com"
     ]
    },
-   "detected_at": "2026-12-15",
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "florida_live_verified_2026-12-15",
-   "note": ""
+   "locked_from": "florida_live_verified_2026-12-18",
+   "note": "2026-12-18: plain HTTP is SiteGround 202. Headless Chrome clears it. Ion single-rate cards; name_from big_label keeps 4B/3B/2B/1B."
   },
   {
    "objectID": "canopy-apartments",
@@ -14994,22 +14995,31 @@
    "property_name": "Lenox Corner",
    "address": "3601 SW 31st Drive 1C,Gainesville, Florida 32608",
    "building_type": "apartment",
-   "source_id": "src_68b72909",
+   "source_id": "src_5016a76e",
    "backend": "text_rows",
    "url": "https://lenoxcorner.com/",
    "params": {
     "fetch": "render",
+    "urls": [
+     "https://lenoxcorner.com/Pages/OneBedroomApartments.html",
+     "https://lenoxcorner.com/Pages/TwoBedroomApartments.html"
+    ],
     "patterns": [
      {
-      "pattern": "(?P<name>One Bedroom) Apartments",
-      "beds": "1"
+      "pattern": "Approximately (?P<sqft>\\d+) square feet.{0,900}?1 Bedroom - Patio",
+      "beds": "1",
+      "label": "1 Bedroom, {sqft} sq ft",
+      "image": "https://lenoxcorner.com/siteimages/layout%201bdr.jpg"
      },
      {
-      "pattern": "(?P<name>Two Bedroom) Apartments",
-      "beds": "2"
+      "pattern": "Approximately (?P<sqft>\\d+) square feet.{0,900}?2 Bedroom - Patio",
+      "beds": "2",
+      "label": "2 Bedroom, {sqft} sq ft",
+      "image": "https://lenoxcorner.com/siteimages/Layout%202br.jpg"
      }
     ],
-    "note": "call for pricing",
+    "unpriced_label": "Call for pricing",
+    "note": "call for rates",
     "drop_images": [
      "swamprentals.com",
      "gatorrentals.com",
@@ -15019,12 +15029,12 @@
      "bexrealty.com"
     ]
    },
-   "detected_at": "2026-12-15",
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "florida_live_verified_2026-12-15",
-   "note": ""
+   "locked_from": "florida_live_verified_2026-12-18",
+   "note": "The leaf certificate does not chain in Python. Chromium loads /Pages/. The home page says call for rates. Each bedroom page prints the size and a floor-plan image."
   },
   {
    "objectID": "robinsons-manor",
@@ -15152,7 +15162,7 @@
    "property_name": "The Crossing at Santa Fe",
    "address": "3205 NW 83rd St, Gainesville, FL 32606",
    "building_type": "apartment",
-   "source_id": "src_b895962c",
+   "source_id": "src_040ddb94",
    "backend": "text_rows",
    "url": "https://www.thecrossinggainesville.com/floor-plans/",
    "params": {
@@ -15163,11 +15173,11 @@
     ],
     "patterns": [
      {
-      "pattern": "(?P<name>(?:\\d[-/]\\d\\w* )?(?:The Santa Fe|Jewel)[A-Za-z /]*?) (?P<beds>\\d) Bed \\| (?P<baths>\\d) Bath \\| (?P<sqft>[\\d,]+) sq\\. ft\\. Starting at \\$(?P<price>[\\d,]+)/mo"
+      "pattern": "(?P<name>\\d+x\\d+\\s+[A-Za-z]+) (?P<beds>\\d) Bed \\| (?P<baths>\\d) Bath \\| (?P<sqft>[\\d,]+) sq\\. ft\\. Starting at \\$(?P<price>[\\d,]+)/mo"
      }
     ],
     "basis_bed_match": ".",
-    "note": "by the bedroom, furnished",
+    "note": "per bedroom",
     "drop_images": [
      "swamprentals.com",
      "gatorrentals.com",
@@ -15177,12 +15187,12 @@
      "bexrealty.com"
     ]
    },
-   "detected_at": "2026-12-15",
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "florida_live_verified_2026-12-15",
-   "note": ""
+   "locked_from": "florida_live_verified_2026-12-18",
+   "note": "Cards are now 4x4 Oak and 3x3 Maple. The page no longer prints the old Santa Fe / Jewel names. The starting dollars are the same per-bedroom figures."
   },
   {
    "objectID": "oak-isle-cottages",
