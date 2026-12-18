@@ -1437,10 +1437,53 @@ def test_arizona_state_campus_and_fixed_pins():
     assert rows[0]["unit_or_floorplan_label"] == "5 Bedroom 3 Bath (Standard)"
     assert rows[-1]["unit_or_floorplan_label"] == "1 Bedroom 1 Bath"
     assert "was $1625" in rows[-1]["concessions_raw"]
-    # left alone
-    assert by["suncadia-apartments"]["backend"] == "stacked_plan_lines"
-    assert "505-west" in by["suncadia-apartments"]["url"]
+    sun = by["suncadia-apartments"]
+    assert sun["backend"] == "jsonld_floorplan_offers"
+    assert sun["url"] == "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/floor-plans"
+    assert sun["extractor_type"] == "http"
     assert by["venture-on-wilson"]["backend"] == "appfolio_smart"
+
+
+def test_suncadia_floorplan_offers_match_the_cards():
+    """505 West prints Starting at on schema.org FloorPlan.offers, not on Knock units."""
+    html = """
+    <script type="application/ld+json">{
+      "@graph": [
+        {"@type": "FloorPlan", "name": "Havasu Renovated", "numberOfBedrooms": 2,
+         "numberOfBathroomsTotal": 2, "floorSize": {"value": 1006},
+         "numberOfAvailableAccommodationUnits": {"value": 8},
+         "image": "https://cdngeneralcf.rentcafe.com/havasu.jpg",
+         "offers": {"@type": "Offer", "price": 1200, "priceCurrency": "USD"}},
+        {"@type": "FloorPlan", "name": "Rillito", "numberOfBedrooms": 1,
+         "numberOfBathroomsTotal": 1, "floorSize": {"value": 720},
+         "numberOfAvailableAccommodationUnits": {"value": 8},
+         "offers": {"price": 990}},
+        {"@type": "FloorPlan", "name": "Rillito Renovated", "numberOfBedrooms": 1,
+         "numberOfBathroomsTotal": 1, "floorSize": {"value": 720},
+         "numberOfAvailableAccommodationUnits": {"value": 8},
+         "offers": {"price": 1040}},
+        {"@type": "FloorPlan", "name": "Colorado", "numberOfBedrooms": 3,
+         "numberOfBathroomsTotal": 2, "floorSize": {"value": 1194}}
+      ]
+    }</script>
+    """
+    real = LA.HX.fetch
+    LA.HX.fetch = lambda url, timeout=30: html
+    try:
+        rows = LA.HX.EXTRACTORS["jsonld_floorplan_offers"](
+            "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/floor-plans", {})
+    finally:
+        LA.HX.fetch = real
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"Havasu Renovated", "Rillito", "Rillito Renovated", "Colorado"}
+    assert by["Havasu Renovated"]["base_rent"] == 1200
+    assert by["Havasu Renovated"]["beds"] == "2" and by["Havasu Renovated"]["baths"] == "2"
+    assert by["Havasu Renovated"]["sqft"] == "1006"
+    assert by["Havasu Renovated"]["availability"] == "starting at; 8 available"
+    assert by["Havasu Renovated"]["layout_image_url"].endswith("havasu.jpg")
+    assert by["Rillito"]["base_rent"] == 990 and by["Rillito"]["sqft"] == "720"
+    assert by["Rillito Renovated"]["base_rent"] == 1040
+    assert by["Colorado"]["base_rent"] == "" and by["Colorado"]["price_status"] == "not_publicly_listed"
 
 
 # objectID -> (priced rows, low, high). Shown card rent, not a struck previous rent.
