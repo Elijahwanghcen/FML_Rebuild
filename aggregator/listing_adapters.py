@@ -395,6 +395,9 @@ def _run(cand):
     through: (1) headless, (2) headless with a persistent profile (clearance cookie survives between runs),
     (3) a visible browser with that profile. Interactive CAPTCHAs are never solved; those stay blocked and are
     flagged for a hand-saved rescue file (data/<campus>/rescues/<objectID>.json)."""
+    from common import site_enabled
+    if not site_enabled(cand.get("url") or "")[0]:      # permission switch (data/site_permissions.json)
+        return [], "site_disabled"
     backend = cand["backend"]
     cand = dict(cand, params=_abs_params(cand.get("params")))
     try:

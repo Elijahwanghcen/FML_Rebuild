@@ -831,9 +831,305 @@
  {
   "objectID": "rambler",
   "canonical_name": "Rambler",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Furnished Units",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Notable Views",
+    "Private/En-Suite Bathroom",
+    "Smart TV Included",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "Gated/Controlled Parking",
+    "Individual Liability Leases",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse",
+    "Study Lounge (Open)",
+    "Study Rooms (Private)"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Cold Plunge",
+    "Fitness Center",
+    "Fitness Classes/Personal Training",
+    "Hot Tub",
+    "Jumbo Screen",
+    "Rooftop Pool",
+    "Rooftop Sun Deck",
+    "Sauna/Steam Room",
+    "Social Events",
+    "Sports Simulator (Other)",
+    "Swimming Pool",
+    "Tanning Salon",
+    "Yoga Studio"
+   ]
+  },
+  "amenities": {
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Treadmills",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Premium Wi-Fi internet",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Full-sized washer and dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "All units fully furnished with:",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Smart TV Included": {
+    "status": "present",
+    "evidence": "Wall-mounted smart television",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/floorplans/sienna/",
+    "method": "alias_map"
+   },
+   "Sauna/Steam Room": {
+    "status": "present",
+    "evidence": "sauna",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/floorplans/sienna/",
+    "method": "alias_map"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/floorplans/sienna/",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Watch the game and hang with friends on the fifth-floor pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Rooftop Pool": {
+    "status": "present",
+    "evidence": "soak up the sun on the 14th-floor rooftop pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Each features a hot tub and stunning views of Tempe.",
+    "evidence_type": "stated",
+    "source_url": "https://ramblertempe.com/?lv_src=gbp",
+    "method": "llm_read"
+   },
+   "Cold Plunge": {
+    "status": "present",
+    "evidence": "Our two cold plunge pools are designed to help you feel your best every day.",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Sports Simulator (Other)": {
+    "status": "present",
+    "evidence": "Perfect your game in the multisport simulator.",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Yoga Studio": {
+    "status": "present",
+    "evidence": "Take in views of the city in our yoga studio",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Classes/Personal Training": {
+    "status": "present",
+    "evidence": "a curated lineup of in-house wellness classes including reformer Pilates",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Tanning Salon": {
+    "status": "present",
+    "evidence": "With Rambler's in-house tanning bed",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Study Rooms (Private)": {
+    "status": "present",
+    "evidence": "our study mezzanine boasts fourteen private study rooms",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "find your spot in the study mezzanine",
+    "evidence_type": "implied_text",
+    "source_url": "https://ramblertempe.com/?lv_src=gbp",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Premium Wi-Fi internet",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "optional",
+    "evidence": "our on-site parking garage for a monthly fee",
+    "evidence_type": "stated",
+    "source_url": "https://ramblertempe.com/?lv_src=gbp",
+    "method": "llm_read"
+   },
+   "Gated/Controlled Parking": {
+    "status": "present",
+    "evidence": "Secure a spot in our controlled-access parking garage.",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "ground-level access to bike storage rooms",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "optional",
+    "evidence": "Pet fee \u2013 $35/month per pet.",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.ramblertempe.com/floorplans/sienna/",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Hang out and make a splash at our main pool deck",
+    "evidence_type": "implied_text",
+    "source_url": "https://ramblertempe.com/?lv_src=gbp",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "unwind on our serene rooftop zen pool deck",
+    "evidence_type": "implied_text",
+    "source_url": "https://ramblertempe.com/?lv_src=gbp",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Rambler\u2019s in-house coffee shop, Daydreamer",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "Cozy movie nights, s\u2019mores, sweet treats, DIY crafts and a finals breakfast",
+    "evidence_type": "implied_text",
+    "source_url": "https://ramblertempe.com/?lv_src=gbp",
+    "method": "llm_read"
+   },
+   "Jumbo Screen": {
+    "status": "present",
+    "evidence": "our main pool deck with a Jumbotron - catch the game while catching rays",
+    "evidence_type": "stated",
+    "source_url": "https://ramblertempe.com/?lv_src=gbp",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Cherish the little moments with your friends in our club lounge.",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Individual Liability Leases": {
+    "status": "present",
+    "evidence": "Starting at $1,219 per bed/month",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.ramblertempe.com/floorplans/sienna/",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "select",
+    "evidence": "upgraded countertops on levels 13, 14 and 15",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.ramblertempe.com/floorplans/sienna/",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Three-speed ceiling fan",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/floorplans/sienna/",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Unit Features Balcony Stand-Up Shower Terrace",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.ramblertempe.com/floorplans/",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "select",
+    "evidence": "Ensuite Bathroom Walk-In Closet Shower/Tub Combo",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.ramblertempe.com/floorplans/",
+    "method": "llm_read"
+   },
+   "Private/En-Suite Bathroom": {
+    "status": "present",
+    "evidence": "Bathroom: Ensuite, Stand-Up Shower",
+    "evidence_type": "stated",
+    "source_url": "https://www.ramblertempe.com/floorplans/sienna/",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "take in the mountain views and soak up the sun on the 14th-floor rooftop pool",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.ramblertempe.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "paseo-on-university",
@@ -4190,9 +4486,145 @@
  {
   "objectID": "the-cleo-tempe",
   "canonical_name": "The Cleo Tempe",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "On-Site Management",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Fitness Classes/Personal Training",
+    "Swimming Pool",
+    "Valet Trash"
+   ]
+  },
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Outdoor grilling stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness center",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "alias_map"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package lockers",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Onsite management",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-home washer and dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "alias_map"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Quartz countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Heated resort-style pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Oasis garden courtyard",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "Onsite maintenance",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "llm_read"
+   },
+   "Valet Trash": {
+    "status": "present",
+    "evidence": "Effortlessly maintain a tidy home with doorstep trash removal",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/",
+    "method": "llm_read"
+   },
+   "Fitness Classes/Personal Training": {
+    "status": "present",
+    "evidence": "exclusive access to group classes, training, one-on-one fitness sessions",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/",
+    "method": "llm_read"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Stay connected with fast and reliable internet service.",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless-steel, energy-efficient appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Wood-style laminate flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Private balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.mark-taylor.com/apartments/az/tempe/the-cleo/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "vela-at-tempe-town-lake",
@@ -7420,9 +7852,161 @@
  {
   "objectID": "thrive-tempe-apartments",
   "canonical_name": "Thrive Tempe Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "Internet/Cable Included",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Community Wi-Fi",
+    "On-Site Laundry",
+    "On-Site Management",
+    "Outdoor Lounge/Courtyard",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/",
+    "method": "alias_map"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Granite or quartz countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/",
+    "method": "alias_map"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "On-site laundry facilities",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Community-wide Wi-Fi",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Vinyl plank flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "PET FRIENDLY",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Two resort-style swimming pools",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Expansive sundeck and poolside lounge",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "BBQ and picnic areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Community-wide Wi-Fi",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Coffee and tea bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-site management and maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Spacious walk-in closets",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Private patios or balconies",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air conditioning and ceiling fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Air conditioning and ceiling fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Built-in microwaves",
+    "evidence_type": "stated",
+    "source_url": "https://www.thrivetempeapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "a stainless steel refrigerator",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.thrivetempeapts.com/gallery",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-hyve",
@@ -9462,9 +10046,81 @@
  {
   "objectID": "echo-tempe",
   "canonical_name": "Echo Tempe",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Dishwasher",
+    "Garbage Disposal",
+    "In-Unit Washer/Dryer",
+    "Microwave"
+   ],
+   "community": [
+    "Controlled Access/Gated",
+    "On-Site Parking",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Enjoy the luxury of having an in-unit washer and dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/echo-tempe",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Sparkling Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/echo-tempe",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Built-in Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/echo-tempe",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/echo-tempe",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Garbage Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/echo-tempe",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Gated Entry",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/echo-tempe",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Off Street Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/echo-tempe",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "$45 Per Month Pet Rent",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.zendoor.com/our-properties/echo-tempe",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "hudson-on-farmer",
@@ -9910,9 +10566,137 @@
  {
   "objectID": "lofts-on-8th",
   "canonical_name": "Lofts on 8th",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Private/En-Suite Bathroom",
+    "Stainless-Steel Appliances"
+   ],
+   "community": [
+    "Controlled Access/Gated",
+    "Individual Liability Leases",
+    "On-Site Management",
+    "On-Site Parking",
+    "Parking Garage",
+    "Pets Allowed",
+    "Roommate Matching Offered"
+   ],
+   "premium": [
+    "Rooftop Sun Deck",
+    "Social Events",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "High speed internet",
+    "evidence_type": "stated",
+    "source_url": "https://www.loftson8th.com/",
+    "method": "alias_map"
+   },
+   "Roommate Matching Offered": {
+    "status": "present",
+    "evidence": "Roommate matching",
+    "evidence_type": "stated",
+    "source_url": "https://www.loftson8th.com/",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless-steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-unit laundry",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Resort-style pool",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet-friendly",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "alias_map"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "On-site parking",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-site management",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "alias_map"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Rooftop lounge",
+    "evidence_type": "implied_text",
+    "source_url": "https://loftson8th.com/features",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Nearly 1,900 square feet, plus attached garage",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "llm_read"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "Resident social events",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Electronic access",
+    "evidence_type": "implied_text",
+    "source_url": "https://loftson8th.com/features",
+    "method": "llm_read"
+   },
+   "Individual Liability Leases": {
+    "status": "present",
+    "evidence": "Per-person contracts, roommate matching",
+    "evidence_type": "implied_text",
+    "source_url": "https://loftson8th.com/features",
+    "method": "llm_read"
+   },
+   "Furnished Units": {
+    "status": "optional",
+    "evidence": "Furnished and unfurnished options available",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "llm_read"
+   },
+   "Private/En-Suite Bathroom": {
+    "status": "present",
+    "evidence": "Single bedrooms with all private bathrooms",
+    "evidence_type": "stated",
+    "source_url": "https://loftson8th.com/features",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-warhol",
@@ -11102,9 +11886,297 @@
  {
   "objectID": "modera-rio-salado",
   "canonical_name": "Modera Rio Salado",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Notable Views",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "Gated/Controlled Parking",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse",
+    "Study Lounge (Open)",
+    "Study Rooms (Private)"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "EV Charging",
+    "Fitness Center",
+    "Fitness Classes/Personal Training",
+    "Hot Tub",
+    "Pet Park/Dog Run",
+    "Pet Spa/Grooming",
+    "Rooftop Pool",
+    "Rooftop Sun Deck",
+    "Smoke-Free Community",
+    "Storage Units",
+    "Swimming Pool",
+    "Yoga Studio"
+   ]
+  },
+  "amenities": {
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "Private conference room",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "alias_map"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Wood-style plank flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Club-quality fitness studio with TRX system, smart bikes, and fitness on-demand",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "creating a vibrant setting for swimming, socializing, and sunset relaxation",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/photos/",
+    "method": "llm_read"
+   },
+   "Rooftop Pool": {
+    "status": "present",
+    "evidence": "Rooftop pool and spa with sundeck, grilling area, and sweeping views",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Soak up the Arizona sun from the rooftop pool and spa",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Yoga Studio": {
+    "status": "present",
+    "evidence": "Find your zen in our yoga and Pilates space",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Classes/Personal Training": {
+    "status": "present",
+    "evidence": "outfitted with a TRX system, and on-demand fitness training",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Study Rooms (Private)": {
+    "status": "present",
+    "evidence": "co-working space featuring a large private work pod, small phone rooms",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "Coworking space with private work stations and comfortable seating areas",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Complimentary high-speed Wi-Fi in common areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Modera Rio Salado offers on-site parking options for residents",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Controlled access parking garage with EV charging",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Gated/Controlled Parking": {
+    "status": "present",
+    "evidence": "Controlled access parking garage",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Dedicated bicycle storage area",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "We also offer ample charging stations in our parking garage for EV drivers",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "pet-friendly community that welcomes both cats and dogs",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Pet-friendly community with pet spa and pet park",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Pet Spa/Grooming": {
+    "status": "present",
+    "evidence": "Pet-friendly community with pet spa and pet park",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Outdoor courtyard with grilling areas, activity lawns, and lounge seating with firepit",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Rooftop pool and spa with sundeck",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "sets the standard in lifestyle perks with a coffee bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Outdoor courtyard with grilling areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubroom with gathering space and bar area",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24/7 emergency maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "24/7 self-serve Luxer One package lockers",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled guest access technology",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "optional",
+    "evidence": "Additional storage available",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "100% smoke-free community",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-home, stackable washer and dryer with center mounted controls",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "ENERGY STAR stainless steel appliance package",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Gourmet kitchens with quartz countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Private balcony and patios*",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "City, mountain, and green space views*",
+    "evidence_type": "stated",
+    "source_url": "https://www.moderariosalado.com/tempe/modera-rio-salado/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "san-marbeya",
@@ -11778,9 +12850,129 @@
  {
   "objectID": "parkside-apartments",
   "canonical_name": "Parkside Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Ceiling Fans"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Community Wi-Fi",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Fitness Center",
+    "Hot Tub",
+    "Swimming Pool",
+    "Valet Trash"
+   ]
+  },
+  "amenities": {
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/the-perks",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/the-perks",
+    "method": "alias_map"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Reserved Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/the-perks",
+    "method": "alias_map"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Coffee Bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/the-perks",
+    "method": "alias_map"
+   },
+   "Valet Trash": {
+    "status": "present",
+    "evidence": "Valet Trash",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/the-perks",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Unwind at our swimming pool equipped with lounging and nearby grills.",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/the-perks",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Relax by the sparkling swimming pool or in the spa",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.parksideaptsaz.com/",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "our new fitness center and gas grills",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "entertain in the resident clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Enjoy out courtyard and covered parking.",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/the-perks",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Complimentary Wifi",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/the-perks",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "high speed internet, a laundry facility, on-site maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/the-perks",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "floor plan with air conditioning, ceiling fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "air conditioning, ceiling fans, vertical blinds",
+    "evidence_type": "stated",
+    "source_url": "https://www.parksideaptsaz.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "sakara-villas-at-tempe",
@@ -13564,30 +14756,708 @@
  {
   "objectID": "tempe-terrace-apartments",
   "canonical_name": "Tempe Terrace Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units",
+    "Utilities Included"
+   ],
+   "community": [],
+   "premium": []
+  },
+  "amenities": {
+   "Utilities Included": {
+    "status": "optional",
+    "evidence": "Utilities are $200 per month",
+    "evidence_type": "implied_text",
+    "source_url": "https://tempeterrace.com",
+    "method": "llm_read"
+   },
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "(img: Living Room)",
+    "evidence_type": "seen_photo",
+    "source_url": "https://tempeterrace.com/?page_id=439",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "aura-watermark",
   "canonical_name": "Aura Watermark",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "In-Unit Washer/Dryer",
+    "Notable Views",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "Controlled Access/Gated",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Fitness Center",
+    "Game Room",
+    "Hot Tub",
+    "Pet Park/Dog Run",
+    "Pet Spa/Grooming",
+    "Rooftop Sun Deck",
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Rooftop Terrace",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/?rccustomid=NDk4MTE%3D-Pjl4dfpM6xI%3D&utm_source=gmb&utm_medium=organic",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "outdoor kitchen",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/?rccustomid=NDk4MTE%3D-Pjl4dfpM6xI%3D&utm_source=gmb&utm_medium=organic",
+    "method": "alias_map"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer and dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "4,000+ square-foot athletic center with 20\u2019 ceilings",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Two resort-style pools",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Spas and outdoor cabanas",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Wi-Fi in all common areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet friendly, featuring a large pet park and dog washing station",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "featuring a large pet park",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Pet Spa/Grooming": {
+    "status": "present",
+    "evidence": "dog washing station",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Outdoor lounge with kitchen, conversation areas and a fire pit",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Coffee bar in main lobby",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Resident Lounge with televisions, seating areas and pool table",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Resident Lounge with televisions, seating areas and pool table",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Accommodating package acceptance with 24/7 parcel lockers",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Direct access and secure controlled entry",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "optional",
+    "evidence": "Rentable storage units",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "side-by-side refrigerators with indoor water and ice dispensers",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Energy efficient Whirlpool stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Quartz countertops with under-mount sinks in kitchen and bath areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling fans with light kits in bedrooms and living room",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Private patio or balconies with lake and city views",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Spacious walk-in closets with wood shelving",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "present",
+    "evidence": "Private patio or balconies with lake and city views",
+    "evidence_type": "stated",
+    "source_url": "https://www.aurawatermarktempe.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "volta-on-broadway",
   "canonical_name": "Volta on Broadway",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "Controlled Access/Gated",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "EV Charging",
+    "Fitness Center",
+    "Hot Tub",
+    "Pet Park/Dog Run",
+    "Putting Green",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/?utm_source=GBP&utm_medium=organic",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/?utm_source=GBP&utm_medium=organic",
+    "method": "alias_map"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Pet Park",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/?utm_source=GBP&utm_medium=organic",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Resort-Style Swimming Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/?utm_source=GBP&utm_medium=organic",
+    "method": "alias_map"
+   },
+   "Parking Garage": {
+    "status": "optional",
+    "evidence": "Reserved Covered Parking Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "alias_map"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Granite Countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Full-Size Washer & Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "alias_map"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Private Patio or Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "alias_map"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Spa/Hot Tub",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Putting Green": {
+    "status": "present",
+    "evidence": "Putting Green",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Wi-Fi in Common Areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Reserved Covered Parking Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "a bike shop with bike parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "EV Charging Stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Outdoor Lounge w/ Fire Pit",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Full-Service Coffee Bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Outdoor Kitchen w/ TV & Grilling Area",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Resident Clubhouse w/ Entertainment Lounge",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package Acceptance & Parcel Alerts",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Gate Access",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Gourmet-Style Kitchen w/ Built-In Microwave & Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Built-In Microwave & Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Side-By-Side* Refrigerator w/ Water & Ice Dispenser",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Energy Star Stainless-Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Wood-Style Flooring in Living, Dining & Bath Areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Spacious Walk-In Closets w/ Custom Wood Shelving",
+    "evidence_type": "stated",
+    "source_url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "studio-710-apartments",
   "canonical_name": "Studio 710 Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "Internet/Cable Included",
+    "Notable Views",
+    "Refrigerator",
+    "Smart TV Included",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Utilities Included",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Business Center",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Recycling"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Fitness Center",
+    "Social Events",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "High-speed Internet Access",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Starbucks Coffee Bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-Hour Emergency Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Recycling": {
+    "status": "present",
+    "evidence": "Recycling",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Stone/Granite Countertops": {
+    "status": "select",
+    "evidence": "Quartz Countertops*",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "select",
+    "evidence": "Stainless Steel Appliances*",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-in Closets",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Refrigerator",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Two Shimmering Swimming Pools",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "State-of-the-Art Bike Racks",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Our community warmly embraces your entire family, including pets.",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/?utm_source=GBP&utm_medium=organic",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Fire Pits with Lounge Seating",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "Organized Resident Events",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Barbecue and Picnic Area",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Professional On-site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package Receiving",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry Facility",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "select",
+    "evidence": "options with utilities included",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Hardwood Floors",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Smart TV Included": {
+    "status": "select",
+    "evidence": "Television Included*",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "Views Available*",
+    "evidence_type": "stated",
+    "source_url": "https://www.studio710apartments.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "trovita-rio",
@@ -13599,23 +15469,631 @@
  {
   "objectID": "novo-broadway-apartments",
   "canonical_name": "NOVO Broadway Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Furnished Units",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Notable Views",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse",
+    "Study Lounge (Open)"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "EV Charging",
+    "Fitness Center",
+    "Hot Tub",
+    "Pet Park/Dog Run",
+    "Pet Spa/Grooming",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "EV Charging": {
+    "status": "present",
+    "evidence": "EV car charging stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool view",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/floorplans/s1",
+    "method": "alias_map"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Reserved covered parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Barbecue pavilion",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "a modern pool, a sumptuous spa, and outdoor fire pit lounge",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.novobroadway.com/?rcstdid=Mg%3D%3D-YRjTEizZPgM%3D",
+    "method": "llm_read"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "24-hour fitness center with free weights and cardio machines",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled-entry access",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "Co-working lounge",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "We welcome you and your pet home",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog park and pet wash station",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Pet Spa/Grooming": {
+    "status": "present",
+    "evidence": "Dog park and pet wash station",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Resident social lounge with TV and coffee bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Resident social lounge with TV and coffee bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Outdoor fire pit lounge area",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Indoor mailroom with Amazon parcel lockers",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "a conference room with a wooden table and black chairs",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.novobroadway.com/photogallery",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "Views of Camelback Mountain",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/floorplans/s1",
+    "method": "llm_read"
+   },
+   "Furnished Units": {
+    "status": "select",
+    "evidence": "Furnished unit",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/floorplans/s1",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Private patio or balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Wood-style plank flooring with carpet in bedrooms",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-home washer and dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Oversized closets",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling fans with integrated lighting",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Gourmet kitchens with granite countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.novobroadway.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "grandes-cortes-apartments",
   "canonical_name": "Grandes Cortes Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "Internet/Cable Included",
+    "Microwave",
+    "Refrigerator",
+    "Utilities Included"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Swimming Pool",
+    "Volleyball Court"
+   ]
+  },
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-Hour Emergency Maintenance",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "alias_map"
+   },
+   "Volleyball Court": {
+    "status": "present",
+    "evidence": "Lighted Sand Volleyball Court",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Picnic Area with Barbecue Grills",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Cable-Ready",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "alias_map"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Refrigerator",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "alias_map"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Utilities Included",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Sparkling, Resort-Style Pool",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike Racks",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Plenty Of Parking",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Upgraded Laundry Facilities",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "WIFI ( hot Spot at the pool area)",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Well-Landscaped, Spacious, Park-Like Grounds",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "This 151-unit, pet-friendly Tiempo community",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "select",
+    "evidence": "Ceiling Fan ( select units)",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "select",
+    "evidence": "Microwave (select units)",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Private Fenced Patios Or Balconies (Select Units)",
+    "evidence_type": "stated",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "select",
+    "evidence": "Vinyl Flooring (Select Areas)",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.grandescortesapts.com/amenities.aspx",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-access",
   "canonical_name": "The Access",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Community Wi-Fi",
+    "Controlled Access/Gated",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Coffee Bar",
+    "EV Charging",
+    "Fitness Center",
+    "Game Room",
+    "Hot Tub",
+    "Pet Park/Dog Run",
+    "Spin/Cycling Studio",
+    "Swimming Pool",
+    "Valet Trash"
+   ]
+  },
+  "amenities": {
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "alias_map"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Granite Countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "alias_map"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Private Balconies*",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.hellolanding.com/properties/the-access?utm_campaign=GMBWave3&utm_source=GMB&utm_content=TheAccess",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Grilling Stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.hellolanding.com/properties/the-access?utm_campaign=GMBWave3&utm_source=GMB&utm_content=TheAccess",
+    "method": "alias_map"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package Lockers",
+    "evidence_type": "stated",
+    "source_url": "https://www.hellolanding.com/properties/the-access?utm_campaign=GMBWave3&utm_source=GMB&utm_content=TheAccess",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Lounge",
+    "evidence_type": "stated",
+    "source_url": "https://www.hellolanding.com/properties/the-access?utm_campaign=GMBWave3&utm_source=GMB&utm_content=TheAccess",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Modern Fitness Center & Spin Room",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Spin/Cycling Studio": {
+    "status": "present",
+    "evidence": "Modern Fitness Center & Spin Room",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Outdoor Spa",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "rooftop basketball court",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Free Garage Parking Available",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Free Garage Parking Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "Electric Car Charging Stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "WiFi at Pool & Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Bring up to two cats or dogs",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Bark Park for your Furry Friends",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "the courtyard and outdoor lounge areas keep fresh-air breaks close to home",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Starbucks Coffee Bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Resident Clubhouse, Game Room & Lounge",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "Convenient 24/7 Online Resident Services",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Management and maintenance are on site",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/?utm_knock=gmb",
+    "method": "llm_read"
+   },
+   "Valet Trash": {
+    "status": "present",
+    "evidence": "door-to-door trash pickup",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "key-fob access for quick exits",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-Home Washer and Dryers",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Built-In Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Vinyl Hardwood Flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "select",
+    "evidence": "Generous Walk-In Closets*",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "in-home laundry, air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveattheaccess.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "skye-at-mcclintock-station",
@@ -13627,16 +16105,448 @@
  {
   "objectID": "camden-sotelo-apartments",
   "canonical_name": "Camden Sotelo Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Notable Views",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Community Wi-Fi",
+    "Elevators",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse",
+    "Study Lounge (Open)"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Hot Tub",
+    "Printing/Print Allowance",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "24-hour fitness center, featuring cardio and strength-training equipment",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "heated resort-style swimming pool and spa",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "heated resort-style swimming pool and spa",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "gather with friends around the outdoor grilling area",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "enjoy the Arizona sunshine from a poolside cabana",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "The resident lounge offers additional room to relax or work",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "comfortable gathering spaces, a fireplace, community workspace",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Printing/Print Allowance": {
+    "status": "present",
+    "evidence": "community workspace, cloud printer and complimentary WiFi",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "cloud printer and complimentary WiFi",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Camden Sotelo offers underground parking garages",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators connect the garages directly to building corridors",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Perks",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "technology package included in the total monthly rent",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Each apartment home also includes washers and dryers",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "as well as large walk-in closets",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Private patios and balconies are ideal for entertaining friends",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "chef-inspired kitchens with granite countertops and stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "chef-inspired kitchens with granite countertops and stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "scenic views of the surrounding mountains or Downtown Tempe",
+    "evidence_type": "stated",
+    "source_url": "https://www.camdenliving.com/apartments/tempe-az/camden-sotelo?utm_source=google&utm_medium=gmb&utm_campaign=camden-sotelo&y_source=1_MTE2Nzc1MjctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "sentry-tempe-apartments",
   "canonical_name": "Sentry Tempe Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Controlled Access/Gated",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Pets Allowed",
+    "Recycling",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "EV Charging",
+    "Fitness Center",
+    "Game Room",
+    "Hot Tub",
+    "Pet Park/Dog Run",
+    "Rooftop Sun Deck",
+    "Swimming Pool",
+    "Valet Trash"
+   ]
+  },
+  "amenities": {
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Cable Ready",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/?utm_knock=g",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fan",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/?utm_knock=g",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/?utm_knock=g",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/?utm_knock=g",
+    "method": "alias_map"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry Facilities",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/?utm_knock=g",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access/Gated",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/?utm_knock=g",
+    "method": "alias_map"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Off Street Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Sundeck",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Courtyard",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Grilling Area",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog Park",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Recycling": {
+    "status": "present",
+    "evidence": "Recycling",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioner",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer/Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Refrigerator",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Quartz Countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-In Closets",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "alias_map"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Spa/Hot Tub",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike Racks",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "EV Charging",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Sentry Tempe Apartments in Tempe, AZ is a pet friendly community.",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "A modern game room at Sentry Apartments offers foosball, pool, and shuffleboard tables",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.sentrytempe.com/?utm_knock=g",
+    "method": "llm_read"
+   },
+   "Valet Trash": {
+    "status": "present",
+    "evidence": "Trash Valet",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Vinyl Flooring",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Patio/Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.sentrytempe.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "broadstone-tempe-station",
@@ -13648,16 +16558,344 @@
  {
   "objectID": "harper",
   "canonical_name": "Harper",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Stainless-Steel Appliances",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "Business Center",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pet Park/Dog Run",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business center",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled access",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Resort-style pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness center",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "alias_map"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Outdoor lounge",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Pet park",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "alias_map"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-in closet",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer and dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "alias_map"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "A conference room with a long table and chairs.",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Private one car garage",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "We love pets at Harper!",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "CLUBHOUSE",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/?utm_source=googleorganic",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package receiving",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless steel, Energy Star appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Authentic hardwood floors",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveatharper.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "bedroom, bathroom, living/dining area, kitchen, and a balcony.",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.liveatharper.com/floorplans",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "suncadia-apartments",
   "canonical_name": "Suncadia Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Private/En-Suite Bathroom",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Fitness Center",
+    "Game Room",
+    "Pet Park/Dog Run",
+    "Pickleball/Tennis Court",
+    "Storage Units",
+    "Swimming Pool",
+    "Volleyball Court"
+   ]
+  },
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "PET FRIENDLY",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "select",
+    "evidence": "In-unit Washer & Dryer*",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Refreshing pool with sparkling waters",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fully equipped HarborFit fitness center",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Resident clubhouse featuring a billiard table and TV lounge",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Resident clubhouse featuring a billiard table and TV lounge",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Covered parking options available",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Secure, pet-friendly community with a dedicated bark park",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Convenient on-site laundry facilities",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis and volleyball courts for recreation",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Volleyball Court": {
+    "status": "present",
+    "evidence": "Tennis and volleyball courts for recreation",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Personal Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Built-in Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fans for Comfort",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "optional",
+    "evidence": "Optional Extra Storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/amenities",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Bright kitchen at 505 West Apartments featuring stainless steel appliances",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/gallery",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "featuring stainless steel appliances, marble countertops, and contemporary cabinetry.",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/gallery",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Open living space at 505 West Apartments showcasing wood-style flooring",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/gallery",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "A stylish bedroom with a walk-in closet and neutral-toned walls",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/gallery",
+    "method": "llm_read"
+   },
+   "Private/En-Suite Bathroom": {
+    "status": "present",
+    "evidence": "showcasing a view into the en-suite bathroom",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/gallery",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "A shaded outdoor seating area at 505 West Apartments, complete with a barbecue grill",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/gallery",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "A shaded outdoor seating area at 505 West Apartments, complete with a barbecue grill, comfortable couches",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/gallery",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "with a pool table, modern decor, and a coffee bar for socializing",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/gallery",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "tempe-palms-apartments",
@@ -15485,9 +18723,121 @@
  {
   "objectID": "moda-tempe",
   "canonical_name": "Moda Tempe",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "On-Site Parking",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "in-unit washers and dryers",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "quartz countertops",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "vinyl wood flooring",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "central heat and air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "ceiling fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Built-in Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Garbage Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "All of the units have a spacious feel and come with dedicated private storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Residents also have access to our community pool.",
+    "evidence_type": "stated",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "$45 Per Month Pet Rent",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.zendoor.com/our-properties/moda-tempe",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "willow-creek-apartments",
@@ -20668,9 +24018,249 @@
  {
   "objectID": "decco-121",
   "canonical_name": "Decco 121",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Furnished Units",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Utilities Included"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Business Center",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Fitness Center",
+    "Hot Tub",
+    "Pet Park/Dog Run",
+    "Pickleball/Tennis Court",
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer dryer unit \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Swimming pool \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Utilities included \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Furnished \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Pet park \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Dogs allowed \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioning \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Balcony \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling fan \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Diswasher \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Microwave \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Garbage disposal \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Hardwood floors \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Regrigerator \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless steel appliances \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Internet included \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevator \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis court \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness center \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Resident parking \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Grills \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball court \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Club house \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Gated \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "Conference room \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business center \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Hot tub \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry facility \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Extra storage \n Yes",
+    "evidence_type": "stated",
+    "source_url": "https://tempeapartments.net/decco-109121/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "north-shore",
@@ -20682,9 +24272,40 @@
  {
   "objectID": "apache-lofts",
   "canonical_name": "Apache lofts",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Sparkling Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.acoraam.com/apache-lofts",
+    "method": "llm_read"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Property Gym",
+    "evidence_type": "stated",
+    "source_url": "https://www.acoraam.com/apache-lofts",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Dogs Allowed \n Cats Allowed",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.acoraam.com/apache-lofts",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "el-diablo-apartments",

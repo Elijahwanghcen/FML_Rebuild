@@ -12817,10 +12817,9 @@
   "photo_note": "MLS listing photo (Miami MLS / SEFMLS watermark kept), use approved by Elijah 2026-12-16"
  },
  "the-park-townhomes": {
-  "candidates": 2,
+  "candidates": 3,
   "checked_by_eye": "2026-12-16",
   "cover": "https://photos.prod.cirrussystem.net/1345/b867a4d04895af6b1b85beeb4fda09c7/426577267.jpeg",
-  "fewer_than_3": "one MLS photo of the building",
   "gallery": [
    {
     "src": "https://photos.prod.cirrussystem.net/1345/b867a4d04895af6b1b85beeb4fda09c7/426577267.jpeg",
@@ -12837,6 +12836,16 @@
     "h": 1200,
     "certainty": 9,
     "source": "mls",
+    "wide": true
+   },
+   {
+    "src": "https://photos.prod.cirrussystem.net/1345/2a8ec23df46a00692b76c2666f4ccda9/2849185110.jpeg?width=1200&amp;height=630",
+    "title": "The Park Townhomes photo",
+    "source_page": "https://contactplatinum.com/properties/listing/SEF/A12083179/Miami/3408-SW-112th-Avenue-6-6",
+    "w": 1086,
+    "h": 1448,
+    "certainty": 8,
+    "source": "own_site",
     "wide": true
    }
   ],

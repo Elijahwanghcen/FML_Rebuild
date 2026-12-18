@@ -1,0 +1,5757 @@
+[
+ {
+  "host": "securecafe.com (per-property subdomains, rentcafe",
+  "what": [
+   "bot check (Cloudflare 'Just a moment...' 403 on floorplans.aspx / availableunits.aspx; 2026-12-17)"
+  ],
+  "would_give": [
+   "rent (plan and unit prices behind the Apply/Availability link)"
+  ],
+  "n_buildings": 48,
+  "buildings": [
+   "michigan_state/1016-chester",
+   "michigan_state/300-grand",
+   "michigan_state/albert-apartments",
+   "michigan_state/ambassador-apartments",
+   "michigan_state/americana-apartments",
+   "michigan_state/auburn-place",
+   "michigan_state/beech-townhomes",
+   "michigan_state/beechwood-apartments",
+   "michigan_state/brookport-apartments",
+   "michigan_state/burnt-tree",
+   "michigan_state/cambria-townhomes",
+   "michigan_state/campus-view-apartments",
+   "michigan_state/cedar-greens",
+   "michigan_state/cedar-street-apartments",
+   "michigan_state/countryway-east-apartments",
+   "michigan_state/courtyard-flatlets-apartments",
+   "michigan_state/delta-arms-apartments",
+   "michigan_state/east-knolls",
+   "michigan_state/eastpoint-townlets",
+   "michigan_state/eastwind",
+   "michigan_state/haslett-arms-apartments",
+   "michigan_state/holiday-townhomes",
+   "michigan_state/north-pointe-apartments",
+   "michigan_state/oakridge-apartments",
+   "michigan_state/okemos-grand-reserve",
+   "michigan_state/okemos-village-apartments",
+   "michigan_state/old-canton-apartments",
+   "michigan_state/olde-farm-apartments",
+   "michigan_state/pine-lane",
+   "michigan_state/riverwalk",
+   "michigan_state/stoneridge",
+   "michigan_state/studio-house-apartments",
+   "michigan_state/the-linden",
+   "michigan_state/the-lodges",
+   "michigan_state/the-pines",
+   "michigan_state/the-vista-at-the-heights",
+   "michigan_state/university-terrace",
+   "michigan_state/valley-forge",
+   "michigan_state/waters-edge-apartments",
+   "michigan_state/west-village",
+   "michigan_state/woodmere-apartments",
+   "michigan_state/woodside-apartments",
+   "nyu/111-worth",
+   "nyu/7-dey",
+   "nyu/chelsea-tower",
+   "nyu/heritage-544-union",
+   "nyu/heritage-568-union",
+   "nyu/the-howell"
+  ],
+  "notes": [
+   "https://1016chesterapartments.securecafe.com/onlineleasing/1016-chester-apartments/floorplans.aspx"
+  ],
+  "found_by": [
+   "blocked_rent"
+  ]
+ },
+ {
+  "host": "securecafe.com (lease portals of dtn management) and dtnmgt.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 42,
+  "buildings": [
+   "michigan_state/1016 Chester",
+   "michigan_state/300 Grand",
+   "michigan_state/Albert Apartments",
+   "michigan_state/Ambassador Apartments",
+   "michigan_state/Americana Apartments",
+   "michigan_state/Auburn Place",
+   "michigan_state/Beech Townhomes",
+   "michigan_state/Beechwood Apartments",
+   "michigan_state/Brookport Apartments",
+   "michigan_state/Burnt Tree",
+   "michigan_state/Cambria Townhomes",
+   "michigan_state/Campus View Apartments",
+   "michigan_state/Cedar Greens",
+   "michigan_state/Cedar Street Apartments",
+   "michigan_state/Countryway East Apartments",
+   "michigan_state/Courtyard Flatlets Apartments",
+   "michigan_state/Delta Arms Apartments",
+   "michigan_state/East Knolls",
+   "michigan_state/Eastpoint Townlets",
+   "michigan_state/Eastwind",
+   "michigan_state/Haslett Arms Apartments",
+   "michigan_state/Holiday Townhomes",
+   "michigan_state/North Pointe Apartments",
+   "michigan_state/Oakridge Apartments",
+   "michigan_state/Okemos Grand Reserve",
+   "michigan_state/Okemos Village Apartments",
+   "michigan_state/Old Canton Apartments",
+   "michigan_state/Olde Farm Apartments",
+   "michigan_state/Pine Lane",
+   "michigan_state/Riverwalk",
+   "michigan_state/Stoneridge",
+   "michigan_state/Studio House Apartments",
+   "michigan_state/The Linden",
+   "michigan_state/The Lodges",
+   "michigan_state/The Pines",
+   "michigan_state/The Vista at the Heights",
+   "michigan_state/University Terrace",
+   "michigan_state/Valley Forge",
+   "michigan_state/Waters Edge Apartments",
+   "michigan_state/West Village",
+   "michigan_state/Woodmere Apartments",
+   "michigan_state/Woodside Apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request (dtnmgt.com 2026-12-15 15:54; haslettarmsapartments.securecafe.com 2026-12-15 16:20). Neither was tried again, and no other securecafe.com address was open"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "prospectportal.com (entrata prospectportal, per-property subdomains)",
+  "what": [
+   "bot check (Cloudflare 403)"
+  ],
+  "would_give": [
+   "rent (plan and unit prices)"
+  ],
+  "n_buildings": 14,
+  "buildings": [
+   "arizona_state/tremezzo-on-the-lake",
+   "florida/legacy-at-the-standard",
+   "michigan_state/hannah-lofts-and-townhomes",
+   "michigan_state/the-cottages-east-lansing",
+   "michigan_state/the-quarters-east-lansing",
+   "ohio_state/blume-on-16th",
+   "penn_state/alexander-court-at-the-canyon",
+   "penn_state/beaver-hill-at-the-canyon",
+   "penn_state/cedarbrook-at-the-canyon",
+   "penn_state/diplomat-at-the-canyon",
+   "penn_state/garner-court-at-the-canyon",
+   "penn_state/park-hill-apartments",
+   "purdue/sunrise-i",
+   "purdue/the-standard-at-west-lafayette"
+  ],
+  "notes": [
+   "https://thecanyon.prospectportal.com/Apartments/module/application_authentication/"
+  ],
+  "found_by": [
+   "blocked_rent"
+  ]
+ },
+ {
+  "host": "www.miamidade.gov",
+  "what": [
+   "403 to scripts",
+   "needs a browser"
+  ],
+  "would_give": [
+   "manager"
+  ],
+  "n_buildings": 14,
+  "buildings": [
+   "fiu/century-park-condominium",
+   "fiu/century-park-condominium-no-2",
+   "fiu/century-park-west-condominium",
+   "fiu/international-park-i-condominium",
+   "fiu/oakview-condo-no-4",
+   "fiu/oakview-condo-no-5",
+   "fiu/oakview-condominium-9143-fontainebleau-blvd",
+   "fiu/royale-green-condominium-12800-sw-43rd-dr",
+   "fiu/royale-green-condominium-12810-sw-43rd-dr",
+   "fiu/royale-green-condominium-12811-sw-43rd-dr",
+   "fiu/royale-green-condominium-12820-sw-43rd-dr",
+   "fiu/royale-green-condominium-12850-sw-43rd-dr",
+   "fiu/royale-green-condominium-12860-sw-43rd-dr",
+   "fiu/villas-at-university-square"
+  ],
+  "notes": [
+   "9141 folio is c/o Florida Prop Mgmt Solutions, 9145+ c/o Renovations; confirm on county page",
+   "County Oakview folios c/o Renovations Property Mgmt; exact building/folio unconfirmed",
+   "County record mailing c/o Law Office John P. Arcia (law firm, not manager); Sunbiz/DBPR needed",
+   "County records list Royale Green condos 3-12 c/o '2520 NW 97th Ave Suite 220 Doral' (no company name); person in browser can open county CARBR page + Sunbiz to name the firm",
+   "International Park Condo II (11800/11790 SW 18 St) is c/o Firm Prop Mgmt Group; the 11750 building (Condo I) not tied to it; check county page",
+   "No manager in snippets; county registry c/o line needs a browser",
+   "fiu condos: County association / code-enforcement records carry 'c/o <management company>'"
+  ],
+  "found_by": [
+   "condo agents",
+   "manual"
+  ]
+ },
+ {
+  "host": "miradorrealestate.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 13,
+  "buildings": [
+   "nyu/37-39 West 16th Street",
+   "nyu/Gramercy Park Lofts",
+   "nyu/New York Plaza",
+   "nyu/The Caroline",
+   "nyu/True North Astor Place",
+   "nyu/True North Flatiron 27",
+   "nyu/True North Flatiron 43",
+   "nyu/True North Gramercy",
+   "nyu/True North Meatpacking",
+   "nyu/True North Nomad",
+   "nyu/True North Soho",
+   "nyu/True North Union Square",
+   "nyu/True North University Place"
+  ],
+  "notes": [
+   "Listing notice, home page and terms page: \"Retransmission, redistribution or copying of this listing information is strictly prohibited except in connection with a consumer's consideration of the purc"
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.panamequities.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 13,
+  "buildings": [
+   "nyu/37-39 West 16th Street",
+   "nyu/Gramercy Park Lofts",
+   "nyu/New York Plaza",
+   "nyu/The Caroline",
+   "nyu/True North Astor Place",
+   "nyu/True North Flatiron 27",
+   "nyu/True North Flatiron 43",
+   "nyu/True North Gramercy",
+   "nyu/True North Meatpacking",
+   "nyu/True North Nomad",
+   "nyu/True North Soho",
+   "nyu/True North Union Square",
+   "nyu/True North University Place"
+  ],
+  "notes": [
+   "403 / bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.brickworkproperties.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 11,
+  "buildings": [
+   "penn_state/255 S Corl St",
+   "penn_state/623 W Nittany Ave",
+   "penn_state/CSJV Townhouses",
+   "penn_state/Corl West",
+   "penn_state/Falport 1215",
+   "penn_state/Hampshire Apartments",
+   "penn_state/Parkview Apartments",
+   "penn_state/Riviera Apartments",
+   "penn_state/The Pad",
+   "penn_state/Twin Towers",
+   "penn_state/Villa Court"
+  ],
+  "notes": [
+   "The manager's site shows a bot check. The search gave only listing sites. Only listing sites; they name Brickwork and no other manager or realtor."
+  ],
+  "found_by": [
+   "penn_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.udistrict.apartments",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 8,
+  "buildings": [
+   "washington/Alder Apartments",
+   "washington/Badger Apartments",
+   "washington/Blue Lake Apartments",
+   "washington/Cedar Apartments",
+   "washington/Dry Creek Apartments",
+   "washington/Echo Apartments",
+   "washington/Forde Apartments",
+   "washington/Goss Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "alginny.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 7,
+  "buildings": [
+   "nyu/148 East 30th Street",
+   "nyu/530 Second Avenue",
+   "nyu/Hilary Gardens",
+   "nyu/Laurence Towers",
+   "nyu/Murray Park",
+   "nyu/The Liane",
+   "nyu/The Townsway"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "primehousinggroup.com",
+  "what": [
+   "off_limits",
+   "off_limits (already in data/michigan_state/off_limits_sites.json); not fetched"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 7,
+  "buildings": [
+   "michigan_state/Beal Street Apartments",
+   "michigan_state/cedarbrook-apartments",
+   "michigan_state/cedarview-east",
+   "michigan_state/cedarview-west",
+   "michigan_state/lowebrook-apartments",
+   "michigan_state/norwood-apartments",
+   "michigan_state/riverside-east-and-west"
+  ],
+  "notes": [
+   "https://primehousinggroup.com/property/cedarbrook-apts-208-cedar-street/",
+   "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)"
+  ],
+  "found_by": [
+   "blocked_photos_B",
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.mapquest.com",
+  "what": [
+   "robots ban (only search engines and link previewers allowed). One page was fetched before the robots file was read; nothing from it was used.",
+   "robots ban (robots.txt disallows the page for bots)"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 7,
+  "buildings": [
+   "fiu/springtree-apartments",
+   "florida/victoria-station-condominiums",
+   "minnesota/minnesota-students-cooperative",
+   "ohio/devon-at-the-yard",
+   "ohio/manchester-building",
+   "ohio/morrison-building",
+   "penn_state/beaver-gardens"
+  ],
+  "notes": [
+   "https://www.mapquest.com/us/florida/spring-tree-apts-540649195",
+   "https://www.mapquest.com/us/ohio/apartments-at-the-yard-morrison-447615633"
+  ],
+  "found_by": [
+   "blocked_photos_A",
+   "blocked_photos_B"
+  ]
+ },
+ {
+  "host": "www.yelp.com",
+  "what": [
+   "robots ban",
+   "robots ban (robots.txt disallows the page for bots)"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 7,
+  "buildings": [
+   "arizona_state/tides-at-south",
+   "fiu/ludlam-plaza-apartments",
+   "minnesota/minnesota-students-cooperative",
+   "ohio/the-anna-apartments",
+   "penn_state/beaver-gardens",
+   "ucf/the-baldwin",
+   "washington/1415-ne-52nd-st"
+  ],
+  "notes": [
+   "https://www.yelp.com/biz/ludlam-plaza-apartments-miami",
+   "https://www.yelp.com/biz/the-anna-columbus"
+  ],
+  "found_by": [
+   "blocked_photos_A",
+   "blocked_photos_B"
+  ]
+ },
+ {
+  "host": "www.elliman.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 6,
+  "buildings": [
+   "nyu/225 West 28th",
+   "nyu/40 Gold",
+   "nyu/7 DEY",
+   "nyu/70 Charlton",
+   "nyu/Broad Exchange Building",
+   "nyu/The Grayson"
+  ],
+  "notes": [
+   "Terms of service: no \"robot, spider, scraper or other automated means\" to extract data."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.on-site.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 6,
+  "buildings": [
+   "nyu/19 St. Marks",
+   "nyu/7 West 21st",
+   "nyu/Chelsea Landmark",
+   "nyu/Echelon Chelsea",
+   "nyu/Eleventh and Third",
+   "nyu/The Ashland"
+  ],
+  "notes": [
+   "Terms: no \"automatic device (such as a 'spider' or 'robot') or any manual process to monitor or copy our web pages\"."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.hrirentals.com (hagan realty)",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 5,
+  "buildings": [
+   "michigan_state/136 Durand",
+   "michigan_state/911 E Grand River",
+   "michigan_state/Albert Townhomes",
+   "michigan_state/Appletree Apartments",
+   "michigan_state/Durand Apartments"
+  ],
+  "notes": [
+   "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed). Its price list is a Google Sheet it publishes"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "choosefoundation.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)",
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 4,
+  "buildings": [
+   "michigan_state/The Gates",
+   "michigan_state/The Manor",
+   "michigan_state/The Tower",
+   "michigan_state/the-tower"
+  ],
+  "notes": [
+   "One ordinary page load worked on 2026-12-15; the next loads got a bot check"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json",
+   "raw meta"
+  ]
+ },
+ {
+  "host": "columbusunderground.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 4,
+  "buildings": [
+   "ohio/iron-works-at-jeffrey-park",
+   "ohio/legacy-at-jeffrey-park",
+   "ohio/the-patent-at-jeffrey-park",
+   "ohio/the-sage-at-jeffrey-park"
+  ],
+  "notes": [
+   "https://columbusunderground.com/next-wave-of-jeffrey-park-apartments-to-be-completed-soon-bw1/"
+  ],
+  "found_by": [
+   "blocked_photos_A"
+  ]
+ },
+ {
+  "host": "contactplatinum.com ",
+  "what": [
+   "already off_limits in data/fiu/off_limits_sites.json (contactplatinum not tested); only unit-ad pages exist for the FIU condo buildings"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 4,
+  "buildings": [
+   "fiu/international-villas-condominium",
+   "fiu/lake-village-at-international-lake",
+   "fiu/midway-gardens-condominium",
+   "fiu/the-courts-of-birdwood"
+  ],
+  "notes": [
+   "https://www.langrealty.com/property/43-A12066404-3659-Sw-99th-Ave-7-Miami-FL-33165/"
+  ],
+  "found_by": [
+   "blocked_photos_B"
+  ]
+ },
+ {
+  "host": "eastvalleyurban.com",
+  "what": [
+   "429 then Vercel security checkpoint (bot check); not bypassed"
+  ],
+  "would_give": [
+   "amenities (Tempe condo building pages)"
+  ],
+  "n_buildings": 4,
+  "buildings": [
+   "arizona_state/hayden-square-condos",
+   "arizona_state/hermosa-place-condominiums",
+   "arizona_state/north-shore",
+   "arizona_state/regatta-pointe"
+  ],
+  "notes": [
+   "https://www.eastvalleyurban.com/tempe/northshore/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "livingny.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 4,
+  "buildings": [
+   "nyu/225 West 28th",
+   "nyu/Eleventh and Third",
+   "nyu/Pearl House",
+   "nyu/The Howell"
+  ],
+  "notes": [
+   "Terms: \"Automated collection of listing information (for example by scraping, crawling or bots) is prohibited.\""
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "hoa.texas.gov",
+  "what": [
+   "management-certificate PDFs need a browser click",
+   "needs a browser"
+  ],
+  "would_give": [
+   "manager"
+  ],
+  "n_buildings": 3,
+  "buildings": [
+   "texas_am/double-tree-condos",
+   "texas_am/falcon-point-condos",
+   "ut_austin/presidio-at-judge-s-hill"
+  ],
+  "notes": [
+   "hoa.texas.gov management certificate PDF for Doubletree Owners Association (College Station 77840) lists the manager; PDF needs a browser click",
+   "hoa.texas.gov management certificate PDF for Presidio at Judge's Hill",
+   "hoa.texas.gov management certificate search by name/ZIP 77840",
+   "texas_am / ut_austin condos: Texas HOA management certificates"
+  ],
+  "found_by": [
+   "condo agents",
+   "manual"
+  ]
+ },
+ {
+  "host": "lykenscompanies.com",
+  "what": [
+   "connection reset / timeout",
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 3,
+  "buildings": [
+   "ohio_state/180-detroit",
+   "ohio_state/40-west",
+   "ohio_state/fourth-crossing"
+  ],
+  "notes": [
+   "http://lykenscompanies.com/"
+  ],
+  "found_by": [
+   "blocked_amenities",
+   "raw meta"
+  ]
+ },
+ {
+  "host": "primemanagementllcstatecollege.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 3,
+  "buildings": [
+   "penn_state/Kensington Court",
+   "penn_state/Paramont Circle",
+   "penn_state/Paramont Woods"
+  ],
+  "notes": [
+   "robots.txt does not allow ClaudeBot; the search gave only listing sites."
+  ],
+  "found_by": [
+   "penn_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "thequarterseastlansing.com",
+  "what": [
+   "off_limits",
+   "off_limits (already in data/michigan_state/off_limits_sites.json); not fetched"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 3,
+  "buildings": [
+   "michigan_state/The Cottages East Lansing",
+   "michigan_state/The Quarters East Lansing",
+   "michigan_state/the-cottages-east-lansing"
+  ],
+  "notes": [
+   "https://thequarterseastlansing.com/the-cottages-floor-plans/",
+   "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)"
+  ],
+  "found_by": [
+   "blocked_photos_B",
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.hlres.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 3,
+  "buildings": [
+   "nyu/205 North 9th",
+   "nyu/70 Charlton",
+   "nyu/Gramercy Park Lofts"
+  ],
+  "notes": [
+   "Terms: \"you will not access the Data through automated or high-volume means\", and no scraping or harvesting. 70-charlton.com is its page and links to the same terms."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.manhattanresidentialnyc.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 3,
+  "buildings": [
+   "nyu/37-39 West 16th Street",
+   "nyu/London Terrace Gardens",
+   "nyu/True North Soho"
+  ],
+  "notes": [
+   "Terms: apart from whole, unedited articles \"you may not copy, reproduce, distribute, modify, display\" its content without written permission."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.nordicinv.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 3,
+  "buildings": [
+   "washington/Husky Court",
+   "washington/Husky Place",
+   "washington/Vista Apartments"
+  ],
+  "notes": [
+   "rental page landed on a bot check"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "contactplatinum.com",
+  "what": [
+   "502",
+   "terms ban (IDX personal use only)"
+  ],
+  "would_give": [
+   "no building amenities",
+   "photos",
+   "unit-level listing only"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "fiu/* condos whose stored website_url is a contactplatinum listing",
+   "fiu/the-park-townhomes"
+  ],
+  "notes": [
+   "https://contactplatinum.com/properties/listing/SEF/A12073241/Miami/13351-SW-17th-Ln-3-7"
+  ],
+  "found_by": [
+   "blocked_amenities",
+   "photo pass"
+  ]
+ },
+ {
+  "host": "dinkytownrentals.com",
+  "what": [
+   "520 error - not a refusal, link needs fixing"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "minnesota/1209-7th-st-se",
+   "minnesota/golden-lodge"
+  ],
+  "notes": [
+   "https://dinkytownrentals.com/properties/golden-lodge/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "hamiltontraceapartments.com",
+  "what": [
+   "off_limits",
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "michigan_state/Hamilton Trace Apartments",
+   "michigan_state/hamilton-trace-apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json",
+   "raw meta"
+  ]
+ },
+ {
+  "host": "hiddentreeapartments.com",
+  "what": [
+   "off_limits",
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "michigan_state/Hidden Tree Apartments",
+   "michigan_state/hidden-tree-apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json",
+   "raw meta"
+  ]
+ },
+ {
+  "host": "liveatashtonlake.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)",
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "michigan_state/Ashton Lake Apartments",
+   "michigan_state/ashton-lake-apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json",
+   "raw meta"
+  ]
+ },
+ {
+  "host": "liveathillcrestvillage.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)",
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "michigan_state/Hillcrest Village",
+   "michigan_state/hillcrest-village"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json",
+   "raw meta"
+  ]
+ },
+ {
+  "host": "livecampusvillage.com",
+  "what": [
+   "403 on a sub-page",
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "michigan_state/Campus Village",
+   "michigan_state/campus-village"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request",
+   "https://www.livecampusvillage.com/"
+  ],
+  "found_by": [
+   "blocked_rent",
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "liveskyvue.com",
+  "what": [
+   "403 on a sub-page (home loaded)",
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "michigan_state/SkyVue",
+   "michigan_state/skyvue"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request",
+   "https://www.liveskyvue.com/"
+  ],
+  "found_by": [
+   "blocked_rent",
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "nordicrealestate.prospectportal.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "washington/Husky Court",
+   "washington/Vista Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "registry (see note)",
+  "what": [
+   "needs a browser"
+  ],
+  "would_give": [
+   "manager"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "arizona_state/hayden-square-condos",
+   "fiu/park-east-condominium"
+  ],
+  "notes": [
+   "Arizona Corporation Commission eCorp record (statutory agent) or Tempe Neighborhood Services HOA contact list",
+   "Association is Park East Home Owners Association, Inc.; Sunbiz (Cloudflare check) would show registered agent/manager address"
+  ],
+  "found_by": [
+   "condo agents"
+  ]
+ },
+ {
+  "host": "ugroupcu.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "uiuc/1404-s-lincoln-ave",
+   "uiuc/404-e-stoughton-st"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "www.hrirentals.com",
+  "what": [
+   "off_limits (already in data/michigan_state/off_limits_sites.json); not fetched"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "michigan_state/albert-townhomes",
+   "michigan_state/appletree-apartments"
+  ],
+  "notes": [
+   "https://www.hrirentals.com/126Orchard.html"
+  ],
+  "found_by": [
+   "blocked_photos_B"
+  ]
+ },
+ {
+  "host": "www.toftrees.net",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "penn_state/Parkgate",
+   "penn_state/Toftrees"
+  ],
+  "notes": [
+   "Part of the Toftrees community; toftrees.net shows a bot check."
+  ],
+  "found_by": [
+   "penn_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "yugo.com",
+  "what": [
+   "404 (dead link) - not a refusal, link needs fixing",
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 2,
+  "buildings": [
+   "uiuc/yugo-champaign-south-3rd-lofts",
+   "ut_austin/yugo-austin-nueces"
+  ],
+  "notes": [
+   "https://yugo.com/en-us/global/united-states-of-america/champaign-il/south-3rd-lofts"
+  ],
+  "found_by": [
+   "blocked_amenities",
+   "raw meta"
+  ]
+ },
+ {
+  "host": "1flatbushbk.com",
+  "what": [
+   "own site refused (403 / bot check / empty)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/1-flatbush"
+  ],
+  "notes": [],
+  "found_by": [
+   "amenity_reread"
+  ]
+ },
+ {
+  "host": "24longview.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ut_austin/24-longview"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "544union.securecafe.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/Heritage 544 Union"
+  ],
+  "notes": [
+   "403 with a bot check page (RentCafe portal)."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "568union.securecafe.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/Heritage 568 Union"
+  ],
+  "notes": [
+   "403 with a bot check page (RentCafe portal)."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "7deynyc.securecafe.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/7 DEY"
+  ],
+  "notes": [
+   "403 with a bot check page (RentCafe portal)."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "adamscameron.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/lockwood-villas"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "americancampus.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "texas_am/aggie-station-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "aquahousenyc.securecafe.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/Aqua House"
+  ],
+  "notes": [
+   "403 with a bot check page (RentCafe portal)."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "blvdwestapartments.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/BLVD West Apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "bonavistamgmt.securecafe.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Roosevelt Station Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "brianstephens.org",
+  "what": [
+   "robots"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/royal-vista-townhomes"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "broadviewcolumbus.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/the-broadview"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "canterburyct.prospectportal.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Canterbury Court"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "castlepointeapartments.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Castle Pointe Apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "ccfj.net",
+  "what": [
+   "needs a browser"
+  ],
+  "would_give": [
+   "manager"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/the-greens"
+  ],
+  "notes": [
+   "ccfj.net names The Greens in Fontainebleau but not manager; Sunbiz/DBPR lookup"
+  ],
+  "found_by": [
+   "condo agents"
+  ]
+ },
+ {
+  "host": "championsgaterealestate.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/tumblin-creek-condominiums"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "cherrygrovevillage.prospectportal.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/cherry-grove-village"
+  ],
+  "notes": [
+   "https://cherrygrovevillage.prospectportal.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "collegemanor.org",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/college-studios"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "collegeparkatmidtown.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/the-heights-college-park-at-midtown"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "commonsonlemon.com",
+  "what": [
+   "needs a browser"
+  ],
+  "would_give": [
+   "manager"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/the-commons-on-lemon"
+  ],
+  "notes": [
+   "commonsonlemon.com has HOA portal; fetch blocked by TLS certificate error, browser may open it"
+  ],
+  "found_by": [
+   "condo agents"
+  ]
+ },
+ {
+  "host": "coolidgeplacetownhomes.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Coolidge Place"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "eagle86fleet.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Eagle"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "edinarealty.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/campus-view-south-condominiums"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "fireproofshortnorth.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/fireproof-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "firstchoicegainesville.com",
+  "what": [
+   "robots"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/hailey-gardens-condominiums"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "flatzliving.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Pacific Flatz Apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "florida-condo-associations.com",
+  "what": [
+   "robots content signals: ai-train=no, use=reference, ClaudeBot/GPTBot etc. disallowed; page read once for evaluation, no data taken",
+   "robots.txt ban"
+  ],
+  "would_give": [
+   "000 associations)",
+   "27",
+   "amenities",
+   "amenities (state association directory",
+   "manager"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/countryside-at-the-university-condomin..., all Gainesville condos (one page per association)"
+  ],
+  "notes": [
+   "fiu condos: Condo association directory",
+   "https://www.florida-condo-associations.com/cdetail_list.php?mastertable=ctitle&masterkey1=N99000004637"
+  ],
+  "found_by": [
+   "blocked_amenities",
+   "manual"
+  ]
+ },
+ {
+  "host": "gardenviewapthomes.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/gardenview-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "gbatx.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ut_austin/university-quarters"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "granitestudentliving.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "purdue/zia-s-place"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "hannahloftstownhomes.prospectportal.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Hannah Lofts and Townhomes"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request 2026-12-16 (robots.txt)"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "hericollny.com",
+  "what": [
+   "connection reset / timeout"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/heritage-85-second-avenue"
+  ],
+  "notes": [
+   "https://hericollny.com/apartments/2ndav-two-bedroom/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "highrises.com",
+  "what": [
+   "robots ban (Disallow: / for all agents, realtor.com-owned)"
+  ],
+  "would_give": [
+   "amenities (building pages)"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/north-shore"
+  ],
+  "notes": [
+   "https://www.highrises.com/buildings/tempe_az/northshore_945-e-playa-del-norte-dr_567"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "homesteadel.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Homestead Apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "housing.osu.edu",
+  "what": [
+   "404 (dead link) - not a refusal, link needs fixing"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/gateway-apartments-graduate-housing"
+  ],
+  "notes": [
+   "https://housing.osu.edu/living-on-campus/graduate-professional-and-non-traditional-housing/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "howellbranchcove.com",
+  "what": [
+   "own site refused (403 / bot check / empty)",
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/howell-branch-cove-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "amenity_reread",
+   "raw meta"
+  ]
+ },
+ {
+  "host": "huboncampus.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Hub on Campus East Lansing"
+  ],
+  "notes": [
+   "Terms: do not \"use any robot, spider, scraper or other automated means\" to \"extract data\". robots.txt is empty."
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "huboncampus.com (core spaces)",
+  "what": [
+   "terms ban (robots/scrapers); floor-plan page prints a per-person Fall 2027 rent; no value taken"
+  ],
+  "would_give": [
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/hub-on-campus-east-lansing"
+  ],
+  "notes": [
+   "https://huboncampus.com/east-lansing/floor-plans/"
+  ],
+  "found_by": [
+   "blocked_rent"
+  ]
+ },
+ {
+  "host": "hudsonateastapts.com",
+  "what": [
+   "blocked",
+   "own site refused (403 / bot check / empty)",
+   "redirect loop (301) - not a refusal, link needs fixing"
+  ],
+  "would_give": [
+   "amenities",
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/hudson-at-east"
+  ],
+  "notes": [
+   "https://hudsonateastapts.com/"
+  ],
+  "found_by": [
+   "amenity_reread",
+   "blocked_amenities",
+   "photo pass"
+  ]
+ },
+ {
+  "host": "huskyplace.prospectportal.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Husky Place"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "jrapts.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "minnesota/east-river-plaza-apartments"
+  ],
+  "notes": [
+   "http://jrapts.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "kulle.prospectportal.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Kulle Urban Living"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "larkcentralflorida.com",
+  "what": [
+   "connection reset / timeout"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/lark-central-florida"
+  ],
+  "notes": [
+   "https://larkcentralflorida.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "leeandassociatespm.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/court-lee"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "live12north.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "texas_am/the-tradition"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "liveatcollegestation.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/college-station"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "liveatharper.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/harper"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "liveatstation21.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/station-21"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "liveattheeddy.com",
+  "what": [
+   "connection reset / timeout",
+   "own site refused (403 / bot check / empty)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/the-eddy"
+  ],
+  "notes": [
+   "https://liveattheeddy.com/"
+  ],
+  "found_by": [
+   "amenity_reread",
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "livesakara.com",
+  "what": [
+   "blocked"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/sakara-villas-at-tempe"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "liveshorehaven.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/shorehaven"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "livesonnenblick.com",
+  "what": [
+   "blocked"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/sonnenblick-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "livetheaubrey.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/the-aubrey"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "livethedeco.com",
+  "what": [
+   "403",
+   "own site refused (403 / bot check / empty)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/the-deco"
+  ],
+  "notes": [
+   "https://livethedeco.com/"
+  ],
+  "found_by": [
+   "amenity_reread",
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "meridianplaceapartments.prospectportal.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Meridian Place Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "midtown-foxmeadows.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "texas_am/fox-meadows-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "motorwheellofts.prospectportal.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Motor Wheel Lofts"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request 2026-12-16 (robots.txt)"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "mrdapartments.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/MRD Apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "nemoketrailsapartments.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Nemoke Trails Apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "nevesgroup.com",
+  "what": [
+   "406 to scripts (already in data/uiuc/off_limits_sites.json); not fetched",
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "uiuc/511-w-oregon-ave"
+  ],
+  "notes": [
+   "406 to scripts",
+   "https://nevesgroup.com/property/511-w-oregon-2w/"
+  ],
+  "found_by": [
+   "blocked_photos_B",
+   "uiuc/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "nortetownlakeapartments.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/norte-town-lake-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "northview.sdes.ucf.edu",
+  "what": [
+   "blocked"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/northview"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "novobroadway.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/novo-broadway-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "oldrowon12th.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/old-row-on-12th"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "ovationattempe.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/ovation-at-tempe"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "oviedogrove.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/oviedo-grove-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "parkviewon5th.com",
+  "what": [
+   "500",
+   "own site refused (403 / bot check / empty)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/parkview-on-5th"
+  ],
+  "notes": [],
+  "found_by": [
+   "amenity_reread",
+   "photo pass"
+  ]
+ },
+ {
+  "host": "polancoscottsdale.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/polanco"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "raleighhouseapts.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Raleigh House Apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "regattapointecondos.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/regatta-pointe"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "rentvistalago.com",
+  "what": [
+   "own site refused (403 / bot check / empty)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/vista-lago-at-the-hammocks"
+  ],
+  "notes": [],
+  "found_by": [
+   "amenity_reread"
+  ]
+ },
+ {
+  "host": "richfieldwestlafayette.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "rent / plans"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "purdue/richfield-of-west-lafayette"
+  ],
+  "notes": [
+   "https://www.richfieldwestlafayette.com/"
+  ],
+  "found_by": [
+   "blocked_rent"
+  ]
+ },
+ {
+  "host": "ridgeon34th.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/the-ridge-on-34th-avenue-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "search.sunbiz.org",
+  "what": [
+   "Cloudflare bot check (403)",
+   "needs a browser"
+  ],
+  "would_give": [
+   "manager"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/_all"
+  ],
+  "notes": [
+   "General: search.sunbiz.org (Cloudflare challenge, 403 to me) and Miami-Dade CARBR association list (403) hold association c/o manager lines for nearly every target; a person in a browser could look up",
+   "fiu condos: Florida corporation annual reports name the association's management company"
+  ],
+  "found_by": [
+   "condo agents",
+   "manual"
+  ]
+ },
+ {
+  "host": "soleil.prospectportal.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Soleil Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "somersetsquareapartments.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/somerset-square-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "sparqonrio.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ut_austin/sparq-on-rio"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "stoddardlivingcenter.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Stoddard Student Living Center"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "tempevillaapts.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/tempe-villa-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "the-farmeravelofts.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/farmer-avenue-lofts"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "theaveapartments.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/the-ave"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "thebretonapts.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "rent / plans"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "minnesota/breton-apartments"
+  ],
+  "notes": [
+   "https://www.thebretonapts.com/"
+  ],
+  "found_by": [
+   "blocked_rent"
+  ]
+ },
+ {
+  "host": "thecapitolliving.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ut_austin/capitol-living"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "thecarson.apartments",
+  "what": [
+   "own site refused (403 / bot check / empty)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/the-carson-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "amenity_reread"
+  ]
+ },
+ {
+  "host": "thecolony.prospectportal.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/colony-at-dadeland-apartments"
+  ],
+  "notes": [
+   "https://thecolony.prospectportal.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "theguildcolumbus.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/the-guild"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "thehiveredriver.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ut_austin/the-hive-red-river"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "thehowellnyc.securecafe.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Howell"
+  ],
+  "notes": [
+   "403 with a bot check page (RentCafe portal)."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "theludlownyc.com",
+  "what": [
+   "DNS does not resolve (site gone?)"
+  ],
+  "would_give": [
+   "rent (manager is Bozzuto)"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/the-ludlow"
+  ],
+  "notes": [
+   "https://www.theludlownyc.com/"
+  ],
+  "found_by": [
+   "blocked_rent"
+  ]
+ },
+ {
+  "host": "themurraynyc.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Murray"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "thepalmadoral.com",
+  "what": [
+   "403 bot check on home and pin page"
+  ],
+  "would_give": [
+   "rent / plans"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/palma-downtown-doral"
+  ],
+  "notes": [
+   "https://www.thepalmadoral.com/"
+  ],
+  "found_by": [
+   "blocked_rent"
+  ]
+ },
+ {
+  "host": "tivoliorlando.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/tivoli-apartments-of-orlando"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "trapperscoveapts.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "michigan_state/Trappers Cove Apartments"
+  ],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "trovitario.com",
+  "what": [
+   "403",
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/trovita-rio"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass",
+   "raw meta"
+  ]
+ },
+ {
+  "host": "universityparkapartments.net",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/university-park"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "uptowngainesville.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/uptown-village-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "uptownrealtyaustin.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ut_austin/vanderbilt-condos"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "vonbroadway.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/v-on-broadway-apartments"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "vuenineteen01.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "rent / plans"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/vue-nineteen-01"
+  ],
+  "notes": [
+   "https://www.vuenineteen01.com/"
+  ],
+  "found_by": [
+   "blocked_rent"
+  ]
+ },
+ {
+  "host": "wagsrealestate.com",
+  "what": [
+   "blocked"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/the-windsor"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "west6th.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/west-6th"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "westernwealthcommunities.com",
+  "what": [
+   "own site refused the crawler (403 / bot check / empty render)"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/the-rev"
+  ],
+  "notes": [],
+  "found_by": [
+   "raw meta"
+  ]
+ },
+ {
+  "host": "windermere-pm.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Blakeley Commons"
+  ],
+  "notes": [
+   "Terms: \"Webscraping, downloading or webcrawling of any property or other data for inclusion in another real estate search site\" is banned."
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "windmillpointcondos.com",
+  "what": [
+   "blocked"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/windmill-point"
+  ],
+  "notes": [],
+  "found_by": [
+   "photo pass"
+  ]
+ },
+ {
+  "host": "www.202johnbankierapartments.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "uiuc/202-e-john-st"
+  ],
+  "notes": [
+   "https://www.202johnbankierapartments.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.21west.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/21 West Street"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.351marinjc.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/351 Marin"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.406bankierapartments.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "uiuc/406-e-green-st"
+  ],
+  "notes": [
+   "https://www.406bankierapartments.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.408bankierapartments.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities",
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "uiuc/408-e-green-st"
+  ],
+  "notes": [
+   "https://www.408bankierapartments.com/"
+  ],
+  "found_by": [
+   "blocked_amenities",
+   "blocked_photos_B"
+  ]
+ },
+ {
+  "host": "www.42streetapartment.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/1113 NE 42nd St"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.485marin.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/485 Marin"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.800sixth.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/800-sixth"
+  ],
+  "notes": [
+   "https://www.800sixth.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.adelenyc.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Adele"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.alapts.com",
+  "what": [
+   "404 (dead link) - not a refusal, link needs fixing"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/lago-paradiso-at-the-hammocks"
+  ],
+  "notes": [
+   "https://www.alapts.com/apartments/fl/miami/lago-paradiso-at-the-hammocks"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.anagramgramercy.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/Anagram Gramercy"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.aurawatermarktempe.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/aura-watermark"
+  ],
+  "notes": [
+   "https://www.aurawatermarktempe.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.circagreenlake.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Circa Green Lake Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.clubprado.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/club-prado"
+  ],
+  "notes": [
+   "https://www.clubprado.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.copperleafnorthgate.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Copperleaf Northgate"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.corcoran.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Grayson"
+  ],
+  "notes": [
+   "403."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.corner63apartments.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Corner 63"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.cosmopolitanapartments.net",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Cosmopolitan Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.grandescortesapts.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/grandes-cortes-apartments"
+  ],
+  "notes": [
+   "http://www.grandescortesapts.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.greenhousedadeland.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/green-house-at-dadeland-apartments"
+  ],
+  "notes": [
+   "http://www.greenhousedadeland.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.greenlakeparkplace.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Greenlake Park Place Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.grovepointe.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/Grove Pointe"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.helixandellipse.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Helix-Ellipse Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.housingforhuskies.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Campus View Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.howellbranchcove.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ucf/howell-branch-cove-apartments"
+  ],
+  "notes": [
+   "https://www.howellbranchcove.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.hubbnyc.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/247N7"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.legacyatjeffreypark.com",
+  "what": [
+   "403 on /gallery (home page loads but shows one mixed Jeffrey Park set)"
+  ],
+  "would_give": [
+   "photos"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio/legacy-at-jeffrey-park"
+  ],
+  "notes": [
+   "https://www.legacyatjeffreypark.com/gallery"
+  ],
+  "found_by": [
+   "blocked_photos_A"
+  ]
+ },
+ {
+  "host": "www.liveataria7platt.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/Aria 7 Platt"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.liveatarianyc.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/ARIA"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.liveatharper.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/harper"
+  ],
+  "notes": [
+   "https://www.liveatharper.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.liveatnordheimcourt.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Nordheim Court"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.liveatonewestnyc.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/One West"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.liveatprism.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Prism"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.liveobserverpark.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/observer-park"
+  ],
+  "notes": [
+   "https://www.liveobserverpark.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.loftson8th.com",
+  "what": [
+   "connection reset / timeout"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/lofts-on-8th"
+  ],
+  "notes": [
+   "https://www.loftson8th.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.londonterrace.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/London Terrace Gardens"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.luxeatmeridian.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Luxe at Meridian"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.lykenscompanies.com",
+  "what": [
+   "connection reset / timeout"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "ohio_state/new-yorker-townhouses"
+  ],
+  "notes": [
+   "https://www.lykenscompanies.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.malloyapts.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Malloy Apartment Homes"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.moderanorthgateseattle.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Modera Northgate"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.moderariosalado.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/modera-rio-salado"
+  ],
+  "notes": [
+   "https://www.moderariosalado.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.mytwinoakshome.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Twin Oaks Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.novobroadway.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/novo-broadway-apartments"
+  ],
+  "notes": [
+   "https://www.novobroadway.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.nwrenting.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/U-710 Apartments"
+  ],
+  "notes": [
+   "plain HTTP 200 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.parkviewon5th.com",
+  "what": [
+   "500 error - not a refusal, link needs fixing"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/parkview-on-5th"
+  ],
+  "notes": [
+   "https://www.parkviewon5th.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.parsonageuw.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/The Parsonage"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.pearldadeland.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/pearl-dadeland"
+  ],
+  "notes": [
+   "https://www.pearldadeland.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.puravidahialeah.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/pura-vida-hialeah"
+  ],
+  "notes": [
+   "https://www.puravidahialeah.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.radfordcourtliving.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Radford Court"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.realnewyork.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Knox"
+  ],
+  "notes": [
+   "Terms, section 4: \"Not reproduce, copy, distribute, scrape\"."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.rentcafe.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/Untitled on Avenue A"
+  ],
+  "notes": [
+   "403 with a bot check page (RentCafe portal)."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.rentvistalago.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/vista-lago-at-the-hammocks"
+  ],
+  "notes": [
+   "https://www.rentvistalago.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.reoflats.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/REO Flats"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.sentrytempe.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "arizona_state/sentry-tempe-apartments"
+  ],
+  "notes": [
+   "https://www.sentrytempe.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.sundodgerseattle.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Sundodger Apartments"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.theaccoladeudistrict.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/The Accolade"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.thecarson.apartments",
+  "what": [
+   "404 (dead link) - not a refusal, link needs fixing"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "florida/the-carson-apartments"
+  ],
+  "notes": [
+   "https://www.thecarson.apartments/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.thechelseaapts.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/the-chelsea"
+  ],
+  "notes": [
+   "https://www.thechelseaapts.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.thecorydon.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/The Corydon"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.thegiovanni.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Giovanni"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.theludlownyc.com (bozzuto)",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Ludlow"
+  ],
+  "notes": [
+   "Bozzuto's robots.txt shuts out AI crawlers."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.themargobk.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Margo"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.thepaxtonbk.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/The Paxton"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.thepointatcoralgables.com",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "fiu/the-point-at-coral-gables"
+  ],
+  "notes": [
+   "https://www.thepointatcoralgables.com/"
+  ],
+  "found_by": [
+   "blocked_amenities"
+  ]
+ },
+ {
+  "host": "www.theryderseattle.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/The Ryder"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.theubuilding.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/The U Building"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.travigneapartments.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/TraVigne on Eleventh Avenue"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.violettonmelrose.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "washington/Violett Apartments on Melrose"
+  ],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.websterapartments.org",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 1,
+  "buildings": [
+   "nyu/Webster Apartments"
+  ],
+  "notes": [
+   "403 or bot check."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "allinmiami.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Compass-run site; robots Content-Signal allows search only (coordinator): no rents taken. Has a Tamiami condo-buildings page"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "amymelesky.jlarealty.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Cloudflare 'Just a moment' bot check (403); robots.txt disallows all for some agents"
+  ],
+  "found_by": [
+   "texas_am/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "baileyapartments.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 to scripts (plain HTTP 2026-12-16)"
+  ],
+  "found_by": [
+   "uiuc/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "bestofluxuryrealty.com",
+  "what": [
+   "allowed_last_resort"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "has \"Rented\" lists per condo, but its terms forbid page-scrape, robot, spider \"or any similar or equivalent manual process\" (read 2026-12-16); nothing taken. Elijah reports the company said yes on 202"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "bexrealty.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "terms forbid \"any robot, spider ... or other automatic device\" and any use other than personal"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "bhsusa.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "HTTP 403 bot page on 2026-12-16; not retried"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "brickellsold.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "robots.txt allows us, but its terms page is broken (Not Found, also in Chrome), so permission cannot be read; held, nothing taken (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "brokerone.io ",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Pages 404 for a plain request; not retried"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "century21cariotirealestate.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "HTTP 403 on 2026-12-16 (plain request); not retried"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "cervera.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "terms forbid redistribution or republication without written consent; robots.txt asks 600 s between requests (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "champaigncountyil.gov (assessor) and champaignil.gov",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 to scripts"
+  ],
+  "found_by": [
+   "uiuc/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "coldwellbankerhomes.com, exprealty.com, neighborhoods.com, avantiway.com, brickell.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "terms forbid robots or copying (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "compass.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Empty 202 answer to a plain request on 2026-12-16; not retried"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "corcoran.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "dealflowrealty.realgeeks.com ",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "robots.txt welcomes ClaudeBot, but the terms forbid copying, duplicating or reposting without written consent (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "dienerproperties.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Answers plain requests with HTTP 406 \"Not Acceptable ... Mod_Security\" (a refusal, 2026-12-16); BHS agent, MLS-fed"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "echofineproperties.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Cloudflare \"Attention Required! | Cloudflare ... Sorry, you have been blocked\" HTTP 403 on 2026-12-16"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "ecorp.azcc.gov",
+  "what": [
+   "browser-only search"
+  ],
+  "would_give": [
+   "manager"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "arizona_state condos: Arizona Corporation Commission records"
+  ],
+  "found_by": [
+   "manual"
+  ]
+ },
+ {
+  "host": "floridacommunitynetwork.net",
+  "what": [
+   "403"
+  ],
+  "would_give": [
+   "amenities",
+   "manager"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "fiu condos"
+  ],
+  "found_by": [
+   "manual"
+  ]
+ },
+ {
+  "host": "floridaluxrealestate.com",
+  "what": [
+   "429 + Vercel security checkpoint on /property/ pages"
+  ],
+  "would_give": [
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "fiu condos (122 matched listing URLs saved): Its sitemap loads; cache/flr/matched.json"
+  ],
+  "found_by": [
+   "manual"
+  ]
+ },
+ {
+  "host": "floridaluxrealestate.com (property pages)",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "property pages answer 429 with a \"verifying your browser\" checkpoint since 2026-12-16 10:32; sitemap and area pages loaded before that"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "globaltyinvestment.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Elijah/coordinator read its terms 2026-12-16: use limited to personal non-commercial use or scraping forbidden (terms text not re-read by me)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "hamptonmgt.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "joshdotoligroup.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "robots.txt disallows ClaudeBot (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "lenoxcorner.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "script/cookie bot challenge (aes.js, JavaScript required) on plain HTTP, 2026-12-16"
+  ],
+  "found_by": [
+   "florida/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "livebluespruceapartments.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "livingpremises.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Bot check seen in the first FIU pass (QUESTIONS item 17)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "mercedeshernandez.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Terms page returns an error; treated as closed (coordinator)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "miami.manhattanmiami.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "miamipropertymanagement.com (bahia property management)",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "its rentals load from app.tenantturner.com, whose robots.txt disallows everything for general bots (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "onestoprealty (one stop realty)",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Bot check seen in the first FIU pass (QUESTIONS item 17)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "panfloridarealty.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "robots.txt: User-agent * Disallow: /property/ , /search-results, /*?filters= (listing pages are disallowed; earlier also a personal-use notice, which no longer counts)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "premiermiamilife.com",
+  "what": [
+   "robots.txt ban"
+  ],
+  "would_give": [
+   "amenities"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "fiu condos"
+  ],
+  "found_by": [
+   "manual"
+  ]
+ },
+ {
+  "host": "raveis.com, goldpenrealty.com, realestateempire.com, remaxselectgroup.com, berehomes.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "robots.txt disallows ClaudeBot (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "reallistingagent.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Terms ban scraping (coordinator, 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "rebonus.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Terms ban bots/scraping (coordinator, 2026-12-16); listing pages seen in search carry MLS rental data (e.g. 250 NW 107th Ave #205)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "rpmmiami.com (real property management miami)",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "terms (neighborly.com) forbid copying or distributing; rentals page answered 429 (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "serhant.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Terms: no \"robot, spider, scraper, or other automated means to access or collect data\" without written permission."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "soleilapartments.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "stonehedgemi.prospectportal.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "subdivisions.com, langrealty.com, adamscameron.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 (2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "thecesariogroup.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "terms: content may not be reposted to other websites or downloaded without consent (read 2026-12-16). Three test pages were opened on 2026-12-16 before the terms were read; nothing kept"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "theresidencesonash.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Cloudflare bot check (403) on plain HTTP and renderer, 2026-12-16"
+  ],
+  "found_by": [
+   "arizona_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "theviewoncollins.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "HTTP 403 bot check page on one plain request"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "thsld.com (threshold property management)",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Does not load for us, nor in a normal browser (coordinator, 2026-12-16): closed"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "universityrents.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 Forbidden to plain HTTP and the clean renderer (2026-12-16)"
+  ],
+  "found_by": [
+   "texas_am/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "universitytrailcondominium.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "bot check (association site) (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "weichert.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "terms forbid reproducing, distributing, copying or linking without written permission (read 2026-12-16)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.athomeapartments.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 to scripts"
+  ],
+  "found_by": [
+   "minnesota/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.badercompanies.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 to scripts"
+  ],
+  "found_by": [
+   "minnesota/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.bhsusa.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 with a bot check page."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.coldwellbankerhomes.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Terms: no \"robot, spider, intelligent agent, other automatic device, or manual process to search, monitor or copy\"."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.compass.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Terms of service forbid to \"crawl\", \"spider\", harvest or scrape any page or content."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.condosingainesville.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [],
+  "found_by": [
+   "florida/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.cozeflats.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "returns 403 to scripts (WAF); no ban text read"
+  ],
+  "found_by": [
+   "minnesota/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.kwnyc.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Listing notice: \"Retransmission, redistribution or copying of this listing information is strictly prohibited\" (same RLS text as Mirador)."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.liveatstonehedgeapts.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.liveattimberlakeapts.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)"
+  ],
+  "found_by": [
+   "michigan_state/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.nestseekers.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Terms: \"You may not use any robot, spider, scraper or other automated means\"."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.priscillastandish.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 to scripts"
+  ],
+  "found_by": [
+   "minnesota/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.raveis.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "403 block page on the first request."
+  ],
+  "found_by": [
+   "nyu/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.savvygainesville.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [],
+  "found_by": [
+   "florida/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.swamprentals.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [],
+  "found_by": [
+   "florida/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.thebretonapts.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "Cloudflare 'Just a moment' bot check"
+  ],
+  "found_by": [
+   "minnesota/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "www.windermere.com",
+  "what": [
+   "reopened"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "plain HTTP 403 with a bot check page"
+  ],
+  "found_by": [
+   "washington/off_limits_sites.json"
+  ]
+ },
+ {
+  "host": "zilbert.com",
+  "what": [
+   "off_limits"
+  ],
+  "would_give": [
+   "amenities",
+   "photos",
+   "rent"
+  ],
+  "n_buildings": 0,
+  "buildings": [],
+  "notes": [
+   "terms: \"You may not copy, scrape, harvest, republish\"; listing pages ask for sign in (robots.txt itself allows Claude)"
+  ],
+  "found_by": [
+   "fiu/off_limits_sites.json"
+  ]
+ }
+]

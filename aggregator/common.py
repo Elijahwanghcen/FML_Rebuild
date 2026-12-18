@@ -139,7 +139,47 @@ def street_number(s):
     return m.group(1) if m else None
 
 
+# ---- Site permission switch (2026-12-17) -----------------------------------------------------------------------
+# data/site_permissions.json lists hosts that ban automated reads (robots.txt / terms) or that we were asked to leave
+# alone. "enabled": false = every fetch (http_get, fetch_html, every pinned adapter) refuses the host; flip it to true
+# once the owner's written OK is recorded in "permission". Hosts not in the file are unaffected.
+class SiteDisabled(Exception):
+    pass
+
+
+_PERM = None
+
+
+def site_permissions(reload=False):
+    global _PERM
+    if _PERM is None or reload:
+        p = Path(__file__).resolve().parent.parent / "data" / "site_permissions.json"
+        _PERM = json.loads(p.read_text()).get("hosts", {}) if p.exists() else {}
+    return _PERM
+
+
+def site_enabled(url):
+    """(enabled, entry). A host matches itself and its subdomains (securecafe.com covers x.securecafe.com)."""
+    from urllib.parse import urlparse
+    h = urlparse(url if "://" in (url or "") else "http://" + (url or "")).netloc.lower().replace("www.", "")
+    P = site_permissions()
+    for k, e in P.items():
+        k = k.lower().replace("www.", "")
+        if h == k or h.endswith("." + k):
+            return bool(e.get("enabled")), e
+    return True, None
+
+
+def require_enabled(url):
+    if os.environ.get("FML_PERMISSION_PROBE") == "1":     # block_check.py feasibility probe: one request, nothing stored
+        return
+    ok, e = site_enabled(url)
+    if not ok:
+        raise SiteDisabled(f"site switched off in data/site_permissions.json ({e.get('ban')}): {url.split('?')[0]}")
+
+
 def http_get(url, cache_dir=None, timeout=30, headers=None, sleep=0.0, binary=False):
+    require_enabled(url)
     key = hashlib.sha1(url.encode()).hexdigest()[:20]
     cp = Path(cache_dir) / key if cache_dir else None
     if cp and cp.exists():

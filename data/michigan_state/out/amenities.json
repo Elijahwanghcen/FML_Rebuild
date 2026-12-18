@@ -1137,12 +1137,200 @@
   "objectID": "abbot-manor",
   "canonical_name": "Abbot Manor",
   "features": {
-   "apartment": [],
-   "community": [],
-   "premium": []
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Utilities Included",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pet Park/Dog Run",
+    "Smoke-Free Community",
+    "Storage Units",
+    "Swimming Pool"
+   ]
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "All of our apartments offer coin operated laundry in each building",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "off-street plowed parking for our tenants",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Non Smoking",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Policy: Cats allowed, Dogs allowed",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Stove",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Utilities Included: Water Sewer Trash",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Amenities: Parking, On site laundry, walk in closets",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "includes Refrigerator, Stove, & Washer and Dryers.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Each apartment has its own Balcony and fully remodeled.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Appliances: Stove, Refrigerator, Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Our one-bedroom apartments are in a prime location with hardwood floors",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Hardwood Floors, On-Site Laundry, Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "fabulous amenities like covered parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "central heat and air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "a sparkling swimming pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "outdoor fenced in dog park",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Amenities: Parking, Air Conditioning, Storage, Laundry On-Site",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Laundry On-Site, Club House, Community Pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Dishwasher, Garbage Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "plank flooring throughout, stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "cedar-greens",
@@ -7621,22 +7809,42 @@
   "canonical_name": "240 E Michigan",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "24/7 Maintenance"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "maintenance staff is available 24 hours a day, 7 days a week to respond to emergency maintenance requests",
+    "evidence_type": "stated",
+    "source_url": "https://ccmleasing.com/about-ccm",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "133-durand",
   "canonical_name": "133 Durand",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "24/7 Maintenance"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "maintenance staff is available 24 hours a day, 7 days a week to respond to emergency maintenance requests",
+    "evidence_type": "stated",
+    "source_url": "https://ccmleasing.com/about-ccm",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "raft-hill-co-op",
@@ -7998,11 +8206,21 @@
   "canonical_name": "241 Louis",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "24/7 Maintenance"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "maintenance staff is available 24 hours a day, 7 days a week to respond to emergency maintenance requests",
+    "evidence_type": "stated",
+    "source_url": "https://ccmleasing.com/about-ccm",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "woodmere-apartments",
@@ -8358,11 +8576,21 @@
   "canonical_name": "513 Hillcrest",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "24/7 Maintenance"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "maintenance staff is available 24 hours a day, 7 days a week to respond to emergency maintenance requests",
+    "evidence_type": "stated",
+    "source_url": "https://ccmleasing.com/about-ccm",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-avenue",
@@ -9577,11 +9805,21 @@
   "canonical_name": "348 Oakhill",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "24/7 Maintenance"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "maintenance staff is available 24 hours a day, 7 days a week to respond to emergency maintenance requests",
+    "evidence_type": "stated",
+    "source_url": "https://ccmleasing.com/about-ccm",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "solo-msu",
@@ -9696,11 +9934,21 @@
   "canonical_name": "316 Gunson",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "24/7 Maintenance"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "maintenance staff is available 24 hours a day, 7 days a week to respond to emergency maintenance requests",
+    "evidence_type": "stated",
+    "source_url": "https://ccmleasing.com/about-ccm",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "609-w-grand-river",
@@ -9761,11 +10009,21 @@
   "canonical_name": "915 Lilac",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "24/7 Maintenance"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "maintenance staff is available 24 hours a day, 7 days a week to respond to emergency maintenance requests",
+    "evidence_type": "stated",
+    "source_url": "https://ccmleasing.com/about-ccm",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "beechwood-apartments",
@@ -11894,19 +12152,327 @@
   "objectID": "waterfront-apartments",
   "canonical_name": "Waterfront Apartments",
   "features": {
-   "apartment": [],
-   "community": [],
-   "premium": []
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Utilities Included",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pet Park/Dog Run",
+    "Smoke-Free Community",
+    "Storage Units",
+    "Swimming Pool"
+   ]
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "All of our apartments offer coin operated laundry in each building",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "off-street plowed parking for our tenants",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Non Smoking",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Policy: Cats allowed, Dogs allowed",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Stove",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Utilities Included: Water Sewer Trash",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Amenities: Parking, On site laundry, walk in closets",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "includes Refrigerator, Stove, & Washer and Dryers.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Each apartment has its own Balcony and fully remodeled.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Appliances: Stove, Refrigerator, Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Our one-bedroom apartments are in a prime location with hardwood floors",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Hardwood Floors, On-Site Laundry, Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "fabulous amenities like covered parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "central heat and air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "a sparkling swimming pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "outdoor fenced in dog park",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Amenities: Parking, Air Conditioning, Storage, Laundry On-Site",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Laundry On-Site, Club House, Community Pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Dishwasher, Garbage Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "plank flooring throughout, stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "hidden-tree-apartments",
   "canonical_name": "Hidden Tree Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "In-Unit Washer/Dryer",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pet Park/Dog Run",
+    "Rooftop Sun Deck",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Swimming Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Sundeck",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog Park",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-Hour Emergency Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fan",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry Facility",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Amazon Hub",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Large Closets",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "select",
+    "evidence": "Washer and Dryer (In Select Apartments and all Townhomes)",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "select",
+    "evidence": "Dishwasher (in Select Homes)",
+    "evidence_type": "stated",
+    "source_url": "https://www.hiddentreeapartments.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "holiday-townhomes",
@@ -12569,9 +13135,257 @@
  {
   "objectID": "castle-pointe-apartments",
   "canonical_name": "Castle Pointe Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Notable Views",
+    "Stainless-Steel Appliances",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "Bicycle Parking/Storage",
+    "Business Center",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Package Service/Lockers",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Coffee Bar",
+    "EV Charging",
+    "Fitness Center",
+    "Game Room",
+    "Pet Park/Dog Run",
+    "Pickleball/Tennis Court",
+    "Rooftop Sun Deck",
+    "Sauna/Steam Room",
+    "Swimming Pool",
+    "Volleyball Court",
+    "Yoga Studio"
+   ]
+  },
+  "amenities": {
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Amazon Package Hub",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Yoga Studio": {
+    "status": "present",
+    "evidence": "Yoga Room",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Volleyball Court": {
+    "status": "present",
+    "evidence": "Sand Volleyball Court",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Sauna/Steam Room": {
+    "status": "present",
+    "evidence": "Sauna",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Coffee Bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog Park",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Plank Wood Flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Heated Indoor/Outdoor Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fully Equipped Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Full Court Basketball Court",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Pool-Side Sundeck",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Billiards Table",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Carports",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "EV Charging Stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike Racks & Repair Station",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Central Air",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "select",
+    "evidence": "Large Closets",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "Courtyard Views Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "2nd Floor Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry In Building",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In Unit Stackable Washer/Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.castlepointeapartments.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-view-on-collins",
@@ -14350,9 +15164,241 @@
  {
   "objectID": "nemoke-trails-apartments",
   "canonical_name": "Nemoke Trails Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Microwave",
+    "Stainless-Steel Appliances",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Coffee Bar",
+    "EV Charging",
+    "Fitness Center",
+    "Hot Tub",
+    "Pet Park/Dog Run",
+    "Rooftop Sun Deck",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball Court",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "BBQ/Picnic Area",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Coffee Bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Courtyard",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog Park",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry Facilities",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Sundeck",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioner",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Cable Ready",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fan",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Plank Wood Flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Indoor Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Spa/Hot Tub",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike Racks",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Carport",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "EV Charging Stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package Receiving",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Patio/Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Large Closets",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Stackable Washer/Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.nemoketrailsapartments.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "college-manor",
@@ -16553,9 +17599,161 @@
  {
   "objectID": "hamilton-trace-apartments",
   "canonical_name": "Hamilton Trace Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Internet/Cable Included",
+    "Private/En-Suite Bathroom",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pet Park/Dog Run",
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Swimming Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog Park",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Courtyard",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "High Speed Internet",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Central Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Onsite Laundry Facilities",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-hr Onsite Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Clubhouse with Wifi",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse with Wifi",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike Racks",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Large Closets",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Three-Speed Ceiling Fan",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Individual Storage Area",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Private/En-Suite Bathroom": {
+    "status": "present",
+    "evidence": "Private Master Suite",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "2nd Floor with Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "24-hr Onsite Maintenance",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.hamiltontraceapartments.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "newton-place-apartments",
@@ -16957,23 +18155,399 @@
   "objectID": "3106-holiday-apartments",
   "canonical_name": "3106 Holiday Apartments",
   "features": {
-   "apartment": [],
-   "community": [],
-   "premium": []
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Utilities Included",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pet Park/Dog Run",
+    "Smoke-Free Community",
+    "Storage Units",
+    "Swimming Pool"
+   ]
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "All of our apartments offer coin operated laundry in each building",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "off-street plowed parking for our tenants",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Non Smoking",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Policy: Cats allowed, Dogs allowed",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Stove",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Utilities Included: Water Sewer Trash",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Amenities: Parking, On site laundry, walk in closets",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "includes Refrigerator, Stove, & Washer and Dryers.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Each apartment has its own Balcony and fully remodeled.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Appliances: Stove, Refrigerator, Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Our one-bedroom apartments are in a prime location with hardwood floors",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Hardwood Floors, On-Site Laundry, Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "fabulous amenities like covered parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "central heat and air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "a sparkling swimming pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "outdoor fenced in dog park",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Amenities: Parking, Air Conditioning, Storage, Laundry On-Site",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Laundry On-Site, Club House, Community Pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Dishwasher, Garbage Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "plank flooring throughout, stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "brentwood-apartments",
   "canonical_name": "Brentwood Apartments",
   "features": {
-   "apartment": [],
-   "community": [],
-   "premium": []
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Utilities Included",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pet Park/Dog Run",
+    "Smoke-Free Community",
+    "Storage Units",
+    "Swimming Pool"
+   ]
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "All of our apartments offer coin operated laundry in each building",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "off-street plowed parking for our tenants",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Non Smoking",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Policy: Cats allowed, Dogs allowed",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Stove",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Utilities Included: Water Sewer Trash",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Amenities: Parking, On site laundry, walk in closets",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "includes Refrigerator, Stove, & Washer and Dryers.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Each apartment has its own Balcony and fully remodeled.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Appliances: Stove, Refrigerator, Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Our one-bedroom apartments are in a prime location with hardwood floors",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Hardwood Floors, On-Site Laundry, Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "fabulous amenities like covered parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "central heat and air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "a sparkling swimming pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "outdoor fenced in dog park",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Amenities: Parking, Air Conditioning, Storage, Laundry On-Site",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Laundry On-Site, Club House, Community Pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Dishwasher, Garbage Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "plank flooring throughout, stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "amber-square-apartments-townhomes",
@@ -17365,12 +18939,200 @@
   "objectID": "walden-woods",
   "canonical_name": "Walden Woods",
   "features": {
-   "apartment": [],
-   "community": [],
-   "premium": []
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Utilities Included",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pet Park/Dog Run",
+    "Smoke-Free Community",
+    "Storage Units",
+    "Swimming Pool"
+   ]
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "All of our apartments offer coin operated laundry in each building",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "off-street plowed parking for our tenants",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Non Smoking",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Policy: Cats allowed, Dogs allowed",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Stove",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Utilities Included: Water Sewer Trash",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Amenities: Parking, On site laundry, walk in closets",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "includes Refrigerator, Stove, & Washer and Dryers.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Each apartment has its own Balcony and fully remodeled.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Appliances: Stove, Refrigerator, Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Our one-bedroom apartments are in a prime location with hardwood floors",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Hardwood Floors, On-Site Laundry, Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "fabulous amenities like covered parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "central heat and air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "a sparkling swimming pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "outdoor fenced in dog park",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Amenities: Parking, Air Conditioning, Storage, Laundry On-Site",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Laundry On-Site, Club House, Community Pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Dishwasher, Garbage Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "plank flooring throughout, stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "cedarwood-townhomes",
@@ -19046,9 +20808,201 @@
  {
   "objectID": "forestview-apartments",
   "canonical_name": "Forestview Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Utilities Included",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pet Park/Dog Run",
+    "Smoke-Free Community",
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "All of our apartments offer coin operated laundry in each building",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "off-street plowed parking for our tenants",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Non Smoking",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Policy: Cats allowed, Dogs allowed",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Stove",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Utilities Included: Water Sewer Trash",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Amenities: Parking, On site laundry, walk in closets",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "includes Refrigerator, Stove, & Washer and Dryers.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Each apartment has its own Balcony and fully remodeled.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Appliances: Stove, Refrigerator, Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Our one-bedroom apartments are in a prime location with hardwood floors",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Hardwood Floors, On-Site Laundry, Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "fabulous amenities like covered parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "central heat and air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "a sparkling swimming pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "outdoor fenced in dog park",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Amenities: Parking, Air Conditioning, Storage, Laundry On-Site",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Laundry On-Site, Club House, Community Pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Dishwasher, Garbage Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "plank flooring throughout, stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "225-division-street-apartments",
@@ -19590,22 +21544,42 @@
   "canonical_name": "215 Louis",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "24/7 Maintenance"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "maintenance staff is available 24 hours a day, 7 days a week to respond to emergency maintenance requests",
+    "evidence_type": "stated",
+    "source_url": "https://ccmleasing.com/about-ccm",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "137-louis",
   "canonical_name": "137 Louis",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "24/7 Maintenance"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "maintenance staff is available 24 hours a day, 7 days a week to respond to emergency maintenance requests",
+    "evidence_type": "stated",
+    "source_url": "https://ccmleasing.com/about-ccm",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "421-abbot",
@@ -19641,12 +21615,200 @@
   "objectID": "1410-old-canton",
   "canonical_name": "1410 Old Canton",
   "features": {
-   "apartment": [],
-   "community": [],
-   "premium": []
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Utilities Included",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pet Park/Dog Run",
+    "Smoke-Free Community",
+    "Storage Units",
+    "Swimming Pool"
+   ]
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "All of our apartments offer coin operated laundry in each building",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "off-street plowed parking for our tenants",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Non Smoking",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Policy: Cats allowed, Dogs allowed",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Stove",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Utilities Included: Water Sewer Trash",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Amenities: Parking, On site laundry, walk in closets",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "includes Refrigerator, Stove, & Washer and Dryers.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Each apartment has its own Balcony and fully remodeled.",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Appliances: Stove, Refrigerator, Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Our one-bedroom apartments are in a prime location with hardwood floors",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Hardwood Floors, On-Site Laundry, Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "fabulous amenities like covered parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "central heat and air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "a sparkling swimming pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "outdoor patio with grills, fire pits and lounge furniture",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "outdoor fenced in dog park",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Amenities: Parking, Air Conditioning, Storage, Laundry On-Site",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Laundry On-Site, Club House, Community Pool",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Dishwasher, Garbage Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "plank flooring throughout, stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Appliances: Refrigerator, Oven, Range, Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://mth.appfolio.com/listings",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "brookport-apartments",

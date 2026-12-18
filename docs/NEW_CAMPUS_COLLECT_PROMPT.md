@@ -75,7 +75,9 @@ The first pass (adapters only) priced 378 of these 505; the unpriced passes (ste
 4. `docs/PLAYBOOK.md (Part 2)`: websites (§2), amenities (§3), listing adapters and the extractor catalog (§4),
    plan images (§4x), photos (§5, fetch ladder §5b), publish gate (§6).
 5. `docs/POSTMORTEM_PRICING_2026-12-14.md`: why the first pass missed rent, and what is still not automated.
-6. `docs/GROKBOT_HANDBOOK.md` §7 troubleshooting table: UA resets, Cloudflare, Reddit 429, slow apps, pin fields.
+6. `docs/GROKBOT_HANDBOOK.md` §2.3 (the failure ladder: portal path, headed profile, cookie handoff) and §7 troubleshooting
+   table: UA resets, Cloudflare, Reddit 429, slow apps, pin fields. The runbook's "Blocked sites" section turns §2.3 into
+   commands (`block_check.py`): run it before any site is called blocked or listed for Elijah.
 7. `docs/lessons/` (newest first: `2026-12-14-arizona_state-collect.md`, `2026-12-14-ucf-collect.md`,
    `2026-12-14-ohio_state-collect.md`, `2026-12-13-am-audit.md`, `2026-12-03-am-leases-fill.md`) and
    `campuses/texas_am.json` / `campuses/arizona_state.json` as templates.
@@ -153,6 +155,9 @@ The first pass (adapters only) priced 378 of these 505; the unpriced passes (ste
     - Still under 5: the Google Images wide pass (PLAYBOOK Part 2 §5f, tools in `aggregator/photo_wide/`), every pick
       checked against the same-building rules in §5g. Listing-site images only as R2.2 allows, flagged, and folded in
       only after Elijah approves that campus's listing pile.
+13b. **Gap fill** (runbook Stage 3c): websites for portfolio-feed buildings, `management_fill.py` then the condo
+    agents (condo clusters are usually run by one company, as G&B is at UT), condo amenities from a brokerage's
+    building pages, `enrich_amenities` re-run on empty rentals. Write fills to raw/ and the roster, not only out/.
 14. **Walks and ratings:** `python3 aggregator/places_enrich.py <slug> --buildings data/<slug>/out/buildings.json`
     → `data/<slug>/private/places_enrich.json` (gitignored). A building whose pin is wrong gets its pin fixed in the
     roster first.
@@ -171,6 +176,8 @@ The first pass (adapters only) priced 378 of these 505; the unpriced passes (ste
   Start it as soon as Elijah has logged in.
 - When an account usage limit stops the agents, resume each one with SendMessage after the reset: every step is
   cached or writes its file every few buildings.
+- How many helpers: about 8, split by kind of gap and campus group, plus 2 for condo managers. Chrome runs last, as one
+  agent. Each writes only its own JSON (PLAYBOOK Part 3 R5.2).
 - Layout and extractor findings go into PLAYBOOK Part 2 §4 (catalog rows, "Layouts seen, no adapter yet"), not into
   Claude's memory.
 
@@ -199,6 +206,13 @@ After the double check, run `python3 own_site_rent_scan.py <slug>`: it opens the
 with its own website and lists rents we missed (leads: pin them with a proper reader). Opening only the home page is not step 4: at FIU
 "manager known, no rent" was wrong for 5 buildings whose floor plan page printed rents.
 
+## CAPTCHA session (end of the campus)
+
+After `block_check.py`, try each host still at `needs_person` in Claude in Chrome (Elijah's own Chrome) first. These
+checks usually fire only on automated visits, so the site just opens. Capture it once (runbook "Blocked sites" step 6).
+Only a site that shows a real check there goes to Elijah, who clears it himself. Never solve a check yourself. Only one
+agent drives Chrome.
+
 ## When to stop and ask Elijah
 
 - Spend passes $30 for a campus.
@@ -217,6 +231,7 @@ The runbook's done checklist, as numbers:
 - what each unpriced pass searched and found (counts per verdict), and the identity calls Elijah made;
 - plans, priced plans and plan images; buildings priced / layouts only / held;
 - buildings with 3+ checked photos, with fewer (with reasons), with none;
+- buildings without a website, without a manager (condos: association / leasing manager), without amenities, and why;
 - walks and ratings found;
 - the geofence streets and why;
 - Google spend by endpoint;

@@ -73,6 +73,64 @@ UT is the one exception: its plans live in the Find My Lease listing catalog, so
     (Stage 2b) on Sonnet, read-only, writing one JSON + one `.md` per campus. Claude in Chrome agents share the
     window: each opens and closes only its own tabs.
 
+## Blocked sites: run UT's ladder before anything is called blocked (2026-12-17)
+
+A 403 or a bot-check page on one plain request is a lead, not a verdict. On the first 12 campuses research agents
+logged 182 hosts as blocked that way, and 155 of them opened with UT's ladder (GROKBOT_HANDBOOK §2.3; PLAYBOOK Part 2
+§2d, §4 catalog). Agents still never get past a check themselves: they record the host in their `blocked_*.json`, and
+the main session runs the ladder:
+
+```bash
+cd aggregator
+python3 blocked_sites.py            # merge every campus's refusals -> data/_orchestration/blocked_sites.{json,md}
+python3 block_check.py              # UA -> curl -> shared scrape Chrome, one request per step -> block_check.json
+python3 block_check.py --pms        # still blocked: the building's pin, or the PMS reader detect() finds
+python3 block_check.py --probe      # robots/terms-ban hosts in data/site_permissions.json: can it be read? (nothing stored)
+python3 reopened_refill.py          # buildings on hosts that now open: re-read pages, fill amenities, photo picks for the eye check
+```
+
+1. **Plain HTTP with the full Chrome UA** (`common.UA`). A short or old UA was the "403" more often than a real block.
+2. **curl.** Some hosts refuse Python's TLS but serve curl.
+3. **The leasing platform's own page or feed** (PLAYBOOK Part 2 §4 catalog): a marketing site with no prices usually
+   links to one, and those pages are public.
+   - RentCafe: `<x>.securecafe.com/onlineleasing/<slug>/floorplans.aspx`. DTN's 35 MSU buildings were priced this way.
+   - Entrata: `/<city>/<slug>/student/` or `entrata.<site>`.
+   - SightMap, Knock, Repli360, AppFolio `/listings`, RealPage OLL.
+   - Look for an XHR to another host in Chrome's network panel. That host is usually not behind the property's Cloudflare.
+4. **The shared scrape Chrome** (CDP 9335, `~/.fml_scrape_profile`). It passes non-interactive "just a moment" and
+   DataDome pages the way any visitor's browser does.
+5. **Elijah's own Chrome.** A host still at `needs_person` usually shows no check at all to a person's browser. Try
+   step 6 first. Only a site that shows a real check in Claude in Chrome goes to Elijah, who clears it himself. For a
+   refreshable route, he clears it in the **scrape Chrome window**; the clearance stays in that profile. A check cleared
+   in his everyday Chrome does not carry over, because Cloudflare ties the clearance to the browser fingerprint. The
+   other route is for the owner to allowlist our UA.
+6. **Frozen rescue with Claude in Chrome**, last. On 2026-12-17 all 12 "interactive check" sites opened with no check
+   at all in Elijah's own Chrome. Their check fires only on automated visits. So step 5 is rarely needed: read each site
+   once in Claude in Chrome. One in-page script gathers the plan cards, the amenity list and the photo URLs (RentCafe
+   sites: from the plan cards, the `/amenities` page and the full-size images on resource.rentcafe.com). Save one JSON per
+   building in `data/_orchestration/chrome_capture_<date>/`, then:
+   - `aggregator/chrome_capture_merge.py` puts in rents, amenities and clears holds;
+   - `aggregator/chrome_photos.py sheets` → eye check → `drops.txt` → `chrome_photos.py apply` handles the photos.
+
+   Captured numbers are frozen: the weekly refresh still can't read these sites. Before adding captured rents, check
+   that the building has none already (two were already priced by another pin). Lazy-load galleries can give 42-pixel
+   placeholder links; take the URLs from the network log instead.
+
+Hosts that ban automated reads by robots.txt or terms go in `data/site_permissions.json` with `enabled: false`. Every
+fetch and extractor refuses them until Elijah records the owner's OK and flips the flag (PLAYBOOK Part 3 R1.3).
+Hosts that open after the ladder get `status: "reopened"` in `off_limits_sites.json`, so the scans use them again.
+
+**Then lift the holds.** A building held only because its site was blocked keeps that `publish_hold` until someone
+removes it. Nothing lifts it on its own: Washington's `auto_hold.py` only warns. The hold lives in
+`roster_enrich.json`, plus `holds.json` on campuses built with `gen_holds.py`. `out/buildings.json` is rebuilt from
+those, so clearing it there alone is undone. Once the building has rent or layouts again:
+- move the reason to `publish_hold_before`;
+- add a `hold_cleared` note.
+
+`chrome_capture_merge.py` does this itself.
+
+On 2026-12-17, 39 held buildings (MSU 10, UW 29) still carried a bot-check hold although their sites had reopened.
+
 ## Stage 1. Discovery (PLAYBOOK Part 1)
 
 1. Write `campuses/<slug>.json` (PLAYBOOK Part 1 §1). Include `neighbor_cities` (Bryan for College Station).
@@ -174,6 +232,8 @@ notes) plus a short `.md`. An Opus builder then turns the finds into locked pins
 | 3. Manager-first pass (`third_pass.json`) | everything still empty | Who manages it: site footer, resident-portal host, "managed by" on listing sites (as a lead only), the **county assessor / auditor parcel record** (owner LLC, mailing address, unit count; Maricopa's public ArcGIS parcel layer works when the assessor site is behind Cloudflare). Then that manager's own listings. Also: real unit count, in the area or not, market-rate or not | 47 searched → 6 priced, 5 layouts, 7 drop candidates |
 
 Rules for every pass:
+- A 403 or bot check on a source is recorded, with its URL, in the pass's `blocked_*.json`, not given up on: the main
+  session runs the blocked-site ladder ("Blocked sites" above) before the building is called blocked.
 - Search with **Bing first**; Google flagged "unusual traffic" after ~30 searches. Pause 5-10 s between searches.
   Never solve a CAPTCHA, never log in, never submit a form.
 - A source must pass `common.is_ils(url) == False` and must not be a listing site that `is_ils` misses: national
@@ -254,6 +314,36 @@ python3 aggregator/photo_wide/load_dump.py <session.jsonl> <MARKER> <END> <work>
 CAMPUSES="<slug>" PHOTO_WIDE_DIR=<work> python3 aggregator/photo_wide/merge_picks.py --dry   # then without --dry
 python3 aggregator/photo_wide_apply.py apply
 ```
+
+Before the Google Images round, run the scripted crawl and one search agent on the short buildings: kit
+`data/_orchestration/photo_wide/sv5/`, budget and merge checks in PLAYBOOK Part 2 §5f.
+
+## Stage 3c. Fill the profile gaps (websites, management, amenities)
+
+The first 12 campuses went live with 114 profiles without a website, 1,727 without a manager and 390 without amenities.
+Almost every one of these was a gap in the source data, not a publisher bug. Close them before Stage 5:
+
+```bash
+cd aggregator
+python3 profile_gaps.py <slug>                     # after a new_profiles build; before one, count from out/*.json
+python3 management_fill.py <slug>                  # proposals + evidence -> data/_orchestration/management_finds_<date>.json
+python3 management_fill.py <slug> --apply          # empty fields only; writes out/buildings.json and the roster's manager
+python3 realvista_amenities.py <slug> --dry        # South Florida condos; elsewhere the campus's brokerage equivalent
+```
+
+1. **Websites:** run the PLAYBOOK Part 2 §2b ladder on every building whose rent came from a manager's portfolio feed.
+   Those never had a website search. Reset `site_status` wherever an ILS URL was stripped.
+2. **Management:** the script's tiers, then the condo agents (PLAYBOOK Part 2 §2f). Condos are usually run by one
+   company per cluster (G&B at UT): find one complex's manager, then work through that company's community list.
+3. **Amenities:** condos and no-site buildings from a brokerage's building pages (PLAYBOOK Part 2 §3a). Re-run
+   `enrich_amenities` on rentals that have a website but got no amenities.
+4. **Photos still under 5:** Stage 3 above.
+5. **Make fills survive a rebuild:** values written only to `out/*.json` are lost when `build_json` runs again. Write
+   them to `raw/<id>/amenities.json` and to the roster file's `website` / `manager` too. Roster rows are keyed by
+   `enrich_site.slugify(canonical_name)`, not by objectID. Back up first (`data/<slug>/cache/<file>.before_<step>.json`).
+
+Run it as parallel agents, split by kind of gap and campus group (about 8, plus 2 for condo managers). Chrome runs
+last, as one agent. Each agent writes only its own JSON; the main session merges (PLAYBOOK Part 3 R5.2).
 
 ## Stage 4. Refresh twice
 
@@ -340,5 +430,7 @@ Stage 2.
       frozen rescue older than 14 days
 - [ ] Rows: total, priced, with plan image; two refreshes agree
 - [ ] Photos: buildings with 5+ checked non-layout photos (share of live), 3 to 4, fewer plus a reason, with none
+- [ ] Stage 3c: `profile_gaps.py` table. Counts without a website, without a manager (condos included, with role) and
+      without amenities, each with the reason the rest are legitimately empty
 - [ ] Site: buildings mapped (`rmr_ids.json`), created, merged, hidden; review.md approved and applied building by building
 - [ ] Lessons written to `docs/lessons/<date>-<slug>-*.md` and the GROKBOT_HANDBOOK troubleshooting table

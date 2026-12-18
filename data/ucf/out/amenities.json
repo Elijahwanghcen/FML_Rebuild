@@ -32,9 +32,233 @@
  {
   "objectID": "lark-central-florida",
   "canonical_name": "Lark Central Florida",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Furnished Units",
+    "Hardwood/Laminate Floors",
+    "Internet/Cable Included",
+    "Notable Views",
+    "Private/En-Suite Bathroom",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "Business Center",
+    "Community Wi-Fi",
+    "Controlled Access/Gated",
+    "Gated/Controlled Parking",
+    "Individual Liability Leases",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Resident Lounge/Clubhouse",
+    "Roommate Matching Offered"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Coffee Bar",
+    "Fitness Center",
+    "Game Room",
+    "Guarantor Program",
+    "Jumbo Screen",
+    "Social Events",
+    "Swimming Pool",
+    "Volleyball Court"
+   ]
+  },
+  "amenities": {
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-site management",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Internet included",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "24-hour fitness center",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "alias_map"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "Social events for residents and friends",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "alias_map"
+   },
+   "Roommate Matching Offered": {
+    "status": "present",
+    "evidence": "Per-person contracts, roommate matching",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Resort-style pool with cabana lounges",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "sand volleyball and lit basketball courts",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/",
+    "method": "llm_read"
+   },
+   "Volleyball Court": {
+    "status": "present",
+    "evidence": "Lighted court and sand volleyball",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Poolside clubroom",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business center with Macs and PCs",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Gaming lounge with multi-screen TV wall",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Jumbo Screen": {
+    "status": "present",
+    "evidence": "Gaming lounge with multi-screen TV wall",
+    "evidence_type": "implied_text",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "we\u2019ll set you up with another coffee",
+    "evidence_type": "implied_text",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "optional",
+    "evidence": "Gated garage parking available",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Gated/Controlled Parking": {
+    "status": "present",
+    "evidence": "Gated garage parking available",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "optional",
+    "evidence": "Parking space \n $ 25",
+    "evidence_type": "implied_text",
+    "source_url": "https://larkcentralflorida.com/rates-floorplans",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Electronic access for security",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "pool with cabana lounges",
+    "evidence_type": "implied_text",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Wi-Fi included",
+    "evidence_type": "implied_text",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Studio to 4-bedroom furnished apartments",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Individual Liability Leases": {
+    "status": "present",
+    "evidence": "Per-person contracts, roommate matching",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Guarantor Program": {
+    "status": "present",
+    "evidence": "$200 with approved guarantor",
+    "evidence_type": "implied_text",
+    "source_url": "https://larkcentralflorida.com/rates-floorplans",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Hardwood-style floors",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "select",
+    "evidence": "Available private outdoor spaces and walk-in closets",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/features",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "optional",
+    "evidence": "Balcony \n $ 15",
+    "evidence_type": "stated",
+    "source_url": "https://larkcentralflorida.com/rates-floorplans",
+    "method": "llm_read"
+   },
+   "Private/En-Suite Bathroom": {
+    "status": "present",
+    "evidence": "4 Bedroom\n 4 Bath*",
+    "evidence_type": "implied_text",
+    "source_url": "https://larkcentralflorida.com/rates-floorplans",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "optional",
+    "evidence": "Pool view \n $ 15",
+    "evidence_type": "implied_text",
+    "source_url": "https://larkcentralflorida.com/rates-floorplans",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-aves-twelve-100",
@@ -6417,9 +6641,145 @@
  {
   "objectID": "arium-mission-bay",
   "canonical_name": "ARIUM Mission Bay",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "On-Site Management",
+    "On-Site Parking",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pet Park/Dog Run",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Resort-Style Pool",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "reenergize in the high-performance fitness center or racquetball court",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "set your own rhythm by the resort-style pool and grilling areas",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Pickleball / Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Resident Lounge",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Secure Package Management",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "optional",
+    "evidence": "Enjoy the flexibility of detached garages that offer extra storage and added privacy",
+    "evidence_type": "implied_text",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Detached Carports / Garage",
+    "evidence_type": "implied_text",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog Park",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly Community",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "FULL-SIZE WASHER & DRYER INCLUDED",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Enhance your comfort and relaxation with private patios or balconies",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Premium Plank Flooring",
+    "evidence_type": "implied_text",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fan",
+    "evidence_type": "stated",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Spacious Closets",
+    "evidence_type": "implied_text",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Contact the leasing office for additional details!",
+    "evidence_type": "implied_text",
+    "source_url": "https://ariumliving.com/orlando-fl/mission-bay/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "elmhurst-village",
@@ -12031,9 +12391,193 @@
  {
   "objectID": "howell-branch-cove-apartments",
   "canonical_name": "Howell Branch Cove Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Microwave",
+    "Notable Views",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Business Center",
+    "Controlled Access/Gated",
+    "Gated/Controlled Parking",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Rooftop Sun Deck",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "alias_map"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Courtyard",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/photogallery",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness center",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/photogallery",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Resort-Style Pool And Sundeck",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Resort-Style Pool And Sundeck",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Courtyard Sitting Area with Grill",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24/7 Emergency Maintenance Service and Online Maintenance Requests",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Comments: Pets Allowed. Our homes accommodate up to two pets per apartment",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "optional",
+    "evidence": "Townhome Units with Garage Rentals Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "Gated/Controlled Parking": {
+    "status": "optional",
+    "evidence": "Gate Remote/Key Card Deposit",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.howellbranchcove.com/floorplans",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Gate Remote/Key Card Deposit",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.howellbranchcove.com/floorplans",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Contact our professional leasing team today to schedule your personalized tour",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.howellbranchcove.com/",
+    "method": "llm_read"
+   },
+   "Internet/Cable Included": {
+    "status": "optional",
+    "evidence": "Technology Package (Internet 400mbps Speed/Spectrum Select Video)",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/floorplans",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "optional",
+    "evidence": "Washer/Dryer Rentals Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "select",
+    "evidence": "Microwave (Available in Select Units)",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Chef-Style Kitchen with Granite Countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "stainless steel energy-efficient appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Large Closets",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Large Screened-In Patios",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "Lake/Pond Views Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "A bedroom with a large bed and a ceiling fan.",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.howellbranchcove.com/photogallery",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "select",
+    "evidence": "Tile in Select Areas",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.howellbranchcove.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "sovereignty-at-winter-park",
@@ -16293,9 +16837,169 @@
  {
   "objectID": "the-eli-winter-springs-apartments",
   "canonical_name": "The Eli Winter Springs Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Controlled Access/Gated",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Movie/Screening Room",
+    "Pet Park/Dog Run",
+    "Pet Spa/Grooming",
+    "Pickleball/Tennis Court",
+    "Swimming Pool",
+    "Valet Trash",
+    "Volleyball Court"
+   ]
+  },
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/",
+    "method": "alias_map"
+   },
+   "Movie/Screening Room": {
+    "status": "present",
+    "evidence": "Media Room",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In Unit Washer/Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Resort-Style Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Spa/Grooming": {
+    "status": "present",
+    "evidence": "Pet Spa",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "alias_map"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Court",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "alias_map"
+   },
+   "Volleyball Court": {
+    "status": "present",
+    "evidence": "Sand Volleyball Court",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "alias_map"
+   },
+   "Parking Garage": {
+    "status": "select",
+    "evidence": "Attached One Car Garage*",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog Parks",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "unwind in the outdoor lounging area",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rent-eliwintersprings.com/floor-plans/",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "savor a meal at the outdoor grilling stations",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rent-eliwintersprings.com/",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Gather with friends in the stylish clubhouse",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rent-eliwintersprings.com/",
+    "method": "llm_read"
+   },
+   "Valet Trash": {
+    "status": "present",
+    "evidence": "Valet Trash Pickup at Doorstep",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access Entrance",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Quartz/Granite Countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Wood Inspired Plank Flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "LED Lights with Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.rent-eliwintersprings.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "sunbay-apartments",
@@ -19790,9 +20494,89 @@
  {
   "objectID": "valencia-park-apartments",
   "canonical_name": "Valencia Park Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Dishwasher",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included"
+   ],
+   "community": [
+    "Business Center",
+    "On-Site Management",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/amenities",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "High-Speed Internet Access",
+    "evidence_type": "stated",
+    "source_url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/amenities",
+    "method": "alias_map"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Wood-Style Flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer/Dryer Connections",
+    "evidence_type": "stated",
+    "source_url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/amenities",
+    "method": "alias_map"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/amenities",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Swimming Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.valenciaparkapartments.net/apartments/fl/orlando/amenities",
+    "method": "alias_map"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "cranes-landing",

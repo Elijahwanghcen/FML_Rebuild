@@ -1,0 +1,1989 @@
+{
+ "nyu/found-study-midtown-east": {
+  "verdict": "priced_source_found",
+  "url": "https://www.foundstudy.com/midtowneast",
+  "how_prices_show": "printed on the building page under Rooms & Pricing: monthly price per person, Summer 2027 (Academic 2026 shows SOLD OUT)",
+  "platform": "own site (FOUND Study)",
+  "price_samples": [
+   {
+    "plan": "Deluxe Single (private room, private bath)",
+    "beds": 1,
+    "baths": 1,
+    "rent": 4500
+   },
+   {
+    "plan": "Standard Double (shared, ensuite)",
+    "beds": null,
+    "baths": 1,
+    "rent": 2550
+   },
+   {
+    "plan": "Standard Single (private)",
+    "beds": 1,
+    "baths": 1,
+    "rent": 4300
+   },
+   {
+    "plan": "Deluxe Double (shared, ensuite)",
+    "beds": null,
+    "baths": 1,
+    "rent": 2650
+   },
+   {
+    "plan": "5th room type, name not captured (shared, ensuite)",
+    "beds": null,
+    "baths": 1,
+    "rent": 2340
+   }
+  ],
+  "notes": "Rent is per person per month for the Summer 27 term only; academic-year rates are sold out and not printed. Furnished single rooms, so a per-room not per-unit row. The pin has 6 text rows but none priced; the text_rows pattern probably misses the \"Summer 27 : $\" format."
+ },
+ "nyu/111-worth": {
+  "verdict": "site_no_prices",
+  "url": "https://lyvwellapartments.com/our-communities/111-worth/",
+  "how_prices_show": "page says 'Loading available apartments...' then 'No available apartments match this filter'; the SightMap embed (rkwn18lzpd2 -> api 27vq1l19wox/sightmaps/120760) has 80 floor-plan rows, 0 units and no price field",
+  "platform": "SightMap embed + SecureCafe resident portal (111worth.securecafe.com); manager LyvWell (Brookfield)",
+  "price_samples": [],
+  "notes": "Pin has 80 rows but SightMap exposes no rent. rent.brookfieldproperties.com/property/111-worth redirects to the LyvWell page. Check again when units list."
+ },
+ "nyu/chelsea-tower": {
+  "verdict": "site_no_prices",
+  "url": "https://chelseatower.com/floorplans/",
+  "how_prices_show": "15 plan names, no rent, no baths; only a resident-login link (chelseatower.securecafe.com)",
+  "platform": "SecureCafe resident portal only",
+  "price_samples": [],
+  "notes": "Rents for this building appear only on listing sites (StreetEasy, CityRealty), which are not allowed. Manager leasing office (212) 463-0100 per search snippets."
+ },
+ "nyu/7-dey": {
+  "verdict": "site_no_prices",
+  "url": "https://7deynyc.com/availability/",
+  "how_prices_show": "availability list shows 2 studios (21C, 26H) with rent '$-1' (placeholder); Apply Now goes to 7deynyc.securecafe.com onlineleasing",
+  "platform": "SecureCafe onlineleasing (RentCafe) behind the site",
+  "price_samples": [],
+  "notes": "Placeholder $-1 means the rent is not published. securecafe pages not readable (bot check) from here."
+ },
+ "nyu/biltmore-plaza": {
+  "verdict": "site_no_prices",
+  "url": "https://ogdencapproperties.mriprospectconnect.com/Search/Index/B1",
+  "how_prices_show": "Ogden CAP page links to its MRI ProspectConnect search; the search page loads but shows only a search form (no units rendered)",
+  "platform": "MRI ProspectConnect (ogdencapproperties.mriprospectconnect.com)",
+  "price_samples": [],
+  "notes": "Manager Ogden CAP Properties. Units appear only after a search action, which was not run."
+ },
+ "nyu/heritage-544-union": {
+  "verdict": "site_no_prices",
+  "url": "https://heatherwood.com/our-properties/heritage-544-union/floorplan",
+  "how_prices_show": "8 plans, every one 'Not Available' with a Contact Us button; the '$3,512.64+/month' style ranges on the page belong to other Heritage buildings",
+  "platform": "SecureCafe (544union.securecafe.com onlineleasing) behind Heatherwood site (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Re-check availableunits.aspx when readable."
+ },
+ "nyu/the-ludlow": {
+  "verdict": "not_found",
+  "url": "https://www.theludlownyc.com/",
+  "how_prices_show": "site does not resolve (DNS lookup failed on theludlownyc.com and www)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Search result: managed by Bozzuto (leasing numbers (866) 891-9835 / (332) 301-3752); rents only on listing sites (RentCafe, StreetEasy, not used). Need the manager page (bozzuto.com) if it has one; not checked because a search returned only listing sites. The earlier refresh note shows 253 -> 19 rows for this building, so its feed changed."
+ },
+ "nyu/heritage-568-union": {
+  "verdict": "site_no_prices",
+  "url": "https://heatherwood.com/our-properties/heritage-568-union/floorplan",
+  "how_prices_show": "1 plan (2 Bedroom - L Line) 'Not Available'",
+  "platform": "SecureCafe (568union.securecafe.com) (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Price ranges on the page belong to other Heritage buildings."
+ },
+ "nyu/the-howell": {
+  "verdict": "site_no_prices",
+  "url": "https://thehowellnyc.com/floorplans/",
+  "how_prices_show": "plan list and 'Prices and availability are subject to change' text but no rent figure rendered; apply link goes to renter.sayvero.com (Yardi) and thehowellnyc.securecafe.com",
+  "platform": "Yardi/Sayvero + SecureCafe",
+  "price_samples": [],
+  "notes": "Rents seen only on listing sites (not used)."
+ },
+ "nyu/40-gold": {
+  "verdict": "site_no_prices",
+  "url": "http://www.fortygold.com/floorplans.php",
+  "how_prices_show": "floor-plan pages with 2 bed / studio plans; no rent; /availabilities.php is 404",
+  "platform": "own static site",
+  "price_samples": [],
+  "notes": "own_site_rent_scan found 0 rents; no portal link seen."
+ },
+ "nyu/the-alabama": {
+  "verdict": "priced_source_found",
+  "url": "https://www.thealabamanyc.com/floor-plans",
+  "how_prices_show": "\"Starting At $X\" on each floor-plan card; units of 2+ beds are quoted per bedroom",
+  "platform": "AppFolio website (pebbcapital.appfolio.com resident portal)",
+  "price_samples": [
+   {
+    "plan": "The Troy",
+    "beds": 0,
+    "baths": 1,
+    "rent": 2648
+   },
+   {
+    "plan": "The Fair Hope",
+    "beds": 1,
+    "baths": 1,
+    "rent": 3493
+   },
+   {
+    "plan": "Montgomery (per bedroom)",
+    "beds": 2,
+    "baths": 2,
+    "rent": 2814
+   },
+   {
+    "plan": "The Atmore (per bedroom)",
+    "beds": 3,
+    "baths": 2,
+    "rent": 2376
+   },
+   {
+    "plan": "Selma (per bedroom)",
+    "beds": 3,
+    "baths": 1,
+    "rent": 2192
+   }
+  ],
+  "notes": "Billing period not stated on the page; read \"starting at\" as the lowest advertised monthly rent. 2-3 bed prices are per bedroom. own_site_rent_scan.json already saw these four numbers (marked manager_known_no_rent), so the pin builder probably did not parse them."
+ },
+ "nyu/windsor-court": {
+  "verdict": "site_no_prices",
+  "url": "https://ogdencapproperties.mriprospectconnect.com/W1",
+  "how_prices_show": "Ogden CAP page + MRI ProspectConnect (W1) login/apply page; no rent",
+  "platform": "MRI ProspectConnect",
+  "price_samples": [],
+  "notes": "Same manager and platform as Biltmore Plaza."
+ },
+ "nyu/leonard-pointe": {
+  "verdict": "site_no_prices",
+  "url": "https://www.leonardpointe.com/",
+  "how_prices_show": "SightMap embed r5v514x5wny lists 188 units on 3 plans, all with price null",
+  "platform": "SightMap",
+  "price_samples": [],
+  "notes": "Own scan earlier also found no rent. Unit map only; no rent field."
+ },
+ "michigan_state/skyvue": {
+  "verdict": "site_no_prices",
+  "url": "https://www.greystar.com/skyvue-lansing-mi/p_15717",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 9 layout or unit rows, no rent printed."
+ },
+ "ohio_state/statehouse-highline": {
+  "verdict": "site_no_prices",
+  "url": "https://statehousecolumbus.com/properties/statehouse-highline/highline-floor-plans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Shared statehousecolumbus.com site."
+ },
+ "michigan_state/hub-on-campus-east-lansing": {
+  "verdict": "site_no_prices",
+  "url": "https://huboncampus.com/east-lansing/floor-plans/",
+  "how_prices_show": "earlier pass: floor-plan page prints a rent per person for Fall 2027 but Core Spaces' terms ban robots/scrapers; this pass read the page only for status and took no rent",
+  "platform": "Entrata (entrata-east-lansing.huboncampus.com) + SightMap",
+  "price_samples": [],
+  "notes": "Off-limits per off_limits_sites.json; listed in blocked_rent.json for permission. Earlier: pricing pass: blocked - Its floor plan page prints a rent per person for Fall 2027, but the site's terms ban robots and scrapers, so no rent was taken: Elijah decides (off_limits_sites.json). The earlier note 'no rent printed' was wrong: only its unit map had been read. Layouts are p"
+ },
+ "michigan_state/hannah-lofts-and-townhomes": {
+  "verdict": "site_no_prices",
+  "url": "https://www.liveathannah.com/floor-plans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own site: layouts, 'call for pricing'. Its lease portal (hannahloftstownhomes.prospectportal.com) showed a bot check to one plain request 2026-12-16; not retried, so a rent may exist there."
+ },
+ "minnesota/five15-on-the-park": {
+  "verdict": "site_no_prices",
+  "url": "https://www.515onthepark.com/open-floor-plan-apartments-minneapolis",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - own plan list"
+ },
+ "florida/legacy-at-the-standard": {
+  "verdict": "site_no_prices",
+  "url": "https://www.legacyatthestandard.com/floorplans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": ""
+ },
+ "fiu/palma-downtown-doral": {
+  "verdict": "site_no_prices",
+  "url": "https://www.thepalmadoral.com/floorplans",
+  "how_prices_show": "site refused (403/bot check) or did not resolve; nothing read",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "michigan_state/the-vista-at-the-heights": {
+  "verdict": "site_no_prices",
+  "url": "https://www.vistaattheheights.com/availability",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 8 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "arizona_state/regatta-pointe": {
+  "verdict": "site_no_prices",
+  "url": "https://regattapointecondos.com/floorplans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Picerne Owned and Managed. Page address 425 W Rio Salado Pkwy vs ours 420 W 1st St (same complex/corner likely). HOA is separate site regattapointetempe.com. When units available the page lists them; recheck later."
+ },
+ "ohio_state/the-view-on-pavey-square": {
+  "verdict": "site_no_prices",
+  "url": "https://entrata.theviewonpaveysquare.com/columbus/the-view-on-pavey-square/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=0&",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Address 10 W Northwood matches. Cloudflare turnstile form; no prices visible. Floorplans page has none."
+ },
+ "purdue/the-standard-at-west-lafayette": {
+  "verdict": "site_no_prices",
+  "url": "https://www.thestandardwestlafayette.com/floorplans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - first-party source publishes no rent"
+ },
+ "ohio_state/statehouse-norwich": {
+  "verdict": "site_no_prices",
+  "url": "https://statehousecolumbus.com/properties/statehouse-norwich/norwich-floor-plans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Same site covers Norwich/Highline/Lane/Varsity/Highline on 9th."
+ },
+ "penn_state/beaver-hill-at-the-canyon": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livethecanyon.com/beaver-hill-studio/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "michigan_state/campus-village": {
+  "verdict": "site_no_prices",
+  "url": "https://www.greystar.com/campus-village-e-lansing-east-lansing-mi/p_15734",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 5 layout or unit rows, no rent printed."
+ },
+ "ohio_state/wilson-place": {
+  "verdict": "site_no_prices",
+  "url": "https://www.wilsonplaceapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Managed by Schiff Properties; 2 and 3 bed units. Manager site not yet checked for prices."
+ },
+ "penn_state/cedarbrook-at-the-canyon": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livethecanyon.com/cedarbrook-studio/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "penn_state/park-hill-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.liveparkhill.com/floor-plans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "ohio_state/statehouse-lane": {
+  "verdict": "site_no_prices",
+  "url": "https://statehousecolumbus.com/properties/statehouse-lane/lane-floor-plans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Shared statehousecolumbus.com site."
+ },
+ "minnesota/22-on-the-river": {
+  "verdict": "site_no_prices",
+  "url": "https://www.22ontheriver.com/apartment-with-view-minneapolis/one-bedroom-apartments-minneapolis",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - own plan list"
+ },
+ "ohio_state/the-view-on-high": {
+  "verdict": "site_no_prices",
+  "url": "https://entrata.theviewonhigh.com/columbus/the-view-on-high/student/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Same template as The View on Pavey Square. Residentportal at theviewonhigh.residentportal.com."
+ },
+ "minnesota/the-rail-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.therailapts.com/floor-plans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - own plan pages, call for pricing"
+ },
+ "penn_state/alexander-court-at-the-canyon": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livethecanyon.com/alexander-one-bedroom/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "uiuc/608-e-green-st": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them. Earlier: pricing pass: manager_source_no_openings",
+  "url": "https://jsmliving.com/node/130561",
+  "price_samples": []
+ },
+ "ohio_state/the-jeffrey": {
+  "verdict": "site_no_prices",
+  "url": "https://www.thejeffrey.com/floorplans/the-jeffrey-one-bedroom-units/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Propertyware",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - The Jeffrey and Metalworks, 1-2 bed."
+ },
+ "michigan_state/300-grand": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "home page banner: 'Sold Out for Fall 2027!' for this building; $862 pp 2-bed on the page is for Trowbridge Lofts, not this building",
+  "notes": "DTN Management By-The-Bed site. Plan rents are only in its SecureCafe portal (bot check). Do not use the banner price. Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.",
+  "url": "https://www.live300grandapartments.com/",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": []
+ },
+ "washington/burke-and-union-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.burkeandunion.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": ""
+ },
+ "washington/saxe-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://saxeapts.com/loft-apartments",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "florida/midtown-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://entrata.livemidtownapts.com/gainesville/midtown/?&is_responsive_snippet=1&snippet_type=website&occupancy_type=10&locale_code=en_US&is_collapsed=0&include_paragraph_content=1",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata",
+  "price_samples": [],
+  "notes": ""
+ },
+ "michigan_state/riverwalk": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "home page banner: 'Sold Out for Fall 2027!' for this building; $847 pp 3-bed on the page is for Park Place, not this building",
+  "notes": "DTN Management By-The-Bed site. Plan rents are only in its SecureCafe portal (bot check). Do not use the banner price. Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.",
+  "url": "https://www.liveriverwalkapartments.com/availability",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": []
+ },
+ "uiuc/601-603-e-clark-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/601-603-e-clark-champaign",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "michigan_state/woodmar-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.bgcommunities.com/rental-communities/woodmar",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed."
+ },
+ "uiuc/southwest-place": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ram.appfolio.com/listings",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "washington/viola-apartments": {
+  "verdict": "site_no_prices",
+  "how_prices_show": "shared small-landlord template; Viola page shows lorem-ipsum filler and no rent; other sites in this family (lavender, ivy house, valhalla) timed out or did not resolve",
+  "platform": "own site",
+  "notes": "Same template for four buildings; no rent or leasing portal seen. Retry later.",
+  "url": "http://www.violaseattle.com/floorplans.html",
+  "price_samples": []
+ },
+ "purdue/the-gibson": {
+  "verdict": "site_no_prices",
+  "url": "https://www.thegibsononmain.com/residences",
+  "how_prices_show": "residence pages are Squarespace blog posts; only Residence 2B (post dated Mar 2022) prints '$2,400 / Month'; the others print no rent",
+  "platform": "Squarespace own site",
+  "price_samples": [
+   {
+    "plan": "Residence 2B (676 sf)",
+    "beds": 1,
+    "baths": 1,
+    "rent": 2400
+   }
+  ],
+  "notes": "One stale price (2022 post), so not usable as a live source. Page banner: Residence 2C available in January, 3E available Aug 1. Earlier: pricing pass: layouts_only - first-party source publishes no rent"
+ },
+ "penn_state/diplomat-at-the-canyon": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livethecanyon.com/diplomat-two-bedroom-supreme/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "uiuc/johnstowne-apartments": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them. Earlier: pricing pass: manager_source_no_openings",
+  "url": "https://jsmliving.com/node/130211",
+  "price_samples": []
+ },
+ "minnesota/park24-apartments": {
+  "verdict": "priced_source_found",
+  "url": "https://www.park-24.com/floorplans.html",
+  "how_prices_show": "plan cards 'Unit 204 ... Pricing 204 $1,425'; earlier note says all units leased",
+  "platform": "own site; Rent Manager TWA (grandrea.twa.rentmanager.com) for applications",
+  "price_samples": [
+   {
+    "plan": "Unit 204 A1 (720 sf)",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1425
+   }
+  ],
+  "notes": "One printed unit price on a plan page; the second pass recorded all leased. Treat as an example price, not live availability."
+ },
+ "michigan_state/university-terrace": {
+  "verdict": "site_no_prices",
+  "url": "https://www.liveuniversityterraceapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/beechwood-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livebeechwoodapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "uiuc/307-309-e-healey-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/307-e-healey-champaign",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/308-e-armory-ave": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them. Earlier: pricing pass: manager_source_no_openings",
+  "url": "https://jsmliving.com/node/129709",
+  "price_samples": []
+ },
+ "washington/prexy-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://prexyseattle.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Buildium (managebuilding)",
+  "price_samples": [],
+  "notes": ""
+ },
+ "michigan_state/1016-chester": {
+  "verdict": "site_no_prices",
+  "url": "https://www.1016chesterapartments.com/floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "uiuc/602-e-clark-st": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them.",
+  "url": "https://jsmliving.com/node/130432",
+  "price_samples": []
+ },
+ "washington/university-park-apartments-on-the-ave": {
+  "verdict": "priced_source_found",
+  "url": "https://www.universitypark.graninc.com/floorplans/",
+  "how_prices_show": "per-plan \"$X/month - Available now\" on the floor-plans page; plans with no unit say \"No units available right now\"",
+  "platform": "own site (Gran Inc), no portal seen",
+  "price_samples": [
+   {
+    "plan": "Dolphin Studio C",
+    "beds": 0,
+    "baths": 1,
+    "rent": 1255
+   },
+   {
+    "plan": "Dolphin 1 Bed 1 Bath C",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1530
+   }
+  ],
+  "notes": "Page covers University Park and The Dolphin; Dolphin plans are listed under the same address 5644 University Way NE. Only plans with a unit available are priced."
+ },
+ "uiuc/508-e-healey-st": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them. Earlier: pricing pass: manager_source_no_openings",
+  "url": "https://jsmliving.com/node/130179",
+  "price_samples": []
+ },
+ "michigan_state/haslett-arms-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.haslettarmsapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/the-pines": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livethepinesapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/waters-edge-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livewatersedgeapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/the-linden": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livelindenapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "washington/the-hiatt": {
+  "verdict": "site_no_prices",
+  "url": "https://www.thehiatt.com/unit-103",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "michigan_state/holiday-townhomes": {
+  "verdict": "site_no_prices",
+  "url": "https://www.liveholidaytownhomes.com/gallery",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "purdue/andrew-place-commons": {
+  "verdict": "site_no_prices",
+  "url": "https://fratelloproperties.org/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - first-party source publishes no rent"
+ },
+ "washington/savanna-apartments": {
+  "verdict": "priced_source_found",
+  "url": "http://savannaseattle.com/",
+  "how_prices_show": "\"Pricing $X+ (for the whole unit)\" per plan on the home page; availability \"Call for Availability\"",
+  "platform": "own site, no portal",
+  "price_samples": [
+   {
+    "plan": "One Bedroom (425 sf)",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1450
+   },
+   {
+    "plan": "Two Bedroom (504 sf)",
+    "beds": 2,
+    "baths": 1,
+    "rent": 1950
+   },
+   {
+    "plan": "Two Bedroom (530 sf)",
+    "beds": 2,
+    "baths": 1,
+    "rent": 1980
+   }
+  ],
+  "notes": "\"+\" = starting price. Zillow link on the page not used."
+ },
+ "michigan_state/cedar-greens": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "home page banner: 'Sold Out for Fall 2027!' for this building; $825 pp 4-bed on the page is for Waterbury Place, not this building",
+  "notes": "DTN Management By-The-Bed site. Plan rents are only in its SecureCafe portal (bot check). Do not use the banner price. Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.",
+  "url": "https://www.cedargreensapartments.com/availability",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": []
+ },
+ "michigan_state/burnt-tree": {
+  "verdict": "site_no_prices",
+  "url": "https://www.burnttreeapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "minnesota/moerty-apartments": {
+  "verdict": "priced_source_found",
+  "url": "https://gogopher.appfolio.com/listings",
+  "how_prices_show": "manager's AppFolio public listings feed, one card per available unit with RENT $X, sq ft, available date and address 821 6th Ave SE - <unit>",
+  "platform": "AppFolio (Gopher Property Management, gogopher.appfolio.com)",
+  "price_samples": [
+   {
+    "plan": "Studio unit 505 (475 sf)",
+    "beds": 0,
+    "baths": 1,
+    "rent": 1265
+   },
+   {
+    "plan": "1 Bed unit 209 (591 sf)",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1495
+   }
+  ],
+  "notes": "Address match 821 6th Ave SE. Feed is shared with other Gopher buildings, so split by street address; the two units listed today are available 6/30/27 and 9/29/27."
+ },
+ "uiuc/312-w-springfield-ave": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ram.appfolio.com/listings",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "washington/washington-square-apartments": {
+  "verdict": "priced_source_found",
+  "url": "https://uwapartment.wordpress.com/washington-square-floor-plans/",
+  "how_prices_show": "table \"Rent Per Unit (Monthly)\" by bed/bath/sqft with unit numbers",
+  "platform": "WordPress site of the manager (UW Apartments), no portal",
+  "price_samples": [
+   {
+    "plan": "2 Bed 620 sf (A102)",
+    "beds": 2,
+    "baths": 1,
+    "rent": 2000
+   },
+   {
+    "plan": "2 Bed 620 sf (A2,A6,A7,B2)",
+    "beds": 2,
+    "baths": 1,
+    "rent": 2100
+   },
+   {
+    "plan": "2 Bed 650 sf (A5)",
+    "beds": 2,
+    "baths": 1,
+    "rent": 2200
+   },
+   {
+    "plan": "3 Bed 800 sf (A103)",
+    "beds": 3,
+    "baths": 1,
+    "rent": 2800
+   },
+   {
+    "plan": "3 Bed 720-740 sf",
+    "beds": 3,
+    "baths": 1.5,
+    "rent": 2700
+   },
+   {
+    "plan": "3 Bed 850 sf (B5)",
+    "beds": 3,
+    "baths": 1.5,
+    "rent": 2900
+   }
+  ],
+  "notes": "Page says availability \"is based on the vacancy of units on September 3rd\", so the table may be a few months old; per-unit rent (not per bed). Office on the page is 4504 16th Ave NE = our address."
+ },
+ "michigan_state/woodmere-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livewoodmereapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "minnesota/local15-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://local15apts.com/floor-plans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - own plan list"
+ },
+ "penn_state/garner-court-at-the-canyon": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livethecanyon.com/garner-court-studio/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "uiuc/904-w-stoughton-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/904-w-stoughton-urbana",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "purdue/state-street-commons": {
+  "verdict": "site_no_prices",
+  "url": "https://fratelloproperties.org/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - first-party source publishes no rent"
+ },
+ "uiuc/armory-towers": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them. Earlier: pricing pass: manager_source_no_openings",
+  "url": "https://jsmliving.com/node/129458",
+  "price_samples": []
+ },
+ "washington/acacia-court-apartments": {
+  "verdict": "site_no_prices",
+  "url": "http://acaciaseattle.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "washington/brooklyn-plaza-apartments": {
+  "verdict": "priced_source_found",
+  "url": "https://uwapartment.wordpress.com/bp-floor-plan/",
+  "how_prices_show": "table \"Rent Per Unit (Monthly)\" by bed/bath/sqft with unit numbers",
+  "platform": "WordPress site of the manager (UW Apartments), no portal",
+  "price_samples": [
+   {
+    "plan": "2 Bed 600 sf (unit 8)",
+    "beds": 2,
+    "baths": 1,
+    "rent": 2100
+   },
+   {
+    "plan": "2 Bed 680-700 sf",
+    "beds": 2,
+    "baths": 1,
+    "rent": 2200
+   },
+   {
+    "plan": "2 Bed 780 sf (unit 1)",
+    "beds": 2,
+    "baths": 1.5,
+    "rent": 2300
+   },
+   {
+    "plan": "3 Bed 700 sf (205)",
+    "beds": 3,
+    "baths": 1,
+    "rent": 2700
+   },
+   {
+    "plan": "3 Bed 750 sf",
+    "beds": 3,
+    "baths": 1,
+    "rent": 2800
+   },
+   {
+    "plan": "3 Bed 850 sf (7)",
+    "beds": 3,
+    "baths": 1,
+    "rent": 2900
+   }
+  ],
+  "notes": "Same sept-3 vacancy caveat as Washington Square; per-unit rent. Page names Brooklyn Plaza and Seattle, the street number 4106 was not printed on the page, so identity is name + city."
+ },
+ "arizona_state/university-square": {
+  "verdict": "site_no_prices",
+  "url": "https://www.universitypointe.com/university-square-floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Site lists University Square at 1011 E Lemon St (our input shows 919 E Lemon, which is University Pointe). Same family site as University Pointe."
+ },
+ "arizona_state/university-gardens": {
+  "verdict": "site_no_prices",
+  "url": "https://www.universitypointe.com/university-gardens-floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Address 1019 E Lemon St matches. Part of University Pointe family site."
+ },
+ "washington/lavita-apartments": {
+  "verdict": "site_no_prices",
+  "url": "http://lavitaapartments.com/floor_plans/index.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "florida/bellamay-grand-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://bellamaygrand.com/floorplans.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "ohio_state/park-royal-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://jskilken.com/properties/park-royal/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - 1BR up to 565 sq ft. | third pass: found_layouts_only - Layout: 1BR/1BA 465-565 sf."
+ },
+ "uiuc/316-e-healey-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/316-e-healey-champaign",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "washington/thirty-one-apartments": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "Tripalink building page prints deposits and 'you may also like' cards for other buildings, no rent for this building",
+  "platform": "Tripalink own site",
+  "notes": "Tripalink portfolio page; no rent printed for the building itself.",
+  "url": "https://tripalink.com/apartments/seattle/uw-university-district-off-campus-student-housing/10000009",
+  "price_samples": []
+ },
+ "arizona_state/vue-nineteen-01": {
+  "verdict": "site_no_prices",
+  "url": "https://www.vuenineteen01.com/floorplans.aspx",
+  "how_prices_show": "site refused (403/bot check) or did not resolve; nothing read",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Address 1901 E Apache Blvd matches."
+ },
+ "michigan_state/durand-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.hrirentals.com/DurandApartments.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed."
+ },
+ "washington/dxu-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://dxudistrict.com/floor-plans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Buildium (managebuilding)",
+  "price_samples": [],
+  "notes": ""
+ },
+ "florida/country-village": {
+  "verdict": "site_no_prices",
+  "url": "https://www.bantaproperties.com/Country_Village",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": ""
+ },
+ "michigan_state/delta-arms-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.deltaarmsapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/stoneridge": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livestoneridgeapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/andrea-hills-apartments": {
+  "verdict": "priced_source_found",
+  "url": "https://irish-llc.managebuilding.com/Resident/public/rentals",
+  "how_prices_show": "own site 'Upcoming Availability' line and the owner's public Buildium (managebuilding) rentals list",
+  "platform": "Buildium (irish-llc.managebuilding.com)",
+  "price_samples": [
+   {
+    "plan": "2417/2515 Kerry St unit 9 (900 sf)",
+    "beds": 2,
+    "baths": 1,
+    "rent": 1000
+   }
+  ],
+  "notes": "Name + city match. ADDRESS: our data says 2417 Kerry St, both the site and the portal say 2515 Kerry Street, Lansing 48912: check our address. One unit, available Feb 1 2027."
+ },
+ "uiuc/the-hickory-street-apartments": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://rdi.properties/uptown-on-columbia",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/the-lodge-on-hill": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.lodgeonhill.com/apartments/",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "washington/lavender-apartments": {
+  "verdict": "site_no_prices",
+  "how_prices_show": "shared small-landlord template; Viola page shows lorem-ipsum filler and no rent; other sites in this family (lavender, ivy house, valhalla) timed out or did not resolve",
+  "platform": "own site",
+  "notes": "Same template for four buildings; no rent or leasing portal seen. Retry later.",
+  "url": "http://www.lavenderapartments.com/floorplans.html",
+  "price_samples": []
+ },
+ "michigan_state/treehouse-south": {
+  "verdict": "site_no_prices",
+  "url": "https://www.cronmgt.com/treehouse-south",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed."
+ },
+ "michigan_state/okemos-village-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.okemosvillageapartments.com/floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "minnesota/breton-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.thebretonapts.com/floorplans",
+  "how_prices_show": "site refused (403/bot check) or did not resolve; nothing read",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - own plan cards, call for details"
+ },
+ "penn_state/126-e-nittany-ave": {
+  "verdict": "site_no_prices",
+  "url": "https://www.continentalrealestate.net/property---126-e-nittany-avenue",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "florida/gator-park": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://circaproperties.com/floorplans/",
+  "how_prices_show": "Circa Properties floor-plan cards for Gator Park Apartments (1600 NW 4th Ave) 1 bed/2 bed all say 'Sold Out for Fall 2027'; prices shown on that page belong to other Circa buildings",
+  "platform": "AppFolio (circaproperties.appfolio.com)",
+  "price_samples": [],
+  "notes": "Prices on the page ($3670 3BR, $2356 2BR, $1255 1BR) are for Centro, The Quad and Gator View, not Gator Park."
+ },
+ "michigan_state/americana-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.liveamericanaapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/studio-house-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.studiohouseapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/appletree-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.hrirentals.com/126Orchard.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 4 layout or unit rows, no rent printed."
+ },
+ "uiuc/509-bash-ct": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/509-bash-ct-champaign",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/107-e-chalmers-st": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them. Earlier: pricing pass: manager_source_no_openings",
+  "url": "https://jsmliving.com/node/129444",
+  "price_samples": []
+ },
+ "uiuc/705-w-church-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/705-w-church-champaign",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "washington/fifty-two-apartments": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "Tripalink building page prints deposits and 'you may also like' cards for other buildings, no rent for this building",
+  "platform": "Tripalink own site",
+  "notes": "Tripalink portfolio page; no rent printed for the building itself.",
+  "url": "https://tripalink.com/apartments/seattle/uw-university-district-off-campus-student-housing/10000007",
+  "price_samples": []
+ },
+ "washington/ivy-house-apartments": {
+  "verdict": "site_no_prices",
+  "how_prices_show": "shared small-landlord template; Viola page shows lorem-ipsum filler and no rent; other sites in this family (lavender, ivy house, valhalla) timed out or did not resolve",
+  "platform": "own site",
+  "notes": "Same template for four buildings; no rent or leasing portal seen. Retry later.",
+  "url": "https://ivyhouseapartments.com/floorplans.html",
+  "price_samples": []
+ },
+ "arizona_state/cortez-palms": {
+  "verdict": "site_no_prices",
+  "url": "https://www.universitypointe.com/cortez-palms-floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Address 1031 E Lemon St matches. Part of University Pointe family site."
+ },
+ "michigan_state/the-lodges": {
+  "verdict": "site_no_prices",
+  "url": "https://www.lodgesapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/countryway-east-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.countrywayeastapartments.com/floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "uiuc/907-s-second-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ram.appfolio.com/listings",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/803-w-springfield-ave": {
+  "verdict": "site_no_prices",
+  "url": "https://moissonproperties.managebuilding.com/Resident/public/rentals",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Buildium (managebuilding)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_no_rent_printed"
+ },
+ "uiuc/202-w-columbia-ave": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ram.appfolio.com/listings",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/108-w-charles-st": {
+  "verdict": "site_no_prices",
+  "url": "https://moissonproperties.managebuilding.com/Resident/public/rentals",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Buildium (managebuilding)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_no_rent_printed"
+ },
+ "michigan_state/west-village": {
+  "verdict": "site_no_prices",
+  "url": "https://www.westvillageapartmentsmsu.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "washington/valhalla-apartments": {
+  "verdict": "site_no_prices",
+  "how_prices_show": "shared small-landlord template; Viola page shows lorem-ipsum filler and no rent; other sites in this family (lavender, ivy house, valhalla) timed out or did not resolve",
+  "platform": "own site",
+  "notes": "Same template for four buildings; no rent or leasing portal seen. Retry later.",
+  "url": "https://valhalla-seattle.com/floorplans.html",
+  "price_samples": []
+ },
+ "arizona_state/del-toro-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.goldenresourcesgroup.com/id1.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Golden Resources Group (Las Vegas manager). No rent shown while fully leased. | third pass: found_layouts_only - Layout: 2BR/1BA 800sf. Residents pay electricity+gas, no pets, co-signers ok. Same manager also lists W. Malibu Apartments 524 W Malibu Dr."
+ },
+ "michigan_state/north-pointe-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livenorthpointeapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/beal-street-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://primehousinggroup.com/pricing-snapshot/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed."
+ },
+ "ohio_state/royal-neil-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://jskilken.com/properties/royal-neil/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - 1BR up to 720 sq ft. Call leasing 614-221-4547. Rental Application PDF only. | third pass: found_layouts_only - Layouts: 1BR/1BA up to 720 sf."
+ },
+ "penn_state/lions-gate": {
+  "verdict": "site_no_prices",
+  "url": "https://www.continentalrealestate.net/property---lions-gate",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "penn_state/teaberry-ridge": {
+  "verdict": "site_no_prices",
+  "url": "https://www.continentalrealestate.net/property---teaberry-ridge",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "purdue/reserve-at-madison-flatts": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livereserveatmadisonflatts.com/floor-plans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "uiuc/1007-s-first-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/1007-s-first-champaign",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/303-s-wright-st": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them. Earlier: pricing pass: manager_source_no_openings",
+  "url": "https://jsmliving.com/node/129611",
+  "price_samples": []
+ },
+ "uiuc/1012-s-first-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ram.appfolio.com/listings",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/511-513-s-elm-st": {
+  "verdict": "site_no_prices",
+  "url": "https://ugroupcu.com/property-details/511-513-s-elm-champaign",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "uiuc/clarkside": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://wamplerapartments.com/listings/clarkside-1-bedroom/",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "washington/dp-studios": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "Tripalink building page: 'Rented Out'; prices on the page are 'You may also like' cards for other buildings (U20, Clara)",
+  "platform": "Tripalink own site",
+  "notes": "Tripalink portfolio; same for Thirty One, Fifty Two, 7th Avenue Place pages seen in the scan. Earlier: pricing pass: layouts_only - Tripalink page, all units rented out",
+  "url": "https://tripalink.com/apartments/seattle/uw-university-district-off-campus-student-housing/10000074",
+  "price_samples": []
+ },
+ "michigan_state/campus-view-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livecampusviewapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/east-knolls": {
+  "verdict": "site_no_prices",
+  "url": "https://www.eastknollsapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/oakridge-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.liveoakridgeapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/ambassador-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.liveambassadorapartments.com/floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "ohio_state/ravine-flats-at-iuka": {
+  "verdict": "not_found",
+  "url": "https://ravineflats.com/",
+  "how_prices_show": "no first-party source found; only listing sites, which are not allowed",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: ils_only - Managed by Schiff Properties (Schiff Real Estate Co, schiffre.com has no rents). Apartments.com/ApartmentFinder show units from $1700 only (ILS, not usable). | realtor pass: still_ils_only - Schiff site has no availability. Nearby unrelated: Hometeam lists 1978 Iuka Ave. schiffre.com has only /properties portfolio; /properties/ravine-flats/ is 404; no availability page. ravineflats.com 'Now Managed By' is an image; contact 614-591-7009."
+ },
+ "florida/serenola-pines-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.desimonerentals.com/properties-managed/serenola-pines-apartments",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": ""
+ },
+ "michigan_state/masonic-temple-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://masonictempleapts.com/apartments/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 10 layout or unit rows, no rent printed."
+ },
+ "michigan_state/okemos-grand-reserve": {
+  "verdict": "site_no_prices",
+  "url": "https://www.okemosgrandreserve.com/availability",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 4 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "minnesota/campus-east-apartments": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.twinrealtyinvest.com/campus-east",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: listing_sites_only | realtor pass: no_manager_feed | third pass: manager_known_no_listing"
+ },
+ "ohio_state/battery-b": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://www.livebatteryb.com/floorplans/",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "Propertyware",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: ils_only - Managed by JDS Companies (same template as The Jeffrey and The King). Zillow/Rentable/Trulia show ~$1,125-$1,145 1BR (ILS only). | realtor pass: still_ils_only - Management address 447 E Main St Suite 200, 614-827-1000. Rent only on Trulia/Rentable/HotPads/Zumper. No local listing page. | third pass: manager_found_no_listing - Layouts known: 645 and 655 sf 1BR (counts as layouts_only candidate)."
+ },
+ "uiuc/303-e-green-st": {
+  "verdict": "site_no_prices",
+  "url": "https://fairlawn.appfolio.com/listings",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": ""
+ },
+ "uiuc/104-e-armory-ave": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/104-e-armory-champaign",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/107-e-daniel-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ram.appfolio.com/listings",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/105-e-daniel-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/105-e-daniel-champaign",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/406-e-clark-st": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them. Earlier: pricing pass: manager_source_no_openings",
+  "url": "https://jsmliving.com/node/129954",
+  "price_samples": []
+ },
+ "uiuc/606-w-healey-st": {
+  "verdict": "site_no_prices",
+  "url": "https://moissonproperties.managebuilding.com/Resident/public/rentals",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Buildium (managebuilding)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_no_rent_printed"
+ },
+ "uiuc/616-w-healey-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ram.appfolio.com/listings",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "ohio_state/the-king-luxury-apartments-columbus": {
+  "verdict": "site_no_prices",
+  "url": "https://www.thekingapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Propertyware",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Furnished 2 and 4 bedroom units; contact for rates."
+ },
+ "uiuc/109-e-chalmers-st": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ugroupcu.com/property-details/109-e-chalmers-champaign",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/205-s-lynn-st": {
+  "verdict": "site_no_prices",
+  "url": "https://moissonproperties.managebuilding.com/Resident/public/rentals",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Buildium (managebuilding)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_no_rent_printed"
+ },
+ "washington/7th-avenue-place": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "Tripalink building page prints deposits and 'you may also like' cards for other buildings, no rent for this building",
+  "platform": "Tripalink own site",
+  "notes": "Tripalink portfolio page; no rent printed for the building itself. Earlier: pricing pass: layouts_only - Tripalink page, all units rented out",
+  "url": "https://tripalink.com/apartments/seattle/uw-university-district-off-campus-student-housing/10000013",
+  "price_samples": []
+ },
+ "penn_state/123-w-nittany-ave": {
+  "verdict": "site_no_prices",
+  "url": "http://www.noahsarkinvestments.com/properties.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "purdue/the-fairway-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.fairway-apartments.com/floor-plans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - first-party source publishes no rent"
+ },
+ "purdue/richfield-of-west-lafayette": {
+  "verdict": "site_no_prices",
+  "url": "https://www.richfieldwestlafayette.com/floorplans",
+  "how_prices_show": "site refused (403/bot check) or did not resolve; nothing read",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - first-party source publishes no rent"
+ },
+ "ucf/river-park-apartments-ltd": {
+  "verdict": "not_found",
+  "url": "https://riverpark.info/floor-plans/",
+  "how_prices_show": "no first-party source found; only listing sites, which are not allowed",
+  "platform": "RealPage",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: ils_only - Google results: own site + ILS only. RealPage OneSite used for resident login only. | realtor pass: still_ils_only - No local brokerage or manager page found. Rent shown on ILS only (about $1,365-1,403 start, not recorded as source)."
+ },
+ "uiuc/1001-w-clark-st": {
+  "verdict": "site_no_prices",
+  "url": "https://fairlawn.appfolio.com/listings",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": ""
+ },
+ "arizona_state/university-pointe": {
+  "verdict": "site_no_prices",
+  "url": "https://www.universitypointe.com/university-pointe-floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Shared site for 8 buildings (University Pointe, Square, Gardens, Cortez Palms, Riviera Palms, George Ann, Lemon Grove, Suite 16). No pricing text anywhere; tour/apply only."
+ },
+ "michigan_state/the-quarters-east-lansing": {
+  "verdict": "site_no_prices",
+  "url": "https://www.thequarterseastlansing.com/",
+  "how_prices_show": "banner 'Save up to $95 off every month! Rates starting at $700!' with 'more details on the floorplans page'; the floor-plan page for the Cottages prints no rent; apply goes to quarterseastlansing.prospectportal.com",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "The $700 banner covers the whole Quarters / Cottages / Gaslight Village group, not one building, so not usable. Earlier: pricing pass: layouts_only - Site read in full 2026-12-15: layouts, no rent. Its robots.txt does not allow ClaudeBot, so it is not read again (off_limits_sites.json)."
+ },
+ "michigan_state/cambria-townhomes": {
+  "verdict": "site_no_prices",
+  "url": "https://www.cambriatownhomes.com/gallery",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "minnesota/624-4th-ave-se": {
+  "verdict": "not_found",
+  "url": "https://www.irvingpropertiesinc.com/4th-ave",
+  "how_prices_show": "no first-party source found; only listing sites, which are not allowed",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: listing_sites_only | realtor pass: no_manager_feed | third pass: no_manager_found"
+ },
+ "penn_state/beaver-gardens": {
+  "verdict": "site_no_prices",
+  "url": "http://beavergardens.com/Rates.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "penn_state/1210-n-atherton-st": {
+  "verdict": "site_no_prices",
+  "url": "http://www.noahsarkinvestments.com/properties.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "ucf/the-park-apartments": {
+  "verdict": "not_found",
+  "url": "https://thepark-winterpark.com/floor-plans/",
+  "how_prices_show": "no first-party source found; only listing sites, which are not allowed",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: ils_only - Address 7528 Park Promenade Dr matches ILS. | realtor pass: still_ils_only - Own site thepark-winterpark.com, phone (407) 679-4226, no rent. No management company named in results."
+ },
+ "arizona_state/tremezzo-on-the-lake": {
+  "verdict": "site_no_prices",
+  "url": "https://www.tremezzoonthelake.com/floor-plans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Address 1007 W 1st St matches. Promo '1 month free with 13 month lease'. Prices likely behind availability widget/click; could retry with click on Check Availability."
+ },
+ "michigan_state/albert-townhomes": {
+  "verdict": "site_no_prices",
+  "url": "https://www.hrirentals.com/Albert-Townhomes.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed."
+ },
+ "michigan_state/cedar-street-apartments": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "home page banner: 'Sold Out for Fall 2027!' for this building; $825 pp 4-bed on the page is for Waterbury Place, not this building",
+  "notes": "DTN Management By-The-Bed site. Plan rents are only in its SecureCafe portal (bot check). Do not use the banner price. Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.",
+  "url": "https://www.cedarstreetapartments.com/",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": []
+ },
+ "michigan_state/courtyard-flatlets-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.courtyardflatlets.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/eastpoint-townlets": {
+  "verdict": "site_no_prices",
+  "url": "https://www.eastpointtownlets.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/421-abbot": {
+  "verdict": "site_no_prices",
+  "url": "https://ccmleasing.com/property-listings/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed."
+ },
+ "michigan_state/brookport-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.brookportapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/albert-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livealbertapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "penn_state/towneview": {
+  "verdict": "site_no_prices",
+  "url": "https://www.continentalrealestate.net/property---towneview",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "uiuc/411-east-park": {
+  "verdict": "site_no_prices",
+  "url": "https://www.411park.net/apartments.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_no_rent_printed"
+ },
+ "uiuc/502-e-john-st": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "JSM Living building page prints only parking rates (e.g. 'Available Fall 2027 Rate $1380' for parking); /search-available-units lists other JSM buildings' rents but not this one",
+  "platform": "own site (JSM Living) with SightMap embed",
+  "notes": "The $ figures on these pages are parking charges, not rent. Do not use them. Earlier: pricing pass: manager_source_no_openings",
+  "url": "https://jsmliving.com/node/130077",
+  "price_samples": []
+ },
+ "uiuc/404-s-prairie-st": {
+  "verdict": "site_no_prices",
+  "url": "https://moissonproperties.managebuilding.com/Resident/public/rentals",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Buildium (managebuilding)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_no_rent_printed"
+ },
+ "uiuc/708-w-springfield-ave": {
+  "verdict": "site_no_prices",
+  "url": "https://moissonproperties.managebuilding.com/Resident/public/rentals",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Buildium (managebuilding)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_no_rent_printed"
+ },
+ "uiuc/311-w-springfield-ave": {
+  "verdict": "site_no_prices",
+  "url": "https://moissonproperties.managebuilding.com/Resident/public/rentals",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Buildium (managebuilding)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_no_rent_printed"
+ },
+ "michigan_state/911-e-grand-river": {
+  "verdict": "site_no_prices",
+  "url": "https://www.hrirentals.com/911.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed."
+ },
+ "michigan_state/kimberly-square-apartments": {
+  "verdict": "priced_source_found",
+  "url": "http://redoakmanagement.com/property/kimberly-square-apartments/",
+  "how_prices_show": "manager's property page: 'For Rent $1,200 Per Month', plan 'Two Bedroom 2 bd / 1.5 ba'",
+  "platform": "Red Oak Management own site (WordPress)",
+  "price_samples": [
+   {
+    "plan": "Two Bedroom",
+    "beds": 2,
+    "baths": 1.5,
+    "rent": 1200
+   }
+  ],
+  "notes": "Address on page 1115 Chester Road, Lansing 48912 = ours. Single plan listed."
+ },
+ "michigan_state/225-division-street-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://hudginsrealty.com/hudgins-realty-apartments/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed."
+ },
+ "michigan_state/pine-lane": {
+  "verdict": "site_no_prices",
+  "url": "https://www.livepinelane.com/floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "penn_state/126-e-fairmount-ave": {
+  "verdict": "site_no_prices",
+  "url": "http://www.noahsarkinvestments.com/properties.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "penn_state/164-e-mccormick-ave": {
+  "verdict": "site_no_prices",
+  "url": "https://www.continentalrealestate.net/property---164-mccormick-avenue",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layout_no_price"
+ },
+ "uiuc/511-w-nevada-ave": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://cmtapartments.com/511nevada",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_no_openings"
+ },
+ "uiuc/1006-w-springfield-ave": {
+  "verdict": "site_no_prices",
+  "url": "https://baileyapartments.com/apartment/1006-w-springfield/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_no_rent_printed"
+ },
+ "uiuc/802-w-iowa-ave": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://ram.appfolio.com/listings",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "uiuc/nevada-stakes": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://wamplerapartments.com/listings/nevada-stakes-1-bedroom/",
+  "how_prices_show": "manager found; its page shows no listing or rent for this building",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: manager_source_leased"
+ },
+ "arizona_state/parkview-on-5th": {
+  "verdict": "site_no_prices",
+  "url": "https://www.acoraam.com/parkview-on-5th",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "AppFolio",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Address 704-724 W 5th St matches. parkviewon5th.com own domain dead. Prices would appear in available units list when vacant."
+ },
+ "florida/robinsons-manor": {
+  "verdict": "site_no_prices",
+  "url": "https://robinsonsmanor.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "florida/southwood": {
+  "verdict": "site_no_prices",
+  "url": "https://www.bantaproperties.com/Southwood",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": ""
+ },
+ "florida/lenox-corner": {
+  "verdict": "site_no_prices",
+  "url": "https://lenoxcorner.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": ""
+ },
+ "michigan_state/treehouse-west": {
+  "verdict": "site_no_prices",
+  "url": "https://www.cronmgt.com/thw",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed."
+ },
+ "michigan_state/the-cottages-east-lansing": {
+  "verdict": "site_no_prices",
+  "url": "https://thequarterseastlansing.com/the-cottages-floor-plans/",
+  "how_prices_show": "Cottages floor-plan page without rent; apply via quarterseastlansingcottages.prospectportal.com",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Group-wide \"from $700\" banner on the home page not attributed to this building. Earlier: pricing pass: layouts_only - Site read in full 2026-12-15: layouts, no rent. Its robots.txt does not allow ClaudeBot, so it is not read again (off_limits_sites.json)."
+ },
+ "michigan_state/montgomery-court-apartments": {
+  "verdict": "priced_source_found",
+  "url": "https://www.montgomerycourtaptsmi.com/",
+  "how_prices_show": "home page card '1-2 beds, 1-2 baths, $750 - $1000 RENT/MONTH'; /availability is a JS search with no units rendered to a plain fetch",
+  "platform": "own site (Duda) with an AppFolio listing widget",
+  "price_samples": [
+   {
+    "plan": "1-2 bed range low",
+    "beds": 1,
+    "baths": 1,
+    "rent": 750
+   },
+   {
+    "plan": "1-2 bed range high",
+    "beds": 2,
+    "baths": 2,
+    "rent": 1000
+   }
+  ],
+  "notes": "Stated range only; plan-level prices are in the availability widget. Address 1715 Huntsville Dr matches our row."
+ },
+ "purdue/sunrise-i": {
+  "verdict": "site_no_prices",
+  "url": "https://www.muinzerclosetocampus.com/properties/sunrise-1/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": ""
+ },
+ "washington/heatherfield-apartments": {
+  "verdict": "site_no_prices",
+  "url": "http://www.roofield.com/heatherfield-available",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - owner site roofield.com: one 900 sq ft 1 bedroom open for Fall 2026, no rent printed"
+ },
+ "florida/madison-on-20th-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://madisonon20th.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": ""
+ },
+ "michigan_state/olde-farm-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.oldefarmapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/129-gunson-street-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://hudginsrealty.com/hudgins-realty-apartments/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed."
+ },
+ "michigan_state/old-canton-apartments": {
+  "verdict": "manager_known_no_rent",
+  "how_prices_show": "home page banner: 'Sold Out for Fall 2027!' for this building; $825 pp 4-bed on the page is for Waterbury Place, not this building",
+  "notes": "DTN Management By-The-Bed site. Plan rents are only in its SecureCafe portal (bot check). Do not use the banner price. Earlier: pricing pass: layouts_only - Own or manager site read in full today: 1 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent.",
+  "url": "https://www.oldcantonapartments.com/",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": []
+ },
+ "ohio_state/blume-on-16th": {
+  "verdict": "site_no_prices",
+  "url": "https://www.blumeon16th.com/floor-plans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Entrata ProspectPortal (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Waitlist / last 4 spaces banner."
+ },
+ "arizona_state/lemon-grove": {
+  "verdict": "site_no_prices",
+  "url": "https://www.universitypointe.com/lemon-grove-floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Site address 1230 E Lemon St vs input 1236 E Lemon St (close). Part of University Pointe family site."
+ },
+ "florida/the-craftsman": {
+  "verdict": "manager_known_no_rent",
+  "url": "https://circaproperties.com/floorplans/",
+  "how_prices_show": "Craftsman townhome cards say 'Sold Out' / 'Full for Fall 2027'",
+  "platform": "AppFolio (circaproperties.appfolio.com)",
+  "price_samples": [],
+  "notes": "Circa Properties; no rent printed for this building."
+ },
+ "michigan_state/woodside-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.woodsidenorthapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/valley-forge": {
+  "verdict": "site_no_prices",
+  "url": "https://www.valleyforgeapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/peppertree-park-townhomes": {
+  "verdict": "site_no_prices",
+  "url": "https://www.bgcommunities.com/rental-communities/peppertree-park",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed."
+ },
+ "minnesota/limelight-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.limelightapts.com/floor-plans/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - own plan images with beds and sq ft"
+ },
+ "ucf/golden-oaks": {
+  "verdict": "site_no_prices",
+  "url": "https://www.goldenoaksfl.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RealPage",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Address 7701 Acorn Woods Cir matches. ILS forrent shows 'Starting at $925'. skybriz.com/SkyNest page is a staging/aggregator, ignore."
+ },
+ "arizona_state/george-ann": {
+  "verdict": "site_no_prices",
+  "url": "https://www.universitypointe.com/george-ann-floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Address 1122 E Lemon St matches. Part of University Pointe family site."
+ },
+ "michigan_state/eastwind": {
+  "verdict": "site_no_prices",
+  "url": "https://www.liveeastwindapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/beech-townhomes": {
+  "verdict": "site_no_prices",
+  "url": "https://www.beechtownhomes.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ },
+ "michigan_state/lake-of-the-hills-apartments": {
+  "verdict": "priced_source_found",
+  "url": "https://choiceproperties.com/community/Lake-of-the-Hills/floor-plans/",
+  "how_prices_show": "'Monthly Rental Rates Starting At $1,145.00-$1575.00' on the manager's community page",
+  "platform": "Choice Properties own site, Rent Manager portal (rm12filereader.rentmanager.com)",
+  "price_samples": [
+   {
+    "plan": "range low",
+    "beds": null,
+    "baths": null,
+    "rent": 1145
+   },
+   {
+    "plan": "range high",
+    "beds": null,
+    "baths": null,
+    "rent": 1575
+   }
+  ],
+  "notes": "Stated range only. Address 2101 Lac Du Mont Dr matches. Plan-level rents not printed."
+ },
+ "michigan_state/136-durand": {
+  "verdict": "site_no_prices",
+  "url": "https://www.hrirentals.com/136Durand.html",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": null,
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 2 layout or unit rows, no rent printed."
+ },
+ "arizona_state/riviera-palms": {
+  "verdict": "site_no_prices",
+  "url": "https://www.universitypointe.com/riviera-palms-floorplans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: site_found_no_prices - Address 914 E Lemon St matches. Part of University Pointe family site."
+ },
+ "fiu/plaza-gardenia-apartments": {
+  "verdict": "site_no_prices",
+  "url": "https://www.plazagardenia.com/floor-plans",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "Rent Manager TWA",
+  "price_samples": [],
+  "notes": ""
+ },
+ "fiu/lago-paradiso-at-the-hammocks": {
+  "verdict": "site_no_prices",
+  "url": "https://www.alapts.com/apartments/fl/miami/lago-paradiso-at-the-hammocks",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RealPage",
+  "price_samples": [],
+  "notes": ""
+ },
+ "michigan_state/auburn-place": {
+  "verdict": "site_no_prices",
+  "url": "https://www.auburnplaceapartments.com/",
+  "how_prices_show": "own or manager site lists plans/units but prints no rent (this pass re-read the page and found no rent figures for this building)",
+  "platform": "RentCafe/SecureCafe (blocked by bot check)",
+  "price_samples": [],
+  "notes": "Earlier: pricing pass: layouts_only - Own or manager site read in full today: 3 layout or unit rows, no rent printed. DTN's lease portal (securecafe.com) shows a bot check, so it was not read; DTN's 2026 living guide prints no rent."
+ }
+}

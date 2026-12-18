@@ -5553,9 +5553,29 @@
     "source": "google_images_sheet",
     "listing_site": true,
     "wide": true
+   },
+   {
+    "src": "https://housing.umn.edu/sites/housing.umn.edu/files/styles/896x566/public/2021-03/cscc-ext-garden.png?h=84fc1f2e&itok=rVEmIOsr",
+    "title": "Como Student Community Cooperative",
+    "source_page": "https://housing.umn.edu/como-student-housing",
+    "w": 896,
+    "h": 566,
+    "certainty": 9,
+    "source": "other",
+    "wide": true
+   },
+   {
+    "src": "https://housing.umn.edu/sites/housing.umn.edu/files/styles/896x566/public/2021-02/Two-Bedroom-2.jpg?h=0117d325&itok=e6JE4Vhu",
+    "title": "CSCC two-bedroom interior",
+    "source_page": "https://housing.umn.edu/como-student-housing",
+    "w": 896,
+    "h": 566,
+    "certainty": 9,
+    "source": "other",
+    "wide": true
    }
   ],
-  "candidates": 4,
+  "candidates": 6,
   "checked_by_eye": "2026-12-16"
  },
  "coze-flats": {
@@ -8047,10 +8067,32 @@
   ]
  },
  "minnesota-students-cooperative": {
-  "check_by_eye": true,
-  "cover": null,
-  "gallery": [],
-  "reason": "Google Sites picture links change on every load; 5 checked pictures saved in photo_check/msc"
+  "cover": "https://sites.google.com/sitesv-images-rt/APXyLQfaebld_v28Bqag9fXE5mlS82muYWwE3fHalF6S1e8Onk-2UJvTurNCehI4t60c4wlxNUDaQKF4EzHCF4ByUeopgeTsmVsPS8X_blOg88pF-O9xps8RyCRjZVOxytHwYS7I8S2BiUPbKa03zEOiizwPOvAz2mk3msnXAWKBtenfK1BNzXQ5z3beFwyIqmc47IYLxH1YJJud4FQtOiDp06uBWsydMHri0xXpXtib=w1280",
+  "gallery": [
+   {
+    "src": "https://sites.google.com/sitesv-images-rt/APXyLQfaebld_v28Bqag9fXE5mlS82muYWwE3fHalF6S1e8Onk-2UJvTurNCehI4t60c4wlxNUDaQKF4EzHCF4ByUeopgeTsmVsPS8X_blOg88pF-O9xps8RyCRjZVOxytHwYS7I8S2BiUPbKa03zEOiizwPOvAz2mk3msnXAWKBtenfK1BNzXQ5z3beFwyIqmc47IYLxH1YJJud4FQtOiDp06uBWsydMHri0xXpXtib=w1280",
+    "title": "Co-op house on Cleveland Ave with yard",
+    "source_page": "https://sites.google.com/site/mnstudentscoop/living-at-msc/our-houses/our-buildings",
+    "w": 1280,
+    "h": 1049,
+    "certainty": 6,
+    "source": "own_site",
+    "wide": true
+   },
+   {
+    "src": "https://sites.google.com/sitesv-images-rt/APXyLQcSBxAf-xJeiZM_r8XcP9ovV0W22o2lHxdRjXTIxIH01ndIgy4Ww-Km1Ub3G167E1LBO0hLkeQCuBaMLRv00IJcUeclxRGejHnz9a8_XnB2NtQPBOTdDaaV6JytWrom5GxJHq4BHLywGDBreP-Ap-nmZ4MdqY1RxoLd8VH8yYPLsCQgUHBuIKoXphN3b-A=w1280",
+    "title": "Main House front steps",
+    "source_page": "https://sites.google.com/site/mnstudentscoop/living-at-msc/our-houses/main-house",
+    "w": 1200,
+    "h": 1600,
+    "certainty": 7,
+    "source": "own_site",
+    "wide": true
+   }
+  ],
+  "reason": "Google Sites picture links change on every load; 5 checked pictures saved in photo_check/msc",
+  "candidates": 2,
+  "checked_by_eye": "2026-12-16"
  },
  "moda-on-raymond": {
   "check_by_eye": true,

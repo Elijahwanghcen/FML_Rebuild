@@ -57,21 +57,25 @@
   },
   {
    "host": "dienerproperties.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "Answers plain requests with HTTP 406 \"Not Acceptable ... Mod_Security\" (a refusal, 2026-12-16); BHS agent, MLS-fed",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Same MLS data elsewhere"
+   "same_listings_elsewhere": "Same MLS data elsewhere",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_plain_http (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "livingpremises.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "Bot check seen in the first FIU pass (QUESTIONS item 17)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "unknown"
+   "same_listings_elsewhere": "unknown",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_plain_http (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "onestoprealty (One Stop Realty)",
@@ -84,30 +88,36 @@
   },
   {
    "host": "echofineproperties.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "Cloudflare \"Attention Required! | Cloudflare ... Sorry, you have been blocked\" HTTP 403 on 2026-12-16",
    "opens_normally_in_browser": false,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Community pages for the same buildings on bexrealty.com"
+   "same_listings_elsewhere": "Community pages for the same buildings on bexrealty.com",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "century21cariotirealestate.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "HTTP 403 on 2026-12-16 (plain request); not retried",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Same MLS rentals on bexrealty.com"
+   "same_listings_elsewhere": "Same MLS rentals on bexrealty.com",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "bhsusa.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "HTTP 403 bot page on 2026-12-16; not retried",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Same MLS rentals elsewhere"
+   "same_listings_elsewhere": "Same MLS rentals elsewhere",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "compass.com",
@@ -138,7 +148,7 @@
   },
   {
    "host": "floridaluxrealestate.com (property pages)",
-   "status": "challenge",
+   "status": "reopened",
    "reason": "property pages answer 429 with a \"verifying your browser\" checkpoint since 2026-12-16 10:32; sitemap and area pages loaded before that",
    "opens_normally_in_browser": "not known",
    "rents_visibly_shown": "yes, on area pages read earlier",
@@ -147,7 +157,9 @@
    "kind": "bot check",
    "unpriced_buildings_covered": 61,
    "other_source": "same MLS listings at other brokerages, all found closed so far; best firm to ask",
-   "note": "64 of 165 condo communities have listings in its rent sitemap, 3 already priced"
+   "note": "64 of 165 condo communities have listings in its rent sitemap, 3 already priced",
+   "status_before": "challenge",
+   "reopened": "2026-12-17 block_check.py: works_plain_http (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "zilbert.com",
@@ -214,21 +226,25 @@
   },
   {
    "host": "miami.manhattanmiami.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "403 (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared"
+   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_plain_http (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "corcoran.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "403 (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared"
+   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_plain_http (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "miamipropertymanagement.com (Bahia Property Management)",
@@ -250,30 +266,36 @@
   },
   {
    "host": "universitytrailcondominium.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "bot check (association site) (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": null
+   "same_listings_elsewhere": null,
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "soleilapartments.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "403 (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": null
+   "same_listings_elsewhere": null,
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "hamptonmgt.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "403 (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": null
+   "same_listings_elsewhere": null,
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 block_check.py: works_plain_http (UT ladder; Elijah has the owners' OK)"
   },
   {
    "host": "bestofluxuryrealty.com",

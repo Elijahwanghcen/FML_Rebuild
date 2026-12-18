@@ -1987,7 +1987,7 @@
   "gallery": []
  },
  "427-435-w-beaver-ave": {
-  "candidates": 3,
+  "candidates": 4,
   "cover": "https://psuhouses.com/wp-content/uploads/2026/09/427wb-scaled.jpg",
   "gallery": [
    {
@@ -2018,6 +2018,16 @@
     "h": 1332,
     "certainty": 8,
     "source": "own_site_sv4",
+    "wide": true
+   },
+   {
+    "src": "https://psuhouses.com/wp-content/uploads/2026/09/435wb-1024x682.jpg",
+    "title": "435 W Beaver Ave (435wb)",
+    "source_page": "https://www.psuhouses.com/housing",
+    "w": 1024,
+    "h": 682,
+    "certainty": 8,
+    "source": "manager",
     "wide": true
    }
   ],

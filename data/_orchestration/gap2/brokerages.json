@@ -1,0 +1,88 @@
+[
+ {
+  "campus": "fiu",
+  "host": "hellocondo.com",
+  "page_pattern": "https://www.hellocondo.com/miami-fl/community/<subdivision-slug>-<zip>  (block 'Amenities' with MLS labels: Pool, Tennis Court(s), Community Room, Barbeque ...)",
+  "example_url": "https://www.hellocondo.com/miami-fl/community/playa-lago-33175",
+  "robots_ok": true,
+  "terms_note": "robots.txt allows /community/ (Disallow only /search, /profile); llms.txt says AI/automated systems may index and reference all public pages. Terms page is JS-rendered and could not be read by plain fetch, so Elijah should read https://www.hellocondo.com/terms once. Slugs are MLS subdivision names: only ~9 of 51 guesses from our names hit; no sitemap fetch worked (timeouts), so the rest need a search. Pages sometimes cover one phase of a bigger complex (Playa Lago page says 51 homes, we list 309 units).",
+  "covers": [
+   "playa-lago-condominium",
+   "the-villas-at-bristol-park",
+   "international-villas-condominium",
+   "villa-venezia-condominium",
+   "florida-2000-condominium",
+   "la-arboleda-village-condominium",
+   "royale-green-condominium-12800-sw-43rd-dr",
+   "royale-green-condominium-12810-sw-43rd-dr",
+   "royale-green-condominium-12820-sw-43rd-dr",
+   "royale-green-condominium-12811-sw-43rd-dr",
+   "patio-grande-townhomes"
+  ]
+ },
+ {
+  "campus": "fiu",
+  "host": "realvista.com",
+  "page_pattern": "/building/<slug>/",
+  "example_url": "https://realvista.com/building/west-flagler-heritage-no-sweetwater/",
+  "robots_ok": true,
+  "terms_note": "already used by realvista_amenities.py; the 26 'empty' pages were skipped as told",
+  "covers": []
+ },
+ {
+  "campus": "fiu",
+  "host": "contactplatinum.com",
+  "page_pattern": "/properties/listing/SEF/<mls>/Miami/<address>",
+  "example_url": "https://contactplatinum.com/properties/listing/SEF/A12073241/Miami/13351-SW-17th-Ln-3-7",
+  "robots_ok": true,
+  "terms_note": "NOT usable: one page per unit listing, no building amenities block (only 'Community Features: Building Access'), and the IDX notice limits use to consumers looking to buy. 64 FIU condos store such a link as website_url; that link is not a building site.",
+  "covers": []
+ },
+ {
+  "campus": "arizona_state",
+  "host": "hellocondo.com",
+  "page_pattern": "https://www.hellocondo.com/tempe-az/community/<slug>-<zip>",
+  "example_url": "https://www.hellocondo.com/tempe-az/community/regatta-pointe-85281",
+  "robots_ok": true,
+  "terms_note": "same as Miami row. 1 of 15 Tempe condos hit by slug guess (Regatta Pointe). Other Tempe slugs not found by guess (north-shore, hermosa-place, tides-at-south, hayden-square, the-vale ...).",
+  "covers": [
+   "regatta-pointe"
+  ]
+ },
+ {
+  "campus": "arizona_state",
+  "host": "eastvalleyurban.com (and weknowurban.com)",
+  "page_pattern": "/tempe/<building>/",
+  "example_url": "https://eastvalleyurban.com/tempe/northshore/",
+  "robots_ok": null,
+  "terms_note": "429, then a Vercel security checkpoint (bot check). Stopped, not bypassed. A building-page site for Tempe condos; Elijah could ask for permission.",
+  "covers": []
+ },
+ {
+  "campus": "ucf",
+  "host": "hellocondo.com",
+  "page_pattern": "https://www.hellocondo.com/orlando-fl/community/<slug>-<zip>",
+  "example_url": "(none: waterford-landing-32826 and windmill-point-32826 returned 404)",
+  "robots_ok": true,
+  "terms_note": "Orlando is covered by the site but neither UCF condo has a page under the guessed slug",
+  "covers": []
+ },
+ {
+  "campus": "florida",
+  "host": "florida-condo-associations.com",
+  "page_pattern": "/cdetail_list.php?mastertable=ctitle&masterkey1=<association id>",
+  "example_url": "https://www.florida-condo-associations.com/cdetail_list.php?mastertable=ctitle&masterkey1=N99000004637",
+  "robots_ok": false,
+  "terms_note": "One page per Florida condo association with an 'Amenities ... Include:' list (Countryside at the University: Spa, Community Pool, Clubhouse, Basketball, Fitness Center). robots.txt carries content signals ai-train=no, use=reference and Disallows ClaudeBot and other AI crawlers, so no data was taken from it. Elijah decides. Association ids are not guessable; found only through search. Would cover most of the 39 Gainesville condos and the FIU condos too.",
+  "covers": []
+ },
+ {
+  "campus": "florida",
+  "host": "(none found)",
+  "page_pattern": "",
+  "example_url": "https://www.whitneyperkinsteam.com/blog/top-condo-communities-near-the-university-of-florida",
+  "robots_ok": null,
+  "terms_note": "No Gainesville brokerage with one page per condo building found in 3 searches. condosingainesville.com, savvygainesville.com and swamprentals.com are already off-limits. hellocondo.com does not cover Gainesville. Blog above lists ~10 communities in prose only (Countryside, Campus View, Summit House ...), not usable as building pages.",
+  "covers": []
+ }
+]

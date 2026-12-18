@@ -15,21 +15,21 @@
   "amenities": {
    "Outdoor Lounge/Courtyard": {
     "status": "present",
-    "evidence": "relax in the building’s patio space or lounges",
+    "evidence": "relax in the building\u2019s patio space or lounges",
     "evidence_type": "implied_text",
     "source_url": "https://www.studenthousing.org/buildings/east-village-residence/",
     "method": "llm_read"
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "relax in the building’s patio space or lounges",
+    "evidence": "relax in the building\u2019s patio space or lounges",
     "evidence_type": "implied_text",
     "source_url": "https://www.studenthousing.org/buildings/east-village-residence/",
     "method": "llm_read"
    },
    "Social Events": {
     "status": "present",
-    "evidence": "Like all our locations, you’ll have access to Student Life resources and special events",
+    "evidence": "Like all our locations, you\u2019ll have access to Student Life resources and special events",
     "evidence_type": "implied_text",
     "source_url": "https://www.studenthousing.org/buildings/east-village-residence/",
     "method": "llm_read"
@@ -707,7 +707,7 @@
    },
    "Notable Views": {
     "status": "present",
-    "evidence": "Helle, modernes Apartment in New York mit kleiner Küche, großen Fenstern und Blick auf die Skyline der Stadt.",
+    "evidence": "Helle, modernes Apartment in New York mit kleiner K\u00fcche, gro\u00dfen Fenstern und Blick auf die Skyline der Stadt.",
     "evidence_type": "seen_photo",
     "source_url": "https://student.the-flag.de/en/newyorkcity",
     "method": "llm_read"
@@ -935,7 +935,7 @@
    },
    "Notable Views": {
     "status": "present",
-    "evidence": "boasting breathtaking 360° skyline views",
+    "evidence": "boasting breathtaking 360\u00b0 skyline views",
     "evidence_type": "stated",
     "source_url": "https://www.2cooper.com/",
     "method": "llm_read"
@@ -1246,7 +1246,7 @@
    },
    "Individual Liability Leases": {
     "status": "present",
-    "evidence": "Our leases are “by-the-bed”",
+    "evidence": "Our leases are \u201cby-the-bed\u201d",
     "evidence_type": "implied_text",
     "source_url": "https://www.thealabamanyc.com/amenities",
     "method": "llm_read"
@@ -1497,7 +1497,7 @@
    },
    "Concierge Service": {
     "status": "present",
-    "evidence": "Sky's the Limit™ Concierge",
+    "evidence": "Sky's the Limit\u2122 Concierge",
     "evidence_type": "stated",
     "source_url": "https://manhattanskyline.com/buildings/soho/soho-court",
     "method": "llm_read"
@@ -1707,9 +1707,71 @@
  {
   "objectID": "heritage-85-second-avenue",
   "canonical_name": "Heritage 85 Second Avenue",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Furnished Units",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Microwave",
+    "Refrigerator",
+    "Utilities Included"
+   ],
+   "community": [],
+   "premium": []
+  },
+  "amenities": {
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Fully Furnished",
+    "evidence_type": "stated",
+    "source_url": "https://hericollny.com/apartments/2ndav-two-bedroom/",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-Unit Washer & Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://hericollny.com/apartments/2ndav-two-bedroom/",
+    "method": "alias_map"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Refrigerator",
+    "evidence_type": "stated",
+    "source_url": "https://hericollny.com/apartments/2ndav-two-bedroom/",
+    "method": "alias_map"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Rates are inclusive of utilities, wifi and monthly housekeeping service",
+    "evidence_type": "stated",
+    "source_url": "https://hericollny.com/apartments/2ndav-two-bedroom/",
+    "method": "llm_read"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Rates are inclusive of utilities, wifi and monthly housekeeping service",
+    "evidence_type": "stated",
+    "source_url": "https://hericollny.com/apartments/2ndav-two-bedroom/",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Microwave Oven",
+    "evidence_type": "stated",
+    "source_url": "https://hericollny.com/apartments/2ndav-two-bedroom/",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioned",
+    "evidence_type": "stated",
+    "source_url": "https://hericollny.com/apartments/2ndav-two-bedroom/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "eleventh-and-third",
@@ -3038,7 +3100,7 @@
    },
    "Fitness Center": {
     "status": "present",
-    "evidence": "Fitness center curated by Equinox®",
+    "evidence": "Fitness center curated by Equinox\u00ae",
     "evidence_type": "stated",
     "source_url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/west-soho/261-hudson",
     "method": "llm_read"
@@ -3686,7 +3748,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "StuyTown’s pet-friendly apartments in NYC",
+    "evidence": "StuyTown\u2019s pet-friendly apartments in NYC",
     "evidence_type": "stated",
     "source_url": "https://www.stuytown.com/amenities",
     "method": "llm_read"
@@ -4142,14 +4204,14 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "resident’s lounge with espresso machine, catering kitchen and private event space",
+    "evidence": "resident\u2019s lounge with espresso machine, catering kitchen and private event space",
     "evidence_type": "stated",
     "source_url": "https://www.7w21.com/",
     "method": "llm_read"
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "resident’s lounge with espresso machine",
+    "evidence": "resident\u2019s lounge with espresso machine",
     "evidence_type": "implied_text",
     "source_url": "https://www.7w21.com/",
     "method": "llm_read"
@@ -4780,7 +4842,7 @@
    },
    "Notable Views": {
     "status": "present",
-    "evidence": "many of 21 Chelsea’s apartments feature expansive views of Midtown Manhattan",
+    "evidence": "many of 21 Chelsea\u2019s apartments feature expansive views of Midtown Manhattan",
     "evidence_type": "stated",
     "source_url": "https://www.udr.com/new-york-city-apartments/chelsea/21-chelsea/amenities",
     "method": "llm_read"
@@ -5858,7 +5920,7 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "Residents’ lounge with custom bar and kitchen",
+    "evidence": "Residents\u2019 lounge with custom bar and kitchen",
     "evidence_type": "stated",
     "source_url": "https://rentevgb.com/amenities/",
     "method": "llm_read"
@@ -8122,9 +8184,289 @@
  {
   "objectID": "the-chelsea",
   "canonical_name": "The Chelsea",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Dishwasher",
+    "Furnished Units",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Notable Views",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Community Wi-Fi",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "On-Site Laundry",
+    "On-Site Management",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse",
+    "Study Lounge (Open)"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Concierge Service",
+    "Fitness Center",
+    "Movie/Screening Room",
+    "Pet Spa/Grooming",
+    "Rooftop Sun Deck",
+    "Smoke-Free Community",
+    "Social Events",
+    "Spin/Cycling Studio",
+    "Storage Units",
+    "Yoga Studio"
+   ]
+  },
+  "amenities": {
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Smoke Free",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "Concierge Service": {
+    "status": "present",
+    "evidence": "24-Hour Front Desk",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-Hour Emergency Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "alias_map"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "\u2022 Hardwood style flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "alias_map"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "\u2022 Balconies*",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "alias_map"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "\u2022 Conference room",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "alias_map"
+   },
+   "Movie/Screening Room": {
+    "status": "present",
+    "evidence": "\u2022 Media room",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "alias_map"
+   },
+   "Spin/Cycling Studio": {
+    "status": "present",
+    "evidence": "Peloton\u00ae spin studio",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Yoga Studio": {
+    "status": "present",
+    "evidence": "yoga room",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "Resident study lounge with workstations",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Resident study lounge with workstations, WI-FI, and a TV",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Garage",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "llm_read"
+   },
+   "Pet Spa/Grooming": {
+    "status": "present",
+    "evidence": "24-hour pet salon for cats and dogs",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Garden terrace with lounge chairs for sun-bathing, reading, and relaxing",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Two Rooftop Decks",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Espresso bar",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "sponsored activities to develop new hobbies while getting to know your neighbors",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "City terrace with grilling stations and city views",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Community Sunroom & Media Room",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.greystar.com/the-chelsea-new-york-ny/p_13684",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "24-hour on-site laundry",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Storage Space",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Furnished Units": {
+    "status": "optional",
+    "evidence": "Furnished homes available",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-home washer/dryers",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Sharp\u2122 microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Blomberg\u2122 dishwasher and fridge",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Metallic backsplashes and granite countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "present",
+    "evidence": "Luxurious open-concept living room with panoramic city views",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.thechelseaapts.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-rollins",
@@ -8655,7 +8997,7 @@
    },
    "Refrigerator": {
     "status": "present",
-    "evidence": "36″ wide side-by-side refrigerators with water filtration system",
+    "evidence": "36\u2033 wide side-by-side refrigerators with water filtration system",
     "evidence_type": "stated",
     "source_url": "https://chelseatower.com/apartment-amenities/",
     "method": "llm_read"
@@ -8783,7 +9125,7 @@
    },
    "Pet Spa/Grooming": {
     "status": "present",
-    "evidence": "Pet spa and care services by Dog City®",
+    "evidence": "Pet spa and care services by Dog City\u00ae",
     "evidence_type": "stated",
     "source_url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-caledonia",
     "method": "llm_read"
@@ -10002,9 +10344,273 @@
  {
   "objectID": "800-sixth",
   "canonical_name": "800 Sixth",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Dishwasher",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Notable Views",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Community Wi-Fi",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Concierge Service",
+    "Fitness Center",
+    "Game Room",
+    "Pet Park/Dog Run",
+    "Putting Green",
+    "Rooftop Sun Deck",
+    "Smoke-Free Community",
+    "Social Events",
+    "Storage Units"
+   ]
+  },
+  "amenities": {
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "alias_map"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Smoke Free",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "alias_map"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Granite Countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "alias_map"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-In Closets",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "select",
+    "evidence": "\u2022 In-home washer and dryer*",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "\u2022 On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "\u2022 On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/",
+    "method": "alias_map"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Refrigerator",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "alias_map"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Rooftop deck with lounge chairs and skyline views",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Rooftop terrace with grilling and putting green",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Putting Green": {
+    "status": "present",
+    "evidence": "Rooftop terrace with grilling and putting green",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog run",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Club Suite",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Lounge with billiards and shuffleboard",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Wi-Fi Lounge w/Billiards",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "24-hour laundry facility",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Concierge Service": {
+    "status": "present",
+    "evidence": "24-hour concierge",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "Resident social events",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Underground parking on-site",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Underground parking on-site",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Extra storage available",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Freight Elevator",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "Modern meeting facility at 800 Sixth Apartments featuring sleek design and advanced audio-visual equipment",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.greystar.com/800-sixth-new-york-ny/p_16067",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Eat-in kitchen with a microwave and dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Bamboo wood flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Personal outdoor space*",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "River and city views*",
+    "evidence_type": "stated",
+    "source_url": "https://www.800sixth.com/new-york/800-sixth-apartments/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "parc-east",
@@ -10519,7 +11125,7 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "three brand-new lounges—our Business Lounge, Social Lounge, and Game Lounge",
+    "evidence": "three brand-new lounges\u2014our Business Lounge, Social Lounge, and Game Lounge",
     "evidence_type": "stated",
     "source_url": "https://www.kipsbaycourt.com/amenities",
     "method": "llm_read"
@@ -10954,7 +11560,7 @@
    },
    "Concierge Service": {
     "status": "present",
-    "evidence": "Mabel’s 24-hour attended lobby welcomes residents home with warmth and care",
+    "evidence": "Mabel\u2019s 24-hour attended lobby welcomes residents home with warmth and care",
     "evidence_type": "implied_text",
     "source_url": "https://mabelchelsea.com/chelsea-new-york-apartment-amenities/",
     "method": "llm_read"
@@ -11276,7 +11882,7 @@
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "enjoy a glass of rosé at the Sky Beach with a wooden boardwalk, chaise loungers and umbrellas",
+    "evidence": "enjoy a glass of ros\u00e9 at the Sky Beach with a wooden boardwalk, chaise loungers and umbrellas",
     "evidence_type": "implied_text",
     "source_url": "https://225west28th.com/amenities/",
     "method": "llm_read"
@@ -11362,7 +11968,7 @@
    },
    "Study Lounge (Open)": {
     "status": "present",
-    "evidence": "Work, study, or relax in Ruby’s elegant, light-filled library",
+    "evidence": "Work, study, or relax in Ruby\u2019s elegant, light-filled library",
     "evidence_type": "stated",
     "source_url": "https://rubychelsea.com/amenities",
     "method": "llm_read"
@@ -11390,7 +11996,7 @@
    },
    "Swimming Pool": {
     "status": "present",
-    "evidence": "Ruby’s rooftop swimming pool is the perfect retreat from which to unplug",
+    "evidence": "Ruby\u2019s rooftop swimming pool is the perfect retreat from which to unplug",
     "evidence_type": "stated",
     "source_url": "https://rubychelsea.com/amenities",
     "method": "llm_read"
@@ -11575,7 +12181,7 @@
    },
    "Package Service/Lockers": {
     "status": "present",
-    "evidence": "EŌS Nomad utilizes the Amazon Hub Package System.",
+    "evidence": "E\u014cS Nomad utilizes the Amazon Hub Package System.",
     "evidence_type": "stated",
     "source_url": "https://www.eosnomad.com/",
     "method": "llm_read"
@@ -12290,7 +12896,7 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "The Park Lounge at One Sixty Madison offers serene moments amid New York City’s architectural landmarks",
+    "evidence": "The Park Lounge at One Sixty Madison offers serene moments amid New York City\u2019s architectural landmarks",
     "evidence_type": "stated",
     "source_url": "https://onesixtymadison.com/amenities/",
     "method": "llm_read"
@@ -12511,7 +13117,7 @@
    },
    "Notable Views": {
     "status": "present",
-    "evidence": "Exceptional 360 – degree panoramas",
+    "evidence": "Exceptional 360 \u2013 degree panoramas",
     "evidence_type": "stated",
     "source_url": "https://thelaranyc.com/",
     "method": "llm_read"
@@ -12912,7 +13518,7 @@
    },
    "Storage Units": {
     "status": "optional",
-    "evidence": "Storage Unit Available! $100/month (4’L x 3’W x 8’H)",
+    "evidence": "Storage Unit Available! $100/month (4\u2019L x 3\u2019W x 8\u2019H)",
     "evidence_type": "stated",
     "source_url": "https://theknoxnyc.com/contact",
     "method": "llm_read"
@@ -13309,7 +13915,7 @@
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "the lounge on 32 with a café space",
+    "evidence": "the lounge on 32 with a caf\u00e9 space",
     "evidence_type": "implied_text",
     "source_url": "https://7deynyc.com/amenities/",
     "method": "llm_read"
@@ -13979,7 +14585,7 @@
    },
    "Package Service/Lockers": {
     "status": "present",
-    "evidence": "We also offer cold storage for grocery deliveries when you’re not at home.",
+    "evidence": "We also offer cold storage for grocery deliveries when you\u2019re not at home.",
     "evidence_type": "implied_text",
     "source_url": "http://www.507westchelsea.com/amenities.html",
     "method": "llm_read"
@@ -14191,7 +14797,7 @@
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "Stainless steel, KitchenAid® appliances",
+    "evidence": "Stainless steel, KitchenAid\u00ae appliances",
     "evidence_type": "stated",
     "source_url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/hudson-yards/abington-house",
     "method": "llm_read"
@@ -14466,7 +15072,7 @@
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "Introducing the Inspire John St. rooftop deck – a welcoming space available exclusively for residents of 116 John Street.",
+    "evidence": "Introducing the Inspire John St. rooftop deck \u2013 a welcoming space available exclusively for residents of 116 John Street.",
     "evidence_type": "stated",
     "source_url": "https://inspirejohnst.com/",
     "method": "llm_read"
@@ -14480,7 +15086,7 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "Visit the Inspire John St. Lounge – a luxury space that can be used for events, socializing with other residents after work",
+    "evidence": "Visit the Inspire John St. Lounge \u2013 a luxury space that can be used for events, socializing with other residents after work",
     "evidence_type": "stated",
     "source_url": "https://inspirejohnst.com/",
     "method": "llm_read"
@@ -14920,7 +15526,7 @@
    },
    "Notable Views": {
     "status": "present",
-    "evidence": "Dramatic views abound—west to the Empire State and Chrysler Buildings",
+    "evidence": "Dramatic views abound\u2014west to the Empire State and Chrysler Buildings",
     "evidence_type": "stated",
     "source_url": "https://www.udr.com/new-york-city-apartments/murray-hill/view-34/amenities/",
     "method": "llm_read"
@@ -15408,7 +16014,7 @@
    },
    "Spin/Cycling Studio": {
     "status": "present",
-    "evidence": "Second-floor cardio room with Peloton® bikes",
+    "evidence": "Second-floor cardio room with Peloton\u00ae bikes",
     "evidence_type": "seen_photo",
     "source_url": "https://www.gatewayny.com/gallery/",
     "method": "llm_read"
@@ -15808,7 +16414,7 @@
    },
    "Movie/Screening Room": {
     "status": "present",
-    "evidence": "Screening room housed in the building’s historic bank vault",
+    "evidence": "Screening room housed in the building\u2019s historic bank vault",
     "evidence_type": "stated",
     "source_url": "https://70pine.com/amenities/",
     "method": "llm_read"
@@ -16424,7 +17030,7 @@
    },
    "Notable Views": {
     "status": "present",
-    "evidence": "9’+ ceilings with large picture windows capture views of the neighborhood’s architectural history.",
+    "evidence": "9\u2019+ ceilings with large picture windows capture views of the neighborhood\u2019s architectural history.",
     "evidence_type": "implied_text",
     "source_url": "https://20broadst.com/",
     "method": "llm_read"
@@ -16751,9 +17357,89 @@
  {
   "objectID": "hudson-square-south",
   "canonical_name": "Hudson Square South",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "In-Unit Washer/Dryer",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "Controlled Access/Gated",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Concierge Service"
+   ]
+  },
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet-Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://ironstate.com/property/hudson-square-south/",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access",
+    "evidence_type": "stated",
+    "source_url": "https://ironstate.com/property/hudson-square-south/",
+    "method": "alias_map"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package lockers",
+    "evidence_type": "stated",
+    "source_url": "https://ironstate.com/property/hudson-square-south/",
+    "method": "alias_map"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Spend the day enjoying the outdoors in our expansive courtyard.",
+    "evidence_type": "stated",
+    "source_url": "https://ironstate.com/property/hudson-square-south/",
+    "method": "llm_read"
+   },
+   "Concierge Service": {
+    "status": "present",
+    "evidence": "Residents also have access to on-site concierge services",
+    "evidence_type": "stated",
+    "source_url": "https://ironstate.com/property/hudson-square-south/",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "in-unit European-style washers and dryers",
+    "evidence_type": "stated",
+    "source_url": "https://ironstate.com/property/hudson-square-south/",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "stainless steel appliances, newly renovated bathrooms",
+    "evidence_type": "stated",
+    "source_url": "https://ironstate.com/property/hudson-square-south/",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "private balconies or terraces on select units",
+    "evidence_type": "stated",
+    "source_url": "https://ironstate.com/property/hudson-square-south/",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "modern apartment kitchen with white cabinets, gray countertops and stainless steel appliances",
+    "evidence_type": "seen_photo",
+    "source_url": "https://ironstate.com/property/hudson-square-south/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "95-wall",
@@ -16901,7 +17587,7 @@
    },
    "Outdoor Lounge/Courtyard": {
     "status": "present",
-    "evidence": "lounge seating, café-style tables, landscaped touches, and lawn games",
+    "evidence": "lounge seating, caf\u00e9-style tables, landscaped touches, and lawn games",
     "evidence_type": "implied_text",
     "source_url": "https://www.udr.com/new-york-city-apartments/lower-manhattan/95-wall/amenities/",
     "method": "llm_read"
@@ -19886,7 +20572,7 @@
    },
    "Controlled Access/Gated": {
     "status": "present",
-    "evidence": "ButterflyMX® smartphone video intercom system",
+    "evidence": "ButterflyMX\u00ae smartphone video intercom system",
     "evidence_type": "implied_text",
     "source_url": "https://verisresidential.com/jersey-city-nj-apartments/haus25/",
     "method": "llm_read"
@@ -19907,14 +20593,14 @@
    },
    "Parking Garage": {
     "status": "present",
-    "evidence": "Residents can reserve a space in Haus25’s on-site garage",
+    "evidence": "Residents can reserve a space in Haus25\u2019s on-site garage",
     "evidence_type": "stated",
     "source_url": "https://verisresidential.com/jersey-city-nj-apartments/haus25/",
     "method": "llm_read"
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "Residents can reserve a space in Haus25’s on-site garage",
+    "evidence": "Residents can reserve a space in Haus25\u2019s on-site garage",
     "evidence_type": "stated",
     "source_url": "https://verisresidential.com/jersey-city-nj-apartments/haus25/",
     "method": "llm_read"
@@ -19928,14 +20614,14 @@
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "In-unit Bosch® washers and dryers",
+    "evidence": "In-unit Bosch\u00ae washers and dryers",
     "evidence_type": "stated",
     "source_url": "https://verisresidential.com/jersey-city-nj-apartments/haus25/",
     "method": "llm_read"
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "Energy Star® stainless steel appliances",
+    "evidence": "Energy Star\u00ae stainless steel appliances",
     "evidence_type": "stated",
     "source_url": "https://verisresidential.com/jersey-city-nj-apartments/haus25/",
     "method": "llm_read"
@@ -20903,14 +21589,14 @@
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "Full-size GE® washer & dryer",
+    "evidence": "Full-size GE\u00ae washer & dryer",
     "evidence_type": "stated",
     "source_url": "https://www.livethemorgan.com/amenities",
     "method": "llm_read"
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "Stainless steel Whirlpool® and Frigidaire kitchen appliances",
+    "evidence": "Stainless steel Whirlpool\u00ae and Frigidaire kitchen appliances",
     "evidence_type": "stated",
     "source_url": "https://www.livethemorgan.com/amenities",
     "method": "llm_read"
@@ -22134,7 +22820,7 @@
   "amenities": {
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "� Washer/Dryer in Unit",
+    "evidence": "\ufffd Washer/Dryer in Unit",
     "evidence_type": "stated",
     "source_url": "https://www.bklynair.com/",
     "method": "alias_map"
@@ -22225,7 +22911,7 @@
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "GE Caf� Series Stainless Steel Appliances",
+    "evidence": "GE Caf\ufffd Series Stainless Steel Appliances",
     "evidence_type": "stated",
     "source_url": "https://www.bklynair.com/",
     "method": "llm_read"
@@ -22250,9 +22936,105 @@
  {
   "objectID": "heritage-544-union",
   "canonical_name": "Heritage 544 Union",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "Outdoor Lounge/Courtyard",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Concierge Service",
+    "Fitness Center",
+    "Rooftop Sun Deck"
+   ]
+  },
+  "amenities": {
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Granite Countertops",
+    "evidence_type": "stated",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union/amenities",
+    "method": "alias_map"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-In Closets",
+    "evidence_type": "stated",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union/amenities",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union/amenities",
+    "method": "alias_map"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Hardwood Floors",
+    "evidence_type": "stated",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-Home Washer & Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "huge rooftop with skyline views, and spacious gym",
+    "evidence_type": "implied_text",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Clean, dog-friendly building with lots of amenities",
+    "evidence_type": "implied_text",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "including a great courtyard",
+    "evidence_type": "implied_text",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "huge rooftop with skyline views",
+    "evidence_type": "implied_text",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union",
+    "method": "llm_read"
+   },
+   "Concierge Service": {
+    "status": "present",
+    "evidence": "The concierge staff are helpful and personable.",
+    "evidence_type": "implied_text",
+    "source_url": "https://heatherwood.com/our-properties/heritage-544-union",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "ava-fort-greene",
@@ -22357,7 +23139,7 @@
    },
    "Outdoor Lounge/Courtyard": {
     "status": "present",
-    "evidence": "There’s a sweet outdoor park plaza right outside your door",
+    "evidence": "There\u2019s a sweet outdoor park plaza right outside your door",
     "evidence_type": "implied_text",
     "source_url": "https://www.avaloncommunities.com/new-york/brooklyn-apartments/ava-fort-greene",
     "method": "llm_read"
@@ -23236,28 +24018,28 @@
   "amenities": {
    "Fitness Center": {
     "status": "present",
-    "evidence": "• State-of-the-Art Fitness Center",
+    "evidence": "\u2022 State-of-the-Art Fitness Center",
     "evidence_type": "stated",
     "source_url": "https://house55.com/downtown-brooklyn-apartment-amenities",
     "method": "alias_map"
    },
    "Package Service/Lockers": {
     "status": "present",
-    "evidence": "• Package Room",
+    "evidence": "\u2022 Package Room",
     "evidence_type": "stated",
     "source_url": "https://house55.com/downtown-brooklyn-apartment-amenities",
     "method": "alias_map"
    },
    "Bicycle Parking/Storage": {
     "status": "present",
-    "evidence": "• Bicycle Storage",
+    "evidence": "\u2022 Bicycle Storage",
     "evidence_type": "stated",
     "source_url": "https://house55.com/downtown-brooklyn-apartment-amenities",
     "method": "alias_map"
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "• Pet Friendly",
+    "evidence": "\u2022 Pet Friendly",
     "evidence_type": "stated",
     "source_url": "https://house55.com/downtown-brooklyn-apartment-amenities",
     "method": "alias_map"
@@ -23449,7 +24231,7 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "Residents’ lounge with fireplace, big screen TVs and billiard table",
+    "evidence": "Residents\u2019 lounge with fireplace, big screen TVs and billiard table",
     "evidence_type": "stated",
     "source_url": "http://eagle86fleet.com/amenities.html",
     "method": "llm_read"
@@ -23703,7 +24485,7 @@
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "Resident’s Only Coffee Bar",
+    "evidence": "Resident\u2019s Only Coffee Bar",
     "evidence_type": "stated",
     "source_url": "https://maxwellbrooklyn.com/amenities/",
     "method": "llm_read"
@@ -23822,28 +24604,28 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "Residents’ lounge/game room: Meet up. Wind down. Drop in. Hang out.",
+    "evidence": "Residents\u2019 lounge/game room: Meet up. Wind down. Drop in. Hang out.",
     "evidence_type": "stated",
     "source_url": "https://www.themargobk.com/amenities.html",
     "method": "llm_read"
    },
    "Game Room": {
     "status": "present",
-    "evidence": "Residents’ lounge/game room",
+    "evidence": "Residents\u2019 lounge/game room",
     "evidence_type": "stated",
     "source_url": "https://www.themargobk.com/amenities.html",
     "method": "llm_read"
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "24/7 coffee station: Have a cup on us, anytime you’d like.",
+    "evidence": "24/7 coffee station: Have a cup on us, anytime you\u2019d like.",
     "evidence_type": "stated",
     "source_url": "https://www.themargobk.com/amenities.html",
     "method": "llm_read"
    },
    "Social Events": {
     "status": "present",
-    "evidence": "Host your next party in our resident’s lounge. Extra space at no extra charge.",
+    "evidence": "Host your next party in our resident\u2019s lounge. Extra space at no extra charge.",
     "evidence_type": "implied_text",
     "source_url": "https://www.themargobk.com/amenities.html",
     "method": "llm_read"
@@ -23885,7 +24667,7 @@
    },
    "Storage Units": {
     "status": "present",
-    "evidence": "Residential storage: You’ve got stuff. We’ve got space. Just ask.",
+    "evidence": "Residential storage: You\u2019ve got stuff. We\u2019ve got space. Just ask.",
     "evidence_type": "stated",
     "source_url": "https://www.themargobk.com/amenities.html",
     "method": "llm_read"
@@ -23906,7 +24688,7 @@
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "Auxiliary laundry: Extra-large washers and dryers on site – ready to handle your big jobs.",
+    "evidence": "Auxiliary laundry: Extra-large washers and dryers on site \u2013 ready to handle your big jobs.",
     "evidence_type": "stated",
     "source_url": "https://www.themargobk.com/amenities.html",
     "method": "llm_read"
@@ -24014,7 +24796,7 @@
    },
    "Yoga Studio": {
     "status": "present",
-    "evidence": "Whether you’re hitting the weights, the trails, or the yoga mat, we’ve got your back.",
+    "evidence": "Whether you\u2019re hitting the weights, the trails, or the yoga mat, we\u2019ve got your back.",
     "evidence_type": "implied_text",
     "source_url": "https://www.avaloncommunities.com/new-york/brooklyn-apartments/ava-dobro",
     "method": "llm_read"
@@ -24342,7 +25124,7 @@
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "Self-Serve Café",
+    "evidence": "Self-Serve Caf\u00e9",
     "evidence_type": "implied_text",
     "source_url": "https://onegrovejc.com/amenities/",
     "method": "llm_read"
@@ -25039,7 +25821,7 @@
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "The roof is perfect for grillin’ and chillin’ with multiple dining areas, sun loungers, TV and panoramic views.",
+    "evidence": "The roof is perfect for grillin\u2019 and chillin\u2019 with multiple dining areas, sun loungers, TV and panoramic views.",
     "evidence_type": "implied_text",
     "source_url": "https://hoytandhorn.com/",
     "method": "llm_read"
@@ -25982,9 +26764,97 @@
  {
   "objectID": "1-flatbush",
   "canonical_name": "1 Flatbush",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "In-Unit Washer/Dryer"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Package Service/Lockers",
+    "Pets Allowed",
+    "Study Lounge (Open)"
+   ],
+   "premium": [
+    "Concierge Service",
+    "Fitness Center",
+    "Game Room",
+    "Movie/Screening Room"
+   ]
+  },
+  "amenities": {
+   "Game Room": {
+    "status": "present",
+    "evidence": "Billiards room",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Premier fitness center and yoga room",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   },
+   "Movie/Screening Room": {
+    "status": "present",
+    "evidence": "Media room",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "Co-working spaces",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike storage",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package room",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   },
+   "Concierge Service": {
+    "status": "present",
+    "evidence": "Building doorman",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Grilling area",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-unit washer & dryer",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet-friendly",
+    "evidence_type": "stated",
+    "source_url": "https://1flatbushbk.com/amenities/",
+    "method": "agent_page_list_2026-12-17"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "66-rockwell",
@@ -26080,14 +26950,14 @@
    },
    "On-Site Management": {
     "status": "present",
-    "evidence": "66 Rockwell’s Leasing and Management Office is located on the CL level",
+    "evidence": "66 Rockwell\u2019s Leasing and Management Office is located on the CL level",
     "evidence_type": "stated",
     "source_url": "https://www.66rockwell.com/",
     "method": "llm_read"
    },
    "Elevators": {
     "status": "present",
-    "evidence": "You’re never more than an elevator ride away from everything you need.",
+    "evidence": "You\u2019re never more than an elevator ride away from everything you need.",
     "evidence_type": "implied_text",
     "source_url": "https://www.66rockwell.com/",
     "method": "llm_read"
@@ -26296,7 +27166,7 @@
    },
    "Notable Views": {
     "status": "present",
-    "evidence": "Spectacular views spanning Manhattan, Governor’s Island, Brooklyn, Queens, and the surrounding waterfront.",
+    "evidence": "Spectacular views spanning Manhattan, Governor\u2019s Island, Brooklyn, Queens, and the surrounding waterfront.",
     "evidence_type": "stated",
     "source_url": "https://www.theashlandbk.com/",
     "method": "llm_read"
@@ -26390,7 +27260,7 @@
    },
    "Smart TV Included": {
     "status": "select",
-    "evidence": "49” Smart TV",
+    "evidence": "49\u201d Smart TV",
     "evidence_type": "stated",
     "source_url": "https://caesurabk.com/features/",
     "method": "llm_read"
@@ -26533,7 +27403,7 @@
    },
    "Social Events": {
     "status": "present",
-    "evidence": "themed movie night’s and gaming sessions organized by the 505 State Street staff",
+    "evidence": "themed movie night\u2019s and gaming sessions organized by the 505 State Street staff",
     "evidence_type": "stated",
     "source_url": "https://505statestreet.com/amenities/",
     "method": "llm_read"
@@ -26800,14 +27670,14 @@
    },
    "On-Site Management": {
     "status": "present",
-    "evidence": "66 Rockwell’s Leasing and Management Office is located on the CL level",
+    "evidence": "66 Rockwell\u2019s Leasing and Management Office is located on the CL level",
     "evidence_type": "stated",
     "source_url": "https://www.dermotcompany.com/building/66-rockwell-place",
     "method": "llm_read"
    },
    "Elevators": {
     "status": "present",
-    "evidence": "You’re never more than an elevator ride away from everything you need.",
+    "evidence": "You\u2019re never more than an elevator ride away from everything you need.",
     "evidence_type": "implied_text",
     "source_url": "https://www.dermotcompany.com/building/66-rockwell-place",
     "method": "llm_read"
@@ -28030,7 +28900,7 @@
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "Windsor Court's rooftop terrace’s features chic lounge areas",
+    "evidence": "Windsor Court's rooftop terrace\u2019s features chic lounge areas",
     "evidence_type": "stated",
     "source_url": "https://www.ogdencapproperties.com/windsor-court-new-york-ny",
     "method": "llm_read"
@@ -28178,7 +29048,7 @@
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "modern kitchens with ENERGY STAR® stainless steel appliances",
+    "evidence": "modern kitchens with ENERGY STAR\u00ae stainless steel appliances",
     "evidence_type": "stated",
     "source_url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea",
     "method": "llm_read"
@@ -28693,7 +29563,7 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "an indoor/outdoor resident’s club that plays like an urban resort",
+    "evidence": "an indoor/outdoor resident\u2019s club that plays like an urban resort",
     "evidence_type": "stated",
     "source_url": "https://www.magnolia-dumbo.com/",
     "method": "llm_read"
@@ -30680,9 +31550,209 @@
  {
   "objectID": "observer-park",
   "canonical_name": "Observer Park",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Dishwasher",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Notable Views",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "EV Charging",
+    "Fitness Center",
+    "Fitness Classes/Personal Training",
+    "Smoke-Free Community",
+    "Social Events"
+   ]
+  },
+  "amenities": {
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "alias_map"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Smoke Free",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "alias_map"
+   },
+   "Fitness Classes/Personal Training": {
+    "status": "present",
+    "evidence": "Green spaces for exercise classes and events",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "select",
+    "evidence": "Indoor parking available*",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "select",
+    "evidence": "Indoor parking available*",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "Convenience of numerous charging stations",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Courtyard terrace with lounge seating",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Daily hospitality bar",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "llm_read"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "Planned resident events",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Outdoor gas grilling station",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package concierge lockers for 24-hour package retrieval",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevator reservation",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Newly upgraded 24-hour laundry facility",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "select",
+    "evidence": "In-apartment washer and dryer*",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Stainless-steel appliances, including built-in microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Black granite or white Silestone quartz countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Hardwood style floors",
+    "evidence_type": "stated",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Patio/Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.greystar.com/observer-park-apartments-hoboken-nj/p_15062",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "present",
+    "evidence": "breathtaking views of the Manhattan skyline and the iconic",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.liveobserverpark.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "70-greene",

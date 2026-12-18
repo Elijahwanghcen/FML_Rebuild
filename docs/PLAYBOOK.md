@@ -822,6 +822,14 @@ plain request on the obvious domain.
    the building's name; prefer any known URL whose path names the building. For condos, read
    every page that names the building and union the results.
 6. Only after all five rungs fail set `website_class = none`.
+7. **Buildings priced from a manager's portfolio feed** (AppFolio, a realtor IDX feed) never had rungs 1-5 run for
+   them: their rent came in without a website. Run the ladder on every one of them before calling it `none`
+   (2026-12-17: 114 live profiles on 12 campuses had no website; 8 had one, found by the probe, the manager's sitemap
+   or a search; the rest were small portfolio buildings and condos, legitimately none).
+8. **Stripping a URL resets the status.** When a stored URL is removed as a listing site (`is_ils`), set
+   `site_status`/`website_status` to `no_website` in the same step. UF kept `site_status: ok` with no URL on 25
+   buildings after its condo-locator URLs were removed (2026-12-15), which hid them from every later website pass.
+
 
 ### 2c. Checking that the page is this building
 
@@ -894,6 +902,44 @@ from disk.
 
 <!-- VERBAL NUANCE: -->
 
+### 2f. Management company (`management_fill.py`)
+
+`management_company` is filled from evidence the build already holds, strongest first, and every value keeps its
+evidence and `source_url` (`data/_orchestration/management_finds_<date>.json`):
+
+1. **AppFolio portfolio:** the rent pin's host is `<sub>.appfolio.com`. On any listing detail page of that portfolio
+   the line just before the phone number under "Contact Us" is the company ("Vellum Living, LLC"). The text uses
+   non-breaking spaces: normalise whitespace before matching. One request per portfolio.
+2. **Operator domain:** the website, or a link on the building's saved pages, is on a known operator's domain
+   (Greystar, American Campus, Asset Living, Bozzuto, Equity, AvalonBay, Mark-Taylor ...; `OPERATORS` in the script),
+   or on a domain where 3+ buildings already agree on one manager.
+3. **"Managed by" text** on the saved pages, kept only when the name reads like a company (Management, Properties,
+   Realty, LLC, Group, Living ...).
+
+A portfolio contact that is the building itself ("Fernwood Trail Apartments") or an owner LLC ("... Apartment
+Investors LLC") is not a manager: leave it empty. Never overwrite a filled value.
+
+**Condos usually do have a manager, often one company for a whole cluster** (Elijah, 2026-12-17). Two kinds count:
+- an association manager that runs many complexes' HOAs (G&B Management at UT West Campus; FirstService, Castle Group
+  in Miami);
+- a leasing firm that rents most of a complex's units (512 Realty at UT, KNR at UF).
+
+Record which kind (`association` / `leasing` / `both`). A condo takes only the portfolio-feed and "managed by" tiers,
+never a domain guess. The rest is a search job, worked by cluster:
+1. find one complex's manager;
+2. open that company's own list of communities;
+3. check every other condo target against it.
+
+Sources: the association's site, the company's community list, state records naming a management company (a lawyer or
+a person as registered agent does not count), a brokerage building page naming the management office. Brief:
+`data/_orchestration/condo_mgmt/BRIEF.md`. KNR's AppFolio feed alone named the manager of 63 UF condos. `--apply` writes `out/buildings.json` and the roster's `manager` (so `build_json` keeps it). Roster rows
+are keyed by `enrich_site.slugify(canonical_name)`, not by objectID.
+
+Next tiers when these run out (not scripted yet): the footer of the building's own site, the resident-portal host, the
+county parcel record (owner and mailing address, runbook Stage 2b pass 3), and one search
+`"<name>" <city> "managed by"` for the largest buildings only. First run (2026-12-17): 387 of 1,727 empty filled
+(AppFolio 117, operator domain 196, learned domain 9, "managed by" 65).
+
 ## 3. Amenities (`enrich_amenities.py`)
 
 Fixed vocabulary: 77 terms in 8 groups (`aggregator/assets/taxonomy.json`), each assigned
@@ -944,6 +990,29 @@ with the vocabulary (`evidence_type = seen_photo`, the image URL as evidence). D
 buildings with 40+ estimated units and fewer than 15 amenities.
 
 <!-- VERBAL NUANCE: -->
+
+### 3a. Condos and buildings with no site: brokerage building pages (`realvista_amenities.py`)
+
+A condo complex has no site of its own, so the reader above finds nothing and the profile ships with no amenities
+(FIU: 167 of 326 on the first build). Use a local brokerage that keeps one page per building with the amenities its
+MLS listings state, after reading its robots.txt and terms (R1.3). Miami: realvista.com `/building/<slug>/`, block
+"Amenities ... According to listings in the building." Find the page by, in order:
+
+1. the stored building link (`condo_pages.json` / `website_url`);
+2. an active listing at the street address (sitemap, address in the URL), then its "in this building" link (never
+   the first `/building/` link on the page: it can be a neighbour);
+3. a guessed slug `<name>-<city>`.
+
+A page from steps 2 or 3 is kept only when it names the street (number + street) or the building's name. Labels map to
+the taxonomy by a fixed table in the script. Labels with no term are skipped, not invented: Maintenance, Security,
+Trash, Playground, Picnic Area, Sidewalks, Cabana, Racquetball, Hobby Room. Output: `raw/<id>/amenities.json` in the
+reader's format with `method: realvista_building`, plus the patched `out/amenities.json` and `n_amenities`. FIU
+(2026-12-17): of 201 buildings with none, 78 filled; 26 had a page that listed no amenities; 97 had no page. Ten
+checked by hand matched exactly.
+
+Other campuses: find the local equivalent (a brokerage or MLS site with building pages) and write one adapter per
+site with the same output format. When none exists, a rental's empty amenities usually mean `enrich_amenities` never
+read its site: re-run it on those buildings first.
 
 ## 4. Listings and rent (`enrich_listings.py`, `reference/legacy_ut_scraper/`)
 
@@ -1069,6 +1138,7 @@ reads, and not the site's own domain.
 | Entrata `/student/` page with `span.unit-title-text` + `span.unit-bed-bath` + "1 Space Option Available" | `entrata_space_cards` | rendered page (403 to plain HTTP) | `entrata_pp` prints each plan three times with the card text glued into the name and no beds. One row per `data-floorplan-id` here. Rent is per space option: check the FAQ page (`/<city>/<slug>/faqs/`) or a local manager's listing of the same building for the basis. Old Row at Ivy House, Eastwood, Ansley's Way, on 12th (UF) |
 | One portal for two sister buildings, plan names carry the building ("R5-..." / "R7-...") | `filtered_source` (`backend`, `source_params`, `label_match`) | any backend | Keeps the rows whose label matches. The Row on 5th / on 7th (UF). Entrata portals without a `/<city>/<slug>/student/` link carry `/Apartments/module/student_property_info/property[id]/<n>/student/` on the home page: `entrata_pp` reads it (The Row on 3rd, Hideaway) |
 | Plan name with a "Sold-Out" ribbon glued on, or a portal that prints no bed count (plans S1, B1, C1) | `filtered_source` + `params.sold_out_label` (regex) / `params.label_beds` ({"^B": "2"}) / `params.empty_label` | any backend | Cleans the label and writes "sold out" in availability; fills beds only where the source left them blank, so check the letters on the building's own plan images first. Sweetwater, Monarch (UF) |
+| RentCafe `securecafe.com/onlineleasing/<slug>/floorplans.aspx` "List View" theme: `2 Bed - 1 Bath \| Up to 875 Sq.Ft. <plan> ... Starting at $924.00` (DTN Management, MSU 2026-12-17) | `text_rows`, `fetch: render`, pattern in `aggregator/dtn_securecafe_pins.py` | rendered page in the shared scrape Chrome (403 to plain HTTP, loads normally there) | `rentcafe_fp_detail` and `rentcafe_cards` return no rows on this theme. The building's Wix site prints no rents and links "Floor Plans" here. 35 of 42 DTN buildings priced; "rate per person" plans are per bed. A research agent that gets a 403 on securecafe has not tested this route |
 | RentCafe white-label `/floorplans` page that starts to refuse plain HTTP (403) | `rentcafe_cards` (browser) on the same URL | `rentcafe_ysi` | The rendered read also gives every plan with sqft, where `rentcafe_ysi` only gave a range per bed count. The Bartram, Addison Lane, 39th Avenue, Madison Cove (UF, 2026-12-15) |
 | Any portal that sells one building both by the bed and whole ("(Private)" and "(Entire Unit)" plans) | any backend + `params.basis_unit_match` / `params.basis_bed_match` | - | Regex on the row label; sets `rent_basis` for those rows only. Without it every row follows the building type, so "3x3 (Entire Unit) $2,412" was stored per bed. The Enclave, Museum Walk, Gainesville Place, Spyglass (UF) |
 | ResMan applicant portal (`<x>.myresman.com/Portal/Applicants/Availability`), rent printed without `$` | `resman_portal` | server-rendered panels, plain HTTP 200 | `div.unit-type` plans + `div.unit.available-unit` units (`data-total-rent-value` per lease term); one row per unit at its lowest term rent. `data-unit-type` doubles "Ft Ft"; normalised. The Vista at Winter Park |
@@ -1583,6 +1653,18 @@ folds `data/<campus>/photos_wide.json` into `out/photos.json` (`wide: true`, no 
   2 new photos: manager portfolio pages (Prime Housing, CCM Leasing, ARPM, psuhouses, Granite, TLT) repeat one hero image per
   property, already taken. Prime Housing's `alt` text names each property's image, which is how to tell them apart.
 
+- **Scripted crawl + search agent (2026-12-17, kit `data/_orchestration/photo_wide/sv5/`: `crawl.py` → `dl.py` → `filt.py`
+  → `sheet.py`, UA = `common.UA`).** Before the Google Images round, crawl each short building's own site and manager
+  page. Then one search agent works the rest by eye from contact sheets. Results: 334 buildings, 147 reached 5+,
+  1,626 picks, 95 searches.
+  - Budget the agent's WebSearch at ~110: buildings with 0-2 photos first, at most one search per building.
+  - The agent writes only its own `picks_agent.json` and a `chrome_last_resort.json` (403s, dead sites, robots bans).
+  - The main session re-checks every pick before merging: `is_ils`, the campus off-limits list, ≥500 px wide,
+    https, not already in the gallery, certainty ≥6. Then it eye-checks a random sheet, appends the picks to
+    `data/<campus>/photos_wide.json`, and runs `photo_wide_apply.py apply`.
+  - Run `photo_wide/coverage.py` from the repo root (it imports `aggregator/...`).
+  - Pella Company pages serve 480×640 portraits (under the 500 px floor): drop them or ask.
+
 ### 5g. Same-building identification: the ruthless check (2026-12-17)
 Every photo stored must be this building. One wrong photo costs more trust than five missing ones. Applies to every
 source (own site, manager, brokerage, Google Images, listing pile). Rules learned from ~2,400 buildings on nine campuses:
@@ -1606,6 +1688,11 @@ source (own site, manager, brokerage, Google Images, listing pile). Rules learne
   campus landmarks, skylines, maps, Street View with another building centred.
 - Portfolio filler: a manager's office, conference room, team, logo, "Equal Housing" mark, stock people, "#getaroom"
   graphics, the manager's other properties on the same page.
+- A gallery that shows several different buildings: common on a manager's or local brokerage's one-site-for-all
+  portfolio (UF's Heights College Park, Old Row on 12th, 2026-12-17). Drop the whole set unless captions or file
+  names tie a photo to this building.
+- Theme and promo images on RentCafe-built sites: `s3/themes/...` backgrounds, "stock imagery" file names, "N weeks
+  free" banners, and very wide (about 3:1) slider crops of photos already in the set.
 - Mixed result sets: when a search returns three or more different buildings and none dominates, skip the building
   rather than pick the ones that "look right".
 - Unit interiors that clearly belong to another building (different window type, ceiling, flooring style from the
@@ -1679,6 +1766,7 @@ Per-building checklist:
       site; it was fetched this run and its text names the building's address or city
 - [ ] At least 3 property photos checked by eye, or a recorded reason; no layouts among them
 - [ ] `publish_status` is set, with a reason when it is not `publish`
+- [ ] `management_company` is set with evidence, or empty for a condo / an owner-run building (§2f)
 - [ ] Amenity count is plausible for the building's size; zero means "unknown", say why
 - [ ] Every amenity has a quote and a source URL
 - [ ] Rent basis is set on every row; no guessed prices
@@ -1697,6 +1785,9 @@ python3 build_json.py <campus> [roster_file]
 python3 eval_amenities.py <campus> <legacy amenities_features.json>   # UT only
 python3 building_photos.py <campus>                  # photos.json; then the look by eye (5d)
 python3 refresh_listings.py <campus>                 # first refresh; --retry-failed after a network blip
+python3 realvista_amenities.py <campus> --dry        # condos / no-site buildings with no amenities (§3a), then without --dry
+python3 management_fill.py <campus>                  # proposals with evidence (§2f), then --apply
+python3 profile_gaps.py <campus>                     # what each profile still lacks, source gap vs dropped by the publisher
 ```
 
 Then put it on the site: `docs/NEW_CAMPUS_RUNBOOK.md` stage 5 (`tools/rmr-building-publisher`; UT uses
@@ -1732,6 +1823,19 @@ site, read its robots.txt and terms. When a site is off-limits:
 - photos only, and only as a local download to `data/<campus>/local_photos/<objectID>/`, each file labelled with its source
   page, never published from there without Elijah's OK;
 - a 429 means slow down, not retry harder.
+- every refusal also goes in the agent's `blocked_*.json` (host, what blocked, example URL, buildings, what it would
+  give). `aggregator/blocked_sites.py` merges every campus's records into `data/_orchestration/blocked_sites.md`, the
+  list Elijah uses to ask sites for permission. Refresh it at the end of each campus.
+- **The switch** (2026-12-17): `data/site_permissions.json` lists every host with a robots.txt or terms ban.
+  - `enabled: false` makes `common.http_get`, `webtext.fetch_html`, `listing_adapters._run` and
+    `locked_scrape.scrape_property` refuse that host and its subdomains. The weekly refresh keeps the last good rows.
+  - To turn a host on: write the owner's OK in `permission` (who, date, how), then set `enabled: true`.
+  - `aggregator/block_check.py --probe` records `scrape_possible` and `route` for each host (one request per step,
+    nothing stored), so turning one on needs no further testing.
+  - Technical blocks (403, bot check) are not switched off. `block_check.py` re-tests them with the UT ladder (UA →
+    curl → shared scrape Chrome), and `--pms` runs the buildings' own pins or the PMS readers `detect()` finds.
+  - A host that still shows an interactive check needs Elijah to clear it once in his Chrome, or the site to
+    allowlist us.
 
 ## R2. Photos
 
@@ -1776,3 +1880,20 @@ raise the pace again only while no limit appears. Part 1 Source 5.
 **R5.1 Resume after a usage-limit reset without asking.** A long collection run that stops at a usage limit sets a
 recurring check-in and resumes its agents by itself once the limit resets. Spending caps (Google Places $30 per
 campus), approvals and every decision listed in the collect prompt still wait for Elijah.
+
+**R5.2 How many agents at once.** About 8 helper agents plus the main session, which merges their output and does the
+eye-checks. Split the work by kind of gap and by campus group, e.g. photos ×2, amenities ×2, management ×2,
+rent + plan images ×1, websites ×1. Then one Chrome agent runs alone at the end on everyone's Chrome lists.
+
+What caps the number:
+- **The usage limit is shared.** More agents finish sooner but spend the same tokens, so the limit comes sooner. One
+  photo agent: 334 buildings, 36 min, 326k tokens.
+- **WebSearch:** keep ~110 searches per agent. It isn't known whether the cap is per session or per account, so watch
+  the first agents' counts.
+- **One Chrome window:** only one agent may drive Chrome.
+- **One slow worker per host:** RealVista at 2 s, the brokerages' area pages. AppFolio portfolios and own sites are
+  different hosts, so those can run in parallel.
+- **Merging:** each agent writes only its own JSON. The main session alone writes `out/*.json`, `photos_wide.json` and
+  the roster files.
+
+Beyond ~8, the limit, the search cap and the merge become the bottleneck. Below ~4, the gap pass takes hours.

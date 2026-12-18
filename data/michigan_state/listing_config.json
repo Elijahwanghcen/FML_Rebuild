@@ -2540,19 +2540,35 @@
    "property_name": "Cedar Greens",
    "address": "1135 E Michigan Ave, East Lansing, MI 48823",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.cedargreensapartments.com/availability",
+   "backend": "text_rows",
+   "url": "https://cedargreensapartments.securecafe.com/onlineleasing/cedar-greens-apartments/floorplans.aspx",
    "params": {
-    "embed": "8xvr55lqwjk",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_9640b867"
+   "source_id": "src_02d4998b",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.cedargreensapartments.com/availability",
+    "params": {
+     "embed": "8xvr55lqwjk",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_9640b867"
+   }
   },
   {
    "objectID": "the-oaks-apartments",
@@ -2695,19 +2711,35 @@
    "property_name": "Riverwalk",
    "address": "232 S Clippert St, Lansing, MI 48912",
    "building_type": "apartment",
-   "backend": "sightmap_shared",
-   "url": "https://www.liveriverwalkapartments.com/availability",
+   "backend": "text_rows",
+   "url": "https://liveriverwalkapartments.securecafe.com/onlineleasing/riverwalk-apartments-1/floorplans.aspx",
    "params": {
-    "embed": "8xvr559qwjk",
-    "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
-    "note": "whole apartment"
+    "fetch": "render",
+    "patterns": [
+     {
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
+     }
+    ],
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_78f292ae"
+   "source_id": "src_3a1c3ddf",
+   "replaced_pin": {
+    "backend": "sightmap_shared",
+    "url": "https://www.liveriverwalkapartments.com/availability",
+    "params": {
+     "embed": "8xvr559qwjk",
+     "strip": "\\(?(?:rate )?per person(?: pricing| before utilities)?\\)?",
+     "note": "whole apartment"
+    },
+    "source_id": "src_78f292ae"
+   }
   },
   {
    "objectID": "glenwood",
@@ -2868,26 +2900,42 @@
    "address": "135 Collingwood Dr, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.haslettarmsapartments.com/",
+   "url": "https://haslettarmsapartments.securecafe.com/onlineleasing/haslett-arms-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_9c56de65"
+   "source_id": "src_90a898b6",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.haslettarmsapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_9c56de65"
+   }
   },
   {
    "objectID": "cedar-street-apartments",
@@ -2895,26 +2943,42 @@
    "address": "220 Cedar St, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.cedarstreetapartments.com/",
+   "url": "https://cedarstreetapartments.securecafe.com/onlineleasing/cedar-street-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:4|four)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "4 Bedroom",
-      "label": "4 Bedroom",
-      "beds": 4,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_539b1cbe"
+   "source_id": "src_7b6120f5",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.cedarstreetapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:4|four)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "4 Bedroom",
+       "label": "4 Bedroom",
+       "beds": 4,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_539b1cbe"
+   }
   },
   {
    "objectID": "campus-view-apartments",
@@ -2922,33 +2986,49 @@
    "address": "324 E Michigan Ave, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.livecampusviewapartments.com/",
+   "url": "https://livecampusviewapartments.securecafe.com/onlineleasing/campus-view-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "3 Bedroom",
-      "label": "3 Bedroom",
-      "beds": 3,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_f9026d76"
+   "source_id": "src_0bfdb202",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.livecampusviewapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "3 Bedroom",
+       "label": "3 Bedroom",
+       "beds": 3,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_f9026d76"
+   }
   },
   {
    "objectID": "studio-house-apartments",
@@ -2956,33 +3036,49 @@
    "address": "223 Delta St, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.studiohouseapartments.com/",
+   "url": "https://studiohouseapartments.securecafe.com/onlineleasing/studio-house-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "\\bstudios?\\b",
-      "name": "Studio",
-      "label": "Studio",
-      "beds": 0,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_dbf32ce9"
+   "source_id": "src_17ac5314",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.studiohouseapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "\\bstudios?\\b",
+       "name": "Studio",
+       "label": "Studio",
+       "beds": 0,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_dbf32ce9"
+   }
   },
   {
    "objectID": "university-terrace",
@@ -2990,40 +3086,56 @@
    "address": "414 East Michigan Avenue East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.liveuniversityterraceapartments.com/",
+   "url": "https://liveuniversityterraceapartments.securecafe.com/onlineleasing/university-terrace-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "3 Bedroom",
-      "label": "3 Bedroom",
-      "beds": 3,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_4bd70ebe"
+   "source_id": "src_e1344262",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.liveuniversityterraceapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "3 Bedroom",
+       "label": "3 Bedroom",
+       "beds": 3,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_4bd70ebe"
+   }
   },
   {
    "objectID": "americana-apartments",
@@ -3031,33 +3143,49 @@
    "address": "1128 Victor St, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.liveamericanaapartments.com/",
+   "url": "https://liveamericanaapartments.securecafe.com/onlineleasing/americana-apartments-0/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "3 Bedroom",
-      "label": "3 Bedroom",
-      "beds": 3,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_1f8b5276"
+   "source_id": "src_bc251b81",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.liveamericanaapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:3|three)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "3 Bedroom",
+       "label": "3 Bedroom",
+       "beds": 3,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_1f8b5276"
+   }
   },
   {
    "objectID": "woodmere-apartments",
@@ -3065,33 +3193,49 @@
    "address": "139 Woodmere Ave, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.livewoodmereapartments.com/",
+   "url": "https://livewoodmereapartments.securecafe.com/onlineleasing/woodmere-apartments-0/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_1d5ddeb2"
+   "source_id": "src_7f32ee9a",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.livewoodmereapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_1d5ddeb2"
+   }
   },
   {
    "objectID": "park-place-apartments",
@@ -3143,33 +3287,49 @@
    "address": "430 Glenmoor Rd, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.eastknollsapartments.com/",
+   "url": "https://eastknollsapartments.securecafe.com/onlineleasing/east-knolls-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_e97216cc"
+   "source_id": "src_2fa1f21f",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.eastknollsapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_e97216cc"
+   }
   },
   {
    "objectID": "delta-arms-apartments",
@@ -3177,33 +3337,49 @@
    "address": "233 Delta St, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.deltaarmsapartments.com/",
+   "url": "https://deltaarmsapartments.securecafe.com/onlineleasing/delta-arms-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_957584e0"
+   "source_id": "src_004602c2",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.deltaarmsapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_957584e0"
+   }
   },
   {
    "objectID": "waters-edge-apartments",
@@ -3211,33 +3387,49 @@
    "address": "1050 Waters Edge Dr, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.livewatersedgeapartments.com/",
+   "url": "https://livewatersedgeapartments.securecafe.com/onlineleasing/waters-edge-apartments-0/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_c18cb079"
+   "source_id": "src_aa0d6cfe",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.livewatersedgeapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_c18cb079"
+   }
   },
   {
    "objectID": "west-village",
@@ -3245,40 +3437,56 @@
    "address": "351 Oakhill Ave, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.westvillageapartmentsmsu.com/",
+   "url": "https://westvillageapartmentsmsu.securecafe.com/onlineleasing/west-village-1/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "\\bstudios?\\b",
-      "name": "Studio",
-      "label": "Studio",
-      "beds": 0,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_b05b8c9c"
+   "source_id": "src_3981ba01",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.westvillageapartmentsmsu.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "\\bstudios?\\b",
+       "name": "Studio",
+       "label": "Studio",
+       "beds": 0,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_b05b8c9c"
+   }
   },
   {
    "objectID": "beechwood-apartments",
@@ -3286,26 +3494,42 @@
    "address": "1130 Beech St, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.livebeechwoodapartments.com/",
+   "url": "https://livebeechwoodapartments.securecafe.com/onlineleasing/beechwood-apartments-0/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_073d05c1"
+   "source_id": "src_0a5fdf35",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.livebeechwoodapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_073d05c1"
+   }
   },
   {
    "objectID": "trowbridge-lofts-apartments",
@@ -3360,33 +3584,49 @@
    "address": "129 Highland Ave, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.courtyardflatlets.com/",
+   "url": "https://courtyardflatlets.securecafe.com/onlineleasing/courtyard-flatlets/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "\\bstudios?\\b",
-      "name": "Studio",
-      "label": "Studio",
-      "beds": 0,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_ccfec7c9"
+   "source_id": "src_cd08e67f",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.courtyardflatlets.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "\\bstudios?\\b",
+       "name": "Studio",
+       "label": "Studio",
+       "beds": 0,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_ccfec7c9"
+   }
   },
   {
    "objectID": "oakridge-apartments",
@@ -3394,33 +3634,49 @@
    "address": "1250 Oak Ridge Ave, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.liveoakridgeapartments.com/",
+   "url": "https://liveoakridgeapartments.securecafe.com/onlineleasing/oakridge-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_394f8ec3"
+   "source_id": "src_82a28076",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.liveoakridgeapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_394f8ec3"
+   }
   },
   {
    "objectID": "the-linden",
@@ -3428,27 +3684,43 @@
    "address": "1275 Oak Ridge Ave, Lansing, MI 48912",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.livelindenapartments.com/",
+   "url": "https://livelindenapartments.securecafe.com/onlineleasing/the-linden/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent",
-      "baths": 2
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_69b05351"
+   "source_id": "src_26dabef3",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.livelindenapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent",
+       "baths": 2
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_69b05351"
+   }
   },
   {
    "objectID": "auburn-place",
@@ -3456,40 +3728,56 @@
    "address": "208 W Saginaw St, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.auburnplaceapartments.com/",
+   "url": "https://auburnplaceapartments.securecafe.com/onlineleasing/auburn-place-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "\\bstudios?\\b",
-      "name": "Studio",
-      "label": "Studio",
-      "beds": 0,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_482d4cd2"
+   "source_id": "src_4028e98b",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.auburnplaceapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "\\bstudios?\\b",
+       "name": "Studio",
+       "label": "Studio",
+       "beds": 0,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_482d4cd2"
+   }
   },
   {
    "objectID": "north-pointe-apartments",
@@ -3497,40 +3785,56 @@
    "address": "1230 Haslett Rd, East Lansing, MI",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.livenorthpointeapartments.com/",
+   "url": "https://livenorthpointeapartments.securecafe.com/onlineleasing/north-pointe-apartments-0/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "\\bstudios?\\b",
-      "name": "Studio",
-      "label": "Studio",
-      "beds": 0,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_76943a3b"
+   "source_id": "src_79afebca",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.livenorthpointeapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "\\bstudios?\\b",
+       "name": "Studio",
+       "label": "Studio",
+       "beds": 0,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_76943a3b"
+   }
   },
   {
    "objectID": "the-lodges",
@@ -3538,33 +3842,49 @@
    "address": "3120 Holiday Dr, Lansing, MI 48912",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.lodgesapartments.com/",
+   "url": "https://lodgesapartments.securecafe.com/onlineleasing/the-lodges/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "\\bstudios?\\b",
-      "name": "Studio",
-      "label": "Studio",
-      "beds": 0,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_5274fda3"
+   "source_id": "src_c904af04",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.lodgesapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "\\bstudios?\\b",
+       "name": "Studio",
+       "label": "Studio",
+       "beds": 0,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_5274fda3"
+   }
   },
   {
    "objectID": "the-pines",
@@ -3572,26 +3892,42 @@
    "address": "1850 Abbot Rd, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.livethepinesapartments.com/",
+   "url": "https://livethepinesapartments.securecafe.com/onlineleasing/the-pines-apartments-1/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_1fc4a97d"
+   "source_id": "src_ed58b792",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.livethepinesapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_1fc4a97d"
+   }
   },
   {
    "objectID": "olde-farm-apartments",
@@ -3599,40 +3935,56 @@
    "address": "6180 Gossard Ave, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.oldefarmapartments.com/",
+   "url": "https://oldefarmapartments.securecafe.com/onlineleasing/olde-farm-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "\\bstudios?\\b",
-      "name": "Studio",
-      "label": "Studio",
-      "beds": 0,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_ea3635b7"
+   "source_id": "src_3973fe69",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.oldefarmapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "\\bstudios?\\b",
+       "name": "Studio",
+       "label": "Studio",
+       "beds": 0,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_ea3635b7"
+   }
   },
   {
    "objectID": "burnt-tree",
@@ -3640,33 +3992,49 @@
    "address": "2430 E Burnt Tree Ln, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.burnttreeapartments.com/",
+   "url": "https://burnttreeapartments.securecafe.com/onlineleasing/burnt-tree-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_e95e73c4"
+   "source_id": "src_fab8f7db",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.burnttreeapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_e95e73c4"
+   }
   },
   {
    "objectID": "woodside-apartments",
@@ -3674,33 +4042,49 @@
    "address": "1790 Woodside Dr, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.woodsidenorthapartments.com/",
+   "url": "https://woodsidenorthapartments.securecafe.com/onlineleasing/woodside-north-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_f5e33d28"
+   "source_id": "src_29f05cbd",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.woodsidenorthapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_f5e33d28"
+   }
   },
   {
    "objectID": "stoneridge",
@@ -3708,33 +4092,49 @@
    "address": "1547 N Hagadorn Rd, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.livestoneridgeapartments.com/",
+   "url": "https://livestoneridgeapartments.securecafe.com/onlineleasing/stoneridge-apartments-1/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_06492f8e"
+   "source_id": "src_2acf1686",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.livestoneridgeapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_06492f8e"
+   }
   },
   {
    "objectID": "eastpoint-townlets",
@@ -3742,40 +4142,56 @@
    "address": "1732 Cambria Dr, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.eastpointtownlets.com/",
+   "url": "https://eastpointtownlets.securecafe.com/onlineleasing/eastpoint-townlets/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "\\bstudios?\\b",
-      "name": "Studio",
-      "label": "Studio",
-      "beds": 0,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_157236fc"
+   "source_id": "src_aecae651",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.eastpointtownlets.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "\\bstudios?\\b",
+       "name": "Studio",
+       "label": "Studio",
+       "beds": 0,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_157236fc"
+   }
   },
   {
    "objectID": "eastwind",
@@ -3783,33 +4199,49 @@
    "address": "1551 E Lansing Dr, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.liveeastwindapartments.com/",
+   "url": "https://liveeastwindapartments.securecafe.com/onlineleasing/eastwind-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_43381b41"
+   "source_id": "src_ae75dcdf",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.liveeastwindapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_43381b41"
+   }
   },
   {
    "objectID": "valley-forge",
@@ -3817,33 +4249,49 @@
    "address": "1031 W Lake Lansing Rd, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.valleyforgeapartments.com/",
+   "url": "https://valleyforgeapartments.securecafe.com/onlineleasing/valley-forge-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_95c1e3d9"
+   "source_id": "src_1b03854c",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.valleyforgeapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_95c1e3d9"
+   }
   },
   {
    "objectID": "300-grand",
@@ -3851,27 +4299,43 @@
    "address": "300 W Grand River Ave, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.live300grandapartments.com/",
+   "url": "https://live300grandapartments.securecafe.com/onlineleasing/300-grand/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent",
-      "baths": 2
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_4767b098"
+   "source_id": "src_152b27c9",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.live300grandapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent",
+       "baths": 2
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_4767b098"
+   }
   },
   {
    "objectID": "beech-townhomes",
@@ -3879,33 +4343,49 @@
    "address": "1122 Beech St, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.beechtownhomes.com/",
+   "url": "https://beechtownhomes.securecafe.com/onlineleasing/beech-townhomes/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
-     },
-     {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_cb274559"
+   "source_id": "src_4284fd31",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.beechtownhomes.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      },
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_cb274559"
+   }
   },
   {
    "objectID": "old-canton-apartments",
@@ -3913,26 +4393,42 @@
    "address": "1342 Old Canton Ln, East Lansing, MI",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.oldcantonapartments.com/",
+   "url": "https://oldcantonapartments.securecafe.com/onlineleasing/old-canton-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:4|four)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "4 Bedroom",
-      "label": "4 Bedroom",
-      "beds": 4,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_b61428f3"
+   "source_id": "src_54e3a8f2",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.oldcantonapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:4|four)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "4 Bedroom",
+       "label": "4 Bedroom",
+       "beds": 4,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_b61428f3"
+   }
   },
   {
    "objectID": "albert-apartments",
@@ -3940,26 +4436,42 @@
    "address": "551 Albert Ave, East Lansing, MI",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.livealbertapartments.com/",
+   "url": "https://livealbertapartments.securecafe.com/onlineleasing/albert-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_d109d50c"
+   "source_id": "src_a86045b6",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.livealbertapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_d109d50c"
+   }
   },
   {
    "objectID": "holiday-townhomes",
@@ -3967,26 +4479,42 @@
    "address": "3218 Holiday Dr, Lansing, MI 48912",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.liveholidaytownhomes.com/gallery",
+   "url": "https://liveholidaytownhomes.securecafe.com/onlineleasing/holiday-townhomes/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_cda76588"
+   "source_id": "src_b212b398",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.liveholidaytownhomes.com/gallery",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_cda76588"
+   }
   },
   {
    "objectID": "cambria-townhomes",
@@ -3994,26 +4522,42 @@
    "address": "1530 Cambria Dr, East Lansing, MI 48823",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.cambriatownhomes.com/gallery",
+   "url": "https://cambriatownhomes.securecafe.com/onlineleasing/cambria-townhomes/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "2 Bedroom",
-      "label": "2 Bedroom",
-      "beds": 2,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_32e04cb8"
+   "source_id": "src_4b150c6d",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.cambriatownhomes.com/gallery",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:2|two)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "2 Bedroom",
+       "label": "2 Bedroom",
+       "beds": 2,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_32e04cb8"
+   }
   },
   {
    "objectID": "1016-chester",
@@ -4057,26 +4601,42 @@
    "address": "1308 Haslett Rd, East Lansing, MI",
    "building_type": "apartment",
    "backend": "text_rows",
-   "url": "https://www.brookportapartments.com/",
+   "url": "https://brookportapartments.securecafe.com/onlineleasing/brookport-apartments/floorplans.aspx",
    "params": {
-    "fetch": "http",
+    "fetch": "render",
     "patterns": [
      {
-      "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
-      "name": "1 Bedroom",
-      "label": "1 Bedroom",
-      "beds": 1,
-      "note": "DTN site names the layout, prints no rent"
+      "pattern": "(?P<beds>\\d+) Bed - (?P<baths>[\\d.]+) Bath \\| (?:Up to )?(?P<sqft>[\\d,]+) Sq\\.Ft\\. (?P<name>[^$]{3,80}?) \\(img:.{0,200}? Starting at \\$(?P<price>[\\d,]+)(?:\\.\\d\\d)?",
+      "price_basis": "base"
      }
     ],
-    "price_basis": "base"
+    "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+    "empty_label": "floor plans page loaded; no plan priced today"
    },
-   "extractor_type": "http",
-   "source_type": "first_party_site",
+   "extractor_type": "browser",
+   "source_type": "pms_portal",
    "locked": true,
-   "locked_from": "michigan_state_complex_pins_2026-12-15",
+   "locked_from": "michigan_state_live_verified_2026-12-17",
    "detected_at": "2026-12-15",
-   "source_id": "src_93427cf1"
+   "source_id": "src_de96f247",
+   "replaced_pin": {
+    "backend": "text_rows",
+    "url": "https://www.brookportapartments.com/",
+    "params": {
+     "fetch": "http",
+     "patterns": [
+      {
+       "pattern": "(?<![$\\d])(?:1|one)\\b(?:[ ,/&-]|and|or|one|two|three|four|[1-4])*?[ -]?bed(?:room)?s?\\b",
+       "name": "1 Bedroom",
+       "label": "1 Bedroom",
+       "beds": 1,
+       "note": "DTN site names the layout, prints no rent"
+      }
+     ],
+     "price_basis": "base"
+    },
+    "source_id": "src_93427cf1"
+   }
   },
   {
    "objectID": "ambassador-apartments",

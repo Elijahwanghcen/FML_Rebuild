@@ -14372,9 +14372,88 @@
  {
   "objectID": "university-quarters",
   "canonical_name": "University Quarters",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Pets Allowed"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Off-street parking is available for your convenience",
+    "evidence_type": "stated",
+    "source_url": "https://gbatx.com/properties/university-quarters",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "our shared laundry room makes doing laundry a breeze",
+    "evidence_type": "stated",
+    "source_url": "https://gbatx.com/properties/university-quarters",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Policy: Allowed",
+    "evidence_type": "stated",
+    "source_url": "https://gbatx.com/properties/university-quarters",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Private Patio",
+    "evidence_type": "stated",
+    "source_url": "https://gbatx.com/properties/university-quarters",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "select",
+    "evidence": "A kitchen with white cabinets and stainless steel appliances",
+    "evidence_type": "seen_photo",
+    "source_url": "https://gbatx.com/properties/university-quarters",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "select",
+    "evidence": "A kitchen with wooden cabinets , granite counter tops , a stove and a refrigerator.",
+    "evidence_type": "seen_photo",
+    "source_url": "https://gbatx.com/properties/university-quarters",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "A kitchen with white cabinets , a refrigerator , a stove , and a sink.",
+    "evidence_type": "seen_photo",
+    "source_url": "https://gbatx.com/properties/university-quarters",
+    "method": "llm_read"
+   },
+   "Microwave": {
+    "status": "select",
+    "evidence": "A kitchen with a stove , microwave , refrigerator and white cabinets.",
+    "evidence_type": "seen_photo",
+    "source_url": "https://gbatx.com/properties/university-quarters",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "A bedroom with a bed and a ceiling fan",
+    "evidence_type": "seen_photo",
+    "source_url": "https://gbatx.com/properties/university-quarters",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "french-house",

@@ -3545,9 +3545,201 @@
  {
   "objectID": "aggie-station-apartments",
   "canonical_name": "Aggie Station Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Furnished Units",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Private/En-Suite Bathroom",
+    "Stainless-Steel Appliances"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "Business Center",
+    "Individual Liability Leases",
+    "On-Site Management",
+    "On-Site Parking",
+    "Roommate Matching Offered",
+    "Study Lounge (Open)"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Fitness Center",
+    "Guarantor Program",
+    "Hot Tub",
+    "Printing/Print Allowance",
+    "Rooftop Sun Deck",
+    "Swimming Pool",
+    "Valet Trash",
+    "Volleyball Court"
+   ]
+  },
+  "amenities": {
+   "Volleyball Court": {
+    "status": "present",
+    "evidence": "Sand volleyball court",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball court",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Swimming pool with hot tub and sun deck",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Swimming pool with hot tub and sun deck",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Swimming pool with hot tub and sun deck",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Fully furnished apartments",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Private/En-Suite Bathroom": {
+    "status": "present",
+    "evidence": "Private bedrooms and bathrooms",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Fully equipped kitchens with stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Hardwood-style flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Full-sized washer and dryer included",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "24-hour Academic Success Center with iMacs and free printing",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Printing/Print Allowance": {
+    "status": "present",
+    "evidence": "24-hour Academic Success Center with iMacs and free printing",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "24-hour, on-call staff",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking included",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Individual Liability Leases": {
+    "status": "present",
+    "evidence": "Individual liability leases",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Roommate Matching Offered": {
+    "status": "present",
+    "evidence": "Roommate matching powered by RoomSync",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "State-of-the-art fitness center with strength equipment, cardio machines and free weights",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "llm_read"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "24-hour Academic Success Center with iMacs and free printing",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "With on-site professional management and maintenance, and on-call staff available 24/7",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "llm_read"
+   },
+   "Valet Trash": {
+    "status": "present",
+    "evidence": "Trash included",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "llm_read"
+   },
+   "Guarantor Program": {
+    "status": "present",
+    "evidence": "All residents require a guarantor to complete the guaranty agreement.",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "llm_read"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "G2B\u00ae - High speed internet up to 1Gbps included per bed",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Covered patios available",
+    "evidence_type": "stated",
+    "source_url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "stadium-view-apartments",
@@ -5231,9 +5423,193 @@
  {
   "objectID": "the-tradition",
   "canonical_name": "The Tradition",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Dishwasher",
+    "Furnished Units",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Private/En-Suite Bathroom",
+    "Refrigerator",
+    "Smart TV Included"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Business Center",
+    "Controlled Access/Gated",
+    "Individual Liability Leases",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Roommate Matching Offered",
+    "Study Rooms (Private)"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Fitness Center",
+    "Fitness Classes/Personal Training",
+    "Game Room",
+    "Movie/Screening Room",
+    "Sauna/Steam Room",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Resort-Style Pool",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "alias_map"
+   },
+   "Study Rooms (Private)": {
+    "status": "present",
+    "evidence": "Private Study Rooms",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "alias_map"
+   },
+   "Sauna/Steam Room": {
+    "status": "present",
+    "evidence": "Sauna",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "alias_map"
+   },
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Fully Furnished Apartments",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-Unit Washer & Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Electronic Key Access",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "alias_map"
+   },
+   "Individual Liability Leases": {
+    "status": "present",
+    "evidence": "Individual Leasing",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "alias_map"
+   },
+   "Roommate Matching Offered": {
+    "status": "optional",
+    "evidence": "Roommate Matching Available",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "alias_map"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Recently Upgraded Large Central Courtyard",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "BBQ Areas with Covered Grills",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "24-Hour Penthouse Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Classes/Personal Training": {
+    "status": "present",
+    "evidence": "Group & Individual Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "Technology Center with Computer Stations",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Complimentary Starbucks Coffee Bar",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Movie/Screening Room": {
+    "status": "present",
+    "evidence": "Huge Movie Theater Room",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Club Room with Pool Tables & Shuffleboard",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "24-Hour Amazon Package Lockers",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Private/En-Suite Bathroom": {
+    "status": "present",
+    "evidence": "Individual Bathrooms for Every Bedroom",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Wired & Wireless High-Speed Internet Included",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Smart TV Included": {
+    "status": "present",
+    "evidence": "Large Flat Screen HDTVs Included",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "All New Kitchens with Fridge, Stove & Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "All New Kitchens with Fridge, Stove & Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://live12north.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "yugo-apex-college-station",
@@ -18308,9 +18684,121 @@
  {
   "objectID": "fox-meadows-apartments",
   "canonical_name": "Fox Meadows Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Ceiling Fans",
+    "Furnished Units",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Utilities Included",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "Individual Liability Leases",
+    "On-Site Parking",
+    "Pets Allowed",
+    "Roommate Matching Offered"
+   ],
+   "premium": [
+    "Storage Units"
+   ]
+  },
+  "amenities": {
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer & dryer In every home",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html",
+    "method": "alias_map"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-in closets",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-hour emergency maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html",
+    "method": "alias_map"
+   },
+   "Storage Units": {
+    "status": "optional",
+    "evidence": "Rentable storage units",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "select",
+    "evidence": "Parking lot",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/campus/fox-meadows/index.html",
+    "method": "llm_read"
+   },
+   "Roommate Matching Offered": {
+    "status": "select",
+    "evidence": "Do you match roommates? Yes, at Midtown.",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/",
+    "method": "llm_read"
+   },
+   "Internet/Cable Included": {
+    "status": "select",
+    "evidence": "Internet included at Midtown",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "select",
+    "evidence": "At Midtown, internet and water.",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/",
+    "method": "llm_read"
+   },
+   "Furnished Units": {
+    "status": "select",
+    "evidence": "furnished bedrooms (bedroom only)",
+    "evidence_type": "stated",
+    "source_url": "https://www.midtown-foxmeadows.com/",
+    "method": "llm_read"
+   },
+   "Individual Liability Leases": {
+    "status": "select",
+    "evidence": "By the bedroom (active college students) or the whole home",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.midtown-foxmeadows.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "envue-apartment",

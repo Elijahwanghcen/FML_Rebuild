@@ -1,0 +1,45 @@
+[
+ {
+  "host": "www.mapquest.com",
+  "what": "robots ban (only search engines and link previewers allowed). One page was fetched before the robots file was read; nothing from it was used.",
+  "url_example": "https://www.mapquest.com/us/ohio/apartments-at-the-yard-morrison-447615633",
+  "buildings": [
+   "ohio/morrison-building",
+   "ohio/manchester-building",
+   "ohio/devon-at-the-yard"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "www.yelp.com",
+  "what": "robots ban",
+  "url_example": "https://www.yelp.com/biz/the-anna-columbus",
+  "buildings": [
+   "ohio/the-anna-apartments",
+   "ucf/the-baldwin",
+   "arizona_state/tides-at-south"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "columbusunderground.com",
+  "what": "403",
+  "url_example": "https://columbusunderground.com/next-wave-of-jeffrey-park-apartments-to-be-completed-soon-bw1/",
+  "buildings": [
+   "ohio/legacy-at-jeffrey-park",
+   "ohio/the-sage-at-jeffrey-park",
+   "ohio/the-patent-at-jeffrey-park",
+   "ohio/iron-works-at-jeffrey-park"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "www.legacyatjeffreypark.com",
+  "what": "403 on /gallery (home page loads but shows one mixed Jeffrey Park set)",
+  "url_example": "https://www.legacyatjeffreypark.com/gallery",
+  "buildings": [
+   "ohio/legacy-at-jeffrey-park"
+  ],
+  "would_give": "photos"
+ }
+]

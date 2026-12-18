@@ -13,7 +13,10 @@
   "opens_normally_in_browser": "not tried (already refused)",
   "rents_visible": false,
   "buildings_covered": 8,
-  "other_source": "owner lookups only; not rent"
+  "other_source": "owner lookups only; not rent",
+  "status_before": null,
+  "status": "reopened",
+  "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
  },
  {
   "host": "baileyapartments.com",
@@ -21,6 +24,9 @@
   "opens_normally_in_browser": "not tried",
   "rents_visible": "unknown (search snippets show $950-$1,095 undated)",
   "buildings_covered": 1,
-  "other_source": "none found"
+  "other_source": "none found",
+  "status_before": null,
+  "status": "reopened",
+  "reopened": "2026-12-17 block_check.py: works_plain_http (UT ladder; Elijah has the owners' OK)"
  }
 ]

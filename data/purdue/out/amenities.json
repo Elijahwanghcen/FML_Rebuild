@@ -331,7 +331,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "Fully furnished with 65” SMART TV",
+    "evidence": "Fully furnished with 65\u201d SMART TV",
     "evidence_type": "stated",
     "source_url": "https://vervewestlafayette.com/features/",
     "method": "llm_read"
@@ -618,9 +618,193 @@
  {
   "objectID": "yugo-west-lafayette-river-market",
   "canonical_name": "Yugo West Lafayette River Market",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Utilities Included"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "Elevators",
+    "Individual Liability Leases",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Package Service/Lockers",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse",
+    "Roommate Matching Offered",
+    "Study Lounge (Open)"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Fitness Center",
+    "Game Room"
+   ]
+  },
+  "amenities": {
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Gym",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "TV lounge",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Coffee bar",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "Conference room",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer/dryer",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "High-speed WiFi",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevator",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet friendly",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Amazon parcel hub",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "alias_map"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "What's included Every amenity is included in your monthly rent - no add-ons, no surprises. Study",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Games room",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "High-speed WiFi",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/search",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Water included",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike",
+    "evidence_type": "implied_text",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Keycard entry",
+    "evidence_type": "implied_text",
+    "source_url": "https://yugo.com/en-us/search",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "There are laundry rooms on each floor",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-hour emergency maintenance is provided by calling the office number.",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "please contact the leasing office",
+    "evidence_type": "implied_text",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   },
+   "Individual Liability Leases": {
+    "status": "present",
+    "evidence": "An individual lease means you are only responsible for your student\u2019s space",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   },
+   "Roommate Matching Offered": {
+    "status": "present",
+    "evidence": "The roommate matching form is now part of the application process.",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   },
+   "Furnished Units": {
+    "status": "select",
+    "evidence": "Most of our apartments come furnished, but options can vary.",
+    "evidence_type": "stated",
+    "source_url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market?utm_source=Google&utm_medium=map",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-landing-apartments",
@@ -773,7 +957,7 @@
    },
    "Furnished Units": {
     "status": "optional",
-    "evidence": "We’ve partnered with CORT to provide you with the best and most affordable furniture options",
+    "evidence": "We\u2019ve partnered with CORT to provide you with the best and most affordable furniture options",
     "evidence_type": "implied_text",
     "source_url": "http://www.wabashlanding.com/",
     "method": "llm_read"
@@ -1346,7 +1530,7 @@
    },
    "Smart TV Included": {
     "status": "select",
-    "evidence": "UPGRADED 60” LED Smart TV",
+    "evidence": "UPGRADED 60\u201d LED Smart TV",
     "evidence_type": "stated",
     "source_url": "https://www.americancampus.com/student-apartments/in/west-lafayette/campus-edge-on-pierce/enhanced-floor-plans",
     "method": "llm_read"
@@ -1490,7 +1674,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "55” Smart TV",
+    "evidence": "55\u201d Smart TV",
     "evidence_type": "stated",
     "source_url": "https://huboncampus.com/west-lafayette-chauncey/floor-plans/",
     "method": "alias_map"
@@ -2321,7 +2505,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "55″ Smart TV in Every Living Room",
+    "evidence": "55\u2033 Smart TV in Every Living Room",
     "evidence_type": "stated",
     "source_url": "https://huboncampus.com/west-lafayette-state-street/amenities/",
     "method": "llm_read"
@@ -2503,7 +2687,7 @@
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "her & Dryer ﻿ Secured Entry Covered Parking Neighborhood Triple XXX Wabash La",
+    "evidence": "her & Dryer \ufeff Secured Entry Covered Parking Neighborhood Triple XXX Wabash La",
     "evidence_type": "stated",
     "source_url": "https://www.evergreencampusrentals.com/universityterrace",
     "method": "phrase"
@@ -2531,7 +2715,7 @@
    },
    "Controlled Access/Gated": {
     "status": "present",
-    "evidence": "or ON-Site Washer & Dryer ﻿ Secured Entry Covered Parking Neighborhood Triple",
+    "evidence": "or ON-Site Washer & Dryer \ufeff Secured Entry Covered Parking Neighborhood Triple",
     "evidence_type": "stated",
     "source_url": "https://www.evergreencampusrentals.com/universityterrace",
     "method": "phrase"
@@ -2633,7 +2817,7 @@
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "hour emergency maintenance Washer and dryer in each unit Large living room ﻿ Locat",
+    "evidence": "hour emergency maintenance Washer and dryer in each unit Large living room \ufeff Locat",
     "evidence_type": "stated",
     "source_url": "https://www.cv-apt.com/crestview-i",
     "method": "phrase"
@@ -5291,7 +5475,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "50” Smart TV Included",
+    "evidence": "50\u201d Smart TV Included",
     "evidence_type": "stated",
     "source_url": "https://www.lodgetrailpurdue.com/amenities",
     "method": "llm_read"
@@ -5834,7 +6018,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "Fully Furnished with 65” Smart TV Included",
+    "evidence": "Fully Furnished with 65\u201d Smart TV Included",
     "evidence_type": "stated",
     "source_url": "https://everwestlafayette.com/features/",
     "method": "llm_read"
@@ -8046,7 +8230,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "Pet rent – $35/month, per pet",
+    "evidence": "Pet rent \u2013 $35/month, per pet",
     "evidence_type": "implied_text",
     "source_url": "https://www.ramblerriverfront.com/floorplans/madeline/",
     "method": "llm_read"
@@ -8067,7 +8251,7 @@
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "Rambler’s in-house coffee shop, Daydreamer, is the perfect place for a caffeine boost",
+    "evidence": "Rambler\u2019s in-house coffee shop, Daydreamer, is the perfect place for a caffeine boost",
     "evidence_type": "stated",
     "source_url": "https://www.ramblerriverfront.com/amenities/",
     "method": "llm_read"
@@ -8088,7 +8272,7 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "Meet up in Rambler’s club lounge, featuring multiple TVs, flexible seating",
+    "evidence": "Meet up in Rambler\u2019s club lounge, featuring multiple TVs, flexible seating",
     "evidence_type": "stated",
     "source_url": "https://www.ramblerriverfront.com/amenities/",
     "method": "llm_read"
@@ -8573,7 +8757,7 @@
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "﻿ Off street parking",
+    "evidence": "\ufeff Off street parking",
     "evidence_type": "stated",
     "source_url": "https://www.cv-apt.com/crestview-riverbend",
     "method": "alias_map"
@@ -8867,7 +9051,7 @@
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "m membership, study café, and parking pass. All at a price that makes sense. Vie",
+    "evidence": "m membership, study caf\u00e9, and parking pass. All at a price that makes sense. Vie",
     "evidence_type": "stated",
     "source_url": "https://odysseyapts.com/",
     "method": "phrase"
@@ -9148,7 +9332,7 @@
   "amenities": {
    "Smart TV Included": {
     "status": "present",
-    "evidence": "55” Smart TV",
+    "evidence": "55\u201d Smart TV",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/the-muinzer-building/",
     "method": "alias_map"
@@ -9997,7 +10181,7 @@
    },
    "Sports Simulator (Other)": {
     "status": "present",
-    "evidence": "Professional soccer, baseball, football, and much more – within Anvil 38 Apartments.",
+    "evidence": "Professional soccer, baseball, football, and much more \u2013 within Anvil 38 Apartments.",
     "evidence_type": "stated",
     "source_url": "http://www.anvil38.com/amenities",
     "method": "llm_read"
@@ -10597,7 +10781,7 @@
   "amenities": {
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "steel kitchen appliances, and in-unit laundry, it’s designed to make everyday life ea",
+    "evidence": "steel kitchen appliances, and in-unit laundry, it\u2019s designed to make everyday life ea",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/conner-crossing/",
     "method": "phrase"
@@ -13361,7 +13545,7 @@
   "amenities": {
    "Fitness Center": {
     "status": "present",
-    "evidence": "ash — all inclu... Amenities: Fitness Center, Ceiling Fan, Stainless Steel ",
+    "evidence": "ash \u2014 all inclu... Amenities: Fitness Center, Ceiling Fan, Stainless Steel ",
     "evidence_type": "stated",
     "source_url": "https://titanmanagementgroup.appfolio.com/listings",
     "method": "phrase"
@@ -13382,7 +13566,7 @@
    },
    "Internet/Cable Included": {
     "status": "present",
-    "evidence": "ow! At Churchwoods, your rent includes Internet, Water, Sewage, and Trash — all inclu..",
+    "evidence": "ow! At Churchwoods, your rent includes Internet, Water, Sewage, and Trash \u2014 all inclu..",
     "evidence_type": "stated",
     "source_url": "https://titanmanagementgroup.appfolio.com/listings",
     "method": "phrase"
@@ -14170,14 +14354,14 @@
    },
    "EV Charging": {
     "status": "present",
-    "evidence": "inishes • Enhanced Security • Electric Car Charging Stations • Washer and Dryer • Video Mon",
+    "evidence": "inishes \u2022 Enhanced Security \u2022 Electric Car Charging Stations \u2022 Washer and Dryer \u2022 Video Mon",
     "evidence_type": "stated",
     "source_url": "https://www.thevibeatparamount.com/floorplans",
     "method": "phrase"
    },
    "Package Service/Lockers": {
     "status": "present",
-    "evidence": "r and Dryer • Video Monitored Package Room PROPERTY DETAILS EASY TO USE ONLINE POR",
+    "evidence": "r and Dryer \u2022 Video Monitored Package Room PROPERTY DETAILS EASY TO USE ONLINE POR",
     "evidence_type": "stated",
     "source_url": "https://www.thevibeatparamount.com/floorplans",
     "method": "phrase"
@@ -15332,7 +15516,7 @@
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "rge Windows Secured Entry Covered Parking Available Neighborhood Harry’s Choc",
+    "evidence": "rge Windows Secured Entry Covered Parking Available Neighborhood Harry\u2019s Choc",
     "evidence_type": "stated",
     "source_url": "https://www.evergreencampusrentals.com/escher",
     "method": "phrase"
@@ -15430,7 +15614,7 @@
   "amenities": {
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "s like a balcony or patio and on-site laundry, it’s easy to settle in and feel at hom",
+    "evidence": "s like a balcony or patio and on-site laundry, it\u2019s easy to settle in and feel at hom",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/the-mason/",
     "method": "phrase"
@@ -15465,7 +15649,7 @@
    },
    "Balconies": {
     "status": "present",
-    "evidence": "outines. With features like a balcony or patio and on-site laundry, it’s easy",
+    "evidence": "outines. With features like a balcony or patio and on-site laundry, it\u2019s easy",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/the-mason/",
     "method": "phrase"
@@ -15991,7 +16175,7 @@
   "amenities": {
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "yout for student living. With on-site laundry and a straightforward floor plan, it’s",
+    "evidence": "yout for student living. With on-site laundry and a straightforward floor plan, it\u2019s",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/the-pointe/",
     "method": "phrase"
@@ -16044,7 +16228,7 @@
   "amenities": {
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "ng room, updated kitchen, and in-unit laundry, there’s plenty of room to relax, study",
+    "evidence": "ng room, updated kitchen, and in-unit laundry, there\u2019s plenty of room to relax, study",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/harrison-crossing/",
     "method": "phrase"
@@ -16486,14 +16670,14 @@
   "amenities": {
    "On-Site Parking": {
     "status": "present",
-    "evidence": ", in-unit laundry, and select covered parking, it’s set up for easy, everyday living.",
+    "evidence": ", in-unit laundry, and select covered parking, it\u2019s set up for easy, everyday living.",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/woodbury/",
     "method": "phrase"
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "With features like a balcony, in-unit laundry, and select covered parking, it’s set u",
+    "evidence": "With features like a balcony, in-unit laundry, and select covered parking, it\u2019s set u",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/woodbury/",
     "method": "phrase"
@@ -16927,7 +17111,7 @@
   "amenities": {
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "ng. With a large bathroom and on-site laundry, it’s an easy, low-maintenance place to",
+    "evidence": "ng. With a large bathroom and on-site laundry, it\u2019s an easy, low-maintenance place to",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/the-wilbury/",
     "method": "phrase"
@@ -17705,7 +17889,7 @@
    },
    "Ceiling Fans": {
     "status": "present",
-    "evidence": "cony — Central air and heat — Ceiling fans — Double vanities (select plans) — Car",
+    "evidence": "cony \u2014 Central air and heat \u2014 Ceiling fans \u2014 Double vanities (select plans) \u2014 Car",
     "evidence_type": "stated",
     "source_url": "https://portledgeapartmentliving.com/floor-plans",
     "method": "phrase"
@@ -17726,7 +17910,7 @@
    },
    "Air Conditioning": {
     "status": "present",
-    "evidence": " — Private patio or balcony — Central air and heat — Ceiling fans — Double vaniti",
+    "evidence": " \u2014 Private patio or balcony \u2014 Central air and heat \u2014 Ceiling fans \u2014 Double vaniti",
     "evidence_type": "stated",
     "source_url": "https://portledgeapartmentliving.com/floor-plans",
     "method": "phrase"
@@ -20949,7 +21133,7 @@
    },
    "Controlled Access/Gated": {
     "status": "present",
-    "evidence": "or lease, hardwood floors and secure entry. If you’re looking for an apartment wit",
+    "evidence": "or lease, hardwood floors and secure entry. If you\u2019re looking for an apartment wit",
     "evidence_type": "stated",
     "source_url": "https://granitestudentliving.com/listings/reifer-unit-4/",
     "method": "phrase"
@@ -21048,7 +21232,7 @@
   "amenities": {
    "Pets Allowed": {
     "status": "present",
-    "evidence": "t choice. We’re proud to be a pet-friendly community , so your furry companions ca",
+    "evidence": "t choice. We\u2019re proud to be a pet-friendly community , so your furry companions ca",
     "evidence_type": "stated",
     "source_url": "http://thegibsononmain.com/residences",
     "method": "phrase"
@@ -24483,7 +24667,7 @@
    },
    "Balconies": {
     "status": "present",
-    "evidence": "Café-style Balcony or Patio",
+    "evidence": "Caf\u00e9-style Balcony or Patio",
     "evidence_type": "stated",
     "source_url": "https://www.richfieldwestlafayette.com/amenities",
     "method": "llm_read"
@@ -25264,28 +25448,28 @@
   "amenities": {
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": " Stainless steel appliances • In-unit washer & dryer • Modern, high-quality finishes",
+    "evidence": " Stainless steel appliances \u2022 In-unit washer & dryer \u2022 Modern, high-quality finishes",
     "evidence_type": "stated",
     "source_url": "https://granitestudentliving.com/listings/peninsula-pointe-the-harbor-limited-availability/",
     "method": "phrase"
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "lings • Granite countertops • Stainless steel appliances • In-unit washer & dryer • M",
+    "evidence": "lings \u2022 Granite countertops \u2022 Stainless steel appliances \u2022 In-unit washer & dryer \u2022 M",
     "evidence_type": "stated",
     "source_url": "https://granitestudentliving.com/listings/peninsula-pointe-the-harbor-limited-availability/",
     "method": "phrase"
    },
    "Stone/Granite Countertops": {
     "status": "present",
-    "evidence": "eaturing: • 9-foot ceilings • Granite countertops • Stainless steel appliances • In-u",
+    "evidence": "eaturing: \u2022 9-foot ceilings \u2022 Granite countertops \u2022 Stainless steel appliances \u2022 In-u",
     "evidence_type": "stated",
     "source_url": "https://granitestudentliving.com/listings/peninsula-pointe-the-harbor-limited-availability/",
     "method": "phrase"
    },
    "Package Service/Lockers": {
     "status": "present",
-    "evidence": "• Resident clubhouse • Secure package lockers • On-site vending • Thoughtfully desig",
+    "evidence": "\u2022 Resident clubhouse \u2022 Secure package lockers \u2022 On-site vending \u2022 Thoughtfully desig",
     "evidence_type": "stated",
     "source_url": "https://granitestudentliving.com/listings/peninsula-pointe-the-harbor-limited-availability/",
     "method": "phrase"
@@ -25862,7 +26046,7 @@
   "amenities": {
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "● In-Unit Washer & Dryer",
+    "evidence": "\u25cf In-Unit Washer & Dryer",
     "evidence_type": "stated",
     "source_url": "http://livecypresssquareapts.com/",
     "method": "alias_map"
@@ -26436,7 +26620,7 @@
   "amenities": {
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "like a large front porch and in-unit laundry, it’s a great space for relaxing and ha",
+    "evidence": "like a large front porch and in-unit laundry, it\u2019s a great space for relaxing and ha",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/chaunbury-ii/",
     "method": "phrase"
@@ -26491,7 +26675,7 @@
   "amenities": {
    "On-Site Parking": {
     "status": "present",
-    "evidence": "ndry in each unit, and select covered parking, it’s set up for both convenience and e",
+    "evidence": "ndry in each unit, and select covered parking, it\u2019s set up for both convenience and e",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/sunrise-2/",
     "method": "phrase"
@@ -26553,7 +26737,7 @@
   "amenities": {
    "On-Site Parking": {
     "status": "present",
-    "evidence": "ndry in each unit, and select covered parking, it’s designed to keep everyday living",
+    "evidence": "ndry in each unit, and select covered parking, it\u2019s designed to keep everyday living",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/sunrise-3/",
     "method": "phrase"
@@ -26713,7 +26897,7 @@
    },
    "Balconies": {
     "status": "present",
-    "evidence": "living. With features like a private balcony and a roomy half bath, there’s extra sp",
+    "evidence": "living. With features like a private balcony and a roomy half bath, there\u2019s extra sp",
     "evidence_type": "stated",
     "source_url": "https://www.muinzerclosetocampus.com/properties/sunrise-5/",
     "method": "phrase"
@@ -27900,7 +28084,7 @@
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "y bus stop ﻿ Dishwasher ﻿ Washer & dryer in 2 bedroom units 5 minute walk to Kra",
+    "evidence": "y bus stop \ufeff Dishwasher \ufeff Washer & dryer in 2 bedroom units 5 minute walk to Kra",
     "evidence_type": "stated",
     "source_url": "https://www.cv-apt.com/crestview-ii",
     "method": "phrase"

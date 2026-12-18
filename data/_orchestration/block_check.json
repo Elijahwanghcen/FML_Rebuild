@@ -1,0 +1,2234 @@
+[
+ {
+  "host": "24longview.com",
+  "url": "https://www.24longview.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "544union.securecafe.com",
+  "url": "https://544union.securecafe.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "568union.securecafe.com",
+  "url": "https://568union.securecafe.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "7deynyc.securecafe.com",
+  "url": "https://7deynyc.securecafe.com/",
+  "steps": {
+   "http_ua": "challenge_or_empty",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "adamscameron.com",
+  "url": "https://adamscameron.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: FORBIDDEN",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "alginny.com",
+  "url": "https://alginny.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "allinmiami.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "americancampus.com",
+  "url": "https://www.americancampus.com/student-apartments/tx/college-station/aggie-station",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "amli.com",
+  "url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "amymelesky.jlarealty.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "aquahousenyc.securecafe.com",
+  "url": "https://aquahousenyc.securecafe.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "ariumliving.com",
+  "url": "https://ariumliving.com/orlando-fl/mission-bay/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "baileyapartments.com",
+  "url": "https://baileyapartments.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "bestofluxuryrealty.com",
+  "url": "https://bestofluxuryrealty.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "bexrealty.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "bhsusa.com",
+  "url": "https://bhsusa.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "blvdwestapartments.com",
+  "url": "https://blvdwestapartments.com/",
+  "steps": {
+   "http_ua": "<urlopen error timed out>",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "michigan_state/BLVD West Apartments",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "bonavistamgmt.securecafe.com",
+  "url": "https://bonavistamgmt.securecafe.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "brianstephens.org",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "brickellsold.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "broadviewcolumbus.com",
+  "url": "https://www.broadviewcolumbus.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "brokerone.io ",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "canterburyct.prospectportal.com",
+  "url": "https://canterburyct.prospectportal.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "castlepointeapartments.com",
+  "url": "https://castlepointeapartments.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "michigan_state/Castle Pointe Apartments",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "ccfj.net",
+  "url": "https://ccfj.net/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "century21cariotirealestate.com",
+  "url": "https://century21cariotirealestate.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "cervera.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "champaigncountyil.gov (assessor) and champaignil.gov",
+  "url": "https://champaigncountyil.gov/",
+  "steps": {
+   "http_ua": "challenge_or_empty",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "championsgaterealestate.com",
+  "url": "https://championsgaterealestate.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "choosefoundation.com",
+  "url": "https://choosefoundation.com/the-tower/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "coldwellbankerhomes.com, exprealty.com, neighborhoods.com, avantiway.com, brickell.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "collegemanor.org",
+  "url": "http://collegemanor.org/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "collegeparkatmidtown.com",
+  "url": "https://www.collegeparkatmidtown.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "commonsonlemon.com",
+  "url": "http://www.commonsonlemon.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "compass.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "contactplatinum.com",
+  "url": "https://contactplatinum.com/properties/listing/SEF/A12083179/Miami/3408-SW-112th-Avenue-6-6",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "coolidgeplacetownhomes.com",
+  "url": "https://coolidgeplacetownhomes.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "corcoran.com",
+  "url": "https://corcoran.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "dealflowrealty.realgeeks.com ",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "dienerproperties.com",
+  "url": "https://dienerproperties.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "eagle86fleet.com",
+  "url": "https://eagle86fleet.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "echofineproperties.com",
+  "url": "https://echofineproperties.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "ecorp.azcc.gov",
+  "url": "https://ecorp.azcc.gov/",
+  "steps": {
+   "http_ua": "challenge_or_empty",
+   "curl": "200 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "edinarealty.com",
+  "url": "https://edinarealty.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "fireproofshortnorth.com",
+  "url": "https://fireproofshortnorth.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "firstchoicegainesville.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "flatzliving.com",
+  "url": "https://flatzliving.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "florida-condo-associations.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "floridacommunitynetwork.net",
+  "url": "https://floridacommunitynetwork.net/",
+  "steps": {
+   "http_ua": "challenge_or_empty",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "floridaluxrealestate.com",
+  "url": "https://floridaluxrealestate.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "floridaluxrealestate.com (property pages)",
+  "url": "https://floridaluxrealestate.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "gardenviewapthomes.com",
+  "url": "https://www.gardenviewapthomes.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "gbatx.com",
+  "url": "https://gbatx.com/properties/university-quarters",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "globaltyinvestment.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "granitestudentliving.com",
+  "url": "https://granitestudentliving.com/listings/zias-place-unit-3/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "hamiltontraceapartments.com",
+  "url": "https://www.hamiltontraceapartments.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "michigan_state/Hamilton Trace Apartments",
+    "tries": []
+   },
+   {
+    "building": "michigan_state/hamilton-trace-apartments",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "hamptonmgt.com",
+  "url": "https://hamptonmgt.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "hannahloftstownhomes.prospectportal.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "hiddentreeapartments.com",
+  "url": "https://www.hiddentreeapartments.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "michigan_state/Hidden Tree Apartments",
+    "tries": []
+   },
+   {
+    "building": "michigan_state/hidden-tree-apartments",
+    "tries": [
+     {
+      "how": "detect g5_sniff",
+      "status": "no_matching_xhr",
+      "rows": 0,
+      "priced": 0
+     }
+    ]
+   }
+  ],
+  "pms_result": "pms_no_rows"
+ },
+ {
+  "host": "hoa.texas.gov",
+  "url": "https://hoa.texas.gov/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "homesteadel.com",
+  "url": "https://homesteadel.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "howellbranchcove.com",
+  "url": "https://www.howellbranchcove.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "ucf/howell-branch-cove-apartments",
+    "tries": [
+     {
+      "how": "pin rentcafe_cards",
+      "status": "ok",
+      "rows": 1,
+      "priced": 0
+     }
+    ]
+   }
+  ],
+  "pms_result": "pms_layouts_only"
+ },
+ {
+  "host": "huboncampus.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "hudsonateastapts.com",
+  "url": "https://hudsonateastapts.com/",
+  "steps": {
+   "http_ua": "HTTP Error 301: The HTTP server returned a redirect error th",
+   "curl": "301 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "ucf/hudson-at-east",
+    "tries": [
+     {
+      "how": "pin sightmap",
+      "status": "ok",
+      "rows": 63,
+      "priced": 0
+     }
+    ]
+   }
+  ],
+  "pms_result": "pms_layouts_only"
+ },
+ {
+  "host": "huskyplace.prospectportal.com",
+  "url": "https://huskyplace.prospectportal.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "joshdotoligroup.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "kulle.prospectportal.com",
+  "url": "https://kulle.prospectportal.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "larkcentralflorida.com",
+  "url": "https://larkcentralflorida.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "leeandassociatespm.com",
+  "url": "https://www.leeandassociatespm.com/property",
+  "steps": {
+   "http_ua": "HTTP Error 404: Not Found",
+   "curl": "404 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "lenoxcorner.com",
+  "url": "https://lenoxcorner.com/",
+  "steps": {
+   "http_ua": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "curl": "200 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "live12north.com",
+  "url": "https://live12north.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "liveatashtonlake.com",
+  "url": "https://liveatashtonlake.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "liveatcollegestation.com",
+  "url": "https://www.liveatcollegestation.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "liveatharper.com",
+  "url": "https://www.liveatharper.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "liveathillcrestvillage.com",
+  "url": "http://liveathillcrestvillage.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "liveatstation21.com",
+  "url": "https://www.liveatstation21.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "livebluespruceapartments.com",
+  "url": "https://livebluespruceapartments.com/",
+  "steps": {
+   "http_ua": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "livecampusvillage.com",
+  "url": "https://livecampusvillage.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "livesakara.com",
+  "url": "https://livesakara.com/",
+  "steps": {
+   "http_ua": "<urlopen error [Errno 8] nodename nor servname provided, or ",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "arizona_state/sakara-villas-at-tempe",
+    "tries": [
+     {
+      "how": "pin appfolio_units",
+      "status": "ok",
+      "rows": 5,
+      "priced": 0
+     }
+    ]
+   }
+  ],
+  "pms_result": "pms_layouts_only"
+ },
+ {
+  "host": "liveshorehaven.com",
+  "url": "https://www.liveshorehaven.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "liveskyvue.com",
+  "url": "https://liveskyvue.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "livesonnenblick.com",
+  "url": "https://livesonnenblick.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "1485 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "ohio_state/sonnenblick-apartments",
+    "tries": [
+     {
+      "how": "pin krg_units",
+      "status": "ok",
+      "rows": 6,
+      "priced": 0
+     }
+    ]
+   }
+  ],
+  "pms_result": "pms_layouts_only"
+ },
+ {
+  "host": "livetheaubrey.com",
+  "url": "https://www.livetheaubrey.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "livingny.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "livingpremises.com",
+  "url": "https://livingpremises.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "lykenscompanies.com",
+  "url": "https://lykenscompanies.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "mercedeshernandez.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "meridianplaceapartments.prospectportal.com",
+  "url": "https://meridianplaceapartments.prospectportal.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "miami.manhattanmiami.com",
+  "url": "https://miami.manhattanmiami.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "miamipropertymanagement.com (bahia property management)",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "midtown-foxmeadows.com",
+  "url": "https://www.midtown-foxmeadows.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "miradorrealestate.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "moderariosalado.com",
+  "url": "https://www.moderariosalado.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "motorwheellofts.prospectportal.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "mrdapartments.com",
+  "url": "https://mrdapartments.com/",
+  "steps": {
+   "http_ua": "<urlopen error timed out>",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "michigan_state/MRD Apartments",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "mth.appfolio.com",
+  "url": "https://mth.appfolio.com/listings",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "nemoketrailsapartments.com",
+  "url": "https://nemoketrailsapartments.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "michigan_state/Nemoke Trails Apartments",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "nevesgroup.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "nordicrealestate.prospectportal.com",
+  "url": "https://nordicrealestate.prospectportal.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "nortetownlakeapartments.com",
+  "url": "https://www.nortetownlakeapartments.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "northview.sdes.ucf.edu",
+  "url": "https://northview.sdes.ucf.edu/",
+  "steps": {
+   "http_ua": "<urlopen error [Errno 8] nodename nor servname provided, or ",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "ucf/northview",
+    "tries": [
+     {
+      "how": "pin rates_table_rows",
+      "status": "ok",
+      "rows": 3,
+      "priced": 0
+     }
+    ]
+   }
+  ],
+  "pms_result": "pms_layouts_only"
+ },
+ {
+  "host": "novobroadway.com",
+  "url": "https://www.novobroadway.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "oldrowon12th.com",
+  "url": "https://www.oldrowon12th.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "onestoprealty (one stop realty)",
+  "url": null,
+  "steps": {},
+  "result": "no_url",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "ovationattempe.com",
+  "url": "https://www.ovationattempe.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "oviedogrove.com",
+  "url": "https://oviedogrove.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "panfloridarealty.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "parksideaptsaz.com",
+  "url": "https://www.parksideaptsaz.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "parkviewon5th.com",
+  "url": "https://www.parkviewon5th.com/",
+  "steps": {
+   "http_ua": "HTTP Error 500: Internal Server Error",
+   "curl": "500 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "arizona_state/parkview-on-5th",
+    "tries": [
+     {
+      "how": "pin plan_gallery",
+      "status": "ok",
+      "rows": 4,
+      "priced": 0
+     }
+    ]
+   }
+  ],
+  "pms_result": "pms_layouts_only"
+ },
+ {
+  "host": "polancoscottsdale.com",
+  "url": "https://www.polancoscottsdale.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "premiermiamilife.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "primehousinggroup.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "primemanagementllcstatecollege.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "raleighhouseapts.com",
+  "url": "https://raleighhouseapts.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "raveis.com, goldpenrealty.com, realestateempire.com, remaxselectgroup.com, berehomes.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "reallistingagent.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "rebonus.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "regattapointecondos.com",
+  "url": "https://regattapointecondos.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "registry (see note)",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "rent-eliwintersprings.com",
+  "url": "https://www.rent-eliwintersprings.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "ridgeon34th.com",
+  "url": "https://www.ridgeon34th.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "rpmmiami.com (real property management miami)",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "search.sunbiz.org",
+  "url": "https://search.sunbiz.org/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "securecafe.com (lease portals of dtn management) and dtnmgt.com",
+  "url": "https://securecafe.com/",
+  "steps": {
+   "http_ua": "<urlopen error [Errno 8] nodename nor servname provided, or ",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "michigan_state/1016 Chester",
+    "tries": []
+   },
+   {
+    "building": "michigan_state/300 Grand",
+    "tries": []
+   },
+   {
+    "building": "michigan_state/Albert Apartments",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "serhant.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "soleil.prospectportal.com",
+  "url": "https://soleil.prospectportal.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "soleilapartments.com",
+  "url": "https://soleilapartments.com/",
+  "steps": {
+   "http_ua": "challenge_or_empty",
+   "curl": "200 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "somersetsquareapartments.com",
+  "url": "https://www.somersetsquareapartments.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "sparqonrio.com",
+  "url": "https://www.sparqonrio.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "stoddardlivingcenter.com",
+  "url": "https://stoddardlivingcenter.com/",
+  "steps": {
+   "http_ua": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "michigan_state/Stoddard Student Living Center",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "stonehedgemi.prospectportal.com",
+  "url": "https://stonehedgemi.prospectportal.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "subdivisions.com, langrealty.com, adamscameron.com",
+  "url": "https://subdivisions.com,/",
+  "steps": {
+   "http_ua": "<urlopen error [Errno 8] nodename nor servname provided, or ",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "tempevillaapts.com",
+  "url": "https://www.tempevillaapts.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "the-farmeravelofts.com",
+  "url": "https://the-farmeravelofts.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "theaveapartments.com",
+  "url": "https://www.theaveapartments.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "thecapitolliving.com",
+  "url": "https://thecapitolliving.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "thecesariogroup.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "theguildcolumbus.com",
+  "url": "https://www.theguildcolumbus.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "thehiveredriver.com",
+  "url": "https://www.thehiveredriver.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "thehowellnyc.securecafe.com",
+  "url": "https://thehowellnyc.securecafe.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "nyu/The Howell",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "themurraynyc.com",
+  "url": "https://themurraynyc.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "thequarterseastlansing.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "theresidencesonash.com",
+  "url": "https://theresidencesonash.com/",
+  "steps": {
+   "http_ua": "<urlopen error timed out>",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "theviewoncollins.com",
+  "url": "https://theviewoncollins.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "thsld.com (threshold property management)",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "tivoliorlando.com",
+  "url": "https://www.tivoliorlando.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "trapperscoveapts.com",
+  "url": "https://trapperscoveapts.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "trovitario.com",
+  "url": "https://www.trovitario.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "ugroupcu.com",
+  "url": "https://ugroupcu.com/property-details/1404-s-lincoln-urbana",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "universityparkapartments.net",
+  "url": "https://www.universityparkapartments.net/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "universityrents.com",
+  "url": "https://universityrents.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "universitytrailcondominium.com",
+  "url": "https://universitytrailcondominium.com/",
+  "steps": {
+   "http_ua": "challenge_or_empty",
+   "curl": "200 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "uptowngainesville.com",
+  "url": "https://www.uptowngainesville.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "uptownrealtyaustin.com",
+  "url": "https://uptownrealtyaustin.com/communities/vanderbilt_condos/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "valenciaparkapartments.net",
+  "url": "https://www.valenciaparkapartments.net/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "vonbroadway.com",
+  "url": "https://vonbroadway.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "wagsrealestate.com",
+  "url": "https://wagsrealestate.com/property/the-windsor-apartments/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "weichert.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "west6th.com",
+  "url": "https://www.west6th.com//",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "westernwealthcommunities.com",
+  "url": "https://www.westernwealthcommunities.com/apartments/az/tempe/s-rural-rd",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "windermere-pm.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "windmillpointcondos.com",
+  "url": "https://windmillpointcondos.com/",
+  "steps": {
+   "http_ua": "<urlopen error [Errno 8] nodename nor servname provided, or ",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "ucf/windmill-point",
+    "tries": [
+     {
+      "how": "pin realtor_unit_pages",
+      "status": "ok",
+      "rows": 1,
+      "priced": 0
+     }
+    ]
+   }
+  ],
+  "pms_result": "pms_layouts_only"
+ },
+ {
+  "host": "www.21west.com",
+  "url": "https://www.21west.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.351marinjc.com",
+  "url": "https://www.351marinjc.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.42streetapartment.com",
+  "url": "https://www.42streetapartment.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.485marin.com",
+  "url": "https://www.485marin.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.adelenyc.com",
+  "url": "https://www.adelenyc.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.anagramgramercy.com",
+  "url": "https://www.anagramgramercy.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.athomeapartments.com",
+  "url": "https://www.athomeapartments.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.badercompanies.com",
+  "url": "https://www.badercompanies.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.bhsusa.com",
+  "url": "https://www.bhsusa.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.brickworkproperties.com",
+  "url": "https://www.brickworkproperties.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.circagreenlake.com",
+  "url": "https://www.circagreenlake.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.coldwellbankerhomes.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.compass.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.condosingainesville.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.copperleafnorthgate.com",
+  "url": "https://www.copperleafnorthgate.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.corcoran.com",
+  "url": "https://www.corcoran.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.corner63apartments.com",
+  "url": "https://www.corner63apartments.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "washington/Corner 63",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "www.cosmopolitanapartments.net",
+  "url": "https://www.cosmopolitanapartments.net/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.cozeflats.com",
+  "url": "https://www.cozeflats.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.elliman.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.greenlakeparkplace.com",
+  "url": "https://www.greenlakeparkplace.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.grovepointe.com",
+  "url": "https://www.grovepointe.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.helixandellipse.com",
+  "url": "https://www.helixandellipse.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.hlres.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.housingforhuskies.com",
+  "url": "https://www.housingforhuskies.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.hrirentals.com (hagan realty)",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.hubbnyc.com",
+  "url": "https://www.hubbnyc.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.kwnyc.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.liveataria7platt.com",
+  "url": "https://www.liveataria7platt.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.liveatarianyc.com",
+  "url": "https://www.liveatarianyc.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.liveatnordheimcourt.com",
+  "url": "https://www.liveatnordheimcourt.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.liveatonewestnyc.com",
+  "url": "https://www.liveatonewestnyc.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.liveatprism.com",
+  "url": "https://www.liveatprism.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.liveatstonehedgeapts.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.liveattimberlakeapts.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.londonterrace.com",
+  "url": "https://www.londonterrace.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.luxeatmeridian.com",
+  "url": "https://www.luxeatmeridian.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.malloyapts.com",
+  "url": "https://www.malloyapts.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "washington/Malloy Apartment Homes",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "www.manhattanresidentialnyc.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.mapquest.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.miamidade.gov",
+  "url": "https://www.miamidade.gov/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.moderanorthgateseattle.com",
+  "url": "https://www.moderanorthgateseattle.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.mytwinoakshome.com",
+  "url": "https://www.mytwinoakshome.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.nestseekers.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.nordicinv.com",
+  "url": "https://www.nordicinv.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.nwrenting.com",
+  "url": "https://www.nwrenting.com/",
+  "steps": {
+   "http_ua": "<urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecogn",
+   "curl": "000 blocked",
+   "chrome": "0 bytes"
+  },
+  "result": "dead_or_empty",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "washington/U-710 Apartments",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "www.on-site.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.panamequities.com",
+  "url": "https://www.panamequities.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.parsonageuw.com",
+  "url": "https://www.parsonageuw.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.priscillastandish.com",
+  "url": "https://www.priscillastandish.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.radfordcourtliving.com",
+  "url": "https://www.radfordcourtliving.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.raveis.com",
+  "url": "https://www.raveis.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.realnewyork.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.rentcafe.com",
+  "url": "https://www.rentcafe.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.reoflats.com",
+  "url": "https://www.reoflats.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "washington/REO Flats",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "www.savvygainesville.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.sundodgerseattle.com",
+  "url": "https://www.sundodgerseattle.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "washington/Sundodger Apartments",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "www.swamprentals.com",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.theaccoladeudistrict.com",
+  "url": "https://www.theaccoladeudistrict.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.thebretonapts.com",
+  "url": "https://www.thebretonapts.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.thecorydon.com",
+  "url": "https://www.thecorydon.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.thegiovanni.com",
+  "url": "https://www.thegiovanni.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.theludlownyc.com (bozzuto)",
+  "result": "policy_only_not_fetched"
+ },
+ {
+  "host": "www.themargobk.com",
+  "url": "https://www.themargobk.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.thepaxtonbk.com",
+  "url": "https://www.thepaxtonbk.com/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.theryderseattle.com",
+  "url": "https://www.theryderseattle.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.theubuilding.com",
+  "url": "https://www.theubuilding.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.toftrees.net",
+  "url": "https://www.toftrees.net/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.travigneapartments.com",
+  "url": "https://www.travigneapartments.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked",
+   "chrome": "challenge: captcha"
+  },
+  "result": "needs_person",
+  "checked": "2026-12-17",
+  "pms": [
+   {
+    "building": "washington/TraVigne on Eleventh Avenue",
+    "tries": []
+   }
+  ],
+  "pms_result": "no_pin_or_pages"
+ },
+ {
+  "host": "www.udistrict.apartments",
+  "url": "https://www.udistrict.apartments/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.violettonmelrose.com",
+  "url": "https://www.violettonmelrose.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.websterapartments.org",
+  "url": "https://www.websterapartments.org/",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "www.windermere.com",
+  "url": "https://www.windermere.com/",
+  "steps": {
+   "http_ua": "HTTP Error 403: Forbidden",
+   "curl": "403 blocked"
+  },
+  "result": "works_scrape_chrome",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "yugo.com",
+  "url": "https://yugo.com/en-us/global/united-states-of-america/west-lafayette-in/yugo-west-lafayette-river-market",
+  "steps": {
+   "http_ua": "ok"
+  },
+  "result": "works_plain_http",
+  "checked": "2026-12-17"
+ },
+ {
+  "host": "zilbert.com",
+  "result": "policy_only_not_fetched"
+ }
+]

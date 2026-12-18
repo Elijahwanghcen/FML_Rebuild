@@ -44,6 +44,7 @@ def apply():
         c = f.parent.name; D = json.load(open(f)); p = DATA / c / "out/photos.json"; out = json.load(open(p)); ids = {b["objectID"] for b in json.load(open(DATA / c / "out/buildings.json"))}; n = 0
         for k, v in D.items():
             if k not in ids: print("not in buildings:", c, k); continue
+            if not v: continue   # every pick dropped by eye (2026-12-17: an empty list crashed the cover line)
             e = out.setdefault(k, {"candidates": 0, "cover": None, "gallery": []}); g = e["gallery"] = [x for x in e["gallery"] or [] if not x.get("wide")]; have = {norm(x["src"]) for x in g}; o0 = any(re.search("exterior|building|outside|aerial|entrance|sign", x.get("title") or "", re.I) for x in g)
             add = [{**{a: x[a] for a in ("src", "title", "source_page", "w", "h", "certainty", "source")}, **({"listing_site": True} if x.get("listing_site") else {}), "wide": True} for x in v if norm(x["src"]) not in have][:CAP - len(g)]; g += add; n += len(add)
             if g and (not e.get("cover") or (not o0 and v[0]["outside"])): e["cover"] = v[0]["src"] if v[0]["outside"] else (e.get("cover") or g[0]["src"])

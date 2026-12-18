@@ -452,7 +452,7 @@
    },
    "Private/En-Suite Bathroom": {
     "status": "present",
-    "evidence": "a fully equipped kitchen, private bathroom, and cozy living space—all",
+    "evidence": "a fully equipped kitchen, private bathroom, and cozy living space\u2014all",
     "evidence_type": "stated",
     "source_url": "https://www.700washington.com/",
     "method": "phrase_rule"
@@ -466,7 +466,7 @@
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "and Dryers for Hassle-Free Laundry 42” TV in Living Room for",
+    "evidence": "and Dryers for Hassle-Free Laundry 42\u201d TV in Living Room for",
     "evidence_type": "stated",
     "source_url": "https://www.700washington.com/amenities/",
     "method": "phrase_rule"
@@ -1109,7 +1109,7 @@
    },
    "Fitness Center": {
     "status": "present",
-    "evidence": "24-Hour Fitness Center featuring Peloton® Bikes",
+    "evidence": "24-Hour Fitness Center featuring Peloton\u00ae Bikes",
     "evidence_type": "stated",
     "source_url": "https://livesolhaus.com/amenities/",
     "method": "llm_read"
@@ -1585,7 +1585,7 @@
    },
    "Individual Liability Leases": {
     "status": "present",
-    "evidence": "An individual lease means you are only responsible for your student’s space",
+    "evidence": "An individual lease means you are only responsible for your student\u2019s space",
     "evidence_type": "stated",
     "source_url": "https://yugo.com/en-us/global/united-states-of-america/minneapolis-mn/minneapolis-the-sydney/",
     "method": "llm_read"
@@ -3440,7 +3440,7 @@
    },
    "Internet/Cable Included": {
     "status": "present",
-    "evidence": "G2B® High speed internet up to 1 Gbps included per bed",
+    "evidence": "G2B\u00ae High speed internet up to 1 Gbps included per bed",
     "evidence_type": "stated",
     "source_url": "https://www.americancampus.com/student-apartments/mn/minneapolis/grandmarc-seven-corners",
     "method": "llm_read"
@@ -3658,7 +3658,7 @@
    },
    "Hardwood/Laminate Floors": {
     "status": "present",
-    "evidence": "Hygienic quarry tile floors — no carpet stains, no mold",
+    "evidence": "Hygienic quarry tile floors \u2014 no carpet stains, no mold",
     "evidence_type": "implied_text",
     "source_url": "https://www.elmwood-properties.com/amenities",
     "method": "llm_read"
@@ -3762,7 +3762,7 @@
    },
    "Hardwood/Laminate Floors": {
     "status": "present",
-    "evidence": "Hygienic quarry tile floors — no carpet stains, no mold",
+    "evidence": "Hygienic quarry tile floors \u2014 no carpet stains, no mold",
     "evidence_type": "implied_text",
     "source_url": "https://www.elmwood-properties.com/amenities",
     "method": "llm_read"
@@ -4167,7 +4167,7 @@
    },
    "Smart TV Included": {
     "status": "select",
-    "evidence": "elegant living room with 60” Smart TV and sound bar",
+    "evidence": "elegant living room with 60\u201d Smart TV and sound bar",
     "evidence_type": "seen_photo",
     "source_url": "https://www.hubminneapolis.com/minneapolis/hub-minneapolis/student/",
     "method": "llm_read"
@@ -5080,7 +5080,7 @@
    },
    "Elevators": {
     "status": "present",
-    "evidence": "Dinkytown’s tallest and most iconic co-op",
+    "evidence": "Dinkytown\u2019s tallest and most iconic co-op",
     "evidence_type": "implied_text",
     "source_url": "https://riverton.org/chateau",
     "method": "llm_read"
@@ -6638,7 +6638,7 @@
    },
    "Package Service/Lockers": {
     "status": "present",
-    "evidence": "Luxer One — Keep your packages organized and ready for pickup.",
+    "evidence": "Luxer One \u2014 Keep your packages organized and ready for pickup.",
     "evidence_type": "stated",
     "source_url": "https://www.linkliving.com/",
     "method": "llm_read"
@@ -8213,7 +8213,7 @@
   "amenities": {
    "Study Rooms (Private)": {
     "status": "present",
-    "evidence": "​Study Room",
+    "evidence": "\u200bStudy Room",
     "evidence_type": "stated",
     "source_url": "https://www.1301university.com/amenities.html",
     "method": "alias_map"
@@ -8625,28 +8625,28 @@
    },
    "Study Lounge (Open)": {
     "status": "present",
-    "evidence": "• Collaborative Work & Study Spaces with Wi-Fi • Wi-Fi in all Common Areas",
+    "evidence": "\u2022 Collaborative Work & Study Spaces with Wi-Fi \u2022 Wi-Fi in all Common Areas",
     "evidence_type": "stated",
     "source_url": "https://gogopher.appfolio.com/listings/detail/e62898ba-1952-4f5d-a9ff-ed7f32c2e57d",
     "method": "phrase_rule"
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "• Package Delivery System • Off Street Parking • Indoor Bicycle Storage •",
+    "evidence": "\u2022 Package Delivery System \u2022 Off Street Parking \u2022 Indoor Bicycle Storage \u2022",
     "evidence_type": "stated",
     "source_url": "https://gogopher.appfolio.com/listings/detail/e62898ba-1952-4f5d-a9ff-ed7f32c2e57d",
     "method": "phrase_rule"
    },
    "BBQ/Grill Stations": {
     "status": "present",
-    "evidence": "Community Kitchens, Outdoor Grilling & Deck Space • Eco-friendly rooftop",
+    "evidence": "Community Kitchens, Outdoor Grilling & Deck Space \u2022 Eco-friendly rooftop",
     "evidence_type": "stated",
     "source_url": "https://gogopher.appfolio.com/listings/detail/e62898ba-1952-4f5d-a9ff-ed7f32c2e57d",
     "method": "phrase_rule"
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "paint & low-flow fixtures • Stainless Steel, Energy-Star Appliances & Utilities •",
+    "evidence": "paint & low-flow fixtures \u2022 Stainless Steel, Energy-Star Appliances & Utilities \u2022",
     "evidence_type": "stated",
     "source_url": "https://gogopher.appfolio.com/listings/detail/e62898ba-1952-4f5d-a9ff-ed7f32c2e57d",
     "method": "phrase_rule"
@@ -8786,28 +8786,28 @@
   "amenities": {
    "Furnished Units": {
     "status": "present",
-    "evidence": "● Fully furnished apartments",
+    "evidence": "\u25cf Fully furnished apartments",
     "evidence_type": "stated",
     "source_url": "https://www.liveuniversitycommons.com/",
     "method": "alias_map"
    },
    "Private/En-Suite Bathroom": {
     "status": "optional",
-    "evidence": "● Private bedrooms and bathrooms available",
+    "evidence": "\u25cf Private bedrooms and bathrooms available",
     "evidence_type": "stated",
     "source_url": "https://www.liveuniversitycommons.com/",
     "method": "alias_map"
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "● Full-sized washer and dryer included",
+    "evidence": "\u25cf Full-sized washer and dryer included",
     "evidence_type": "stated",
     "source_url": "https://www.liveuniversitycommons.com/",
     "method": "alias_map"
    },
    "Hardwood/Laminate Floors": {
     "status": "present",
-    "evidence": "● Hardwood-style flooring",
+    "evidence": "\u25cf Hardwood-style flooring",
     "evidence_type": "stated",
     "source_url": "https://www.liveuniversitycommons.com/",
     "method": "alias_map"
@@ -9369,7 +9369,7 @@
    },
    "Balconies": {
     "status": "select",
-    "evidence": "Balcony* ﻿",
+    "evidence": "Balcony* \ufeff",
     "evidence_type": "stated",
     "source_url": "https://riverton.org/marcy-park",
     "method": "alias_map"
@@ -9949,7 +9949,7 @@
   "amenities": {
    "On-Site Parking": {
     "status": "present",
-    "evidence": "utilities) with option for off-street parking ($90/mo.) What is a Co-op? ↗ Housing",
+    "evidence": "utilities) with option for off-street parking ($90/mo.) What is a Co-op? \u2197 Housing",
     "evidence_type": "stated",
     "source_url": "https://studentscoop.org/",
     "method": "phrase_rule"
@@ -10138,7 +10138,7 @@
    },
    "Recycling": {
     "status": "present",
-    "evidence": "Indoor Trash/Recycling Access – you don’t even have to go outside for this!",
+    "evidence": "Indoor Trash/Recycling Access \u2013 you don\u2019t even have to go outside for this!",
     "evidence_type": "stated",
     "source_url": "https://freundhaus.com/amenities/",
     "method": "llm_read"
@@ -10187,7 +10187,7 @@
    },
    "Study Rooms (Private)": {
     "status": "present",
-    "evidence": "If you need quiet space for studying, you’ve got that too!",
+    "evidence": "If you need quiet space for studying, you\u2019ve got that too!",
     "evidence_type": "implied_text",
     "source_url": "https://www.freundhaus.com/",
     "method": "llm_read"
@@ -10255,7 +10255,7 @@
    },
    "Fitness Center": {
     "status": "present",
-    "evidence": "﻿ HOME! Get Fit Remodeled fitness center Community Amenities Providing",
+    "evidence": "\ufeff HOME! Get Fit Remodeled fitness center Community Amenities Providing",
     "evidence_type": "stated",
     "source_url": "https://sevencorners.trellismn.org/",
     "method": "phrase_rule"
@@ -12037,14 +12037,14 @@
   "amenities": {
    "Fitness Center": {
     "status": "present",
-    "evidence": "Luna’s 24-hour fitness center",
+    "evidence": "Luna\u2019s 24-hour fitness center",
     "evidence_type": "stated",
     "source_url": "https://www.lunaminneapolis.com/",
     "method": "llm_read"
    },
    "Pet Spa/Grooming": {
     "status": "present",
-    "evidence": "Luna’s pet spa, fenced-in dog run",
+    "evidence": "Luna\u2019s pet spa, fenced-in dog run",
     "evidence_type": "stated",
     "source_url": "https://www.lunaminneapolis.com/",
     "method": "llm_read"
@@ -12058,7 +12058,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "Dogs live a happy life with Luna’s pet spa, fenced-in dog run",
+    "evidence": "Dogs live a happy life with Luna\u2019s pet spa, fenced-in dog run",
     "evidence_type": "implied_text",
     "source_url": "https://www.lunaminneapolis.com/",
     "method": "llm_read"
@@ -12093,7 +12093,7 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "relaxing for game night in Luna’s Community Lounge",
+    "evidence": "relaxing for game night in Luna\u2019s Community Lounge",
     "evidence_type": "stated",
     "source_url": "https://www.lunaminneapolis.com/",
     "method": "llm_read"
@@ -12378,7 +12378,7 @@
  },
  {
   "objectID": "coze-flats",
-  "canonical_name": "Cozē Flats",
+  "canonical_name": "Coz\u0113 Flats",
   "features": {
    "apartment": [
     "Air Conditioning",
@@ -13897,9 +13897,23 @@
  {
   "objectID": "the-cluster-dinkytown",
   "canonical_name": "The Cluster Dinkytown",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking available.",
+    "evidence_type": "stated",
+    "source_url": "https://gogopher.appfolio.com/listings/detail/c2d7c3fa-c78f-4bd4-b657-686ad64b44e9",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "2618-essex-st-se",
@@ -13919,7 +13933,7 @@
   "amenities": {
    "Dishwasher": {
     "status": "present",
-    "evidence": "​ - Washer and dryer - Dishwasher - Central air - Tenants are",
+    "evidence": "\u200b - Washer and dryer - Dishwasher - Central air - Tenants are",
     "evidence_type": "stated",
     "source_url": "https://gbgroupproperties.com/2618-essex-west.html",
     "method": "phrase_rule"
@@ -13973,7 +13987,7 @@
   "amenities": {
    "Dishwasher": {
     "status": "present",
-    "evidence": "​ - Washer and dryer - Dishwasher - Central air - Tenants are",
+    "evidence": "\u200b - Washer and dryer - Dishwasher - Central air - Tenants are",
     "evidence_type": "stated",
     "source_url": "https://gbgroupproperties.com/2630-essex-east.html",
     "method": "phrase_rule"
@@ -16884,7 +16898,7 @@
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "responsible for electricity. Off street parking available for $50/ month. Don’t miss",
+    "evidence": "responsible for electricity. Off street parking available for $50/ month. Don\u2019t miss",
     "evidence_type": "stated",
     "source_url": "https://millenniummn.appfolio.com/listings/detail/24b77f1d-95f5-455d-887e-b8b4491db258",
     "method": "phrase_rule"
@@ -18170,7 +18184,7 @@
    },
    "Walk-In Closets": {
     "status": "present",
-    "evidence": "units with fireplaces and walk-in closets Storage rooms — with your own free",
+    "evidence": "units with fireplaces and walk-in closets Storage rooms \u2014 with your own free",
     "evidence_type": "stated",
     "source_url": "https://zpg.com/city-gables/",
     "method": "phrase_rule"
@@ -18398,9 +18412,32 @@
  {
   "objectID": "campus-east-apartments",
   "canonical_name": "Campus East Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Utilities Included"
+   ],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Each unit comes with 1 off-street parking space",
+    "evidence_type": "stated",
+    "source_url": "https://www.twinrealtyinvest.com/campus-east",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "heat, water, and trash are included in your rent",
+    "evidence_type": "stated",
+    "source_url": "https://www.twinrealtyinvest.com/campus-east",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "1127-4th-st-se",
@@ -18967,11 +19004,21 @@
   "canonical_name": "Bridgewater Crossing Apartments",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "Pets Allowed"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pets \n Dogs Allowed \n Cats Allowed",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.qt-propertymanagement.com/availability",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "five-twenty-apartments",
@@ -20053,7 +20100,7 @@
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "Washer & Dryer In-Unit ﻿",
+    "evidence": "Washer & Dryer In-Unit \ufeff",
     "evidence_type": "stated",
     "source_url": "https://riverton.org/cole",
     "method": "alias_map"
@@ -20155,14 +20202,14 @@
    },
    "Elevators": {
     "status": "present",
-    "evidence": "building storage units; an elevator. The building’s stunning design will",
+    "evidence": "building storage units; an elevator. The building\u2019s stunning design will",
     "evidence_type": "stated",
     "source_url": "https://www.park-24.com/amenities.html",
     "method": "phrase_rule"
    },
    "Storage Units": {
     "status": "present",
-    "evidence": "chute; bike racks; building storage units; an elevator. The building’s stunning",
+    "evidence": "chute; bike racks; building storage units; an elevator. The building\u2019s stunning",
     "evidence_type": "stated",
     "source_url": "https://www.park-24.com/amenities.html",
     "method": "phrase_rule"
@@ -20457,9 +20504,23 @@
  {
   "objectID": "401-4th-st-se",
   "canonical_name": "401 4th St SE",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Pets Allowed"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pets Allowed",
+    "evidence_type": "stated",
+    "source_url": "https://millenniummn.com/",
+    "method": "alias_map"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "327-university-ave-se",
@@ -20554,7 +20615,7 @@
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "storage available ﻿ Off-street parking available Home features Vinyl floors",
+    "evidence": "storage available \ufeff Off-street parking available Home features Vinyl floors",
     "evidence_type": "stated",
     "source_url": "https://www.rightmoveprops.com/4th-street",
     "method": "phrase_rule"
@@ -20568,7 +20629,7 @@
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "﻿ AC Wall Unit services 24/7 Emergency Maintenance Local business partnerships ﻿ Online",
+    "evidence": "\ufeff AC Wall Unit services 24/7 Emergency Maintenance Local business partnerships \ufeff Online",
     "evidence_type": "stated",
     "source_url": "https://www.rightmoveprops.com/4th-street",
     "method": "phrase_rule"
@@ -20655,9 +20716,48 @@
  {
   "objectID": "624-4th-ave-se",
   "canonical_name": "624 4th Ave SE",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Hardwood/Laminate Floors",
+    "Utilities Included"
+   ],
+   "community": [
+    "On-Site Laundry"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "has a wall A/C unit in the living room",
+    "evidence_type": "stated",
+    "source_url": "https://www.irvingpropertiesinc.com/4th-ave",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "select",
+    "evidence": "Some of the one bedrooms have hardwood floors in the bedroom.",
+    "evidence_type": "stated",
+    "source_url": "https://www.irvingpropertiesinc.com/4th-ave",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Heat, water, trash, are included in your rent.",
+    "evidence_type": "stated",
+    "source_url": "https://www.irvingpropertiesinc.com/4th-ave",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry onsite.",
+    "evidence_type": "stated",
+    "source_url": "https://www.irvingpropertiesinc.com/4th-ave",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "park-meadows",
@@ -20680,7 +20780,7 @@
   "amenities": {
    "Bicycle Parking/Storage": {
     "status": "present",
-    "evidence": "﻿ Bike storage",
+    "evidence": "\ufeff Bike storage",
     "evidence_type": "stated",
     "source_url": "https://www.rightmoveprops.com/park-meadows",
     "method": "alias_map"
@@ -20701,7 +20801,7 @@
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "Additional storage available Off-street parking available ﻿ Bike storage Home features",
+    "evidence": "Additional storage available Off-street parking available \ufeff Bike storage Home features",
     "evidence_type": "stated",
     "source_url": "https://www.rightmoveprops.com/park-meadows",
     "method": "phrase_rule"
@@ -20715,7 +20815,7 @@
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "﻿ AC Wall Unit services 24/7 Emergency Maintenance Local business partnerships ﻿ Online",
+    "evidence": "\ufeff AC Wall Unit services 24/7 Emergency Maintenance Local business partnerships \ufeff Online",
     "evidence_type": "stated",
     "source_url": "https://www.rightmoveprops.com/park-meadows",
     "method": "phrase_rule"
@@ -20811,14 +20911,14 @@
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "Heat included in the rent. • 24/7 emergency maintenance services. Utilities: • Included in",
+    "evidence": "Heat included in the rent. \u2022 24/7 emergency maintenance services. Utilities: \u2022 Included in",
     "evidence_type": "stated",
     "source_url": "https://matcominc.appfolio.com/listings/detail/f38b7c84-603b-46a5-88b8-aff72d44a7c5",
     "method": "phrase_rule"
    },
    "Controlled Access/Gated": {
     "status": "present",
-    "evidence": "Love: • On-site laundry. • Secure building access and well-lit common areas. •",
+    "evidence": "Love: \u2022 On-site laundry. \u2022 Secure building access and well-lit common areas. \u2022",
     "evidence_type": "stated",
     "source_url": "https://matcominc.appfolio.com/listings/detail/f38b7c84-603b-46a5-88b8-aff72d44a7c5",
     "method": "phrase_rule"
@@ -21090,7 +21190,7 @@
    },
    "Bicycle Parking/Storage": {
     "status": "present",
-    "evidence": "internet, water, and bicycle storage — see the full list on Amenities. View",
+    "evidence": "internet, water, and bicycle storage \u2014 see the full list on Amenities. View",
     "evidence_type": "stated",
     "source_url": "https://www.elmwood-properties.com/floor-plans",
     "method": "phrase_rule"
@@ -21137,12 +21237,39 @@
   "objectID": "1209-7th-st-se",
   "canonical_name": "1209 7th St SE",
   "features": {
-   "apartment": [],
-   "community": [],
+   "apartment": [
+    "Utilities Included"
+   ],
+   "community": [
+    "On-Site Laundry",
+    "On-Site Parking"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Rentals include utilities, free parking, and on-site laundry",
+    "evidence_type": "stated",
+    "source_url": "https://dinkytownrentals.com/about-us",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Rentals include utilities, free parking, and on-site laundry",
+    "evidence_type": "stated",
+    "source_url": "https://dinkytownrentals.com/about-us",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Rentals include utilities, free parking, and on-site laundry",
+    "evidence_type": "stated",
+    "source_url": "https://dinkytownrentals.com/about-us",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "825-15th-ave-se",

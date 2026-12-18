@@ -1,0 +1,89 @@
+[
+ {
+  "host": "primehousinggroup.com",
+  "what": "off_limits (already in data/michigan_state/off_limits_sites.json); not fetched",
+  "url_example": "https://primehousinggroup.com/property/cedarbrook-apts-208-cedar-street/",
+  "buildings": [
+   "michigan_state/cedarbrook-apartments",
+   "michigan_state/cedarview-east",
+   "michigan_state/riverside-east-and-west",
+   "michigan_state/lowebrook-apartments",
+   "michigan_state/norwood-apartments",
+   "michigan_state/cedarview-west"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "www.hrirentals.com",
+  "what": "off_limits (already in data/michigan_state/off_limits_sites.json); not fetched",
+  "url_example": "https://www.hrirentals.com/126Orchard.html",
+  "buildings": [
+   "michigan_state/appletree-apartments",
+   "michigan_state/albert-townhomes"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "thequarterseastlansing.com",
+  "what": "off_limits (already in data/michigan_state/off_limits_sites.json); not fetched",
+  "url_example": "https://thequarterseastlansing.com/the-cottages-floor-plans/",
+  "buildings": [
+   "michigan_state/the-cottages-east-lansing"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "nevesgroup.com",
+  "what": "406 to scripts (already in data/uiuc/off_limits_sites.json); not fetched",
+  "url_example": "https://nevesgroup.com/property/511-w-oregon-2w/",
+  "buildings": [
+   "uiuc/511-w-oregon-ave"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "www.408bankierapartments.com",
+  "what": "403",
+  "url_example": "https://www.408bankierapartments.com/",
+  "buildings": [
+   "uiuc/408-e-green-st"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "www.yelp.com",
+  "what": "robots ban (robots.txt disallows the page for bots)",
+  "url_example": "https://www.yelp.com/biz/ludlam-plaza-apartments-miami",
+  "buildings": [
+   "fiu/ludlam-plaza-apartments",
+   "penn_state/beaver-gardens",
+   "minnesota/minnesota-students-cooperative",
+   "washington/1415-ne-52nd-st"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "www.mapquest.com",
+  "what": "robots ban (robots.txt disallows the page for bots)",
+  "url_example": "https://www.mapquest.com/us/florida/spring-tree-apts-540649195",
+  "buildings": [
+   "fiu/springtree-apartments",
+   "penn_state/beaver-gardens",
+   "florida/victoria-station-condominiums",
+   "minnesota/minnesota-students-cooperative"
+  ],
+  "would_give": "photos"
+ },
+ {
+  "host": "contactplatinum.com / FIU condo MLS-style brokerages (cervera.com, langrealty.com, realestateempire.com, bexrealty.com, echofineproperties.com)",
+  "what": "already off_limits in data/fiu/off_limits_sites.json (contactplatinum not tested); only unit-ad pages exist for the FIU condo buildings",
+  "url_example": "https://www.langrealty.com/property/43-A12066404-3659-Sw-99th-Ave-7-Miami-FL-33165/",
+  "buildings": [
+   "fiu/the-courts-of-birdwood",
+   "fiu/international-villas-condominium",
+   "fiu/midway-gardens-condominium",
+   "fiu/lake-village-at-international-lake"
+  ],
+  "would_give": "photos"
+ }
+]

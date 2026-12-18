@@ -6,7 +6,10 @@
   "rents_visible": false,
   "note": "floorplans page shows 'No matches' in Chrome 2026-12-16; RentCafe page says Ask for Pricing",
   "buildings_covered": 1,
-  "other_source": "RentCafe property page (no rent)"
+  "other_source": "RentCafe property page (no rent)",
+  "status_before": null,
+  "status": "reopened",
+  "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
  },
  {
   "host": "www.priscillastandish.com",
@@ -14,7 +17,10 @@
   "opens_normally_in_browser": "not tried (already refused)",
   "rents_visible": "unknown",
   "buildings_covered": 1,
-  "other_source": "listing sites only (leads)"
+  "other_source": "listing sites only (leads)",
+  "status_before": null,
+  "status": "reopened",
+  "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
  },
  {
   "host": "www.athomeapartments.com",
@@ -22,7 +28,10 @@
   "opens_normally_in_browser": "not tried (already refused)",
   "rents_visible": "unknown",
   "buildings_covered": 1,
-  "other_source": "St. Anthony Village (320 7th St SE, 307 units); listing sites only"
+  "other_source": "St. Anthony Village (320 7th St SE, 307 units); listing sites only",
+  "status_before": null,
+  "status": "reopened",
+  "reopened": "2026-12-17 block_check.py: works_plain_http (UT ladder; Elijah has the owners' OK)"
  },
  {
   "host": "www.thebretonapts.com",
@@ -30,7 +39,10 @@
   "opens_normally_in_browser": "not tried (bot check)",
   "rents_visible": "unknown",
   "buildings_covered": 1,
-  "other_source": "RentCafe says Ask for pricing"
+  "other_source": "RentCafe says Ask for pricing",
+  "status_before": null,
+  "status": "reopened",
+  "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
  },
  {
   "host": "www.badercompanies.com",
@@ -38,6 +50,9 @@
   "opens_normally_in_browser": "not tried (already refused)",
   "rents_visible": "unknown",
   "buildings_covered": 1,
-  "other_source": "719 7th St SE may be a wrong address"
+  "other_source": "719 7th St SE may be a wrong address",
+  "status_before": null,
+  "status": "reopened",
+  "reopened": "2026-12-17 block_check.py: works_scrape_chrome (UT ladder; Elijah has the owners' OK)"
  }
 ]

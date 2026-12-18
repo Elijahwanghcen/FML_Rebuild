@@ -351,7 +351,7 @@
    },
    "Study Lounge (Open)": {
     "status": "present",
-    "evidence": "Study Lounge with TV’s & complimentary refreshment station",
+    "evidence": "Study Lounge with TV\u2019s & complimentary refreshment station",
     "evidence_type": "stated",
     "source_url": "https://www.liveparkhill.com/features/",
     "method": "llm_read"
@@ -379,7 +379,7 @@
    },
    "Balconies": {
     "status": "select",
-    "evidence": "2×1 Shared Balcony",
+    "evidence": "2\u00d71 Shared Balcony",
     "evidence_type": "implied_text",
     "source_url": "https://www.liveparkhill.com/floor-plans/",
     "method": "llm_read"
@@ -1067,7 +1067,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "65″ Smart TV",
+    "evidence": "65\u2033 Smart TV",
     "evidence_type": "stated",
     "source_url": "https://www.ethosresidential.com/penny",
     "method": "llm_read"
@@ -1640,7 +1640,7 @@
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "24 hour emergency “We Care Maintenance”",
+    "evidence": "24 hour emergency \u201cWe Care Maintenance\u201d",
     "evidence_type": "stated",
     "source_url": "https://www.livethecanyon.com/alexander-court/",
     "method": "llm_read"
@@ -2425,7 +2425,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "65″ Smart TV",
+    "evidence": "65\u2033 Smart TV",
     "evidence_type": "stated",
     "source_url": "https://www.ethosresidential.com/mount-nittany",
     "method": "llm_read"
@@ -3155,7 +3155,7 @@
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "Cyber Café w/ Coffee Bar",
+    "evidence": "Cyber Caf\u00e9 w/ Coffee Bar",
     "evidence_type": "stated",
     "source_url": "https://www.thevalleystatecollege.com/amenities/",
     "method": "llm_read"
@@ -4381,14 +4381,14 @@
    },
    "Stone/Granite Countertops": {
     "status": "present",
-    "evidence": "Each student can live in luxury with our modern appliances, granite countertops, 55″ smart TVs, and spacious closets",
+    "evidence": "Each student can live in luxury with our modern appliances, granite countertops, 55\u2033 smart TVs, and spacious closets",
     "evidence_type": "stated",
     "source_url": "https://www.livebluecourse.com/",
     "method": "phrase_rule"
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "Each student can live in luxury with our modern appliances, granite countertops, 55″ smart TVs, and spacious closets",
+    "evidence": "Each student can live in luxury with our modern appliances, granite countertops, 55\u2033 smart TVs, and spacious closets",
     "evidence_type": "stated",
     "source_url": "https://www.livebluecourse.com/",
     "method": "phrase_rule"
@@ -7445,7 +7445,7 @@
    },
    "Fitness Center": {
     "status": "present",
-    "evidence": "Across the street is the Lionheart Fitness Center and Insomnia Cookies is just down the road if you’re looking for a late-night snack",
+    "evidence": "Across the street is the Lionheart Fitness Center and Insomnia Cookies is just down the road if you\u2019re looking for a late-night snack",
     "evidence_type": "stated",
     "source_url": "https://www.continentalrealestate.net/property---beaver-terrace",
     "method": "phrase_rule"
@@ -7661,7 +7661,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "65″ Smart TV",
+    "evidence": "65\u2033 Smart TV",
     "evidence_type": "stated",
     "source_url": "https://www.ethosresidential.com/allegory",
     "method": "llm_read"
@@ -7845,7 +7845,7 @@
    },
    "Fitness Center": {
     "status": "present",
-    "evidence": "a fitness center that’s actually worth using",
+    "evidence": "a fitness center that\u2019s actually worth using",
     "evidence_type": "stated",
     "source_url": "https://www.brexxpsu.com/",
     "method": "llm_read"
@@ -7915,7 +7915,7 @@
    },
    "Roommate Matching Offered": {
     "status": "present",
-    "evidence": "we’ll match you with students who share your interests",
+    "evidence": "we\u2019ll match you with students who share your interests",
     "evidence_type": "stated",
     "source_url": "https://www.brexxpsu.com/",
     "method": "llm_read"
@@ -8266,7 +8266,7 @@
    },
    "Smart TV Included": {
     "status": "select",
-    "evidence": "65″ Flat Screen TV",
+    "evidence": "65\u2033 Flat Screen TV",
     "evidence_type": "implied_text",
     "source_url": "https://www.olivhighland.com/floor-plans/",
     "method": "llm_read"
@@ -8564,14 +8564,14 @@
    },
    "Utilities Included": {
     "status": "present",
-    "evidence": "With Wi-Fi and most utilities included, you’ll have fewer bills to worry about—only electricity is separate",
+    "evidence": "With Wi-Fi and most utilities included, you\u2019ll have fewer bills to worry about\u2014only electricity is separate",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/foster-arms/",
     "method": "phrase_rule"
    },
    "Internet/Cable Included": {
     "status": "present",
-    "evidence": "With Wi-Fi and most utilities included, you’ll have fewer bills to worry about—only electricity is separate",
+    "evidence": "With Wi-Fi and most utilities included, you\u2019ll have fewer bills to worry about\u2014only electricity is separate",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/foster-arms/",
     "method": "phrase_rule"
@@ -8821,7 +8821,7 @@
    },
    "Social Events": {
     "status": "present",
-    "evidence": "Every Wed or Sun – Join for a House Meal",
+    "evidence": "Every Wed or Sun \u2013 Join for a House Meal",
     "evidence_type": "implied_text",
     "source_url": "https://www.thecospace.com/",
     "method": "llm_read"
@@ -9390,7 +9390,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "50” Smart TV",
+    "evidence": "50\u201d Smart TV",
     "evidence_type": "stated",
     "source_url": "https://www.aspenstatecollege.com/amenities/",
     "method": "llm_read"
@@ -9952,14 +9952,14 @@
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "On-Site Laundry — Save time and stay convenient",
+    "evidence": "On-Site Laundry \u2014 Save time and stay convenient",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/laurel-terrace/",
     "method": "phrase_rule"
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "State students, Laurel Terrace features fully furnished studio and one-bedroom apartments—ideal for solo students or roommates",
+    "evidence": "State students, Laurel Terrace features fully furnished studio and one-bedroom apartments\u2014ideal for solo students or roommates",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/laurel-terrace/",
     "method": "phrase_rule"
@@ -10122,7 +10122,7 @@
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "24 hour emergency “We Care Maintenance”",
+    "evidence": "24 hour emergency \u201cWe Care Maintenance\u201d",
     "evidence_type": "stated",
     "source_url": "https://www.livethecanyon.com/cedarbrook/",
     "method": "llm_read"
@@ -10763,11 +10763,29 @@
   "canonical_name": "123 W Nittany Ave",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "On-Site Parking",
+    "Pets Allowed"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Where Everyone, Human and Animal, Matters!",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "126-e-nittany-ave",
@@ -11556,7 +11574,7 @@
    },
    "Internet/Cable Included": {
     "status": "present",
-    "evidence": "With all utilities and Wi-Fi included in your rent, budgeting is simple—and living is stress-free",
+    "evidence": "With all utilities and Wi-Fi included in your rent, budgeting is simple\u2014and living is stress-free",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/dorchester-house/",
     "method": "phrase_rule"
@@ -11946,7 +11964,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "5BR – Furnished – A",
+    "evidence": "5BR \u2013 Furnished \u2013 A",
     "evidence_type": "stated",
     "source_url": "https://www.statecollegecollective.com/aaron/",
     "method": "phrase_rule"
@@ -12007,14 +12025,14 @@
    },
    "Pet Park/Dog Run": {
     "status": "present",
-    "evidence": "Residents of our community are invited to utilize our “Bark Park” Dog Park",
+    "evidence": "Residents of our community are invited to utilize our \u201cBark Park\u201d Dog Park",
     "evidence_type": "stated",
     "source_url": "https://www.toftreesapartments.com/coopers-pond/",
     "method": "phrase_rule"
    },
    "Outdoor Lounge/Courtyard": {
     "status": "present",
-    "evidence": "Cooper’s Pond is divided into five courtyards which puts maximum emphasis on people, not buildings",
+    "evidence": "Cooper\u2019s Pond is divided into five courtyards which puts maximum emphasis on people, not buildings",
     "evidence_type": "stated",
     "source_url": "https://www.toftreesapartments.com/coopers-pond/",
     "method": "phrase_rule"
@@ -12502,7 +12520,7 @@
   "amenities": {
    "Furnished Units": {
     "status": "present",
-    "evidence": "a four-story building with twelve newly furnished apartments located on levels two through four—four apartments per floor",
+    "evidence": "a four-story building with twelve newly furnished apartments located on levels two through four\u2014four apartments per floor",
     "evidence_type": "stated",
     "source_url": "https://www.jeramarplaza.com/",
     "method": "phrase_rule"
@@ -12867,7 +12885,7 @@
    },
    "Walk-In Closets": {
     "status": "present",
-    "evidence": "Residents enjoy the open “pass through” kitchen and large walk-in closets.",
+    "evidence": "Residents enjoy the open \u201cpass through\u201d kitchen and large walk-in closets.",
     "evidence_type": "stated",
     "source_url": "https://www.gnrealty.com/town-square",
     "method": "llm_read"
@@ -13596,9 +13614,105 @@
  {
   "objectID": "203-e-fairmount",
   "canonical_name": "203 E Fairmount",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Dishwasher",
+    "Furnished Units",
+    "In-Unit Washer/Dryer",
+    "Refrigerator",
+    "Utilities Included"
+   ],
+   "community": [
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Parking Garage"
+   ],
+   "premium": [
+    "Storage Units"
+   ]
+  },
+  "amenities": {
+   "Balconies": {
+    "status": "present",
+    "evidence": "Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living",
+    "method": "alias_map"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "On-site Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living712782cd",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Forced Air Heat & Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Outside and Covered Parking Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "optional",
+    "evidence": "Garage Parking: $360 per year",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living712782cd",
+    "method": "llm_read"
+   },
+   "Furnished Units": {
+    "status": "select",
+    "evidence": "houses available furnished & unfurnished",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "On-site Laundry & Storage Rooms on each Floor",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "select",
+    "evidence": "Basement is ideal for additional storage and includes Washer & Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living712782cd",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "select",
+    "evidence": "Includes: Heat & Hot Water",
+    "evidence_type": "stated",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living712782cd",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "(img: Graduate Professional kitchen fridge)",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.fairmountpm.com/graduate-professional-living712782cd",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "235-e-fairmount",
@@ -13718,9 +13832,40 @@
  {
   "objectID": "marvin-gardens",
   "canonical_name": "Marvin Gardens",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Utilities Included"
+   ],
+   "community": [
+    "On-Site Parking",
+    "Pets Allowed"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "alias_map"
+   },
+   "Utilities Included": {
+    "status": "select",
+    "evidence": "All but Water",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Where Everyone, Human and Animal, Matters!",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "state-college-collective-aaron-ii",
@@ -13755,7 +13900,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "5BA – Furnished",
+    "evidence": "5BA \u2013 Furnished",
     "evidence_type": "stated",
     "source_url": "https://www.statecollegecollective.com/aaron-2/",
     "method": "phrase_rule"
@@ -13819,7 +13964,7 @@
    },
    "Pet Park/Dog Run": {
     "status": "present",
-    "evidence": "Residents of our community are invited to utilize our “Bark Park” Dog Park",
+    "evidence": "Residents of our community are invited to utilize our \u201cBark Park\u201d Dog Park",
     "evidence_type": "stated",
     "source_url": "https://www.toftreesapartments.com/turtle-creek-apartments/",
     "method": "phrase_rule"
@@ -14525,12 +14670,38 @@
   "objectID": "309-w-beaver-ave",
   "canonical_name": "309 W Beaver Ave",
   "features": {
-   "apartment": [],
-   "community": [],
+   "apartment": [
+    "Utilities Included"
+   ],
+   "community": [
+    "On-Site Parking"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "alias_map"
+   },
+   "Utilities Included": {
+    "status": "select",
+    "evidence": "All but Water",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Where Everyone, Human and Animal, Matters!",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "fraser-house",
@@ -14573,7 +14744,7 @@
    },
    "Internet/Cable Included": {
     "status": "present",
-    "evidence": "High-speed internet included through Dojo Networks—perfect for streaming, studying, and staying in touch",
+    "evidence": "High-speed internet included through Dojo Networks\u2014perfect for streaming, studying, and staying in touch",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/fraser-house-downtown-state-college/",
     "method": "phrase_rule"
@@ -14879,46 +15050,267 @@
   "canonical_name": "126 E Fairmount Ave",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "On-Site Parking",
+    "Pets Allowed"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Where Everyone, Human and Animal, Matters!",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "615-clay-lane",
   "canonical_name": "615 Clay Lane",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "On-Site Laundry",
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Furnished",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/apartments",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "With on-site emergency services 24/7",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "on-site laundry services",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "convenient parking open to the community",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "619-w-college-ave",
   "canonical_name": "619 W College Ave",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "On-Site Laundry",
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Furnished",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/apartments",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "With on-site emergency services 24/7",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "on-site laundry services",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "convenient parking open to the community",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "131-n-sparks-st",
   "canonical_name": "131 N Sparks St",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "On-Site Laundry",
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Furnished",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/apartments",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "With on-site emergency services 24/7",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "on-site laundry services",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "convenient parking open to the community",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "127-n-sparks-st",
   "canonical_name": "127 N Sparks St",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "On-Site Laundry",
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Furnished",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/apartments",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "With on-site emergency services 24/7",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "on-site laundry services",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "convenient parking open to the community",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "633-w-college-ave",
   "canonical_name": "633 W College Ave",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Furnished",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/apartments",
+    "method": "alias_map"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "on-site laundry services",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "convenient parking open to the community",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "With on-site emergency services 24/7",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Our team of skilled property managers are available when you need them.",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "220-e-hamilton-ave",
@@ -14945,14 +15337,14 @@
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "ing experience with amenities including 24-hour emergency maintenance, on-site laundry facilities, and all-inclusive utilities—heat, water,",
+    "evidence": "ing experience with amenities including 24-hour emergency maintenance, on-site laundry facilities, and all-inclusive utilities\u2014heat, water,",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/220-east-hamilton/",
     "method": "phrase_rule"
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "ncluding 24-hour emergency maintenance, on-site laundry facilities, and all-inclusive utilities—heat, water, sewer, and trash are covered in",
+    "evidence": "ncluding 24-hour emergency maintenance, on-site laundry facilities, and all-inclusive utilities\u2014heat, water, sewer, and trash are covered in",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/220-east-hamilton/",
     "method": "phrase_rule"
@@ -15275,11 +15667,21 @@
   "canonical_name": "1210 N Atherton St",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "On-Site Parking"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "http://www.noahsarkinvestments.com/properties.html",
+    "method": "alias_map"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "twin-towers",
@@ -15341,7 +15743,7 @@
    },
    "Utilities Included": {
     "status": "present",
-    "evidence": "utilities included or not…the combinations are endless",
+    "evidence": "utilities included or not\u2026the combinations are endless",
     "evidence_type": "stated",
     "source_url": "https://www.continentalrealestate.net/property---towneview",
     "method": "phrase_rule"
@@ -16158,9 +16560,32 @@
  {
   "objectID": "the-porch",
   "canonical_name": "The Porch",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Utilities Included"
+   ],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking 14",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.trouthousing.com/",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "select",
+    "evidence": "$2750 inclusive",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.trouthousing.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "425-w-college-ave",
@@ -16615,9 +17040,56 @@
  {
   "objectID": "623-w-college-ave",
   "canonical_name": "623 W College Ave",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Furnished",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/apartments",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "With on-site emergency services 24/7",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "on-site laundry services",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "convenient parking open to the community",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Our team of skilled property managers are available when you need them.",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "632-w-college-ave",
@@ -16659,9 +17131,56 @@
  {
   "objectID": "129-s-sparks-st",
   "canonical_name": "129 S Sparks St",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Furnished Units"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Furnished Units": {
+    "status": "present",
+    "evidence": "Furnished",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/apartments",
+    "method": "alias_map"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "on-site laundry services",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "With on-site emergency services 24/7",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "convenient parking open to the community",
+    "evidence_type": "stated",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Our team of skilled property managers are available when you need them.",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.rentwestsidevillage.com/about",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "706-w-college-ave",
@@ -17033,7 +17552,7 @@
   "amenities": {
    "Furnished Units": {
     "status": "present",
-    "evidence": "McCormick Avenue, State College, PA 16801  Map Square Feet: 650 Available 3/5/27 #203 E McCormick Ave for March 5, 2027 is Furnished",
+    "evidence": "McCormick Avenue, State College, PA 16801 \u00a0Map Square Feet: 650 Available 3/5/27 #203 E McCormick Ave for March 5, 2027 is Furnished",
     "evidence_type": "stated",
     "source_url": "https://fairmount.appfolio.com/listings",
     "method": "phrase_rule"
@@ -17225,7 +17744,7 @@
   "amenities": {
    "Storage Units": {
     "status": "present",
-    "evidence": "and an unfinished basement—perfect for extra storage",
+    "evidence": "and an unfinished basement\u2014perfect for extra storage",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/farmstead-lane/",
     "method": "phrase_rule"
@@ -17246,7 +17765,7 @@
    },
    "Balconies": {
     "status": "present",
-    "evidence": "ll kitchen and your choice of a private balcony or patio—ideal for enjoying quiet mornings or evenings outdoors",
+    "evidence": "ll kitchen and your choice of a private balcony or patio\u2014ideal for enjoying quiet mornings or evenings outdoors",
     "evidence_type": "stated",
     "source_url": "https://www.rentpmistatecollege.com/property/farmstead-lane/",
     "method": "phrase_rule"

@@ -1123,7 +1123,7 @@
    },
    "Individual Liability Leases": {
     "status": "present",
-    "evidence": "An individual lease means you are only responsible for your student’s space",
+    "evidence": "An individual lease means you are only responsible for your student\u2019s space",
     "evidence_type": "stated",
     "source_url": "https://yugo.com/en-us/global/united-states-of-america/seattle-wa/yugo-seattle-lothlorien",
     "method": "llm_read"
@@ -1810,14 +1810,14 @@
   "amenities": {
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "• On‐Site Laundry Facilities",
+    "evidence": "\u2022 On\u2010Site Laundry Facilities",
     "evidence_type": "stated",
     "source_url": "https://www.uw-housing.com/property/westwood-apartments/",
     "method": "alias_map"
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "• 24 Hour Emergency Maintenance",
+    "evidence": "\u2022 24 Hour Emergency Maintenance",
     "evidence_type": "stated",
     "source_url": "https://www.uw-housing.com/property/westwood-apartments/",
     "method": "alias_map"
@@ -1966,7 +1966,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "(or with your furry friend — we’re pet friendly!)",
+    "evidence": "(or with your furry friend \u2014 we\u2019re pet friendly!)",
     "evidence_type": "stated",
     "source_url": "https://ivyridgeapts.com/",
     "method": "llm_read"
@@ -2154,7 +2154,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "55″ Smart TVs in Living Room (wall mounted TVs may be smaller)*",
+    "evidence": "55\u2033 Smart TVs in Living Room (wall mounted TVs may be smaller)*",
     "evidence_type": "stated",
     "source_url": "https://theoryudistrict.com/amenities/",
     "method": "llm_read"
@@ -2238,7 +2238,7 @@
    },
    "Jumbo Screen": {
     "status": "present",
-    "evidence": "60 Sq Ft Video Wall (4x 72″ TVs)",
+    "evidence": "60 Sq Ft Video Wall (4x 72\u2033 TVs)",
     "evidence_type": "stated",
     "source_url": "https://theoryudistrict.com/amenities/",
     "method": "llm_read"
@@ -2688,7 +2688,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "42” Flat-Panel TV",
+    "evidence": "42\u201d Flat-Panel TV",
     "evidence_type": "implied_text",
     "source_url": "https://liveatnora.com/amenities/",
     "method": "llm_read"
@@ -3081,7 +3081,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "50” Smart TV",
+    "evidence": "50\u201d Smart TV",
     "evidence_type": "stated",
     "source_url": "https://www.themseattle.com/amenities/",
     "method": "llm_read"
@@ -3486,7 +3486,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "OFFER LISTED BELOW! Fully Furnished 1×1 – Prime U‑District Available NOW",
+    "evidence": "OFFER LISTED BELOW! Fully Furnished 1\u00d71 \u2013 Prime U\u2011District Available NOW",
     "evidence_type": "stated",
     "source_url": "https://www.peaklivingps.com/listings",
     "method": "phrase_rule"
@@ -3656,7 +3656,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "55” Smart TV In Each Living Room",
+    "evidence": "55\u201d Smart TV In Each Living Room",
     "evidence_type": "stated",
     "source_url": "https://olivseattle.com/amenities/",
     "method": "llm_read"
@@ -3907,7 +3907,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "OFFER LISTED BELOW! Fully Furnished 1×1 – Prime U‑District Available NOW",
+    "evidence": "OFFER LISTED BELOW! Fully Furnished 1\u00d71 \u2013 Prime U\u2011District Available NOW",
     "evidence_type": "stated",
     "source_url": "https://www.peaklivingps.com/listings",
     "method": "phrase_rule"
@@ -4038,35 +4038,35 @@
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "entry • Gated garage parking available for an additional fee • Convenient",
+    "evidence": "entry \u2022 Gated garage parking available for an additional fee \u2022 Convenient",
     "evidence_type": "stated",
     "source_url": "https://redside.appfolio.com/listings/detail/473f9449-e870-4e38-a53c-e85180e9d7d7",
     "method": "phrase_rule"
    },
    "Parking Garage": {
     "status": "present",
-    "evidence": "with intercom entry • Gated garage parking available for an additional fee •",
+    "evidence": "with intercom entry \u2022 Gated garage parking available for an additional fee \u2022",
     "evidence_type": "stated",
     "source_url": "https://redside.appfolio.com/listings/detail/473f9449-e870-4e38-a53c-e85180e9d7d7",
     "method": "phrase_rule"
    },
    "Controlled Access/Gated": {
     "status": "present",
-    "evidence": "building with intercom entry • Gated garage parking available",
+    "evidence": "building with intercom entry \u2022 Gated garage parking available",
     "evidence_type": "stated",
     "source_url": "https://redside.appfolio.com/listings/detail/473f9449-e870-4e38-a53c-e85180e9d7d7",
     "method": "phrase_rule"
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "additional fee • Convenient laundry rooms with newer washers/dryers and",
+    "evidence": "additional fee \u2022 Convenient laundry rooms with newer washers/dryers and",
     "evidence_type": "stated",
     "source_url": "https://redside.appfolio.com/listings/detail/473f9449-e870-4e38-a53c-e85180e9d7d7",
     "method": "phrase_rule"
    },
    "Hardwood/Laminate Floors": {
     "status": "present",
-    "evidence": "nook • Updated vinyl plank flooring • Fully equipped kitchen with",
+    "evidence": "nook \u2022 Updated vinyl plank flooring \u2022 Fully equipped kitchen with",
     "evidence_type": "stated",
     "source_url": "https://redside.appfolio.com/listings/detail/473f9449-e870-4e38-a53c-e85180e9d7d7",
     "method": "phrase_rule"
@@ -4471,9 +4471,169 @@
  {
   "objectID": "sundodger-apartments",
   "canonical_name": "Sundodger Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "Internet/Cable Included",
+    "Microwave"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Management",
+    "Package Service/Lockers",
+    "Parking Garage"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Movie/Screening Room",
+    "Rooftop Sun Deck"
+   ]
+  },
+  "amenities": {
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access/Gated",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "Movie/Screening Room": {
+    "status": "present",
+    "evidence": "Media Room",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "BBQ/Picnic Area",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike Storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevator",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Cable Ready",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "alias_map"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Complimentary WiFi in Common Areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Rooftop Deck",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Garage",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package Receiving",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Air Conditioning Ports",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Wood-look Flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Patio/Balcony (select units)",
+    "evidence_type": "stated",
+    "source_url": "https://www.sundodgerseattle.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "upstairs-downstairs",
@@ -5356,7 +5516,7 @@
    },
    "Outdoor Lounge/Courtyard": {
     "status": "present",
-    "evidence": "community’s features include outdoor patio space, deck coves on every level,",
+    "evidence": "community\u2019s features include outdoor patio space, deck coves on every level,",
     "evidence_type": "stated",
     "source_url": "https://arboreal.appfolio.com/listings/detail/cfc00500-b5e2-40ed-9101-62591a5a694a",
     "method": "phrase_rule"
@@ -5842,7 +6002,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "Your Studio at Terrazza – Furnished, Move-In Ready Living on Capitol Hill",
+    "evidence": "Your Studio at Terrazza \u2013 Furnished, Move-In Ready Living on Capitol Hill",
     "evidence_type": "stated",
     "source_url": "https://apodment.com/listings/",
     "method": "phrase_rule"
@@ -6283,7 +6443,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "50” Living Room TV",
+    "evidence": "50\u201d Living Room TV",
     "evidence_type": "implied_text",
     "source_url": "https://liveatnolan.com/amenities/",
     "method": "llm_read"
@@ -6332,35 +6492,35 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "Your Studio at Terrazza – Furnished, Move-In Ready Living on Capitol Hill",
+    "evidence": "Your Studio at Terrazza \u2013 Furnished, Move-In Ready Living on Capitol Hill",
     "evidence_type": "stated",
     "source_url": "https://apodment.com/listings/",
     "method": "phrase_rule"
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "• Shared resident kitchens • Rooftop deck with panoramic Lake Union & skyline",
+    "evidence": "\u2022 Shared resident kitchens \u2022 Rooftop deck with panoramic Lake Union & skyline",
     "evidence_type": "stated",
     "source_url": "https://arboreal.appfolio.com/listings/detail/db526473-cf69-4951-a6b1-dc2cc758fda1",
     "method": "phrase_rule"
    },
    "Microwave": {
     "status": "present",
-    "evidence": "✔ Granite-topped wet bar ✔ Microwave & refrigerator ✔ Bed, desk & chair",
+    "evidence": "\u2714 Granite-topped wet bar \u2714 Microwave & refrigerator \u2714 Bed, desk & chair",
     "evidence_type": "stated",
     "source_url": "https://arboreal.appfolio.com/listings/detail/db526473-cf69-4951-a6b1-dc2cc758fda1",
     "method": "phrase_rule"
    },
    "Refrigerator": {
     "status": "present",
-    "evidence": "wet bar ✔ Microwave & refrigerator ✔ Bed, desk & chair included ✔ Large",
+    "evidence": "wet bar \u2714 Microwave & refrigerator \u2714 Bed, desk & chair included \u2714 Large",
     "evidence_type": "stated",
     "source_url": "https://arboreal.appfolio.com/listings/detail/db526473-cf69-4951-a6b1-dc2cc758fda1",
     "method": "phrase_rule"
    },
    "Private/En-Suite Bathroom": {
     "status": "present",
-    "evidence": "and function and includes: ✔ Private bathroom ✔ Granite-topped wet bar ✔",
+    "evidence": "and function and includes: \u2714 Private bathroom \u2714 Granite-topped wet bar \u2714",
     "evidence_type": "stated",
     "source_url": "https://arboreal.appfolio.com/listings/detail/db526473-cf69-4951-a6b1-dc2cc758fda1",
     "method": "phrase_rule"
@@ -6371,9 +6531,137 @@
  {
   "objectID": "travigne-on-eleventh-avenue",
   "canonical_name": "TraVigne on Eleventh Avenue",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Dishwasher",
+    "Garbage Disposal",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Management",
+    "Recycling"
+   ],
+   "premium": [
+    "Rooftop Sun Deck"
+   ]
+  },
+  "amenities": {
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "BBQ/Picnic Area",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Recycling": {
+    "status": "present",
+    "evidence": "Recycling",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevator",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer/Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Refrigerator",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Cable Ready",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Rooftop Terrace with Landscaped Garden",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Patio/Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.travigneapartments.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "lightbox",
@@ -6585,7 +6873,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "Your Studio at Terrazza – Furnished, Move-In Ready Living on Capitol Hill",
+    "evidence": "Your Studio at Terrazza \u2013 Furnished, Move-In Ready Living on Capitol Hill",
     "evidence_type": "stated",
     "source_url": "https://apodment.com/listings/",
     "method": "phrase_rule"
@@ -6652,7 +6940,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "Your Studio at Terrazza – Furnished, Move-In Ready Living on Capitol Hill",
+    "evidence": "Your Studio at Terrazza \u2013 Furnished, Move-In Ready Living on Capitol Hill",
     "evidence_type": "stated",
     "source_url": "https://apodment.com/listings/",
     "method": "phrase_rule"
@@ -7431,9 +7719,177 @@
  {
   "objectID": "malloy-apartment-homes",
   "canonical_name": "Malloy Apartment Homes",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "Internet/Cable Included",
+    "Notable Views",
+    "Refrigerator",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "Controlled Access/Gated",
+    "Elevators",
+    "Gated/Controlled Parking",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center"
+   ]
+  },
+  "amenities": {
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike Storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access/Gated",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "High Speed Internet",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "On-site Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Refrigerator",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "alias_map"
+   },
+   "Gated/Controlled Parking": {
+    "status": "present",
+    "evidence": "Controlled Access Garage",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "24-Hour Package Acceptance",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Modern Wifi Lounge",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Fireside Room",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "2 Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Hardwood Floors",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "present",
+    "evidence": "City and Mountain Views",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk in Closets with Extra Storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.malloyapts.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "augusta-apartments",
@@ -10597,7 +11053,7 @@
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "Laundry on-site ﻿",
+    "evidence": "Laundry on-site \ufeff",
     "evidence_type": "stated",
     "source_url": "https://www.206pm.com/shannon-apartments",
     "method": "alias_map"
@@ -10766,7 +11222,7 @@
    },
    "Smoke-Free Community": {
     "status": "present",
-    "evidence": "building. Easy bus access. Nonsmoking building. Renter’s insurance required.",
+    "evidence": "building. Easy bus access. Nonsmoking building. Renter\u2019s insurance required.",
     "evidence_type": "stated",
     "source_url": "https://www.206pm.com/barclay-apartments",
     "method": "phrase_rule"
@@ -12127,9 +12583,217 @@
  {
   "objectID": "corner-63",
   "canonical_name": "Corner 63",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Notable Views",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "Conference Rooms",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "EV Charging",
+    "Fitness Center",
+    "Pet Park/Dog Run",
+    "Pet Spa/Grooming",
+    "Rooftop Sun Deck",
+    "Storage Units"
+   ]
+  },
+  "amenities": {
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "24-hour fitness center",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Spa/Grooming": {
+    "status": "present",
+    "evidence": "Pet spa",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package room",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Private patios*",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "select",
+    "evidence": "Ceiling fans*",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Resident lounge",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "Co-working lounge with private conference room",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Rooftop terrace with expansive city views",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "present",
+    "evidence": "Rooftop terrace with expansive city views",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Fire pit and grilling stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Designated rooftop pet area",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pets allowed: rent $50, deposit $300",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Vibrant courtyard",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Controlled access bike storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Common area Wifi",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "optional",
+    "evidence": "Resident storage available",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Garage parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Garage parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "Dedicated level II electric vehicle charging stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Hardwood-style plank flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Full capacity front loading washer/dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Premium stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "French door refrigerators",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Quartz slab countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "AC Ports",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.corner63apartments.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "mio",
@@ -12792,14 +13456,14 @@
    },
    "On-Site Parking": {
     "status": "present",
-    "evidence": "Floor Plan • Street Parking Available • Onsite Laundry Facilities Additional",
+    "evidence": "Floor Plan \u2022 Street Parking Available \u2022 Onsite Laundry Facilities Additional",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/ea02a875-cb00-4e30-9de9-dabad286afbf",
     "method": "phrase_rule"
    },
    "Bicycle Parking/Storage": {
     "status": "present",
-    "evidence": "($30–$50/Month) • Secure Bike Storage Available ($20/Month) Prime Capitol",
+    "evidence": "($30\u2013$50/Month) \u2022 Secure Bike Storage Available ($20/Month) Prime Capitol",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/ea02a875-cb00-4e30-9de9-dabad286afbf",
     "method": "phrase_rule"
@@ -12820,14 +13484,14 @@
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "• Street Parking Available • Onsite Laundry Facilities Additional Storage Options",
+    "evidence": "\u2022 Street Parking Available \u2022 Onsite Laundry Facilities Additional Storage Options",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/ea02a875-cb00-4e30-9de9-dabad286afbf",
     "method": "phrase_rule"
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "• Granite Countertops • Stainless Steel Appliances • Bright Open Layout •",
+    "evidence": "\u2022 Granite Countertops \u2022 Stainless Steel Appliances \u2022 Bright Open Layout \u2022",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/ea02a875-cb00-4e30-9de9-dabad286afbf",
     "method": "phrase_rule"
@@ -12862,7 +13526,7 @@
    },
    "Controlled Access/Gated": {
     "status": "present",
-    "evidence": "• Bike Repair Station • Controlled Access Building • Package Lockers with 24/7",
+    "evidence": "\u2022 Bike Repair Station \u2022 Controlled Access Building \u2022 Package Lockers with 24/7",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/a8902298-4aa8-4974-855f-555fd2c539c1",
     "method": "phrase_rule"
@@ -12895,7 +13559,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "Your Studio at Terrazza – Furnished, Move-In Ready Living on Capitol Hill",
+    "evidence": "Your Studio at Terrazza \u2013 Furnished, Move-In Ready Living on Capitol Hill",
     "evidence_type": "stated",
     "source_url": "https://apodment.com/listings/",
     "method": "phrase_rule"
@@ -12943,7 +13607,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "Your Studio at Terrazza – Furnished, Move-In Ready Living on Capitol Hill",
+    "evidence": "Your Studio at Terrazza \u2013 Furnished, Move-In Ready Living on Capitol Hill",
     "evidence_type": "stated",
     "source_url": "https://apodment.com/listings/",
     "method": "phrase_rule"
@@ -13175,28 +13839,28 @@
   "amenities": {
    "Bicycle Parking/Storage": {
     "status": "present",
-    "evidence": "dryer on site •Parking and bike storage available •Cable (TV & high-speed",
+    "evidence": "dryer on site \u2022Parking and bike storage available \u2022Cable (TV & high-speed",
     "evidence_type": "stated",
     "source_url": "https://sunsproperties.com/sun-property.html",
     "method": "phrase_rule"
    },
    "Smoke-Free Community": {
     "status": "present",
-    "evidence": "insurance is required. •NO SMOKING •NO PETS •STUDENTS ONLY ​ *2-BEDROOM",
+    "evidence": "insurance is required. \u2022NO SMOKING \u2022NO PETS \u2022STUDENTS ONLY \u200b *2-BEDROOM",
     "evidence_type": "stated",
     "source_url": "https://sunsproperties.com/sun-property.html",
     "method": "phrase_rule"
    },
    "Microwave": {
     "status": "present",
-    "evidence": "oven, refrigerators, and microwave in shared kitchens •Spacious dining",
+    "evidence": "oven, refrigerators, and microwave in shared kitchens \u2022Spacious dining",
     "evidence_type": "stated",
     "source_url": "https://sunsproperties.com/sun-property.html",
     "method": "phrase_rule"
    },
    "Refrigerator": {
     "status": "present",
-    "evidence": "FOR PRICING •Range, oven, refrigerators, and microwave in shared kitchens",
+    "evidence": "FOR PRICING \u2022Range, oven, refrigerators, and microwave in shared kitchens",
     "evidence_type": "stated",
     "source_url": "https://sunsproperties.com/sun-property.html",
     "method": "phrase_rule"
@@ -13282,12 +13946,120 @@
   "objectID": "clifton-apartments",
   "canonical_name": "Clifton Apartments",
   "features": {
-   "apartment": [],
-   "community": [],
-   "premium": []
+   "apartment": [
+    "Balconies",
+    "Garbage Disposal",
+    "Internet/Cable Included",
+    "Notable Views",
+    "Refrigerator",
+    "Utilities Included"
+   ],
+   "community": [
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Parking Garage"
+   ],
+   "premium": [
+    "Smoke-Free Community"
+   ]
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Cable",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "alias_map"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Refrigerator",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled access",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "alias_map"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "alias_map"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "laundry facilities and assigned parking",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "optional",
+    "evidence": "Parking available for $70.00 per month.",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "optional",
+    "evidence": "Garage parking",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "llm_read"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "onsite management team, maintenance, elevator access",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-site management",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Smoke-free",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "llm_read"
+   },
+   "Utilities Included": {
+    "status": "present",
+    "evidence": "Water, sewer, and garbage is included in the rent.",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Shared balcony",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/rentals/27776",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "Most of our apartment homes boast views of the UW Campus, Downtown Seattle, Lake Union",
+    "evidence_type": "stated",
+    "source_url": "https://collegeplaceapartments.managebuilding.com/Resident/public/home",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "silver-apartments",
@@ -13697,7 +14469,7 @@
    },
    "Refrigerator": {
     "status": "present",
-    "evidence": "4.3 Cubit Feet - Compact ​Refrigerator",
+    "evidence": "4.3 Cubit Feet - Compact \u200bRefrigerator",
     "evidence_type": "stated",
     "source_url": "https://www.franciscourt.com/photos.html",
     "method": "llm_read"
@@ -14119,14 +14891,14 @@
   "amenities": {
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "• On‐Site Laundry Facilities",
+    "evidence": "\u2022 On\u2010Site Laundry Facilities",
     "evidence_type": "stated",
     "source_url": "https://www.uw-housing.com/property/caprice-apartments",
     "method": "alias_map"
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "• 24 Hour Emergency Maintenance",
+    "evidence": "\u2022 24 Hour Emergency Maintenance",
     "evidence_type": "stated",
     "source_url": "https://www.uw-housing.com/property/caprice-apartments",
     "method": "alias_map"
@@ -15412,7 +16184,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "Cats allowed ﻿",
+    "evidence": "Cats allowed \ufeff",
     "evidence_type": "stated",
     "source_url": "https://www.seattlepma.com/the-den",
     "method": "alias_map"
@@ -17636,7 +18408,7 @@
    },
    "EV Charging": {
     "status": "present",
-    "evidence": "Parlor Speakeasy Lounge EV Charging Stations Map Walk Score ® 93 Bike",
+    "evidence": "Parlor Speakeasy Lounge EV Charging Stations Map Walk Score \u00ae 93 Bike",
     "evidence_type": "stated",
     "source_url": "https://www.greystar.com/baldwyn-seattle-wa/p_23642",
     "method": "phrase_rule"
@@ -17733,7 +18505,7 @@
   "amenities": {
    "Internet/Cable Included": {
     "status": "present",
-    "evidence": "﻿ Cable Ready",
+    "evidence": "\ufeff Cable Ready",
     "evidence_type": "stated",
     "source_url": "https://www.thegalleriaapartments.com/the-amenities",
     "method": "alias_map"
@@ -18257,7 +19029,7 @@
    },
    "Stone/Granite Countertops": {
     "status": "present",
-    "evidence": "steel appliances, and sleek quartz countertops—creating a bright, contemporary",
+    "evidence": "steel appliances, and sleek quartz countertops\u2014creating a bright, contemporary",
     "evidence_type": "stated",
     "source_url": "https://vellumlivingllc.appfolio.com/listings/detail/8ed4c3de-3318-4db4-8924-2c7ad404ef45",
     "method": "phrase_rule"
@@ -18325,42 +19097,42 @@
    },
    "Study Rooms (Private)": {
     "status": "present",
-    "evidence": "• Elevator access • Study room & lounge areas • Pool table & lobby",
+    "evidence": "\u2022 Elevator access \u2022 Study room & lounge areas \u2022 Pool table & lobby",
     "evidence_type": "stated",
     "source_url": "https://vellumlivingllc.appfolio.com/listings/detail/863c7ebd-042d-4d99-9863-a27afbd91460",
     "method": "phrase_rule"
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "• Pool table & lobby space • Rooftop deck • Package lockers • Onsite resident",
+    "evidence": "\u2022 Pool table & lobby space \u2022 Rooftop deck \u2022 Package lockers \u2022 Onsite resident",
     "evidence_type": "stated",
     "source_url": "https://vellumlivingllc.appfolio.com/listings/detail/863c7ebd-042d-4d99-9863-a27afbd91460",
     "method": "phrase_rule"
    },
    "Game Room": {
     "status": "present",
-    "evidence": "Study room & lounge areas • Pool table & lobby space • Rooftop deck • Package",
+    "evidence": "Study room & lounge areas \u2022 Pool table & lobby space \u2022 Rooftop deck \u2022 Package",
     "evidence_type": "stated",
     "source_url": "https://vellumlivingllc.appfolio.com/listings/detail/863c7ebd-042d-4d99-9863-a27afbd91460",
     "method": "phrase_rule"
    },
    "Package Service/Lockers": {
     "status": "present",
-    "evidence": "lobby space • Rooftop deck • Package lockers • Onsite resident manager Additional",
+    "evidence": "lobby space \u2022 Rooftop deck \u2022 Package lockers \u2022 Onsite resident manager Additional",
     "evidence_type": "stated",
     "source_url": "https://vellumlivingllc.appfolio.com/listings/detail/863c7ebd-042d-4d99-9863-a27afbd91460",
     "method": "phrase_rule"
    },
    "Elevators": {
     "status": "present",
-    "evidence": "Community amenities: • Elevator access • Study room & lounge areas •",
+    "evidence": "Community amenities: \u2022 Elevator access \u2022 Study room & lounge areas \u2022",
     "evidence_type": "stated",
     "source_url": "https://vellumlivingllc.appfolio.com/listings/detail/863c7ebd-042d-4d99-9863-a27afbd91460",
     "method": "phrase_rule"
    },
    "Private/En-Suite Bathroom": {
     "status": "present",
-    "evidence": "desk & chair • Full private bathroom • In-unit washer & dryer • Air",
+    "evidence": "desk & chair \u2022 Full private bathroom \u2022 In-unit washer & dryer \u2022 Air",
     "evidence_type": "stated",
     "source_url": "https://vellumlivingllc.appfolio.com/listings/detail/863c7ebd-042d-4d99-9863-a27afbd91460",
     "method": "phrase_rule"
@@ -18848,7 +19620,7 @@
    },
    "Social Events": {
     "status": "present",
-    "evidence": "You’ll see different events, speaker series",
+    "evidence": "You\u2019ll see different events, speaker series",
     "evidence_type": "stated",
     "source_url": "https://uwolympichouse.com/about",
     "method": "llm_read"
@@ -19347,11 +20119,21 @@
   "canonical_name": "Artisan Studios",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "Pets Allowed"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "We allow cats, dogs under 15 pounds, and other small animals.",
+    "evidence_type": "stated",
+    "source_url": "https://artisanstudios.homes/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "university-cliff-apartments",
@@ -19379,11 +20161,21 @@
   "canonical_name": "Bravo Studios",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "Pets Allowed"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "We allow cats, dogs under 15 pounds, and other small animals.",
+    "evidence_type": "stated",
+    "source_url": "https://bravostudios.homes/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "ravenview-apartments",
@@ -20310,21 +21102,21 @@
   "amenities": {
    "Elevators": {
     "status": "present",
-    "evidence": "• Elevator access",
+    "evidence": "\u2022 Elevator access",
     "evidence_type": "stated",
     "source_url": "https://www.hstapartments.com/",
     "method": "alias_map"
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "• On-site laundry facilities",
+    "evidence": "\u2022 On-site laundry facilities",
     "evidence_type": "stated",
     "source_url": "https://www.hstapartments.com/",
     "method": "alias_map"
    },
    "Bicycle Parking/Storage": {
     "status": "present",
-    "evidence": "• Indoor bike storage",
+    "evidence": "\u2022 Indoor bike storage",
     "evidence_type": "stated",
     "source_url": "https://www.hstapartments.com/",
     "method": "alias_map"
@@ -20529,28 +21321,28 @@
   "amenities": {
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "• In-Unit Washer/Dryer",
+    "evidence": "\u2022 In-Unit Washer/Dryer",
     "evidence_type": "stated",
     "source_url": "https://remiseattle.com/",
     "method": "alias_map"
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "• Pet-Friendly",
+    "evidence": "\u2022 Pet-Friendly",
     "evidence_type": "stated",
     "source_url": "https://remiseattle.com/",
     "method": "alias_map"
    },
    "Parking Garage": {
     "status": "present",
-    "evidence": "• Secured Garage Parking",
+    "evidence": "\u2022 Secured Garage Parking",
     "evidence_type": "stated",
     "source_url": "https://remiseattle.com/",
     "method": "alias_map"
    },
    "Controlled Access/Gated": {
     "status": "present",
-    "evidence": "• Controlled Access Entry",
+    "evidence": "\u2022 Controlled Access Entry",
     "evidence_type": "stated",
     "source_url": "https://remiseattle.com/",
     "method": "alias_map"
@@ -21634,7 +22426,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "we’re pet-friendly",
+    "evidence": "we\u2019re pet-friendly",
     "evidence_type": "stated",
     "source_url": "https://vividroosevelt.com/",
     "method": "llm_read"
@@ -21690,14 +22482,14 @@
    },
    "Elevators": {
     "status": "present",
-    "evidence": "yep, there’s an elevator",
+    "evidence": "yep, there\u2019s an elevator",
     "evidence_type": "stated",
     "source_url": "https://vividroosevelt.com/",
     "method": "llm_read"
    },
    "Smoke-Free Community": {
     "status": "present",
-    "evidence": "we’re smoke-free, inside and out",
+    "evidence": "we\u2019re smoke-free, inside and out",
     "evidence_type": "stated",
     "source_url": "https://vividroosevelt.com/",
     "method": "llm_read"
@@ -22162,9 +22954,129 @@
  {
   "objectID": "reo-flats",
   "canonical_name": "REO Flats",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Dishwasher",
+    "Furnished Units",
+    "In-Unit Washer/Dryer",
+    "Stone/Granite Countertops"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Management",
+    "On-Site Parking",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center"
+   ]
+  },
+  "amenities": {
+   "Furnished Units": {
+    "status": "optional",
+    "evidence": "Furnished Apartments Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access/Gated",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevator",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Off Street Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer & Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Recreation Room",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package Receiving",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Garage",
+    "evidence_type": "stated",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "White Quartz Counters",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.reoflats.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "copperleaf-northgate",
@@ -22434,7 +23346,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "Your Studio at Terrazza – Furnished, Move-In Ready Living on Capitol Hill",
+    "evidence": "Your Studio at Terrazza \u2013 Furnished, Move-In Ready Living on Capitol Hill",
     "evidence_type": "stated",
     "source_url": "https://apodment.com/listings/",
     "method": "phrase_rule"
@@ -22531,14 +23443,14 @@
    },
    "Study Lounge (Open)": {
     "status": "present",
-    "evidence": "Coworking lounge with complimentary Wi‑Fi",
+    "evidence": "Coworking lounge with complimentary Wi\u2011Fi",
     "evidence_type": "implied_text",
     "source_url": "https://liveatowl.com/amenities/",
     "method": "llm_read"
    },
    "Community Wi-Fi": {
     "status": "present",
-    "evidence": "Coworking lounge with complimentary Wi‑Fi",
+    "evidence": "Coworking lounge with complimentary Wi\u2011Fi",
     "evidence_type": "stated",
     "source_url": "https://liveatowl.com/amenities/",
     "method": "llm_read"
@@ -22953,7 +23865,7 @@
    },
    "Utilities Included": {
     "status": "present",
-    "evidence": "• Private internet modem • Utilities included Residents also enjoy: • Full communal",
+    "evidence": "\u2022 Private internet modem \u2022 Utilities included Residents also enjoy: \u2022 Full communal",
     "evidence_type": "stated",
     "source_url": "https://vellumlivingllc.appfolio.com/listings/detail/23c72ddd-eefa-4bb9-ab18-d56d147fab2c",
     "method": "phrase_rule"
@@ -23249,7 +24161,7 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "| Available 1/6/27 Modern Furnished and Unfurnished Studios Near UW –",
+    "evidence": "| Available 1/6/27 Modern Furnished and Unfurnished Studios Near UW \u2013",
     "evidence_type": "stated",
     "source_url": "https://vellumlivingllc.appfolio.com/listings/detail/fa6a95e1-6a2c-4484-9a3c-ef67aa745fd9",
     "method": "phrase_rule"
@@ -25402,7 +26314,7 @@
    },
    "Balconies": {
     "status": "select",
-    "evidence": "Private balcony or patio — in some units",
+    "evidence": "Private balcony or patio \u2014 in some units",
     "evidence_type": "stated",
     "source_url": "https://ravennacourt.com/amenities",
     "method": "llm_read"
@@ -25906,7 +26818,7 @@
   "amenities": {
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "at $1,550-$2,495 Laundry: Laundry Facilities         View Images ⇨ Matterhorn",
+    "evidence": "at $1,550-$2,495 Laundry: Laundry Facilities         View Images \u21e8 Matterhorn",
     "evidence_type": "stated",
     "source_url": "http://nobleplaces.com/apartments/matterhorn.html",
     "method": "phrase_rule"
@@ -26009,35 +26921,35 @@
    },
    "Outdoor Lounge/Courtyard": {
     "status": "present",
-    "evidence": "deck with seating and outdoor space • Optional garage parking available •",
+    "evidence": "deck with seating and outdoor space \u2022 Optional garage parking available \u2022",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/5159f078-bbcf-4ec3-9da4-01248b13b4e3",
     "method": "phrase_rule"
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "Community Amenities • Shared rooftop deck with seating and outdoor space •",
+    "evidence": "Community Amenities \u2022 Shared rooftop deck with seating and outdoor space \u2022",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/5159f078-bbcf-4ec3-9da4-01248b13b4e3",
     "method": "phrase_rule"
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "& maintenance portal • 24/7 emergency maintenance services • Well-maintained common",
+    "evidence": "& maintenance portal \u2022 24/7 emergency maintenance services \u2022 Well-maintained common",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/5159f078-bbcf-4ec3-9da4-01248b13b4e3",
     "method": "phrase_rule"
    },
    "Dishwasher": {
     "status": "present",
-    "evidence": "electric stove/oven, dishwasher) • Spacious upstairs bedrooms with",
+    "evidence": "electric stove/oven, dishwasher) \u2022 Spacious upstairs bedrooms with",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/5159f078-bbcf-4ec3-9da4-01248b13b4e3",
     "method": "phrase_rule"
    },
    "Refrigerator": {
     "status": "present",
-    "evidence": "• White appliance package (refrigerator, electric stove/oven, dishwasher) •",
+    "evidence": "\u2022 White appliance package (refrigerator, electric stove/oven, dishwasher) \u2022",
     "evidence_type": "stated",
     "source_url": "https://wallspropmgmt.appfolio.com/listings/detail/5159f078-bbcf-4ec3-9da4-01248b13b4e3",
     "method": "phrase_rule"
@@ -26359,14 +27271,14 @@
    },
    "BBQ/Grill Stations": {
     "status": "present",
-    "evidence": "Mountains, rooftop deck with BBQ, private balconies and patios—these",
+    "evidence": "Mountains, rooftop deck with BBQ, private balconies and patios\u2014these",
     "evidence_type": "stated",
     "source_url": "https://thomasonthomas.com/",
     "method": "phrase_rule"
    },
    "Balconies": {
     "status": "present",
-    "evidence": "deck with BBQ, private balconies and patios—these are just a few of the",
+    "evidence": "deck with BBQ, private balconies and patios\u2014these are just a few of the",
     "evidence_type": "stated",
     "source_url": "https://thomasonthomas.com/",
     "method": "phrase_rule"
@@ -26401,7 +27313,7 @@
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "with a full kitchen, an in-unit laundry, and 16’ tall ceilings with a wall of",
+    "evidence": "with a full kitchen, an in-unit laundry, and 16\u2019 tall ceilings with a wall of",
     "evidence_type": "stated",
     "source_url": "https://thomasonthomas.com/lofts-studios",
     "method": "phrase_rule"
@@ -26911,49 +27823,49 @@
    },
    "Fitness Center": {
     "status": "present",
-    "evidence": "To Feel. ● State-of-the-Art Fitness Center with Reformer Studio & CrossFit Lab ●",
+    "evidence": "To Feel. \u25cf State-of-the-Art Fitness Center with Reformer Studio & CrossFit Lab \u25cf",
     "evidence_type": "stated",
     "source_url": "https://www.everisnorthgate.com/",
     "method": "phrase_rule"
    },
    "Sauna/Steam Room": {
     "status": "present",
-    "evidence": "Lab ● Wellness Center with Sauna, Hydromassage & Cryolounge ● Expansive",
+    "evidence": "Lab \u25cf Wellness Center with Sauna, Hydromassage & Cryolounge \u25cf Expansive",
     "evidence_type": "stated",
     "source_url": "https://www.everisnorthgate.com/",
     "method": "phrase_rule"
    },
    "Conference Rooms": {
     "status": "present",
-    "evidence": "with Private Offices & Conference Room ● Sky Lounge & Rooftop Terrace ●",
+    "evidence": "with Private Offices & Conference Room \u25cf Sky Lounge & Rooftop Terrace \u25cf",
     "evidence_type": "stated",
     "source_url": "https://www.everisnorthgate.com/",
     "method": "phrase_rule"
    },
    "EV Charging": {
     "status": "present",
-    "evidence": "Bar ● Spacious Club Room ● EV Charging Stations ● Controlled-Access Parking",
+    "evidence": "Bar \u25cf Spacious Club Room \u25cf EV Charging Stations \u25cf Controlled-Access Parking",
     "evidence_type": "stated",
     "source_url": "https://www.everisnorthgate.com/",
     "method": "phrase_rule"
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "Room ● Sky Lounge & Rooftop Terrace ● Gourmet Coffee Bar ● Spacious Club",
+    "evidence": "Room \u25cf Sky Lounge & Rooftop Terrace \u25cf Gourmet Coffee Bar \u25cf Spacious Club",
     "evidence_type": "stated",
     "source_url": "https://www.everisnorthgate.com/",
     "method": "phrase_rule"
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "& Rooftop Terrace ● Gourmet Coffee Bar ● Spacious Club Room ● EV Charging",
+    "evidence": "& Rooftop Terrace \u25cf Gourmet Coffee Bar \u25cf Spacious Club Room \u25cf EV Charging",
     "evidence_type": "stated",
     "source_url": "https://www.everisnorthgate.com/",
     "method": "phrase_rule"
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "Coffee Bar ● Spacious Club Room ● EV Charging Stations ●",
+    "evidence": "Coffee Bar \u25cf Spacious Club Room \u25cf EV Charging Stations \u25cf",
     "evidence_type": "stated",
     "source_url": "https://www.everisnorthgate.com/",
     "method": "phrase_rule"
@@ -26974,7 +27886,7 @@
    },
    "Pet Park/Dog Run": {
     "status": "present",
-    "evidence": "Delivery Storage ● Community Dog Park ● Interactive Sports Room ● Cold",
+    "evidence": "Delivery Storage \u25cf Community Dog Park \u25cf Interactive Sports Room \u25cf Cold",
     "evidence_type": "stated",
     "source_url": "https://www.everisnorthgate.com/amenities",
     "method": "phrase_rule"
@@ -27675,7 +28587,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "×   Pet Policy We're a pet-friendly apartment community!   10 Weeks Free",
+    "evidence": "\u00d7   Pet Policy We're a pet-friendly apartment community!   10 Weeks Free",
     "evidence_type": "stated",
     "source_url": "https://thornton-place.com/",
     "method": "phrase_rule"
@@ -28220,49 +29132,49 @@
   "amenities": {
    "Outdoor Lounge/Courtyard": {
     "status": "present",
-    "evidence": "with gorgeous view • Open courtyard • Controlled access entry • Resident",
+    "evidence": "with gorgeous view \u2022 Open courtyard \u2022 Controlled access entry \u2022 Resident",
     "evidence_type": "stated",
     "source_url": "https://www.redsidepartners.com/property/canopy/",
     "method": "phrase_rule"
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "• Controlled access entry • Resident lounge and mailroom with secured package",
+    "evidence": "\u2022 Controlled access entry \u2022 Resident lounge and mailroom with secured package",
     "evidence_type": "stated",
     "source_url": "https://www.redsidepartners.com/property/canopy/",
     "method": "phrase_rule"
    },
    "Package Service/Lockers": {
     "status": "present",
-    "evidence": "and mailroom with secured package lockers • Washer and dryer in each home •",
+    "evidence": "and mailroom with secured package lockers \u2022 Washer and dryer in each home \u2022",
     "evidence_type": "stated",
     "source_url": "https://www.redsidepartners.com/property/canopy/",
     "method": "phrase_rule"
    },
    "Controlled Access/Gated": {
     "status": "present",
-    "evidence": "view • Open courtyard • Controlled access entry • Resident lounge and mailroom",
+    "evidence": "view \u2022 Open courtyard \u2022 Controlled access entry \u2022 Resident lounge and mailroom",
     "evidence_type": "stated",
     "source_url": "https://www.redsidepartners.com/property/canopy/",
     "method": "phrase_rule"
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "and dryer in each home • Laundry room with commercial size washer dryer •",
+    "evidence": "and dryer in each home \u2022 Laundry room with commercial size washer dryer \u2022",
     "evidence_type": "stated",
     "source_url": "https://www.redsidepartners.com/property/canopy/",
     "method": "phrase_rule"
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "secured package lockers • Washer and dryer in each home • Laundry room with",
+    "evidence": "secured package lockers \u2022 Washer and dryer in each home \u2022 Laundry room with",
     "evidence_type": "stated",
     "source_url": "https://www.redsidepartners.com/property/canopy/",
     "method": "phrase_rule"
    },
    "Balconies": {
     "status": "select",
-    "evidence": "dryer • Large windows • Balcony and Patios in select homes Contact us",
+    "evidence": "dryer \u2022 Large windows \u2022 Balcony and Patios in select homes Contact us",
     "evidence_type": "stated",
     "source_url": "https://www.redsidepartners.com/property/canopy/",
     "method": "phrase_rule"

@@ -9,6 +9,8 @@ BLOCK = re.compile(r"just a moment|cf-challenge|attention required|access denied
 
 
 def fetch_html(url, cache_dir, render="auto"):
+    from common import require_enabled
+    require_enabled(url)                     # site permission switch (data/site_permissions.json)
     cache_dir = Path(cache_dir); cache_dir.mkdir(parents=True, exist_ok=True)
     h = None
     if render != "always":

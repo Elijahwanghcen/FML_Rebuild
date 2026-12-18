@@ -1,0 +1,22 @@
+{
+ "_note": "No-website pass 2026-12-17 over the 114 live profiles without a website. accepted = verified page (address, or name + city) of class own_site/operator_page per PLAYBOOK Part 2 2a-2c; leads = need Elijah. Not yet written into buildings.json.",
+ "accepted": [
+  {"campus":"arizona_state","objectID":"echo-tempe","website_url":"https://www.zendoor.com/our-properties/echo-tempe","class":"operator_page","check":"address+name+city"},
+  {"campus":"arizona_state","objectID":"moda-tempe","website_url":"https://www.zendoor.com/our-properties/moda-tempe","class":"operator_page","check":"address+name+city"},
+  {"campus":"arizona_state","objectID":"the-modern-near-asu","website_url":"https://www.zendoor.com/our-properties/the%20modern","class":"operator_page","check":"address+name+city"},
+  {"campus":"arizona_state","objectID":"apache-lofts","website_url":"https://www.acoraam.com/apache-lofts","class":"operator_page","check":"address+name+city"},
+  {"campus":"arizona_state","objectID":"decco-121","website_url":"https://tempeapartments.net/decco-109121/","class":"operator_page","check":"address+name+city","note":"manager page covers Decco 109 and 121; web now markets 121 E Broadway as 'Broadway 121' -> possible rename (ask)"},
+  {"campus":"florida","objectID":"asbury-park-apartments","website_url":"https://goldelmasburypark.com/","class":"own_site","check":"address+name+city","note":"was the rent source url already; website field just never set"},
+  {"campus":"florida","objectID":"the-reef","website_url":"https://www.knrpm.com/the-reef-availability","class":"operator_page","check":"name+city (KNR's own page for The Reef)"},
+  {"campus":"florida","objectID":"eagle-trace-townhomes","website_url":"https://www.eagletracegainesville.com/","class":"own_site","check":"name+city; builder sales site with amenities/floor plans/gallery"}
+ ],
+ "leads_for_elijah": [
+  {"campus":"arizona_state","objectID":"sakara-villas-at-tempe","url":"https://david-gebing.com/property/sakara-villas/","why":"broker's property page (address matches); not the building's own or manager site"},
+  {"campus":"arizona_state","objectID":"tides-at-south","url":"https://www.sonotempe.com/","why":"its rent source is sonotempe.com floorplans but the name differs (Sono Tempe?); site is behind a bot check, can't verify by script -> rename or wrong source?"},
+  {"campus":"arizona_state","objectID":"hayden-crossing-apartments","url":"https://www.2tonecorp.com/portfolio-item/hayden-crossing13-units/","why":"developer portfolio page only"},
+  {"campus":"florida","objectID":"campus-walk-apartments","url":"https://www.campuswalkapartments.com/","why":"CRE Rentals brand site for many 'Campus Walk' buildings; ours (914 SW 8th Ave, typed condo) not named on the home page"}
+ ],
+ "checked_wrong": [
+  {"campus":"arizona_state","objectID":"the-ivy-apartments","url":"https://www.liveativy.com/","why":"The Ivy in College Station TX; dropping it earlier was right"}
+ ]
+}

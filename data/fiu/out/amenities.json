@@ -161,7 +161,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "✰ | Pet Friendly",
+    "evidence": "\u2730 | Pet Friendly",
     "evidence_type": "stated",
     "source_url": "https://www.livelapis.com/",
     "method": "llm_read"
@@ -175,7 +175,7 @@
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "Expansive Amenity Deck with 262″ Outdoor LCD TV",
+    "evidence": "Expansive Amenity Deck with 262\u2033 Outdoor LCD TV",
     "evidence_type": "implied_text",
     "source_url": "https://livelapis.com/amenities/",
     "method": "llm_read"
@@ -203,7 +203,7 @@
    },
    "Jumbo Screen": {
     "status": "present",
-    "evidence": "Expansive Amenity Deck with 262″ Outdoor LCD TV",
+    "evidence": "Expansive Amenity Deck with 262\u2033 Outdoor LCD TV",
     "evidence_type": "stated",
     "source_url": "https://livelapis.com/amenities/",
     "method": "llm_read"
@@ -238,14 +238,14 @@
    },
    "Furnished Units": {
     "status": "present",
-    "evidence": "Fully Furnished Residences with 60″ Smart TV and Modern Décor Including Couches, Desks and Dressers",
+    "evidence": "Fully Furnished Residences with 60\u2033 Smart TV and Modern D\u00e9cor Including Couches, Desks and Dressers",
     "evidence_type": "stated",
     "source_url": "https://livelapis.com/amenities/",
     "method": "llm_read"
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "Fully Furnished Residences with 60″ Smart TV",
+    "evidence": "Fully Furnished Residences with 60\u2033 Smart TV",
     "evidence_type": "stated",
     "source_url": "https://livelapis.com/amenities/",
     "method": "llm_read"
@@ -740,7 +740,7 @@
    },
    "Internet/Cable Included": {
     "status": "present",
-    "evidence": "High-Speed Internet Access​",
+    "evidence": "High-Speed Internet Access\u200b",
     "evidence_type": "stated",
     "source_url": "https://109tower.com/amenities/",
     "method": "alias_map"
@@ -1056,7 +1056,7 @@
    },
    "Roommate Matching Offered": {
     "status": "present",
-    "evidence": "Roommate matching at 4th Street Commons goes beyond the typical ‘random’ assignment.",
+    "evidence": "Roommate matching at 4th Street Commons goes beyond the typical \u2018random\u2019 assignment.",
     "evidence_type": "stated",
     "source_url": "https://www.4thstreetcommons.com/",
     "method": "llm_read"
@@ -1914,11 +1914,21 @@
   "canonical_name": "Giovanna Apartments",
   "features": {
    "apartment": [],
-   "community": [],
+   "community": [
+    "On-Site Management"
+   ],
    "premium": []
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "The Befeler Group manages multi-family and office properties throughout South Florida.",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.thebefelergroup.com/about",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-flagler",
@@ -3272,7 +3282,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "42” mounted T.V. in great room",
+    "evidence": "42\u201d mounted T.V. in great room",
     "evidence_type": "implied_text",
     "source_url": "https://sweetwaterhouse.com/",
     "method": "llm_read"
@@ -4635,7 +4645,7 @@
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "Chefs’ kitchens with stainless steel appliance package",
+    "evidence": "Chefs\u2019 kitchens with stainless steel appliance package",
     "evidence_type": "stated",
     "source_url": "https://www.amli.com/apartments/southeast-florida/doral-apartments/amli-8800/amenities",
     "method": "llm_read"
@@ -4741,7 +4751,7 @@
  },
  {
   "objectID": "centrico-by-windsor",
-  "canonical_name": "Céntrico by Windsor",
+  "canonical_name": "C\u00e9ntrico by Windsor",
   "features": {
    "apartment": [
     "Balconies",
@@ -5831,7 +5841,7 @@
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "stainless-steel Whirlpool® appliances",
+    "evidence": "stainless-steel Whirlpool\u00ae appliances",
     "evidence_type": "stated",
     "source_url": "https://palmeradoral.com/apartments/fl/doral/amenities",
     "method": "llm_read"
@@ -6339,7 +6349,7 @@
    },
    "Game Room": {
     "status": "present",
-    "evidence": "Player’s lounge for poker, board games, and puzzles",
+    "evidence": "Player\u2019s lounge for poker, board games, and puzzles",
     "evidence_type": "stated",
     "source_url": "https://caseroapartments.com/amenities/",
     "method": "llm_read"
@@ -9121,7 +9131,7 @@
    },
    "Game Room": {
     "status": "present",
-    "evidence": "children’s game room",
+    "evidence": "children\u2019s game room",
     "evidence_type": "stated",
     "source_url": "http://www.thelandmarksouth.com/",
     "method": "llm_read"
@@ -9475,9 +9485,112 @@
  {
   "objectID": "cherry-grove-village",
   "canonical_name": "Cherry Grove Village",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Package Service/Lockers",
+    "Pets Allowed"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pet Park/Dog Run",
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry Facilities",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "alias_map"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bicycle Racks",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-Hour Emergency Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "POOL",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "FITNESS CENTER",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "BBQ and Picnic Area",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Fully Equipped Bark Park",
+    "evidence_type": "implied_text",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "$25 Monthly Pet Rent",
+    "evidence_type": "implied_text",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Luxer One Package Room",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "optional",
+    "evidence": "Private Storage Rooms Available for Rent",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Assigned Parking Spaces & VIP Parking",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site & Bilingual Professional Management Team",
+    "evidence_type": "stated",
+    "source_url": "https://cherrygrovevillage.prospectportal.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "cordoba",
@@ -9705,9 +9818,297 @@
  {
   "objectID": "amli-joya",
   "canonical_name": "AMLI Joya",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "In-Unit Washer/Dryer",
+    "Notable Views",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Business Center",
+    "Community Wi-Fi",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Recycling",
+    "Resident Lounge/Clubhouse",
+    "Study Rooms (Private)"
+   ],
+   "premium": [
+    "Concierge Service",
+    "EV Charging",
+    "Fitness Center",
+    "Fitness Classes/Personal Training",
+    "Game Room",
+    "Pet Park/Dog Run",
+    "Pet Spa/Grooming",
+    "Printing/Print Allowance",
+    "Rooftop Sun Deck",
+    "Smoke-Free Community",
+    "Spin/Cycling Studio",
+    "Storage Units",
+    "Swimming Pool",
+    "Valet Trash"
+   ]
+  },
+  "amenities": {
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike Storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya",
+    "method": "alias_map"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "Electric car charging stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "alias_map"
+   },
+   "Storage Units": {
+    "status": "optional",
+    "evidence": "Storage units available",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "alias_map"
+   },
+   "Concierge Service": {
+    "status": "present",
+    "evidence": "Concierge service",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "alias_map"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-in closets",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "3,000-square-foot state-of-the-art fitness center with PAVIGYM flooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Heated resort-style pool with cabanas",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Spin/Cycling Studio": {
+    "status": "present",
+    "evidence": "Spin room with fitness classes on demand",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Classes/Personal Training": {
+    "status": "present",
+    "evidence": "Spin room with fitness classes on demand",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Study Rooms (Private)": {
+    "status": "optional",
+    "evidence": "Private Office Space $175 - $300 Optional",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/floorplans",
+    "method": "llm_read"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "Interior conference room space at AMLI Joya with rectangular conference table and chairs",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya",
+    "method": "llm_read"
+   },
+   "Printing/Print Allowance": {
+    "status": "present",
+    "evidence": "Resident lounge with computers and printing",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "Resident lounge with computers and printing",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Wi-Fi in amenity areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "At least 1 FREE parking space per apartment",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Private parking garage",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet friendly community with pet grooming station",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Adjacent dog park and playground",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Pet Spa/Grooming": {
+    "status": "present",
+    "evidence": "Pet friendly community with pet grooming station",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Sprawling terraces with seating, some with grills",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Rooftop lounge at AMLI Joya with a geometric brown pergola",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Sprawling terraces with seating, some with grills",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Two-story billiards lounge",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Resident lounge with computers and printing",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "please contact our onsite leasing team",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/floorplans",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "24/7 controlled access Luxer One package room",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Recycling": {
+    "status": "present",
+    "evidence": "Community Recycling",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya",
+    "method": "llm_read"
+   },
+   "Valet Trash": {
+    "status": "present",
+    "evidence": "unreserved garage parking and valet trash services are included in your rent",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "24/7 controlled access",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Breatheasy\u00ae smoke-free community -- inside and out",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Full-size, front load washers and dryers in all apartments",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Bala white granite countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Private patios or balconies",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "select",
+    "evidence": "select views across the South Miami area",
+    "evidence_type": "stated",
+    "source_url": "https://www.amli.com/apartments/southeast-florida/dadeland-apartments/amli-joya",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "amli-dadeland",
@@ -10258,7 +10659,7 @@
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "Complementary Starbucks® Coffee Service",
+    "evidence": "Complementary Starbucks\u00ae Coffee Service",
     "evidence_type": "implied_text",
     "source_url": "https://www.thepalmerdadeland.com/apartments/fl/miami/amenities",
     "method": "llm_read"
@@ -10381,9 +10782,241 @@
  {
   "objectID": "pearl-dadeland",
   "canonical_name": "Pearl Dadeland",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "On-Site Management",
+    "On-Site Parking",
+    "Package Service/Lockers",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse",
+    "Study Lounge (Open)"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Game Room",
+    "Movie/Screening Room",
+    "Pet Park/Dog Run",
+    "Rooftop Sun Deck",
+    "Smoke-Free Community",
+    "Spin/Cycling Studio",
+    "Storage Units",
+    "Swimming Pool",
+    "VIP/Sky Lounge",
+    "Yoga Studio"
+   ]
+  },
+  "amenities": {
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog Park",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/",
+    "method": "alias_map"
+   },
+   "Storage Units": {
+    "status": "optional",
+    "evidence": "Storage units available",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Electronic Key Access",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/",
+    "method": "alias_map"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Quartz Countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness studio with state-of-the-art equipment, floating yoga room, and TRX wall",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Yoga Studio": {
+    "status": "present",
+    "evidence": "floating yoga room",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Spin/Cycling Studio": {
+    "status": "present",
+    "evidence": "Peloton cycles",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Infinity zero-edge, heater swimming pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "E-lounge with conference room",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "E-lounge with conference room",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking is available on a first-come, first-served basis",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "pet-friendly community that welcomes both cats and dogs",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Luxurious rooftop terrace featuring stylish wicker furniture",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "VIP/Sky Lounge": {
+    "status": "present",
+    "evidence": "Rooftop lounge with grilling stations, TVs, beer trough, and gaming activities",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Rooftop lounge with grilling stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Clubhouse with theater and gaming room",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Movie/Screening Room": {
+    "status": "present",
+    "evidence": "Clubhouse with theater and gaming room",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse with theater and gaming room",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "service from our dedicated management and maintenance teams",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.pearldadeland.com/",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "service from our dedicated management and maintenance teams",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.pearldadeland.com/",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "24/7 Package Retrieval",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Our community is a non-smoking community.",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Front loading washer and dryers",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/miami/pearl-dadeland/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "wood-style\nflooring",
+    "evidence_type": "stated",
+    "source_url": "https://www.pearldadeland.com/",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Select residences offer premium\nfeatures such as private patios",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.pearldadeland.com/",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "spacious bathtub, adjoining a walk-in closet.",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.pearldadeland.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "vesada",
@@ -10563,16 +11196,368 @@
  {
   "objectID": "colony-at-dadeland-apartments",
   "canonical_name": "Colony At Dadeland Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Community Wi-Fi",
+    "On-Site Laundry",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "EV Charging",
+    "Fitness Center",
+    "Sauna/Steam Room",
+    "Social Events",
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "EV Charging": {
+    "status": "present",
+    "evidence": "Electric Car Charging Stations",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "alias_map"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "Community Events",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "24-Hour Fully Equipped Fitness Center with Punching Machine",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Two Large Swimming Pools with Poolside WIFI",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Sauna/Steam Room": {
+    "status": "present",
+    "evidence": "Refreshing Sauna",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Two Large Swimming Pools with Poolside WIFI",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse with Entertaining Kitchen & Bar",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Charming apartment courtyard featuring modern stainless steel outdoor grills",
+    "evidence_type": "seen_photo",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Summer BBQ Picnic Area",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Luxer-One Package Room",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "optional",
+    "evidence": "Rentable Storage Spaces",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry Rooms Available in All Buildings",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Covered Garage Parking",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Covered Garage Parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Professional, On-Site Bilingual Management Team",
+    "evidence_type": "stated",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "$25 Monthly Pet Rent",
+    "evidence_type": "implied_text",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "one bedroom with walk-in closet, and a balcony terrace",
+    "evidence_type": "seen_photo",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "one bedroom with walk-in closet, and a balcony terrace",
+    "evidence_type": "seen_photo",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Modern kitchen with sleek stainless steel appliances, granite countertops",
+    "evidence_type": "seen_photo",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "sleek stainless steel appliances, granite countertops",
+    "evidence_type": "seen_photo",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "living room with sleek wooden floors, modern ceiling fan",
+    "evidence_type": "seen_photo",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "sleek wooden floors, modern ceiling fan",
+    "evidence_type": "seen_photo",
+    "source_url": "https://thecolony.prospectportal.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "green-house-at-dadeland-apartments",
   "canonical_name": "Green House at Dadeland Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Balconies",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Notable Views",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "Bicycle Parking/Storage",
+    "Business Center",
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Management",
+    "On-Site Parking",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business Center",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "alias_map"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Climate Controlled Bike Storage",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "alias_map"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevator",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "alias_map"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In Unit Washer & Dryer",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Building Controlled Access",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Resident Lounge",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Leisure Pool Experience",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Elevated Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "pet-friendly living",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Loft-style Ceilings*",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Large Closets",
+    "evidence_type": "implied_text",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Large Private Balcony*",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "present",
+    "evidence": "City & Skyline Views",
+    "evidence_type": "stated",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "A kitchen with a granite countertop and stainless steel appliances.",
+    "evidence_type": "seen_photo",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "A kitchen with a granite countertop and stainless steel appliances.",
+    "evidence_type": "seen_photo",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "A kitchen with a white oven and a silver refrigerator.",
+    "evidence_type": "seen_photo",
+    "source_url": "http://www.greenhousedadeland.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "motion-at-dadeland",
@@ -10878,7 +11863,7 @@
    },
    "Pet Spa/Grooming": {
     "status": "present",
-    "evidence": "Pet Spa – Washing/Dryer",
+    "evidence": "Pet Spa \u2013 Washing/Dryer",
     "evidence_type": "stated",
     "source_url": "https://crestmiami.com/p/amenities/",
     "method": "llm_read"
@@ -14137,7 +15122,7 @@
    },
    "Concierge Service": {
     "status": "present",
-    "evidence": "Leksa Concierge App – Services at Your Fingertips",
+    "evidence": "Leksa Concierge App \u2013 Services at Your Fingertips",
     "evidence_type": "implied_text",
     "source_url": "http://www.leksaatcityplace.com/amenities/",
     "method": "llm_read"
@@ -14246,12 +15231,312 @@
   "objectID": "windsor-ludlam-trail-apartments",
   "canonical_name": "Windsor Ludlam Trail Apartments",
   "features": {
-   "apartment": [],
-   "community": [],
-   "premium": []
+   "apartment": [
+    "Balconies",
+    "Ceiling Fans",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Business Center",
+    "Community Wi-Fi",
+    "Conference Rooms",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse",
+    "Study Lounge (Open)"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "EV Charging",
+    "Fitness Center",
+    "Game Room",
+    "Hot Tub",
+    "Jumbo Screen",
+    "Movie/Screening Room",
+    "Pet Park/Dog Run",
+    "Pet Spa/Grooming",
+    "Rooftop Pool",
+    "Rooftop Sun Deck",
+    "Smoke-Free Community",
+    "Social Events",
+    "Swimming Pool",
+    "Yoga Studio"
+   ]
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Onsite management",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "alias_map"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "Private conference room",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "Cable Ready",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet Friendly",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Resident Clubroom",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Grilling Stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "alias_map"
+   },
+   "Rooftop Pool": {
+    "status": "present",
+    "evidence": "a rooftop pool with beautiful palm trees",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "rooftop pool deck with heated pool and hot tub",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Yoga Studio": {
+    "status": "present",
+    "evidence": "Yoga studio with customized workouts from a personalized mirror trainer",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "Coworking Space",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business center with flex spaces ideal for working from home",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Wifi access in common areas",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Indoor bike storage room",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "EV charging stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Off-leash gated dog run",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Pet Spa/Grooming": {
+    "status": "present",
+    "evidence": "Pet spa with dog washing and grooming station",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Cozy courtyard seating areas filled with lush landscaping",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Ultra-luxe rooftop pool deck with heated pool and hot tub, cozy oversized daybeds",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Coffee lounge",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Game room with billiards, shuffleboard, foosball, pinball, and social bar",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "Resident social events",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Movie/Screening Room": {
+    "status": "present",
+    "evidence": "Theatre room with lounge style seating, surround sound",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Jumbo Screen": {
+    "status": "present",
+    "evidence": "a 120-inch hi-def screen",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "Onsite 24-hour emergency maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package receiving and mailroom with giftwrapping station",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Smoke-Free Community": {
+    "status": "present",
+    "evidence": "Non-smoking community",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In home washer/dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Energy-efficient, stainless-steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "wood-style plank floors, energy-efficient appliances, granite countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Chic wood-style plank flooring throughout",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Designer ceiling fans in living room and primary bedroom",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "select",
+    "evidence": "Private balconies and patios*",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Oversized walk-in closets",
+    "evidence_type": "stated",
+    "source_url": "https://www.windsorludlamtrail.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "lavida-apartments",
@@ -15011,7 +16296,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "Cats – Ok, No Dogs",
+    "evidence": "Cats \u2013 Ok, No Dogs",
     "evidence_type": "stated",
     "source_url": "https://www.pmiflorida.com/properties/athena-and-tp-apartments/",
     "method": "llm_read"
@@ -15064,9 +16349,273 @@
  {
   "objectID": "club-prado",
   "canonical_name": "Club Prado",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "In-Unit Washer/Dryer",
+    "Notable Views",
+    "Private/En-Suite Bathroom",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Controlled Access/Gated",
+    "Elevators",
+    "Gated/Controlled Parking",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse",
+    "Study Lounge (Open)"
+   ],
+   "premium": [
+    "Coffee Bar",
+    "Fitness Center",
+    "Game Room",
+    "Hot Tub",
+    "Rooftop Sun Deck",
+    "Sauna/Steam Room",
+    "Spin/Cycling Studio",
+    "Storage Units",
+    "Swimming Pool",
+    "Yoga Studio"
+   ]
+  },
+  "amenities": {
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "fitness center",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Cool off or lounge poolside at the community swimming pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Pool area with spa, sundeck, and shaded cabanas for unwinding",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Sauna/Steam Room": {
+    "status": "present",
+    "evidence": "Dry sauna and steam room for rest and recovery",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Yoga Studio": {
+    "status": "present",
+    "evidence": "Fitness-on-demand, yoga, and spin studio for flexible workouts",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Spin/Cycling Studio": {
+    "status": "present",
+    "evidence": "Fitness-on-demand, yoga, and spin studio for flexible workouts",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Study Lounge (Open)": {
+    "status": "present",
+    "evidence": "Find your focus in built-in working spaces throughout the community",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Controlled-access garage parking for added peace of mind",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Controlled-access garage parking for added peace of mind",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Gated/Controlled Parking": {
+    "status": "present",
+    "evidence": "Controlled-access garage parking for added peace of mind",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "On-site bike storage to keep your ride secure and accessible",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet-friendly community with thoughtful amenities for pets",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Rooftop serenity garden with lounge seating for relaxation and fresh air",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "featuring a sparkling pool, rooftop terrace, fitness center",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/",
+    "method": "llm_read"
+   },
+   "Coffee Bar": {
+    "status": "present",
+    "evidence": "Impressive Resident Lounge Complete w/ Cybercafe & Demonstration Kitchen",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Play space with classic and modern games for everyday fun",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Outdoor kitchen and BBQ grills for dining and socializing",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Impressive Resident Lounge Complete w/ Cybercafe & Demonstration Kitchen",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-hour emergency maintenance for responsive support",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Package receiving system and online rent payments for everyday convenience",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Enjoy the benefits of a gated community",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/",
+    "method": "llm_read"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Ride in comfort with elevator access throughout the community",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Declutter with private, dedicated storage for every home",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "in-home washers and dryers",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Cook efficiently with stainless-steel, energy-saving appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Durable quartz countertops for meal prep and entertaining",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Add airflow and style with modern ceiling fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Sprawling Terraces Offering Dramatic Views of Coral Gables & Downtown Miami",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "quartz countertops, walk-in closets, in-home washers and dryers",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/",
+    "method": "llm_read"
+   },
+   "Private/En-Suite Bathroom": {
+    "status": "select",
+    "evidence": "Double primary en suites offer comfort and flexibility",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Notable Views": {
+    "status": "present",
+    "evidence": "Sprawling Terraces Offering Dramatic Views of Coral Gables & Downtown Miami",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Stay cool and comfortable year-round with in-home air conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.clubprado.com/west-miami/club-prado/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "legacy-at-dadeland",
@@ -16349,7 +17898,7 @@
    },
    "Walk-In Closets": {
     "status": "present",
-    "evidence": "premium 8’ high Italian doors and 9’/10’ ceilings, walk-in closets, modern fixtures",
+    "evidence": "premium 8\u2019 high Italian doors and 9\u2019/10\u2019 ceilings, walk-in closets, modern fixtures",
     "evidence_type": "stated",
     "source_url": "http://800capri.com/",
     "method": "llm_read"
@@ -17021,14 +18570,14 @@
   "amenities": {
    "Fitness Center": {
     "status": "present",
-    "evidence": "State-of-the-Art Fitness Center – offering dedicated zones for strength, cardio, and functional training",
+    "evidence": "State-of-the-Art Fitness Center \u2013 offering dedicated zones for strength, cardio, and functional training",
     "evidence_type": "stated",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
    },
    "Swimming Pool": {
     "status": "present",
-    "evidence": "Resort-Style Pool – a saltwater escape with a sun ledge",
+    "evidence": "Resort-Style Pool \u2013 a saltwater escape with a sun ledge",
     "evidence_type": "stated",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
@@ -17042,14 +18591,14 @@
    },
    "Study Rooms (Private)": {
     "status": "present",
-    "evidence": "Multi-Modal Co-Work Lounge –micro-offices, conference room, cozy booths",
+    "evidence": "Multi-Modal Co-Work Lounge \u2013micro-offices, conference room, cozy booths",
     "evidence_type": "implied_text",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
    },
    "Study Lounge (Open)": {
     "status": "present",
-    "evidence": "soft lounge areas and a printer station—designed for focused work, team collaboration",
+    "evidence": "soft lounge areas and a printer station\u2014designed for focused work, team collaboration",
     "evidence_type": "implied_text",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
@@ -17112,28 +18661,28 @@
    },
    "Pet Spa/Grooming": {
     "status": "present",
-    "evidence": "Pet Spa – dedicated wash and grooming stations",
+    "evidence": "Pet Spa \u2013 dedicated wash and grooming stations",
     "evidence_type": "stated",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
    },
    "Outdoor Lounge/Courtyard": {
     "status": "present",
-    "evidence": "Gather + Grill Courtyards –with grilling stations, al fresco dining, fire pit, and lounge seating",
+    "evidence": "Gather + Grill Courtyards \u2013with grilling stations, al fresco dining, fire pit, and lounge seating",
     "evidence_type": "stated",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
    },
    "Rooftop Sun Deck": {
     "status": "present",
-    "evidence": "Rooftop Social Deck – a beautifully planted escape",
+    "evidence": "Rooftop Social Deck \u2013 a beautifully planted escape",
     "evidence_type": "stated",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "Café Nook – a cozy corner just off the Co-Work Lounge with on demand coffee service",
+    "evidence": "Caf\u00e9 Nook \u2013 a cozy corner just off the Co-Work Lounge with on demand coffee service",
     "evidence_type": "stated",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
@@ -17161,7 +18710,7 @@
    },
    "VIP/Sky Lounge": {
     "status": "present",
-    "evidence": "Social Skylounge – a rooftop retreat with bar-height seating",
+    "evidence": "Social Skylounge \u2013 a rooftop retreat with bar-height seating",
     "evidence_type": "stated",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
@@ -17175,7 +18724,7 @@
    },
    "Package Service/Lockers": {
     "status": "present",
-    "evidence": "Package locker hub, package room, and cold storage – all with 24/7 access",
+    "evidence": "Package locker hub, package room, and cold storage \u2013 all with 24/7 access",
     "evidence_type": "stated",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
@@ -17189,7 +18738,7 @@
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "Laundry Lounge – commercial-sized washer and dryer",
+    "evidence": "Laundry Lounge \u2013 commercial-sized washer and dryer",
     "evidence_type": "stated",
     "source_url": "https://alexanroxyapartments.com/amenities/",
     "method": "llm_read"
@@ -17372,7 +18921,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "We are a pet‑friendly community allowing 2 pets per unit",
+    "evidence": "We are a pet\u2011friendly community allowing 2 pets per unit",
     "evidence_type": "stated",
     "source_url": "https://www.henrycoralgables.com/amenities",
     "method": "llm_read"
@@ -17393,7 +18942,7 @@
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "The Henry Café coffee bar and seating area",
+    "evidence": "The Henry Caf\u00e9 coffee bar and seating area",
     "evidence_type": "stated",
     "source_url": "https://www.henrycoralgables.com/amenities",
     "method": "llm_read"
@@ -18317,9 +19866,305 @@
  {
   "objectID": "pura-vida-hialeah",
   "canonical_name": "Pura Vida Hialeah",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Garbage Disposal",
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Internet/Cable Included",
+    "Microwave",
+    "Refrigerator",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Business Center",
+    "Community Wi-Fi",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Package Service/Lockers",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "EV Charging",
+    "Fitness Center",
+    "Game Room",
+    "Hot Tub",
+    "Movie/Screening Room",
+    "Pet Park/Dog Run",
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "FITNESS CENTER",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "POOL DECK",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/",
+    "method": "alias_map"
+   },
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "PET FRIENDLY",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Controlled Access/Gated",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Business Center": {
+    "status": "present",
+    "evidence": "Business Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Internet/Cable Included": {
+    "status": "present",
+    "evidence": "High Speed Internet",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevator",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Covered Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "BBQ/Picnic Area",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Game Room",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fan",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Extra Storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Central Air Conditioning",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Refrigerator": {
+    "status": "present",
+    "evidence": "Refrigerator",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Garbage Disposal": {
+    "status": "present",
+    "evidence": "Disposal",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Hot Tub",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Park/Dog Run": {
+    "status": "present",
+    "evidence": "Dog Park",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "alias_map"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "Conference Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Building-wide Wireless",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "On-site Parking & VIP Parking Available",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bicycle Storage & Repair Workstation",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "Electric Vehicle Charging Stations",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Outdoor Covered Terrace w/ a Summer Kitchen",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Movie/Screening Room": {
+    "status": "present",
+    "evidence": "Theater Experience w/ Large Screen HDTV & Surround Sound",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "24-hour Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Package Service/Lockers": {
+    "status": "present",
+    "evidence": "Parcel Package Room for All Deliveries",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "Washer & Dryer In Each Unit",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel, Energy Efficient Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Granite Countertops w/ Tile Backsplash",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Laminate Floors",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Patio/Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-In Closets (Main Suite Only)",
+    "evidence_type": "stated",
+    "source_url": "https://www.puravidahialeah.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "paradise-apartments",
@@ -18362,9 +20207,273 @@
  {
   "objectID": "the-point-at-coral-gables",
   "canonical_name": "The Point at Coral Gables",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Air Conditioning",
+    "Balconies",
+    "Ceiling Fans",
+    "Dishwasher",
+    "In-Unit Washer/Dryer",
+    "Microwave",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "24/7 Maintenance",
+    "BBQ/Grill Stations",
+    "Bicycle Parking/Storage",
+    "Community Wi-Fi",
+    "Conference Rooms",
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage",
+    "Pets Allowed",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Concierge Service",
+    "EV Charging",
+    "Fitness Center",
+    "Pet Spa/Grooming",
+    "Rooftop Sun Deck",
+    "Social Events",
+    "Spin/Cycling Studio",
+    "Storage Units",
+    "Swimming Pool",
+    "Yoga Studio"
+   ]
+  },
+  "amenities": {
+   "Pets Allowed": {
+    "status": "present",
+    "evidence": "Pet-friendly Community",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "On-Site Management",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "On-Site Maintenance",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Yoga Studio": {
+    "status": "present",
+    "evidence": "Yoga Studio",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Pet Spa/Grooming": {
+    "status": "present",
+    "evidence": "Pet Spa",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevator",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Resort-Style Swimming Pool",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Conference Rooms": {
+    "status": "present",
+    "evidence": "Conference Room",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Rooftop Sun Deck": {
+    "status": "present",
+    "evidence": "Sundeck",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Grills",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bicycle Storage",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Dishwasher": {
+    "status": "present",
+    "evidence": "Dishwasher",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-in Closets",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Stone/Granite Countertops": {
+    "status": "present",
+    "evidence": "Granite Countertops",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless Steel Appliances",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Microwave": {
+    "status": "present",
+    "evidence": "Microwave",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "In-Unit Washer and Dryer",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Key Fob Entry",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fully Equipped Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Spin/Cycling Studio": {
+    "status": "present",
+    "evidence": "Private Spin Studio",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Community Wi-Fi": {
+    "status": "present",
+    "evidence": "Wifi Access",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Garage Parking",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Garage Parking",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "EV Charging": {
+    "status": "present",
+    "evidence": "EV Charging",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "Poolside Lounge Deck",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Social Events": {
+    "status": "present",
+    "evidence": "Planned Resident Events",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Storage Space",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Concierge Service": {
+    "status": "present",
+    "evidence": "Concierge",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Ceiling Fans": {
+    "status": "present",
+    "evidence": "Ceiling Fans",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Balconies": {
+    "status": "present",
+    "evidence": "Balcony",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   },
+   "Air Conditioning": {
+    "status": "present",
+    "evidence": "Central Heat & Air",
+    "evidence_type": "stated",
+    "source_url": "https://www.thepointatcoralgables.com/amenities",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "plaza-gardenia-apartments",
@@ -19380,7 +21489,7 @@
   "amenities": {
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "electrodomésticos de acero inoxidable",
+    "evidence": "electrodom\u00e9sticos de acero inoxidable",
     "evidence_type": "stated",
     "source_url": "https://www.lasterrazashialeah.com/",
     "method": "llm_read"
@@ -20474,7 +22583,7 @@
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "LAUNDRY FACILITIES ​",
+    "evidence": "LAUNDRY FACILITIES \u200b",
     "evidence_type": "stated",
     "source_url": "http://www.imperialatkendall.com/",
     "method": "alias_map"
@@ -21007,11 +23116,54 @@
   "canonical_name": "Lago Paradiso at the Hammocks",
   "features": {
    "apartment": [],
-   "community": [],
-   "premium": []
+   "community": [
+    "24/7 Maintenance",
+    "Outdoor Lounge/Courtyard",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Game Room",
+    "Swimming Pool"
+   ]
   },
-  "amenities": {},
-  "amenity_data": "unknown"
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "(img: Resort-style swimming pool and lounge area with palm trees and apartment buildings in the background.)",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.alapts.com/apartments/fl/miami/lago-paradiso-at-the-hammocks",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "(img: Resort-style swimming pool and lounge area with palm trees and apartment buildings in the background.)",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.alapts.com/apartments/fl/miami/lago-paradiso-at-the-hammocks",
+    "method": "llm_read"
+   },
+   "24/7 Maintenance": {
+    "status": "present",
+    "evidence": "With service guarantees, responsive maintenance, and resident-first support",
+    "evidence_type": "implied_text",
+    "source_url": "https://www.alapts.com/apartments/fl/miami/lago-paradiso-at-the-hammocks",
+    "method": "llm_read"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "(img: Community lounge area with a pool table, seating, and tables.)",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.alapts.com/apartments/fl/miami/lago-paradiso-at-the-hammocks",
+    "method": "llm_read"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "(img: Community lounge area with a pool table, seating, and tables.)",
+    "evidence_type": "seen_photo",
+    "source_url": "https://www.alapts.com/apartments/fl/miami/lago-paradiso-at-the-hammocks",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "casa-azzura",
@@ -21784,7 +23936,7 @@
    },
    "Community Wi-Fi": {
     "status": "present",
-    "evidence": "High-Speed WiFi – Available in common areas",
+    "evidence": "High-Speed WiFi \u2013 Available in common areas",
     "evidence_type": "stated",
     "source_url": "https://theuplandliving.com/amenities/",
     "method": "llm_read"
@@ -21847,7 +23999,7 @@
    },
    "Jumbo Screen": {
     "status": "present",
-    "evidence": "Two Theater-like extra-large LED TV’s with sitting areas.",
+    "evidence": "Two Theater-like extra-large LED TV\u2019s with sitting areas.",
     "evidence_type": "implied_text",
     "source_url": "https://theuplandliving.com/amenities/",
     "method": "llm_read"
@@ -21861,7 +24013,7 @@
    },
    "Storage Units": {
     "status": "optional",
-    "evidence": "Climate‑controlled storage units available for rent",
+    "evidence": "Climate\u2011controlled storage units available for rent",
     "evidence_type": "stated",
     "source_url": "https://theuplandliving.com/amenities/",
     "method": "llm_read"
@@ -21875,14 +24027,14 @@
    },
    "In-Unit Washer/Dryer": {
     "status": "present",
-    "evidence": "Whirlpool front‑load full‑size washer and dryers",
+    "evidence": "Whirlpool front\u2011load full\u2011size washer and dryers",
     "evidence_type": "stated",
     "source_url": "https://theuplandliving.com/amenities/",
     "method": "llm_read"
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "Whirlpool stainless steel, high‑efficiency appliances",
+    "evidence": "Whirlpool stainless steel, high\u2011efficiency appliances",
     "evidence_type": "stated",
     "source_url": "https://theuplandliving.com/amenities/",
     "method": "llm_read"
@@ -21896,7 +24048,7 @@
    },
    "Hardwood/Laminate Floors": {
     "status": "present",
-    "evidence": "Unique wood‑style floors throughout",
+    "evidence": "Unique wood\u2011style floors throughout",
     "evidence_type": "stated",
     "source_url": "https://theuplandliving.com/amenities/",
     "method": "llm_read"
@@ -21910,7 +24062,7 @@
    },
    "Walk-In Closets": {
     "status": "present",
-    "evidence": "Walk‑in closets with SuperSlide wire systems in all units",
+    "evidence": "Walk\u2011in closets with SuperSlide wire systems in all units",
     "evidence_type": "stated",
     "source_url": "https://theuplandliving.com/amenities/",
     "method": "llm_read"
@@ -22101,9 +24253,32 @@
  {
   "objectID": "florida-2001-condominium",
   "canonical_name": "Florida 2001 Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/florida-2001-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/florida-2001-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "sweetwater-groves-100-sw-110th-ave",
@@ -22157,23 +24332,139 @@
  {
   "objectID": "west-flagler-heritage-condominium",
   "canonical_name": "West Flagler Heritage Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-flagler-heritage-no-sweetwater/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-flagler-heritage-no-sweetwater/",
+    "method": "realvista_building"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball Court",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-flagler-heritage-no-sweetwater/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-flagler-heritage-no-sweetwater/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-flagler-heritage-no-sweetwater/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-flagler-heritage-no-sweetwater/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-flagler-heritage-no-sweetwater/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "agua-dulce-condominium",
   "canonical_name": "Agua Dulce Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/agua-dulce-sweetwater/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/agua-dulce-sweetwater/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/agua-dulce-sweetwater/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "international-park-i-condominium",
   "canonical_name": "International Park I Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-park-i-miami-11750/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-park-i-miami-11750/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "international-princess-condominium-11789-sw-18th-st",
@@ -22206,16 +24497,77 @@
  {
   "objectID": "international-park-condominium-11800-sw-18th-st",
   "canonical_name": "International Park Condominium (11800 SW 18th St)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Bicycle Parking/Storage",
+    "Elevators",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-park-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-park-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-park-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-park-miami/",
+    "method": "realvista_building"
+   },
+   "Bicycle Parking/Storage": {
+    "status": "present",
+    "evidence": "Bike Storage",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-park-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "christy-s-place-villas",
   "canonical_name": "Christy's Place Villas",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/christy-place-villas-miami-12005/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "international-princess-condominium-1405-sw-122nd-ave",
@@ -22227,9 +24579,23 @@
  {
   "objectID": "les-chateaux-at-international-gardens",
   "canonical_name": "Les Chateaux at International Gardens",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/les-chateaux-at-int-garde-miami-12055/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "international-princess-condominium-1615-sw-122nd-ave",
@@ -22241,9 +24607,40 @@
  {
   "objectID": "segovia-condominium",
   "canonical_name": "Segovia Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/segovia-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/segovia-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/segovia-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "international-princess-condominium-12015-sw-18th-st",
@@ -22262,16 +24659,85 @@
  {
   "objectID": "garden-lake-towers-condominium",
   "canonical_name": "Garden Lake Towers Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/garden-lake-towers-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/garden-lake-towers-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/garden-lake-towers-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/garden-lake-towers-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/garden-lake-towers-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/garden-lake-towers-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "coral-towers-condominium",
   "canonical_name": "Coral Towers Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/coral-towers-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "century-park-west-condominium",
@@ -22304,9 +24770,23 @@
  {
   "objectID": "paseos-castellanos-condominium",
   "canonical_name": "Paseos Castellanos Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/paseos-castellanos-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "vista-del-lago-condominium-12209-sw-14th-ln",
@@ -22318,9 +24798,40 @@
  {
   "objectID": "international-towers-condominium",
   "canonical_name": "International Towers Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-towers-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-towers-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/international-towers-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "laguna-club-west-condominium-315-nw-109th-ave",
@@ -22332,23 +24843,82 @@
  {
   "objectID": "laguna-club-east-condominium",
   "canonical_name": "Laguna Club East Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Basketball Court"
+   ]
+  },
+  "amenities": {
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball Court",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/laguna-club-east-miami-200/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-peninsula-at-international-gardens",
   "canonical_name": "The Peninsula at International Gardens",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/peninsula-at-intl-gardens-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/peninsula-at-intl-gardens-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/peninsula-at-intl-gardens-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "new-paseos-castellanos-condominium",
   "canonical_name": "New Paseos Castellanos Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/new-paseos-castellanos-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "twin-homes-international-gardens-section-3-12223-sw-10th-ter",
@@ -22381,9 +24951,23 @@
  {
   "objectID": "west-lake-village",
   "canonical_name": "West Lake Village",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-lake-village-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "park-lake-village",
@@ -22430,16 +25014,78 @@
  {
   "objectID": "soleil-lake-condominium-500-nw-114th-ave",
   "canonical_name": "Soleil Lake Condominium (500 NW 114th Ave)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/soleil-lake-sweetwater/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/soleil-lake-sweetwater/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/soleil-lake-sweetwater/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "indian-summer-village",
   "canonical_name": "Indian Summer Village",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/indian-summer-vilg-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/indian-summer-vilg-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/indian-summer-vilg-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "indian-summer-village-ii",
@@ -22465,9 +25111,31 @@
  {
   "objectID": "patio-west-one-condominium",
   "canonical_name": "Patio West One Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/patio-west-one-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/patio-west-one-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "la-arboleda-ii-condominium",
@@ -22500,9 +25168,40 @@
  {
   "objectID": "westbird-village-condominium-3581-sw-117th-ave",
   "canonical_name": "Westbird Village Condominium (3581 SW 117th Ave)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/westbird-village-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/westbird-village-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/westbird-village-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "villas-grande-11-sw-97th-pl-a",
@@ -22528,23 +25227,82 @@
  {
   "objectID": "las-sevillas-condominium",
   "canonical_name": "Las Sevillas Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fontainbleau-lakes-courty-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fontainbleau-lakes-courty-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "indian-lake-village-condominium",
   "canonical_name": "Indian Lake Village Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/indian-lk-village-phase-1-miami-10221/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/indian-lk-village-phase-1-miami-10221/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "la-fuente-condominium",
   "canonical_name": "La Fuente Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/la-fuente-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "spring-lakes-village-i",
@@ -22563,9 +25321,23 @@
  {
   "objectID": "villas-of-west-bird-condominium",
   "canonical_name": "Villas of West Bird Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/villas-of-west-bird-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "chateaubleau-villas-condominium-3820-sw-107th-ave",
@@ -22591,9 +25363,64 @@
  {
   "objectID": "west-fontaine-condominium",
   "canonical_name": "West Fontaine Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Controlled Access/Gated",
+    "Elevators",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Gated",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/west-fontaine-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "east-wind-lake-village",
@@ -22605,9 +25432,48 @@
  {
   "objectID": "versailles-gardens-i-condominium",
   "canonical_name": "Versailles Gardens I Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versaille-gardens-i-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versaille-gardens-i-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versaille-gardens-i-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versaille-gardens-i-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "windsong-lakes-condominium",
@@ -22619,72 +25485,454 @@
  {
   "objectID": "las-brisas-village-condominium",
   "canonical_name": "Las Brisas Village Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/las-brisas-village-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/las-brisas-village-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/las-brisas-village-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/las-brisas-village-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "versailles-gardens-ii-condominium",
   "canonical_name": "Versailles Gardens II Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versialles-gardens-ii-con-miami-9400/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versialles-gardens-ii-con-miami-9400/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versialles-gardens-ii-con-miami-9400/",
+    "method": "realvista_building"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball Court",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versialles-gardens-ii-con-miami-9400/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versialles-gardens-ii-con-miami-9400/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/versialles-gardens-ii-con-miami-9400/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "golfview-club-at-fontainebleau-4",
   "canonical_name": "Golfview Club at Fontainebleau 4",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-cl-fontainbl-pk-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-cl-fontainbl-pk-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-cl-fontainbl-pk-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-cl-fontainbl-pk-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "fontainebleau-park-subdivision-section-9-9686-fontainebleau-blvd",
   "canonical_name": "Fontainebleau Park Subdivision Section 9 (9686 Fontainebleau Blvd)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-cl-fontainebleau-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-cl-fontainebleau-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-cl-fontainebleau-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "golfview-club-at-fontainebleau-1",
   "canonical_name": "Golfview Club at Fontainebleau 1",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-club-fontaineble-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-club-fontaineble-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-club-fontaineble-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "southwinds-west",
   "canonical_name": "Southwinds West",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Laundry"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/south-winds-west-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/south-winds-west-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "castillian-club-condominium",
   "canonical_name": "Castillian Club Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/castillian-club-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/castillian-club-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/castillian-club-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/castillian-club-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/castillian-club-miami/",
+    "method": "realvista_building"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball Court",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/castillian-club-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "soleil-at-fontainebleau-condominium",
   "canonical_name": "Soleil at Fontainebleau Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/soleil-at-fontainebleau-c-miami-9701/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/soleil-at-fontainebleau-c-miami-9701/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/soleil-at-fontainebleau-c-miami-9701/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/soleil-at-fontainebleau-c-miami-9701/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "golfview-club-at-fontainebleau-2",
   "canonical_name": "Golfview Club at Fontainebleau 2",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-club-at-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-club-at-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/golfview-club-at-fontaine-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "southwinds-condominium",
   "canonical_name": "Southwinds Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/south-winds-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/south-winds-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/south-winds-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/south-winds-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "marina-real-condo-no-3",
@@ -22696,9 +25944,64 @@
  {
   "objectID": "the-fountains-at-fontainebleau-no-4",
   "canonical_name": "The Fountains at Fontainebleau No. 4",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-courts-of-birdwood",
@@ -22710,44 +26013,390 @@
  {
   "objectID": "the-fountains-at-fontainebleau-park-9350-fontainebleau-blvd",
   "canonical_name": "The Fountains at Fontainebleau Park (9350 Fontainebleau Blvd)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9350/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9350/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9350/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9350/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9350/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9350/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9350/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "bleau-grotto-condominium",
   "canonical_name": "Bleau Grotto Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-grotto-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-grotto-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-grotto-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-grotto-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-grotto-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-grotto-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-grotto-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "university-trail-condominium-800-sw-129th-pl",
   "canonical_name": "University Trail Condominium (800 SW 129th Pl)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Laundry",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/university-trail-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/university-trail-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/university-trail-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-fountains-at-fontainebleau-no-2",
   "canonical_name": "The Fountains at Fontainebleau No. 2",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9320/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9320/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9320/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9320/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9320/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9320/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-at-fontaine-miami-9320/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-fountains-at-fontainebleau-no-1",
   "canonical_name": "The Fountains at Fontainebleau No. 1",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Game Room",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-of-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Game Room": {
+    "status": "present",
+    "evidence": "Billiard Room",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-of-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-of-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-of-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-of-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-of-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-of-fontaine-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-fountains-of-fontaine-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "keystone-courts-condominium",
   "canonical_name": "Keystone Courts Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/keystone-courts-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/keystone-courts-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/keystone-courts-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/keystone-courts-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/keystone-courts-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/keystone-courts-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "marina-real-condo-no-1",
@@ -22759,9 +26408,48 @@
  {
   "objectID": "bleau-fontaine-condominium-one",
   "canonical_name": "Bleau Fontaine Condominium One",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-fontaine-one-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-fontaine-one-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-fontaine-one-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-fontaine-one-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "puerto-bello-condo-no-1",
@@ -22773,16 +26461,94 @@
  {
   "objectID": "parkview-condominium-no-1-9210-fontainebleau-blvd",
   "canonical_name": "Parkview Condominium No 1 (9210 Fontainebleau Blvd)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "parkside-at-fontainebleau-ii",
   "canonical_name": "Parkside at Fontainebleau II",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkside-bld-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkside-bld-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "villa-real-condo-no-4",
@@ -22794,30 +26560,169 @@
  {
   "objectID": "parkview-condominium-no-2",
   "canonical_name": "Parkview Condominium No. 2",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/parkview-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "bleau-fontaine-condominium-two",
   "canonical_name": "Bleau Fontaine Condominium Two",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-fontaine-2-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-fontaine-2-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-fontaine-2-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "westchester-luxury",
   "canonical_name": "Westchester Luxury",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/westchester-luxury-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-beach-club-at-fontainebleau-park",
   "canonical_name": "The Beach Club at Fontainebleau Park",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-beach-club-fontainebl-miami-9351/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-beach-club-fontainebl-miami-9351/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-beach-club-fontainebl-miami-9351/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-beach-club-fontainebl-miami-9351/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "villa-real-condo-no-7",
@@ -22836,9 +26741,48 @@
  {
   "objectID": "century-park-condominium-no-2",
   "canonical_name": "Century Park Condominium No 2",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/century-park-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/century-park-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/century-park-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/century-park-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "playa-lago-condominium",
@@ -22850,44 +26794,261 @@
  {
   "objectID": "bleau-fontaine-condominium-three",
   "canonical_name": "Bleau Fontaine Condominium Three",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-fontaine-3-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/bleau-fontaine-3-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "century-park-condominium",
   "canonical_name": "Century Park Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/century-park-miami-8906/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/century-park-miami-8906/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "oakview-condominium-9143-fontainebleau-blvd",
   "canonical_name": "Oakview Condominium (9143 Fontainebleau Blvd)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "oakview-condominium-9155-fontainebleau-blvd",
   "canonical_name": "Oakview Condominium (9155 Fontainebleau Blvd)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-greens",
   "canonical_name": "The Greens",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-greens-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-greens-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-greens-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/the-greens-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "san-marco-at-fontainebleau-condominium",
   "canonical_name": "San Marco at Fontainebleau Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/san-marco-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/san-marco-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/san-marco-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/san-marco-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/san-marco-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/san-marco-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "oakview-condo-no-5",
@@ -22899,9 +27060,31 @@
  {
   "objectID": "oakview-condo-no-4",
   "canonical_name": "Oakview Condo No. 4",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-4-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/oakview-4-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "royale-green-condominium-12811-sw-43rd-dr",
@@ -22913,9 +27096,64 @@
  {
   "objectID": "park-east-condominium",
   "canonical_name": "Park East Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/park-east-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/park-east-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/park-east-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/park-east-miami/",
+    "method": "realvista_building"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball Court",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/park-east-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/park-east-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "royale-green-condominium-12800-sw-43rd-dr",
@@ -22927,16 +27165,52 @@
  {
   "objectID": "fernwoods-condo-1",
   "canonical_name": "Fernwoods Condo 1",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fernwoods-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "pine-lake-village",
   "canonical_name": "Pine Lake Village",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pine-lake-village-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pine-lake-village-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "royale-green-condominium-12840-sw-43rd-dr",
@@ -22962,9 +27236,32 @@
  {
   "objectID": "royale-green-condominium-12850-sw-43rd-dr",
   "canonical_name": "Royale Green Condominium (12850 SW 43rd Dr)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/royale-green-7-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/royale-green-7-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "royale-green-condominium-12820-sw-43rd-dr",
@@ -22976,44 +27273,245 @@
  {
   "objectID": "pineside-no-2-condominium",
   "canonical_name": "Pineside No 2 Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "fernwoods-condominium",
   "canonical_name": "Fernwoods Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fernwoods-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "tuscany-pointe-villas-condominium",
   "canonical_name": "Tuscany Pointe Villas Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Fitness Center",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/tuscany-pointe-villas-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/tuscany-pointe-villas-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/tuscany-pointe-villas-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/tuscany-pointe-villas-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "royale-green-condominium-12860-sw-43rd-dr",
   "canonical_name": "Royale Green Condominium (12860 SW 43rd Dr)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/royale-green-7-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/royale-green-7-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "pineside-condominium-no-1",
   "canonical_name": "Pineside Condominium No. 1",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry"
+   ],
+   "premium": [
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami-8895/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami-8895/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami-8895/",
+    "method": "realvista_building"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Storage",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pineside-miami-8895/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "marbella-apartments-condo",
   "canonical_name": "Marbella Apartments Condo",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Parking"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/marbella-apts-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/marbella-apts-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/marbella-apts-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "fernwoods-condo-2",
@@ -23025,9 +27523,88 @@
  {
   "objectID": "pinebark",
   "canonical_name": "Pinebark",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Storage",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball Court",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-riviera-at-coral-lakes",
@@ -23039,16 +27616,78 @@
  {
   "objectID": "fernwoods-condo-3",
   "canonical_name": "Fernwoods Condo 3",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fernwoods-bldg-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fernwoods-bldg-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fernwoods-bldg-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "westchester-point-condominium",
   "canonical_name": "Westchester Point Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/westchester-point-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/westchester-point-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/westchester-point-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "the-pinebark-subdivision-840-nw-87th-ave",
@@ -23060,16 +27699,134 @@
  {
   "objectID": "pinebark-condominium",
   "canonical_name": "Pinebark Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Fitness Center",
+    "Pickleball/Tennis Court",
+    "Storage Units",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Storage Units": {
+    "status": "present",
+    "evidence": "Storage",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "Basketball Court",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "Fitness Center",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/pinebark-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "sandalwood-condominium",
   "canonical_name": "Sandalwood Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/sandalwood-apts-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/sandalwood-apts-miami/",
+    "method": "realvista_building"
+   },
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/sandalwood-apts-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/sandalwood-apts-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "coral-pointe-condominium-675-nw-85th-ct",
@@ -23102,9 +27859,32 @@
  {
   "objectID": "fox-chase-condominium-3",
   "canonical_name": "Fox Chase Condominium 3",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "On-Site Laundry"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-3-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-3-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "gables-ii-townhomes",
@@ -23116,16 +27896,102 @@
  {
   "objectID": "fox-chase-condominium-1",
   "canonical_name": "Fox Chase Condominium 1",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry"
+   ],
+   "premium": [
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-1-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-1-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-1-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "fox-chase-condominium-2",
   "canonical_name": "Fox Chase Condominium 2",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-2-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-2-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-2-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-2-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-2-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/fox-chase-2-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "visions-at-fountainbleau-park-i",
@@ -23144,9 +28010,64 @@
  {
   "objectID": "summit-chase-condominium",
   "canonical_name": "Summit Chase Condominium",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators",
+    "On-Site Laundry",
+    "On-Site Parking",
+    "Resident Lounge/Clubhouse"
+   ],
+   "premium": [
+    "Pickleball/Tennis Court",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/summit-chase-miami/",
+    "method": "realvista_building"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Pool",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/summit-chase-miami/",
+    "method": "realvista_building"
+   },
+   "Resident Lounge/Clubhouse": {
+    "status": "present",
+    "evidence": "Clubhouse",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/summit-chase-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Parking",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/summit-chase-miami/",
+    "method": "realvista_building"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Tennis Courts",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/summit-chase-miami/",
+    "method": "realvista_building"
+   },
+   "On-Site Laundry": {
+    "status": "present",
+    "evidence": "Laundry",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/summit-chase-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "visions-at-fountainbleau-park-ii",
@@ -23165,9 +28086,23 @@
  {
   "objectID": "flamingo-court-condominium-8320-nw-8th-st",
   "canonical_name": "Flamingo Court Condominium (8320 NW 8th St)",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [],
+   "community": [
+    "Elevators"
+   ],
+   "premium": []
+  },
+  "amenities": {
+   "Elevators": {
+    "status": "present",
+    "evidence": "Elevators",
+    "evidence_type": "stated",
+    "source_url": "https://realvista.com/building/flamingo-court-miami/",
+    "method": "realvista_building"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "mira-villas-condominium",

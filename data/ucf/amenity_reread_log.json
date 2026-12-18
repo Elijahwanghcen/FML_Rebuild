@@ -1,0 +1,55 @@
+[
+ {
+  "objectID": "lark-central-florida",
+  "status": "ok",
+  "n": 27,
+  "pages": [
+   "home",
+   "amenities",
+   "amenities2"
+  ],
+  "llm_failed": false
+ },
+ {
+  "objectID": "arium-mission-bay",
+  "status": "ok",
+  "n": 16,
+  "pages": [
+   "home",
+   "amenities",
+   "amenities2",
+   "amenities3"
+  ],
+  "llm_failed": false
+ },
+ {
+  "objectID": "howell-branch-cove-apartments",
+  "status": "blocked_or_empty",
+  "url": "https://www.howellbranchcove.com/"
+ },
+ {
+  "objectID": "the-eli-winter-springs-apartments",
+  "status": "ok",
+  "n": 19,
+  "pages": [
+   "home",
+   "amenities"
+  ],
+  "llm_failed": false
+ },
+ {
+  "objectID": "valencia-park-apartments",
+  "status": "ok",
+  "n": 9,
+  "pages": [
+   "home",
+   "amenities"
+  ],
+  "llm_failed": false
+ },
+ {
+  "objectID": "hudson-at-east",
+  "status": "blocked_or_empty",
+  "url": "https://hudsonateastapts.com/"
+ }
+]

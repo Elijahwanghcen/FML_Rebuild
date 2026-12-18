@@ -54,7 +54,7 @@ def one(b):
 def run(s):
     b = L(f'{D}/{s}/out/buildings.json'); pr = {r['property_objectID'] for r in L(sorted(glob.glob(f'{D}/{s}/out/units_20??-??-??.json'))[-1]) if r.get('price_min')}
     bh = json.load(open(f'{D}/{s}/blocked_hosts.json')) if os.path.exists(f'{D}/{s}/blocked_hosts.json') else {}
-    closed = {host(k) for k in (bh if isinstance(bh, dict) else [x.get('host', '') if isinstance(x, dict) else x for x in bh])} | {host(str(x.get('host') or '').split(' ')[0]) for x in L(f'{D}/{s}/off_limits_sites.json') if isinstance(x, dict)}
+    closed = {host(k) for k in (bh if isinstance(bh, dict) else [x.get('host', '') if isinstance(x, dict) else x for x in bh])} | {host(str(x.get('host') or '').split(' ')[0]) for x in L(f'{D}/{s}/off_limits_sites.json') if isinstance(x, dict) and x.get('status') != 'reopened'}
     V = {x.get('objectID'): x.get('verdict') for x in L(f'{D}/{s}/double_check_results.json') if isinstance(x, dict)}
     for x in b: x['w'] = x.get('website_url') or x.get('website') or ''
     n = collections.Counter(host(x['w']) for x in b if x['w']); todo = []; skip = collections.Counter()

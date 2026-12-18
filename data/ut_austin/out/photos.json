@@ -15,7 +15,7 @@
     "h": 1365,
     "source_page": "https://www.1883atx.com/austin/1883-at-cameron/photos/",
     "src": "https://medialibrarycfo.entrata.com/100370/MLv3/3/27/2025/03/31/103640/67eac4987a7148.71384182830.jpg",
-    "title": "Modern open-concept apartment with sleek kitchen, stylish living room, and inviting d\u00e9cor.",
+    "title": "Modern open-concept apartment with sleek kitchen, stylish living room, and inviting décor.",
     "w": 2048
    }
   ]
@@ -975,7 +975,7 @@
    {
     "h": 607,
     "source_page": "https://iccaustin.coop/",
-    "src": "https://www.iccaustin.coop/wp-content/uploads/2019/08/Capture-d\u2019e\u0301cran-2019-08-22-a\u0300-14.07.59.png",
+    "src": "https://www.iccaustin.coop/wp-content/uploads/2019/08/Capture-d’écran-2019-08-22-à-14.07.59.png",
     "title": "French House photo",
     "w": 1631
    },
@@ -3978,10 +3978,31 @@
   "gallery": []
  },
  "vanderbilt-condos": {
-  "candidates": 1,
-  "check_by_eye": true,
-  "cover": null,
-  "gallery": []
+  "candidates": 2,
+  "cover": "https://s3.amazonaws.com/propertybase-clients/00Dd0000000i48XEAQ/a0C0V00000y06T0/p1d52osjj81if248m11c3fnm1s888/Buena%20Vista%201.jpeg",
+  "gallery": [
+   {
+    "src": "https://s3.amazonaws.com/propertybase-clients/00Dd0000000i48XEAQ/a0C0V00000y06T0/p1d52osjj81if248m11c3fnm1s888/Buena%20Vista%201.jpeg",
+    "title": "Vanderbilt Condos exterior",
+    "source_page": "https://uptownrealtyaustin.com/community-search",
+    "w": 1024,
+    "h": 768,
+    "certainty": 8,
+    "source": "own_site",
+    "wide": true
+   },
+   {
+    "src": "https://s3.amazonaws.com/propertybase-clients/00Dd0000000i48XEAQ/a0C3w00000zZstq/fws12f77d/022-354304-1725ToomeyRoad200_022_9140598.jpg",
+    "title": "Vanderbilt Condos photo",
+    "source_page": "https://uptownrealtyaustin.com/community-search",
+    "w": 1920,
+    "h": 1278,
+    "certainty": 8,
+    "source": "own_site",
+    "wide": true
+   }
+  ],
+  "checked_by_eye": "2026-12-16"
  },
  "venue-on-guadalupe": {
   "candidates": 18,

@@ -657,7 +657,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "55” Smart TVs",
+    "evidence": "55\u201d Smart TVs",
     "evidence_type": "stated",
     "source_url": "https://theorygainesville.com/amenities/",
     "method": "llm_read"
@@ -792,7 +792,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "Each one of our luxury living rooms are furnished with a 55” smart TV",
+    "evidence": "Each one of our luxury living rooms are furnished with a 55\u201d smart TV",
     "evidence_type": "stated",
     "source_url": "https://alsandergnv.com/amenities/",
     "method": "llm_read"
@@ -1057,7 +1057,7 @@
    },
    "Smart TV Included": {
     "status": "present",
-    "evidence": "55” TV In Living Rooms",
+    "evidence": "55\u201d TV In Living Rooms",
     "evidence_type": "implied_text",
     "source_url": "https://huboncampus.com/gainesville-university/floor-plans/?floorplan=studio",
     "method": "llm_read"
@@ -1419,7 +1419,7 @@
    },
    "Study Rooms (Private)": {
     "status": "present",
-    "evidence": "Study rooms with 60” touchscreen monitors",
+    "evidence": "Study rooms with 60\u201d touchscreen monitors",
     "evidence_type": "stated",
     "source_url": "https://larkgainesville.com/features",
     "method": "llm_read"
@@ -2620,7 +2620,7 @@
    },
    "Controlled Access/Gated": {
     "status": "present",
-    "evidence": "offers an electronic keying system, which is referred to as “controlled access”",
+    "evidence": "offers an electronic keying system, which is referred to as \u201ccontrolled access\u201d",
     "evidence_type": "stated",
     "source_url": "https://yugo.com/en-us/global/united-states-of-america/gainesville-fl/highbranch",
     "method": "llm_read"
@@ -3479,7 +3479,7 @@
    },
    "Coffee Bar": {
     "status": "present",
-    "evidence": "craft coffee and artisan pastries. It’s all right here at Daydreamer",
+    "evidence": "craft coffee and artisan pastries. It\u2019s all right here at Daydreamer",
     "evidence_type": "stated",
     "source_url": "https://sweetwatergainesville.com/amenities/",
     "method": "llm_read"
@@ -3570,7 +3570,7 @@
    },
    "Pets Allowed": {
     "status": "present",
-    "evidence": "Pet fee – $35/month for pets. There is a non-refundable pet deposit of $350.",
+    "evidence": "Pet fee \u2013 $35/month for pets. There is a non-refundable pet deposit of $350.",
     "evidence_type": "implied_text",
     "source_url": "https://sweetwatergainesville.com/floorplans/biltmore",
     "method": "llm_read"
@@ -7256,7 +7256,7 @@
    },
    "Social Events": {
     "status": "present",
-    "evidence": "Community events that don’t feel forced",
+    "evidence": "Community events that don\u2019t feel forced",
     "evidence_type": "stated",
     "source_url": "https://www.thequartersgainesville.com/",
     "method": "llm_read"
@@ -10182,7 +10182,7 @@
    },
    "Fitness Center": {
     "status": "present",
-    "evidence": "Zaya’s fitness center is designed to support every dimension of your wellness",
+    "evidence": "Zaya\u2019s fitness center is designed to support every dimension of your wellness",
     "evidence_type": "stated",
     "source_url": "https://zayagainesville.com/amenities/",
     "method": "llm_read"
@@ -10196,7 +10196,7 @@
    },
    "Sauna/Steam Room": {
     "status": "present",
-    "evidence": "Zaya’s sauna was designed for the part of your routine that asks you to stop",
+    "evidence": "Zaya\u2019s sauna was designed for the part of your routine that asks you to stop",
     "evidence_type": "stated",
     "source_url": "https://zayagainesville.com/amenities/",
     "method": "llm_read"
@@ -12043,7 +12043,7 @@
    },
    "Ceiling Fans": {
     "status": "select",
-    "evidence": "large 15’6”’ x 4’ balcony accesses off of the living area equipped with a ceiling fan",
+    "evidence": "large 15\u20196\u201d\u2019 x 4\u2019 balcony accesses off of the living area equipped with a ceiling fan",
     "evidence_type": "stated",
     "source_url": "https://circaproperties.com/the-quad-luxury-apartments-in-midtown/",
     "method": "llm_read"
@@ -14181,7 +14181,7 @@
   "amenities": {
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "24–Hour Emergency Maintenance",
+    "evidence": "24\u2013Hour Emergency Maintenance",
     "evidence_type": "stated",
     "source_url": "https://www.arborgainesville.com/amenities/",
     "method": "alias_map"
@@ -14237,21 +14237,21 @@
    },
    "Community Wi-Fi": {
     "status": "present",
-    "evidence": "Wi–Fi on Pool Deck",
+    "evidence": "Wi\u2013Fi on Pool Deck",
     "evidence_type": "stated",
     "source_url": "https://www.arborgainesville.com/amenities/",
     "method": "llm_read"
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "24–Hour On–Site Laundry Facility",
+    "evidence": "24\u2013Hour On\u2013Site Laundry Facility",
     "evidence_type": "stated",
     "source_url": "https://www.arborgainesville.com/amenities/",
     "method": "llm_read"
    },
    "Hardwood/Laminate Floors": {
     "status": "select",
-    "evidence": "Ceramic Tile or Wood–Inspired Floors*",
+    "evidence": "Ceramic Tile or Wood\u2013Inspired Floors*",
     "evidence_type": "stated",
     "source_url": "https://www.arborgainesville.com/amenities/",
     "method": "llm_read"
@@ -16004,7 +16004,7 @@
    },
    "Outdoor Lounge/Courtyard": {
     "status": "present",
-    "evidence": "there’s a private courtyard under the oaks with picnic tables and a grill",
+    "evidence": "there\u2019s a private courtyard under the oaks with picnic tables and a grill",
     "evidence_type": "stated",
     "source_url": "https://oldrowunionstreet.prospectportal.com/",
     "method": "llm_read"
@@ -17398,7 +17398,7 @@
    },
    "Dishwasher": {
     "status": "present",
-    "evidence": "​Dishwasher",
+    "evidence": "\u200bDishwasher",
     "evidence_type": "stated",
     "source_url": "http://georgetowngainesville.com/amenities/",
     "method": "alias_map"
@@ -18576,7 +18576,7 @@
    },
    "Game Room": {
     "status": "present",
-    "evidence": "The game room has flat screens so you won’t miss out on any of the action.",
+    "evidence": "The game room has flat screens so you won\u2019t miss out on any of the action.",
     "evidence_type": "stated",
     "source_url": "http://cottagegroveatgainesville.com/",
     "method": "llm_read"
@@ -19865,7 +19865,7 @@
    },
    "Resident Lounge/Clubhouse": {
     "status": "present",
-    "evidence": "Sophisticated, entertainer’s clubhouse kitchen",
+    "evidence": "Sophisticated, entertainer\u2019s clubhouse kitchen",
     "evidence_type": "stated",
     "source_url": "https://www.evergreenwestsideapartments.com/apartments/fl/gainesville/amenities",
     "method": "llm_read"
@@ -21482,7 +21482,7 @@
   "amenities": {
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "24–Hour Emergency Maintenance",
+    "evidence": "24\u2013Hour Emergency Maintenance",
     "evidence_type": "stated",
     "source_url": "https://www.arborgainesville.com/amenities/",
     "method": "alias_map"
@@ -21538,21 +21538,21 @@
    },
    "Community Wi-Fi": {
     "status": "present",
-    "evidence": "Wi–Fi on Pool Deck",
+    "evidence": "Wi\u2013Fi on Pool Deck",
     "evidence_type": "stated",
     "source_url": "https://www.arborgainesville.com/amenities/",
     "method": "llm_read"
    },
    "On-Site Laundry": {
     "status": "present",
-    "evidence": "24–Hour On–Site Laundry Facility",
+    "evidence": "24\u2013Hour On\u2013Site Laundry Facility",
     "evidence_type": "stated",
     "source_url": "https://www.arborgainesville.com/amenities/",
     "method": "llm_read"
    },
    "Hardwood/Laminate Floors": {
     "status": "select",
-    "evidence": "Ceramic Tile or Wood–Inspired Floors*",
+    "evidence": "Ceramic Tile or Wood\u2013Inspired Floors*",
     "evidence_type": "stated",
     "source_url": "https://www.arborgainesville.com/amenities/",
     "method": "llm_read"
@@ -22892,7 +22892,7 @@
    },
    "24/7 Maintenance": {
     "status": "present",
-    "evidence": "on‑site maintenance",
+    "evidence": "on\u2011site maintenance",
     "evidence_type": "stated",
     "source_url": "https://whisperwood.prospectportal.com/",
     "method": "alias_map_segment"
@@ -25143,7 +25143,7 @@
    },
    "Fitness Center": {
     "status": "present",
-    "evidence": "Residents enjoy access to a sister property’s 24/7 fitness center",
+    "evidence": "Residents enjoy access to a sister property\u2019s 24/7 fitness center",
     "evidence_type": "stated",
     "source_url": "https://cypressvillas.apartments/availability",
     "method": "phrase_map"
@@ -27236,14 +27236,14 @@
    },
    "Stainless-Steel Appliances": {
     "status": "present",
-    "evidence": "This luxurious 1 bedroom Apartment is just what you’ve been looking for! With brand new stainless steel appliances and luxury vinyl plank hardwood floors",
+    "evidence": "This luxurious 1 bedroom Apartment is just what you\u2019ve been looking for! With brand new stainless steel appliances and luxury vinyl plank hardwood floors",
     "evidence_type": "stated",
     "source_url": "https://thekatherine.apartments/availability",
     "method": "phrase_map"
    },
    "Hardwood/Laminate Floors": {
     "status": "present",
-    "evidence": "This luxurious 1 bedroom Apartment is just what you’ve been looking for! With brand new stainless steel appliances and luxury vinyl plank hardwood floors",
+    "evidence": "This luxurious 1 bedroom Apartment is just what you\u2019ve been looking for! With brand new stainless steel appliances and luxury vinyl plank hardwood floors",
     "evidence_type": "stated",
     "source_url": "https://thekatherine.apartments/availability",
     "method": "phrase_map"
@@ -28366,9 +28366,153 @@
  {
   "objectID": "asbury-park-apartments",
   "canonical_name": "Asbury Park Apartments",
-  "features": {},
-  "amenities": {},
-  "amenity_data": "unknown"
+  "features": {
+   "apartment": [
+    "Hardwood/Laminate Floors",
+    "In-Unit Washer/Dryer",
+    "Stainless-Steel Appliances",
+    "Stone/Granite Countertops",
+    "Walk-In Closets"
+   ],
+   "community": [
+    "BBQ/Grill Stations",
+    "Controlled Access/Gated",
+    "On-Site Management",
+    "On-Site Parking",
+    "Outdoor Lounge/Courtyard",
+    "Parking Garage"
+   ],
+   "premium": [
+    "Basketball Court",
+    "Fitness Center",
+    "Hot Tub",
+    "Pickleball/Tennis Court",
+    "Sauna/Steam Room",
+    "Swimming Pool"
+   ]
+  },
+  "amenities": {
+   "Stainless-Steel Appliances": {
+    "status": "present",
+    "evidence": "Stainless steel appliances",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "alias_map"
+   },
+   "Controlled Access/Gated": {
+    "status": "present",
+    "evidence": "Gated Community",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "alias_map"
+   },
+   "Fitness Center": {
+    "status": "present",
+    "evidence": "24-hour fitness center with a sauna",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Swimming Pool": {
+    "status": "present",
+    "evidence": "Residents move between a sparkling pool, a hot tub",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Hot Tub": {
+    "status": "present",
+    "evidence": "Sparkling pool and hot tub with a gazebo, grill, and picnic area",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Sauna/Steam Room": {
+    "status": "present",
+    "evidence": "Fully-equipped fitness center with a sauna",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Basketball Court": {
+    "status": "present",
+    "evidence": "lighted tennis and basketball courts",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Pickleball/Tennis Court": {
+    "status": "present",
+    "evidence": "Lighted tennis and basketball courts on-site",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "BBQ/Grill Stations": {
+    "status": "present",
+    "evidence": "Sparkling pool and hot tub with a gazebo, grill, and picnic area",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Outdoor Lounge/Courtyard": {
+    "status": "present",
+    "evidence": "gazebo, grill, and picnic area for slow evenings outside",
+    "evidence_type": "implied_text",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Parking Garage": {
+    "status": "present",
+    "evidence": "Attached garage with every home",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "On-Site Parking": {
+    "status": "present",
+    "evidence": "Attached garage with every home",
+    "evidence_type": "implied_text",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "On-Site Management": {
+    "status": "present",
+    "evidence": "Gated entry with video patrol and on-site management",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "In-Unit Washer/Dryer": {
+    "status": "present",
+    "evidence": "in-unit washers and dryers",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Stone/Granite Countertops": {
+    "status": "select",
+    "evidence": "Standard, quartz, or granite countertops",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Hardwood/Laminate Floors": {
+    "status": "present",
+    "evidence": "Hardwood, tile & vinyl flooring",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   },
+   "Walk-In Closets": {
+    "status": "present",
+    "evidence": "Walk-in closets with built-in bookshelves",
+    "evidence_type": "stated",
+    "source_url": "https://goldelmasburypark.com/",
+    "method": "llm_read"
+   }
+  },
+  "amenity_data": "ok"
  },
  {
   "objectID": "park-16th-apartments",

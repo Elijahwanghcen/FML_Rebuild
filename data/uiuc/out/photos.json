@@ -41833,7 +41833,7 @@
   ]
  },
  "woodcrest-apartments": {
-  "candidates": 1,
+  "candidates": 2,
   "cover": "https://www.cpm-apts.com/assets/img/woodcrest-exterior.jpg",
   "gallery": [
    {
@@ -41844,6 +41844,16 @@
     "h": 733,
     "certainty": 10,
     "source": "wide_official_O",
+    "wide": true
+   },
+   {
+    "src": "https://www.champaignilapartments.com/uploads/1/0/1/6/101615402/woodcrest-web-6_orig.jpg",
+    "title": "Woodcrest apartment interior",
+    "source_page": "http://www.champaignilapartments.com/woodcrest-apartments.html",
+    "w": 1100,
+    "h": 733,
+    "certainty": 7,
+    "source": "manager",
     "wide": true
    }
   ],

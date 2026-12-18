@@ -27,6 +27,11 @@ def scrape_property(prop, backends=None):
     if saved_html_banned(prop):
         status = "error: saved_html_banned"
         return [failure_stub(status)], status, False
+    from common import site_enabled
+    on, entry = site_enabled(prop.get("url") or "")
+    if not on:                               # permission switch off: no request; the refresh keeps the last good rows
+        status = f"error: site_disabled ({entry.get('ban')})"
+        return [failure_stub(status)], status, False
     import listing_adapters as LA
     params = LA._abs_params(prop.get("params"))
     btype = backend_type(prop, backends)

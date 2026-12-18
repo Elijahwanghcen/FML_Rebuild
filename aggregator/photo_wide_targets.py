@@ -12,6 +12,8 @@ off = set()
 for f in glob.glob(str(DATA / "*/off_limits_sites.json")):
     d = json.load(open(f)); d = d if isinstance(d, list) else d.get("sites") or []
     for x in d:
+        if x.get("status") == "reopened":      # re-tested 2026-12-17 with the UT ladder and owner OK
+            continue
         for h in re.split(r"[,\s]+", x.get("host") or x.get("site") or ""):
             if "." in h: off.add(re.sub(r"^www\.", "", h.lower().split("/")[0]))
 okf = json.load(open(DATA / "_orchestration/manager_ok_2026-12-16.json"))

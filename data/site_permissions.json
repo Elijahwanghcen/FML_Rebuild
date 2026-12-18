@@ -1,0 +1,861 @@
+{
+ "_how": "Hosts that ban automated reads (robots.txt or terms). enabled:false = common.http_get, webtext.fetch_html, listing_adapters._run and locked_scrape.scrape_property refuse the host (the weekly refresh keeps last good rows). To turn one on: put the owner's OK in 'permission' (who, date, how: e.g. 'email from leasing@x.com 2026-12-17') and set enabled:true. 'scrape_possible'/'route' come from aggregator/block_check.py --probe (one request per step, nothing stored). Subdomains are covered by their parent host.",
+ "hosts": {
+  "allinmiami.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "Compass-run site; robots Content-Signal allows search only (coordinator): no rents taken. Has a Tamiami condo-buildings page",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://allinmiami.com/"
+  },
+  "amymelesky.jlarealty.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "Cloudflare 'Just a moment' bot check (403); robots.txt disallows all for some agents",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "shared scrape Chrome (render.js)",
+   "checked": "2026-12-17",
+   "probe_url": "https://amymelesky.jlarealty.com/"
+  },
+  "bestofluxuryrealty.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "has \"Rented\" lists per condo, but its terms forbid page-scrape, robot, spider \"or any similar or equivalent manual process\" (read 2026-12-16); nothing taken. Elijah reports the company said yes on 202",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://bestofluxuryrealty.com/"
+  },
+  "bexrealty.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "terms forbid \"any robot, spider ... or other automatic device\" and any use other than personal",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://bexrealty.com/"
+  },
+  "brianstephens.org": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "",
+   "buildings": [
+    "ucf/royal-vista-townhomes"
+   ],
+   "would_give": [
+    "photos"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://brianstephens.org/"
+  },
+  "brickellsold.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt allows us, but its terms page is broken (Not Found, also in Chrome), so permission cannot be read; held, nothing taken (read 2026-12-16)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://brickellsold.com/"
+  },
+  "cervera.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "terms forbid redistribution or republication without written consent; robots.txt asks 600 s between requests (read 2026-12-16)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://cervera.com/"
+  },
+  "coldwellbankerhomes.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms: no \"robot, spider, intelligent agent, other automatic device, or manual process to search, monitor or copy\".",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "dead_or_empty",
+   "route": "dead_or_empty",
+   "checked": "2026-12-17",
+   "probe_url": "https://coldwellbankerhomes.com/"
+  },
+  "dealflowrealty.realgeeks.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt welcomes ClaudeBot, but the terms forbid copying, duplicating or reposting without written consent (read 2026-12-16)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://dealflowrealty.realgeeks.com/"
+  },
+  "firstchoicegainesville.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "",
+   "buildings": [
+    "florida/hailey-gardens-condominiums"
+   ],
+   "would_give": [
+    "photos"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://firstchoicegainesville.com/"
+  },
+  "florida-condo-associations.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "fiu condos: Condo association directory",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "manager"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "shared scrape Chrome (render.js)",
+   "checked": "2026-12-17",
+   "probe_url": "https://florida-condo-associations.com/"
+  },
+  "globaltyinvestment.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Elijah/coordinator read its terms 2026-12-16: use limited to personal non-commercial use or scraping forbidden (terms text not re-read by me)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://globaltyinvestment.com/"
+  },
+  "hannahloftstownhomes.prospectportal.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "HTTP 403 bot check page on one plain request 2026-12-16 (robots.txt)",
+   "buildings": [
+    "michigan_state/Hannah Lofts and Townhomes"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "shared scrape Chrome (render.js)",
+   "checked": "2026-12-17",
+   "probe_url": "https://hannahloftstownhomes.prospectportal.com/"
+  },
+  "huboncampus.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "Terms: do not \"use any robot, spider, scraper or other automated means\" to \"extract data\". robots.txt is empty.",
+   "buildings": [
+    "michigan_state/Hub on Campus East Lansing"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://huboncampus.com/"
+  },
+  "joshdotoligroup.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt disallows ClaudeBot (read 2026-12-16)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://joshdotoligroup.com/"
+  },
+  "livingny.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms: \"Automated collection of listing information (for example by scraping, crawling or bots) is prohibited.\"",
+   "buildings": [
+    "nyu/225 West 28th",
+    "nyu/Eleventh and Third",
+    "nyu/Pearl House",
+    "nyu/The Howell"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://livingny.com/"
+  },
+  "mercedeshernandez.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms page returns an error; treated as closed (coordinator)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://mercedeshernandez.com/"
+  },
+  "miamipropertymanagement.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "its rentals load from app.tenantturner.com, whose robots.txt disallows everything for general bots (read 2026-12-16)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://miamipropertymanagement.com/"
+  },
+  "miradorrealestate.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Listing notice, home page and terms page: \"Retransmission, redistribution or copying of this listing information is strictly prohibited except in connection with a consumer's consideration of the purc",
+   "buildings": [
+    "nyu/37-39 West 16th Street",
+    "nyu/Gramercy Park Lofts",
+    "nyu/New York Plaza",
+    "nyu/The Caroline",
+    "nyu/True North Astor Place",
+    "nyu/True North Flatiron 27",
+    "nyu/True North Flatiron 43",
+    "nyu/True North Gramercy",
+    "nyu/True North Meatpacking",
+    "nyu/True North Nomad",
+    "nyu/True North Soho",
+    "nyu/True North Union Square",
+    "nyu/True North University Place"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://miradorrealestate.com/"
+  },
+  "motorwheellofts.prospectportal.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "HTTP 403 bot check page on one plain request 2026-12-16 (robots.txt)",
+   "buildings": [
+    "michigan_state/Motor Wheel Lofts"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "shared scrape Chrome (render.js)",
+   "checked": "2026-12-17",
+   "probe_url": "https://motorwheellofts.prospectportal.com/"
+  },
+  "panfloridarealty.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt: User-agent * Disallow: /property/ , /search-results, /*?filters= (listing pages are disallowed; earlier also a personal-use notice, which no longer counts)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "shared scrape Chrome (render.js)",
+   "checked": "2026-12-17",
+   "probe_url": "https://panfloridarealty.com/"
+  },
+  "premiermiamilife.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "fiu condos",
+   "buildings": [],
+   "would_give": [
+    "amenities"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "shared scrape Chrome (render.js)",
+   "checked": "2026-12-17",
+   "probe_url": "https://premiermiamilife.com/"
+  },
+  "primehousinggroup.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)",
+   "buildings": [
+    "michigan_state/Beal Street Apartments"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://primehousinggroup.com/"
+  },
+  "primemanagementllcstatecollege.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt does not allow ClaudeBot; the search gave only listing sites.",
+   "buildings": [
+    "penn_state/Kensington Court",
+    "penn_state/Paramont Circle",
+    "penn_state/Paramont Woods"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://primemanagementllcstatecollege.com/"
+  },
+  "raveis.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt disallows ClaudeBot (read 2026-12-16)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://raveis.com/"
+  },
+  "reallistingagent.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms ban scraping (coordinator, 2026-12-16)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://reallistingagent.com/"
+  },
+  "rebonus.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms ban bots/scraping (coordinator, 2026-12-16); listing pages seen in search carry MLS rental data (e.g. 250 NW 107th Ave #205)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://rebonus.com/"
+  },
+  "rpmmiami.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "terms (neighborly.com) forbid copying or distributing; rentals page answered 429 (read 2026-12-16)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://rpmmiami.com/"
+  },
+  "serhant.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms: no \"robot, spider, scraper, or other automated means to access or collect data\" without written permission.",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://serhant.com/"
+  },
+  "thecesariogroup.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "terms: content may not be reposted to other websites or downloaded without consent (read 2026-12-16). Three test pages were opened on 2026-12-16 before the terms were read; nothing kept",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://thecesariogroup.com/"
+  },
+  "thequarterseastlansing.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)",
+   "buildings": [
+    "michigan_state/The Cottages East Lansing",
+    "michigan_state/The Quarters East Lansing"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://thequarterseastlansing.com/"
+  },
+  "weichert.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "terms forbid reproducing, distributing, copying or linking without written permission (read 2026-12-16)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://weichert.com/"
+  },
+  "windermere-pm.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms: \"Webscraping, downloading or webcrawling of any property or other data for inclusion in another real estate search site\" is banned.",
+   "buildings": [
+    "washington/Blakeley Commons"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://windermere-pm.com/"
+  },
+  "compass.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms of service forbid to \"crawl\", \"spider\", harvest or scrape any page or content.",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://compass.com/"
+  },
+  "elliman.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms of service: no \"robot, spider, scraper or other automated means\" to extract data.",
+   "buildings": [
+    "nyu/225 West 28th",
+    "nyu/40 Gold",
+    "nyu/7 DEY",
+    "nyu/70 Charlton",
+    "nyu/Broad Exchange Building",
+    "nyu/The Grayson"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://elliman.com/"
+  },
+  "hlres.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms: \"you will not access the Data through automated or high-volume means\", and no scraping or harvesting. 70-charlton.com is its page and links to the same terms.",
+   "buildings": [
+    "nyu/205 North 9th",
+    "nyu/70 Charlton",
+    "nyu/Gramercy Park Lofts"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://hlres.com/"
+  },
+  "hrirentals.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed). Its price list is a Google Sheet it publishes",
+   "buildings": [
+    "michigan_state/136 Durand",
+    "michigan_state/911 E Grand River",
+    "michigan_state/Albert Townhomes",
+    "michigan_state/Appletree Apartments",
+    "michigan_state/Durand Apartments"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://hrirentals.com/"
+  },
+  "kwnyc.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Listing notice: \"Retransmission, redistribution or copying of this listing information is strictly prohibited\" (same RLS text as Mirador).",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://kwnyc.com/"
+  },
+  "liveatstonehedgeapts.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://liveatstonehedgeapts.com/"
+  },
+  "liveattimberlakeapts.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt disallows ClaudeBot and anthropic-ai (everyone else is allowed)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://liveattimberlakeapts.com/"
+  },
+  "manhattanresidentialnyc.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms: apart from whole, unedited articles \"you may not copy, reproduce, distribute, modify, display\" its content without written permission.",
+   "buildings": [
+    "nyu/37-39 West 16th Street",
+    "nyu/London Terrace Gardens",
+    "nyu/True North Soho"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://manhattanresidentialnyc.com/"
+  },
+  "mapquest.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "https://www.mapquest.com/us/ohio/apartments-at-the-yard-morrison-447615633",
+   "buildings": [
+    "ohio/morrison-building"
+   ],
+   "would_give": [
+    "photos"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://mapquest.com/"
+  },
+  "nestseekers.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms: \"You may not use any robot, spider, scraper or other automated means\".",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://nestseekers.com/"
+  },
+  "on-site.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms: no \"automatic device (such as a 'spider' or 'robot') or any manual process to monitor or copy our web pages\".",
+   "buildings": [
+    "nyu/19 St. Marks",
+    "nyu/7 West 21st",
+    "nyu/Chelsea Landmark",
+    "nyu/Echelon Chelsea",
+    "nyu/Eleventh and Third",
+    "nyu/The Ashland"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://on-site.com/"
+  },
+  "realnewyork.com": {
+   "enabled": false,
+   "ban": "terms",
+   "why": "Terms, section 4: \"Not reproduce, copy, distribute, scrape\".",
+   "buildings": [
+    "nyu/The Knox"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "no",
+   "route": "interactive check: Elijah clears it once in his Chrome, or the site allowlists our UA",
+   "checked": "2026-12-17",
+   "probe_url": "https://realnewyork.com/"
+  },
+  "theludlownyc.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "Bozzuto's robots.txt shuts out AI crawlers.",
+   "buildings": [
+    "nyu/The Ludlow"
+   ],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "dead_or_empty",
+   "route": "dead_or_empty",
+   "checked": "2026-12-17",
+   "probe_url": "https://theludlownyc.com/"
+  },
+  "zilbert.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "terms: \"You may not copy, scrape, harvest, republish\"; listing pages ask for sign in (robots.txt itself allows Claude)",
+   "buildings": [],
+   "would_give": [
+    "amenities",
+    "photos",
+    "rent"
+   ],
+   "permission": null,
+   "scrape_possible": "yes",
+   "route": "plain HTTP",
+   "checked": "2026-12-17",
+   "probe_url": "https://zilbert.com/"
+  },
+  "hellocondo.com": {
+   "enabled": false,
+   "ban": "terms_unread",
+   "why": "terms page is script-rendered, not read; robots and llms.txt allow; 11 condo amenity finds held in gap2/amenity_finds.json",
+   "buildings": [],
+   "would_give": [
+    "amenities"
+   ],
+   "permission": null,
+   "scrape_possible": null,
+   "route": null,
+   "checked": null
+  },
+  "eastvalleyurban.com": {
+   "enabled": false,
+   "ban": "bot_check",
+   "why": "429 then Vercel bot check; Tempe condo pages",
+   "buildings": [],
+   "would_give": [
+    "amenities"
+   ],
+   "permission": null,
+   "scrape_possible": null,
+   "route": null,
+   "checked": null
+  },
+  "highrises.com": {
+   "enabled": false,
+   "ban": "robots",
+   "why": "robots.txt disallows everything",
+   "buildings": [],
+   "would_give": [
+    "amenities"
+   ],
+   "permission": null,
+   "scrape_possible": null,
+   "route": null,
+   "checked": null
+  }
+ }
+}

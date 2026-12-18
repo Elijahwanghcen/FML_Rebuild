@@ -1,0 +1,152 @@
+[
+ {
+  "host": "securecafe.com (per-property subdomains, RentCafe/Yardi OLE)",
+  "what": "bot check (Cloudflare 'Just a moment...' 403 on floorplans.aspx / availableunits.aspx; 2026-12-17)",
+  "url_example": "https://1016chesterapartments.securecafe.com/onlineleasing/1016-chester-apartments/floorplans.aspx",
+  "buildings": [
+   "nyu/111-worth",
+   "nyu/chelsea-tower",
+   "nyu/7-dey",
+   "nyu/heritage-544-union",
+   "nyu/heritage-568-union",
+   "nyu/the-howell",
+   "michigan_state/the-vista-at-the-heights",
+   "michigan_state/300-grand",
+   "michigan_state/riverwalk",
+   "michigan_state/university-terrace",
+   "michigan_state/beechwood-apartments",
+   "michigan_state/1016-chester",
+   "michigan_state/haslett-arms-apartments",
+   "michigan_state/the-pines",
+   "michigan_state/waters-edge-apartments",
+   "michigan_state/the-linden",
+   "michigan_state/holiday-townhomes",
+   "michigan_state/cedar-greens",
+   "michigan_state/burnt-tree",
+   "michigan_state/woodmere-apartments",
+   "michigan_state/delta-arms-apartments",
+   "michigan_state/stoneridge",
+   "michigan_state/okemos-village-apartments",
+   "michigan_state/americana-apartments",
+   "michigan_state/studio-house-apartments",
+   "michigan_state/the-lodges",
+   "michigan_state/countryway-east-apartments",
+   "michigan_state/west-village",
+   "michigan_state/north-pointe-apartments",
+   "michigan_state/campus-view-apartments",
+   "michigan_state/east-knolls",
+   "michigan_state/oakridge-apartments",
+   "michigan_state/ambassador-apartments",
+   "michigan_state/okemos-grand-reserve",
+   "michigan_state/cambria-townhomes",
+   "michigan_state/cedar-street-apartments",
+   "michigan_state/courtyard-flatlets-apartments",
+   "michigan_state/eastpoint-townlets",
+   "michigan_state/brookport-apartments",
+   "michigan_state/albert-apartments",
+   "michigan_state/pine-lane",
+   "michigan_state/olde-farm-apartments",
+   "michigan_state/old-canton-apartments",
+   "michigan_state/woodside-apartments",
+   "michigan_state/valley-forge",
+   "michigan_state/eastwind",
+   "michigan_state/beech-townhomes",
+   "michigan_state/auburn-place"
+  ],
+  "would_give": "rent (plan and unit prices behind the Apply/Availability link)"
+ },
+ {
+  "host": "prospectportal.com (Entrata ProspectPortal, per-property subdomains)",
+  "what": "bot check (Cloudflare 403)",
+  "url_example": "https://thecanyon.prospectportal.com/Apartments/module/application_authentication/",
+  "buildings": [
+   "michigan_state/hannah-lofts-and-townhomes",
+   "florida/legacy-at-the-standard",
+   "purdue/the-standard-at-west-lafayette",
+   "penn_state/beaver-hill-at-the-canyon",
+   "penn_state/cedarbrook-at-the-canyon",
+   "penn_state/park-hill-apartments",
+   "penn_state/alexander-court-at-the-canyon",
+   "penn_state/diplomat-at-the-canyon",
+   "penn_state/garner-court-at-the-canyon",
+   "michigan_state/the-quarters-east-lansing",
+   "arizona_state/tremezzo-on-the-lake",
+   "michigan_state/the-cottages-east-lansing",
+   "purdue/sunrise-i",
+   "ohio_state/blume-on-16th"
+  ],
+  "would_give": "rent (plan and unit prices)"
+ },
+ {
+  "host": "huboncampus.com (Core Spaces)",
+  "what": "terms ban (robots/scrapers); floor-plan page prints a per-person Fall 2027 rent; no value taken",
+  "url_example": "https://huboncampus.com/east-lansing/floor-plans/",
+  "buildings": [
+   "michigan_state/hub-on-campus-east-lansing"
+  ],
+  "would_give": "rent"
+ },
+ {
+  "host": "thepalmadoral.com",
+  "what": "403 bot check on home and pin page",
+  "url_example": "https://www.thepalmadoral.com/",
+  "buildings": [
+   "fiu/palma-downtown-doral"
+  ],
+  "would_give": "rent / plans"
+ },
+ {
+  "host": "liveskyvue.com",
+  "what": "403 on a sub-page (home loaded)",
+  "url_example": "https://www.liveskyvue.com/",
+  "buildings": [
+   "michigan_state/skyvue"
+  ],
+  "would_give": "rent"
+ },
+ {
+  "host": "livecampusvillage.com",
+  "what": "403 on a sub-page",
+  "url_example": "https://www.livecampusvillage.com/",
+  "buildings": [
+   "michigan_state/campus-village"
+  ],
+  "would_give": "rent"
+ },
+ {
+  "host": "vuenineteen01.com",
+  "what": "403",
+  "url_example": "https://www.vuenineteen01.com/",
+  "buildings": [
+   "arizona_state/vue-nineteen-01"
+  ],
+  "would_give": "rent / plans"
+ },
+ {
+  "host": "thebretonapts.com",
+  "what": "403",
+  "url_example": "https://www.thebretonapts.com/",
+  "buildings": [
+   "minnesota/breton-apartments"
+  ],
+  "would_give": "rent / plans"
+ },
+ {
+  "host": "richfieldwestlafayette.com",
+  "what": "403",
+  "url_example": "https://www.richfieldwestlafayette.com/",
+  "buildings": [
+   "purdue/richfield-of-west-lafayette"
+  ],
+  "would_give": "rent / plans"
+ },
+ {
+  "host": "theludlownyc.com",
+  "what": "DNS does not resolve (site gone?)",
+  "url_example": "https://www.theludlownyc.com/",
+  "buildings": [
+   "nyu/the-ludlow"
+  ],
+  "would_give": "rent (manager is Bozzuto)"
+ }
+]
