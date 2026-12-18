@@ -1306,6 +1306,155 @@ def test_penn_state_campus_and_fixed_pins():
         assert slug not in holds
 
 
+SWEETWATER_HOME = """
+<div class="unit-type"><h3>The Hoxton</h3><p>5 BR • 5 BA</p><p>1566 SF</p><p>Starting at $1,519</p></div>
+<ul>
+  <li class="floorplan-column">The Hoxton</li>
+  <!-- <li class="sqft-column">0413/A</li> -->
+  <li class="unit-column">Signature</li>
+  <li class="price-column">&#36;1519</li>
+  <li class="floorplan-column">The Hoxton</li>
+  <li class="unit-column">Signature, En-Suite</li>
+  <li class="price-column">&#36;1549</li>
+</ul>
+<div class="unit-type"><h3>The Stoneleigh</h3><p>2 BR • 2 BA</p><p>728 SF</p><p>Sold Out</p></div>
+<ul>
+  <li class="floorplan-column">The Stoneleigh</li>
+  <li class="unit-column">Signature</li>
+  <li class="price-column">&#36;1839</li>
+  <li class="floorplan-column">The Stoneleigh</li>
+  <li class="unit-column">2 Bed Spaces</li>
+  <li class="price-column">&#36;3678</li>
+</ul>
+"""
+
+CROSSING_CARDS = """
+<h2>Today's Rates, By Floor Plan</h2>
+<h3 class="floorplan__title">4x4 Oak</h3>
+<p class="floorplan__details">4 Bed | 4 Bath | 1,388 sq. ft.</p>
+<p class="floorplan__rate">Starting at $485/mo</p>
+<h3 class="floorplan__title">3x3 Maple</h3>
+<p class="floorplan__details">3 Bed | 3 Bath | 1,311 sq. ft.</p>
+<p class="floorplan__rate">Starting at $765/mo</p>
+<p>No floorplans match your search criteria.</p>
+"""
+
+LENOX_ONE = """
+<h1>One Bedroom Apartments</h1>
+<p><b>Size: </b> Approximately 620 square feet</p>
+<p>Please call 352-377-1633 for rates</p>
+<img src="../siteimages/layout%201bdr.jpg" alt="">
+<div class="text">1 Bedroom - Patio</div>
+"""
+
+
+def test_florida_rmr_campus_and_merged_lockwood_id():
+    sys.path.insert(0, str(ROOT / "tools" / "rmr-building-publisher"))
+    from publish_buildings import campus_ids
+    assert campus_ids("florida")[0] == "uf"
+    ids = json.loads((ROOT / "data/florida/publish/rmr_ids.json").read_text())
+    assert ids["lockwood-villas"] is None
+    assert ids["rockwood-villas-condominiums"] == 6302
+    cfg = json.loads((ROOT / "data/florida/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    assert by["cottage-grove-at-gainesville"]["url"].startswith("https://www.cottagegroveatgainesville.com/")
+    assert by["alight-gainesville"]["backend"] == "ion_wp_rates"
+    assert by["alight-gainesville"]["params"]["render"] is True
+    assert by["alight-gainesville"]["params"]["name_from"] == "big_label"
+    assert by["sweetwater-gainesville"]["url"] == "https://sweetwatergainesville.com/"
+    assert by["sweetwater-gainesville"]["params"]["strip_comments"] is True
+    assert "prospectportal" not in by["sweetwater-gainesville"]["url"]
+    assert by["third-place-at-midtown"]["backend"] == "appfolio_units"
+    assert "swamprentals" not in by["third-place-at-midtown"]["url"]
+    assert by["lenox-corner"]["params"]["fetch"] == "render"
+    assert by["the-crossing-at-santa-fe"]["params"]["patterns"][0]["pattern"].startswith("(?P<name>\\d+x\\d+")
+    assert by["the-seaboard-apartments"]["backend"] == "range_fallback"
+    assert by["southwood"]["url"] == "https://www.bantaproperties.com/Southwood"
+
+
+def test_cmd_plan_skips_null_merged_id():
+    import argparse
+    import importlib.util
+    path = ROOT / "tools" / "rmr-building-publisher" / "publish_buildings.py"
+    spec = importlib.util.spec_from_file_location("publish_buildings_null_id", path)
+    PB = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(PB)
+    tmp = Path(tempfile.mkdtemp())
+    data = tmp / "data" / "florida"
+    (data / "out").mkdir(parents=True)
+    (data / "publish").mkdir(parents=True)
+    (data / "out" / "buildings.json").write_text("[]")
+    (data / "publish" / "rmr_ids.json").write_text(json.dumps({
+        "lockwood-villas": None, "rockwood-villas-condominiums": 6302,
+    }))
+    units = data / "out" / "units_2026-12-18.json"
+    units.write_text(json.dumps([{
+        "property_objectID": "rockwood-villas-condominiums", "name": "Unit 1", "beds": 2, "baths": 2,
+        "sqft": 900, "price_min": 1400, "price_max": 1400, "availability": "Available",
+        "source_url": "https://example.com/listings",
+    }]))
+    seen = []
+
+    class FakeMCP:
+        def call(self, name, args):
+            seen.append(args["id"])
+            assert args["id"] == 6302
+            return {"building": {"name": "Rockwood Villas Condominiums"}, "revision": 1,
+                    "profile": {"floorPlans": {}, "gallery": [], "image": None}}
+
+    PB.ROOT = tmp
+    PB.HERE = tmp / "publisher"
+    PB.campus_ids = lambda campus: ("uf", data)
+    PB.mcp = lambda: FakeMCP()
+    PB.time.sleep = lambda _s: None
+    PB.cmd_plan(argparse.Namespace(campus="florida", units=str(units), only=None, no_photos=True))
+    assert seen == [6302]
+
+
+def test_sweetwater_card_options_skip_commented_unit_numbers():
+    rows = _rows_from_html(SWEETWATER_HOME, {
+        "strip_comments": True,
+        "card_head": r"(?P<name>The [A-Z][a-z]+) (?P<beds>\d) BR • (?P<baths>\d) BA (?P<sqft>[\d,]+) SF (?P<status>Starting at \$(?P<price>[\d,]+)|Sold Out)",
+        "card_option": r"(?P<name>The [A-Z][a-z]+) (?P<option>Signature(?:, [^$]{1,80})?|2 Bed Spaces) \$(?P<price>[\d,]+)",
+    })
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {
+        "The Hoxton (Signature)", "The Hoxton (Signature, En-Suite)",
+        "The Stoneleigh (Signature)", "The Stoneleigh (2 Bed Spaces)",
+    }
+    assert by["The Hoxton (Signature)"]["base_rent"] == 1519
+    assert by["The Hoxton (Signature)"]["beds"] == "5" and by["The Hoxton (Signature)"]["sqft"] == "1566"
+    assert by["The Hoxton (Signature, En-Suite)"]["base_rent"] == 1549
+    assert by["The Stoneleigh (2 Bed Spaces)"]["base_rent"] == 3678
+    assert "Sold Out" in by["The Stoneleigh (Signature)"]["availability"]
+    assert "0413" not in json.dumps(rows)
+
+
+def test_crossing_named_cards_and_lenox_sizes():
+    rows = _rows_from_html(CROSSING_CARDS, {
+        "section": ["Today's Rates", "No floorplans match"],
+        "patterns": [{
+            "pattern": r"(?P<name>\d+x\d+\s+[A-Za-z]+) (?P<beds>\d) Bed \| (?P<baths>\d) Bath \| (?P<sqft>[\d,]+) sq\. ft\. Starting at \$(?P<price>[\d,]+)/mo",
+        }],
+    })
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"4x4 Oak", "3x3 Maple"}
+    assert by["4x4 Oak"]["base_rent"] == 485 and by["4x4 Oak"]["beds"] == "4" and by["4x4 Oak"]["sqft"] == "1388"
+    assert by["3x3 Maple"]["base_rent"] == 765 and by["3x3 Maple"]["baths"] == "3"
+    one = _rows_from_html(LENOX_ONE, {
+        "patterns": [{
+            "pattern": r"Approximately (?P<sqft>\d+) square feet.{0,900}?1 Bedroom - Patio",
+            "beds": "1", "label": "1 Bedroom, {sqft} sq ft",
+            "image": "https://lenoxcorner.com/siteimages/layout%201bdr.jpg",
+        }],
+        "note": "call for rates",
+    })
+    assert one[0]["unit_or_floorplan_label"] == "1 Bedroom, 620 sq ft"
+    assert one[0]["beds"] == "1" and one[0]["sqft"] == "620" and one[0]["base_rent"] == ""
+    assert one[0]["layout_image_url"].endswith("layout%201bdr.jpg")
+    assert "377-1633" not in str(one[0]["base_rent"])
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0
