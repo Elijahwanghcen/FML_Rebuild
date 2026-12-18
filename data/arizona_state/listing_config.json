@@ -2560,19 +2560,17 @@
    "address": "505 W Baseline Rd, Tempe, AZ 85283, USA",
    "building_type": "apartment",
    "source_id": "src_0e44cf21",
-   "backend": "stacked_plan_lines",
+   "backend": "jsonld_floorplan_offers",
    "url": "https://www.harborgroupmanagement.com/apartments/az/tempe/505-west/floor-plans",
-   "params": {
-    "price_before": true
-   },
-   "detected_rows": null,
-   "detected_priced": null,
-   "detected_at": "2026-12-14",
+   "params": {},
+   "detected_rows": 10,
+   "detected_priced": 7,
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
    "locked_from": "arizona_state_live_verified_2026-12-14",
-   "note": "now marketed as 505 West (Harbor Group)"
+   "note": "Marketed as 505 West (Harbor Group). 2026-12-18: the floor-plans page is HTTP 200 again (an earlier read the same day was the static 503 Technical Difficulties file). Starting at prices are schema.org FloorPlan.offers, same reader as Canterbury and Kingsbury. Knock dniId af43a14010711ec8 is property 2012176, (505) 505 West, but unit displayPrice ($1,160-$1,935) and layout codes (1X1R) are not the public cards (Rillito $990, Rillito Renovated $1,040, Havasu Renovated $1,200)."
   },
   {
    "objectID": "university-pointe",
