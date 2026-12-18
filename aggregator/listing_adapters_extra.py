@@ -572,21 +572,119 @@ def _pdf_ocr_text(url, first=None, last=None):
     return "\n".join(out)
 
 
+def _pdf_decode_lit(s):
+    out, i = [], 0
+    while i < len(s):
+        c = s[i]
+        if c != "\\":
+            out.append(c)
+            i += 1
+            continue
+        i += 1
+        if i >= len(s):
+            break
+        n = s[i]
+        if n in "nrtbf":
+            out.append({"n": "\n", "r": "\r", "t": "\t", "b": "\b", "f": "\f"}[n])
+            i += 1
+        elif n in "()\\":
+            out.append(n)
+            i += 1
+        elif n.isdigit():
+            octs = n
+            i += 1
+            for _ in range(2):
+                if i < len(s) and s[i].isdigit():
+                    octs += s[i]
+                    i += 1
+                else:
+                    break
+            out.append(chr(int(octs, 8)))
+        else:
+            out.append(n)
+            i += 1
+    return "".join(out)
+
+
+def _pdf_text_layer(data):
+    """Text of a PDF's text layer with no poppler binary. Content streams are FlateDecode (or already plain).
+    Glyphs in one TJ array are concatenated; runs on the same baseline are one line. Returns "" when the file
+    has no text operators (a scanned page), so the caller can still OCR."""
+    import zlib
+    lit = re.compile(r"\((?:\\.|[^\\)])*\)")
+
+    def strings_in(blob):
+        return [_pdf_decode_lit(m.group(0)[1:-1]) for m in lit.finditer(blob)]
+
+    items = []
+    for m in re.finditer(rb"stream\r?\n", data):
+        start = m.end()
+        end = data.find(b"endstream", start)
+        if end < 0:
+            continue
+        raw = data[start:end]
+        if raw.endswith(b"\r\n"):
+            raw = raw[:-2]
+        elif raw.endswith(b"\n"):
+            raw = raw[:-1]
+        try:
+            dec = zlib.decompress(raw)
+        except Exception:
+            dec = raw if (b"Tj" in raw or b"TJ" in raw) else b""
+        if b"Tj" not in dec and b"TJ" not in dec:
+            continue
+        text = dec.decode("latin1", "replace")
+        x = y = 0.0
+        for op in re.finditer(
+                r"([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)\s+Tm"
+                r"|\[(.*?)\]\s*TJ|\(((?:\\.|[^\\)])*)\)\s*Tj", text, re.S):
+            if op.group(1) is not None:
+                x, y = float(op.group(5)), float(op.group(6))
+            elif op.group(7) is not None:
+                items.append((y, x, "".join(strings_in(op.group(7)))))
+            else:
+                items.append((y, x, _pdf_decode_lit(op.group(8))))
+    lines = []
+    for y, x, t in items:
+        if not t or not t.strip():
+            continue
+        placed = False
+        for line in lines[-8:]:
+            if abs(line[0] - y) < 1.5:
+                line[1].append((x, t))
+                placed = True
+                break
+        if not placed:
+            lines.append((y, [(x, t)]))
+    out = []
+    for _y, parts in lines:
+        parts.sort(key=lambda p: p[0])
+        out.append("".join(p[1] for p in parts))
+    return "\n".join(out)
+
+
 def _pdf_text(url, first=None, last=None):
-    """Text layer of a PDF (`pdftotext -layout`, Homebrew poppler), OCR (_pdf_ocr_text) when the PDF has none. A
-    response that is not a PDF (a 404 page) raises, so a moved file is a failure, not an empty read."""
+    """Text layer of a PDF (`pdftotext -layout` when poppler is installed, else _pdf_text_layer), OCR
+    (_pdf_ocr_text) when the PDF has no text layer. A response that is not a PDF (a 404 page) raises, so a
+    moved file is a failure, not an empty read. Colony Club's brochure has a text layer; pdf_ocr skipped it
+    and a machine without tesseract fell through to the one-row home-page rent range (2026-12-18)."""
     import shutil
     data = _fetch_bytes(url)
     if not data.startswith(b"%PDF"):
         raise ValueError(f"not a PDF: {url}")
-    if not shutil.which("pdftotext"):
-        return _pdf_ocr_text(url, first, last)
-    d = _tf.mkdtemp()
-    pdf = _os.path.join(d, "f.pdf")
-    open(pdf, "wb").write(data)
-    cmd = ["pdftotext", "-layout"] + (["-f", str(first)] if first else []) + (["-l", str(last)] if last else [])
-    r = _sp.run(cmd + [pdf, "-"], capture_output=True, text=True, timeout=120)
-    return r.stdout if (r.stdout or "").strip() else _pdf_ocr_text(url, first, last)
+    text = ""
+    if shutil.which("pdftotext"):
+        d = _tf.mkdtemp()
+        pdf = _os.path.join(d, "f.pdf")
+        open(pdf, "wb").write(data)
+        cmd = ["pdftotext", "-layout"] + (["-f", str(first)] if first else []) + (["-l", str(last)] if last else [])
+        r = _sp.run(cmd + [pdf, "-"], capture_output=True, text=True, timeout=120)
+        text = r.stdout or ""
+    if not text.strip():
+        text = _pdf_text_layer(data)
+    if text.strip():
+        return text
+    return _pdf_ocr_text(url, first, last)
 
 
 def _linked_pdf(page_url, rx):

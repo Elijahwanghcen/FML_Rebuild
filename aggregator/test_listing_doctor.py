@@ -193,6 +193,150 @@ def test_north40_portable_chrome_page():
     assert not saved_html_banned(pin)
 
 
+OLENTANGY_HTML = """<!DOCTYPE html><body>
+<h3 class='title'>Village Studios</h3>
+<div class='bedbath'>0 Bedroom | 1 Bathroom</div>
+<div class="sqft">313-525 Sq. Ft.</div>
+<div class="price">Starting At $879-999</div>
+<img data-src="/themes/shared/images/missing.png" alt="Village Studios">
+<h3 class='title'>The Bluebird - Classic Village</h3>
+<div class='bedbath'>1 Bedroom | 1 Bathroom</div>
+<div class="sqft">590 Sq. Ft.</div>
+<div class="price">Starting At $989</div>
+<img data-src="/uploads/floorplans/images/1023x768G/90306/Village_Classic_1Bed_590B.png" alt="The Bluebird - Classic Village">
+</body></html>"""
+
+PELLA_HTML = """<html><body>
+<a href="/properties/grandview/855-chambers-rd-apt-17" class="property-teaser "><div class="inner"><strong>1 Bedroom</strong><div>$900.00 /month</div></div><h2><span>855 Chambers Rd Apt 17</span></h2><div class="available-date">Available December 1st, 2026</div></a>
+<a href="/index.php/properties/grandview/855-chambers-rd-apt-12" class="property-teaser not-available "><div class="inner"><strong>Efficiency</strong><div>$775.00 - $775.00 /month</div></div><h2><span>855 Chambers Rd Apt 12</span></h2><div class="not-available">Not Available</div></a>
+<a href="/properties/grandview/other-building" class="property-teaser "><h2><span>10 Other St</span></h2><strong>1 Bedroom</strong><div>$800.00 /month</div></a>
+</body></html>"""
+
+VARSITY_SELECT = """<html><select id="lease_start_window_id">
+<option value="22891" selected>Spring Semester (01/09/2027 - 07/31/2027)</option>
+<option value="22889">Annual (08/20/2027 - 07/31/2028)</option>
+</select></html>"""
+
+
+def _brochure_pdf():
+    stream = """BT
+1 0 0 1 40 700 Tm (One Bedroom Layout) Tj
+1 0 0 1 40 680 Tm (Price: $940 to $1225) Tj
+1 0 0 1 40 660 Tm (600 sq. ft) Tj
+1 0 0 1 40 620 Tm (Two Bedroom Breakfast Bar Layout) Tj
+1 0 0 1 40 600 Tm (Price: $1085 to $1395) Tj
+1 0 0 1 40 580 Tm (800 sq. ft) Tj
+1 0 0 1 40 540 Tm (Two Bedroom Open Layout) Tj
+1 0 0 1 40 520 Tm (Price: $1085 to $1395) Tj
+1 0 0 1 40 500 Tm (800 sq. ft) Tj
+ET""".encode()
+    body = b"stream\n" + stream + b"\nendstream"
+    return b"%PDF-1.4\n" + body + b"\n%%EOF"
+
+
+def test_olentangy_card_facts_keep_ranges_and_drawings():
+    import http_extractors as HX
+    saved, HX.fetch = HX.fetch, lambda url, timeout=30: OLENTANGY_HTML
+    HX._FETCH_CACHE.clear()
+    try:
+        rows = LA.text_plan_live("https://www.olentangyvillage.com/olentangy-village-apartments-columbus-oh",
+                                 {"card_facts": True})
+    finally:
+        HX.fetch = saved
+        HX._FETCH_CACHE.clear()
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"Village Studios", "The Bluebird - Classic Village"}
+    studio = by["Village Studios"]
+    assert studio["beds"] == "0" and studio["baths"] == "1" and studio["sqft"] == "313-525"
+    assert studio["base_rent"] == 879 and studio["price_basis"] == "advertised_range"
+    assert "advertised range $879-$999" in studio["availability"]
+    assert studio["layout_image_url"] == ""
+    bird = by["The Bluebird - Classic Village"]
+    assert bird["beds"] == "1" and bird["sqft"] == "590" and bird["base_rent"] == 989
+    assert bird["price_basis"] == "base"
+    assert bird["layout_image_url"].endswith("/Village_Classic_1Bed_590B.png")
+    conv = LA.convert(studio, {"backend": "text_plan_live", "url": "https://www.olentangyvillage.com/x"},
+                      lambda *a: "per_unit", "apartment")
+    assert conv["price_min"] == 879 and conv["price_max"] == 999 and conv["sqft"] == "313-525"
+
+
+def test_pella_keeps_index_php_teasers():
+    import http_extractors as HX
+    saved = HX.fetch
+
+    def fake(url, timeout=30):
+        return PELLA_HTML if "page=0" in url else "<html></html>"
+
+    HX.fetch = fake
+    HX._FETCH_CACHE.clear()
+    try:
+        rows = LA.pella_search("https://pellaco.com/property-search",
+                               {"keys": "855 Chambers", "address_match": ["855 chambers"]})
+    finally:
+        HX.fetch = saved
+        HX._FETCH_CACHE.clear()
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"855 Chambers Rd Apt 17", "855 Chambers Rd Apt 12"}
+    assert by["855 Chambers Rd Apt 17"]["base_rent"] == 900 and by["855 Chambers Rd Apt 17"]["beds"] == "1"
+    assert "December 1st, 2026" in by["855 Chambers Rd Apt 17"]["availability"]
+    apt12 = by["855 Chambers Rd Apt 12"]
+    assert apt12["beds"] == "0" and apt12["base_rent"] == 775
+    assert "not available (leased)" in apt12["availability"]
+
+
+def test_statehouse_lease_window_selects_annual():
+    import http_extractors as HX
+    saved, HX.fetch = HX.fetch, lambda url, timeout=30: VARSITY_SELECT
+    HX._FETCH_CACHE.clear()
+    try:
+        url = LA._apply_lease_window(
+            "https://entrata.statehousecolumbus.com/columbus/statehouse-varsity/student/",
+            {"lease_window": "Annual"})
+        again = LA._apply_lease_window(url, {"lease_window": "Annual"})
+    finally:
+        HX.fetch = saved
+        HX._FETCH_CACHE.clear()
+    assert url.endswith("?lease_start_window_id=22889")
+    assert again == url
+    cfg = json.loads((ROOT / "data/ohio_state/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "statehouse-varsity")
+    assert pin["params"]["lease_window"] == "Annual"
+    assert pin["backend"] == "entrata_pp"
+
+
+def test_colony_text_layer_keeps_three_layouts_without_poppler():
+    import shutil
+    import listing_adapters_extra as LX
+    pdf = _brochure_pdf()
+    assert "Breakfast Bar Layout" in LX._pdf_text_layer(pdf)
+    real_fetch, real_which = LX._fetch_bytes, shutil.which
+    LX._fetch_bytes = lambda url, timeout=60: pdf
+    shutil.which = lambda name, *a, **k: None if name in ("pdftotext", "pdftoppm", "tesseract") else real_which(name)
+    try:
+        rows = LX.text_rows("https://example.test/colony.pdf", {
+            "fetch": "pdf_text",
+            "price_basis": "advertised_range",
+            "note": "brochure PDF page 2",
+            "patterns": [{
+                "pattern": r"(?P<name>(?:One|Two|Three) Bedroom(?: [A-Z][a-z]+)*?) Layout\W+(?:\w\W+)?Price: \$(?P<price>[\d,]+) to \$(?P<price_hi>[\d,]+)\W+(?:\w\W+)?(?P<sqft>\d{3,4}) sq",
+                "label": "{name} (rent range)",
+            }],
+            "fallback": {"backend": "text_rows", "url": "https://example.test/home", "params": {"patterns": []}},
+        })
+    finally:
+        LX._fetch_bytes = real_fetch
+        shutil.which = real_which
+    labels = [r["unit_or_floorplan_label"] for r in rows]
+    assert labels == ["One Bedroom (rent range)", "Two Bedroom Breakfast Bar (rent range)", "Two Bedroom Open (rent range)"]
+    assert [r["base_rent"] for r in rows] == [940, 1085, 1085]
+    assert [r["sqft"] for r in rows] == ["600", "800", "800"]
+    assert all("advertised range" in r["availability"] for r in rows)
+
+
+def test_ohio_state_rmr_campus_is_osu():
+    cfg = json.loads((ROOT / "campuses/ohio_state.json").read_text())
+    assert cfg["rmr_campus"] == "osu"
+
 JONAH_UNIT = {
     "floorplan_title": "Cambridge", "apartment_number": "08-206", "title": "#08-206",
     "bedrooms": "3", "bathrooms": "2", "square_feet": "1306",

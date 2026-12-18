@@ -394,6 +394,25 @@ def _abs_params(params):
     return params
 
 
+def _apply_lease_window(url, params):
+    """Entrata student pages default to whichever lease term is first in the select. StateHouse Varsity's first
+    option became Spring Semester and the HTML then contains one plan; Annual is the next-year term the 2026-12-14
+    scrape priced (13 plans). params.lease_window is that option's label ("Annual"). The option value is read from
+    the live page and appended as lease_start_window_id. A page that has no such option keeps the given URL."""
+    want = str((params or {}).get("lease_window") or "").strip()
+    if not want or "lease_start_window_id=" in (url or ""):
+        return url
+    try:
+        html = HX.fetch(url)
+    except Exception:
+        return url
+    m = re.search(r'<option value="(\d+)">\s*' + re.escape(want) + r'\b', html or "", re.I)
+    if not m:
+        return url
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}lease_start_window_id={m.group(1)}"
+
+
 def _run(cand):
     """Run one adapter. Browser adapters that hit a Cloudflare wall are retried the way the legacy scraper got
     through: (1) headless, (2) headless with a persistent profile (clearance cookie survives between runs),
@@ -404,6 +423,8 @@ def _run(cand):
         return [], "site_disabled"
     backend = cand["backend"]
     cand = dict(cand, params=_abs_params(cand.get("params")))
+    if backend == "entrata_pp" and (cand.get("params") or {}).get("lease_window"):
+        cand = dict(cand, url=_apply_lease_window(cand.get("url") or "", cand.get("params")))
     try:
         if backend in DOM_BACKENDS:
             rows, status = [], "not_run"
@@ -1483,8 +1504,18 @@ def text_plan_list(url, params):
     return _text_plan_rows(pages)
 
 
-def _text_plan_rows(pages, plan_line=None):
-    """Plan lines from page HTML; the first page that yields rows wins (shared by text_plan_list and text_plan_live)."""
+SQFT_NEAR = re.compile(
+    r"(?P<lo>[\d,]{3,5})(?:\s*[-–]\s*(?P<hi>[\d,]{3,5}))?\s*(?:sq\.?\s*ft|sqft|square feet|sf)\b", re.I)
+# "Starting At $879-999" or "Starting At $989" on the lines under a plan (Olentangy Village, 2026-12-18).
+PRICE_SPAN = re.compile(r"\$\s?(?P<lo>[\d,]{3,6})(?:\.\d\d)?(?:\s*[-–]\s*\$?\s?(?P<hi>[\d,]{3,6}))?")
+
+
+def _text_plan_rows(pages, plan_line=None, card_facts=False):
+    """Plan lines from page HTML; the first page that yields rows wins (shared by text_plan_list and text_plan_live).
+
+    card_facts (opt-in): the bed line, the size, and the price are each their own line, and a price may be a
+    starting range (`Starting At $879-999`, `313-525 Sq. Ft.`). The low number stays base_rent; a higher top is
+    advertised_range so convert() keeps price_max."""
     from webtext import to_text
     PLAN_LINE = plan_line or globals()["PLAN_LINE"]
     out, seen = [], set()
@@ -1508,19 +1539,47 @@ def _text_plan_rows(pages, plan_line=None):
             if JUNK_NAME.search(name or ""):
                 name = ""
             beds = "0" if m.group("beds").lower() in ("studio", "efficiency") else m.group("beds")
-            pm = PRICE.search(l[m.end():]) or next((PRICE.search(x) for x in lines[i + 1:i + 4]
-                                                    if PRICE.search(x) and not PLAN_LINE.search(x)), None)
-            price = HX._num(pm.group(1)) if pm else ""
+            sqft = (m.group("sqft") or "").replace(",", "")
+            price_hi = ""
+            if card_facts:
+                window = [l]
+                for x in lines[i + 1:i + 4]:
+                    if PLAN_LINE.search(x):
+                        break
+                    window.append(x)
+                blob = " \n ".join(window)
+                sm = SQFT_NEAR.search(blob)
+                if sm:
+                    lo_s = sm.group("lo").replace(",", "")
+                    hi_s = (sm.group("hi") or "").replace(",", "")
+                    sqft = f"{lo_s}-{hi_s}" if hi_s and hi_s != lo_s else lo_s
+                pm = PRICE_SPAN.search(blob)
+                price = HX._num(pm.group("lo")) if pm else ""
+                price_hi = HX._num(pm.group("hi")) if pm and pm.group("hi") else ""
+            else:
+                pm = PRICE.search(l[m.end():]) or next((PRICE.search(x) for x in lines[i + 1:i + 4]
+                                                        if PRICE.search(x) and not PLAN_LINE.search(x)), None)
+                price = HX._num(pm.group(1)) if pm else ""
             if price != "" and price < HX.MIN_PLAUSIBLE_RENT:
                 price = ""
-            key = (name, beds, m.group("baths"), m.group("sqft"), price)
+                price_hi = ""
+            ranged = price != "" and price_hi != "" and price_hi > price
+            key = (name, beds, m.group("baths"), sqft, price, price_hi)
             if key in seen:
                 continue
             seen.add(key)
+            if ranged:
+                avail = f"advertised range ${int(price)}-${int(price_hi)}; starting price as printed on the floor-plans page"
+                basis = "advertised_range"
+            elif price != "":
+                avail = "price as printed on the floor-plans page"
+                basis = "base"
+            else:
+                avail = "page lists the plan with no price"
+                basis = ""
             out.append(HX._row(unit_or_floorplan_label=name or f"{beds} bed / {m.group('baths')} bath",
-                               beds=beds, baths=m.group("baths"), sqft=(m.group("sqft") or "").replace(",", ""),
-                               base_rent=price, price_basis="base" if price != "" else "",
-                               availability="price as printed on the floor-plans page" if price != "" else "page lists the plan with no price",
+                               beds=beds, baths=m.group("baths"), sqft=sqft,
+                               base_rent=price, price_basis=basis, availability=avail,
                                price_status="listed" if price != "" else "not_publicly_listed"))
         if out:
             break
@@ -1534,14 +1593,38 @@ JUNK_NAME = re.compile(r"^\(img|^img\b|floor ?plan|view |coming soon|available|c
 HX.EXTRACTORS["text_plan_list"] = text_plan_list
 
 
+def _attach_named_plan_images(html, rows, page_url):
+    """data-src plan drawings whose alt is the plan name (Olentangy `1023x768G` images). Missing placeholders are skipped."""
+    import html as _html
+    from urllib.parse import urljoin
+    found = {}
+    for src, alt in re.findall(r'data-src="([^"]+)"[^>]*alt="([^"]*)"', html or ""):
+        if "missing.png" in src or "/1023x768G/" not in src:
+            continue
+        name = " ".join(_html.unescape(alt).split())
+        found.setdefault(name, urljoin(page_url, src))
+    for r in rows:
+        label = " ".join((r.get("unit_or_floorplan_label") or "").split())
+        if label in found and not r.get("layout_image_url"):
+            r["layout_image_url"] = found[label]
+    return rows
+
+
 def text_plan_live(url, params):
     """text_plan_list on the LIVE page: fetch params.urls (or url) with the pipeline's HTTP client and read printed plan
     lines. Production-safe replacement for text_plan_list, which reads saved HTML and is refused in refresh runs.
-    Added 2026-11-25: 19 A&M sites gave the same rows live as from their saved copies."""
+    Added 2026-11-25: 19 A&M sites gave the same rows live as from their saved copies.
+    params.card_facts (Olentangy Village, 2026-12-18): size and a starting range sit on the next lines, and the
+    1023x768 plan drawing is attached when its alt is the plan name."""
     # params.render (opt-in, ASU 2026-12-14): the plan cards are drawn by script, so read the headless-rendered page.
     get = _rendered if params.get("render") else HX.fetch
-    pages = (get(u) for u in (params.get("urls") or [url]) if u)
-    return _text_plan_rows(pages, PLAN_LINE_STUDIO if params.get("studio_lines") else None)
+    urls = [u for u in (params.get("urls") or [url]) if u]
+    pages = [get(u) or "" for u in urls]
+    rows = _text_plan_rows(pages, PLAN_LINE_STUDIO if params.get("studio_lines") else None,
+                           card_facts=bool(params.get("card_facts")))
+    if params.get("card_facts") and pages:
+        _attach_named_plan_images(pages[0], rows, urls[0])
+    return rows
 
 
 HX.EXTRACTORS["text_plan_live"] = text_plan_live
@@ -1852,8 +1935,16 @@ def pella_search(url, params):
     rows, seen = [], set()
     for page in range(0, 12):
         h = HX.fetch(f"{origin}/property-search?keys={quote_plus(params['keys'])}&page={page}")
-        cards = re.findall(r'<a href="(/properties/[^"]+)" class="property-teaser([^"]*)">(.*?)</a>', h or "", re.S)
-        new = [c for c in cards if c[0] not in seen]
+        # Drupal sometimes prefixes the teaser href with /index.php (855 Chambers, 2026-12-18). Those cards are the
+        # same units; dropping them looked like six listings had left the building.
+        cards = re.findall(
+            r'<a href="((?:/index\.php)?/properties/[^"]+)" class="property-teaser([^"]*)">(.*?)</a>',
+            h or "", re.S)
+        new = []
+        for href, cls, body in cards:
+            href = re.sub(r"^/index\.php", "", href)
+            if href not in seen:
+                new.append((href, cls, body))
         if not new:
             break                       # past the last page Drupal repeats the last one
         for href, cls, body in new:
