@@ -3,8 +3,12 @@
 Why: DTN's Wix sites print no rents; each links "Floor Plans" to <x>.securecafe.com/onlineleasing/<slug>/floorplans.aspx.
 Plain HTTP gets a 403 there, so research agents logged the portal as blocked and 42 DTN buildings had no rent. In
 the shared scrape Chrome the page loads normally and prints "2 Bed - 1 Bath | Up to 875 Sq.Ft. <plan name> ...
-Starting at $924.00" (rate per person on by-the-bed plans). rentcafe_fp_detail / rentcafe_cards don't match this theme;
-text_rows with fetch "render" and the pattern below does.
+Starting at $924.00" (rate per person on by-the-bed plans). rentcafe_inline / rentcafe_fp_detail / rentcafe_cards
+don't match this theme (no ysi.floorplansList, fee button, fp-container-N, or card-title). text_rows with the
+pattern below does. Plain HTTP is 403 and headless Chrome on a cloud VM can stay on the interstitial: pass
+params.html_files = data/<campus>/chrome_pages/<slug>.html (a real Chrome capture) and text_rows reads that file
+instead of fetching. A name that says "per person" is that resident's rent; other cards on the same page are the
+whole apartment. basis_bed_match marks only those names. Do not put "per person" or "per bed" in params.note.
 
 For each DTN building without a priced row: read the site's home page (rendered), take the securecafe floorplans
 link, run text_rows, and when it returns priced rows write a locked pin (old pin backed up in the config under
@@ -22,10 +26,14 @@ from webtext import fetch_html
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 D = DATA / "michigan_state"
-PATTERN = (r"(?P<beds>\d+) Bed - (?P<baths>[\d.]+) Bath \| (?:Up to )?(?P<sqft>[\d,]+) Sq\.Ft\. (?P<name>[^$]{3,80}?) "
+# Sqft can be fractional ("Up to 837.5 Sq.Ft." on The Oaks). [\d,]+ drops that card.
+# A plan name that says "per person" is that resident's rent. Do not put those words in params.note:
+# basis() would then mark every row per_bed, including a whole-apartment plan on the same page.
+PATTERN = (r"(?P<beds>\d+) Bed - (?P<baths>[\d.]+) Bath \| (?:Up to )?(?P<sqft>[\d,]+(?:\.\d+)?) Sq\.Ft\. (?P<name>[^$]{3,80}?) "
            r"\(img:.{0,200}? Starting at \$(?P<price>[\d,]+)(?:\.\d\d)?")
 PARAMS = {"fetch": "render", "patterns": [{"pattern": PATTERN, "price_basis": "base"}],
-          "note": "RentCafe floor plans page (DTN); plans marked 'rate per person' are per bed",
+          "basis_bed_match": "per person",
+          "note": "SecureCafe floor plans page (DTN Management)",
           "empty_label": "floor plans page loaded; no plan priced today"}
 
 

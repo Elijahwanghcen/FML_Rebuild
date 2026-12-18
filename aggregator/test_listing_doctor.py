@@ -864,6 +864,65 @@ def test_icon_222_link_between_address_and_bed():
     assert gone[0]["price_status"] == "not_publicly_listed"
 
 
+# objectID -> (priced rows, low, high, rows whose name is per person)
+DTN_SECURECAFE = {
+    "abbott-pointe": (3, 402, 1209, 2),
+    "arbor-glen-apartments": (8, 486, 1575, 5),
+    "campus-hill-apartments": (1, 513, 513, 1),
+    "capitol-villa-apartments": (7, 421, 1173, 6),
+    "carriage-hill-east": (4, 1050, 1680, 0),
+    "cedar-village-apartments": (3, 983, 1199, 2),
+    "glenwood": (5, 430, 845, 5),
+    "the-oaks-apartments": (6, 485, 1335, 4),
+    "collingwood-apartments": (2, 450, 575, 2),
+}
+
+
+def test_dtn_securecafe_chrome_pages():
+    """SightMap show_pricing is false. The SecureCafe capture is the priced page.
+    rentcafe_inline does not match this theme. text_rows reads the checked-in HTML.
+    A name that says per person is per bed; the other plans on the same page stay per unit."""
+    import re
+    import listing_adapters_extra as X
+    from enrich_listings import basis
+    cfg = json.loads((ROOT / "data/michigan_state/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    assert sum(n for n, *_ in DTN_SECURECAFE.values()) == 39
+    for slug, (n, lo, hi, per_n) in DTN_SECURECAFE.items():
+        pin = by[slug]
+        rel = f"data/michigan_state/chrome_pages/{slug}.html"
+        assert pin["backend"] == "text_rows" and pin["extractor_type"] == "http"
+        assert pin["url"].startswith("https://") and "securecafe.com/onlineleasing/" in pin["url"]
+        assert pin["url"].endswith("/floorplans.aspx")
+        assert pin["params"]["html_files"] == [rel]
+        assert pin["params"]["basis_bed_match"] == "per person"
+        assert "per person" not in pin["params"]["note"] and "per bed" not in pin["params"]["note"]
+        assert (ROOT / rel).is_file()
+        assert not saved_html_banned(pin)
+        rows = X.text_rows(pin["url"], LA._abs_params(pin["params"]))
+        priced = [r for r in rows if r.get("base_rent") not in ("", None)]
+        rents = [r["base_rent"] for r in priced]
+        assert len(priced) == n, (slug, len(priced), [r["unit_or_floorplan_label"] for r in priced])
+        assert min(rents) == lo and max(rents) == hi
+        per = whole = 0
+        for r in priced:
+            conv = LA.convert(r, {"backend": pin["backend"], "url": pin["url"], "params": pin["params"]},
+                              basis, pin["building_type"])
+            assert conv["price_min"] == r["base_rent"]
+            if conv["rent_basis"] == "per_bed":
+                per += 1
+                assert re.search(r"per person", conv["name"], re.I)
+            else:
+                assert conv["rent_basis"] == "per_unit"
+                whole += 1
+                assert not re.search(r"per person", conv["name"], re.I)
+        assert per == per_n and whole == n - per_n, (slug, per, whole)
+    oaks = by["the-oaks-apartments"]
+    oak_rows = X.text_rows(oaks["url"], LA._abs_params(oaks["params"]))
+    split = next(r for r in oak_rows if r["unit_or_floorplan_label"].startswith("2 Bedroom Split Level for 2"))
+    assert split["sqft"] == "837.5" and split["baths"] == "1.5" and split["base_rent"] == 758
+
+
 ALIGHT_CARD = """<div id="floorplan-1" class="floorplan margin-pad">
   <div class="big-label">4B</div>
   <h2><span class="nobreak">4 Bedroom</span>, 4 Bath*</h2>
