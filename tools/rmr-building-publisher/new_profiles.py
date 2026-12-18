@@ -271,9 +271,10 @@ def retrying(m, name, args, write=True, tries=5):
         try:
             return m.call(name, args, allow_write=write)
         except RuntimeError as e:
-            if "CONFLICT" not in str(e) or i == tries - 1:
+            busy = "unavailable" in str(e).lower()      # the site shedding load: back off longer
+            if not ("CONFLICT" in str(e) or busy) or i == tries - 1:
                 raise
-            time.sleep(1.5 * (i + 1))
+            time.sleep((10 if busy else 1.5) * (i + 1))
 
 
 def load(campus, limit=None):
