@@ -724,6 +724,96 @@ def _saved_html(params):
     return ""
 
 
+def _fetch_html(url, insecure_tls=False):
+    """GET a page. insecure_tls builds a one-request context that does not check the
+    certificate. The process default context is left verifying. Used for Acacia Court,
+    whose only certificate is self-signed for acaciaseattle.com and www (2026-12-18)."""
+    from common import require_enabled, UA
+    require_enabled(url)
+    if not insecure_tls:
+        return HX.fetch(url)
+    import ssl
+    import urllib.request
+    ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30, context=ctx) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+_EQ_RESTRICTED = re.compile(r"income|affordable|\bmfte\b", re.I)
+
+
+def _equity_restricted(unit):
+    """Income-restricted / MFTE Equity units. The AFFORDABLE flag alone is not enough:
+    Lane's top-floor A.10 is flagged Y and its card does not say income or MFTE."""
+    bits = [str(unit.get("FloorplanName") or ""), str(unit.get("Description") or "")]
+    for amenity in unit.get("Amenities") or []:
+        if isinstance(amenity, dict):
+            bits.append(" ".join(str(amenity.get(k) or "") for k in ("Name", "DisplayName", "AmenityName", "Description")))
+        else:
+            bits.append(str(amenity))
+    return bool(_EQ_RESTRICTED.search(" ".join(bits)))
+
+
+def equity_units(url, params):
+    """Equity Residential availability (ea5.unitAvailability JSON in the rendered page).
+
+    Plain HTTP from this VM is Cloudflare 403. A checked-in chrome_pages file
+    (params.html_files) is the page box Chrome already rendered with no CAPTCHA.
+    When that list is set, the live URL is not requested. Income-restricted units
+    are dropped. One listed_unit row per remaining available unit at BestTerm.Price."""
+    html = _saved_html(params)
+    if html is None:
+        html = _fetch_html(url, insecure_tls=bool(params.get("insecure_tls")))
+    if html == "":
+        return []
+    if re.search(r"just a moment|performing security verification|cf-challenge", (html or "")[:4000], re.I):
+        raise RuntimeError("cloudflare challenge")
+    mark = re.search(r"ea5\.unitAvailability\s*=\s*", html or "")
+    if not mark:
+        raise RuntimeError("no ea5.unitAvailability on the page")
+    data, _ = json.JSONDecoder().raw_decode(html, mark.end())
+    basis = params.get("price_basis") or "listed_unit"
+    note = params.get("note") or "listed unit"
+    rows, labels = [], set()
+    for group in data.get("BedroomTypes") or []:
+        for unit in group.get("AvailableUnits") or []:
+            if _equity_restricted(unit):
+                continue
+            price = _num_or_blank((unit.get("BestTerm") or {}).get("Price"))
+            beds = "" if unit.get("Bed") is None else str(unit.get("Bed"))
+            baths = "" if unit.get("Bath") is None else str(unit.get("Bath"))
+            if baths.endswith(".0"):
+                baths = baths[:-2]
+            sqft = str(unit.get("SqFt") or "").replace(",", "")
+            floor_m = re.search(r"(\d+)", str(unit.get("Floor") or ""))
+            floor = floor_m.group(1) if floor_m else str(unit.get("Floor") or "")
+            date = str(unit.get("AvailableDate") or "")
+            label = f"{beds} bed, {sqft} sq ft, floor {floor}, {date}".strip(" ,")
+            if not label:
+                continue
+            if label in labels:
+                label = f"{label}, unit {unit.get('UnitId')}"
+            labels.add(label)
+            img = str(unit.get("Floorplan") or unit.get("UNITFLOORPLAN") or "").strip()
+            if not img.startswith("http"):
+                photos = unit.get("Photos") or []
+                if photos and isinstance(photos[0], dict):
+                    img = str(photos[0].get("ImageUrl") or "").strip()
+            rows.append(HX._row(
+                unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=price,
+                price_basis=basis if price != "" else "",
+                availability=note if price != "" else "plan listed with no price",
+                layout_image_url=img if img.startswith("http") else "",
+                price_status="listed" if price != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["equity_units"] = equity_units
+
+
 def _page_text(u, params):
     from webtext import to_text
     mode = params.get("fetch") or "http"
@@ -742,7 +832,7 @@ def _page_text(u, params):
     elif mode == "auto":           # plain HTTP, the rendered page when the fetch fails (403) or lacks params.need
         h = _fetch_or_render(u, params.get("need") or "<")
     else:
-        h = HX.fetch(u)
+        h = _fetch_html(u, insecure_tls=bool(params.get("insecure_tls")))
     if params.get("strip_comments"):
         # Visitors do not see <!-- -->. Hendricks and Trout Housing keep old unit tables there.
         h = re.sub(r"<!--.*?-->", " ", h or "", flags=re.S)
