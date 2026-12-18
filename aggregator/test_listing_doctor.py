@@ -1805,6 +1805,130 @@ def test_washington_campus_and_fixed_pins():
     assert all(r["price_status"] == "listed" for r in sq + lane)
 
 
+# Visible "Starting at" rents on the 2026-12-18 box Chrome capture. The high
+# side of a card's data-floorplan-price range is not the shown rent.
+LYRIC_PRICED = {
+    "Studio A1": ("0", "1", "475", 1650, "2 available"),
+    "Studio A3": ("0", "1", "547", 1958, "1 available"),
+    "One Bedroom A4": ("1", "1", "539", 2266, "4 available"),
+    "One Bedroom C7": ("1", "1", "591", 2474, "1 available"),
+    "One Bedroom Den C1": ("1", "1", "811", 3003, "3 available"),
+    "Two Bedroom D3": ("2", "2", "972", 3524, "1 available"),
+    "Townhome TH1 + Den": ("1", "1.5", "1022", 3600, "2 available"),
+    "Two Bedroom D2": ("2", "1", "884", 3603, "1 available"),
+    "Two Bedroom E9 - Upgraded": ("2", "2", "992", 4059, "1 available"),
+}
+
+LYRIC_COOKIE_CARD = """<!DOCTYPE html><html><head><title>The Lyric Floor Plans</title></head><body>
+<div id="floorplans-container">
+<div id="fp-container-1" class="fp-container">
+  <h2 class="card-title">Studio A1</h2>
+  <span class="nu nu-bed"></span>Studio
+  <span class="nu nu-bathroom"></span>1<span>Bath</span>
+  <span class="nu nu-area"></span>475-<span class="sr-only">to</span>491 Sq. Ft.
+  <span class="fp-availability">2 Available</span>
+  <img src="https://resource.rentcafe.com/image/upload/a1.jpg">
+  <span class="font-weight-bold  mb-1 text-md">$1,650.00</span>
+  <a data-floorplan-name="Studio A1" data-floorplan-price="1650 -1807"
+     onclick="setGA4Cookie('GT', 'Studio A1', '0', '475', '491', '1650', '1807')">Apply</a>
+</div>
+<div id="fp-container-2" class="fp-container">
+  <h2 class="card-title">Townhome TH5</h2>
+  <span class="nu nu-bed"></span>2<span>Bed</span>
+  <span class="nu nu-bathroom"></span>2.25<span>Bath</span>
+  <span class="nu nu-area"></span>1,145 Sq. Ft.
+  <span>Inquire for details</span>
+  <span class="font-weight-bold  mb-1 text-md">Call for details</span>
+  <a data-floorplan-name="Townhome TH5" data-floorplan-price="3566 -4689"
+     onclick="setGA4Cookie('GT', 'Townhome TH5', '2', '1145', '1145', '3566', '4689')">Contact Us</a>
+</div>
+</div>
+</body></html>"""
+
+
+def test_lyric_chrome_page_does_not_fetch():
+    """The floor-plans host 403s. The checked-in capture is the source, and the live URL is not opened."""
+    import http_extractors as HX
+    from locked_scrape import scrape_property
+    rel = "data/washington/chrome_pages/the-lyric.html"
+    mac = "/Users/elijahwangchen/FML_rebuild/" + rel
+    url = "https://www.thelyriccapitolhill.com/floorplans"
+    assert (ROOT / rel).is_file()
+    assert is_checked_in_chrome_page(rel) and is_checked_in_chrome_page(mac)
+    assert resolve_repo_file(mac) == str(ROOT / rel)
+    cfg = json.loads((ROOT / "data/washington/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "the-lyric")
+    assert pin["backend"] == "rentcafe_shown_cards" and pin["extractor_type"] == "http"
+    assert pin["params"]["html_files"] == [rel]
+    assert not saved_html_banned(pin)
+    calls = []
+    real = HX.fetch
+
+    def boom(*args, **kwargs):
+        calls.append(args)
+        raise AssertionError("live fetch")
+
+    HX.fetch = boom
+    try:
+        via_mac = LA.rentcafe_shown_cards(url, {"html_files": [mac]})
+        missing = LA.rentcafe_shown_cards(url, {"html_files": ["data/washington/chrome_pages/missing-lyric.html"]})
+        no_files = LA.rentcafe_shown_cards(url, {})
+        rows, status, ok = scrape_property(pin)
+        with tempfile.TemporaryDirectory() as td:
+            page = Path(td) / "challenge.html"
+            page.write_text("<html><title>Just a moment...</title><body>Performing security verification</body></html>")
+            challenge = LA.rentcafe_shown_cards(url, {"html_files": [str(page)]})
+            cookie = Path(td) / "cards.html"
+            cookie.write_text(LYRIC_COOKIE_CARD)
+            cookie_rows = LA.rentcafe_shown_cards(url, {"html_files": [str(cookie)]})
+    finally:
+        HX.fetch = real
+    assert calls == []
+    assert missing == [] and no_files == [] and challenge == []
+    _assert_lyric_rows(via_mac)
+    _assert_lyric_rows(rows)
+    assert status == "ok" and ok
+    by = {r["unit_or_floorplan_label"]: r for r in cookie_rows}
+    assert set(by) == {"Studio A1", "Townhome TH5"}
+    assert by["Studio A1"]["base_rent"] == 1650 and by["Studio A1"]["sqft"] == "475" and by["Studio A1"]["beds"] == "0"
+    th5 = by["Townhome TH5"]
+    assert th5["base_rent"] == "" and th5["price_status"] == "not_publicly_listed"
+    assert th5["beds"] == "2" and th5["baths"] == "2.25" and th5["sqft"] == "1145"
+    assert 3566 not in {r["base_rent"] for r in cookie_rows}
+    studio = next(r for r in rows if r["unit_or_floorplan_label"] == "Studio A1")
+    conv = LA.convert(studio, {"backend": "rentcafe_shown_cards", "url": url}, lambda *a: "per_unit", "apartment")
+    assert conv["name"] == "Studio A1" and conv["beds"] == 0 and conv["baths"] == 1
+    assert conv["sqft"] == 475 and conv["price_min"] == 1650 and conv["price_basis"] == "base"
+    assert "a1_491" in conv["layout_image_url"]
+
+
+def _assert_lyric_rows(rows):
+    assert len(rows) == 36
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert len(by) == 36
+    priced = [r for r in rows if r["price_status"] == "listed"]
+    unpriced = [r for r in rows if r["price_status"] != "listed"]
+    assert len(priced) == 9 and len(unpriced) == 27
+    assert set(r["unit_or_floorplan_label"] for r in priced) == set(LYRIC_PRICED)
+    for name, (beds, baths, sqft, rent, avail) in LYRIC_PRICED.items():
+        r = by[name]
+        assert r["beds"] == beds and r["baths"] == baths and r["sqft"] == sqft
+        assert r["base_rent"] == rent and r["price_basis"] == "base"
+        assert r["availability"] == avail
+        assert r["layout_image_url"].startswith("https://resource.rentcafe.com/")
+    assert min(r["base_rent"] for r in priced) == 1650
+    assert max(r["base_rent"] for r in priced) == 4059
+    assert by["Studio A1"]["base_rent"] == 1650
+    assert by["Two Bedroom E9 - Upgraded"]["base_rent"] == 4059
+    for r in unpriced:
+        assert r["base_rent"] == "" and r["price_basis"] == ""
+        assert r["availability"] == "card shows no price (call for details)"
+        assert r["price_status"] == "not_publicly_listed"
+    # tour-cookie highs on Call for details cards are not rents
+    assert 3566 not in {r["base_rent"] for r in rows}
+    assert 5169 not in {r["base_rent"] for r in rows}
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0
