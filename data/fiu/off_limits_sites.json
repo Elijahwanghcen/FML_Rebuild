@@ -3,57 +3,69 @@
  "sites": [
   {
    "host": "globaltyinvestment.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "Elijah/coordinator read its terms 2026-12-16: use limited to personal non-commercial use or scraping forbidden (terms text not re-read by me)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Carries the same MLS data as bexrealty.com, bogatovrealty.com, zilbert.com"
+   "same_listings_elsewhere": "Carries the same MLS data as bexrealty.com, bogatovrealty.com, zilbert.com",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "rebonus.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "Terms ban bots/scraping (coordinator, 2026-12-16); listing pages seen in search carry MLS rental data (e.g. 250 NW 107th Ave #205)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": true,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Same MLS rentals on bexrealty.com and others"
+   "same_listings_elsewhere": "Same MLS rentals on bexrealty.com and others",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "reallistingagent.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "Terms ban scraping (coordinator, 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Same MLS data elsewhere"
+   "same_listings_elsewhere": "Same MLS data elsewhere",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "mercedeshernandez.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "Terms page returns an error; treated as closed (coordinator)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Same MLS data elsewhere"
+   "same_listings_elsewhere": "Same MLS data elsewhere",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "allinmiami.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "Compass-run site; robots Content-Signal allows search only (coordinator): no rents taken. Has a Tamiami condo-buildings page",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "bexrealty.com, floridaluxrealestate.com"
+   "same_listings_elsewhere": "bexrealty.com, floridaluxrealestate.com",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "panfloridarealty.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "robots.txt: User-agent * Disallow: /property/ , /search-results, /*?filters= (listing pages are disallowed; earlier also a personal-use notice, which no longer counts)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Same MLS data on other brokerage sites"
+   "same_listings_elsewhere": "Same MLS data on other brokerage sites",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "dienerproperties.com",
@@ -121,12 +133,14 @@
   },
   {
    "host": "compass.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "Empty 202 answer to a plain request on 2026-12-16; not retried",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Same MLS rentals elsewhere"
+   "same_listings_elsewhere": "Same MLS rentals elsewhere",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "thsld.com (Threshold Property Management)",
@@ -168,7 +182,9 @@
    "opens_normally_in_browser": "yes, but listing pages need an account",
    "rents_visibly_shown": "no, behind sign in",
    "unpriced_buildings_covered": null,
-   "status": "off_limits"
+   "status": "reopened",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "bexrealty.com",
@@ -177,52 +193,64 @@
    "opens_normally_in_browser": "yes",
    "rents_visibly_shown": "not checked",
    "unpriced_buildings_covered": null,
-   "status": "off_limits"
+   "status": "reopened",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "joshdotoligroup.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "robots.txt disallows ClaudeBot (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared"
+   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "dealflowrealty.realgeeks.com / dealflowrealty.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "robots.txt welcomes ClaudeBot, but the terms forbid copying, duplicating or reposting without written consent (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared"
+   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "cervera.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "terms forbid redistribution or republication without written consent; robots.txt asks 600 s between requests (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared"
+   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "weichert.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "terms forbid reproducing, distributing, copying or linking without written permission (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared"
+   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "brickellsold.com",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "robots.txt allows us, but its terms page is broken (Not Found, also in Chrome), so permission cannot be read; held, nothing taken (read 2026-12-16)",
    "opens_normally_in_browser": true,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared"
+   "same_listings_elsewhere": "Probably the same MLS data as bexrealty.com and bogatovrealty.com; not compared",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "miami.manhattanmiami.com",
@@ -248,21 +276,25 @@
   },
   {
    "host": "miamipropertymanagement.com (Bahia Property Management)",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "its rentals load from app.tenantturner.com, whose robots.txt disallows everything for general bots (read 2026-12-16)",
    "opens_normally_in_browser": true,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "None known; own managed rentals, not MLS. Worth asking for permission"
+   "same_listings_elsewhere": "None known; own managed rentals, not MLS. Worth asking for permission",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "rpmmiami.com (Real Property Management Miami)",
-   "status": "off_limits",
+   "status": "reopened",
    "reason": "terms (neighborly.com) forbid copying or distributing; rentals page answered 429 (read 2026-12-16)",
    "opens_normally_in_browser": null,
    "rents_visibly_shown": null,
    "our_unpriced_communities_it_would_cover": null,
-   "same_listings_elsewhere": "None known; own managed rentals"
+   "same_listings_elsewhere": "None known; own managed rentals",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "universitytrailcondominium.com",
@@ -300,12 +332,16 @@
   {
    "host": "bestofluxuryrealty.com",
    "reason": "has \"Rented\" lists per condo, but its terms forbid page-scrape, robot, spider \"or any similar or equivalent manual process\" (read 2026-12-16); nothing taken. Elijah reports the company said yes on 2026-12-16: rent and layout facts only, last resort only (permissions.json)",
-   "status": "allowed_last_resort"
+   "status": "reopened",
+   "status_before": "allowed_last_resort",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "thecesariogroup.com",
    "reason": "terms: content may not be reposted to other websites or downloaded without consent (read 2026-12-16). Three test pages were opened on 2026-12-16 before the terms were read; nothing kept",
-   "status": "off_limits"
+   "status": "reopened",
+   "status_before": "off_limits",
+   "reopened": "2026-12-17 site_permissions.json enabled: owner OK confirmed by Elijah"
   },
   {
    "host": "raveis.com, goldpenrealty.com, realestateempire.com, remaxselectgroup.com, berehomes.com",
