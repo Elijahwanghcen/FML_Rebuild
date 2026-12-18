@@ -2847,6 +2847,77 @@ def _ion_wp_rate_rows(h, params):
 HX.EXTRACTORS["ion_wp_rates"] = ion_wp_rates
 
 
+def gogetter_wc_rates(url, params):
+    """Gogetter / WooCommerce floorplan cards over plain HTTP.
+
+    Same cards as the DOM backend ``gogetter_wc_floorplans`` (``.floorplan-cards``,
+    ``.floorplan-title``, ``.current-price``, ``.fp-card-term-date``). Latitude
+    (UIUC, 2026-12-18): SiteGround sends those cards, prices as ``&#36;969``, to
+    the shared Chrome UA. ``/wp-json`` answers with an sgcaptcha redirect, and the
+    DOM backend needs headless Chrome. The HTML already has the rows, so this
+    reader does not open a browser. ``params.html_files`` is a checked-in capture;
+    otherwise the live page is fetched. A "Contact us for rate" card stays unpriced.
+    """
+    import lxml.html
+    from urllib.parse import urljoin
+    parts = []
+    for f in (params or {}).get("html_files") or []:
+        try:
+            parts.append(open(f, errors="replace").read())
+        except OSError:
+            pass
+    raw = "\n".join(parts) if parts else HX.fetch(url)
+    root = lxml.html.fromstring(raw)
+
+    def token(cls):
+        return f"contains(concat(' ', normalize-space(@class), ' '), ' {cls} ')"
+
+    def text_of(node, cls):
+        hit = node.xpath(f".//*[{token(cls)}]")
+        return re.sub(r"\s+", " ", hit[0].text_content()).strip() if hit else ""
+
+    rows, seen = [], set()
+    for card in root.xpath(f"//div[{token('floorplan-cards')}]"):
+        name = text_of(card, "floorplan-title").rstrip("*").strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        beds_t, baths_t = text_of(card, "bed-count"), text_of(card, "bath-count")
+        price = text_of(card, "current-price") or text_of(card, "price-section")
+        term = text_of(card, "fp-card-term-date")
+        imgs = card.xpath(f".//img[{token('floorplan-image')}]") or card.xpath(
+            f".//*[{token('floorplan-cards-header')}]//img")
+        img = ""
+        if imgs:
+            img = imgs[0].get("data-src") or ""
+            if not img or str(img).startswith("data:"):
+                src = imgs[0].get("src") or ""
+                img = "" if src.startswith("data:") else src
+            if img:
+                img = urljoin(url, img)
+        blob = f"{beds_t} {baths_t} {name}"
+        beds = "0" if re.search(r"studio", blob, re.I) else ""
+        mb = re.search(r"(\d+)\s*(?:bed|br|bd|bedroom)", blob, re.I)
+        if mb:
+            beds = mb.group(1)
+        ma = re.search(r"(\d+(?:\.\d+)?)\s*(?:bath|bathroom)", blob, re.I)
+        baths = ma.group(1) if ma else ""
+        contact = bool(re.search(r"contact us for rate|call for|\bn/?a\b", price or "", re.I))
+        rent = "" if contact else HX._num(price)
+        if rent != "" and rent < HX.MIN_PLAUSIBLE_RENT:
+            rent = ""
+        rows.append(HX._row(
+            unit_or_floorplan_label=name, beds=beds, baths=baths, base_rent=rent,
+            price_basis="base" if rent != "" else "",
+            availability="; ".join(x for x in [term, price if contact else ""] if x),
+            layout_image_url=img,
+            price_status="listed" if rent != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["gogetter_wc_rates"] = gogetter_wc_rates
+
+
 # Network fingerprint fallback (legacy scripts/fingerprint.js): XHR URL pattern -> adapter
 NET_RULES = [
     (r"sightmap\.com/app/api/v1/[a-z0-9]+/sightmaps/\d+", "sightmap", lambda m, u: {"api_url": m.group(0)}),
