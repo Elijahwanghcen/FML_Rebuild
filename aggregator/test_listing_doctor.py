@@ -8,6 +8,7 @@ repo-relative chrome_pages path, including when the config still says
 """
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -191,6 +192,122 @@ def test_north40_portable_chrome_page():
     assert pin["backend"] == "rentcafe_inline" and pin["extractor_type"] == "http"
     assert pin["params"]["html_files"] == [rel]
     assert not saved_html_banned(pin)
+
+
+DECO_PLANS = [
+    ("The Irene", "0", "1", "609", 1389, "advertised_from", "1 available", "44274670"),
+    ("The Betty Jo", "1", "1", "782", 1629, "advertised_range", "3 available", "44274677"),
+    ("The Georgia A", "2", "2", "1015", 1829, "advertised_from", "2 available", "45576159"),
+    ("The Georgia", "2", "2", "1003", 1859, "advertised_from", "1 available", "44275464"),
+    ("The Dorothy", "1", "1", "1001", 2139, "advertised_from", "2 available", "44274871"),
+    ("The Irene A", "1", "1", "674", 1394, "advertised_from", "no unit open", "45576128"),
+    ("The Lydia", "1", "2", "1116", 1934, "advertised_range", "no unit open", "44275262"),
+    ("The Georgia B", "2", "2", "1106", 1964, "advertised_range", "no unit open", "45576113"),
+    ("The Lydia A", "1", "2", "1145", 1984, "advertised_range", "no unit open", "45576156"),
+    ("The Lydia B", "1", "2", "1177", 2104, "advertised_range", "no unit open", "45576153"),
+    ("The Lucille", "2", "2", "1139", 2194, "advertised_from", "no unit open", "44275475"),
+]
+
+
+def _assert_deco_rows(rows):
+    assert len(rows) == 11
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {name for name, *_ in DECO_PLANS}
+    highs = []
+    for name, beds, baths, sqft, rent, basis, avail, img in DECO_PLANS:
+        r = by[name]
+        assert r["beds"] == beds and r["baths"] == baths and r["sqft"] == sqft
+        assert r["base_rent"] == rent and r["price_basis"] == basis and r["price_status"] == "listed"
+        assert avail in r["availability"]
+        assert r["layout_image_url"] == f"https://capi.myleasestar.com/v2/dimg/{img}/1000x1000/{img}.jpg"
+        highs.append(rent)
+        span = re.search(r"\$(\d+)-(\d+)", r["availability"])
+        if span:
+            highs.append(int(span.group(2)))
+    assert min(r["base_rent"] for r in rows) == 1389
+    assert max(highs) == 2194
+
+
+def test_the_deco_chrome_page_when_live_is_akamai_403():
+    """The OLL host 403s. The checked-in capture is the source, and the browser is not opened."""
+    import subprocess
+    from locked_scrape import scrape_property
+    rel = "data/ohio_state/chrome_pages/the-deco.html"
+    mac = "/Users/elijahwangchen/FML_rebuild/" + rel
+    url = "https://oll-leasing.loftliving.com/oll/?siteId=4021219#!/oll/search-floorplan"
+    assert (ROOT / rel).is_file()
+    assert is_checked_in_chrome_page(rel) and is_checked_in_chrome_page(mac)
+    assert not saved_html_banned({"backend": "realpage_oll", "params": {"html_files": [rel]}})
+    resolved = LA._abs_params({"page_file": mac, "html_files": [rel]})
+    assert resolved["page_file"] == str(ROOT / rel)
+    assert resolved["html_files"] == [str(ROOT / rel)]
+    calls = []
+    real_run = subprocess.run
+
+    def boom(*args, **kwargs):
+        calls.append(args)
+        raise AssertionError("live browser")
+
+    subprocess.run = boom
+    try:
+        via_files = LA.HX.EXTRACTORS["realpage_oll"](url, {"html_files": [mac]})
+        via_page = LA.HX.EXTRACTORS["realpage_oll"](url, {"page_file": rel})
+    finally:
+        subprocess.run = real_run
+    assert calls == []
+    _assert_deco_rows(via_files)
+    _assert_deco_rows(via_page)
+    cfg = json.loads((ROOT / "data/ohio_state/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "the-deco")
+    assert pin["backend"] == "realpage_oll" and pin["extractor_type"] == "http"
+    assert pin["params"]["html_files"] == [rel]
+    assert not saved_html_banned(pin)
+    rows, status, ok = scrape_property(pin)
+    assert status == "ok" and ok
+    _assert_deco_rows(rows)
+
+
+def test_realpage_oll_without_a_capture_still_opens_the_browser():
+    import subprocess
+    seen = []
+    real_run = subprocess.run
+
+    def fake(cmd, **kwargs):
+        seen.append(list(cmd))
+        class R:
+            stdout = ""
+            stderr = ""
+        r = R()
+        if cmd[0] == "npm":
+            r.stdout = "/tmp/node_modules\n"
+            return r
+        r.stdout = json.dumps([{
+            "name": "Live Plan",
+            "info": "1 Bed | 1 Bath | 700 sq ft",
+            "price": "$1,500*",
+            "avail": "(2) Available",
+            "img": "https://capi.myleasestar.com/v2/dimg/9/320x320/9.jpg",
+        }])
+        return r
+
+    subprocess.run = fake
+    try:
+        rows = LA.HX.EXTRACTORS["realpage_oll"]("https://oll-leasing.example/oll/?siteId=1", {})
+        missing = LA.HX.EXTRACTORS["realpage_oll"](
+            "https://oll-leasing.example/oll/?siteId=2",
+            {"page_file": "data/ohio_state/chrome_pages/missing-deco.html"},
+        )
+    finally:
+        subprocess.run = real_run
+    assert any(c[0] == "node" and str(c[1]).endswith("dom_realpage_oll.js") and str(c[2]).endswith("siteId=1") for c in seen)
+    assert any(str(c[2]).endswith("siteId=2") for c in seen if c and c[0] == "node")
+    assert len(rows) == 1 and len(missing) == 1
+    live = rows[0]
+    assert live["unit_or_floorplan_label"] == "Live Plan"
+    assert live["beds"] == "1" and live["baths"] == "1" and live["sqft"] == "700"
+    assert live["base_rent"] == 1500 and live["price_basis"] == "advertised_from" and live["price_status"] == "listed"
+    assert live["layout_image_url"] == "https://capi.myleasestar.com/v2/dimg/9/1000x1000/9.jpg"
+    assert "2 available" in live["availability"]
 
 
 OLENTANGY_HTML = """<!DOCTYPE html><body>
@@ -750,6 +867,179 @@ def test_michigan_state_url_and_campus_pins():
     assert re.search(an["params"]["patterns"][1]["pattern"], ANDREA_TEXT)
 
 
+def test_howell_pin_reads_jonah_units_as_base_rent():
+    url = "https://howell.test/floorplans/"
+    unit = {
+        "floorplan_title": "S6", "apartment_number": "HOWE10F", "title": "#HOWE10F",
+        "bedrooms": "Studio", "bathrooms": "1", "square_feet": "520",
+        "rent_min": "3631", "available_display": "Available Now",
+        "thumbnail": {"src": "https://thehowellnyc.com/assets/images/s6.svg"},
+        "permalink": "/floorplans/unit-x/",
+        "price_entity": {"date": "2026-08-25", "pricingReflectFees": False,
+                         "adjusted": {"low_no_fees": "3631"}},
+    }
+    LA.HX._FETCH_CACHE[url] = _jonah_page({"units": [unit], "floorplans": [{"title": "S1"}]})
+    rows = LA.jonah_app_json(url, {})
+    assert len(rows) == 1
+    r = rows[0]
+    assert r["unit_or_floorplan_label"] == "S6 — #HOWE10F"
+    assert r["beds"] == "0" and r["baths"] == "1" and r["sqft"] == "520"
+    assert r["base_rent"] == 3631 and r["total_price_with_mandatory_fees"] == ""
+    assert r["price_basis"] == "base" and r["price_status"] == "listed"
+    assert r["availability"] == "Available Now — move-in 2026-08-25"
+    cfg = json.loads((ROOT / "data/nyu/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "the-howell")
+    assert pin["backend"] == "jonah_app_json" and pin["params"] == {}
+    assert pin["source_id"] == "src_fd19fcfa"
+    assert pin["url"] == "https://thehowellnyc.com/floorplans/"
+
+
+DIME_CSV = """id  ,name ,line,type,floor,currentState ,currentSubState  ,meshId  ,bedrooms,bathrooms,sqft,affordable, leaseStartDate,rent,description,recurringCharges,available,features,images
+18H,18H,H,,18,LEASE,Publish,apt_18h,2,2,875,Market,05/30/2025,7800,,70,8/10/26,,
+6A,6A,A,,6,LEASE,Publish,apt_6a,2,2,851,Market,05/23/2025,8150,,50,10/6/26,Private Terrace,
+OCC,OCC,X,,1,LEASE,Occupied,apt_occ,1,1,100,Market,,9999,,1,1/1/26,,
+BLANK,BLANK,X,,1,LEASE,Publish,apt_b,1,1,100,Market,,,,,1/1/26,,
+"""
+
+
+def test_livelease_csv_and_dime_pin():
+    import listing_adapters_extra as X
+    rows = X.livelease_rows_from_csv(DIME_CSV)
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"Unit 18H", "Unit 6A"}
+    h = by["Unit 18H"]
+    assert h["beds"] == "2" and h["baths"] == "2" and h["sqft"] == "875"
+    assert h["base_rent"] == 7800 and h["price_basis"] == "listed_unit"
+    assert h["availability"] == "available 8/10/26"
+    assert by["Unit 6A"]["base_rent"] == 8150 and "Private Terrace" in by["Unit 6A"]["availability"]
+    page, bundle = "https://livelease.test/", "https://livelease.test/assets/index-TEST.js"
+    LA.HX._FETCH_CACHE[page] = '<html><script type="module" src="/assets/index-TEST.js"></script></html>'
+    LA.HX._FETCH_CACHE[bundle] = "const SW=`" + DIME_CSV + "`;"
+    got = X.livelease_csv(page, {})
+    assert [r["unit_or_floorplan_label"] for r in got] == ["Unit 18H", "Unit 6A"]
+    cfg = json.loads((ROOT / "data/nyu/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "the-dime")
+    assert pin["backend"] == "livelease_csv" and pin["source_id"] == "src_820b05af"
+    assert pin["url"] == "https://livelease-dime.web.app/"
+
+
+def test_sightmap_priced_and_ludlow_pin():
+    import listing_adapters_extra as X
+    orig = LA.HX.sightmap
+    try:
+        LA.HX.sightmap = lambda url, params: [
+            LA.HX._row(unit_or_floorplan_label="APT 10A", base_rent="", price_status="not_publicly_listed"),
+            LA.HX._row(unit_or_floorplan_label="APT 10B", base_rent=4500, price_status="listed", price_basis="base"),
+        ]
+        priced = X.sightmap_priced("https://ludlow.test/", {"api_url": "x"})
+        assert [r["unit_or_floorplan_label"] for r in priced] == ["APT 10B"]
+        LA.HX.sightmap = lambda url, params: [
+            LA.HX._row(unit_or_floorplan_label="APT 10A", base_rent="", price_status="not_publicly_listed"),
+        ]
+        empty = X.sightmap_priced("https://ludlow.test/", {"api_url": "x", "empty_label": "none today"})
+        assert len(empty) == 1 and empty[0]["unit_or_floorplan_label"].startswith("(")
+        assert empty[0]["availability"] == "none today" and empty[0]["price_status"] == "not_publicly_listed"
+    finally:
+        LA.HX.sightmap = orig
+    cfg = json.loads((ROOT / "data/nyu/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "the-ludlow")
+    assert pin["backend"] == "sightmap_priced" and pin["source_id"] == "src_7ee7df97"
+    assert pin["url"] == "https://www.bozzuto.com/apartments-for-rent/ny/new-york/the-ludlow/floor-plans"
+    assert pin["params"]["api_url"] == "https://sightmap.com/app/api/v1/jlw0nrjrp2y/sightmaps/121179"
+
+
+def test_icon_222_link_between_address_and_bed():
+    import re
+    import listing_adapters_extra as X
+    cfg = json.loads((ROOT / "data/nyu/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "222-east-12th-street")
+    assert pin["source_id"] == "src_baf1a48f"
+    old = "222 East 12th Street East Village Studio $5,200/mo"
+    assert re.search(pin["params"]["patterns"][0]["pattern"], old).group("price") == "5,200"
+    hit = "https://icon.test/222-hit"
+    LA.HX._FETCH_CACHE[hit] = (
+        "<html><body>"
+        "<a href=\"https://iconrealtymgmt.com/listing/x\">222 East 12th Street</a>"
+        "<div>East Village</div><div>Studio convertible One Bedroom</div><div>$4,250/mo.</div>"
+        "<a href=\"https://iconrealtymgmt.com/listing/y\">222 East 12th Street</a>"
+        "<div>East Village</div><div>One Bedroom</div><div>$4,100/mo.</div>"
+        "</body></html>"
+    )
+    rows = X.text_rows(hit, pin["params"])
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"Studio convertible One Bedroom", "One Bedroom"}
+    assert by["Studio convertible One Bedroom"]["base_rent"] == 4250 and by["Studio convertible One Bedroom"]["beds"] == "0"
+    assert by["One Bedroom"]["base_rent"] == 4100 and by["One Bedroom"]["beds"] == "1"
+    miss = "https://icon.test/222-miss"
+    LA.HX._FETCH_CACHE[miss] = (
+        "<html><body><p>1 - 36 of 36 listings</p>"
+        "<a href=\"https://iconrealtymgmt.com/listing/z\">441 East 9th Street</a>"
+        "<div>East Village</div><div>One Bedroom</div><div>$4,500/mo.</div></body></html>"
+    )
+    gone = X.text_rows(miss, pin["params"])
+    assert len(gone) == 1 and gone[0]["unit_or_floorplan_label"] == "(no active listings)"
+    assert gone[0]["price_status"] == "not_publicly_listed"
+
+
+# objectID -> (priced rows, low, high, rows whose name is per person)
+DTN_SECURECAFE = {
+    "abbott-pointe": (3, 402, 1209, 2),
+    "arbor-glen-apartments": (8, 486, 1575, 5),
+    "campus-hill-apartments": (1, 513, 513, 1),
+    "capitol-villa-apartments": (7, 421, 1173, 6),
+    "carriage-hill-east": (4, 1050, 1680, 0),
+    "cedar-village-apartments": (3, 983, 1199, 2),
+    "glenwood": (5, 430, 845, 5),
+    "the-oaks-apartments": (6, 485, 1335, 4),
+    "collingwood-apartments": (2, 450, 575, 2),
+}
+
+
+def test_dtn_securecafe_chrome_pages():
+    """SightMap show_pricing is false. The SecureCafe capture is the priced page.
+    rentcafe_inline does not match this theme. text_rows reads the checked-in HTML.
+    A name that says per person is per bed; the other plans on the same page stay per unit."""
+    import re
+    import listing_adapters_extra as X
+    from enrich_listings import basis
+    cfg = json.loads((ROOT / "data/michigan_state/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    assert sum(n for n, *_ in DTN_SECURECAFE.values()) == 39
+    for slug, (n, lo, hi, per_n) in DTN_SECURECAFE.items():
+        pin = by[slug]
+        rel = f"data/michigan_state/chrome_pages/{slug}.html"
+        assert pin["backend"] == "text_rows" and pin["extractor_type"] == "http"
+        assert pin["url"].startswith("https://") and "securecafe.com/onlineleasing/" in pin["url"]
+        assert pin["url"].endswith("/floorplans.aspx")
+        assert pin["params"]["html_files"] == [rel]
+        assert pin["params"]["basis_bed_match"] == "per person"
+        assert "per person" not in pin["params"]["note"] and "per bed" not in pin["params"]["note"]
+        assert (ROOT / rel).is_file()
+        assert not saved_html_banned(pin)
+        rows = X.text_rows(pin["url"], LA._abs_params(pin["params"]))
+        priced = [r for r in rows if r.get("base_rent") not in ("", None)]
+        rents = [r["base_rent"] for r in priced]
+        assert len(priced) == n, (slug, len(priced), [r["unit_or_floorplan_label"] for r in priced])
+        assert min(rents) == lo and max(rents) == hi
+        per = whole = 0
+        for r in priced:
+            conv = LA.convert(r, {"backend": pin["backend"], "url": pin["url"], "params": pin["params"]},
+                              basis, pin["building_type"])
+            assert conv["price_min"] == r["base_rent"]
+            if conv["rent_basis"] == "per_bed":
+                per += 1
+                assert re.search(r"per person", conv["name"], re.I)
+            else:
+                assert conv["rent_basis"] == "per_unit"
+                whole += 1
+                assert not re.search(r"per person", conv["name"], re.I)
+        assert per == per_n and whole == n - per_n, (slug, per, whole)
+    oaks = by["the-oaks-apartments"]
+    oak_rows = X.text_rows(oaks["url"], LA._abs_params(oaks["params"]))
+    split = next(r for r in oak_rows if r["unit_or_floorplan_label"].startswith("2 Bedroom Split Level for 2"))
+    assert split["sqft"] == "837.5" and split["baths"] == "1.5" and split["base_rent"] == 758
+
+
 ALIGHT_CARD = """<div id="floorplan-1" class="floorplan margin-pad">
   <div class="big-label">4B</div>
   <h2><span class="nobreak">4 Bedroom</span>, 4 Bath*</h2>
@@ -831,9 +1121,21 @@ def test_arizona_state_campus_and_fixed_pins():
     alight = by["alight-tempe"]
     assert alight["backend"] == "ion_wp_rates" and alight["params"]["render"] is True
     assert alight["params"]["name_from"] == "big_label"
+    uh = by["university-house-tempe"]
+    rel = "data/arizona_state/chrome_pages/university-house-tempe.html"
+    assert uh["backend"] == "ion_wp_rates" and uh["extractor_type"] == "http"
+    assert uh["url"] == "https://uhtempe.com/rates-floorplans"
+    assert uh["params"]["html_files"] == [rel]
+    assert (ROOT / rel).is_file()
+    assert not saved_html_banned(uh)
+    rows = LA.ion_wp_rates(uh["url"], LA._abs_params(uh["params"]))
+    rents = [r["base_rent"] for r in rows if r.get("base_rent") not in ("", None)]
+    assert len(rows) == 17 and len(rents) == 17
+    assert min(rents) == 675 and max(rents) == 1525
+    assert rows[0]["unit_or_floorplan_label"] == "5 Bedroom 3 Bath (Standard)"
+    assert rows[-1]["unit_or_floorplan_label"] == "1 Bedroom 1 Bath"
+    assert "was $1625" in rows[-1]["concessions_raw"]
     # left alone
-    assert by["university-house-tempe"]["backend"] == "ion_wp"
-    assert by["university-house-tempe"]["url"] == "https://uhtempe.com/rates-floorplans"
     assert by["suncadia-apartments"]["backend"] == "stacked_plan_lines"
     assert "505-west" in by["suncadia-apartments"]["url"]
     assert by["venture-on-wilson"]["backend"] == "appfolio_smart"
