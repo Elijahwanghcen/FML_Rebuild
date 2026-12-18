@@ -1141,6 +1141,162 @@ def test_arizona_state_campus_and_fixed_pins():
     assert by["venture-on-wilson"]["backend"] == "appfolio_smart"
 
 
+# objectID -> (priced rows, low, high). Shown card rent, not a struck previous rent.
+NYU_EQUITY = {
+    "71-broadway": (8, 4393, 7235),
+    "parc-east": (12, 4706, 7443),
+    "600-washington": (2, 5487, 5978),
+    "777-6th-avenue": (11, 4553, 8857),
+    "beatrice": (10, 4880, 7497),
+    "prism-at-park-avenue-south": (13, 4790, 7810),
+    "the-brooklyner": (22, 3165, 5556),
+    "180-montague": (4, 4675, 4948),
+    "atelier": (3, 5430, 5483),
+    "the-pier": (11, 3630, 5513),
+    "70-greene": (19, 3150, 6145),
+}
+
+# Room-bar row only. Neighborhood cards on the same capture are not this building's rows.
+NYU_HERITAGE = {
+    "heritage-133-west-3rd": ("Four Bedroom", "4", "340", 12000),
+    "heritage-35-east-7th": ("Two Bedroom", "2", "295", 6600),
+    "heritage-111-east-39th": ("Two Bedroom", "2", "380", 5400),
+}
+
+EQUITY_CARD = """
+<ea5-unit>
+  <p class="pricing-container">
+    <span ng-show="false" class="strikethrough-pricing ng-binding ng-hide">$4,981</span>
+    <span ng-show="true" class="pricing ng-binding">$4,856</span>
+    <span ng-show="false" class="pricing ng-binding ng-hide">$4,856</span>
+  </p>
+  <p class="pricing-container ng-hide">
+    <span ng-show="false" class="strikethrough-pricing ng-binding ng-hide">$0</span>
+    <span ng-show="true" class="pricing ng-binding"></span>
+  </p>
+  <div class="col-4 specs">
+    <p>1 Bed <b>/</b> 1 Bath</p>
+    <p><span>764 sq. ft.</span> <b>/</b> Floor 7</p>
+    <p>Available 12/18/2026</p>
+  </div>
+  <div class="col-5 floorplan">
+    <img class="floorplan-img lazyload" data-src="https://media.equityapartments.com/plan.gif" alt="B">
+  </div>
+  <a href="https://example.test/apply?unit_number=7B">Apply</a>
+</ea5-unit>
+<ea5-unit>
+  <p class="pricing-container">
+    <span ng-show="true" class="pricing ng-binding">$5,441</span>
+  </p>
+  <div class="col-4 specs">
+    <p>1 Bed / 1 Bath</p>
+    <p>590 sq. ft. / Penthouse</p>
+    <p>Available 1/20/2027</p>
+  </div>
+  <div class="col-5 floorplan">
+    <img class="floorplan-img" data-src="https://media.equityapartments.com/ph.gif" alt="1 Bedroom E">
+  </div>
+  <a href="https://example.test/apply?unit_number=E507">Apply</a>
+</ea5-unit>
+"""
+
+
+def test_nyu_equity_and_heritage_chrome_pages():
+    """Cloudflare 403 and SiteGround 202 are not fetched. The checked-in capture is the page."""
+    import listing_adapters_extra as X
+    from enrich_listings import basis
+    from locked_scrape import scrape_property
+    cfg = json.loads((ROOT / "data/nyu/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    assert sum(n for n, *_ in NYU_EQUITY.values()) == 115
+    real_fetch = LA.HX.fetch
+    def _no_fetch(*a, **k):
+        raise AssertionError("live fetch")
+    LA.HX.fetch = _no_fetch
+    page = Path(tempfile.mkdtemp()) / "card.html"
+    page.write_text("<html><title>Parc East</title>" + EQUITY_CARD + "</html>")
+    # A path outside chrome_pages is banned for a production pin. The parser itself can read a temp file
+    # when the caller passes it; the pin test below uses the checked-in path.
+    try:
+        rows = X.equity_units("https://www.equityapartments.com/example", {"html_files": [str(page)]})
+        assert [(r["unit_or_floorplan_label"], r["beds"], r["sqft"], r["base_rent"]) for r in rows] == [
+            ("B - Floor 7 - 7B", "1", "764", 4856),
+            ("1 Bedroom E - Penthouse - E507", "1", "590", 5441),
+        ]
+        assert rows[0]["concessions_raw"].startswith("was $4981")
+        assert rows[1]["concessions_raw"] == ""
+        assert "equityapartments.com/plan.gif" in rows[0]["layout_image_url"]
+        try:
+            X.equity_units("https://www.equityapartments.com/example", {"html_files": []})
+        except AssertionError:
+            pass
+        else:
+            raise AssertionError("empty html_files should have fetched")
+        mac = "/Users/elijahwangchen/FML_rebuild/data/nyu/chrome_pages/71-broadway.html"
+        mac_rows = X.equity_units("https://www.equityapartments.com/new-york-city/financial-district/71-broadway-apartments",
+                                  {"html_files": [mac]})
+        assert len(mac_rows) == 8 and mac_rows[0]["base_rent"] == 4393
+        for slug, (n, lo, hi) in NYU_EQUITY.items():
+            pin = by[slug]
+            rel = f"data/nyu/chrome_pages/{slug}.html"
+            assert pin["backend"] == "equity_units" and pin["extractor_type"] == "http"
+            assert pin["params"]["html_files"] == [rel]
+            assert (ROOT / rel).is_file()
+            assert not saved_html_banned(pin)
+            rows, status, ok = scrape_property(pin)
+            assert status == "ok" and ok, (slug, status)
+            priced = [r for r in rows if r.get("base_rent") not in ("", None)]
+            rents = [r["base_rent"] for r in priced]
+            assert len(priced) == n and len(rows) == n, (slug, len(priced))
+            assert min(rents) == lo and max(rents) == hi
+            for r in priced:
+                assert r["beds"] not in ("", None) and r["baths"] not in ("", None) and r["sqft"]
+                assert "equityapartments.com" in (r.get("layout_image_url") or "")
+                assert r["price_basis"] == "listed_unit"
+                conv = LA.convert(r, {"backend": pin["backend"], "url": pin["url"], "params": pin["params"]},
+                                  basis, pin["building_type"])
+                assert conv["price_min"] == r["base_rent"]
+                assert conv["rent_basis"] == "per_unit"
+        parc = X.equity_units(by["parc-east"]["url"], LA._abs_params(by["parc-east"]["params"]))
+        unit = next(r for r in parc if r["unit_or_floorplan_label"].endswith("7B"))
+        assert unit["base_rent"] == 4856 and "was $4981" in unit["concessions_raw"]
+        atelier = X.equity_units(by["atelier"]["url"], LA._abs_params(by["atelier"]["params"]))
+        ph = next(r for r in atelier if r["unit_or_floorplan_label"].endswith("E507"))
+        assert ph["unit_or_floorplan_label"] == "1 Bedroom E - Penthouse - E507"
+        assert ph["base_rent"] == 5441 and ph["sqft"] == "590"
+        brook = X.equity_units(by["the-brooklyner"]["url"], LA._abs_params(by["the-brooklyner"]["params"]))
+        bare = next(r for r in brook if r["unit_or_floorplan_label"].endswith("07H"))
+        assert "Floor" not in bare["unit_or_floorplan_label"] and bare["beds"] == "2" and bare["sqft"] == "976"
+        pier = X.equity_units(by["the-pier"]["url"], LA._abs_params(by["the-pier"]["params"]))
+        nofl = next(r for r in pier if r["unit_or_floorplan_label"].endswith("1-246"))
+        assert nofl["base_rent"] == 3825 and "Floor" not in nofl["unit_or_floorplan_label"]
+        greene = X.equity_units(by["70-greene"]["url"], LA._abs_params(by["70-greene"]["params"]))
+        assert any(r["beds"] == "3" and r["base_rent"] for r in greene)
+        for slug, (name, beds, sqft, price) in NYU_HERITAGE.items():
+            pin = by[slug]
+            rel = f"data/nyu/chrome_pages/{slug}.html"
+            assert pin["backend"] == "text_rows" and pin["extractor_type"] == "http"
+            assert pin["params"]["html_files"] == [rel]
+            assert pin["params"]["section"] == ["Share", "Other apartments"]
+            assert (ROOT / rel).is_file()
+            assert not saved_html_banned(pin)
+            rows, status, ok = scrape_property(pin)
+            assert status == "ok" and ok, (slug, status)
+            priced = [r for r in rows if r.get("base_rent") not in ("", None)]
+            assert len(priced) == 1, (slug, [r["unit_or_floorplan_label"] for r in rows])
+            row = priced[0]
+            assert row["unit_or_floorplan_label"] == name
+            assert row["beds"] == beds and row["sqft"] == sqft and row["base_rent"] == price
+            assert row["price_basis"] == "advertised_from"
+            conv = LA.convert(row, {"backend": pin["backend"], "url": pin["url"], "params": pin["params"]},
+                              basis, pin["building_type"])
+            assert conv["price_min"] == price and conv["beds"] == int(beds) and conv["sqft"] == int(sqft)
+            assert conv["rent_basis"] == "per_unit"
+            assert "advertised from" in (conv["availability"] or "")
+    finally:
+        LA.HX.fetch = real_fetch
+
+
 if __name__ == "__main__":
     tests = [v for k, v in list(globals().items()) if k.startswith("test_")]
     failed = 0
