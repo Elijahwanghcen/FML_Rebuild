@@ -1070,6 +1070,36 @@ AIRO_JS = (
 )
 
 
+def test_ion_wp_rates_half_bath_and_cleared_siteground_referrer():
+    """A cleared SiteGround check leaves sgcaptcha in a pixel referrer. The cards are still the rates page.
+    4½ Bath is 4.5, not a missing bath count."""
+    html = """<img src="https://bat.bing.com/action/0?r=https%3A%2F%2Flarkwestlafayette.com%2F.well-known%2Fsgcaptcha%2F">
+<div id="floorplan-2" class="floorplan">
+  <h2>4 Bedroom<br>4½ Bath*</h2>
+  <h4 class="rate"><sup>$</sup>595<span class="not-bold">*</span></h4>
+  <span class="tier-contracts"> LIMITED SPACES</span>
+</div>"""
+    path = Path(tempfile.mkdtemp()) / "lark.html"
+    path.write_text(html)
+    assert LA._bot_challenge(html)
+    rows = LA.ion_wp_rates("https://larkwestlafayette.com/rates-floorplans/", {"html_files": [str(path)]})
+    assert len(rows) == 1
+    assert rows[0]["unit_or_floorplan_label"] == "4 Bedroom 4½ Bath"
+    assert rows[0]["beds"] == "4" and rows[0]["baths"] == "4.5" and rows[0]["base_rent"] == 595
+    assert rows[0]["price_status"] == "listed"
+    stacked = """<div id="floorplan-2" class="floorplan">
+  <h2>3 BEDROOM<br>3½ BATH*</h2>
+  <h4 class="rate double-line"><del class="rate-strikethrough"><sup>$</sup>779</del>
+    <span class="special-rates"><sup>$</sup>679<span class="not-bold"></span></span></h4>
+  <span class="tier-contracts"> LIMITED SPACES</span>
+</div>
+<h4 class="rate-select-title">Rates and availability</h4>"""
+    stacked_rows = LA._ion_wp_rate_rows(stacked, {})
+    assert len(stacked_rows) == 1
+    assert stacked_rows[0]["baths"] == "3.5" and stacked_rows[0]["base_rent"] == 679
+    assert "was $779" in stacked_rows[0]["concessions_raw"]
+
+
 def test_ion_wp_rates_special_beats_struck_price():
     rows = LA._ion_wp_rate_rows(ALIGHT_CARD + LARK_CARD, {"name_from": "big_label"})
     by = {r["unit_or_floorplan_label"]: r for r in rows}
@@ -1100,6 +1130,51 @@ def test_airo_bundle_plans():
     assert rows[0]["layout_image_url"] == "https://www.apacherock.com/airo-assets/images/pages/floor-plans/1bed-1bath"
     assert "12-Month Lease" in rows[0]["availability"] and "all-inclusive" in rows[0]["availability"]
     assert LA._airo_bundle_rows("https://example.test/", "<html><title>Ordinary</title></html>") is None
+
+
+CAMPUS_EDGE_TEXT = (
+    "(img: 4 Bed - 4.5 Bath Townhome floorplan image) 4 Bed - 4.5 Bath Townhome $1,339-$1,359 Per Installment/Person "
+    "(img: 3 Bed - 2 Bath floorplan image) 3 Bed - 2 Bath $1,414 Per Installment/Person "
+    "(img: Studio F floorplan image) Studio F $1,394-$1,494 Per Installment/Person "
+    "(img: Efficiency A floorplan image) Efficiency A $1,594-$1,644 Per Installment/Person"
+)
+
+
+def test_purdue_batch_pins():
+    import re
+    cfg = json.loads((ROOT / "data/purdue/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    lark = by["lark-west-lafayette"]
+    assert lark["backend"] == "ion_wp_rates" and lark["params"]["render"] is True
+    assert lark["url"] == "https://larkwestlafayette.com/rates-floorplans/"
+    red = by["redpoint-west-lafayette"]
+    assert red["backend"] == "ion_wp_rates" and red["params"]["render"] is True
+    assert red["url"] == "https://redpoint-westlafayette.com/rates-floorplans/"
+    https_pins = {
+        "river-walk-apartments": "https://www.riverwalkapartmenthomes.com/floorplans/",
+        "beau-jardin-apartments": "https://www.beaujardinapartments.com/floorplans/",
+        "nobb-hill-apartments": "https://www.nobbhillapartments.com/floorplans/",
+        "peppermill-village-apartments": "https://www.peppermillvillageapartments.com/floorplans/",
+        "south-street-lofts": "https://www.southstreetlofts.com/floorplans/",
+    }
+    for oid, url in https_pins.items():
+        assert by[oid]["url"] == url and by[oid]["backend"] == "text_rows"
+    edge = by["campus-edge-on-pierce"]
+    found = []
+    for pat in edge["params"]["patterns"]:
+        for m in re.finditer(pat["pattern"], CAMPUS_EDGE_TEXT):
+            found.append((m.group("name"), m.group("price"), m.groupdict().get("price_hi"), m.groupdict().get("baths") or pat.get("beds")))
+    assert found == [
+        ("4 Bed - 4.5 Bath Townhome", "1,339", "1,359", "4.5"),
+        ("3 Bed - 2 Bath", "1,414", None, "2"),
+        ("Studio F", "1,394", "1,494", "0"),
+        ("Efficiency A", "1,594", "1,644", "0"),
+    ]
+    assert "Empty heading" not in json.dumps(edge["params"])
+    # interactive checkbox: the pin stays on the building's own floor-plans page
+    aviada = by["aviada"]
+    assert aviada["backend"] == "text_rows"
+    assert aviada["url"] == "https://www.aviadaapts.com/floor-plans/"
 
 
 def test_arizona_state_campus_and_fixed_pins():
@@ -1295,6 +1370,96 @@ def test_nyu_equity_and_heritage_chrome_pages():
             assert "advertised from" in (conv["availability"] or "")
     finally:
         LA.HX.fetch = real_fetch
+
+
+HENDRICKS_AND_TROUT = """<html><body>
+<!-- <tr><td>1210 N Atherton St #108</td><td>$775.00</td><td>4</td><td>2</td><td>1</td></tr> -->
+<table><tr><td>309 W Beaver Ave #1 (June)</td><td>$2,000.00</td><td>4</td><td>2</td><td>1</td></tr></table>
+<!-- <!-- <div>The Porch 234 - 240 East Foster Avenue July 21, 2027 to July 7, 2028 $17520 inclusive Beds 12 Baths 8</div> --> -->
+<p>Completely rented for 2027 to 2028</p>
+</body></html>"""
+
+
+def _rows_from_html(html, params):
+    import http_extractors as HX
+    real = HX.fetch
+    HX.fetch = lambda url, timeout=30: html
+    try:
+        return HX.EXTRACTORS["text_rows"]("http://example.test/page.html", params)
+    finally:
+        HX.fetch = real
+
+
+def test_strip_comments_drops_hidden_hendricks_and_trout_rents():
+    patterns = [
+        {"pattern": r"309 W Beaver Ave (?P<name>#\d) \((?P<m>June|July|August)\) \$(?P<price>[\d,]+)\.00 \d (?P<beds>\d) (?P<baths>[\d.]+)",
+         "label": "Unit {name} (from {m})"},
+        {"pattern": r"1210 N Atherton St #\d+ \$(?P<price>[\d,]+)\.00", "label": "1210 commented unit"},
+        {"pattern": r"The Porch 234 - 240 East Foster Avenue .*?\$(?P<price>\d+) inclusive", "label": "Porch commented price"},
+        {"pattern": r"Completely rented for (?P<term>20\d\d to 20\d\d)", "label": "The Porch (completely rented {term})"},
+    ]
+    hidden = _rows_from_html(HENDRICKS_AND_TROUT, {"patterns": patterns})
+    assert any(r["base_rent"] == 17520 for r in hidden)
+    assert any(r["base_rent"] == 775 for r in hidden)
+    shown = _rows_from_html(HENDRICKS_AND_TROUT, {"strip_comments": True, "patterns": patterns})
+    rents = [r["base_rent"] for r in shown]
+    assert 2000 in rents and 17520 not in rents and 775 not in rents
+    porch = next(r for r in shown if str(r["unit_or_floorplan_label"]).startswith("The Porch"))
+    assert porch["base_rent"] == "" and porch["price_status"] == "not_publicly_listed"
+    assert "2027 to 2028" in porch["unit_or_floorplan_label"]
+    beaver = next(r for r in shown if r["unit_or_floorplan_label"] == "Unit #1 (from June)")
+    assert beaver["beds"] == "2" and beaver["baths"] == "1" and beaver["base_rent"] == 2000
+
+
+def test_yugo_rsc_null_price_stays_unpriced():
+    import http_extractors as HX
+    sold = ('{"id":"547763","name":"The Soho - Studio","bedroomCount":0,"bathroomCount":1,'
+            '"priceFrom":null,"available":false,"cmsPriceValueFrom":"$undefined"}')
+    priced = ('{"id":"2","name":"Beech Deluxe - 2 Bed, 3 Bath","bedroomCount":2,"bathroomCount":3,'
+              '"priceFrom":{"amountMinor":189900,"currency":"USD"},"available":true,"cmsPriceValueFrom":"$undefined"}')
+    html = "<script>self.__next_f.push([1," + json.dumps(sold + priced) + "])</script>"
+    real = HX.fetch
+    HX.fetch = lambda url, timeout=30: html
+    try:
+        rows = LA.yugo_rsc("https://yugo.com/en-us/example/rooms", {})
+    finally:
+        HX.fetch = real
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    soho = by["The Soho - Studio"]
+    assert soho["base_rent"] == "" and soho["availability"] == "SOLD OUT"
+    assert soho["price_status"] == "not_publicly_listed" and soho["beds"] == 0
+    beech = by["Beech Deluxe - 2 Bed, 3 Bath"]
+    assert beech["base_rent"] == 1899 and beech["availability"] == "Available"
+    assert beech["price_status"] == "listed" and beech["beds"] == 2
+
+
+def test_penn_state_campus_and_fixed_pins():
+    sys.path.insert(0, str(ROOT / "tools" / "rmr-building-publisher"))
+    from publish_buildings import campus_ids
+    assert campus_ids("penn_state")[0] == "psu"
+    cfg = json.loads((ROOT / "data/penn_state/listing_config.json").read_text())
+    by = {p["objectID"]: p for p in cfg["properties"]}
+    for slug in ("1210-n-atherton-st", "123-w-nittany-ave", "126-e-fairmount-ave"):
+        assert by[slug]["url"] == "http://www.noahsarkinvestments.com/properties.html"
+        assert by[slug]["params"]["strip_comments"] is True
+        assert by[slug]["backend"] == "text_rows"
+    for slug in ("309-w-beaver-ave", "marvin-gardens"):
+        assert by[slug]["url"] == "http://www.noahsarkinvestments.com/availability.html"
+        assert by[slug]["params"]["strip_comments"] is True
+    assert by["beaver-gardens"]["url"] == "http://beavergardens.com/Rates.html"
+    assert by["beaver-gardens"]["backend"] == "text_rows"
+    porch = by["the-porch"]
+    assert porch["url"] == "https://trouthousing.com/index.html"
+    assert porch["params"]["strip_comments"] is True
+    assert porch["params"]["patterns"][0]["pattern"].startswith("Completely rented for")
+    yugo = by["yugo-pinnacle-state-college"]
+    assert yugo["backend"] == "yugo_rsc"
+    assert yugo["url"] == "https://yugo.com/en-us/global/united-states-of-america/state-college-pa/pinnacle/rooms"
+    holds = json.loads((ROOT / "data/penn_state/holds.json").read_text())
+    assert len(holds) == 62
+    for slug in ("1210-n-atherton-st", "123-w-nittany-ave", "126-e-fairmount-ave", "309-w-beaver-ave",
+                 "marvin-gardens", "beaver-gardens", "the-porch", "yugo-pinnacle-state-college"):
+        assert slug not in holds
 
 
 if __name__ == "__main__":

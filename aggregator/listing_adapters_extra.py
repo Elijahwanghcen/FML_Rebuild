@@ -738,6 +738,9 @@ def _page_text(u, params):
         h = _fetch_or_render(u, params.get("need") or "<")
     else:
         h = HX.fetch(u)
+    if params.get("strip_comments"):
+        # Visitors do not see <!-- -->. Hendricks and Trout Housing keep old unit tables there.
+        h = re.sub(r"<!--.*?-->", " ", h or "", flags=re.S)
     t = " ".join(to_text(h or "", keep_links=bool(params.get("keep_links")), limit=400000).split())
     return t, h or ""
 
@@ -798,6 +801,8 @@ def text_rows(url, params):
                           it links to is read instead (with fetch "pdf_text" or "pdf_ocr"); no such link raises
       params.delay_s      seconds between requests to this host inside one run (a Duda site reset every connection for hours after
                           a run of quick reads, Penn State 2026-12-15)
+      params.strip_comments  drop <!-- --> before the text is matched. webtext.to_text keeps those comments, and
+                          Hendricks / Trout Housing leave old rents there (Penn State 2026-12-18). Off by default.
     fetch "pdf_text" (third pass 2026-12-14): the PDF's text layer (pdftotext -layout), OCR when it has none.
     Rows dedupe on (label, price, price_hi)."""
     if params.get("prefer"):
