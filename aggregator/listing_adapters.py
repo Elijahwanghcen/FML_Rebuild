@@ -558,6 +558,113 @@ def jonah_paced(url, params):
 HX.EXTRACTORS["jonah_paced"] = jonah_paced
 
 
+def jonah_app_json(url, params):
+    """Jonah floor-plans page that embeds the inventory in <script id="jd-fp-data-script-app">.
+
+    Elmhurst Village (UCF, 2026-12-18) left RealPage CMS: /Floor-plans.aspx and
+    /CmsSiteManager/callback.aspx 404, and https://elmhurstvillage-apts.com/floorplans/ is a Jonah
+    Systems page. The listing HTML already holds every available unit (beds, baths, sqft, the
+    Total Monthly Leasing Price, the labeled Base Rent, move-in date, floor-plan SVG). One plain
+    HTTP read. No per-plan hop. Sites whose prices live only in jd-fp-data-script-resource on each
+    detail page stay on jonah_detail_json. When pricingReflectFees is true, rent_min is the total
+    monthly price and price_entity.adjusted.low_no_fees is the base rent."""
+    from urllib.parse import urljoin
+    html = HX.fetch(url)
+    m = re.search(r'<script[^>]*id="jd-fp-data-script-app"[^>]*>(.*?)</script>', html, re.S)
+    if not m:
+        return []
+    try:
+        data = json.loads(m.group(1))
+    except ValueError:
+        return []
+    origin = re.match(r"(https://[^/]+)", _https(url))
+    base = origin.group(1) if origin else url
+
+    def abs_url(path):
+        if not path:
+            return ""
+        return path if str(path).startswith("http") else urljoin(base + "/", str(path).lstrip("/"))
+
+    def prices(obj):
+        pe = obj.get("price_entity") or {}
+        shown = HX._num(obj.get("rent_min"))
+        if shown != "" and shown < HX.MIN_PLAUSIBLE_RENT:
+            shown = ""
+        fees = pe.get("pricingReflectFees") is True
+        base_rent = HX._num((pe.get("adjusted") or {}).get("low_no_fees")) if fees else ""
+        if base_rent != "" and base_rent < HX.MIN_PLAUSIBLE_RENT:
+            base_rent = ""
+        if fees and shown != "":
+            return base_rent, shown, "total"
+        if shown != "":
+            return shown, "", "base"
+        return "", "", ""
+
+    def beds_of(v):
+        s = str(v if v is not None else "").strip()
+        return "0" if re.search(r"studio|efficiency", s, re.I) else s
+
+    def avail(obj, plan=False):
+        pe = obj.get("price_entity") or {}
+        parts = []
+        disp = str(obj.get("available_display") or "").strip()
+        if disp:
+            parts.append(disp)
+        elif plan and obj.get("availability_count") not in (None, ""):
+            parts.append(f"{obj.get('availability_count')} available")
+        if pe.get("date"):
+            parts.append(f"move-in {pe['date']}")
+        if pe.get("termDisplay"):
+            parts.append(f"term: {pe['termDisplay']}")
+        return " — ".join(parts)
+
+    def one(obj, label, image, page):
+        base_rent, total, basis = prices(obj)
+        return HX._row(
+            unit_or_floorplan_label=label,
+            beds=beds_of(obj.get("bedrooms")),
+            baths=str(obj.get("bathrooms") if obj.get("bathrooms") is not None else ""),
+            sqft=str(obj.get("square_feet") or ""),
+            base_rent=base_rent, total_price_with_mandatory_fees=total,
+            price_basis=basis,
+            availability=avail(obj, plan=not obj.get("apartment_number")),
+            layout_image_url=image,
+            source_url=page or url,
+            price_status="listed" if base_rent != "" or total != "" else "not_publicly_listed")
+
+    units = [u for u in (data.get("units") or []) if isinstance(u, dict)]
+    if units:
+        rows = []
+        for u in units:
+            title = (u.get("floorplan_title") or u.get("title") or "Floor plan").strip()
+            apt = str(u.get("apartment_number") or "").strip()
+            if apt:
+                label = f"{title} — {apt if apt.startswith('#') else '#' + apt}"
+            else:
+                label = title
+            thumb = (u.get("thumbnail") or {}).get("src") or ""
+            rows.append(one(u, label, abs_url(thumb), abs_url(u.get("permalink"))))
+        return rows
+    rows = []
+    for fp in data.get("floorplans") or []:
+        if not isinstance(fp, dict):
+            continue
+        title = (fp.get("title") or "Floor plan").strip()
+        img = ""
+        slug = fp.get("slug") or ""
+        if slug:
+            tag = re.search(r'<img[^>]+(?:alt|title)="[^"]*' + re.escape(title) + r'[^"]*floor ?plan[^"]*"[^>]*>', html, re.I)
+            if tag:
+                sm = re.search(r'(?:data-src|src)="([^"]+)"', tag.group(0))
+                img = abs_url(sm.group(1)) if sm else ""
+        page = abs_url(f"/floorplans/{slug}/") if slug else url
+        rows.append(one(fp, title, img, page))
+    return rows
+
+
+HX.EXTRACTORS["jonah_app_json"] = jonah_app_json
+
+
 def yugo_rsc(url, params):
     """Yugo's 2026 site (Next.js): the /rooms page embeds every floor plan as JSON in its self.__next_f payload
     (name, bedroomCount, bathroomCount, floorArea, priceFrom, priceBeforeDiscount, available). The FML_Data
