@@ -305,7 +305,7 @@ Rules:
 - Compare only candidates within 200 m of each other.
 - Merge when: same Google place_id; or same street-number address; or within 60 m and name
   similarity ≥ 85; or within 200 m and similarity ≥ 92.
-- Never merge on distance alone. 1883 at Cameron House and 1883 at Montgomery House are 30 m apart.
+- Never merge on distance alone. 1883 at Cameron House and 1883 at Montgomery House are 30 m apart and were separate buildings. The operator combined them in December 2026 (Montgomery's page 404s); that later fact is what merged the catalog row, not the 30 m.
 - Name similarity: strip filler words (apartments, condos, the, at, student, living, city
   name) but keep identity words (house, place, square). Compare with spaces removed too
   ("Windtree" = "Wind Tree", "Treehouse" = "Tree House"). **Do not trust token-subset
@@ -572,14 +572,14 @@ Causes below are the UT buildings Rebuild's top-150 roster did not already name,
 | `rentcafe_bot_wall` | High Point, Hillside Creek, Duval Villas, Ballpark East | Pin `rentcafe_ysi` or `rentcafe_inline`. Saved `html_files` are banned on a production refresh. |
 | `manager_portal_filter` | Avon, Penthouse, VEER, Leon Place, Preservation Square | Pin `address_match`, `listings_url`, and `fallback_range`. A geo guess does not replace that list. |
 | `university_or_coop_table` | Dobie Twenty21, East Campus Graduate, Gateway, Laurel House | Route the university housing host to the table parser. Co-op rates are one shared URL plus `params.house`. |
-| `layouts_only` | Town Lake (three FML names), Tower View, and any `no_public_pricing` pin | Keep the placeholder row and `params.reason`. Do not invent a rent. |
+| `layouts_only` | Town Lake (three FML names), Tower View until EQ's AppFolio listed 926 E Dean Keeton (2026-12-18), and any `no_public_pricing` pin | Keep the placeholder row and `params.reason`. Do not invent a rent. A national listing site is not the rent source. |
 | `shared_feed_filter` | The Block 23, and any ACC sister the auto location filter drops | Pin every `location_filter`. Fetch the feed once per `source_id`. |
 | `repli360_feed_shorter` | Marq on Burnet | Locked `repli360` stays on the DOM parser. The feed is the fallback when the DOM run is blocked, because the feed dedupes tabs and returns fewer rows. |
 | `directory_lead_only` | West Campus Elloras | The directory name is a lead. Rent comes from the manager page, or an explicit unpriced pin. |
 | `leaseleads_markup` | Villas on Guadalupe, 21 Pearl, Axis West Campus, Signature 1909 | Fingerprint `data-ll-floor-plan-lease-terms`. The synced `villas_wp` parser (FML_Data `a953774`) reads `[data-ll-floor-plan-card]` in the browser. Do not replace it with a partial HTTP read of the same JSON. |
 | `per_room_type` | Yugo Rio, Corner, Nueces, Waterloo | Fingerprint `product-tile`. Pin `gtm_name`. Do not let `text_plan_list` win. |
 | `query_string_matters` | Noble 2500 `?_lease_term=fall` | A locked URL keeps its query string. |
-| `name_collision` | 1883 Cameron vs Montgomery, the four Quarters houses, the three Town Lake names | Do not alias distinct pins because they share a leasing office. |
+| `name_collision` | the four Quarters houses, the three Town Lake names (1883 Cameron vs Montgomery until the operator merged them, 2026-12-18) | Do not alias distinct pins because they share a leasing office. |
 
 `data/ut_austin/added_buildings.json` is the current UT set of reference names that `out/buildings.json` does not already contain. `listing_config.json` locks all 145 FML sources (`"locked": true`). Detection may add a building. It may not replace a locked backend, URL, or params.
 
