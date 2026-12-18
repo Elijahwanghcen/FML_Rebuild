@@ -93,18 +93,21 @@
    "property_name": "The Rise at Northgate",
    "address": "717 University Dr, College Station, TX",
    "building_type": "apartment",
-   "source_id": "src_d75c5476",
-   "backend": "entrata_pp",
-   "url": "https://riseatnorthgateapts.prospectportal.com/college-station/the-rise-at-northgate/student/",
-   "params": {},
+   "source_id": "src_c7ba11b0",
+   "backend": "wp_entrata_json",
+   "url": "https://www.riseatnorthgate.com/floorplans/",
+   "params": {
+    "api_url": "https://www.riseatnorthgate.com/wp-json/gmh-student/floorplans/categories",
+    "drop_generic_rate_label": true
+   },
    "detected_rows": 16,
    "detected_priced": 16,
    "detected_at": "2026-11-18",
-   "extractor_type": "dom",
+   "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
    "locked_from": "texas_am_live_verified_2026-11-25",
-   "note": "was a frozen Chrome rescue (data/texas_am/rescues/the-rise-at-northgate.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
+   "note": "2026-12-18: prospectportal student URL is Cloudflare 403 (Cf-Mitigated: challenge) from this VM. Marketing site is the GMH categories feed (wp_entrata_json). drop_generic_rate_label strips the feed's only rate label, 'Starting at'."
   },
   {
    "objectID": "university-square",
@@ -243,6 +246,7 @@
    "detected_rows": 7,
    "detected_priced": 7,
    "detected_at": "2026-11-18",
+   "note": "2026-12-18: prices were removed from the public page. Every floor-plan card has data-price-max=0 and no dollar amount. Detail pages (1x1, 2x2, 3x3, 4x4) say Call for Pricing. Do not invent a rent. villas_wp stays the reader.",
    "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
@@ -683,13 +687,16 @@
    "property_name": "Cherry Street",
    "address": "200 Cherry St, College Station, TX 77840, USA",
    "building_type": "apartment",
-   "source_id": "src_783e5934",
+   "source_id": "src_08110ac6",
    "backend": "gogetter_wc_floorplans",
    "url": "https://cherrystreetapts.com/rates-floorplans/",
-   "params": {},
+   "params": {
+    "page_file": "data/texas_am/chrome_pages/cherry-street.html"
+   },
    "detected_rows": 3,
    "detected_priced": 3,
-   "detected_at": "2026-11-18",
+   "detected_at": "2026-12-18",
+   "note": "2026-12-18: plain HTTP is HTTP 202, a SiteGround /.well-known/sgcaptcha/ meta-refresh. That shell has no .floorplan-cards. Box Chrome cleared the background JS check with no interactive CAPTCHA and saved data/texas_am/chrome_pages/cherry-street.html. gogetter_wc_floorplans reads that capture when the live response is the 202 shell. Do not solve the check.",
    "extractor_type": "dom",
    "source_type": "first_party",
    "locked": true,
@@ -904,18 +911,18 @@
    "property_name": "The Jay College Station",
    "address": "106 College Main St, College Station, TX 77840, USA",
    "building_type": "student_housing",
-   "source_id": "src_9df1c0b1",
-   "backend": "entrata_pp",
-   "url": "https://thejaycollegestation.prospectportal.com/college-station/the-jay/student/",
+   "source_id": "src_8bf5f24e",
+   "backend": "lv_fp_ajax",
+   "url": "https://www.thejaycollegestation.com/floorplans/",
    "params": {},
    "detected_rows": 41,
    "detected_priced": 41,
    "detected_at": "2026-11-18",
-   "extractor_type": "dom",
+   "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
    "locked_from": "texas_am_live_verified_2026-11-25",
-   "note": "was a frozen Chrome rescue (data/texas_am/rescues/the-jay-college-station.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
+   "note": "2026-12-18: prospectportal student URL is Cloudflare 403 from this VM. The marketing floor-plans page is lv-master-template; lv_fp_ajax POSTs fp_submit_search and reads the cards. Studios are 'Studio | 1 BA' (no BR)."
   },
   {
    "objectID": "the-callaway-house",
@@ -978,9 +985,9 @@
    "property_name": "Sierra Condos",
    "address": "4306 Old College Rd, Bryan, TX",
    "building_type": "condo",
-   "source_id": "src_303093db",
+   "source_id": "src_a35beaf2",
    "backend": "jsonld_offers",
-   "url": "http://sierracondosbcs.com/floorplans/",
+   "url": "https://www.sierracondosbcs.com/floorplans/",
    "params": {},
    "detected_rows": 5,
    "detected_priced": 3,
@@ -988,7 +995,8 @@
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "2026-12-18: http://sierracondosbcs.com/floorplans/ was reported as Remote end closed connection. The host 301s to https://www.sierracondosbcs.com/floorplans/ (HTTP 200, JSON-LD offers). Pin is the https URL."
   },
   {
    "objectID": "holleman-oaks",
@@ -1433,9 +1441,9 @@
    "property_name": "Canyon Village Apartments",
    "address": "3200 Finfeather Rd, Bryan, TX 77801, USA",
    "building_type": "apartment",
-   "source_id": "src_7971e6ac",
+   "source_id": "src_7ca350e8",
    "backend": "jsonld_offers",
-   "url": "http://www.liveatcanyonvillage.com/floorplans/",
+   "url": "https://www.liveatcanyonvillage.com/floorplans/",
    "params": {},
    "detected_rows": 2,
    "detected_priced": 2,
@@ -1443,7 +1451,8 @@
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "2026-12-18: http://www.liveatcanyonvillage.com/floorplans/ was reported as Remote end closed connection. The host 301s to https://www.liveatcanyonvillage.com/floorplans/ (HTTP 200, JSON-LD offers). Pin is the https URL."
   },
   {
    "objectID": "academic-village",
@@ -1509,6 +1518,7 @@
    "detected_priced": 3,
    "detected_at": "2026-11-25",
    "source_note": "moved off saved HTML 2026-11-25 (live adapter, checked by hand)",
+   "note": "2026-12-18: rents are still on the page ($899 / $999 / $1,149) in Bedrooms/Bathrooms/Sq. Ft./Rent pairs. The line reader looks only three lines past '1 Bedroom / 1 Bath' and missed them. text_plan_live reads the pairs. A second 1-bed diagram (668 sqft) has no rent row.",
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
@@ -1742,8 +1752,8 @@
    "property_name": "Sterling College Station",
    "address": "1300 Harvey Mitchell Pkwy S, College Station, TX 77840, USA",
    "building_type": "apartment",
-   "source_id": "src_b3db0488",
-   "backend": "jonah_detail_json",
+   "source_id": "src_d05741ae",
+   "backend": "jonah_app_json",
    "url": "https://sterlingcollegestation.com/floorplans/",
    "params": {},
    "detected_rows": 11,
@@ -1752,7 +1762,8 @@
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "texas_am_live_verified_2026-11-25"
+   "locked_from": "texas_am_live_verified_2026-11-25",
+   "note": "2026-12-18: jd-fp-data-script-app lists 11 plans with rent_min blank and availability_count 0. The same page prints Starting at $X on each card. jonah_app_json uses that card price only when the JSON rent is empty. units array is empty, so these are plan rows, not apartments."
   },
   {
    "objectID": "the-heights-at-college-station",
@@ -1958,7 +1969,7 @@
    "source_type": "first_party",
    "locked": true,
    "locked_from": "texas_am_live_verified_2026-11-25",
-   "note": "was a frozen Chrome rescue (data/texas_am/rescues/eastmark-apartments.json, captured 2026-11-17); headless entrata_pp works again 2026-12-13"
+   "note": "2026-12-18: conventional portal is HTTP 200 (not 403). Cards are .fp-card with no option table. Price is .current-discounted-price; beds/sqft are .fp-details. Not the Total Monthly Leasing Price markup. 1/office has beds and sqft and no rent."
   },
   {
    "objectID": "fox-meadows-apartments",
@@ -2109,15 +2120,16 @@
    "property_name": "The Lofts at Wolf Pen Creek",
    "address": "1111 Rio Grande Blvd, College Station, TX 77840",
    "building_type": "apartment",
-   "source_id": "src_lofts_wpc_entrata",
-   "backend": "entrata_pp",
-   "url": "https://loftsatwolfpencreekapts.prospectportal.com/college-station/lofts-at-wolf-pen-creek-new/student/",
+   "source_id": "src_6281cea0",
+   "backend": "webflow_fs_floorplans",
+   "url": "https://www.loftsatwolfpen.com/floor-plans",
    "params": {},
    "detected_rows": 59,
    "detected_priced": 59,
    "detected_at": "2026-12-03",
+   "extractor_type": "http",
    "source_type": "first_party",
-   "note": "Entrata portal linked from loftsatwolfpen.com; found by live probe 2026-12-03"
+   "note": "2026-12-18: prospectportal student URL is Cloudflare 403 from this VM. entrata.loftsatwolfpen.com is 404. Marketing floor-plans page is a Webflow CMS list with Classic $ and Renovated $ on each plan (webflow_fs_floorplans). Plan-level, not the old unit-level portal rows."
   },
   {
    "objectID": "university-heights",
