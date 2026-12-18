@@ -872,6 +872,49 @@ def _run_spec(spec, url):
         return []
 
 
+def _card_option_rows(text, params, seen):
+    """One row per priced tier printed after a featured floor-plan card.
+
+    card_head matches the plan line (`The Hoxton 5 BR • 5 BA 1566 SF Starting at $1,519` or `Sold Out`).
+    card_option matches each tier between that card and the next (`The Hoxton Signature, En-Suite $1,549`,
+    `The Stoneleigh 2 Bed Spaces $3,678`). Beds, baths and sqft come from the card. A card with no tier
+    keeps its Starting-at price. The Starting-at figure is not also stored when tiers exist."""
+    heads = list(re.finditer(params["card_head"], text))
+    opt = re.compile(params["card_option"]) if params.get("card_option") else None
+    out = []
+    for i, c in enumerate(heads):
+        end = heads[i + 1].start() if i + 1 < len(heads) else c.end() + int(params.get("card_span") or 2500)
+        span = text[c.start():end]
+        g = {k: (v or "").strip() for k, v in c.groupdict().items()}
+        name = g.get("name") or ""
+        sold = bool(re.search(r"sold out", g.get("status") or "", re.I))
+        tiers = []
+        if opt:
+            for m in opt.finditer(span):
+                og = {k: (v or "").strip() for k, v in m.groupdict().items()}
+                if og.get("name") and og["name"] != name:
+                    continue
+                tiers.append(og)
+        items = tiers or ([{"option": "", "price": g.get("price")}] if g.get("price") else [])
+        for og in items:
+            option = og.get("option") or ""
+            label = f"{name} ({option})" if option else name
+            lo = _num_or_blank(og.get("price"))
+            key = (label, lo, "")
+            if not label or key in seen:
+                continue
+            seen.add(key)
+            note = params.get("note") or ""
+            head = ("card says Sold Out; price is printed in the plan table" if sold and lo != ""
+                    else ("price as printed on the page" if lo != "" else "plan listed with no price"))
+            out.append(HX._row(unit_or_floorplan_label=label, beds=_bed_norm(g.get("beds") or ""),
+                                baths=g.get("baths") or "", sqft=(g.get("sqft") or "").replace(",", ""),
+                                base_rent=lo, price_basis="base" if lo != "" else "",
+                                availability="; ".join(x for x in [head, note] if x),
+                                price_status="listed" if lo != "" else "not_publicly_listed"))
+    return out
+
+
 def text_rows(url, params):
     """Configurable page-text reader for small sites that print prices as prose or simple cards (second-pass sources,
     2026-12-14). Like text_regex (same pattern spec: regex with named groups name / beds / baths / sqft / price /
@@ -899,6 +942,10 @@ def text_rows(url, params):
                           a run of quick reads, Penn State 2026-12-15)
       params.strip_comments  drop <!-- --> before the text is matched. webtext.to_text keeps those comments, and
                           Hendricks / Trout Housing leave old rents there (Penn State 2026-12-18). Off by default.
+      params.card_head / card_option  a featured-card page (Sweetwater homepage, 2026-12-18): card_head names the plan
+                          and its beds/baths/sqft; card_option is each priced tier printed after that card and before
+                          the next one. The card's "Starting at" line is not a second row.
+      pattern.image       floor-plan image URL for that pattern's rows (Lenox bedroom pages).
     fetch "pdf_text" (third pass 2026-12-14): the PDF's text layer (pdftotext -layout), OCR when it has none.
     Rows dedupe on (label, price, price_hi)."""
     if params.get("prefer"):
@@ -928,8 +975,13 @@ def text_rows(url, params):
                 continue
             j = t.find(sec[1], i + len(sec[0])) if len(sec) > 1 and sec[1] else -1
             t = t[i:j] if j > 0 else t[i:]
+        if params.get("card_head"):
+            got = _card_option_rows(t, params, seen)
+            rows.extend(got)
+            if got:
+                continue
         ld = _jsonld_plans(h) if params.get("jsonld_merge") else {}
-        for p in params["patterns"]:
+        for p in params.get("patterns") or []:
             for m in re.finditer(p["pattern"], t, re.I):
                 g = {k: (v or "").strip() for k, v in m.groupdict().items()}
                 name = g.get("name") or p.get("name") or ""
@@ -963,6 +1015,7 @@ def text_rows(url, params):
                                     price_basis=basis if lo != "" else "",
                                     concessions_raw=promo, concessions_type=cc[0], concessions_value=cc[1],
                                     availability="; ".join(x for x in [head, note] if x),
+                                    layout_image_url=p.get("image") or "",
                                     price_status="listed" if lo != "" else "not_publicly_listed"))
     if not rows and params.get("fallback"):
         rows = _run_spec(params["fallback"], url)
