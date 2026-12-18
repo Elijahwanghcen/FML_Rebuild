@@ -1335,11 +1335,14 @@
  },
  {
   "canonical_name": "Tower View Apartments",
-  "aliases": [],
+  "aliases": [
+   "926 E Dean Keeton"
+  ],
   "address": "926 E. Dean Keeton, Austin, TX 78705",
-  "website": "https://www.rentable.co/austin-tx/926-e-dean-keeton",
+  "website": "https://eqre.appfolio.com/listings",
   "website_locked": true,
-  "floorplans_url": "https://www.rentable.co/austin-tx/926-e-dean-keeton",
+  "floorplans_url": "https://eqre.appfolio.com/listings",
+  "manager": "EQ Real Estate, LLC",
   "building_type": "apartment",
   "source_families": [
    "manual",
@@ -1353,8 +1356,9 @@
   "needs_review": true,
   "resolution_status": "ADD",
   "miss_cause": "layouts_only",
-  "locked_backend": "no_public_pricing",
-  "locked_source_id": "src_63"
+  "locked_backend": "appfolio_listings",
+  "locked_source_id": "src_63",
+  "note": "2026-12-18: already in the catalog as tower-view-apartments. rentable.co is not the website. EQ Real Estate has no building page; the rent source is eqre.appfolio.com matched to 926 E. Dean Keeton, not 924 (Red River Place). Roster pin matches Red River's footprint centroid; OSM names this building at 926. No property photos yet. pin_lat/pin_lng here are the campus-center fallback, not a verified building pin."
  },
  {
   "canonical_name": "Preservation Square",

@@ -1,0 +1,4 @@
+{
+  "_comment": "Live UT listing id for a renamed canonical name. emit_flat_units uses this instead of slugify(canonical_name), so the discrepancy updater updates the existing listing. UT has no publish/rmr_ids.json; a new slug is a new building. Do not drop a pin without Elijah confirming the live listing can be hidden.",
+  "1883 at Cameron & Montgomery House": "1883-at-cameron-house"
+}
