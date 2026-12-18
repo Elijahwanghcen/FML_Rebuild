@@ -18,6 +18,16 @@ const { chromium } = require('playwright');
   try {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
     await page.waitForTimeout(3500);
+    // Opt-in. A SiteGround check that a browser clears on its own needs the floor-plan node, not a 3.5 s dump.
+    // Unset, this is the same 3.5 s wait as before. An interactive "complete the captcha" page is left as-is.
+    const sel = process.env.RENDER_SELECTOR || '';
+    const extra = parseInt(process.env.RENDER_WAIT_MS || '0', 10);
+    if (sel) {
+      try { await page.waitForSelector(sel, { timeout: extra || 25000 }); } catch (e) { /* dump whatever loaded */ }
+      await page.waitForTimeout(800);
+    } else if (extra) {
+      await page.waitForTimeout(extra);
+    }
     for (let i = 0; i < 4; i++) { await page.mouse.wheel(0, 2500); await page.waitForTimeout(500); }
     require('fs').writeFileSync(out, await page.content());
   } catch (e) { console.error('ERR', e.message); process.exitCode = 2; }
