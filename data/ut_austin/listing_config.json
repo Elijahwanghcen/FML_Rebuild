@@ -1493,13 +1493,18 @@
    "address": "4003 Red River Street, Austin, TX 78751",
    "building_type": "apartment",
    "source_id": "src_4d4220ac",
-   "backend": "rentcafe_ysi",
+   "backend": "rentcafe_inline",
+   "extractor_type": "http",
    "url": "https://www.north40apts.com/floorplans",
-   "params": {},
+   "params": {
+    "html_files": [
+     "data/ut_austin/chrome_pages/north-40.html"
+    ]
+   },
    "detected_rows": 1,
    "detected_priced": 1,
    "detected_at": "2026-11-30",
-   "source_note": "moved off saved HTML 2026-11-30 (live adapter, checked by hand) - headless gets the RentCafe wall; needs a Chrome rescue or profile solve",
+   "source_note": "2026-12-18: RentCafe 403s a plain HTTP fetch from this box. The checked-in Chrome capture data/ut_austin/chrome_pages/north-40.html is repo-relative; a /Users/elijahwangchen/FML_rebuild/ prefix is rewritten onto this checkout. rentcafe_inline reads that file. Do not point html_files at a raw snapshot.",
    "rmr_listing_id": "north-40"
   },
   {
@@ -1808,7 +1813,7 @@
    "source_type": "first_party",
    "locked": true,
    "locked_from": "fml_data_properties_config",
-   "note": "2026-12-18: the operator merged 1883 at Montgomery House into this community. https://www.1883atx.com/austin/1883-at-montgomery/student/ is 404. Official name is 1883 at Cameron & Montgomery House at 2707 Rio Grande (https://www.1883atx.com/). property_name stays 1883 at Cameron House so this pin's objectID stays 1883-at-cameron-house, the live listing id. catalog_object_ids.json pins the new canonical name to that same id. Retired source_id b4_18. Do not add a second building. Listing rows are combined by the scrape, not here."
+   "note": "2026-12-18: the operator merged 1883 at Montgomery House into this community. https://www.1883atx.com/austin/1883-at-montgomery/student/ is 404. Official name is 1883 at Cameron & Montgomery House at 2707 Rio Grande (https://www.1883atx.com/). property_name stays 1883 at Cameron House so this pin's objectID stays 1883-at-cameron-house, the live listing id. catalog_object_ids.json pins the new canonical name to that same id. Retired source_id b4_18. Do not add a second building. Listing rows are combined by the scrape, not here. The student page prices plans as Total Monthly Leasing Price; entrata_pp keeps that on total_price_with_mandatory_fees (price_basis total) and convert() still emits a priced row."
   },
   {
    "objectID": "2400-nueces",
