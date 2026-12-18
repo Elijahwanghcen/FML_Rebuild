@@ -37,7 +37,9 @@ Third pass (ASU / UCF / OSU, 2026-12-14):
 | mri_prospectconnect | MRI ProspectConnect availability search (POST /Search/Search): unit types, monthly rent range, plan image |
 | text_rows (added) | fetch "pdf_text" (PDF text layer, OCR fallback) and params.pdf_link (follow the site's link to the PDF) |
 """
+import csv
 import html as _html
+import io
 import json
 import re
 
@@ -702,6 +704,19 @@ def _linked_pdf(page_url, rx):
     return ""
 
 
+def _saved_html(params):
+    """First existing params.html_files page. Repo-relative and Mac checkout paths resolve here.
+    A missing file returns None so the caller uses the live fetch. Checked-in chrome_pages captures
+    are how a SecureCafe floor-plans page is read when plain HTTP is 403 and headless Chrome stays
+    on the interstitial (DTN, Michigan State, 2026-12-18)."""
+    from listing_post import resolve_repo_file
+    for f in params.get("html_files") or []:
+        path = resolve_repo_file(f)
+        if _os.path.exists(path):
+            return open(path, errors="replace").read()
+    return None
+
+
 def _page_text(u, params):
     from webtext import to_text
     mode = params.get("fetch") or "http"
@@ -709,7 +724,10 @@ def _page_text(u, params):
         return _pdf_ocr_text(u, params.get("pdf_first_page"), params.get("pdf_last_page")), ""
     if mode == "pdf_text":         # third pass 2026-12-14: PDF with a text layer (OCR only when it has none)
         return " ".join(_pdf_text(u, params.get("pdf_first_page"), params.get("pdf_last_page")).split()), ""
-    if mode == "render":
+    saved = _saved_html(params)
+    if saved is not None:
+        h = saved
+    elif mode == "render":
         h = _rendered(u)
     elif mode == "clean":          # one plain load through render_clean.js (no saved cookies); a refusal or bot check raises (FIU 2026-12-16)
         h = _clean_page(u)
@@ -717,6 +735,9 @@ def _page_text(u, params):
         h = _fetch_or_render(u, params.get("need") or "<")
     else:
         h = HX.fetch(u)
+    if params.get("strip_comments"):
+        # Visitors do not see <!-- -->. Hendricks and Trout Housing keep old unit tables there.
+        h = re.sub(r"<!--.*?-->", " ", h or "", flags=re.S)
     t = " ".join(to_text(h or "", keep_links=bool(params.get("keep_links")), limit=400000).split())
     return t, h or ""
 
@@ -759,6 +780,9 @@ def text_rows(url, params):
     price_hi / concession, run over the page text with whitespace collapsed), plus what those sources needed:
       params.fetch        "http" (default), "render" (shared browser), "auto" (HTTP, rendered page on 403 or when
                           params.need is missing) or "pdf_ocr" (pdftoppm + tesseract on a PDF with no text layer)
+      params.html_files   checked-in HTML (data/<campus>/chrome_pages/<slug>.html). When a file exists it is
+                          read and the live fetch is skipped. RentCafe SecureCafe floor plans 403 a plain
+                          request, and headless Chrome can stay on the interstitial (DTN, 2026-12-18)
       params.keep_links   keep markdown links in the text, so a pattern can anchor on a card's href
       params.urls         several pages (one plan per page); params.section = [start, end] cuts the text
       pattern.label       format string over the groups ("{name} — Upgrade"); pattern.beds/baths/name fill blanks
@@ -774,6 +798,8 @@ def text_rows(url, params):
                           it links to is read instead (with fetch "pdf_text" or "pdf_ocr"); no such link raises
       params.delay_s      seconds between requests to this host inside one run (a Duda site reset every connection for hours after
                           a run of quick reads, Penn State 2026-12-15)
+      params.strip_comments  drop <!-- --> before the text is matched. webtext.to_text keeps those comments, and
+                          Hendricks / Trout Housing leave old rents there (Penn State 2026-12-18). Off by default.
     fetch "pdf_text" (third pass 2026-12-14): the PDF's text layer (pdftotext -layout), OCR when it has none.
     Rows dedupe on (label, price, price_hi)."""
     if params.get("prefer"):
@@ -1648,22 +1674,57 @@ for _f in (sierra_idx_feed, appfolio_units, propertyware_listings, sevenrent_uni
     HX.EXTRACTORS.setdefault(_f.__name__, _f)
 
 
-def realpage_oll(url, params):
-    """RealPage Online Leasing floor-plan search (oll-leasing.<pmc>.com/oll/?siteId=N#!/oll/search-floorplan; The Deco,
-    OSU 2026-12-14, Loft Living). Angular app behind DataDome that takes 20-60 s to draw; plain HTTP and render.js get
-    "Loading...", so dom_realpage_oll.js waits for the cards in the shared scrape Chrome (which passes the DataDome
-    interstitial on its own; never solve a CAPTCHA). One row per plan: name, beds | baths | sqft, "$X*" or "$X - $Y*"
-    (advertised from / range for the move-in date the app defaults to), "(N) Available" or "Check Availability", and the
-    plan image (capi.myleasestar.com/v2/dimg/<id>/320x320 -> 1000x1000). Plans with no image show "Image not found"."""
-    import os, subprocess
-    from pathlib import Path
-    npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
-    r = subprocess.run(["node", str(Path(__file__).resolve().parent / "dom_realpage_oll.js"), url], capture_output=True,
-                       text=True, timeout=200, env={**os.environ, "NODE_PATH": npm_root})
-    try:
-        cards = json.loads(r.stdout or "[]")
-    except ValueError:
-        cards = []
+_OLL_CARD_RE = re.compile(
+    r"(?is)<h6[^>]*>\s*([^<]+?)\s*</h6>\s*"
+    r"<p[^>]*>\s*([^<]*?sq\s*ft[^<]*)\s*</p>\s*"
+    r"<small[^>]*>\s*([^<]*\$[\d,]+[^<]*)\s*</small>"
+)
+
+
+def _realpage_oll_capture(params):
+    """Rendered OLL HTML from params.page_file or params.html_files.
+
+    oll-leasing answers Akamai 403 (Access Denied) to plain HTTP from this box. A checked-in
+    chrome_pages capture is the page the shared Chrome already drew. Returns "" when no such
+    file is present, so a pin with empty params still opens dom_realpage_oll.js."""
+    import os
+    from listing_post import resolve_repo_file
+    params = params or {}
+    paths = []
+    page = params.get("page_file")
+    if isinstance(page, str) and page.strip():
+        paths.append(page)
+    for f in params.get("html_files") or []:
+        if isinstance(f, str) and f.strip() and f not in paths:
+            paths.append(f)
+    for f in paths:
+        path = resolve_repo_file(f)
+        if not os.path.exists(path):
+            continue
+        text = open(path, errors="replace").read()
+        if "sq ft" in text and "$" in text and ("fp-card" in text or "Check Availability" in text):
+            return text
+    return ""
+
+
+def _realpage_oll_cards_from_html(html):
+    """Same card fields dom_realpage_oll.js reads, from a saved render: h6 name, beds/baths/sqft line,
+    $X* or $X - $Y*, (N) Available or Check Availability, and the dimg background URL."""
+    cards = []
+    for m in _OLL_CARD_RE.finditer(html or ""):
+        name, info, price = (" ".join(x.split()) for x in m.groups())
+        before = (html or "")[max(0, m.start() - 4000):m.start()]
+        after = (html or "")[m.end():m.end() + 2500]
+        imgs = re.findall(r"https://capi\.myleasestar\.com/v2/dimg/\d+/\d+x\d+/\d+\.jpg", before)
+        avail_m = re.search(r"(?is)<button[^>]*>\s*(\(\d+\)\s*Available|Check Availability)\s*</button>", after)
+        cards.append({"name": name, "info": info, "price": price,
+                      "avail": " ".join(avail_m.group(1).split()) if avail_m else "",
+                      "img": imgs[-1] if imgs else ""})
+    return cards
+
+
+def _realpage_oll_rows(cards, params):
+    params = params or {}
     rows = []
     for c in cards:
         info, ptxt = c.get("info") or "", c.get("price") or ""
@@ -1679,6 +1740,33 @@ def realpage_oll(url, params):
                                                                "price subject to change (RealPage OLL)", params.get("note") or ""] if x),
                             layout_image_url=img, price_status="listed" if ps else "not_publicly_listed"))
     return rows
+
+
+def _realpage_oll_live_cards(url):
+    import os, subprocess
+    from pathlib import Path
+    npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
+    r = subprocess.run(["node", str(Path(__file__).resolve().parent / "dom_realpage_oll.js"), url], capture_output=True,
+                       text=True, timeout=200, env={**os.environ, "NODE_PATH": npm_root})
+    try:
+        return json.loads(r.stdout or "[]")
+    except ValueError:
+        return []
+
+
+def realpage_oll(url, params):
+    """RealPage Online Leasing floor-plan search (oll-leasing.<pmc>.com/oll/?siteId=N#!/oll/search-floorplan; The Deco,
+    OSU 2026-12-14, Loft Living). Angular app behind DataDome that takes 20-60 s to draw; plain HTTP and render.js get
+    "Loading..." or, from this box, Akamai 403 Access Denied. A checked-in chrome_pages capture
+    (params.html_files or params.page_file, repo-relative) is parsed in place and the live URL is not requested.
+    With no capture, dom_realpage_oll.js waits for the cards in the shared scrape Chrome (which passes the DataDome
+    interstitial on its own; never solve a CAPTCHA). One row per plan: name, beds | baths | sqft, "$X*" or "$X - $Y*"
+    (advertised from / range for the move-in date the app defaults to), "(N) Available" or "Check Availability", and the
+    plan image (capi.myleasestar.com/v2/dimg/<id>/320x320 -> 1000x1000). Plans with no image show "Image not found"."""
+    params = params or {}
+    saved = _realpage_oll_capture(params)
+    cards = _realpage_oll_cards_from_html(saved) if saved else _realpage_oll_live_cards(url)
+    return _realpage_oll_rows(cards, params)
 
 
 HX.EXTRACTORS.setdefault("realpage_oll", realpage_oll)
@@ -3040,6 +3128,84 @@ def rentable_units(url, params):
 
 
 HX.EXTRACTORS["rentable_units"] = rentable_units
+
+
+def livelease_rows_from_csv(text):
+    """Rows from the unit table baked into a LiveLease bundle.
+
+    The Dime widget (livelease-dime.web.app, 2026-12-18) does not render prices into the HTML shell.
+    The Vite bundle holds one CSV template: rent is the number the UI shows, currentSubState Occupied is
+    hidden, and recurringCharges is not added to that rent. Header cells are trimmed the same way the
+    bundle's CSV parser trims them."""
+    reader = csv.reader(io.StringIO((text or "").strip()))
+    try:
+        header = [h.strip() for h in next(reader)]
+    except StopIteration:
+        return []
+    rows = []
+    for rec in reader:
+        if not any(c.strip() for c in rec):
+            continue
+        d = {header[i]: (rec[i].strip() if i < len(rec) else "") for i in range(len(header))}
+        if d.get("currentSubState", "").lower() == "occupied":
+            continue
+        rent = _num_or_blank(d.get("rent"))
+        if rent == "":
+            continue
+        name = d.get("name") or d.get("id") or ""
+        avail = d.get("available") or ""
+        feat = d.get("features") or ""
+        note = "; ".join(x for x in [f"available {avail}" if avail else "", feat] if x)
+        rows.append(HX._row(
+            unit_or_floorplan_label=f"Unit {name}",
+            beds=_bed_norm(d.get("bedrooms") or ""),
+            baths=d.get("bathrooms") or "",
+            sqft=(d.get("sqft") or "").replace(",", ""),
+            base_rent=rent, price_basis="listed_unit",
+            availability=note or "listed unit",
+            price_status="listed"))
+    return rows
+
+
+def _livelease_csv_text(js):
+    m = re.search(r"`(id\s*,name\s*,line,type,floor,currentState[\s\S]*?)`", js or "")
+    if not m:
+        raise RuntimeError("livelease bundle has no unit CSV")
+    return m.group(1)
+
+
+def livelease_csv(url, params):
+    """UrbanMix LiveLease shell (The Dime). Fetch the HTML, then the /assets/index-*.js module it points at,
+    and read the unit CSV in that module. One plain HTTP pair. No browser."""
+    from urllib.parse import urljoin
+    html = HX.fetch(url)
+    m = re.search(r'src="([^"]*?/assets/index-[^"]+\.js)"', html or "")
+    if not m:
+        raise RuntimeError(f"livelease page has no bundle: {url}")
+    js = HX.fetch(urljoin(url, m.group(1)))
+    rows = livelease_rows_from_csv(_livelease_csv_text(js))
+    if not rows:
+        return [_no_listings(params.get("empty_label") or "page loaded; no apartment of this building is listed today")]
+    return rows
+
+
+HX.EXTRACTORS["livelease_csv"] = livelease_csv
+
+
+def sightmap_priced(url, params):
+    """SightMap units that actually carry a rent.
+
+    The Ludlow's map (2026-12-18) lists the whole unit stack with price, display_price, and available_on
+    null on every unit. The stock sightmap reader would emit one unpriced row per unit. Keep priced units
+    only; when none have a rent, one '(no active listings)' row."""
+    rows = HX.sightmap(url, params)
+    priced = [r for r in rows if r.get("price_status") == "listed" and r.get("base_rent") not in ("", None)]
+    if priced:
+        return priced
+    return [_no_listings(params.get("empty_label") or "feed loaded; no apartment is listed with a rent today")]
+
+
+HX.EXTRACTORS["sightmap_priced"] = sightmap_priced
 
 
 def university_partners_rows(html, url, params):

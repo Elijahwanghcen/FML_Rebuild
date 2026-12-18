@@ -132,12 +132,19 @@
    "address": "323 E Veterans Way Tempe, AZ 85281",
    "building_type": "apartment",
    "source_id": "src_6b631632",
-   "backend": "ion_wp",
+   "backend": "ion_wp_rates",
    "url": "https://uhtempe.com/rates-floorplans",
-   "params": {},
-   "detected_rows": 12,
-   "detected_priced": 12,
-   "detected_at": "2026-12-14"
+   "params": {
+    "html_files": [
+     "data/arizona_state/chrome_pages/university-house-tempe.html"
+    ]
+   },
+   "detected_rows": 17,
+   "detected_priced": 17,
+   "detected_at": "2026-12-18",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "note": "2026-12-18: plain HTTP is a SiteGround check. Box Chrome saved the rates page with that check already cleared (no CAPTCHA, no Robot Challenge Screen). ion_wp_rates reads the checked-in capture. Current rates $675-$1,525; the 1-bedroom card still shows a struck $1,625."
   },
   {
    "objectID": "vertex-apartments",
