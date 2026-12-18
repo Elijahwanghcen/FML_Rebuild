@@ -1171,10 +1171,86 @@ def test_purdue_batch_pins():
         ("Efficiency A", "1,594", "1,644", "0"),
     ]
     assert "Empty heading" not in json.dumps(edge["params"])
-    # interactive checkbox: the pin stays on the building's own floor-plans page
     aviada = by["aviada"]
     assert aviada["backend"] == "text_rows"
     assert aviada["url"] == "https://www.aviadaapts.com/floor-plans/"
+    assert aviada["params"]["html_files"] == ["data/purdue/chrome_pages/aviada.html"]
+
+
+# name -> beds, baths, sqft, starting rent. Studios are beds 0.
+AVIADA_PLANS = {
+    "Cockpit": ("0", "1", "499", 1309),
+    "Elevation": ("0", "1", "499", 1349),
+    "Cargo": ("0", "1", "499", 1599),
+    "Airframe": ("0", "1", "499", 1649),
+    "Engine": ("1", "1", "677", 1615),
+    "Flightpath": ("1", "1", "677", 1650),
+    "Jetstream": ("1", "1", "723", 1750),
+    "Rudder": ("1", "1", "815", 1800),
+    "Propeller": ("1", "1", "815", 1819),
+    "Stabilizer": ("2", "2", "1027", 2000),
+    "Tailwind": ("2", "2", "1063", 2050),
+    "Turbine": ("2", "2", "1137", 2150),
+}
+
+
+def _assert_aviada_rows(rows):
+    priced = [r for r in rows if r.get("base_rent") not in ("", None)]
+    by = {r["unit_or_floorplan_label"]: r for r in priced}
+    assert set(by) == set(AVIADA_PLANS)
+    assert len(priced) == 12
+    rents = []
+    for name, (beds, baths, sqft, price) in AVIADA_PLANS.items():
+        r = by[name]
+        assert r["beds"] == beds and r["baths"] == baths and r["sqft"] == sqft
+        assert r["base_rent"] == price and r["price_basis"] == "advertised_from"
+        assert r["price_status"] == "listed"
+        rents.append(price)
+    assert min(rents) == 1309 and max(rents) == 2150
+
+
+def test_aviada_chrome_page():
+    """Box Chrome saved the RentPress floor plans with no checkbox. text_rows reads that file
+    and does not open the live URL (429, then Confirm you are human)."""
+    import listing_adapters_extra as X
+    from locked_scrape import scrape_property
+    rel = "data/purdue/chrome_pages/aviada.html"
+    mac = "/Users/elijahwangchen/FML_rebuild/" + rel
+    page = (ROOT / rel).read_text(errors="replace")
+    assert "Confirm you are human" not in page and "I am human" not in page
+    assert is_checked_in_chrome_page(rel) and is_checked_in_chrome_page(mac)
+    cfg = json.loads((ROOT / "data/purdue/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "aviada")
+    assert pin["backend"] == "text_rows" and pin["extractor_type"] == "http"
+    assert pin["params"]["html_files"] == [rel]
+    assert "fetch" not in pin["params"]
+    assert not saved_html_banned(pin)
+    assert resolve_repo_file(mac) == str(ROOT / rel)
+    called = []
+    real_fetch, real_rendered = X.HX.fetch, X._rendered
+
+    def _boom(*a, **k):
+        called.append(a[:1])
+        raise AssertionError("live fetch")
+
+    X.HX.fetch = _boom
+    X._rendered = _boom
+    try:
+        rows = X.text_rows(pin["url"], LA._abs_params({"html_files": [mac], **{k: v for k, v in pin["params"].items() if k != "html_files"}}))
+        scraped, status, ok = scrape_property(pin)
+        assert called == []
+        missing = X.text_rows(pin["url"], {
+            "html_files": ["data/purdue/chrome_pages/aviada-missing.html"],
+            "fetch": "render",
+            "patterns": pin["params"]["patterns"],
+            "price_basis": "advertised_from",
+        })
+    finally:
+        X.HX.fetch, X._rendered = real_fetch, real_rendered
+    assert called == [] and missing == []
+    _assert_aviada_rows(rows)
+    assert status == "ok" and ok is True
+    _assert_aviada_rows(scraped)
 
 
 def test_arizona_state_campus_and_fixed_pins():
