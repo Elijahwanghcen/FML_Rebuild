@@ -1648,22 +1648,57 @@ for _f in (sierra_idx_feed, appfolio_units, propertyware_listings, sevenrent_uni
     HX.EXTRACTORS.setdefault(_f.__name__, _f)
 
 
-def realpage_oll(url, params):
-    """RealPage Online Leasing floor-plan search (oll-leasing.<pmc>.com/oll/?siteId=N#!/oll/search-floorplan; The Deco,
-    OSU 2026-12-14, Loft Living). Angular app behind DataDome that takes 20-60 s to draw; plain HTTP and render.js get
-    "Loading...", so dom_realpage_oll.js waits for the cards in the shared scrape Chrome (which passes the DataDome
-    interstitial on its own; never solve a CAPTCHA). One row per plan: name, beds | baths | sqft, "$X*" or "$X - $Y*"
-    (advertised from / range for the move-in date the app defaults to), "(N) Available" or "Check Availability", and the
-    plan image (capi.myleasestar.com/v2/dimg/<id>/320x320 -> 1000x1000). Plans with no image show "Image not found"."""
-    import os, subprocess
-    from pathlib import Path
-    npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
-    r = subprocess.run(["node", str(Path(__file__).resolve().parent / "dom_realpage_oll.js"), url], capture_output=True,
-                       text=True, timeout=200, env={**os.environ, "NODE_PATH": npm_root})
-    try:
-        cards = json.loads(r.stdout or "[]")
-    except ValueError:
-        cards = []
+_OLL_CARD_RE = re.compile(
+    r"(?is)<h6[^>]*>\s*([^<]+?)\s*</h6>\s*"
+    r"<p[^>]*>\s*([^<]*?sq\s*ft[^<]*)\s*</p>\s*"
+    r"<small[^>]*>\s*([^<]*\$[\d,]+[^<]*)\s*</small>"
+)
+
+
+def _realpage_oll_capture(params):
+    """Rendered OLL HTML from params.page_file or params.html_files.
+
+    oll-leasing answers Akamai 403 (Access Denied) to plain HTTP from this box. A checked-in
+    chrome_pages capture is the page the shared Chrome already drew. Returns "" when no such
+    file is present, so a pin with empty params still opens dom_realpage_oll.js."""
+    import os
+    from listing_post import resolve_repo_file
+    params = params or {}
+    paths = []
+    page = params.get("page_file")
+    if isinstance(page, str) and page.strip():
+        paths.append(page)
+    for f in params.get("html_files") or []:
+        if isinstance(f, str) and f.strip() and f not in paths:
+            paths.append(f)
+    for f in paths:
+        path = resolve_repo_file(f)
+        if not os.path.exists(path):
+            continue
+        text = open(path, errors="replace").read()
+        if "sq ft" in text and "$" in text and ("fp-card" in text or "Check Availability" in text):
+            return text
+    return ""
+
+
+def _realpage_oll_cards_from_html(html):
+    """Same card fields dom_realpage_oll.js reads, from a saved render: h6 name, beds/baths/sqft line,
+    $X* or $X - $Y*, (N) Available or Check Availability, and the dimg background URL."""
+    cards = []
+    for m in _OLL_CARD_RE.finditer(html or ""):
+        name, info, price = (" ".join(x.split()) for x in m.groups())
+        before = (html or "")[max(0, m.start() - 4000):m.start()]
+        after = (html or "")[m.end():m.end() + 2500]
+        imgs = re.findall(r"https://capi\.myleasestar\.com/v2/dimg/\d+/\d+x\d+/\d+\.jpg", before)
+        avail_m = re.search(r"(?is)<button[^>]*>\s*(\(\d+\)\s*Available|Check Availability)\s*</button>", after)
+        cards.append({"name": name, "info": info, "price": price,
+                      "avail": " ".join(avail_m.group(1).split()) if avail_m else "",
+                      "img": imgs[-1] if imgs else ""})
+    return cards
+
+
+def _realpage_oll_rows(cards, params):
+    params = params or {}
     rows = []
     for c in cards:
         info, ptxt = c.get("info") or "", c.get("price") or ""
@@ -1679,6 +1714,33 @@ def realpage_oll(url, params):
                                                                "price subject to change (RealPage OLL)", params.get("note") or ""] if x),
                             layout_image_url=img, price_status="listed" if ps else "not_publicly_listed"))
     return rows
+
+
+def _realpage_oll_live_cards(url):
+    import os, subprocess
+    from pathlib import Path
+    npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
+    r = subprocess.run(["node", str(Path(__file__).resolve().parent / "dom_realpage_oll.js"), url], capture_output=True,
+                       text=True, timeout=200, env={**os.environ, "NODE_PATH": npm_root})
+    try:
+        return json.loads(r.stdout or "[]")
+    except ValueError:
+        return []
+
+
+def realpage_oll(url, params):
+    """RealPage Online Leasing floor-plan search (oll-leasing.<pmc>.com/oll/?siteId=N#!/oll/search-floorplan; The Deco,
+    OSU 2026-12-14, Loft Living). Angular app behind DataDome that takes 20-60 s to draw; plain HTTP and render.js get
+    "Loading..." or, from this box, Akamai 403 Access Denied. A checked-in chrome_pages capture
+    (params.html_files or params.page_file, repo-relative) is parsed in place and the live URL is not requested.
+    With no capture, dom_realpage_oll.js waits for the cards in the shared scrape Chrome (which passes the DataDome
+    interstitial on its own; never solve a CAPTCHA). One row per plan: name, beds | baths | sqft, "$X*" or "$X - $Y*"
+    (advertised from / range for the move-in date the app defaults to), "(N) Available" or "Check Availability", and the
+    plan image (capi.myleasestar.com/v2/dimg/<id>/320x320 -> 1000x1000). Plans with no image show "Image not found"."""
+    params = params or {}
+    saved = _realpage_oll_capture(params)
+    cards = _realpage_oll_cards_from_html(saved) if saved else _realpage_oll_live_cards(url)
+    return _realpage_oll_rows(cards, params)
 
 
 HX.EXTRACTORS.setdefault("realpage_oll", realpage_oll)
