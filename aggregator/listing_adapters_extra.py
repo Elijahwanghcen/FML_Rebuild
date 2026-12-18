@@ -797,10 +797,12 @@ def equity_units(url, params):
             if label in labels:
                 label = f"{label}, unit {unit.get('UnitId')}"
             labels.add(label)
+            img = str(unit.get("Floorplan") or unit.get("UNITFLOORPLAN") or "").strip()
             rows.append(HX._row(
                 unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=price,
                 price_basis=basis if price != "" else "",
                 availability=note if price != "" else "plan listed with no price",
+                layout_image_url=img,
                 price_status="listed" if price != "" else "not_publicly_listed"))
     return rows
 

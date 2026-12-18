@@ -1085,6 +1085,105 @@ def rentcafe_heading_rows(text):
     return rows
 
 
+_FP_CONTAINER = re.compile(r'<div\b[^>]*\bid="fp-container-\d+"[^>]*>', re.I)
+_DIV_TOKEN = re.compile(r"<div\b|</div>", re.I)
+
+
+def _fp_container_blocks(h):
+    """Each #fp-container-N element. Div depth closes the card so the last one does not swallow the footer."""
+    blocks = []
+    for start in _FP_CONTAINER.finditer(h or ""):
+        depth = 0
+        for tok in _DIV_TOKEN.finditer(h, start.start()):
+            if tok.group(0).lower().startswith("<div"):
+                depth += 1
+            else:
+                depth -= 1
+                if depth == 0:
+                    blocks.append(h[start.start():tok.end()])
+                    break
+    return blocks
+
+
+def _saved_capture(params):
+    """First existing params.html_files page. None when the pin lists no files.
+
+    "" when it lists files and none are on disk: that is not a reason to open the
+    live URL. The Lyric's host answers Cloudflare 403, and headless Chrome stays
+    on Performing security verification."""
+    from listing_post import resolve_repo_file
+    files = (params or {}).get("html_files") or []
+    if not files:
+        return None
+    for f in files:
+        path = resolve_repo_file(f)
+        if os.path.exists(path):
+            return open(path, errors="replace").read()
+    return ""
+
+
+def rentcafe_shown_cards(url, params):
+    """RentCafe floor-plan cards from a box Chrome capture (The Lyric, 2026-12-18).
+
+    The rent is the visible bold line (`Starting at $1,650.00`). A card that says
+    `Call for details` stays unpriced: `setGA4Cookie(...)` and `data-floorplan-price`
+    on that card are not the public rent. Sqft `475- to 491` keeps 475. When
+    params.html_files is set, the live URL is not requested, including when the
+    path is missing.
+    """
+    import html as _h
+    page = _saved_capture(params)
+    if not page:
+        return []
+    title = re.search(r"<title>([^<]*)", page, re.I)
+    head = ((title.group(1) if title else "") + " " + page[:1500])
+    if re.search(r"just a moment|performing security verification|cf-challenge|attention required", head, re.I):
+        return []
+    rows = []
+    for block in _fp_container_blocks(page):
+        nm = re.search(r'<h2[^>]*class="[^"]*card-title[^"]*"[^>]*>([\s\S]*?)</h2>', block, re.I)
+        if not nm:
+            continue
+        name = re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", nm.group(1)))).strip()
+        if not name:
+            continue
+        bed = re.search(r'class="[^"]*\bnu-bed\b[^"]*"[^>]*>\s*</span>\s*(?:(\d+)|Studio)\b', block, re.I)
+        baths = re.search(r'class="[^"]*\bnu-bathroom\b[^"]*"[^>]*>\s*</span>\s*([\d.]+)', block, re.I)
+        sq = re.search(
+            r'class="[^"]*\bnu-area\b[^"]*"[^>]*>\s*</span>\s*([\d,]+)'
+            r'(?:\s*-\s*(?:<span[^>]*>\s*to\s*</span>\s*)?[\d,]+)?\s*Sq',
+            block, re.I)
+        shown = re.search(r'class="font-weight-bold\s+mb-1 text-md"[^>]*>\s*([^<]+)', block, re.I)
+        shown_txt = (shown.group(1) if shown else "").strip()
+        price = HX._num(shown_txt) if "$" in shown_txt else ""
+        if price != "" and price < HX.MIN_PLAUSIBLE_RENT:
+            price = ""
+        avail_n = re.search(r'class="fp-availability"[^>]*>\s*(\d+)\s*Available', block, re.I)
+        if price == "":
+            availability = "card shows no price (call for details)"
+        elif avail_n:
+            availability = f"{avail_n.group(1)} available"
+        else:
+            availability = "starting price on the card"
+        img = re.search(r'<img[^>]+src="(https://resource\.rentcafe\.com/[^"]+)"', block, re.I)
+        if bed and bed.group(1):
+            beds = bed.group(1)
+        elif bed or re.search(r"\bstudio\b", name, re.I):
+            beds = "0"
+        else:
+            beds = ""
+        rows.append(HX._row(
+            unit_or_floorplan_label=name, beds=beds, baths=baths.group(1) if baths else "",
+            sqft=sq.group(1).replace(",", "") if sq else "",
+            base_rent=price, price_basis="base" if price != "" else "",
+            availability=availability, layout_image_url=img.group(1) if img else "",
+            price_status="listed" if price != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["rentcafe_shown_cards"] = rentcafe_shown_cards
+
+
 def rentcafe_fee_buttons(h):
     """FML_scraper rentcafe_ysi fallback: sites without ysi.floorplansList put base / mandatory fee / total on each
     card's fee-breakdown button (a.show-inclusive-fee-button data-fp_base_charge / _inclusive_charge / _total_charge).

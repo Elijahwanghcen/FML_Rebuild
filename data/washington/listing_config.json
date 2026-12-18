@@ -3273,14 +3273,19 @@
    "address": "215 10th Ave E, Seattle, WA 98102",
    "building_type": "apartment",
    "source_id": "src_b3853aa7",
-   "backend": "rentcafe_cards",
+   "backend": "rentcafe_shown_cards",
    "url": "https://www.thelyriccapitolhill.com/floorplans",
-   "params": {},
-   "extractor_type": "dom",
+   "params": {
+    "html_files": [
+     "data/washington/chrome_pages/the-lyric.html"
+    ]
+   },
+   "extractor_type": "http",
    "source_type": "first_party_site",
    "locked": true,
-   "locked_from": "washington_live_verified_2026-12-15",
-   "note": "property's own site"
+   "locked_from": "washington_chrome_capture_2026-12-18",
+   "note": "property's own site",
+   "source_note": "2026-12-18: plain HTTP is Cloudflare 403 and headless Chrome stays on Performing security verification. Box Chrome loaded https://www.thelyriccapitolhill.com/floorplans with no CAPTCHA and no checkbox. rentcafe_shown_cards reads data/washington/chrome_pages/the-lyric.html and does not fetch. Starting at is the rent. Call for details stays unpriced (a tour cookie is not a rent). Studio A1 sqft 475- to 491 keeps 475."
   },
   {
    "objectID": "lane-apartments",
