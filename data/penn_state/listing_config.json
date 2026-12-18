@@ -2258,7 +2258,7 @@
    "property_name": "123 W Nittany Ave",
    "address": "123 W Nittany Ave, State College, PA",
    "building_type": "apartment",
-   "source_id": "src_7e29d26a",
+   "source_id": "src_d9b57748",
    "backend": "text_rows",
    "url": "http://www.noahsarkinvestments.com/properties.html",
    "params": {
@@ -2268,7 +2268,8 @@
       "label": "{beds} Bedroom / {baths} Bath"
      }
     ],
-    "note": "layout named on the manager's property list"
+    "note": "layout named on the manager's property list",
+    "strip_comments": true
    },
    "extractor_type": "http",
    "source_type": "first_party_site",
@@ -3576,7 +3577,7 @@
    "property_name": "Marvin Gardens",
    "address": "211 Easterly Pkwy, State College, PA",
    "building_type": "apartment",
-   "source_id": "src_7e828311",
+   "source_id": "src_e2fad54c",
    "backend": "text_rows",
    "url": "http://www.noahsarkinvestments.com/availability.html",
    "params": {
@@ -3586,7 +3587,8 @@
       "label": "{beds} Bedroom / {baths} Bath"
      }
     ],
-    "note": "whole unit; on the manager's current availability page"
+    "note": "whole unit; on the manager's current availability page",
+    "strip_comments": true
    },
    "extractor_type": "http",
    "source_type": "first_party_site",
@@ -3861,7 +3863,7 @@
    "property_name": "309 W Beaver Ave",
    "address": "309 W Beaver Ave, State College, PA",
    "building_type": "apartment",
-   "source_id": "src_150451e0",
+   "source_id": "src_95c63d11",
    "backend": "text_rows",
    "url": "http://www.noahsarkinvestments.com/availability.html",
    "params": {
@@ -3871,7 +3873,8 @@
       "label": "Unit {name} (from {m})"
      }
     ],
-    "note": "whole unit; on the manager's current availability page"
+    "note": "whole unit; on the manager's current availability page",
+    "strip_comments": true
    },
    "extractor_type": "http",
    "source_type": "first_party_site",
@@ -4030,7 +4033,7 @@
    "property_name": "126 E Fairmount Ave",
    "address": "126 E Fairmount Ave, State College, PA",
    "building_type": "apartment",
-   "source_id": "src_6ae9fab5",
+   "source_id": "src_21882a0d",
    "backend": "text_rows",
    "url": "http://www.noahsarkinvestments.com/properties.html",
    "params": {
@@ -4040,7 +4043,8 @@
       "label": "{beds} Bedroom / {baths} Bath"
      }
     ],
-    "note": "layout named on the manager's property list"
+    "note": "layout named on the manager's property list",
+    "strip_comments": true
    },
    "extractor_type": "http",
    "source_type": "first_party_site",
@@ -4277,7 +4281,7 @@
    "property_name": "1210 N Atherton St",
    "address": "1210 N Atherton St, State College, PA",
    "building_type": "apartment",
-   "source_id": "src_73aa1776",
+   "source_id": "src_64f905bf",
    "backend": "text_rows",
    "url": "http://www.noahsarkinvestments.com/properties.html",
    "params": {
@@ -4287,7 +4291,8 @@
       "label": "{beds} Bedroom / {baths} Bath"
      }
     ],
-    "note": "layout named on the manager's property list"
+    "note": "layout named on the manager's property list",
+    "strip_comments": true
    },
    "extractor_type": "http",
    "source_type": "first_party_site",
@@ -4545,15 +4550,16 @@
    "property_name": "The Porch",
    "address": "236 E Foster Ave, State College, PA",
    "building_type": "apartment",
-   "source_id": "src_79732fb8",
+   "source_id": "src_5804543e",
    "backend": "text_rows",
-   "url": "http://trouthousing.com/index.html",
+   "url": "https://trouthousing.com/index.html",
    "params": {
+    "strip_comments": true,
     "patterns": [
      {
-      "pattern": "The Porch 234 - 240 East Foster Avenue (?P<concession>)July 21, 2027 to July 7, 2028 \\$(?P<price>\\d+) inclusive Beds (?P<beds>\\d+) Baths (?P<baths>\\d+)",
-      "name": "Whole building (12 beds, up to 22 people), inclusive",
-      "note": "manager's page: completely rented for 2027 to 2028 (price as still shown on the page)"
+      "pattern": "Completely rented for (?P<term>20\\d\\d to 20\\d\\d)",
+      "label": "The Porch (completely rented {term})",
+      "note": "the public page says the list is completely rented and does not print a rent; the old unit table is inside an HTML comment and is not used"
      }
     ]
    },

@@ -36,8 +36,13 @@ Second-pass priced sources (ASU / UCF / Ohio State, 2026-12-14; bottom of this f
 Third pass (ASU / UCF / OSU, 2026-12-14):
 | mri_prospectconnect | MRI ProspectConnect availability search (POST /Search/Search): unit types, monthly rent range, plan image |
 | text_rows (added) | fetch "pdf_text" (PDF text layer, OCR fallback) and params.pdf_link (follow the site's link to the PDF) |
+| equity_units | Equity Residential property page (ea5-unit cards). The shown rent is the unfurnished span.pricing
+|              | with ng-show="true". A struck span and the furnished $0 are not the rent. params.html_files is a
+|              | checked-in chrome_pages capture; when that file exists the live URL is not requested (Cloudflare 403). |
 """
+import csv
 import html as _html
+import io
 import json
 import re
 
@@ -572,21 +577,119 @@ def _pdf_ocr_text(url, first=None, last=None):
     return "\n".join(out)
 
 
+def _pdf_decode_lit(s):
+    out, i = [], 0
+    while i < len(s):
+        c = s[i]
+        if c != "\\":
+            out.append(c)
+            i += 1
+            continue
+        i += 1
+        if i >= len(s):
+            break
+        n = s[i]
+        if n in "nrtbf":
+            out.append({"n": "\n", "r": "\r", "t": "\t", "b": "\b", "f": "\f"}[n])
+            i += 1
+        elif n in "()\\":
+            out.append(n)
+            i += 1
+        elif n.isdigit():
+            octs = n
+            i += 1
+            for _ in range(2):
+                if i < len(s) and s[i].isdigit():
+                    octs += s[i]
+                    i += 1
+                else:
+                    break
+            out.append(chr(int(octs, 8)))
+        else:
+            out.append(n)
+            i += 1
+    return "".join(out)
+
+
+def _pdf_text_layer(data):
+    """Text of a PDF's text layer with no poppler binary. Content streams are FlateDecode (or already plain).
+    Glyphs in one TJ array are concatenated; runs on the same baseline are one line. Returns "" when the file
+    has no text operators (a scanned page), so the caller can still OCR."""
+    import zlib
+    lit = re.compile(r"\((?:\\.|[^\\)])*\)")
+
+    def strings_in(blob):
+        return [_pdf_decode_lit(m.group(0)[1:-1]) for m in lit.finditer(blob)]
+
+    items = []
+    for m in re.finditer(rb"stream\r?\n", data):
+        start = m.end()
+        end = data.find(b"endstream", start)
+        if end < 0:
+            continue
+        raw = data[start:end]
+        if raw.endswith(b"\r\n"):
+            raw = raw[:-2]
+        elif raw.endswith(b"\n"):
+            raw = raw[:-1]
+        try:
+            dec = zlib.decompress(raw)
+        except Exception:
+            dec = raw if (b"Tj" in raw or b"TJ" in raw) else b""
+        if b"Tj" not in dec and b"TJ" not in dec:
+            continue
+        text = dec.decode("latin1", "replace")
+        x = y = 0.0
+        for op in re.finditer(
+                r"([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)\s+Tm"
+                r"|\[(.*?)\]\s*TJ|\(((?:\\.|[^\\)])*)\)\s*Tj", text, re.S):
+            if op.group(1) is not None:
+                x, y = float(op.group(5)), float(op.group(6))
+            elif op.group(7) is not None:
+                items.append((y, x, "".join(strings_in(op.group(7)))))
+            else:
+                items.append((y, x, _pdf_decode_lit(op.group(8))))
+    lines = []
+    for y, x, t in items:
+        if not t or not t.strip():
+            continue
+        placed = False
+        for line in lines[-8:]:
+            if abs(line[0] - y) < 1.5:
+                line[1].append((x, t))
+                placed = True
+                break
+        if not placed:
+            lines.append((y, [(x, t)]))
+    out = []
+    for _y, parts in lines:
+        parts.sort(key=lambda p: p[0])
+        out.append("".join(p[1] for p in parts))
+    return "\n".join(out)
+
+
 def _pdf_text(url, first=None, last=None):
-    """Text layer of a PDF (`pdftotext -layout`, Homebrew poppler), OCR (_pdf_ocr_text) when the PDF has none. A
-    response that is not a PDF (a 404 page) raises, so a moved file is a failure, not an empty read."""
+    """Text layer of a PDF (`pdftotext -layout` when poppler is installed, else _pdf_text_layer), OCR
+    (_pdf_ocr_text) when the PDF has no text layer. A response that is not a PDF (a 404 page) raises, so a
+    moved file is a failure, not an empty read. Colony Club's brochure has a text layer; pdf_ocr skipped it
+    and a machine without tesseract fell through to the one-row home-page rent range (2026-12-18)."""
     import shutil
     data = _fetch_bytes(url)
     if not data.startswith(b"%PDF"):
         raise ValueError(f"not a PDF: {url}")
-    if not shutil.which("pdftotext"):
-        return _pdf_ocr_text(url, first, last)
-    d = _tf.mkdtemp()
-    pdf = _os.path.join(d, "f.pdf")
-    open(pdf, "wb").write(data)
-    cmd = ["pdftotext", "-layout"] + (["-f", str(first)] if first else []) + (["-l", str(last)] if last else [])
-    r = _sp.run(cmd + [pdf, "-"], capture_output=True, text=True, timeout=120)
-    return r.stdout if (r.stdout or "").strip() else _pdf_ocr_text(url, first, last)
+    text = ""
+    if shutil.which("pdftotext"):
+        d = _tf.mkdtemp()
+        pdf = _os.path.join(d, "f.pdf")
+        open(pdf, "wb").write(data)
+        cmd = ["pdftotext", "-layout"] + (["-f", str(first)] if first else []) + (["-l", str(last)] if last else [])
+        r = _sp.run(cmd + [pdf, "-"], capture_output=True, text=True, timeout=120)
+        text = r.stdout or ""
+    if not text.strip():
+        text = _pdf_text_layer(data)
+    if text.strip():
+        return text
+    return _pdf_ocr_text(url, first, last)
 
 
 def _linked_pdf(page_url, rx):
@@ -604,6 +707,113 @@ def _linked_pdf(page_url, rx):
     return ""
 
 
+def _saved_html(params):
+    """First existing params.html_files page. Repo-relative and Mac checkout paths resolve here.
+    None when the pin lists no files, so a live fetch can still run. "" when it lists files and
+    none of them are on disk: that is not a reason to open the live URL (Aviada answers 429 and
+    then an "I am human" checkbox; SecureCafe answers 403). Checked-in chrome_pages captures are
+    how those floor-plans pages are read (DTN, Michigan State, Aviada, 2026-12-18)."""
+    from listing_post import resolve_repo_file
+    files = params.get("html_files") or []
+    if not files:
+        return None
+    for f in files:
+        path = resolve_repo_file(f)
+        if _os.path.exists(path):
+            return open(path, errors="replace").read()
+    return ""
+
+
+def _fetch_html(url, insecure_tls=False):
+    """GET a page. insecure_tls builds a one-request context that does not check the
+    certificate. The process default context is left verifying. Used for Acacia Court,
+    whose only certificate is self-signed for acaciaseattle.com and www (2026-12-18)."""
+    from common import require_enabled, UA
+    require_enabled(url)
+    if not insecure_tls:
+        return HX.fetch(url)
+    import ssl
+    import urllib.request
+    ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30, context=ctx) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+_EQ_RESTRICTED = re.compile(r"income|affordable|\bmfte\b", re.I)
+
+
+def _equity_restricted(unit):
+    """Income-restricted / MFTE Equity units. The AFFORDABLE flag alone is not enough:
+    Lane's top-floor A.10 is flagged Y and its card does not say income or MFTE."""
+    bits = [str(unit.get("FloorplanName") or ""), str(unit.get("Description") or "")]
+    for amenity in unit.get("Amenities") or []:
+        if isinstance(amenity, dict):
+            bits.append(" ".join(str(amenity.get(k) or "") for k in ("Name", "DisplayName", "AmenityName", "Description")))
+        else:
+            bits.append(str(amenity))
+    return bool(_EQ_RESTRICTED.search(" ".join(bits)))
+
+
+def equity_units(url, params):
+    """Equity Residential availability (ea5.unitAvailability JSON in the rendered page).
+
+    Plain HTTP from this VM is Cloudflare 403. A checked-in chrome_pages file
+    (params.html_files) is the page box Chrome already rendered with no CAPTCHA.
+    When that list is set, the live URL is not requested. Income-restricted units
+    are dropped. One listed_unit row per remaining available unit at BestTerm.Price."""
+    html = _saved_html(params)
+    if html is None:
+        html = _fetch_html(url, insecure_tls=bool(params.get("insecure_tls")))
+    if html == "":
+        return []
+    if re.search(r"just a moment|performing security verification|cf-challenge", (html or "")[:4000], re.I):
+        raise RuntimeError("cloudflare challenge")
+    mark = re.search(r"ea5\.unitAvailability\s*=\s*", html or "")
+    if not mark:
+        raise RuntimeError("no ea5.unitAvailability on the page")
+    data, _ = json.JSONDecoder().raw_decode(html, mark.end())
+    basis = params.get("price_basis") or "listed_unit"
+    note = params.get("note") or "listed unit"
+    rows, labels = [], set()
+    for group in data.get("BedroomTypes") or []:
+        for unit in group.get("AvailableUnits") or []:
+            if _equity_restricted(unit):
+                continue
+            price = _num_or_blank((unit.get("BestTerm") or {}).get("Price"))
+            beds = "" if unit.get("Bed") is None else str(unit.get("Bed"))
+            baths = "" if unit.get("Bath") is None else str(unit.get("Bath"))
+            if baths.endswith(".0"):
+                baths = baths[:-2]
+            sqft = str(unit.get("SqFt") or "").replace(",", "")
+            floor_m = re.search(r"(\d+)", str(unit.get("Floor") or ""))
+            floor = floor_m.group(1) if floor_m else str(unit.get("Floor") or "")
+            date = str(unit.get("AvailableDate") or "")
+            label = f"{beds} bed, {sqft} sq ft, floor {floor}, {date}".strip(" ,")
+            if not label:
+                continue
+            if label in labels:
+                label = f"{label}, unit {unit.get('UnitId')}"
+            labels.add(label)
+            img = str(unit.get("Floorplan") or unit.get("UNITFLOORPLAN") or "").strip()
+            if not img.startswith("http"):
+                photos = unit.get("Photos") or []
+                if photos and isinstance(photos[0], dict):
+                    img = str(photos[0].get("ImageUrl") or "").strip()
+            rows.append(HX._row(
+                unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=price,
+                price_basis=basis if price != "" else "",
+                availability=note if price != "" else "plan listed with no price",
+                layout_image_url=img if img.startswith("http") else "",
+                price_status="listed" if price != "" else "not_publicly_listed"))
+    return rows
+
+
+HX.EXTRACTORS["equity_units"] = equity_units
+
+
 def _page_text(u, params):
     from webtext import to_text
     mode = params.get("fetch") or "http"
@@ -611,14 +821,21 @@ def _page_text(u, params):
         return _pdf_ocr_text(u, params.get("pdf_first_page"), params.get("pdf_last_page")), ""
     if mode == "pdf_text":         # third pass 2026-12-14: PDF with a text layer (OCR only when it has none)
         return " ".join(_pdf_text(u, params.get("pdf_first_page"), params.get("pdf_last_page")).split()), ""
-    if mode == "render":
-        h = _rendered(u)
+    saved = _saved_html(params)
+    if saved is not None:
+        h = saved
+    elif mode == "render":
+        import listing_adapters as LA
+        h = LA._rendered(u, params.get("render_selector") or None, int(params.get("render_wait_ms") or 0))
     elif mode == "clean":          # one plain load through render_clean.js (no saved cookies); a refusal or bot check raises (FIU 2026-12-16)
         h = _clean_page(u)
     elif mode == "auto":           # plain HTTP, the rendered page when the fetch fails (403) or lacks params.need
         h = _fetch_or_render(u, params.get("need") or "<")
     else:
-        h = HX.fetch(u)
+        h = _fetch_html(u, insecure_tls=bool(params.get("insecure_tls")))
+    if params.get("strip_comments"):
+        # Visitors do not see <!-- -->. Hendricks and Trout Housing keep old unit tables there.
+        h = re.sub(r"<!--.*?-->", " ", h or "", flags=re.S)
     t = " ".join(to_text(h or "", keep_links=bool(params.get("keep_links")), limit=400000).split())
     return t, h or ""
 
@@ -661,6 +878,10 @@ def text_rows(url, params):
     price_hi / concession, run over the page text with whitespace collapsed), plus what those sources needed:
       params.fetch        "http" (default), "render" (shared browser), "auto" (HTTP, rendered page on 403 or when
                           params.need is missing) or "pdf_ocr" (pdftoppm + tesseract on a PDF with no text layer)
+      params.html_files   checked-in HTML (data/<campus>/chrome_pages/<slug>.html). The live URL is not
+                          fetched, including when every listed path is missing. RentCafe SecureCafe floor
+                          plans 403 a plain request, and Aviada 429s into an "I am human" checkbox
+                          (DTN and Aviada, 2026-12-18)
       params.keep_links   keep markdown links in the text, so a pattern can anchor on a card's href
       params.urls         several pages (one plan per page); params.section = [start, end] cuts the text
       pattern.label       format string over the groups ("{name} — Upgrade"); pattern.beds/baths/name fill blanks
@@ -676,6 +897,8 @@ def text_rows(url, params):
                           it links to is read instead (with fetch "pdf_text" or "pdf_ocr"); no such link raises
       params.delay_s      seconds between requests to this host inside one run (a Duda site reset every connection for hours after
                           a run of quick reads, Penn State 2026-12-15)
+      params.strip_comments  drop <!-- --> before the text is matched. webtext.to_text keeps those comments, and
+                          Hendricks / Trout Housing leave old rents there (Penn State 2026-12-18). Off by default.
     fetch "pdf_text" (third pass 2026-12-14): the PDF's text layer (pdftotext -layout), OCR when it has none.
     Rows dedupe on (label, price, price_hi)."""
     if params.get("prefer"):
@@ -1023,8 +1246,110 @@ def krg_units(url, params):
     return rows
 
 
+def _equity_attr(tag, name):
+    m = re.search(rf'\b{name}="([^"]*)"', tag or "", re.I)
+    return " ".join((m.group(1) if m else "").split())
+
+
+def _equity_visible_price(block):
+    """Shown rent on one ea5-unit card, and the struck previous rent when the page prints one.
+
+    The unfurnished block is `<p class="pricing-container">` (not ng-hide). Inside it, the figure
+    on the page is `<span ng-show="true" class="pricing">`. The strikethrough span is the old rent.
+    The furnished block is ng-hide and its `$0` is not a rent."""
+    for m in re.finditer(r"<p\b([^>]*)>([\s\S]*?)</p>", block, re.I):
+        attrs, body = m.group(1), m.group(2)
+        if "pricing-container" not in attrs or re.search(r"\bng-hide\b", attrs):
+            continue
+        shown, struck = "", ""
+        for sm in re.finditer(r"<span\b([^>]*)>\s*(\$[\d,]+)\s*</span>", body, re.I):
+            a, val = sm.group(1), sm.group(2)
+            cls = _equity_attr(f"<span {a}>", "class")
+            if "strikethrough" in cls and not struck:
+                struck = val
+            elif 'ng-show="true"' in a and "pricing" in cls and "strikethrough" not in cls and not shown:
+                shown = val
+        if shown:
+            return shown, struck
+    return "", ""
+
+
+def _equity_special(block):
+    m = re.search(r'<div class="special-offer"(?![^>]*\bng-hide\b)[^>]*>([\s\S]*?)<p class="fine-print">', block, re.I)
+    if not m:
+        return ""
+    bits = []
+    for raw in re.findall(r"<p\b[^>]*>([\s\S]*?)</p>", m.group(1), re.I):
+        t = " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", raw)).split())
+        if t:
+            bits.append(t)
+    return "; ".join(bits)
+
+
+def equity_units(url, params):
+    """One Equity Residential property page, one row per rendered apartment (NYU, 2026-12-18).
+
+    Plain HTTP to www.equityapartments.com is Cloudflare 403. A checked-in
+    data/<campus>/chrome_pages/<slug>.html capture (params.html_files) is the page box Chrome
+    already drew. When that file exists it is parsed and the live URL is not requested.
+    Each `<ea5-unit>` card is one apartment: plan name is the floor-plan image alt, unit number
+    is the Apply link's unit_number, beds/baths/sqft and the floor word (`Floor 16`, `Penthouse`,
+    or none) come from the specs column. The rent is the shown pricing span, not a struck-through
+    previous rent and not the hidden furnished `$0`. A struck rent higher than the shown rent is
+    `was $N` on the row. A deposit special printed on the card stays in availability; it is not
+    subtracted from the rent."""
+    h = _saved_html(params)
+    if h is None:
+        h = HX.fetch(url)
+    title = re.search(r"<title>([^<]*)", h or "", re.I)
+    if title and re.search(r"just a moment|attention required|captcha|robot challenge", title.group(1), re.I):
+        raise RuntimeError("equity page is a bot check, not a unit list")
+    if re.search(r"cf-mitigated|sgcaptcha", (h or "")[:2500], re.I):
+        raise RuntimeError("equity page is a bot check, not a unit list")
+    rows, seen = [], set()
+    note = params.get("note") or ""
+    for block in re.findall(r"<ea5-unit\b[\s\S]*?</ea5-unit>", h or "", re.I):
+        uidm = re.search(r"unit_number=([^&\"']+)", block)
+        uid = _html.unescape(uidm.group(1)) if uidm else ""
+        shown, struck = _equity_visible_price(block)
+        specm = re.search(r'class="col-4 specs"([\s\S]*?)class="col-5', block, re.I)
+        spec = " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", specm.group(1) if specm else "")).split())
+        bedm = re.search(r"(\d+)\s+Beds?\s*/\s*([\d.]+)\s+Baths?", spec, re.I)
+        sqm = re.search(r"([\d,]+)\s*sq\.\s*ft\.\s*/\s*(?:(.*?)\s+)?Available\b", spec, re.I)
+        datem = re.search(r"Available\s+(\d{1,2}/\d{1,2}/\d{4})", spec)
+        imgm = re.search(r'<img\b[^>]*class="[^"]*floorplan-img[^"]*"[^>]*>', block, re.I)
+        alt = _equity_attr(imgm.group(0) if imgm else "", "alt")
+        src = _equity_attr(imgm.group(0) if imgm else "", "data-src") or _equity_attr(imgm.group(0) if imgm else "", "src")
+        if "nofloorplan" in src:
+            src = ""
+        beds = bedm.group(1) if bedm else ""
+        baths = bedm.group(2) if bedm else ""
+        sqft = (sqm.group(1).replace(",", "") if sqm else "")
+        floor = (sqm.group(2) or "").strip() if sqm else ""
+        price = _num_or_blank(shown)
+        was = _num_or_blank(struck)
+        name = alt or (f"{beds} Bed" if beds else "Apartment")
+        label = " - ".join(x for x in [name, floor, uid] if x)
+        key = uid or (label, price)
+        if not label or key in seen:
+            continue
+        seen.add(key)
+        was_note = f"was ${int(was)} (struck through on the page)" if was != "" and price != "" and was > price else ""
+        special = _equity_special(block)
+        date = datem.group(1) if datem else ""
+        rows.append(HX._row(
+            unit_or_floorplan_label=label, beds=beds, baths=baths, sqft=sqft, base_rent=price,
+            price_basis="listed_unit" if price != "" else "",
+            concessions_raw=was_note, concessions_type="other" if was_note else "",
+            availability="; ".join(x for x in [f"Available {date}" if date else "", "listed unit", special, note] if x),
+            layout_image_url=src, price_status="listed" if price != "" else "not_publicly_listed"))
+    if not rows and (h or "").strip() and params.get("empty_label"):
+        rows = [_no_listings(params["empty_label"])]
+    return rows
+
+
 for _f in (text_rows, sierra_idx_listings, weichert_listings, realtor_unit_pages, udr_floorplans, resman_portal,
-           rates_table_rows, krg_units):
+           rates_table_rows, krg_units, equity_units):
     HX.EXTRACTORS.setdefault(_f.__name__, _f)
 
 
@@ -1550,22 +1875,57 @@ for _f in (sierra_idx_feed, appfolio_units, propertyware_listings, sevenrent_uni
     HX.EXTRACTORS.setdefault(_f.__name__, _f)
 
 
-def realpage_oll(url, params):
-    """RealPage Online Leasing floor-plan search (oll-leasing.<pmc>.com/oll/?siteId=N#!/oll/search-floorplan; The Deco,
-    OSU 2026-12-14, Loft Living). Angular app behind DataDome that takes 20-60 s to draw; plain HTTP and render.js get
-    "Loading...", so dom_realpage_oll.js waits for the cards in the shared scrape Chrome (which passes the DataDome
-    interstitial on its own; never solve a CAPTCHA). One row per plan: name, beds | baths | sqft, "$X*" or "$X - $Y*"
-    (advertised from / range for the move-in date the app defaults to), "(N) Available" or "Check Availability", and the
-    plan image (capi.myleasestar.com/v2/dimg/<id>/320x320 -> 1000x1000). Plans with no image show "Image not found"."""
-    import os, subprocess
-    from pathlib import Path
-    npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
-    r = subprocess.run(["node", str(Path(__file__).resolve().parent / "dom_realpage_oll.js"), url], capture_output=True,
-                       text=True, timeout=200, env={**os.environ, "NODE_PATH": npm_root})
-    try:
-        cards = json.loads(r.stdout or "[]")
-    except ValueError:
-        cards = []
+_OLL_CARD_RE = re.compile(
+    r"(?is)<h6[^>]*>\s*([^<]+?)\s*</h6>\s*"
+    r"<p[^>]*>\s*([^<]*?sq\s*ft[^<]*)\s*</p>\s*"
+    r"<small[^>]*>\s*([^<]*\$[\d,]+[^<]*)\s*</small>"
+)
+
+
+def _realpage_oll_capture(params):
+    """Rendered OLL HTML from params.page_file or params.html_files.
+
+    oll-leasing answers Akamai 403 (Access Denied) to plain HTTP from this box. A checked-in
+    chrome_pages capture is the page the shared Chrome already drew. Returns "" when no such
+    file is present, so a pin with empty params still opens dom_realpage_oll.js."""
+    import os
+    from listing_post import resolve_repo_file
+    params = params or {}
+    paths = []
+    page = params.get("page_file")
+    if isinstance(page, str) and page.strip():
+        paths.append(page)
+    for f in params.get("html_files") or []:
+        if isinstance(f, str) and f.strip() and f not in paths:
+            paths.append(f)
+    for f in paths:
+        path = resolve_repo_file(f)
+        if not os.path.exists(path):
+            continue
+        text = open(path, errors="replace").read()
+        if "sq ft" in text and "$" in text and ("fp-card" in text or "Check Availability" in text):
+            return text
+    return ""
+
+
+def _realpage_oll_cards_from_html(html):
+    """Same card fields dom_realpage_oll.js reads, from a saved render: h6 name, beds/baths/sqft line,
+    $X* or $X - $Y*, (N) Available or Check Availability, and the dimg background URL."""
+    cards = []
+    for m in _OLL_CARD_RE.finditer(html or ""):
+        name, info, price = (" ".join(x.split()) for x in m.groups())
+        before = (html or "")[max(0, m.start() - 4000):m.start()]
+        after = (html or "")[m.end():m.end() + 2500]
+        imgs = re.findall(r"https://capi\.myleasestar\.com/v2/dimg/\d+/\d+x\d+/\d+\.jpg", before)
+        avail_m = re.search(r"(?is)<button[^>]*>\s*(\(\d+\)\s*Available|Check Availability)\s*</button>", after)
+        cards.append({"name": name, "info": info, "price": price,
+                      "avail": " ".join(avail_m.group(1).split()) if avail_m else "",
+                      "img": imgs[-1] if imgs else ""})
+    return cards
+
+
+def _realpage_oll_rows(cards, params):
+    params = params or {}
     rows = []
     for c in cards:
         info, ptxt = c.get("info") or "", c.get("price") or ""
@@ -1581,6 +1941,33 @@ def realpage_oll(url, params):
                                                                "price subject to change (RealPage OLL)", params.get("note") or ""] if x),
                             layout_image_url=img, price_status="listed" if ps else "not_publicly_listed"))
     return rows
+
+
+def _realpage_oll_live_cards(url):
+    import os, subprocess
+    from pathlib import Path
+    npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
+    r = subprocess.run(["node", str(Path(__file__).resolve().parent / "dom_realpage_oll.js"), url], capture_output=True,
+                       text=True, timeout=200, env={**os.environ, "NODE_PATH": npm_root})
+    try:
+        return json.loads(r.stdout or "[]")
+    except ValueError:
+        return []
+
+
+def realpage_oll(url, params):
+    """RealPage Online Leasing floor-plan search (oll-leasing.<pmc>.com/oll/?siteId=N#!/oll/search-floorplan; The Deco,
+    OSU 2026-12-14, Loft Living). Angular app behind DataDome that takes 20-60 s to draw; plain HTTP and render.js get
+    "Loading..." or, from this box, Akamai 403 Access Denied. A checked-in chrome_pages capture
+    (params.html_files or params.page_file, repo-relative) is parsed in place and the live URL is not requested.
+    With no capture, dom_realpage_oll.js waits for the cards in the shared scrape Chrome (which passes the DataDome
+    interstitial on its own; never solve a CAPTCHA). One row per plan: name, beds | baths | sqft, "$X*" or "$X - $Y*"
+    (advertised from / range for the move-in date the app defaults to), "(N) Available" or "Check Availability", and the
+    plan image (capi.myleasestar.com/v2/dimg/<id>/320x320 -> 1000x1000). Plans with no image show "Image not found"."""
+    params = params or {}
+    saved = _realpage_oll_capture(params)
+    cards = _realpage_oll_cards_from_html(saved) if saved else _realpage_oll_live_cards(url)
+    return _realpage_oll_rows(cards, params)
 
 
 HX.EXTRACTORS.setdefault("realpage_oll", realpage_oll)
@@ -2942,3 +3329,142 @@ def rentable_units(url, params):
 
 
 HX.EXTRACTORS["rentable_units"] = rentable_units
+
+
+def livelease_rows_from_csv(text):
+    """Rows from the unit table baked into a LiveLease bundle.
+
+    The Dime widget (livelease-dime.web.app, 2026-12-18) does not render prices into the HTML shell.
+    The Vite bundle holds one CSV template: rent is the number the UI shows, currentSubState Occupied is
+    hidden, and recurringCharges is not added to that rent. Header cells are trimmed the same way the
+    bundle's CSV parser trims them."""
+    reader = csv.reader(io.StringIO((text or "").strip()))
+    try:
+        header = [h.strip() for h in next(reader)]
+    except StopIteration:
+        return []
+    rows = []
+    for rec in reader:
+        if not any(c.strip() for c in rec):
+            continue
+        d = {header[i]: (rec[i].strip() if i < len(rec) else "") for i in range(len(header))}
+        if d.get("currentSubState", "").lower() == "occupied":
+            continue
+        rent = _num_or_blank(d.get("rent"))
+        if rent == "":
+            continue
+        name = d.get("name") or d.get("id") or ""
+        avail = d.get("available") or ""
+        feat = d.get("features") or ""
+        note = "; ".join(x for x in [f"available {avail}" if avail else "", feat] if x)
+        rows.append(HX._row(
+            unit_or_floorplan_label=f"Unit {name}",
+            beds=_bed_norm(d.get("bedrooms") or ""),
+            baths=d.get("bathrooms") or "",
+            sqft=(d.get("sqft") or "").replace(",", ""),
+            base_rent=rent, price_basis="listed_unit",
+            availability=note or "listed unit",
+            price_status="listed"))
+    return rows
+
+
+def _livelease_csv_text(js):
+    m = re.search(r"`(id\s*,name\s*,line,type,floor,currentState[\s\S]*?)`", js or "")
+    if not m:
+        raise RuntimeError("livelease bundle has no unit CSV")
+    return m.group(1)
+
+
+def livelease_csv(url, params):
+    """UrbanMix LiveLease shell (The Dime). Fetch the HTML, then the /assets/index-*.js module it points at,
+    and read the unit CSV in that module. One plain HTTP pair. No browser."""
+    from urllib.parse import urljoin
+    html = HX.fetch(url)
+    m = re.search(r'src="([^"]*?/assets/index-[^"]+\.js)"', html or "")
+    if not m:
+        raise RuntimeError(f"livelease page has no bundle: {url}")
+    js = HX.fetch(urljoin(url, m.group(1)))
+    rows = livelease_rows_from_csv(_livelease_csv_text(js))
+    if not rows:
+        return [_no_listings(params.get("empty_label") or "page loaded; no apartment of this building is listed today")]
+    return rows
+
+
+HX.EXTRACTORS["livelease_csv"] = livelease_csv
+
+
+def sightmap_priced(url, params):
+    """SightMap units that actually carry a rent.
+
+    The Ludlow's map (2026-12-18) lists the whole unit stack with price, display_price, and available_on
+    null on every unit. The stock sightmap reader would emit one unpriced row per unit. Keep priced units
+    only; when none have a rent, one '(no active listings)' row."""
+    rows = HX.sightmap(url, params)
+    priced = [r for r in rows if r.get("price_status") == "listed" and r.get("base_rent") not in ("", None)]
+    if priced:
+        return priced
+    return [_no_listings(params.get("empty_label") or "feed loaded; no apartment is listed with a rent today")]
+
+
+HX.EXTRACTORS["sightmap_priced"] = sightmap_priced
+
+
+def university_partners_rows(html, url, params):
+    """Parse a University Partners 2026 floor-plans page. One dialog per plan."""
+    import lxml.html
+    root = lxml.html.fromstring(html or "")
+    dialogs = root.xpath("//dialog[contains(@class,'floorplan-modal')]")
+    if not dialogs:
+        raise ValueError("University Partners floor-plans page has no floorplan-modal")
+    note = params.get("note") or ""
+    rows = []
+    for dlg in dialogs:
+        code = _t(_first(dlg, ".//*[contains(@class,'floorplan-modal__name')]"))
+        spec = _t(_first(dlg, ".//*[contains(@class,'floorplan-modal__spec')]"))
+        bm = re.search(r"(\d+)\s*Bed(?:room)?s?\s*\|\s*([\d.]+)\s*Bath", spec, re.I)
+        beds = bm.group(1) if bm else ""
+        baths = bm.group(2) if bm else ""
+        img_el = _first(dlg, ".//img[contains(@class,'floorplan-modal__plan')]")
+        img = (img_el.get("src") or "").strip() if img_el is not None else ""
+        sold = "floorplan-modal--sold" in (dlg.get("class") or "")
+        opts = []
+        for li in dlg.xpath(".//li[contains(@class,'fpopts__row')]"):
+            oname = _t(_first(li, ".//*[contains(@class,'fpopts__name')]"))
+            oprice = _num_or_blank(_t(_first(li, ".//*[contains(@class,'fpopts__price')]")))
+            if oname or oprice != "":
+                opts.append((oname, oprice))
+        if not opts:
+            start = _num_or_blank(_t(_first(dlg, ".//*[contains(@class,'fprate__now')]")))
+            if start != "":
+                opts = [("", start)]
+        if not opts:
+            rows.append(HX._row(
+                unit_or_floorplan_label=code, beds=beds, baths=baths, layout_image_url=img,
+                availability="; ".join(x for x in ["Sold Out" if sold else "plan listed with no price", note] if x),
+                price_status="not_publicly_listed"))
+            continue
+        for oname, price in opts:
+            label = f"{code} ({oname})" if oname else code
+            head = "Sold Out" if sold and price == "" else ("Starting at" if price != "" else "plan listed with no price")
+            rows.append(HX._row(
+                unit_or_floorplan_label=label, beds=beds, baths=baths, layout_image_url=img,
+                base_rent=price, price_basis="base" if price != "" else "",
+                availability="; ".join(x for x in [head, note] if x),
+                price_status="listed" if price != "" else "not_publicly_listed"))
+    return rows
+
+
+def university_partners_plans(url, params):
+    """University Partners 2026 WordPress theme (Red Cedar Flats, 2026-12-18).
+
+    `/wp-json/theme/entrata/v1/floor-plans` is HTTP 404 `rest_no_route`, and `/wp-json/`
+    itself is 404, while the floor-plans page is server-rendered. Each plan is a
+    `<dialog class="floorplan-modal">`: plan code, "N Bed | N Bath", a Starting-at
+    price, an Options & Pricing row (Private), and the layout image. A sold plan
+    uses `floorplan-modal--sold` and prints no dollar. The card fine print says
+    rates are per person/per bed; the pin puts that in `params.note`. Plain HTTP.
+    """
+    return university_partners_rows(HX.fetch(url), url, params)
+
+
+HX.EXTRACTORS["university_partners_plans"] = university_partners_plans

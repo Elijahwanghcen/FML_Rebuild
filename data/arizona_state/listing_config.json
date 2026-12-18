@@ -132,12 +132,19 @@
    "address": "323 E Veterans Way Tempe, AZ 85281",
    "building_type": "apartment",
    "source_id": "src_6b631632",
-   "backend": "ion_wp",
+   "backend": "ion_wp_rates",
    "url": "https://uhtempe.com/rates-floorplans",
-   "params": {},
-   "detected_rows": 12,
-   "detected_priced": 12,
-   "detected_at": "2026-12-14"
+   "params": {
+    "html_files": [
+     "data/arizona_state/chrome_pages/university-house-tempe.html"
+    ]
+   },
+   "detected_rows": 17,
+   "detected_priced": 17,
+   "detected_at": "2026-12-18",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "note": "2026-12-18: plain HTTP is a SiteGround check. Box Chrome saved the rates page with that check already cleared (no CAPTCHA, no Robot Challenge Screen). ion_wp_rates reads the checked-in capture. Current rates $675-$1,525; the 1-bedroom card still shows a struck $1,625."
   },
   {
    "objectID": "vertex-apartments",
@@ -172,18 +179,18 @@
    "property_name": "West 6th",
    "address": "115 W 6th St, Tempe, AZ 85281",
    "building_type": "condo",
-   "source_id": "src_a84b0b72",
+   "source_id": "src_223b20f9",
    "backend": "stacked_plan_lines",
-   "url": "http://www.west6th.com/floor-plans/",
+   "url": "https://www.west6th.com/floor-plans/",
    "params": {},
-   "detected_rows": 19,
-   "detected_priced": 0,
-   "detected_at": "2026-12-14",
+   "detected_rows": 31,
+   "detected_priced": 31,
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
    "locked_from": "arizona_state_live_verified_2026-12-14",
-   "note": "prices filled by script; rendered cards. Entrata portal gave no_rows"
+   "note": "2026-12-18: http://www.west6th.com closed the connection. Canonical https page. stacked_plan_lines reads the server-rendered cards. Entrata portal gave no_rows"
   },
   {
    "objectID": "the-apollo",
@@ -371,13 +378,19 @@
    "property_name": "Alight Tempe",
    "address": "1900 E Apache Blvd, Tempe, AZ 85281,",
    "building_type": "apartment",
-   "source_id": "src_5528536d",
-   "backend": "text_plan_live",
+   "source_id": "src_5ce7bafb",
+   "backend": "ion_wp_rates",
    "url": "https://alight-tempe.com/rates-floorplans",
-   "params": {},
+   "params": {
+    "render": true,
+    "name_from": "big_label"
+   },
    "detected_rows": 3,
    "detected_priced": 3,
-   "detected_at": "2026-12-14"
+   "detected_at": "2026-12-18",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "note": "2026-12-18: plain HTTP is a SiteGround check. Headless Chrome clears it with no prompt and the page is Ion single-rate cards (struck old rate, special current rate). name_from big_label keeps 4B/3B/2B. text_plan_live took the struck price and the add-on dollars."
   },
   {
    "objectID": "oliv-tempe",
@@ -945,15 +958,18 @@
    "property_name": "Volta on Broadway",
    "address": "1221 E Broadway Rd, Tempe, AZ 85282, USA",
    "building_type": "apartment",
-   "source_id": "src_97b3289c",
-   "backend": "sightmap",
+   "source_id": "src_11286825",
+   "backend": "g5_graphql_floorplans",
    "url": "https://www.decron.com/apartments/az/tempe/volta-on-broadway/floor-plans",
    "params": {
-    "api_url": "https://sightmap.com/app/api/v1/r5v52mjmvny/sightmaps/25233"
+    "location_urn": "g5-cl-1nm7m0syx1-decron-properties-single-domain-tempe-az"
    },
-   "detected_rows": 14,
-   "detected_priced": 13,
-   "detected_at": "2026-12-14"
+   "detected_rows": 6,
+   "detected_priced": 4,
+   "detected_at": "2026-12-18",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "note": "2026-12-18: SightMap r5v52mjmvny/25233 returns all 192 units with null prices (no_prices guard). The floor-plans page is a G5 Floor Plans Plus widget; inventory GraphQL startingRate is the public From price."
   },
   {
    "objectID": "studio-710-apartments",
@@ -1735,15 +1751,18 @@
    "property_name": "The Retreat at Rio Salado",
    "address": "2325 E Rio Salado Pkwy, Tempe, AZ 85288, USA",
    "building_type": "apartment",
-   "source_id": "src_f6e6a412",
-   "backend": "sightmap",
+   "source_id": "src_5d8b529d",
+   "backend": "g5_graphql_floorplans",
    "url": "https://www.decron.com/apartments/az/tempe/the-retreat-at-rio-salado/floor-plans",
    "params": {
-    "api_url": "https://sightmap.com/app/api/v1/yzvgd13ovln/sightmaps/25349"
+    "location_urn": "g5-cl-1nm7lxnddp-decron-properties-single-domain-tempe-az"
    },
-   "detected_rows": 41,
-   "detected_priced": 37,
-   "detected_at": "2026-12-14"
+   "detected_rows": 11,
+   "detected_priced": 7,
+   "detected_at": "2026-12-18",
+   "extractor_type": "http",
+   "source_type": "first_party",
+   "note": "2026-12-18: SightMap yzvgd13ovln/25349 returns all 276 units with null prices (no_prices guard). G5 Floor Plans Plus locationUrn on the same page; startingRate is the public From price."
   },
   {
    "objectID": "aria-on-mill",
@@ -1765,13 +1784,14 @@
    "property_name": "The Howe Apartments",
    "address": "2185 E Howe Ave A1001, Tempe, AZ 85281, USA",
    "building_type": "apartment",
-   "source_id": "src_60a83f00",
+   "source_id": "src_cb98b35a",
    "backend": "text_plan_live",
-   "url": "http://www.thehoweapartments.com/floorplans",
+   "url": "https://thehoweapartments.com/floorplans",
    "params": {},
    "detected_rows": 4,
    "detected_priced": 4,
-   "detected_at": "2026-12-14"
+   "detected_at": "2026-12-18",
+   "note": "2026-12-18: http://www.thehoweapartments.com closed the connection. https://thehoweapartments.com/floorplans is HTTP 200 (www redirects here)."
   },
   {
    "objectID": "san-marquis",
@@ -1845,17 +1865,18 @@
    "property_name": "Apache Rock Apartments",
    "address": "1935 E Apache Blvd, Tempe, AZ 85281, USA",
    "building_type": "apartment",
-   "source_id": "src_aa940bbf",
+   "source_id": "src_335d8601",
    "backend": "hyphen_plan_lines",
-   "url": "http://www.apacherock.com/floor-plans",
+   "url": "https://www.apacherock.com/floor-plans",
    "params": {},
-   "detected_rows": 4,
+   "detected_rows": 2,
    "detected_priced": 2,
-   "detected_at": "2026-12-14",
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
-   "locked_from": "arizona_state_live_verified_2026-12-14"
+   "locked_from": "arizona_state_live_verified_2026-12-14",
+   "note": "2026-12-18: http://www.apacherock.com closed the connection. https is an Airo shell (spinner, no prices in the HTML). hyphen_plan_lines reads plans from the /assets/index-*.js the shell names."
   },
   {
    "objectID": "the-harlow-apartments",
@@ -2321,9 +2342,9 @@
    "property_name": "Hayden Lane Apartments",
    "address": "1896 E Hayden Ln, Tempe, AZ 85281, USA",
    "building_type": "apartment",
-   "source_id": "src_9d2a3863",
+   "source_id": "src_d1b8fb78",
    "backend": "jsonld_offers",
-   "url": "http://haydenlaneapts.com/floorplans/",
+   "url": "https://www.haydenlaneapts.com/floorplans/",
    "params": {},
    "detected_rows": null,
    "detected_priced": null,
@@ -2332,7 +2353,7 @@
    "source_type": "first_party",
    "locked": true,
    "locked_from": "arizona_state_live_verified_2026-12-14",
-   "note": "JSON-LD offers on the live page"
+   "note": "2026-12-18: http://haydenlaneapts.com closed the connection. https://www.haydenlaneapts.com/floorplans/ is HTTP 200. JSON-LD offers."
   },
   {
    "objectID": "yugo-tempe-terrace",
@@ -2520,9 +2541,9 @@
    "property_name": "Red Sea Grove Apartments",
    "address": "1835 E Don Carlos, Tempe, AZ 85281, USA",
    "building_type": "apartment",
-   "source_id": "src_dc435fa0",
+   "source_id": "src_57eeec81",
    "backend": "stacked_plan_lines",
-   "url": "http://www.redseagrove.com/availability/",
+   "url": "https://redseagrove.com/availability/",
    "params": {},
    "detected_rows": null,
    "detected_priced": null,
@@ -2531,7 +2552,7 @@
    "source_type": "first_party",
    "locked": true,
    "locked_from": "arizona_state_live_verified_2026-12-14",
-   "note": "own site (Buildium-backed); 2-bed shown as unavailable"
+   "note": "2026-12-18: http://www.redseagrove.com closed the connection. https://redseagrove.com/availability/ is HTTP 200 (www redirects here). 2-bed shown as unavailable."
   },
   {
    "objectID": "suncadia-apartments",
@@ -2850,21 +2871,20 @@
    "property_name": "Riverside",
    "address": "625 W 1st St, Tempe, AZ 85281, USA",
    "building_type": "condo",
-   "source_id": "src_9878f9c6",
-   "backend": "text_plan_live",
+   "source_id": "src_1fffbb74",
+   "backend": "g5_graphql_floorplans",
    "url": "https://www.riversideluxuryliving.com/apartments/az/tempe/floor-plans",
    "params": {
-    "render": true,
-    "studio_lines": true
+    "location_urn": "g5-cl-1nyut0jv56-shelter-asset-management-llc-tempe-az"
    },
-   "detected_rows": null,
-   "detected_priced": null,
-   "detected_at": "2026-12-14",
+   "detected_rows": 3,
+   "detected_priced": 3,
+   "detected_at": "2026-12-18",
    "extractor_type": "http",
    "source_type": "first_party",
    "locked": true,
    "locked_from": "arizona_state_live_verified_2026-12-14",
-   "note": "G5 widget; rendered page; studio_lines reads the Studio card"
+   "note": "2026-12-18: text_plan_live + render failed the refresh (layout QC). The page is a G5 Floor Plans Plus widget; inventory GraphQL startingRate is Studio / 1x1 / 2x2."
   },
   {
    "objectID": "the-commons-on-lemon",
