@@ -62,3 +62,47 @@ DOM backends (`entrata_pp` and the other names in `DOM_BACKENDS`) go through `no
 | Tower View Apartments | `rentable.co` is not a rent source. The public price is one vacant unit on the manager's AppFolio. | PR #4 priced it with `appfolio_listings` on `eqre.appfolio.com/listings` and `address_match` `926 e. dean keeton` (1 bd / 1 ba, 550 sqft, $1,495, available 2027-01-01). PR #3 keeps that pin. |
 | 1883 at Cameron & Montgomery House | Montgomery's student URL is 404; the community is one listing, `1883-at-cameron-house`, at 2707 Rio Grande. The Cameron student page shows `Total Monthly Leasing Price`, and `entrata_pp` variant C kept a glued unpriced label. | PR #5. The structured card (title, beds/baths/sqft, total, lease term, plan image, detail URL) is parsed. The total stays `price_basis: total`. `convert()` emits `price_min` from that total. Base-rent `.fp-card` rows and the old `Studio, 1 Bath - $2,459` line are unchanged. |
 | North 40 | `rentcafe_ysi` against `north40apts.com/floorplans` hits RentCafe's wall from this box (plain HTTP 403). A saved `html_files` path of the form `/Users/elijahwangchen/FML_rebuild/...` does not exist here, so the loader used to fall through to that fetch. | PR #5. Backend `rentcafe_inline`, `extractor_type: http`, `params.html_files` = `data/ut_austin/chrome_pages/north-40.html`. Mac prefixes rewrite onto this checkout. The capture parses to North 40 - 2 Bed 1 Bath, 2 bd / 1 ba, 850 sqft, $899, with the RentCafe floor-plan image. |
+| Olentangy Village | `http://www.olentangyvillage.com/` died on a refresh with `Remote end closed connection without response`. The host 301s to `https://www.olentangyvillage.com/olentangy-village-apartments-columbus-oh`, the same 17-plan section. Several prices are now a starting range (`Starting At $879-999`) with the size on the next line (`313-525 Sq. Ft.`). | Pin the HTTPS path. `text_plan_live` `params.card_facts` reads that size and range (low stays `base_rent`, a higher top is `advertised_range`) and attaches the `1023x768G` drawing whose alt is the plan name. Studios still have `missing.png`, so those two rows have no image. |
+| Colony Club Apartments | Brochure page 2 still has three layouts in its text layer (One Bedroom $940–$1225 / 600, Two Bedroom Breakfast Bar $1085–$1395 / 800, Two Bedroom Open $1085–$1395 / 800). `fetch: pdf_ocr` never read that layer. With no `tesseract`, OCR returned empty and the home-page fallback collapsed the building to one `RENT RANGE` row. The AppFolio feed lists units but `rent_or_starting_at` is the word `RENT` and `total_monthly_price_range` is empty, so it does not win. | `fetch: pdf_text`. `pdftotext -layout` when poppler is installed; otherwise an in-process text-layer read (`_pdf_text_layer`). OCR only when the layer is empty. The one-row home-page fallback stays for a PDF that truly will not read. |
+| StateHouse Varsity | Not a parser regression and not a 403 on the portal. `https://entrata.statehousecolumbus.com/columbus/statehouse-varsity/student/` is HTTP 200. The first Lease Term is now Spring Semester (01/09/2027–07/31/2027), and that HTML contains one plan: 3BR/3BA - 3.2, $1,475. Annual (08/20/2027–07/31/2028) is the next `<option>` and is the same 13 plans and rents as 2026-12-14. PR #5's Total Monthly Leasing Price path does not apply: these cards are variant B base rent. `statehousecolumbus.com` (the marketing host) is Cloudflare `Just a moment` HTTP 403 from this VM. | `params.lease_window: "Annual"` on the existing `entrata_pp` pin. Before the DOM load, the option value is read from the live `<select>` and the URL gets `?lease_start_window_id=` (22889 on 2026-12-18). |
+| 855 Chambers Rd EFF | Search still lists 13 teasers. Six hrefs are `/index.php/properties/...` (apts 12, 9, 27, 1, 7, 2). `pella_search` required `href="/properties/`, so those six were dropped and the building looked like 7 units. The unit pages themselves are HTTP 200 with the same rents as 2026-12-14. | The teaser regex allows an optional `/index.php` prefix and strips it before dedupe. `$775.00 - $775.00 /month` already matches the second `$… /month`. |
+| The Deco | No off-portal feed answered. Every live URL below is HTTP 403 from this VM. Do not solve it. Capture rendered HTML in box Chrome. | Left on `realpage_oll`. The capture the current parser reads is the OLL URL. `livethedeco.com/Floor-plans.aspx` is the RealPage CMS page (indexed with plan names) but its `CmsSiteManager/callback.aspx` proxy is the same 403, so there is no JSON feed to switch to. `capi.myleasestar.com` plan images still return HTTP 200; that is not the plan list. Guessed `*cms.loftliving.com` hosts 302 into RealPage's queue-it waiting room (`x-queueit-connector: akamai`) and then redirect-loop. That is not a property feed. |
+| Ohio State campus id | `campuses/ohio_state.json` had no `rmr_campus`. `publish_buildings.py` then asks Rate My Rent for `ohio-state`. The live campus id is `osu` (`new_profiles.py` already maps it that way). No other `campuses/*.json` has the key yet; it is a top-level string. | `"rmr_campus": "osu"`. |
+
+### The Deco — headers from this VM (2026-12-18, America/Chicago morning)
+
+Plain HTTP with `common.UA` (Chrome/158). No challenge was solved.
+
+`https://oll-leasing.loftliving.com/oll/?siteId=4021219` and the same URL with `#!/oll/search-floorplan` (the fragment is not sent):
+
+```
+HTTP/1.1 403 Forbidden
+Mime-Version: 1.0
+Content-Type: text/html
+Content-Length: 395
+Expires: Fri, 18 Dec 2026 08:26:24 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Fri, 18 Dec 2026 08:26:24 GMT
+Connection: close
+```
+
+Body title `Access Denied`. Akamai edgesuite reference page (`errors.edgesuite.net/18.…`), not a Cloudflare challenge.
+
+`https://www.livethedeco.com/`, `https://livethedeco.com/floor-plans`, `https://livethedeco.com/Floor-plans.aspx`, `https://livethedeco.com/wp-json/`, and `https://livethedeco.com/CmsSiteManager/callback.aspx?act=Proxy/GetFloorPlans` (and `GetUnits`):
+
+```
+HTTP/1.1 403 Forbidden
+Date: Fri, 18 Dec 2026 08:26:24 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: no-store, no-cache, max-age=0
+Server: sitedistrict-nginx
+X-Server: sitedistrict
+X-SD-Served-By: proxy-1
+```
+
+Body title `Access Denied` (a spinner page, not `Just a moment`).
+
+Box Chrome capture for the current parser: save the rendered OLL page as `data/ohio_state/chrome_pages/the-deco.html` and run `aggregator/rescue_from_page.py ohio_state the-deco realpage_oll`. Do not click a challenge.
