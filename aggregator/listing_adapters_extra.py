@@ -728,7 +728,8 @@ def _page_text(u, params):
     if saved is not None:
         h = saved
     elif mode == "render":
-        h = _rendered(u)
+        import listing_adapters as LA
+        h = LA._rendered(u, params.get("render_selector") or None, int(params.get("render_wait_ms") or 0))
     elif mode == "clean":          # one plain load through render_clean.js (no saved cookies); a refusal or bot check raises (FIU 2026-12-16)
         h = _clean_page(u)
     elif mode == "auto":           # plain HTTP, the rendered page when the fetch fails (403) or lacks params.need
