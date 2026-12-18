@@ -69,7 +69,7 @@ HOST_ADAPTERS = {
 DOM_BACKENDS = {"rentcafe_cards", "entrata_pp", "landmark", "rambler_lvbode", "sinclair_wp", "repli360", "jonah_fp", "yugo", "ion_wp",
                 "rentcafe_ysi", "rise_units", "villas_wp", "gogetter_wc_floorplans", "g5_sniff", "realpage_sniff"}
 UNIT_PRICED = {"rentpress_embed", "buildium_search", "appfolio_listings", "duda_appfolio_feed", "uptown_realty", "pella_search",
-               "rentengine_rendered"}
+               "rentengine_rendered", "westside_page", "rentable_units"}
 _acc_cache = {}      # list_id -> API json (shared by sister buildings on one ACC page)
 
 

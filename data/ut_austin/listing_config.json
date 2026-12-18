@@ -378,28 +378,22 @@
    "objectID": "envoy-apartments-west-campus",
    "property_name": "Envoy Apartments West Campus",
    "address": "2108 San Gabriel St, Austin, TX 78705,",
-   "building_type": "student_housing",
+   "building_type": "apartment",
    "source_id": "src_da35a6d9",
-   "backend": "appfolio_smart",
-   "url": "https://www.westsidegroup.com/",
+   "backend": "westside_page",
+   "extractor_type": "http",
+   "url": "https://www.westsidegroup.com/envoy-apartments/",
    "params": {
     "portal": "https://westsidegroup.appfolio.com",
-    "names": [
-     "Envoy Apartments West Campus",
-     "Envoy Apartments"
-    ],
-    "lat": 30.285395,
-    "lng": -97.74857,
-    "street": [
-     2108,
-     "san"
+    "address_match": [
+     "envoy"
     ]
    },
    "detected_rows": 1,
    "detected_priced": 1,
-   "detected_at": "2026-11-18",
+   "detected_at": "2026-12-18",
    "duplicate_of": "envoy-apartments",
-   "note": "2026-12-03: same building as the locked config/catalog listing envoy-apartments; not published separately"
+   "note": "2026-12-03: same building as the locked config/catalog listing envoy-apartments; not published separately. 2026-12-18: the homepage pin (appfolio_smart on westsidegroup.com/) returned a placeholder; the dedicated page is the source."
   },
   {
    "objectID": "the-block-on-28th",
@@ -851,7 +845,7 @@
    "address": "302 W 38th St, Austin, TX 78705",
    "building_type": "apartment",
    "source_id": "b4_20",
-   "backend": "westside_prose",
+   "backend": "westside_page",
    "extractor_type": "http",
    "url": "https://www.westsidegroup.com/hyde-park-court/",
    "params": {
@@ -862,7 +856,8 @@
    },
    "source_type": "managing_broker_site",
    "locked": true,
-   "locked_from": "fml_data_properties_config"
+   "locked_from": "fml_data_properties_config",
+   "note": "2026-12-18: westside_page. Drops the AppFolio '(no public pricing found)' stub when the page already has a price, and attaches the gallery floor-plan file (1br / 2br). Live: 4 priced rows."
   },
   {
    "objectID": "yugo-austin-nueces",
@@ -1813,7 +1808,7 @@
    "source_type": "first_party",
    "locked": true,
    "locked_from": "fml_data_properties_config",
-   "note": "2026-12-18: the operator merged 1883 at Montgomery House into this community. https://www.1883atx.com/austin/1883-at-montgomery/student/ is 404. Official name is 1883 at Cameron & Montgomery House at 2707 Rio Grande (https://www.1883atx.com/). property_name stays 1883 at Cameron House so this pin's objectID stays 1883-at-cameron-house, the live listing id. catalog_object_ids.json pins the new canonical name to that same id. Retired source_id b4_18. Do not add a second building. Listing rows are combined by the scrape, not here. The student page prices plans as Total Monthly Leasing Price; entrata_pp keeps that on total_price_with_mandatory_fees (price_basis total) and convert() still emits a priced row."
+   "note": "2026-12-18: the operator merged 1883 at Montgomery House into this community. https://www.1883atx.com/austin/1883-at-montgomery/student/ is 404. Official name is 1883 at Cameron & Montgomery House at 2707 Rio Grande (https://www.1883atx.com/). property_name stays 1883 at Cameron House so this pin's objectID stays 1883-at-cameron-house, the live listing id. catalog_object_ids.json pins the new canonical name to that same id. Retired source_id b4_18. Do not add a second building. Listing rows are combined by the scrape, not here. The student page prices plans as Total Monthly Leasing Price; entrata_pp keeps that on total_price_with_mandatory_fees (price_basis total) and convert() still emits a priced row. A plain curl of the student URL still gets Cloudflare, entrata.1883atx.com fails TLS, and 1883atx.prospectportal.com is the same challenge."
   },
   {
    "objectID": "2400-nueces",
@@ -2346,7 +2341,7 @@
    "address": "2108 San Gabriel St, Austin, TX 78705",
    "building_type": "apartment",
    "source_id": "b4_08",
-   "backend": "westside_prose",
+   "backend": "westside_page",
    "extractor_type": "http",
    "url": "https://www.westsidegroup.com/envoy-apartments/",
    "params": {
@@ -2357,7 +2352,8 @@
    },
    "source_type": "managing_broker_site",
    "locked": true,
-   "locked_from": "fml_data_properties_config"
+   "locked_from": "fml_data_properties_config",
+   "note": "2026-12-18: westside_page on the dedicated page. One row, 1 bed / 1 bath, 425 sqft, $1175, floor-plan file envoy-1br-floor-dimension.png. The AppFolio stub is dropped."
   },
   {
    "objectID": "east-campus-graduate-apartments",
