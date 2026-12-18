@@ -1178,12 +1178,64 @@ def union_crm_fp(url, params):
 HX.EXTRACTORS["union_crm_fp"] = union_crm_fp
 
 
+def _airo_plans_from_js(js, page_url):
+    """Airo app-builder shells (Apache Rock, 2026-12-18) ship the plan list inside the hashed /assets/index-*.js
+    the empty HTML points at. plans:[{name, tagline, price, lease, floorPlanImage}]. No browser."""
+    from urllib.parse import urljoin
+    i = (js or "").find("plans:[")
+    if i < 0:
+        return []
+    chunk = js[i:i + 30000]
+    rows, seen = [], set()
+    for part in re.split(r'(?=\{id:"plan-)', chunk)[1:]:
+        name = re.search(r'name:"([^"]*)"', part)
+        tag = re.search(r'tagline:"([^"]*)"', part)
+        price = re.search(r'price:"\$?([\d,]+)"', part)
+        lease = re.search(r'lease:"([^"]*)"', part)
+        badge = re.search(r'badge:"([^"]*)"', part)
+        img = re.search(r'floorPlanImage:"([^"]+)"', part)
+        if not name or not price:
+            continue
+        amt = HX._num(price.group(1))
+        if amt == "" or amt < HX.MIN_PLAUSIBLE_RENT:
+            continue
+        label = (tag.group(1).split("|")[0].strip() if tag else "") or name.group(1)
+        if label in seen:
+            continue
+        seen.add(label)
+        beds = re.search(r"(\d+)\s*-\s*bed", name.group(1), re.I)
+        baths = re.search(r"(\d+(?:\.\d+)?)\s*-\s*bath", name.group(1), re.I)
+        note = "; ".join(x for x in [lease.group(1) if lease else "", (badge.group(1).lower() if badge else "")] if x)
+        src = img.group(1) if img else ""
+        rows.append(HX._row(unit_or_floorplan_label=label, beds=beds.group(1) if beds else "",
+                           baths=baths.group(1) if baths else "", base_rent=amt, price_basis="base",
+                           availability=note or "price as printed on the floor-plans page",
+                           layout_image_url=urljoin(page_url, src) if src else "",
+                           price_status="listed"))
+    return rows
+
+
+def _airo_bundle_rows(url, html):
+    """None when this is not an Airo shell. Otherwise the plans from the module the shell names."""
+    if not html or "airo" not in html:
+        return None
+    m = re.search(r'<script[^>]+type="module"[^>]+src="(/assets/index-[^"]+\.js)"', html)
+    if not m:
+        return None
+    from urllib.parse import urljoin
+    return _airo_plans_from_js(HX.fetch(urljoin(url, m.group(1))), url)
+
+
 def hyphen_plan_lines(url, params):
     """Small static sites that print each plan as a heading line '<Spacious> 1-Bedroom, 1-Bath | ...' followed within
     three lines by '$1,455 / month' (Apache Rock Apartments, ASU 2026-12-14). text_plan_live misses the hyphenated
-    '1-Bedroom' form. Opt-in by config only; detection does not pick it."""
+    '1-Bedroom' form. An Airo rebuild of that page is an empty shell; the same plans live in its JS bundle
+    (2026-12-18). Opt-in by config only; detection does not pick it."""
     from webtext import to_text
     h = HX.fetch(url) or ""
+    bundled = _airo_bundle_rows(url, h)
+    if bundled is not None:
+        return bundled
     if params.get("render") or len(h) < 5000:          # script shell: read the rendered page
         h = _rendered(url)
     lines = [l.strip() for l in to_text(h).split("\n") if l.strip()]
@@ -1630,14 +1682,27 @@ def text_plan_live(url, params):
 HX.EXTRACTORS["text_plan_live"] = text_plan_live
 
 
-def _rendered(url):
-    """Live page after its scripts ran (headless Chromium via render.js). Not cached: refresh runs need today's page."""
+def _rendered(url, selector=None, wait_ms=0):
+    """Live page after its scripts ran (headless Chromium via render.js). Not cached: refresh runs need today's page.
+    selector / wait_ms are opt-in: a non-interactive SiteGround check needs the floor-plan node, not a 3.5 s dump.
+    Callers with neither argument keep the old wait."""
     import os, subprocess, tempfile
     out = Path(tempfile.mkdtemp()) / "page.html"
     npm_root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
+    env = {**os.environ, "NODE_PATH": npm_root}
+    if selector:
+        env["RENDER_SELECTOR"] = selector
+    if wait_ms:
+        env["RENDER_WAIT_MS"] = str(int(wait_ms))
     subprocess.run(["node", str(Path(__file__).resolve().parent / "render.js"), url, str(out)], capture_output=True,
-                   timeout=150, env={**os.environ, "NODE_PATH": npm_root})
+                   timeout=150, env=env)
     return out.read_text(errors="replace") if out.exists() else ""
+
+
+def _bot_challenge(h):
+    """True when the body is a check we do not clear (SiteGround robot screen, Cloudflare interstitial)."""
+    return bool(re.search(r"sgcaptcha|robot challenge|complete the captcha|just a moment|cf-challenge|attention required",
+                          h or "", re.I))
 
 
 CARD_BEDS = re.compile(r"^[•·]?\s*(studio|\d)\s*bed(?:room)?s?$", re.I)
@@ -2280,39 +2345,62 @@ HX.EXTRACTORS["unit_price_lines"] = unit_price_lines
 
 
 def ion_wp_rates(url, params):
-    """Lark / Ion student WordPress theme read over plain HTTP (Lark Columbus, Ohio State 2026-12-14). Each plan is
+    """Lark / Ion student WordPress theme (Lark Columbus, Ohio State 2026-12-14; Alight Tempe 2026-12-18). Each plan is
     <div id="floorplan-N" class="floorplan"> with <h2>5 Bedroom<br>5 Bath*</h2> and either <h4 class="rate"> or, when
     the plan has options (Standard / XL), one .fp-option + .fp-option-rates per option. A struck price
     (<del class="rate-strikethrough">) is the old rate: the row takes the special (current) rate and keeps the old one
-    in concessions_raw. The DOM ion_wp parser reads only plans with options and takes the struck price. Per bed."""
+    in concessions_raw. The DOM ion_wp parser reads only plans with options and takes the struck price. Per bed.
+    params.html_files reads a checked-in capture. params.render reads the page after scripts (SiteGround's
+    non-interactive check). params.name_from "big_label" uses the short code in .big-label (4B) as the plan name.
+    An interactive "complete the captcha" page returns no rows."""
+    pages = [open(f, errors="replace").read() for f in (params.get("html_files") or []) if os.path.exists(f)]
+    if pages:
+        h = pages[0]
+    elif params.get("render"):
+        h = _rendered(url, selector=".floorplan h4.rate, .floorplan .fp-option-rates", wait_ms=25000)
+    else:
+        h = HX.fetch(url)
+    if _bot_challenge(h):
+        return []
+    return _ion_wp_rate_rows(h, params)
+
+
+def _ion_wp_rate_rows(h, params):
     import html as _h
-    h = HX.fetch(url)
     clean = lambda s: re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
     def rate_of(block):
-        old = re.search(r'<del[^>]*rate-strikethrough[^>]*>(.*?)</del>', block, re.S)
-        new = re.search(r'class="special-rates[^"]*"[^>]*>(.*?)</span>\s*(?:<span class="tier|</h4>|</div>|$)', block, re.S)
-        if new:
-            return HX._num(clean(new.group(1))), HX._num(clean(old.group(1))) if old else ""
-        return HX._num(clean(re.sub(r'<span class="tier-contracts.*', "", block, flags=re.S))), ""
-    rows = []
-    parts = re.split(r'(?=<div id="floorplan-\d+" class="floorplan[ "])', h)
+        # Drop the struck price first. special-rates often wraps <sup>$</sup>605<span class="not-bold">,
+        # so a regex that stops at the first </span> would miss the current rate and keep the old one.
+        old = re.search(r"<del[^>]*>(.*?)</del>", block, re.S)
+        rest = re.sub(r"<del[^>]*>.*?</del>", " ", block, count=1, flags=re.S)
+        rest = re.sub(r'<span class="tier-contracts.*', "", rest, flags=re.S)
+        return HX._num(clean(rest)), HX._num(clean(old.group(1))) if old else ""
+    rows, seen = [], set()
+    parts = re.split(r'(?=<div id="floorplan-\d+" class="floorplan[ "])', h or "")
     for part in parts[1:]:
         part = part[:12000]
         nm = re.search(r"<h2>(.*?)</h2>", part, re.S)
         if not nm:
             continue
         name = clean(nm.group(1).replace("<br>", " ").replace("<br/>", " ").replace("<br />", " ")).rstrip("*").strip()
+        big = re.search(r'class="big-label"[^>]*>([^<]+)', part)
+        shown = clean(big.group(1)) if params.get("name_from") == "big_label" and big and clean(big.group(1)) else name
         bb = re.search(r"(\d+)\s*Bed", name, re.I)
         beds = "0" if re.search(r"studio", name, re.I) else (bb.group(1) if bb else "")
         ba = re.search(r"([\d.]+)\s*Bath", name, re.I)
-        img = re.search(r'<img src="([^"]+)"[^>]*>', part[part.find("floorplan-images"):] if "floorplan-images" in part else "")
+        scope = part[part.find("floorplan-images"):] if "floorplan-images" in part else part
+        img = re.search(r'<img[^>]+src="([^"]+)"', scope)
         opts = re.findall(r'<div class="fp-option">(.*?)</div>\s*<div class="fp-option-rates">(.*?)</div>\s*</div>', part, re.S)
         status = re.search(r'tier-contracts[^"]*">([^<]*)<', part)
-        items = [(f"{name} ({clean(o)})", r) for o, r in opts] or [(name, (re.search(r'<h4 class="rate">(.*?)</h4>', part, re.S) or [None, ""])[1])]
+        items = [(f"{shown} ({clean(o)})", r) for o, r in opts] or [(shown, (re.search(r'<h4 class="rate">(.*?)</h4>', part, re.S) or [None, ""])[1])]
         for label, block in items:
             cur, was = rate_of(block)
             st = re.search(r'tier-contracts[^"]*">([^<]*)<', block) or status
+            key = (label, beds, ba.group(1) if ba else "", cur)
+            if key in seen:          # the same list is printed again for the narrow layout
+                continue
+            seen.add(key)
             rows.append(HX._row(unit_or_floorplan_label=label, beds=beds, baths=ba.group(1) if ba else "",
                                 base_rent=cur, price_basis="base" if cur != "" else "",
                                 concessions_raw=f"was ${int(was)} (struck through on the page)" if was != "" and cur != "" and was > cur else "",
