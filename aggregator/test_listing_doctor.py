@@ -427,6 +427,205 @@ def test_inventory_models_image_base_and_ucf_pins():
     assert hunters.get("backend") != "jonah_app_json"
 
 
+EASTMARK = """<!DOCTYPE html><html><body>
+<div class="fp-card">
+  <img src="https://example.com/a1.png">
+  <h2 class="fp-title">A1</h2>
+  <ul class="fp-details">
+    <li class="dynamic-text">
+      <span class="dynamic-text-before">1 Bed / 1 Bath</span>
+      <span class="dynamic-text-after">533 sq. ft</span>
+    </li>
+    <li><span class="current-discounted-price">$850</span><span class="lease-term-name">13mo lease</span></li>
+  </ul>
+  <div class="fp-special-content">$350 off first month</div>
+</div>
+<div class="fp-card">
+  <h2 class="fp-title">B1</h2>
+  <div class="fp-col bed-bath">2 Bed, 2 Bath, 900 SqFt</div>
+  <div class="fp-options-table">
+    <div class="option-row">
+      <div class="rent"><span class="fee-transparency-text">$1,200</span></div>
+      <div class="lease-term-name">12 Month</div>
+    </div>
+  </div>
+  <span class="current-discounted-price">$9</span>
+</div>
+<div class="fp-card">
+  <h2 class="fp-title">1/office</h2>
+  <ul class="fp-details">
+    <li><span class="dynamic-text-before">1 Bed / 2 Bath</span><span class="dynamic-text-after">978 sq. ft</span></li>
+  </ul>
+</div>
+</body></html>"""
+
+
+def test_cherry_street_capture_prices_the_three_plans():
+    rel = "data/texas_am/chrome_pages/cherry-street.html"
+    page = ROOT / rel
+    assert page.is_file() and page.stat().st_size > 100000
+    url = "https://cherrystreetapts.com/rates-floorplans/"
+    rows = LA._parse_saved_dom("gogetter_wc_floorplans", str(page), url)
+    by = {r["unit_or_floorplan_label"]: r for r in rows}
+    assert set(by) == {"2 Bedroom, 2 Bath", "1 Bedroom, 1 Bath", "1 Bedroom, 1 Bath Deluxe"}
+    assert by["2 Bedroom, 2 Bath"]["beds"] == "2" and by["2 Bedroom, 2 Bath"]["baths"] == "2"
+    assert by["2 Bedroom, 2 Bath"]["base_rent"] == 779
+    assert by["1 Bedroom, 1 Bath"]["base_rent"] == 1299
+    assert by["1 Bedroom, 1 Bath Deluxe"]["base_rent"] == 1379
+    assert all(r["price_status"] == "listed" and r["price_basis"] == "base" for r in by.values())
+    cfg = json.loads((ROOT / "data/texas_am/listing_config.json").read_text())
+    pin = next(p for p in cfg["properties"] if p["objectID"] == "cherry-street")
+    assert pin["backend"] == "gogetter_wc_floorplans"
+    assert pin["params"]["page_file"] == rel
+    assert not saved_html_banned(pin)
+    real = LA._siteground_captcha
+    LA._siteground_captcha = lambda _url: True
+    try:
+        from locked_scrape import scrape_property
+        got, status, ok = scrape_property(pin)
+    finally:
+        LA._siteground_captcha = real
+    assert status == "ok" and ok
+    names = {r["unit_or_floorplan_label"]: r["base_rent"] for r in got}
+    assert names == {
+        "2 Bedroom, 2 Bath": 779,
+        "1 Bedroom, 1 Bath": 1299,
+        "1 Bedroom, 1 Bath Deluxe": 1379,
+    }
+
+
+def test_eastmark_card_price_without_option_rows():
+    parsed = entrata_rows(EASTMARK)
+    assert parsed["variant"] == "A"
+    by = {r["unit_or_floorplan_label"]: r for r in parsed["rows"]}
+    assert set(by) == {"A1", "B1", "1/office"}
+    a1 = by["A1"]
+    assert a1["beds"] == "1" and a1["baths"] == "1" and a1["sqft"] == "533"
+    assert a1["base_rent"] == 850 and a1["price_basis"] == "base" and a1["price_status"] == "listed"
+    assert "13mo lease" in a1["availability"]
+    assert a1["layout_image_url"] == "https://example.com/a1.png"
+    assert "350" in a1["concessions_raw"]
+    # an option-row card still uses that rent, not a stray discounted price
+    assert by["B1"]["base_rent"] == 1200 and by["B1"]["beds"] == "2" and by["B1"]["sqft"] == "900"
+    office = by["1/office"]
+    assert office["beds"] == "1" and office["baths"] == "2" and office["sqft"] == "978"
+    assert office["base_rent"] == "" and office["price_status"] == "not_publicly_listed"
+
+
+def test_saddlewood_rent_pairs_and_plain_lines():
+    page = "https://saddlewood.test/floorplans.html"
+    LA.HX._FETCH_CACHE[page] = """
+      <a href="images/floorplans/4005 1x1.png">One Bedroom / One Bath - 806 Sq.ft*</a>
+      <p>Bedrooms</p><p align="right">1</p>
+      <p>Bathrooms</p><p align="right">1</p>
+      <p>Sq. Ft.*</p><p align="right">806</p>
+      <p>Rent</p><p align="right">$899</p>
+      <p>Bedrooms</p><p align="right">2</p>
+      <p>Bathrooms</p><p align="right">2</p>
+      <p>Sq. Ft.*</p><p align="right">1,077</p>
+      <p>Rent</p><p align="right">$999</p>
+    """
+    rows = LA.text_plan_live(page, {})
+    assert [(r["unit_or_floorplan_label"], r["sqft"], r["base_rent"]) for r in rows] == [
+        ("1 bed / 1 bath", "806", 899),
+        ("2 bed / 2 bath", "1077", 999),
+    ]
+    assert rows[0]["layout_image_url"].endswith("/4005%201x1.png") or rows[0]["layout_image_url"].endswith("/4005 1x1.png")
+    assert rows[0]["price_status"] == "listed"
+    plain = "https://plain.test/floorplans/"
+    LA.HX._FETCH_CACHE[plain] = "<p>A1</p><p>1 bed 1 bath 500 sqft</p><p>$800</p>"
+    got = LA.text_plan_live(plain, {})
+    assert len(got) == 1 and got[0]["base_rent"] == 800 and got[0]["beds"] == "1"
+
+
+def test_webflow_fs_classic_and_renovated():
+    html = """
+    <div role="listitem" class="w-dyn-item"><div class="floorplan_item">
+      <img src="https://cdn.example/a1.png" class="floorplan_image"/>
+      <h3 class="heading-style-h4">A1</h3>
+      <p fs-cmsfilter-field="Room">1 Bedroom</p>
+      <p fs-cmsfilter-field="Bath">1</p>
+      <p fs-cmsfilter-field="SQFT">612</p>
+      <div class="text-block-2">Classic $</div><p fs-cmsfilter-field="Room">1379</p>
+      <div class="text-block-2">Renovated $</div><p fs-cmsfilter-field="Room">1479</p>
+      <div fs-cmsfilter-field="Available">true</div>
+    </div></div>
+    <div role="listitem" class="w-dyn-item"><div class="floorplan_item">
+      <h3>B4</h3>
+      <p fs-cmsfilter-field="Room">4 Beds | 2 Bedroom</p>
+      <p fs-cmsfilter-field="Bath">2</p>
+      <p fs-cmsfilter-field="SQFT">1084</p>
+      <div class="text-block-2">Classic $</div><p fs-cmsfilter-field="Room">499</p>
+      <div fs-cmsfilter-field="Available">true</div>
+    </div></div>
+    """
+    rows = LA._webflow_fs_rows(html, "https://www.loftsatwolfpen.com/floor-plans")
+    assert [(r["unit_or_floorplan_label"], r["beds"], r["baths"], r["sqft"], r["base_rent"]) for r in rows] == [
+        ("A1 (Classic)", "1", "1", "612", 1379),
+        ("A1 (Renovated)", "1", "1", "612", 1479),
+        ("B4 (Classic)", "2", "2", "1084", 499),
+    ]
+    assert rows[0]["layout_image_url"].endswith("/a1.png")
+    assert "4 Beds" in rows[2]["availability"]
+    assert all(r["price_status"] == "listed" for r in rows)
+
+
+def test_jay_studio_card_has_beds():
+    html = """
+    <div class="floorplan-listing__card">
+      <div class="floorplan-listing__image"><img src="https://example.com/pecos.webp"></div>
+      <h3 class="floorplan-listing__name">The Pecos</h3>
+      <div class="floorplan-listing__details"><span>Studio | 1 BA</span><span>430 SF</span>
+        <span class="floorplan-listing__price">Starting at $1,829</span></div>
+    </div>
+    <div class="floorplan-listing__card">
+      <h3 class="floorplan-listing__name">The San Antonio</h3>
+      <div class="floorplan-listing__details"><span>2 BR | 2 BA</span><span>770 SF</span>
+        <span>Starting at $1,359</span></div>
+    </div>
+    """
+    rows = {r["unit_or_floorplan_label"]: r for r in LA.lv_fp_rows(html)}
+    assert rows["The Pecos"]["beds"] == "0" and rows["The Pecos"]["baths"] == "1"
+    assert rows["The Pecos"]["sqft"] == "430" and rows["The Pecos"]["base_rent"] == 1829
+    assert rows["The San Antonio"]["beds"] == "2" and rows["The San Antonio"]["base_rent"] == 1359
+
+
+def test_rise_drops_generic_rate_label():
+    api = "https://rise.test/wp-json/gmh-student/floorplans/categories"
+    LA.HX._FETCH_CACHE[api] = json.dumps({"Studio": {"floorplans": [{
+        "name": "S1", "beds": "1", "baths": "1", "sq_ft_min": "450", "sold_out": False,
+        "rates": [{"label": "Starting at", "value": "1820", "special_value": "", "sold_out": False}],
+        "thumbnail": {"url": "https://example.com/s1.jpg"},
+    }]}})
+    bare = LA.wp_entrata_json("https://rise.test/floorplans/", {"api_url": api, "drop_generic_rate_label": True})
+    assert bare[0]["unit_or_floorplan_label"] == "S1"
+    assert bare[0]["base_rent"] in (1820, "1820") and bare[0]["sqft"] in (450, "450")
+    assert bare[0]["layout_image_url"] == "https://example.com/s1.jpg"
+    labeled = LA.wp_entrata_json("https://rise.test/floorplans/", {"api_url": api})
+    assert labeled[0]["unit_or_floorplan_label"] == "S1 (Starting at)"
+
+
+def test_jonah_card_starting_price_fills_blank_rent_only():
+    blank = dict(JONAH_PLAN, rent_min="", availability_count=0,
+                 price_entity={"pricingReflectFees": False})
+    card = (
+        '<p class="jd-fp-card-info__title">Sterling</p>'
+        '<p class="jd-fp-card-info__text"><span>1 bed</span></p>'
+        '<p class="jd-fp-card-info__text"><span><b>Starting at $1,209</b></span></p>'
+    )
+    url = "https://sterling.test/floorplans/"
+    LA.HX._FETCH_CACHE[url] = card + _jonah_page({"units": [], "floorplans": [blank]})
+    rows = LA.jonah_app_json(url, {})
+    assert rows[0]["base_rent"] == 1209 and rows[0]["price_basis"] == "base"
+    assert rows[0]["price_status"] == "listed"
+    assert "starting at, printed on the floor plan card" in rows[0]["availability"]
+    url2 = "https://sterling.test/floorplans/priced/"
+    LA.HX._FETCH_CACHE[url2] = card + _jonah_page({"units": [], "floorplans": [JONAH_PLAN]})
+    kept = LA.jonah_app_json(url2, {})
+    assert kept[0]["base_rent"] == 1404 and kept[0]["total_price_with_mandatory_fees"] == 1447.75
+    assert "printed on the floor plan card" not in kept[0]["availability"]
+
+
 def test_cmd_plan_does_not_shadow_held():
     import argparse
     import importlib.util
