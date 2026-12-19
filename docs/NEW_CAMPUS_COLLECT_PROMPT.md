@@ -215,6 +215,11 @@ agent drives Chrome.
 
 ## When to stop and ask Elijah
 
+**Keep QUESTIONS.md current.** When a question in `data/<slug>/QUESTIONS.md` is settled, mark it in place: prefix its
+heading with `ANSWERED <date>`, and add one line saying what was decided and where it was applied. Do this whether
+Elijah answered it or a later pass made it moot, for example a blocked site read later in Claude in Chrome. Never
+delete the question.
+
 - Spend passes $30 for a campus.
 - A login, CAPTCHA or interactive challenge blocks something (Elijah may know the page that works, as with The Deco's
   RealPage leasing page).

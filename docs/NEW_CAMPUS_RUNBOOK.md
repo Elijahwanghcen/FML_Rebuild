@@ -13,9 +13,9 @@ A campus is done when, on the live site, every building that passed the publish 
 
 | Part | Where it comes from | How it reaches the site |
 |---|---|---|
-| Profile: name, aliases, address, pin, website, type, amenities | discovery + `enrich_site` / `enrich_amenities` / `build_json` | `create_building` / `update_building` (MCP, by hand, §5a) |
+| Profile: name, aliases, address, pin, website, type, amenities | discovery + `enrich_site` / `enrich_amenities` / `build_json` | `tools/rmr-building-publisher/new_profiles.py` build → approve → load (§5a) |
 | Floor plans: label, beds, baths, sqft, rent, availability, plan image | `enrich_listings` → locked `listing_config.json` → `refresh_listings` | `tools/rmr-building-publisher` (§5b) |
-| Photos: cover + 3 to 5 property photos, or a recorded reason | `building_photos.py` + a look by eye | `tools/rmr-building-publisher` (fills an empty gallery only) |
+| Photos: cover + 5 or more non-layout photos (PLAYBOOK Part 3 R2.1), or a recorded reason | `building_photos.py` + a look by eye | `tools/rmr-building-publisher` (fills an empty gallery only) |
 | A weekly refresh that keeps the plans current | `refresh_listings.py` (no LLM, no crawling) | same publisher, dry run → approve → apply |
 | Walk time to campus and Google rating | `places_enrich.py` (Routes API walk to the campus geofence + Place Details rating) | UT: `update_listing` + product tables; profile campuses: `shared/campus-places/<campus>.json` (Stage 3b) |
 
@@ -287,6 +287,73 @@ scraping them. `ADD` rows are inserted by `include_pinned`, not by `apply_resolu
 from an `ADD` row needs its `ADD` row changed too. Matching is by `original_name` = the roster's canonical name; a
 building with several resolution rows uses the last one.
 
+**Generated resolutions get overwritten.** On most campuses `resolutions.json` is written by a script, and the
+campus's roster run regenerates it:
+- `gen_resolutions.py`: MSU, UMN, OSU, PSU, Purdue, UIUC, FIU.
+- `build_roster.py`: UW.
+- `make_resolutions.py` / `holds.py`: UF.
+- `holds.py`: NYU.
+- `gen_holds.py` → `holds.json`: MSU.
+
+A hand edit to the generated file is lost on the next roster run. On those campuses, put the change in the
+generator's input. Alternatively, put it in `decisions_final.json`.
+
+**`decisions_final.json` is the one place a decision survives every rebuild.** `aggregator/apply_decisions.py` runs it
+last, and running it twice is safe. Create the file if the campus has none (ASU, MSU, OSU and UCF had none on
+2026-12-17).
+
+```json
+{"drop":    {"<objectID>": "why"},
+ "merge":   {"<duplicate objectID>": "<kept objectID>"},
+ "website": {"<objectID>": {"url": "...", "type": "first_party_site", "release": false}},
+ "release": ["<objectID>"]}
+```
+
+- `drop` removes the building from `roster_final`, `roster_enrich`, `listing_config` and `out/`.
+- `merge` does the same, and the duplicate's name, aliases and address become aliases of the kept building.
+- `release` lifts a hold, only while the building has a rent.
+- Everything removed is kept in `decisions_removed.json`.
+
+**Rebuild order after any roster edit** (offline, no Google):
+
+```bash
+cd aggregator
+python3 apply_resolutions.py <slug> roster_enrich.json
+python3 include_pinned.py <slug>
+python3 build_json.py <slug> roster_enrich.json
+python3 apply_decisions.py <slug>          # always last
+```
+
+**A rename changes the objectID.** `objectID = enrich_site.slugify(canonical_name)`, so a new `canonical_name` is a
+new key. Re-key the building everywhere it appears, or it loses its rents and photos and goes to the site a second time:
+- `publish/rmr_ids.json` (first);
+- `listing_config.json`;
+- the newest `units_<date>.json` (`property_objectID`);
+- `photos_wide.json`;
+- `raw/<oid>/`;
+- `private/loaded_profiles.json`.
+
+On a live building, prefer renaming it on the site (`update_building`, where the old name stays as an alias) and keep
+the FML key.
+
+### Where a building lives (per campus, `data/<slug>/`)
+
+| Change | Edit | Then | Live (MCP) |
+|---|---|---|---|
+| Add | `ADD` row in `resolutions.json` or `added_buildings.json`; pin in `coord_overrides.json`; a one-building roster through `enrich_site` / `enrich_listings` (GROKBOT §3), then the `listing_config.json` row, locked after a real `--only` scrape | Rebuild order; amenities, photos, manager, walk (Stages 3-3c) | `new_profiles.py` load, or `create_building` + `update_building`; id into `publish/rmr_ids.json` |
+| Drop | `decisions_final.json` `drop` (or `REJECT_PROPERTY_ROW`); its rows out of the newest units file | `apply_decisions.py` | `hide_building` (`restore_building` undoes it) |
+| Merge | `decisions_final.json` `merge` (or `ALIAS_TO`) | `apply_decisions.py` | `merge_buildings` preview → apply, one at a time; remove the duplicate from `rmr_ids.json` |
+| Alias | `aliases_add` / `aliases_remove` on the `KEEP` row; Reddit nicknames in `reddit_aliases.json` | Rebuild order | `update_building` `aliases` (add only: it cannot remove one) |
+| Rename | `canonical_name` on the `KEEP` row (old name becomes an alias) | Re-key, see above | `update_building` name |
+| Website / address / manager | `website_url` (locks it), `property_address`, `manager` on the `KEEP` row, or `decisions_final.json` `website` | Rebuild order | `new_profiles.py diff` → `update` |
+| Pin | `coord_overrides.json`, checked with `pin_check.py` | Rebuild order | same |
+| Rent source | the `listing_config.json` row | `refresh_listings.py --only <oid>` | `publish_buildings.py` plan → apply |
+| Amenities | pages in `raw/<oid>/`, then `enrich_amenities` | `out/amenities.json` | `new_profiles.py diff` → `update` |
+| Photos | `photos_wide.json` (eye-checked) | `photo_wide_apply.py apply` | same |
+| Hold / release | `publish_hold` on the resolution row (MSU: `holds.json` too); release with `decisions_final.json` `release` | Rebuild order | none (a held building is skipped) |
+
+Derived files, never the place to edit: `roster_final.json`, `roster_enrich.json`, `out/*.json`. They are rebuilt.
+
 ## Stage 3. Photos (PLAYBOOK Part 2 §5)
 
 ```bash
@@ -331,8 +398,13 @@ python3 management_fill.py <slug> --apply          # empty fields only; writes o
 python3 realvista_amenities.py <slug> --dry        # South Florida condos; elsewhere the campus's brokerage equivalent
 ```
 
-1. **Websites:** run the PLAYBOOK Part 2 §2b ladder on every building whose rent came from a manager's portfolio feed.
-   Those never had a website search. Reset `site_status` wherever an ILS URL was stripped.
+1. **Websites:** run the cheap checks first. `profile_gaps.py` splits missing websites by `site_status`:
+   - `ok` with no URL is a data fix (PLAYBOOK Part 2 §2): find the URL the crawl used in `raw/<id>/meta.json`, or set
+     `site_status` to `no_website`. On 2026-12-17 this was 24 buildings.
+   - `not_crawled` was never searched (32 on 2026-12-17).
+
+   Then run the PLAYBOOK Part 2 §2b ladder on every building whose rent came from a manager's portfolio feed, since
+   those never had a website search. Reset `site_status` wherever an ILS URL was stripped.
 2. **Management:** the script's tiers, then the condo agents (PLAYBOOK Part 2 §2f). Condos are usually run by one
    company per cluster (G&B at UT): find one complex's manager, then work through that company's community list.
 3. **Amenities:** condos and no-site buildings from a brokerage's building pages (PLAYBOOK Part 2 §3a). Re-run
@@ -386,12 +458,52 @@ site_buildings.json: the table stays keyed by the site's pin.
 
 ## Stage 5. Put it on the site (MCP; every write needs Elijah's yes)
 
-### 5a. Buildings
+### 5a. Buildings: the first load (`tools/rmr-building-publisher/new_profiles.py`)
 
-For each `publish` building: `search_buildings` by name and aliases. If it is missing, `create_building`; if it is
-there, `update_building` for sourced facts (address, website, amenities, pin with `locationAccuracy`). Strip dirty
-aliases first: `update_building` cannot remove an alias. Use `merge_buildings` for duplicates (preview, then apply one
-at a time: another merge invalidates the token) and `hide_building` for closed or non-residential ones.
+All 12 campuses of 2026-12-17 went live this way. Each building gets `create_building` (name, type, neighbourhood,
+pin), then one `update_building` with the whole profile:
+- address and website;
+- amenities;
+- cover and gallery;
+- floor plans;
+- management;
+- aliases and sources.
+
+```bash
+cd tools/rmr-building-publisher
+python3 new_profiles.py build <slug>              # -> data/<slug>/publish/new_profiles.json + review_new.md
+# Elijah reads review_new.md, then:
+python3 new_profiles.py approve <slug> --by "Elijah (chat <date>)"   # approval_new.json = sha256 of new_profiles.json
+RMR_APPLY_CONFIRM=I_REVIEWED_THE_PLAN python3 new_profiles.py load <slug> [--limit 3]   # --limit = smoke test
+```
+
+- **What gets loaded.** Only buildings without `publish_hold`. Reddit is never a source.
+- **Pins.**
+  - Google pins are included; `--no-google-pins` leaves them out.
+  - `coord_review` pins are always left out, so the building is listed without a pin.
+  - `new_profiles.json` holds the pins, which is why it is git-ignored.
+- **`review_new.md`.** It starts with counts (pins, addresses, websites, covers, amenities, plans, priced, aliases,
+  held), then a Notes line for each building whose data the build changed or doubts:
+  - "CHECK: a bigger layout advertises less than a smaller one": per-person and whole-unit rent probably mixed. Look
+    at these (82 on the first 12 campuses).
+  - "rent falls at every step up in beds": tagged per person.
+  - "layout image(s) shown for different bed counts": images dropped.
+  - "duplicate plan(s) dropped".
+  - "kept the 100 priced first": over 100 plans.
+  - An alias that is another building's name: left out.
+- **Changes after approval.** Any rebuild after `approve` changes the sha256, so `load` refuses until it is approved
+  again.
+- **Loading.** The load runs one building at a time, because the site's writes share one revision.
+  - It can be resumed: `publish/rmr_ids.json` (objectID → site id) and `publish/new_applied.jsonl` (done, held,
+    error).
+  - A name `create_building` finds on another building is held, never overwritten.
+  - Rerun `load` to retry errors.
+
+By hand, for a single building: `search_buildings` by name and aliases, then `create_building` if it is missing or
+`update_building` for sourced facts. Write the id into `rmr_ids.json`.
+- Strip dirty aliases before the first write: `update_building` cannot remove an alias.
+- Use `merge_buildings` for duplicates: preview, then apply one at a time, because another merge invalidates the token.
+- Use `hide_building` for closed or non-residential buildings.
 
 ### 5b. Floor plans and photos
 
@@ -415,11 +527,40 @@ beds + sqft. Unit-level rows ("A1 — Unit 1123") are rolled up into their plan.
 when the row is per bed or most live plans already carry it; review.md flags buildings where rent falls as beds rise
 but nothing is tagged.
 
+### 5c. Updating buildings already live (`new_profiles.py diff` / `update`)
+
+After a gap fill or any rebuild, send only what changed:
+- `load` and `update` keep `data/<slug>/private/loaded_profiles.json`, which is what each building last received
+  (git-ignored: it holds pins).
+- `diff` compares that with a fresh `build`.
+- `update` sends the difference as `update_building` patches:
+  - for `facts` and `floorPlans`, only the changed keys, with null for removed ones;
+  - aliases are only ever added;
+  - a field the rebuild no longer has is left as it is on the site;
+  - each building is read again first, with a retry on a revision conflict.
+
+```bash
+python3 new_profiles.py build <slug>
+python3 new_profiles.py diff <slug>               # -> publish/update_review.md: per building, the fields that change
+python3 new_profiles.py approve <slug> --by "..." # after Elijah reads update_review.md
+RMR_APPLY_CONFIRM=I_REVIEWED_THE_PLAN python3 new_profiles.py update <slug>   # log: publish/new_updates.jsonl
+```
+
+- **"The housing service is unavailable".** This is a passing outage on the site (5 of 898 on 2026-12-17). Run
+  `update` again: buildings already sent no longer differ, so only the failed ones go.
+- **`update_review.md`.** It is regenerated by every `diff` and git-ignored.
+- **Plans and rents of live buildings.** The weekly route is `publish_buildings.py` (5b), with its guards.
+
 ## Stage 6. Weekly
 
 GROKBOT_HANDBOOK §2 and §6: refresh → `--retry-failed` → archive (`tools/scrape_archive`) → publisher `plan` →
 review → approved applies. No new extractors or debugging inside a refresh; a building that keeps failing goes back to
 Stage 2.
+
+**Re-capture frozen buildings.** Rows with adapter `chrome_capture` (sites read once in Claude in Chrome, "Blocked sites"
+step 6) are not refreshed. Each week, list them with their `scraped_at` date. Capture them again about monthly, and
+whenever a leasing season opens. The files go in a new `data/_orchestration/chrome_capture_<date>/`, then
+`chrome_capture_merge.py`.
 
 ## Done checklist (report these numbers)
 
@@ -432,5 +573,5 @@ Stage 2.
 - [ ] Photos: buildings with 5+ checked non-layout photos (share of live), 3 to 4, fewer plus a reason, with none
 - [ ] Stage 3c: `profile_gaps.py` table. Counts without a website, without a manager (condos included, with role) and
       without amenities, each with the reason the rest are legitimately empty
-- [ ] Site: buildings mapped (`rmr_ids.json`), created, merged, hidden; review.md approved and applied building by building
+- [ ] Site: `review_new.md` approved and `new_profiles.py load` done (`rmr_ids.json`, `new_applied.jsonl` with 0 errors left); merged, hidden; later fills sent with `diff` → `update`
 - [ ] Lessons written to `docs/lessons/<date>-<slug>-*.md` and the GROKBOT_HANDBOOK troubleshooting table

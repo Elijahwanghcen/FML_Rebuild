@@ -33,6 +33,12 @@ A dry-run and a review markdown are always fine. Send the review and stop.
 
 **Already standing (code and config only):** merge scraper, Rebuild, and updater *code and config* straight into `main` on FML_Rebuild and FML_Data, with no PR review. This is not approval to change live Rate My Rent data.
 
+**Commit publisher work as one piece.** A publisher code change and the `publish/` files it wrote (`rmr_ids.json`,
+`new_applied.jsonl`, `new_updates.jsonl`, `approval_new.json`, `review_new.md`) go in the same commit, made by the
+session that ran them. A session committing other work leaves another session's uncommitted publisher files alone and
+says so. If a big data push fails with "the remote end hung up", retry with
+`git -c http.postBuffer=524288000 push`.
+
 **Never:**
 
 - Bypass a CAPTCHA or Cloudflare challenge (no solver, no cookie theft, no evasion). Log it, leave that property, and ask Elijah to clear it in a real browser if a rescue is needed.
@@ -227,6 +233,7 @@ Two write paths, one policy:
 |---|---|---|---|
 | UT Austin | Find My Lease listing catalog | `tools/rmr-discrepancy-updater/discrepancy_updater.py` (v4) | `search_listings`, `get_listing` / `update_listing`, `add_listing_record` |
 | Every other campus | building profile `floorPlans` | `tools/rmr-building-publisher/publish_buildings.py` | `search_buildings`, `get_building` / `update_building` |
+| A new profile campus (first load, later profile fills) | the whole building profile | `tools/rmr-building-publisher/new_profiles.py` `build` / `approve` / `load`, then `diff` / `update` (NEW_CAMPUS_RUNBOOK Stage 5a, 5c) | `create_building`, `get_building` / `update_building` |
 
 **Policy:**
 

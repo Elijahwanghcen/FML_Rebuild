@@ -1873,6 +1873,21 @@ cookie is blocked. Do not work around it: strip query strings (`u.split('?')[0]`
 out of the browser as page text blocks (`MARKER n ... END n`, read with get_page_text, loaded by
 `aggregator/photo_wide/load_dump.py`) or through `window.name` + `reference/photo_pass/recv_window_name.py`.
 
+**R4.4 Scripts in a page through Claude in Chrome** (the 2026-12-17 captures).
+- **Getting results back.** `javascript_tool` returns only about 1,000 characters. Have the script write compact JSON
+  into the page between markers (`FMLJSON` … `FMLEND`) and read it back with `get_page_text`. Keep it small: plans as
+  arrays, the largest size of each photo only, file paths instead of full URLs.
+- **Wrap the script as `await (async () => { ... })()`.** Without the `await`, the tool returns `{}`.
+- **Redirects.** A batch of steps stops when the page moves to another domain (securecafe.com to a property's
+  `*.rentcafe.com` portal). Check the new domain with `common.is_ils()`: a property's own portal is allowed. Then send
+  the steps again on the new page.
+- **Lazy-loaded galleries.** They give 42-pixel placeholders until they are scrolled into view. Take photo URLs from
+  the network log (`read_network_requests`) or scroll first. Check the sizes before saving.
+- **Before capturing, check what the building already has.** Two of the 12 captured buildings were already priced by
+  a working scraper, and their captured rows had to be removed.
+- **Closing tabs.** Close only the tabs you opened, by the tab ids you recorded. Never close tabs by matching a
+  hostname: on 2026-12-17 that closed an unrelated chat-widget tab.
+
 **R4.3 Old Reddit pacing.** Open old.reddit.com first so the person can confirm the login. Run several Reddit tabs at once,
 each paused between requests, rather than one fast tab. On a rate limit stop all tabs, wait, and resume a notch slower;
 raise the pace again only while no limit appears. Part 1 Source 5.
