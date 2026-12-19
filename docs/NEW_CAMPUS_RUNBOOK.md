@@ -112,6 +112,16 @@ python3 reopened_refill.py          # buildings on hosts that now open: re-read 
    - `aggregator/chrome_capture_merge.py` puts in rents, amenities and clears holds;
    - `aggregator/chrome_photos.py sheets` → eye check → `drops.txt` → `chrome_photos.py apply` handles the photos.
 
+   **The rents also need a pin, or the next full refresh drops them.** `refresh_listings.py` writes the new units file
+   only for buildings with a `listing_config.json` pin. `chrome_capture_merge.py` (12-17 version) only appends rows to
+   the latest units file. For each captured building with no working pin:
+   - write `data/<campus>/rescues/<objectID>.json` (`source_url`, `backend`, `captured_at`, `how`, `rows`, the shape
+     of `data/ut_austin/rescues/*.json`);
+   - add a locked `headed_rescue` pin whose `params.file` is that **repo-relative** path.
+
+   The refresh then replays the rows every week and lists any older than 14 days under "Frozen rescues". On 2026-12-17,
+   9 of the 10 captured buildings had no pin (all except The Howell).
+
    Captured numbers are frozen: the weekly refresh still can't read these sites. Before adding captured rents, check
    that the building has none already (two were already priced by another pin). Lazy-load galleries can give 42-pixel
    placeholder links; take the URLs from the network log instead.
@@ -283,8 +293,9 @@ python3 build_json.py <slug> roster_enrich.json            # offline: no network
 Then diff `out/buildings.json` against a copy taken first: only the intended objectIDs should leave, and
 `verifiedAt` should be set back (build_json stamps today although nothing was re-verified). Remove dropped
 buildings' pins from `listing_config.json` and their rows from the day's `units_<date>.json`, or the refresh keeps
-scraping them. `ADD` rows are inserted by `include_pinned`, not by `apply_resolutions`: a dropped building that came
-from an `ADD` row needs its `ADD` row changed too. Matching is by `original_name` = the roster's canonical name; a
+scraping them. `apply_resolutions` inserts any `ADD` row the roster does not have yet (as does `include_pinned`
+during the roster stage). So a dropped building that came from an `ADD` row needs its `ADD` row changed too, or the
+next run puts it back. Matching is by `original_name` = the roster's canonical name; a
 building with several resolution rows uses the last one.
 
 **Generated resolutions get overwritten.** On most campuses `resolutions.json` is written by a script, and the
@@ -292,7 +303,7 @@ campus's roster run regenerates it:
 - `gen_resolutions.py`: MSU, UMN, OSU, PSU, Purdue, UIUC, FIU.
 - `build_roster.py`: UW.
 - `make_resolutions.py` / `holds.py`: UF.
-- `holds.py`: NYU.
+- `run_merge.py` + `holds.py`: NYU.
 - `gen_holds.py` → `holds.json`: MSU.
 
 A hand edit to the generated file is lost on the next roster run. On those campuses, put the change in the
@@ -314,15 +325,30 @@ last, and running it twice is safe. Create the file if the campus has none (ASU,
 - `release` lifts a hold, only while the building has a rent.
 - Everything removed is kept in `decisions_removed.json`.
 
-**Rebuild order after any roster edit** (offline, no Google):
+**Rebuild order after any roster edit, once the campus is built** (offline, no Google):
 
 ```bash
 cd aggregator
-python3 apply_resolutions.py <slug> roster_enrich.json
-python3 include_pinned.py <slug>
+cp ../data/<slug>/out/buildings.json ../data/<slug>/cache/buildings.before_rebuild.json
+python3 apply_resolutions.py <slug> roster_enrich.json   # also inserts new ADD rows
 python3 build_json.py <slug> roster_enrich.json
-python3 apply_decisions.py <slug>          # always last
+python3 pin_check.py <slug> --apply                      # puts coord_overrides.json pins back into out/ (cached lookups)
+python3 apply_decisions.py <slug>                        # always last
 ```
+
+**`build_json.py` rewrites `out/buildings.json`, `out/amenities.json` and `out/units.json`** from `roster_enrich.json`
+and `raw/<id>/`. A field that exists only in `out/` is lost:
+- pins from `pin_check.py --apply`, which the step above puts back;
+- `management_role` (50 condo rows on 2026-12-17; nothing writes it to the roster);
+- `publish_hold_before` / `hold_cleared` notes.
+
+Diff the new `out/buildings.json` against the backup, and copy those fields back by objectID.
+
+**Do not run `include_pinned.py` after the build.** It rewrites `roster_enrich.json` from `roster_final.json`, cut to
+its top-N. The default is 170 unless N is passed: give `"roster_top_n"` from `campuses/<slug>.json`. That rewrite
+throws away every later fill (manager, website, holds). After the build, add a building with an `ADD` row in
+`resolutions.json`, not with `added_buildings.json`. `added_buildings.json` is read only by `include_pinned`, which
+runs during the roster stage.
 
 **A rename changes the objectID.** `objectID = enrich_site.slugify(canonical_name)`, so a new `canonical_name` is a
 new key. Re-key the building everywhere it appears, or it loses its rents and photos and goes to the site a second time:
@@ -340,19 +366,25 @@ the FML key.
 
 | Change | Edit | Then | Live (MCP) |
 |---|---|---|---|
-| Add | `ADD` row in `resolutions.json` or `added_buildings.json`; pin in `coord_overrides.json`; a one-building roster through `enrich_site` / `enrich_listings` (GROKBOT §3), then the `listing_config.json` row, locked after a real `--only` scrape | Rebuild order; amenities, photos, manager, walk (Stages 3-3c) | `new_profiles.py` load, or `create_building` + `update_building`; id into `publish/rmr_ids.json` |
+| Add | `ADD` row in `resolutions.json` (`added_buildings.json` only before the build: it needs `include_pinned`); pin in `coord_overrides.json`; a one-building roster through `enrich_site` / `enrich_listings` (GROKBOT §3), then the `listing_config.json` row, locked after a real `--only` scrape | Rebuild order; amenities, photos, manager, walk (Stages 3-3c) | `new_profiles.py` load, or `create_building` + `update_building`; id into `publish/rmr_ids.json` |
 | Drop | `decisions_final.json` `drop` (or `REJECT_PROPERTY_ROW`); its rows out of the newest units file | `apply_decisions.py` | `hide_building` (`restore_building` undoes it) |
 | Merge | `decisions_final.json` `merge` (or `ALIAS_TO`) | `apply_decisions.py` | `merge_buildings` preview → apply, one at a time; remove the duplicate from `rmr_ids.json` |
 | Alias | `aliases_add` / `aliases_remove` on the `KEEP` row; Reddit nicknames in `reddit_aliases.json` | Rebuild order | `update_building` `aliases` (add only: it cannot remove one) |
 | Rename | `canonical_name` on the `KEEP` row (old name becomes an alias) | Re-key, see above | `update_building` name |
-| Website / address / manager | `website_url` (locks it), `property_address`, `manager` on the `KEEP` row, or `decisions_final.json` `website` | Rebuild order | `new_profiles.py diff` → `update` |
-| Pin | `coord_overrides.json`, checked with `pin_check.py` | Rebuild order | same |
+| Website | `decisions_final.json` `website`. `build_json` takes the crawl's `seed` (`raw/<id>/meta.json`) before the roster's `website`, so a `website_url` on the `KEEP` row only wins once the page is crawled again | Rebuild order (`apply_decisions` sets it last) | `new_profiles.py diff` → `update` |
+| Address / manager | `property_address`, `manager` on the `KEEP` row (or `roster_enrich.json` `manager`) | Rebuild order | `new_profiles.py diff` → `update` |
+| Pin | `coord_overrides.json` (a `web_verified` hand entry is never overwritten) | `pin_check.py <slug> --apply` | `new_profiles.py diff` → `update` |
 | Rent source | the `listing_config.json` row | `refresh_listings.py --only <oid>` | `publish_buildings.py` plan → apply |
 | Amenities | pages in `raw/<oid>/`, then `enrich_amenities` | `out/amenities.json` | `new_profiles.py diff` → `update` |
-| Photos | `photos_wide.json` (eye-checked) | `photo_wide_apply.py apply` | same |
+| Photos | `photos_wide.json` (eye-checked) | `photo_wide_apply.py apply` (`out/photos.json` is not touched by `build_json`) | `new_profiles.py diff` → `update` |
 | Hold / release | `publish_hold` on the resolution row (MSU: `holds.json` too); release with `decisions_final.json` `release` | Rebuild order | none (a held building is skipped) |
 
-Derived files, never the place to edit: `roster_final.json`, `roster_enrich.json`, `out/*.json`. They are rebuilt.
+Rebuilt files, never the only place to edit:
+- `roster_final.json` is rebuilt by the roster stage.
+- `out/buildings.json`, `out/amenities.json` and `out/units.json` are rebuilt by `build_json`.
+
+`roster_enrich.json` is the working roster after the build. Fills written to it are kept (Stage 3c item 5), until
+the roster stage or `include_pinned` runs again.
 
 ## Stage 3. Photos (PLAYBOOK Part 2 §5)
 
@@ -399,8 +431,12 @@ python3 realvista_amenities.py <slug> --dry        # South Florida condos; elsew
 ```
 
 1. **Websites:** run the cheap checks first. `profile_gaps.py` splits missing websites by `site_status`:
-   - `ok` with no URL is a data fix (PLAYBOOK Part 2 §2): find the URL the crawl used in `raw/<id>/meta.json`, or set
-     `site_status` to `no_website`. On 2026-12-17 this was 24 buildings.
+   - `ok` with no URL is a data fix (PLAYBOOK Part 2 §2), not a search.
+     - On 2026-12-17 this was 40 buildings, all UF condos.
+     - For 24 of them, the page the crawl read (`seed` in `raw/<id>/meta.json`) was a brokerage page: condosingainesville,
+       savvygainesville. A brokerage page is a source, not the building's website. 16 have no page saved.
+     - Set `site_status` to `no_website`, unless the seed is the building's own site, in which case it becomes
+       `website_url`.
    - `not_crawled` was never searched (32 on 2026-12-17).
 
    Then run the PLAYBOOK Part 2 §2b ladder on every building whose rent came from a manager's portfolio feed, since
@@ -557,10 +593,12 @@ GROKBOT_HANDBOOK §2 and §6: refresh → `--retry-failed` → archive (`tools/s
 review → approved applies. No new extractors or debugging inside a refresh; a building that keeps failing goes back to
 Stage 2.
 
-**Re-capture frozen buildings.** Rows with adapter `chrome_capture` (sites read once in Claude in Chrome, "Blocked sites"
-step 6) are not refreshed. Each week, list them with their `scraped_at` date. Capture them again about monthly, and
-whenever a leasing season opens. The files go in a new `data/_orchestration/chrome_capture_<date>/`, then
-`chrome_capture_merge.py`.
+**Re-capture frozen buildings.** Buildings read once in Claude in Chrome ("Blocked sites" step 6) are not refreshed. Their
+`headed_rescue` pins replay the same rows. Each week, the refresh report lists those older than 14 days under "Frozen
+rescues". Capture them again about monthly, and whenever a leasing season opens:
+- new files in `data/_orchestration/chrome_capture_<date>/`;
+- `chrome_capture_merge.py`;
+- update the rescue file and its `captured_at`.
 
 ## Done checklist (report these numbers)
 
